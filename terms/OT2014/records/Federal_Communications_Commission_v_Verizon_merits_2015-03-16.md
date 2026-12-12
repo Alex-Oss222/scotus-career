@@ -7,7 +7,7 @@
 
 Submitted on the merits briefs. D.C. Circuit upheld §706 authority but vacated anti-blocking and nondiscrimination rules. Can the FCC require broadband providers to carry edge providers’ traffic under its 2010 order, and can it impose a disclosure duty? Relief sought: The Commission seeks restoration of the 2010 blocking and nondiscrimination provisions.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-16 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Verizon.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. 47 U.S.C. §§153, 160 and 1302 govern the Commission’s authority. *National Cable & Telecommunications Ass’n v. Brand X Internet Services* governs the classification of the transmission service.
 
 ## Chief Justice
 
@@ -87,7 +87,7 @@ The 2010 order, circuit judgment and predecision release support the live-contro
 
 ## Sources and effective status
 
-Research cutoff 2015-03-16. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-16; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-16. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-16.
 
 ## Public Projection
 

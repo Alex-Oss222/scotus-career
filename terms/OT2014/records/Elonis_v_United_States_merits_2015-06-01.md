@@ -15,7 +15,7 @@ June 1, 2015. On certiorari from the Third Circuit, 730 F.3d 321, after argument
 
 ## Chief Justice Stone-Zsela
 
-The approved Chief would vacate convictions 2–5 now and permit retrial on each, leaving the count 1 acquittal and its double-jeopardy protection intact. An objective serious threat and at least conscious disregard of a substantial and unjustifiable risk concerning its threatening meaning suffice under § 875(c). The First Amendment independently forecloses negligence alone. Intent to frighten is unnecessary where conscious disregard is proved, as is intent to act. He joins the common statutory rejection of negligence and the sufficiency of purpose or knowledge, not their necessity. He would resolve both questions now without extending ACLA’s reviewed civil claim. The protective order and warnings most strongly support awareness for the wife and agent counts. Evidence respecting the police and school is weaker, but there is enough on all four to retry. The persona, disclaimers and disputed awareness, coupled with verdicts requiring no subjective finding, defeat harmlessness on each. He writes on the distinct statutory, constitutional and remedial grounds. No fallback.
+The Chief Justice would vacate convictions 2–5 now and permit retrial on each, leaving the count 1 acquittal and its double-jeopardy protection intact. An objective serious threat and at least conscious disregard of a substantial and unjustifiable risk concerning its threatening meaning suffice under § 875(c). The First Amendment independently forecloses negligence alone. Intent to frighten is unnecessary where conscious disregard is proved, as is intent to act. He joins the common statutory rejection of negligence and the sufficiency of purpose or knowledge, not their necessity. He would resolve both questions now without extending ACLA’s reviewed civil claim. The protective order and warnings most strongly support awareness for the wife and agent counts. Evidence respecting the police and school is weaker, but there is enough on all four to retry. The persona, disclaimers and disputed awareness, coupled with verdicts requiring no subjective finding, defeat harmlessness on each. He writes on the distinct statutory, constitutional and remedial grounds. No fallback.
 
 ## Opinion formation and assignment
 
@@ -117,7 +117,7 @@ The common statutory holding has eight votes, including the Chief. Four Associat
 
 18 U.S.C. § 875(b)–(d); U.S. Const., Amdt. 1; United States v. Elonis, 730 F.3d 321, 324–32 (3d Cir. 2013); Government’s opposition to certiorari, No. 13-983, pp. 8–9 (C.A. App. 45, 547). Morissette v. United States, 342 U.S. 246; Staples v. United States, 511 U.S. 600; United States v. X-Citement Video, Inc., 513 U.S. 64; Hamling v. United States, 418 U.S. 87; Watts v. United States, 394 U.S. 705; Virginia v. Black, 538 U.S. 343; Planned Parenthood v. American Coalition of Life Activists, decided December 10, 2002, reviewing 290 F.3d 1058; Chapman v. California, 386 U.S. 18; Neder v. United States, 527 U.S. 1; Rosen v. United States, 161 U.S. 29.
 
-Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

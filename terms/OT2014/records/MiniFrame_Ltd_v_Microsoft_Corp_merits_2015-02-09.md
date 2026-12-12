@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Grinnell, Kodak, CSU, Trinko, United States v. Microsoft, linkLine, Spectrum Sports and Rambus supply distinct monopoly, attempt, pricing and causal rules. January 23’s Novell permits an independent exclusion theory without prior voluntary dealing or immediate sacrifice. Its verdict-stage evidence about a distinct platform did not establish facts about licensing, substitution or customer choice in this complaint. Kindred was released the same day and does not enter.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_MiniFrame.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief accepts the distinction between a customer restraint and compelled supply, including the separate elements of completed and attempted violations. He would reverse the federal nonprice dismissal outright as to well-pleaded theories and proceed to proof. He leaves the standalone price dismissal undisturbed outside the grant, and accepts separate adjudication of independently supported state grounds. The January 23 decision in Novell confirms his distinction between ordinary access and independently exclusionary conduct. His separate market allegations and requested remedy remain supportable on the pleaded facts. The same disposition-only standing fallback supplies his vote to return the dependent Washington §19.86.040 count, which his supplement does not address individually; it adds no state-law ground.
@@ -33,8 +31,6 @@ Before assignment: Stone-Zsela 2, Scalia 2, Kennedy 2, Thomas 2, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#23-miniframe-ltd-v-microsoft-corp) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#23-miniframe-ltd-v-microsoft-corp).
-
 Kennedy, Ginsburg, Breyer, Sotomayor and Kagan find a plausibly independent customer-restraint mechanism and support vacatur for consideration of other pleading grounds. Scalia, Thomas and Roberts find a neutral per-user licensing decision at least as consistent with the allegations, with no adequately pleaded foreclosure or durable market constraint. All eight accept the lower judgment on the deficient price allegation. The Chief joins the nonprice legal rule but his affirmative determination of all the supported market theories and his direction to go to proof exceed the five’s remand. He leaves pricing outside the grant. All resulting dependent state dispositions must track the federal ruling only to the extent of their dependence. No historical Supreme Court merits comparator.
 
 ## Controlling law
@@ -51,9 +47,7 @@ A §2 complaint challenging a customer-facing software license must plausibly id
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-02-09. The event enters current term state effective 2015-02-09. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-09. The event enters current term state effective 2015-02-09.
 
 ## Public Projection
 

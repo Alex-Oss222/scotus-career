@@ -9,7 +9,7 @@ Decided November 10, 2014, on written submissions, No. 13-1318. Officers Johnson
 
 All nine Justices participated on the written submissions and at decision. The Court decided the petition and merits without oral argument. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-Leatherman and Swierkiewicz supply ordinary Rule 8 pleading; Twombly and Iqbal require factual plausibility and distinguish conclusions from allegations. Gonzaga separates the §1983 means of enforcement from the underlying federal right. Monell governs attribution and causation. Rules 15(a)(2) and 56 remain operative. The October 6 habeas ruling and Carroll’s immunity ruling do not change this pleading issue. See the [event reading slice](../entering-law/OT_2014CHUNK1_02.md).
+Leatherman and Swierkiewicz supply ordinary Rule 8 pleading; Twombly and Iqbal require factual plausibility and distinguish conclusions from allegations. Gonzaga separates the §1983 means of enforcement from the underlying federal right. Monell governs attribution and causation. Rules 15(a)(2) and 56 remain operative. The October 6 habeas ruling and Carroll’s immunity ruling do not change this pleading issue.
 
 ## Chief Justice’s position and compatibility
 
@@ -37,7 +37,7 @@ The opinion of the Court supplies the only published grounds.
 
 ## Sources and status
 
-The research cutoff for adjudication is 2014-11-10. Johnson v. City of Shelby, 743 F.3d 59 (5th Cir. 2013) (discharge, grievance proceedings, summary judgment and amendment); Johnson v. City of Shelby, 574 U.S. 10, 11–12 (2014) (No. 13-1318); Fed. R. Civ. P. 8(a)(2), 15(a)(2), 56; 42 U.S.C. §1983; Monell v. Department of Social Services, 436 U.S. 658 (1978); Owen v. City of Independence, 445 U.S. 622 (1980); Leatherman v. Tarrant County, 507 U.S. 163 (1993). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2014-11-10. Johnson v. City of Shelby, 743 F.3d 59 (5th Cir. 2013) (discharge, grievance proceedings, summary judgment and amendment); Johnson v. City of Shelby, 574 U.S. 10, 11–12 (2014) (No. 13-1318); Fed. R. Civ. P. 8(a)(2), 15(a)(2), 56; 42 U.S.C. §1983; Monell v. Department of Social Services, 436 U.S. 658 (1978); Owen v. City of Independence, 445 U.S. 622 (1980); Leatherman v. Tarrant County, 507 U.S. 163 (1993). The holdings take effect 2014-11-10.
 
 ## Public Projection
 

@@ -78,7 +78,7 @@ Each continuing Associate retains the reconciled outcome. The four voting to aff
 
 ## Sources and cutoff
 
-Research cutoff May 18, 2015. U.S. Const., Art. I, §8, cl. 3. Md. Code, Tax–Gen. §§10-102, 10-103, 10-105, 10-106, 10-106.1, 10-703. *Maryland State Comptroller of the Treasury v. Wynne*, 431 Md. 147, 64 A.3d 453 (2013). [Entering law](../entering-law/OT_2014CHUNK5_65.md). [Record and earlier published positions](../freeze/OT_2014CHUNK5_PREFLIGHT_WYNNE.md). [Reconciled commitments](../freeze/OT_2014CHUNK5_RECONCILED.md).
+Research cutoff May 18, 2015. U.S. Const., Art. I, §8, cl. 3. Md. Code, Tax–Gen. §§10-102, 10-103, 10-105, 10-106, 10-106.1, 10-703. *Maryland State Comptroller of the Treasury v. Wynne*, 431 Md. 147, 64 A.3d 453 (2013). *Oklahoma Tax Commission v. Jefferson Lines, Inc.*, *Fulton Corp. v. Faulkner* and *Associated Industries of Missouri v. Lohman* govern the comparison of interstate and intrastate tax burdens.
 
 ## Public Projection
 

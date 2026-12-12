@@ -7,7 +7,7 @@
 
 Argued November 12, 2014. Three-judge M.D. Alabama court rejected racial gerrymandering challenges. Did Alabama’s use of earlier Black population percentages violate equal protection in particular legislative districts, and what work can §5 do in justification? Relief sought: The challengers seek judicial relief against the challenged legislative districts.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-25 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_AlabamaBlackCaucus.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. *Shaw v. Reno* and *Johnson v. Miller* govern the claim of district-specific injury. *Shelby County v. Holder* leaves Alabama subject to §5 of the Voting Rights Act.
 
 ## Chief Justice
 
@@ -108,7 +108,7 @@ Here *Shelby County* upheld the renewed coverage formula, so the 2012 obligation
 
 ## Sources and effective status
 
-Research cutoff 2015-03-25. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-25; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-25. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-25.
 
 ## Public Projection
 

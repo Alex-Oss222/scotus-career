@@ -65,7 +65,7 @@ All eight Associates maintain the comparison’s judgment, independent duty and 
 
 ## Sources and cutoff
 
-Research cutoff May 18, 2015. 29 U.S.C. §§1104(a)(1)(B), 1109(a), 1113, 1132(a)(2). Restatement (Third) of Trusts §90, comment b. *Tibble v. Edison International*, 729 F.3d 1110 (9th Cir. 2013). Brief for the United States as Amicus Curiae, No. 13-550. [Entering law](../entering-law/OT_2014CHUNK5_68.md). [Record and earlier published positions](../freeze/OT_2014CHUNK5_PREFLIGHT_REVIEW_67_69.md). [Reconciled commitments](../freeze/OT_2014CHUNK5_RECONCILED.md).
+Research cutoff May 18, 2015. 29 U.S.C. §§1104(a)(1)(B), 1109(a), 1113, 1132(a)(2). Restatement (Third) of Trusts §90, comment b. *Tibble v. Edison International*, 729 F.3d 1110 (9th Cir. 2013). Brief for the United States as Amicus Curiae, No. 13-550. *Hecker v. Deere & Co.* addresses continuing fiduciary review. *Fifth Third Bancorp v. Dudenhoeffer* governs the duty of prudence and *LaRue v. DeWolff, Boberg & Associates, Inc.* addresses recovery for loss to the plan.
 
 ## Public Projection
 

@@ -11,7 +11,7 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 ## Law at decision
 
-Stern, Ortiz and Arkison limit final adjudication of an independent private claim and reserve valid, actual consent. Roell supplies the demanding conduct-evidence analogy under a differently worded reference. The [discharge counts](../freeze/OT_2014CHUNK5_WELLNESS_COUNTS.md) distinguish the defaulted allegations. The earlier Bullard and Harris matters concern appellate finality and plan conversion respectively. Neither supplies a rule of consent to a final judgment of adverse private title. No independent May 26 disposition supplies a premise.
+Stern, Ortiz and Arkison limit final adjudication of an independent private claim and reserve valid, actual consent. Roell supplies the demanding conduct-evidence analogy under a differently worded reference. The Seventh Circuit identifies the separate allegations supporting the four discharge counts in 727 F.3d 751, pt. I.C (2013). The earlier Bullard and Harris matters concern appellate finality and plan conversion respectively. Neither supplies a rule of consent to a final judgment of adverse private title. No independent May 26 disposition supplies a premise.
 
 ## Chief Justice Stone-Zsela
 
@@ -103,8 +103,6 @@ The historical Court recognized consent and remanded for consent and forfeiture,
 ## Sources and cutoff
 
 Cutoff: 2015-05-26. U.S. Const. art. III. 11 U.S.C. §§541(a), 727(a). 28 U.S.C. §§157, 158. Fed. R. Bankr. P. 7008, 7012, 7037 and 9033 as applicable. Wellness International Network, Ltd. v. Sharif, 727 F.3d 751, 756–85 (7th Cir. 2013).
-
-The [neutral packet](../freeze/OT_2014CHUNK5_NEUTRAL.md), [opening projection](../freeze/OT_2014CHUNK5_OPENING.md), [authority slice](../entering-law/OT_2014CHUNK5_72.md), [case preflight](../freeze/OT_2014CHUNK5_PREFLIGHT_C.md), and [frozen reconciliation](../freeze/OT_2014CHUNK5_RECONCILED.md) identify the decision record and earlier writings. The [Chief Justice’s approved position](../runtime/OT_2014CHUNK5_STONE.md) supplies his vote and grounds.
 
 ## Public Projection
 

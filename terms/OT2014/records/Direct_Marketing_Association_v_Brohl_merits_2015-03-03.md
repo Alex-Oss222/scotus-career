@@ -7,7 +7,7 @@
 
 Argued December 8, 2014. The Tenth Circuit ordered dismissal of an association’s Commerce Clause action. The district judge had entered a permanent injunction. Does §1341 bar a federal challenge to Colorado’s notice and reporting duties imposed on out-of-state sellers that do not collect the use tax? Relief sought: Reinstate federal adjudication of the retailers’ challenge.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-03 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_DirectMarketing.md) and the treatments below. The pending appeal is from the federal constitutional judgment and permanent injunction. Only the dismissal and alternative comity basis are resolved here.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The jurisdictional question arises under 28 U.S.C. §1341. *Hibbs v. Winn* and *Levin v. Commerce Energy* govern the statutory and comity inquiries, respectively. The pending appeal is from the federal constitutional judgment and permanent injunction. Only the dismissal and alternative comity basis are resolved here.
 
 ## Chief Justice
 
@@ -79,7 +79,7 @@ Justice Ginsburg, joined on this point by Justices Breyer and Sotomayor, explain
 
 ## Sources and effective status
 
-Research cutoff 2015-03-03. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-03; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-03. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-03.
 
 ## Public Projection
 

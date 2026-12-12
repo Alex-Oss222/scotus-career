@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Markman assigned construction of the public patent instrument to the judge. The January 20 decision in Teva requires clear-error review of a judge’s subsidiary extrinsic factual findings during patent construction. Neither assigns the ultimate marketplace fact in this jury action to a judge. Reeves supplies the Rule 50 standard and preserves supported jury inferences.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Hana.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief affirms on the jury’s finding of legal equivalence. He joins the full distinction between consumer impression and patent construction, including the independent role of the judge on legal instructions and evidentiary sufficiency. The result leaves Hana Bank’s priority verdict in place. No fallback.
@@ -31,8 +29,6 @@ Before assignment: Stone-Zsela 1, Scalia 1, Kennedy 2, Thomas 1, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#18-hana-financial-inc-v-hana-bank) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#18-hana-financial-inc-v-hana-bank).
-
 Each Associate retains a full join after Teva. Scalia and Thomas separate legal instruments from consumer facts. Kennedy and Ginsburg distinguish the legal standard from drawing a marketplace inference. Breyer, Roberts, Sotomayor and Kagan retain jury assessment subject to legal instructions and ordinary whole-record sufficiency review. All support affirmance on this evidence as well as the general allocation of responsibility. The historical unanimous disposition is consistent with those commitments.
 
 ## Controlling law
@@ -47,9 +43,7 @@ A party may carry forward its earlier trademark priority by proving a continuing
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-01-21. The event enters current term state effective 2015-01-21. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-01-21. The event enters current term state effective 2015-01-21.
 
 ## Public Projection
 

@@ -82,7 +82,7 @@ No writing or limited joinder is needed. Thomas’s concern with alternative sta
 
 29 U.S.C. §§1132(a)(1)(B), (a)(3), 1144(a), (b)(2)(A)–(B). 28 U.S.C. §§1332(d), 1453. N.Y. Gen. Oblig. Law §§5-101(4), 5-335. 2013 N.Y. Laws ch. 516, §§1–4. Wurtz v. Rawlings Co., 761 F.3d 232, 238–45 (2d Cir. 2014). Aetna Health Inc. v. Davila, 542 U.S. 200 (2004). Kentucky Ass’n of Health Plans, Inc. v. Miller, 538 U.S. 329 (2003). FMC Corp. v. Holliday, 498 U.S. 52 (1990). Sereboff v. Mid Atlantic Medical Services, Inc., 547 U.S. 356 (2006). US Airways, Inc. v. McCutchen, 569 U.S. 88 (2013).
 
-Research cutoff 2015-06-16. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-16. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

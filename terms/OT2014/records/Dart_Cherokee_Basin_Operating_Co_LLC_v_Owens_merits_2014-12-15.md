@@ -9,11 +9,11 @@ Argued October 7, 2014. Decided December 15, 2014. On certiorari to the Tenth Ci
 
 All nine Justices participated at argument and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-Hohn and Slack distinguish appellate screening orders from merits appeals. The general remand bar in §1447(d) accommodates CAFA’s express discretionary channel. Standard Fire sets the aggregate class valuation rule, not how to plead it. BP America Production Co. v. Burton concerns federal administrative royalty demands and the Government’s limitations period under §2415(a); the different, pertinent circuit decision BP America v. Oklahoma supplies the circuit’s own criteria. No earlier same-term event determines this application. See the [event reading slice](../entering-law/OT_2014CHUNK1_08.md).
+Hohn and Slack distinguish appellate screening orders from merits appeals. The general remand bar in §1447(d) accommodates CAFA’s express discretionary channel. Standard Fire sets the aggregate class valuation rule, not how to plead it. BP America Production Co. v. Burton concerns federal administrative royalty demands and the Government’s limitations period under §2415(a); the different, pertinent circuit decision BP America v. Oklahoma supplies the circuit’s own criteria. No earlier same-term event determines this application.
 
 ## Chief Justice’s position and compatibility
 
-Stone-Zsela expressly supports both holdings and vacatur of the appellate denial. He treats the filing error as consequential on this record while refusing to infer the panel’s subjective motives. He requires consideration of the declaration if review is accepted and leaves both the permission decision and actual amount with the lower courts. The district court records the more detailed estimate above $14 million net of interest separately from the earlier estimates. No amendment to his approved position or fallback is needed.
+Stone-Zsela expressly supports both holdings and vacatur of the appellate denial. He treats the filing error as consequential on this record while refusing to infer the panel’s subjective motives. He requires consideration of the declaration if review is accepted and leaves both the permission decision and actual amount with the lower courts. The district court records the more detailed estimate above $14 million net of interest separately from the earlier estimates. No fallback applies.
 
 ## Opinion form and assignment
 
@@ -40,7 +40,7 @@ Scalia, joined by Kennedy and Kagan, would dismiss as improvidently granted or a
 
 ## Sources and status
 
-The research cutoff for adjudication is 2014-12-15. Dart Cherokee Basin Operating Co., LLC v. Owens, 574 U.S. 81. 28 U.S.C. §§1254(1), 1332(d)(2), (6), 1446(a), (c)(2)(B), 1447(d), 1453(c); *Owens v. Dart Cherokee Basin Operating Co.*, No. 12-4157, 2013 WL 2237740 (D. Kan. May 21, 2013), slip op. 5–6 (preliminary and later royalties calculations); *Dart Cherokee Basin Operating Co. v. Owens*, 730 F.3d 1234 (10th Cir. 2013) (denial of rehearing and dissent); *BP America, Inc. v. Oklahoma ex rel. Edmondson*, 613 F.3d 1029, 1034–35 (10th Cir. 2010) (discretionary review); oral argument, No. 13-719, October 7, 2014. The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2014-12-15. Dart Cherokee Basin Operating Co., LLC v. Owens, 574 U.S. 81. 28 U.S.C. §§1254(1), 1332(d)(2), (6), 1446(a), (c)(2)(B), 1447(d), 1453(c); *Owens v. Dart Cherokee Basin Operating Co.*, No. 12-4157, 2013 WL 2237740 (D. Kan. May 21, 2013), slip op. 5–6 (preliminary and later royalties calculations); *Dart Cherokee Basin Operating Co. v. Owens*, 730 F.3d 1234 (10th Cir. 2013) (denial of rehearing and dissent); *BP America, Inc. v. Oklahoma ex rel. Edmondson*, 613 F.3d 1029, 1034–35 (10th Cir. 2010) (discretionary review); oral argument, No. 13-719, October 7, 2014. The holdings take effect 2014-12-15.
 
 ## Public Projection
 

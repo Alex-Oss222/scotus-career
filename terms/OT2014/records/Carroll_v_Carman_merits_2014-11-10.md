@@ -9,7 +9,7 @@ Decided November 10, 2014, on written submissions, No. 14-212. While looking for
 
 All nine Justices participated on the written submissions and at decision. The Court decided the petition and merits without oral argument. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-Saucier allows reasoned sequencing when an adequately presented recurring question can be answered; Pearson separately resolved the extent of an invitation and the officers’ immunity. Redmon, as incorporated in Jardines, distinguished permission to approach shared space from authority to inspect domestic space. Hope supplies the conduct-date fair-warning test. Stanton involved pursuit and postdates the July 2009 entry. Rule 50 requires verdict-favorable inferences, distinct from Tolan’s claimant-favorable record on a defendant’s Rule 56 motion. The first matter this term, Lopez, involved unrelated habeas notice. No statutory displacement. See the [event reading slice](../entering-law/OT_2014CHUNK1_03.md).
+Saucier allows reasoned sequencing when an adequately presented recurring question can be answered; Pearson separately resolved the extent of an invitation and the officers’ immunity. Redmon, as incorporated in Jardines, distinguished permission to approach shared space from authority to inspect domestic space. Hope supplies the conduct-date fair-warning test. Stanton involved pursuit and postdates the July 2009 entry. Rule 50 requires verdict-favorable inferences, distinct from Tolan’s claimant-favorable record on a defendant’s Rule 56 motion. The first matter this term, Lopez, involved unrelated habeas notice. No statutory displacement.
 
 ## Chief Justice’s position and compatibility
 
@@ -39,7 +39,7 @@ The opinion of the Court supplies the only published grounds.
 
 ## Sources and status
 
-The research cutoff for adjudication is 2014-11-10. Carman v. Carroll, 749 F.3d 192 (3d Cir. 2014) (trial and judgment below); Carroll v. Carman, 574 U.S. 13, 16–20 & n.* (2014) (record, instructions and conduct-date authorities); Estate of Smith v. Marasco, 318 F.3d 497 (3d Cir. 2003); U.S. Const. amend. IV; 42 U.S.C. §1983; Fed. R. Civ. P. 50; Hope v. Pelzer, 536 U.S. 730 (2002); Pearson v. Callahan, 555 U.S. 223 (2009); Florida v. Jardines, 569 U.S. 1 (2013). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2014-11-10. Carman v. Carroll, 749 F.3d 192 (3d Cir. 2014) (trial and judgment below); Carroll v. Carman, 574 U.S. 13, 16–20 & n.* (2014) (record, instructions and conduct-date authorities); Estate of Smith v. Marasco, 318 F.3d 497 (3d Cir. 2003); U.S. Const. amend. IV; 42 U.S.C. §1983; Fed. R. Civ. P. 50; Hope v. Pelzer, 536 U.S. 730 (2002); Pearson v. Callahan, 555 U.S. 223 (2009); Florida v. Jardines, 569 U.S. 1 (2013). The holdings take effect 2014-11-10.
 
 ## Public Projection
 

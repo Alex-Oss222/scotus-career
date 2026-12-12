@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Section 1291 makes a final decision appealable. Section 1407 authorizes coordinated or consolidated pretrial proceedings. Lexecon recognizes the limited purpose of transfer. Pierce County v. Guillen assessed each consolidated state action for finality under §1257. Reiter addresses claims still alive in one action. The January 20 patent and custody holdings do not change these rules.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Gelboim.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief votes to reverse the appellate dismissal, restore the appeal and leave antitrust injury to the ordinary appeal. The public opinion preserves his distinction between coordinated administration and an actual change in the operative pleading or final judgment. Full join. No fallback.
@@ -31,8 +29,6 @@ Before assignment: Stone-Zsela 1, Scalia 1, Kennedy 2, Thomas 1, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#19-gelboim-v-bank-of-america-corp) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#19-gelboim-v-bank-of-america-corp).
-
 All eight Associates agree the bondholders have a final decision in their own action. Scalia and Thomas rely on the separate statutory units of action. Kennedy, Ginsburg and Breyer distinguish a live suit with pending claims. Roberts and Sotomayor follow the ordinary finality and appeal-timing rules. Kagan relies on what the district court actually disposed of. Historical unanimity confirms these grounds. The Chief’s position supplies a ninth full join without requiring a change of scope or remedy.
 
 ## Controlling law
@@ -45,9 +41,7 @@ Dismissal of all claims in a separately maintained multidistrict action triggers
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-01-21. The event enters current term state effective 2015-01-21. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-01-21. The event enters current term state effective 2015-01-21.
 
 ## Public Projection
 

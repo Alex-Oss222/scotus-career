@@ -76,8 +76,6 @@ There is no historical Supreme Court merits adjudication of these convictions. T
 
 Cutoff: 2015-05-22. 15 U.S.C. §78dd-2(a)–(c), (g), (h). United States v. Esquenazi, 752 F.3d 912, 916–29 (11th Cir. 2014), especially 925–27 (charge and evidence).
 
-The [neutral packet](../freeze/OT_2014CHUNK5_NEUTRAL.md), [opening projection](../freeze/OT_2014CHUNK5_OPENING.md), [authority slice](../entering-law/OT_2014CHUNK5_71.md), [case preflight](../freeze/OT_2014CHUNK5_PREFLIGHT_C.md), and [frozen reconciliation](../freeze/OT_2014CHUNK5_RECONCILED.md) identify the decision record and earlier writings. The [Chief Justice’s approved position](../runtime/OT_2014CHUNK5_STONE.md) supplies his vote and grounds.
-
 ## Public Projection
 
 ## Event

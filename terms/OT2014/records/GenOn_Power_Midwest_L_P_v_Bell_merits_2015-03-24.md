@@ -7,7 +7,7 @@
 
 Submitted on the merits briefs. Third Circuit reversed dismissal of Pennsylvania common-law pollution claims. Does the Clean Air Act preempt Pennsylvania tort claims for deposits from a permitted Pennsylvania power plant? Relief sought: GenOn seeks dismissal of the source-state private-law claims.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-24 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_GenOn.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The Clean Air Act’s savings provisions, 42 U.S.C. §§7416 and 7604(e), govern the source State’s authority. *International Paper Co. v. Ouellette* distinguishes source-state law from another State’s law.
 
 ## Chief Justice
 
@@ -69,7 +69,7 @@ Scalia would test the actual state duty against federal commands and any deliber
 
 ## Sources and effective status
 
-Research cutoff 2015-03-24. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-24; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-24. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-24.
 
 ## Public Projection
 

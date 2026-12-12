@@ -1008,9 +1008,3 @@ The federal merits dismissal and the denial of further leave stand. The state-la
 **End of entry: Lotes Co. v. Hon Hai Precision Industry Co., Decision on the merits, May 29, 2015.**
 
 ---
-
-## Workflow Blockers
-
-| Case or matter | Exact blocker |
-|---|---|
-| City and County of San Francisco v. Sheehan (officers’ question) | The officers’ qualified-immunity question remains pending. No disposition received the five votes required from the eight participating Justices, and no further procedural order had majority support. |

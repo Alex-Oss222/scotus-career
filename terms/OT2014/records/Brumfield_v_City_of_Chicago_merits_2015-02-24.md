@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Title II §§12131–12132 and §12134 govern public-program access and implementation; Title I concerns covered employment. Section 504(a), (d) governs discrimination in federally assisted employment. Lane and Georgia concern public programs; Barnett identifies the employee’s accommodation showing and employer’s hardship defense. Swierkiewicz, Twombly, Iqbal and current-term Johnson v. City of Shelby distinguish facts giving notice from proof or a statutory label. Earlier January–February cases supply no contrary employment rule.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Brumfield.md).
-
 ## Chief Justice’s position and compatibility
 
 Affirms Nos. 11-2265 and 11-3836. He adopts the Title I/II distinction, independent §504 grounds on causation and accommodation, and appellate forfeiture. His position distinguishes the 2008 amendment’s prospective timing. He expressly assumes qualification before and after the date and reaches the same result either way. The decision does not apply the altered definition or depend on its legislative predicate. His position supplies no categorical justification for misconduct or conclusive finding about motive. Full join without fallback.
@@ -33,9 +31,7 @@ Before assignment: Stone-Zsela 2, Scalia 2, Kennedy 2, Thomas 2, Ginsburg 3, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#27-brumfield-v-city-of-chicago) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#27-brumfield-v-city-of-chicago).
-
-Scalia, Kennedy, Thomas, Roberts and Kagan rely on the defined qualified beneficiary, statutory structure and limits of delegated implementation. With the Chief they decide the coverage issue. Ginsburg and Breyer accept coverage under the independent public-entity clause and implementing regulation. Sotomayor would leave coverage open and decide on the pleadings. All eight Associates support the independent §504 disposition and forfeiture in the second docket. The approved Chief and all eight assume disability; neither the changed historical premise of the 2008 amendments nor the definition in either time period determines any judgment. The feigned-injury account in counsel’s appellate brief supplies no pleaded fact and no conclusive motive. There is no historical Supreme Court merits comparator.
+Scalia, Kennedy, Thomas, Roberts and Kagan rely on the defined qualified beneficiary, statutory structure and limits of delegated implementation. With the Chief they decide the coverage issue. Ginsburg and Breyer accept coverage under the independent public-entity clause and implementing regulation. Sotomayor would leave coverage open and decide on the pleadings. All eight Associates support the independent §504 disposition and forfeiture in the second docket. The Chief and all eight Associate Justices assume disability; neither the changed historical premise of the 2008 amendments nor the definition in either time period determines any judgment. The feigned-injury account in counsel’s appellate brief supplies no pleaded fact and no conclusive motive. There is no historical Supreme Court merits comparator.
 
 ## Controlling law
 
@@ -51,9 +47,7 @@ Title I and, for covered federally assisted employment, §504 supply the routes 
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-02-24. The event enters current term state effective 2015-02-24. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-24. The event enters current term state effective 2015-02-24.
 
 ## Public Projection
 

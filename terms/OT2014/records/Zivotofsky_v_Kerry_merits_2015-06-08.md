@@ -108,7 +108,7 @@ Kennedy, Ginsburg, Breyer, Sotomayor and Kagan directly support an exclusive pow
 
 Foreign Relations Authorization Act, Fiscal Year 2003, § 214(d), 116 Stat. 1366; U.S. Const., Art. I, § 8, and Art. II, §§ 1–3; Zivotofsky v. Secretary of State, 725 F.3d 197 (D.C. Cir. 2013); Zivotofsky v. Clinton, 566 U.S. 189; Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579; Williams v. Suffolk Insurance Co., 13 Pet. 415; Banco Nacional de Cuba v. Sabbatino, 376 U.S. 398; United States v. Curtiss-Wright Export Corp., 299 U.S. 304; American Insurance Association v. Garamendi, 539 U.S. 396; Medellín v. Texas, 552 U.S. 491; Baker v. Carr, 369 U.S. 186.
 
-Research cutoff 2015-06-08. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-08. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

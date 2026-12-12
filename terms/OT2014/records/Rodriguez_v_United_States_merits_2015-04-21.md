@@ -49,7 +49,7 @@ The Eighth Circuit, 741 F.3d 905, 906–08, gives the stop sequence and the pane
 
 **Historical departure:** Kennedy and Thomas had joined the entering *Robinette* and *Caballes* rules requiring independent authority for any post-traffic restraint. Those personal joins displace their historical aggregate-duration ground. Kennedy's *Wilson* and *Mena* positions tie additional restraint to the authorized safety task. He joins vacatur while retaining his published preference for initial appellate review of suspicion. Thomas retains his own historical alternative finding of suspicion and his judgment to affirm, supported by his *Arvizu*, *Wardlow* and *Navarette* positions. The testimony and procedural posture furnish no changed premise for withdrawing that alternative. The two had joined different portions of the historical dissent, 575 U.S. at 358–69.
 
-The competing final judgments total seven, one and one. Part I agreement does not change that allocation. The absence of an appellate suspicion determination, the direct suppression request and the conditional plea have been checked against the legal scope of each proposed mandate. Continuity date April 21, 2015.
+The competing final judgments total seven, one and one. Part I agreement does not change that allocation. The Eighth Circuit left reasonable suspicion undecided. Rodriguez seeks suppression on direct review of his conditional plea. Continuity date April 21, 2015.
 
 ## Public Projection
 ## Event

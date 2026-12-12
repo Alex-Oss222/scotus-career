@@ -44,7 +44,7 @@ The Ninth Circuit's published decision, 715 F.3d 716, supplies the market allega
 
 Kennedy's position in *New York v. FERC* gives effect to the actual federal function within a transaction serving both markets. Thomas's same-case position and *Security Services* require identification of an actual federal legal obligation. His historical refusal to subscribe to a general theory of implied preemption is respected throughout. Ginsburg's *Morgan Stanley* position distinguishes market interaction from regulation of a particular contractual rate. Breyer's and Sotomayor's positions in *Kurns* distinguish an independent duty from one that operates directly on the federally regulated subject. Kagan's *Kurns* concurrence makes statutory authority and the reach of its settled construction controlling. Scalia's *Kurns* and *New York v. FERC* positions, and Roberts's *Kurns* position, place exclusive supervision of the jurisdictional practice ahead of the place where its financial effects were experienced. The competing views survive the concrete account of §5(a) and the requested relief. No constituent merits departure. The six affirmers join the entire case-specific opinion, including Thomas, because it contains no broader purpose-based ground.
 
-The two independent federal defenses and untried merits have been checked against the judgment under review. The judgment and opinion tables account for all nine. The effective event date is the continuity date.
+On remand the sellers may raise any preserved conflict-preemption or filed-rate defense. Manipulation, causation, injury and damages remain untried. The decision takes effect April 21, 2015.
 
 ## Public Projection
 ## Event

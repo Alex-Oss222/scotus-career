@@ -7,7 +7,7 @@
 
 Submitted on the merits briefs. The District of Columbia Circuit upheld the sentences imposed on Jones, Ball and Thurston after a jury acquitted them of the charged conspiracy and convicted them of discrete sales. May judicial findings that three defendants committed an acquitted drug conspiracy supply the sentencing ranges used for their individual distribution convictions? Relief sought: Set aside the three sentences and conduct resentencing.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-03 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Jones.md) and the treatments below. The inventory identifies one petition covering the three defendants. Direct review of the sentences permits individual correction; no collateral-review threshold or sentencing estimate supplies a legal range.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. *United States v. Booker*, *United States v. Fanfan* and *United States v. Angle* govern findings that change a binding sentencing range. A single petition covers the three defendants. Direct review of the sentences permits individual correction; no collateral-review threshold or sentencing estimate supplies a legal range.
 
 ## Chief Justice
 
@@ -75,7 +75,7 @@ No separate opinion was filed.
 
 ## Sources and effective status
 
-Research cutoff 2015-03-03. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-03; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-03. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-03.
 
 ## Public Projection
 

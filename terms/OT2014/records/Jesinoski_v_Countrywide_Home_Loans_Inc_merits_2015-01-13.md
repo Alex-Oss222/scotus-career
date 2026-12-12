@@ -9,7 +9,7 @@ Argued November 4, 2014. Decided January 13, 2015. On certiorari to the Eighth C
 
 All nine Justices participated at argument and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-Beach, effective April 21, 1998, ended an unexercised right at the ordinary cutoff, preserved the agency-proceeding exception and left timely exercise and its enforcement open. Pfennig concerned the Board’s finance-charge classifications. Koons Buick construed a damages cap. Neither governs when notice exercises this transaction-specific rescission right. No earlier same-term holding changes the notice or repose rules. Regulation Z’s applicable Board version governs the 2007 transaction. See the [event reading slice](../entering-law/OT_2014CHUNK1_10.md).
+Beach, effective April 21, 1998, ended an unexercised right at the ordinary cutoff, preserved the agency-proceeding exception and left timely exercise and its enforcement open. Pfennig concerned the Board’s finance-charge classifications. Koons Buick construed a damages cap. Neither governs when notice exercises this transaction-specific rescission right. No earlier same-term holding changes the notice or repose rules. Regulation Z’s applicable Board version governs the 2007 transaction.
 
 ## Chief Justice’s position and compatibility
 
@@ -37,7 +37,7 @@ The opinion of the Court supplies the only published grounds.
 
 ## Sources and status
 
-The research cutoff for adjudication is 2015-01-13. Jesinoski v. Countrywide Home Loans, Inc., 574 U.S. 259. 15 U.S.C. §1635(a)–(c), (f)–(g) (2006 ed.); 12 C.F.R. §226.23(a)(2)–(3) (2007). *Jesinoski v. Countrywide Home Loans, Inc.*, No. 11-474, 2012 WL 1365751 (D. Minn. Apr. 19, 2012), aff’d, 729 F.3d 1092, 1093 (8th Cir. 2013) (notice, pleading judgment and filing rule). Brief in Opposition, No. 13-684 (disputed delivery of copies). Oral argument, No. 13-684, November 4, 2014. The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2015-01-13. Jesinoski v. Countrywide Home Loans, Inc., 574 U.S. 259. 15 U.S.C. §1635(a)–(c), (f)–(g) (2006 ed.); 12 C.F.R. §226.23(a)(2)–(3) (2007). *Jesinoski v. Countrywide Home Loans, Inc.*, No. 11-474, 2012 WL 1365751 (D. Minn. Apr. 19, 2012), aff’d, 729 F.3d 1092, 1093 (8th Cir. 2013) (notice, pleading judgment and filing rule). Brief in Opposition, No. 13-684 (disputed delivery of copies). Oral argument, No. 13-684, November 4, 2014. The holdings take effect 2015-01-13.
 
 ## Public Projection
 

@@ -67,7 +67,7 @@ All eight Associates retain the historical grounds and vacatur. The Court resolv
 
 ## Sources and cutoff
 
-Research cutoff May 18, 2015. 18 U.S.C. §§922(g)(1), 925(c). Fed. R. Crim. P. 41(g). *United States v. Henderson*, 555 F. App’x 851, 852–854 (11th Cir. 2014). Brief for the United States, No. 13-1487, pp. 14–39. [Entering law](../entering-law/OT_2014CHUNK5_63.md). [Record and earlier published positions](../freeze/OT_2014CHUNK5_PREFLIGHT_A.md). [Reconciled commitments](../freeze/OT_2014CHUNK5_RECONCILED.md).
+Research cutoff May 18, 2015. 18 U.S.C. §§922(g)(1), 925(c). Fed. R. Crim. P. 41(g). *United States v. Henderson*, 555 F. App’x 851, 852–854 (11th Cir. 2014). Brief for the United States, No. 13-1487, pp. 14–39. *Republic National Bank of Miami v. United States* distinguishes judicial custody from title. *Degen v. United States* requires an equitable restriction to address a demonstrated need.
 
 ## Public Projection
 

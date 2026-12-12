@@ -75,7 +75,7 @@ All five affirming Associates accept the statutory service-recipient and anti-di
 
 11 U.S.C. §§327(a), 330(a)(1), (3), (4), (6). Fed. R. Bankr. P. 9011. In re ASARCO, L.L.C., 751 F.3d 291, 296–302 (5th Cir. 2014). Brief for the United States as Amicus Curiae, No. 14-103. Woods v. City National Bank & Trust Co., 312 U.S. 262, 268 (1941). Alyeska Pipeline Service Co. v. Wilderness Society, 421 U.S. 240, 247, 260 (1975). Commissioner v. Jean, 496 U.S. 154 (1990). Lamie v. United States Trustee, 540 U.S. 526 (2004). Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co., 549 U.S. 443 (2007).
 
-Research cutoff 2015-06-15. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-15. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

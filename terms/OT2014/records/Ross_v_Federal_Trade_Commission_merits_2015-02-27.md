@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Section 13(b) authorizes interim restraint and permanent injunctions in proper cases. Sections 5 and 19 separately provide administrative enforcement and conditioned redress. Porter and Mitchell recognize broad incidental equitable power subject to the governing statute. First Jersey permits recovery of connected securities-fraud gains and requires an independent preventive basis for injunctive relief under the securities laws. Great-West distinguishes a debt from a claim to particular property. Meghrig addresses a different prospective grant. Phoebe Putney preserves a §13(b) restraint capable of protecting effective final relief after a hospital acquisition closes. No entering decision settled a retrospective consumer-loss award under §13(b).
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Ross.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief joins the posture, review standards, attribution based on Ross’s own conduct, the supported risk and scope of prevention, the statutory distinction between prospective implementation and past-loss liability, and the monetary mandate. Section II expressly treats the objections as insufficient to undermine independent proof of personal involvement. It does not adopt a ruling on each disputed item’s admissibility. He therefore joins II-A and does not join II-B. His judgment and grounds are expressly supplied on both remedial components. No fallback. He does not direct a new §19 proceeding or reach another defendant’s liability.
@@ -31,8 +29,6 @@ Before assignment: Stone-Zsela 3, Scalia 2, Kennedy 3, Thomas 2, Ginsburg 3, Bre
 | Concurrence in part and dissent in part | Ginsburg | Breyer, Sotomayor | No |
 
 ## Audit annex
-
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#30-ross-v-federal-trade-commission) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#30-ross-v-federal-trade-commission).
 
 Scalia’s Mertens, Great-West and McCutchen positions distinguish a personal obligation for completed loss from an injunction implementing a statutory right. Kennedy’s First Jersey opinion ties a securities accounting to its statutory basis, connected gains, collaboration and benefit. Thomas’s Great-West opinion examines the substance of a personal payment demand, and his Phoebe Putney opinion preserves effective preventive relief after closing a transaction. Roberts’s Prison Fellowship and eBay positions preserve historical forms of equity within the statutory grant. Kagan’s McCutchen ground uses equity to implement an established entitlement. All five would reverse and eliminate the personal award without a §13(b) remeasurement. The Chief agrees on text, statutory structure, record and mandate.
 
@@ -60,7 +56,7 @@ From February 27, 2015, §13(b) cannot alone authorize an independently collecti
 
 The Fourth Circuit opinion and the district court’s trial judgment support the sum, evidence, liability findings, continued risk, restraints and lower-court review. This Court considers the case on the merits briefs on the assigned February 27 calendar date. The exercise of merits review and the date are scheduling premises. Individual responsibility was tried. Other defendants’ defaults and settlements do not supply findings against Ross. The appeal presents no proprietary claim to identified assets and supplies no determination of §19 liability or timeliness.
 
-Research cutoff for adjudication: 2015-02-27. The event enters current term state effective 2015-02-27. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-27. The event enters current term state effective 2015-02-27.
 
 ## Public Projection
 

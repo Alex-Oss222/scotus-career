@@ -7,7 +7,7 @@
 
 Submitted on the merits briefs. Ninth Circuit denied review of removal based on §16(b) crime-of-violence classification. Does a conviction under California Penal Code §288(c)(1) necessarily fall within the substantial-force-risk definition in 18 U.S.C. §16(b)? Relief sought: Set aside the aggravated-felony classification underlying the removal order.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-16 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Rodriguez-Castellon.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. *Leocal v. Ashcroft* supplies the force-use requirement under 18 U.S.C. §16(b). *Descamps v. United States* and *Moncrieffe v. Holder* govern the categorical comparison.
 
 ## Chief Justice
 
@@ -79,7 +79,7 @@ The seven Associates joining the Chief accept ordinary commission, the statutory
 
 ## Sources and effective status
 
-Research cutoff 2015-03-16. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-16; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-16. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-16.
 
 ## Public Projection
 

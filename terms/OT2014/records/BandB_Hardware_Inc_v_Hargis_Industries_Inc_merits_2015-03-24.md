@@ -7,7 +7,7 @@
 
 Argued December 2, 2014. Eighth Circuit refused issue-preclusive effect to TTAB likelihood-of-confusion ruling. May a final Trademark Trial and Appeal Board determination of likely confusion bind the same parties in a later infringement action? Relief sought: B&B seeks a new adjudication giving effect to the Board’s confusion determination.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-24 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_BBHardware.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. *Astoria Federal Savings & Loan Ass’n v. Solimino* and *Petro-Hunt, L.L.C. v. United States* govern the preclusive effect of the Board’s determination under the Lanham Act.
 
 ## Chief Justice
 
@@ -78,7 +78,7 @@ Thomas and Scalia retain affirmance on statutory grounds. Thomas finds no settle
 
 ## Sources and effective status
 
-Research cutoff 2015-03-24. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-24; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-24. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-24.
 
 ## Public Projection
 

@@ -11,11 +11,11 @@ At argument and at decision, Chief Justice Stone-Zsela and Justices Scalia, Kenn
 
 ## Entering law
 
-White expressly requires strict scrutiny for a restriction on what judicial candidates may say. Suster protects advocacy and expenditures, Caperton concerns case-specific recusal, and Preston and McCutcheon require a demonstrated fit for the electoral relationship actually burdened. The March 2015 projection adds no rule superseding these holdings. The contemporaneous April 29 matters have a common baseline.
+White expressly requires strict scrutiny for a restriction on what judicial candidates may say. Suster protects advocacy and expenditures, Caperton concerns case-specific recusal, and Preston and McCutcheon require a demonstrated fit for the electoral relationship actually burdened. These holdings govern on April 29, 2015.
 
 ## Chief Justice
 
-Stone-Zsela joins the complete holding and affirmance of both the public reprimand and costs. He distinguishes a campaign committee from an independent political spender, an inferred risk from a finding of bias, and the candidate’s approach from later thanks. His approved facts and relief remain available. No fallback or correction.
+Stone-Zsela joins the complete holding and affirmance of both the public reprimand and costs. He distinguishes a campaign committee from an independent political spender, an inferred risk from a finding of bias, and the candidate’s approach from later thanks. No fallback applies.
 
 ## Judgment, form and assignment
 
@@ -62,11 +62,11 @@ The historical judgment, 575 U.S. 433 (2015), affirmed 5–4. Roberts, Breyer, S
 
 **Historical departure:** Ginsburg joins strict scrutiny for this content restriction. In this Court’s White her own dissent examined adjudicative pressure within strict scrutiny, and she joined Stevens’s opinion finding that standard satisfied; White also established the standard as holding. Those specific earlier commitments change the premise for her historical refusal to join that portion while preserving her distinction between judges and representative officeholders. Breyer retains his concern for practical operation without withholding his join.
 
-## Sources and validation
+## Sources
 
-The state court’s May 1, 2014 judgment and the filings in SC11-265 establish the signed appeal, Rule 4-8.2(b), reprimand and costs. The separate allegations under Rules 3-4.3 and 4-8.4(a) did not sustain the discipline. Canon 7C(1) establishes the respective roles of candidate and committee. The ABA brief at page 4 supports the comparative figure, not an inference about this candidate’s subjective intent. The published report and frozen reconciliation establish the argument and decision dates and the writing-specific historical comparison. The relevant OT2001 White writings are reproduced in the neutral preflight.
+The state court’s May 1, 2014 judgment and the filings in SC11-265 establish the signed appeal, Rule 4-8.2(b), reprimand and costs. The separate allegations under Rules 3-4.3 and 4-8.4(a) did not sustain the discipline. Canon 7C(1) establishes the respective roles of candidate and committee. The ABA brief at page 4 supports the comparative figure, not an inference about this candidate’s subjective intent. The report at 575 U.S. 433 (2015) gives the January 20 argument and April 29 decision dates and identifies the historical opinions and joins.
 
-The cutoff for research and legal evidence is 2015-04-29. The commitments, disposition and stated writing joins reconcile by component to the participation above. The final publication fields below delimit the ruling, authority and remedy.
+The cutoff for research and legal evidence is 2015-04-29.
 
 ## Public Projection
 

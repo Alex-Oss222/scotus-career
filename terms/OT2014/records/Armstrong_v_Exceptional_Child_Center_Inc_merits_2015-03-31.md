@@ -52,7 +52,7 @@ Roberts, Scalia and Thomas retain their respective Douglas objections to private
 
 **Historical departure:** The historical grant, 575 U.S. 320, excluded the sufficiency of the record and the Ninth Circuit's cost rule. Here the Court must decide them, and Douglas has already upheld prospective officer relief. Kennedy, Ginsburg, Sotomayor and Kagan retain the equitable remedy favored by the historical dissent, while their own distinction between enforcing a demonstrated federal duty and imposing an agency's preferred rates now calls for final judgment for Idaho. Breyer retains his concern about judicial rate setting through the limits on proof and remedy. Scalia, Thomas and Roberts apply binding contrary law and preserve their objection to channeling a program-wide rate complaint away from the Secretary. The historical contract rationale supplies no holding here.
 
-The nine merits votes and six full opinion joins match the frozen commitments and the Chief's approved holdings. No adjudication rests on equating the waiver with approval of the proposal, treating cost as irrelevant, or turning an evidentiary stipulation into an agreement on a lawful price.
+No adjudication rests on equating the waiver with approval of the proposal, treating cost as irrelevant, or turning an evidentiary stipulation into an agreement on a lawful price.
 
 ## Public Projection
 

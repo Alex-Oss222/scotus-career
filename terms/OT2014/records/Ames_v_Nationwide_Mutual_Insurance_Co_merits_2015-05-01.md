@@ -15,7 +15,7 @@ The July 1, 2014 opening law includes Suders on objective compulsion, attributio
 
 ## Chief Justice
 
-The fixed position calls for federal vacatur, a trial on the preserved claim, reconsideration of the parallel state disposition under Iowa law, and an employer burden to prove a particular avoidable loss. Stone accepts every substantive rule below, with no separate proof that the employer specifically wanted her to leave. His different formal federal disposition is recorded in a separate. The Chief does not supply any Iowa liability rule. No fallback or correction.
+The fixed position calls for federal vacatur, a trial on the preserved claim, reconsideration of the parallel state disposition under Iowa law, and an employer burden to prove a particular avoidable loss. Stone accepts every substantive rule below, with no separate proof that the employer specifically wanted her to leave. His different formal federal disposition is recorded in a separate. The Chief does not supply any Iowa liability rule. No fallback applies.
 
 ## Judgment, form and assignment
 
@@ -70,11 +70,11 @@ Scalia, Kennedy and Thomas infer possible purposeful discrimination from the all
 
 There is no historical Supreme Court merits decision or Associate vote. The historical Eighth Circuit judgment is the amended decision of June 26, 2014, not the superseded March 13 opinion. Its assessment of room access and reporting supplies the employer’s strongest case. Deciding the significance of Neel’s alleged conduct for the employer on its own motion is incompatible with Rule 56, Suders, Duncan and Vance.
 
-## Sources and validation
+## Sources
 
-The amended Eighth Circuit opinion at 765–767 supplies the supervisor and department head’s responsibilities, the different versions of Neel’s words, the nurse’s proposed alternatives, and the common federal/Iowa analysis. Its discussion at 767–771 identifies the independent grounds and explains why actual discharge was unpreserved. The proof at this stage is testimony, not a finding that management caused the resignation. The authorized merits schedule supplies May 1; no separate Supreme Court oral-argument date is established. The frozen March 25 Young entry supplies its distinct same-term rule.
+The amended Eighth Circuit opinion at 765–767 supplies the supervisor and department head’s responsibilities, the different versions of Neel’s words, the nurse’s proposed alternatives, and the common federal/Iowa analysis. Its discussion at 767–771 identifies the independent grounds and explains why actual discharge was unpreserved. The proof at this stage is testimony, not a finding that management caused the resignation. The Court decided the case on May 1, 2015. No separate oral-argument date is established. *Young v. United Parcel Service, Inc.* (March 25, 2015) governs the distinct second-clause comparison for access to alternate work.
 
-The cutoff for research and legal evidence is 2015-05-01. The commitments, disposition and stated writing joins reconcile by component to the participation above. The final publication fields below delimit the ruling, authority and remedy.
+The cutoff for research and legal evidence is 2015-05-01.
 
 ## Public Projection
 

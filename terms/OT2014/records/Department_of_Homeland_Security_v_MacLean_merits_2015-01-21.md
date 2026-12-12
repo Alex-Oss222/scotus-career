@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 The operative §2302(b)(8)(A) protects an employee’s reasonable belief in a specified wrong subject to its disclosure exceptions. Section 114(s)(1), later renumbered §114(r)(1), directs TSA to adopt protective rules. The separate designation ruling stood. Neither Milner’s FOIA exception nor Lawson’s distinct reporting protection supplied an answer about the source of this prohibition. January 20’s statutory religious accommodation and patent-review rules concern other issues.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_MacLean.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief affirms the limited return and joins both statutory grounds. He would establish the contributing factor and objective reasonableness from the sole removal charge, the threat warning and budget cancellation, leaving actual belief, any properly supported same-action defense and authorized relief. His additional directions are preserved separately. No fallback.
@@ -33,8 +31,6 @@ Before assignment: Stone-Zsela 1, Scalia 1, Kennedy 2, Thomas 1, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#20-department-of-homeland-security-v-maclean) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#20-department-of-homeland-security-v-maclean).
-
 Scalia, Thomas, Ginsburg, Roberts and Kagan affirm on the law/rule distinction and the source of the nondisclosure command. Breyer’s provisional security-based objection yields to his historically supported distinction between a duty to legislate by rule and a prohibition already imposed on employees. Sotomayor’s provisional affirmance is displaced by her historical construction that Congress itself imposed mandatory secrecy after a TSA determination. Kennedy joins her. Neither Lawson nor Milner changes this statutory predicate. The Chief and the six agree on the meaning of both enactments. The six leave remaining personnel questions to the Board in the first instance. No ordinary statutory analysis of the two enactments requires the Chief’s additional evidentiary instructions.
 
 ## Controlling law
@@ -49,9 +45,7 @@ The government invoking the statutory secrecy exclusion must identify an enacted
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-01-21. The event enters current term state effective 2015-01-21. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-01-21. The event enters current term state effective 2015-01-21.
 
 ## Public Projection
 

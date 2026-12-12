@@ -53,11 +53,11 @@ No separate writing.
 
 Scalia applies his Bancorp distinction between settlement and involuntary loss of review; his privilege views cannot supply jurisdiction. Kennedy takes seriously the change of position under Already but relies independently on the verdict. Thomas requires personal relief under his Camreta and Laidlaw positions. Ginsburg distinguishes the continuing control of evidence in Church of Scientology and Jicarilla. Breyer joins the sufficient threshold and limited remedy under Camreta. Roberts applies Loughner’s demand for a concrete personal stake. Sotomayor’s Camreta and Already positions focus on the actual extent of coercion. Kagan’s Camreta opinion distinguishes the live adverse judgment Risen challenged from an order already spent before appellate review. All eight agree with the Chief on each component. No historical Supreme Court merits comparator or vote exists. Historical petition disposition supplies no merits position.
 
-## Sources and validation
+## Sources
 
 The Fourth Circuit’s published judgment establishes the ruling under review. The dated district court filings and verdict identified in Source Notes distinguish an actual narrowing and completed trial from a promised future restraint. No inference of contempt, further process or a privilege concession is necessary. May 1 comes from the term schedule; the materials establish no separate date of plenary argument. No particular future subpoena is shown.
 
-The cutoff for research and legal evidence is 2015-05-01. The commitments, disposition and stated writing joins reconcile by component to the participation above. The final publication fields below delimit the ruling, authority and remedy.
+The cutoff for research and legal evidence is 2015-05-01.
 
 ## Public Projection
 

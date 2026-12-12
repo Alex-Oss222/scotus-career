@@ -7,7 +7,7 @@
 
 Argued December 3, 2014. Fourth Circuit affirmed summary judgment for UPS. Does Title VII permit UPS to deny temporary light work to a pregnant driver while making it available to employees with comparable inability to lift? Relief sought: Young seeks reversal of summary judgment and trial on unequal treatment.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-25 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Young.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The Pregnancy Discrimination Act, 42 U.S.C. §2000e(k), supplies the statutory comparison. *McDonnell Douglas Corp. v. Green* and *Texas Department of Community Affairs v. Burdine* govern the order and burdens of indirect proof.
 
 ## Chief Justice
 
@@ -84,7 +84,7 @@ Historically Alito separately read the second clause as imposing an additional e
 
 ## Sources and effective status
 
-Research cutoff 2015-03-25. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-25; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-25. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-25.
 
 ## Public Projection
 

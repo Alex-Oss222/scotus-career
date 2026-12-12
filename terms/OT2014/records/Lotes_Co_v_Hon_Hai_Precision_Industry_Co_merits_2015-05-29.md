@@ -74,8 +74,6 @@ No historical Supreme Court merits decision or vote exists. The Second Circuit�
 
 Cutoff: 2015-05-29. 15 U.S.C. §§1, 2, 6a. 28 U.S.C. §1367(c)(3). Fed. R. Civ. P. 12(b)(6), 15(a)(2). Lotes Co. v. Hon Hai Precision Industry Co., 753 F.3d 395, 400–16 (2d Cir. 2014).
 
-The [neutral packet](../freeze/OT_2014CHUNK5_NEUTRAL.md), [opening projection](../freeze/OT_2014CHUNK5_OPENING.md), [authority slice](../entering-law/OT_2014CHUNK5_75.md), [case preflight](../freeze/OT_2014CHUNK5_PREFLIGHT_C.md), and [frozen reconciliation](../freeze/OT_2014CHUNK5_RECONCILED.md) identify the decision record and earlier writings. The [Chief Justice’s approved position](../runtime/OT_2014CHUNK5_STONE.md) supplies his vote and grounds.
-
 ## Public Projection
 
 ## Event

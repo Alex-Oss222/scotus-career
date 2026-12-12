@@ -7,7 +7,7 @@
 
 October Term 2014. The Second Circuit affirmed dismissal of the swap holders’ private securities claims. Plenary submission on the surviving consolidated appeals, Nos. 11-403, 11-418, 11-428 and 11-447 below. The supposed domestic location of the trades was an assumption for the circuit’s legal analysis. The decision on the Rule 12(b)(6) motion is reviewed independently. The June 25 and 26 public decisions did not change Morrison’s territorial focus or the pleading rules.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Six constitute a quorum. Five votes are required for a controlling proposition. The [entering-law selection](../entering-law/OT_2014CHUNK8_113.md) identifies the operative authorities, their scope and the earlier published positions. The case-specific research cutoff is 2015-06-27.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Six constitute a quorum. Five votes are required for a controlling proposition. Morrison v. National Australia Bank Ltd. supplies the territorial rule for purchases and sales under §10(b) of the Securities Exchange Act. The case-specific research cutoff is 2015-06-27.
 
 ## Chief Justice and final compatibility
 
@@ -35,8 +35,6 @@ The opinion topology and separate writings below preserve the published noncontr
 
 ## Audit annex
 
-The [independent determinations](../freeze/OT_2014CHUNK8_COMMITMENTS_113.md) establish each Associate’s vote, ground and join boundary. The [reconciliation](../freeze/OT_2014CHUNK8_RECONCILED_113.md) precedes final compatibility and assignment.
-
 Historical reconciliation, June 27, 2015. The individual supplement identifies no Supreme Court merits comparator. The Second Circuit's opinion, 763 F.3d 198, supplies the procedural and factual premises: it assumed the swaps were domestic, affirmed territorial dismissal, and remanded to permit consideration of motions to amend. No historical Supreme Court merits vote or ground may be inferred from that judgment or any certiorari handling. The eight commitments stand.
 
 **Judgment and common grounds.** All eight would vacate the territorial dismissal in the live appeals and remand. Under §27, properly alleged federal securities fraud presents a federal question. The reach of §10(b) goes to the merits and receives independent review on this motion. For the 2008 transactions the governing text and the 2000 swap amendments apply substantive antifraud rules and precedents to securities-based swap agreements to the same extent as to securities. The separate exception for rules imposing preventive reporting, recordkeeping, procedural or standards requirements does not remove the prohibition against the alleged fraud.
@@ -62,7 +60,7 @@ The district court may consider motions to amend under ordinary rules, including
 
 **Form and assignment.** One signed opinion gives the common territorial rule and its consequences for the district court, distinguishing a covered instrument from proof of actionable fraud. Part III gives the terms of the remand. The Chief assigns the common parts. Scalia is senior in the coalition adopting Part III. Before assignment, the counted leads were Stone-Zsela 11, Scalia 11, Kennedy 12, Thomas 10, Ginsburg 12, Breyer 12, Roberts 11, Sotomayor 11, Kagan 11. Last counted lead in the assignment sequence: Obergefell_v_Hodges_merits_2015-06-26.md (Sotomayor). Eligible for the full lead: Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. Balance pool: Scalia, Thomas, Roberts, Sotomayor, Kagan. The Chief assigns Parts I and II. All nine are eligible for those parts; with Thomas at ten their pool consists of Stone-Zsela, Scalia, Thomas, Roberts, Sotomayor and Kagan. Scalia assigns Part III from the eight supporting the appellate mandate, with the same counts and the full-lead pool just stated. Both choose Thomas. His Morrison join, Janus opinion and Troice concurrence distinguish the purchased instrument from both the reference security and the conduct attributable to a speaker. That distinction resolves the foreign-issuer objection without deciding a theory of fraud on an untested pleading.
 
-**Sources and status.** Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE, 763 F.3d 198, 201–07, 214–17 (2d Cir. 2014), supplies the consolidated posture, alleged swaps, assumption on dismissal and amendment remand. Exchange Act §§10(b) and 27; Commodity Futures Modernization Act of 2000, Pub. L. 106-554, app. E, §§301(a), 303(d). The submitted merits event follows the term calendar. The [chunk validation](../freeze/OT_2014CHUNK8_VALIDATION.md) records the chronology, vote, assignment and projection checks.
+**Sources and status.** Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE, 763 F.3d 198, 201–07, 214–17 (2d Cir. 2014), supplies the consolidated posture, alleged swaps, assumption on dismissal and amendment remand. Exchange Act §§10(b) and 27; Commodity Futures Modernization Act of 2000, Pub. L. 106-554, app. E, §§301(a), 303(d). The submitted merits event follows the term calendar.
 
 ## Public Projection
 

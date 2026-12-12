@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 The Child Citizenship Act became effective after Pierre turned eighteen. Former §321(a) accordingly governs the claimed acquisition in childhood. United States v. Virginia, Miller v. Albright, the controlling decision in Tuan Anh Nguyen v. INS and the nonprecedential equal division in Flores-Villar have the distinct force identified below. The later Act did not displace the older judgment rule for Pierre. No current-term ruling changes this analysis.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Pierre.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief would vacate and remand. A child whose own nationality is directly at issue may challenge this sex classification. He preserves the statutory separation requirement, applies heightened scrutiny to the exclusion of a proved sole father, extends the existing sole-parent benefit and requires the courts to determine nationality under §1252(b)(5). The affidavit is relevant to the legal inquiry but establishes neither legal separation nor extinguishment of maternal rights by itself. Recognition and termination of removal follow only if the surviving conditions were met during minority. The separate §1433 application is beyond the mandate. No fallback.
@@ -32,8 +30,6 @@ Before assignment: Stone-Zsela 2, Scalia 2, Kennedy 2, Thomas 2, Ginsburg 3, Bre
 | Concurrence in part and dissent in part | Scalia | Thomas | No |
 
 ## Audit annex
-
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#26-pierre-v-holder) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#26-pierre-v-holder).
 
 All eight Associates reject entitlement under the literal branches of former §321(a), including a theory that parental abandonment itself establishes legal separation. Ginsburg’s positions in Miller and Nguyen support severing the unequal exclusion and preserving nationality for children who already qualified. Breyer’s Nguyen and Adoptive Couple positions require attention to actual legal relationships. Sotomayor distinguishes legal parenthood from physical care and insists on the judicial factfinding route. Kagan treats relinquishment as a potentially material legal event, not a fact proved by the affidavit alone. All four join the Chief in extending the existing benefit only upon timely proof of exclusive enforceable parental rights. They do not support immediate recognition.
 
@@ -55,7 +51,7 @@ Former §321(a)(3)’s existing single-parent benefit extends to a child whose n
 
 The Second Circuit’s published decision, including the limits it records on the appellate assumptions and the materials before the Board, supplies the historical proceeding. The parents’ legal status, legal effect of the affidavit and qualifying sole parenthood have not been established. The Court’s decision applies its own entering precedents on transmission and severability.
 
-Research cutoff for adjudication: 2015-02-24. The event enters current term state effective 2015-02-24. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-24. The event enters current term state effective 2015-02-24.
 
 ## Public Projection
 

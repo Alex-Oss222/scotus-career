@@ -7,7 +7,7 @@
 
 Submitted on the merits briefs. Third Circuit reversed suppression on good-faith grounds. Can the Government admit evidence derived from warrantless GPS tracking by invoking analogous authority on beepers and public observation? Relief sought: Reinstate suppression of the evidence obtained from tracking and stopping the van.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-16 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Katzin.md) and the treatments below. Klayman (February 27) decided proof of a subscriber's exposure for preliminary relief and left the Fourth Amendment question open. The actual device, location acquisition and stop are identified here. The March 3 Jones sentencing case is distinct from the January 2012 vehicle-tracking authority.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. *United States v. Jones* governs physical use of a tracking device. *United States v. Pineda-Moreno* governs reliance on contemporaneous binding authority. Klayman (February 27) decided proof of a subscriber's exposure for preliminary relief and left the Fourth Amendment question open. The actual device, location acquisition and stop are identified here. The March 3 Jones sentencing case is distinct from the January 2012 vehicle-tracking authority.
 
 ## Chief Justice
 
@@ -97,7 +97,7 @@ The seven full joins besides the lead and the Chief's three partial joins supply
 
 ## Sources and effective status
 
-Research cutoff 2015-03-16. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-16; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-16. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-16.
 
 ## Public Projection
 

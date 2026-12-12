@@ -87,7 +87,7 @@ The final holding applies the existing proportional rule separately to the two u
 
 11 U.S.C. §§501, 502, 506(a), (d), 1322(b)(2). Dewsnup v. Timm, 502 U.S. 410 (1992). Nobelman v. American Savings Bank, 508 U.S. 324 (1993). Bank of America, N.A. v. Caulkett, No. 14-10803 (11th Cir. May 21, 2014). Bank of America, N.A. v. Toledo-Cardona, No. 13-15855 (11th Cir. May 15, 2014).
 
-Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

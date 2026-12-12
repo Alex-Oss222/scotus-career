@@ -7,7 +7,7 @@
 
 Argued November 3, 2014. Sixth Circuit reversed dismissal of §11 claims based on opinions in registration statement. When can a statement of belief in legal compliance support liability under §11 of the Securities Act? Relief sought: Omnicare seeks dismissal of the registration-statement claims.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-24 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Omnicare.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. Section 11 of the Securities Act governs the registration statement. *Virginia Bankshares, Inc. v. Sandberg* and *Matrixx Initiatives, Inc. v. Siracusano* address the factual content and context of the statements.
 
 ## Chief Justice
 
@@ -86,7 +86,7 @@ Thomas confirms vacatur on the affirmative-statement issue alone. He agrees the 
 
 ## Sources and effective status
 
-Research cutoff 2015-03-24. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-24; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-24. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-24.
 
 ## Public Projection
 

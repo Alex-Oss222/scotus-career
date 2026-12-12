@@ -65,7 +65,7 @@ All eight Associates retain their historical judgment and good-faith conversion 
 
 ## Sources and cutoff
 
-Research cutoff May 18, 2015. 11 U.S.C. §§348(a), (e), (f), 541(a)(6), 1306(a)(2), 1326(a)(2), (c), 1327. Fed. R. Bankr. P. 1019. *Viegelahn v. Harris*, 757 F.3d 468, 470–478 (5th Cir. 2014). *In re Michael*, 699 F.3d 305 (3d Cir. 2012). [Entering law](../entering-law/OT_2014CHUNK5_70.md). [Record and earlier published positions](../freeze/OT_2014CHUNK5_PREFLIGHT_B.md). [Reconciled commitments](../freeze/OT_2014CHUNK5_RECONCILED.md).
+Research cutoff May 18, 2015. 11 U.S.C. §§348(a), (e), (f), 541(a)(6), 1306(a)(2), 1326(a)(2), (c), 1327. Fed. R. Bankr. P. 1019. *Viegelahn v. Harris*, 757 F.3d 468, 470–478 (5th Cir. 2014). *In re Michael*, 699 F.3d 305 (3d Cir. 2012). *United Student Aid Funds, Inc. v. Espinosa* and *Adair v. Sherman* address the effect of confirmation. *Law v. Siegel* limits the use of equitable powers under the Bankruptcy Code.
 
 ## Public Projection
 

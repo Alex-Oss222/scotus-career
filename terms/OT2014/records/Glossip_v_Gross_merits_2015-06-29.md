@@ -7,7 +7,7 @@
 
 October Term 2014. The Tenth Circuit affirmed denial of a preliminary injunction against use of Oklahoma’s challenged procedure. The three petitioners seek an interlocutory injunction in a civil-rights suit. The Tenth Circuit sustained the district court’s denial. The constitutional standard and the scope of Baze receive independent review, subsidiary facts clear-error review, and the decision granting or denying equitable relief review for abuse of discretion. Warner died before this petition. The June 25–27 decisions do not change the method-of-punishment inquiry or the Winter standard.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Six constitute a quorum. Five votes are required for a controlling proposition. The [entering-law selection](../entering-law/OT_2014CHUNK8_115.md) identifies the operative authorities, their scope and the earlier published positions. The case-specific research cutoff is 2015-06-29.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Six constitute a quorum. Five votes are required for a controlling proposition. Baze v. Rees supplies the earlier ruling on the risk of severe pain, and Winter v. Natural Resources Defense Council governs preliminary relief. The case-specific research cutoff is 2015-06-29.
 
 ## Chief Justice and final compatibility
 
@@ -36,8 +36,6 @@ The district court must enter the limited injunction and hold an expedited merit
 The opinion topology and separate writings below preserve the published noncontrolling positions and their precise joins. The Record enters term state effective 2015-06-29.
 
 ## Audit annex
-
-The [independent determinations](../freeze/OT_2014CHUNK8_COMMITMENTS_115.md) establish each Associate’s vote, ground and join boundary. The [reconciliation](../freeze/OT_2014CHUNK8_RECONCILED_115.md) precedes final compatibility and assignment.
 
 Historical reconciliation, June 29, 2015. The supplemental comparator has no entries. The dated decision, 576 U.S. 863, 871–93, 893–99, 899–908, 908–46, 949–78 (2015), supplies the historical comparison. Alito, absent here, wrote for Roberts, Scalia, Kennedy and Thomas. Scalia and Thomas joined each other's separate responses. Sotomayor wrote for Ginsburg, Breyer and Kagan. Breyer wrote additionally with Ginsburg. The four surviving historical majority members and four dissenters divide the same way here on preliminary relief. Their affirmative constitutional grounds must be tested independently against the actual *Baze* decision.
 
@@ -68,7 +66,7 @@ Breyer and Ginsburg's additional request concerns reliability, uneven imposition
 
 **Form and assignment.** A signed opinion resolves the effect of Baze, the applicable constitutional standard, the preliminary record and the limited remedy. A joined concurrence requests consideration of a wider question. The two dissenting grounds on the method claim and the distinct responses to the proposed broader inquiry are recorded separately. Before assignment, the counted leads were Stone-Zsela 11, Scalia 11, Kennedy 13, Thomas 11, Ginsburg 12, Breyer 12, Roberts 11, Sotomayor 11, Kagan 12. Last counted lead in the assignment sequence: Arizona_State_Legislature_v_Arizona_Independent_Redistricting_Commission_merits_2015-06-29.md (Kennedy). Eligible for the full lead: Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan. Balance pool: Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan. Stone-Zsela assigns the opinion to Sotomayor. Sotomayor identifies the precise evidentiary gap between an observed effect and protection from the harm in dispute while preserving Rule 52 deference to supported subsidiary findings. Her Hall and Leal Garcia positions distinguish what a measure can prove from how an irreversible injury affects the availability of a remedy. That fit permits the five to state the constitutional rule and the limited equitable order together.
 
-**Sources and status.** Warner v. Gross, 776 F.3d 721, 725–36 (10th Cir. 2015), the December 2014 evidentiary hearing as recited there and in the supplied record, and the January 2015 response in No. 14A796 support posture, live claims, expert dispute and schedule. 22 Okla. Stat. §1001.1(E)–(F) (2014). Historical comparison only: 576 U.S. 863, 868–978. The earlier Baze decision and its actual joins supply governing law. The [chunk validation](../freeze/OT_2014CHUNK8_VALIDATION.md) records the chronology, vote, assignment and projection checks.
+**Sources and status.** Warner v. Gross, 776 F.3d 721, 725–36 (10th Cir. 2015), the December 2014 evidentiary hearing as recited there and in the supplied record, and the January 2015 response in No. 14A796 support posture, live claims, expert dispute and schedule. 22 Okla. Stat. §1001.1(E)–(F) (2014). Historical comparison only: 576 U.S. 863, 868–978. The earlier Baze decision and its actual joins supply governing law.
 
 ## Public Projection
 

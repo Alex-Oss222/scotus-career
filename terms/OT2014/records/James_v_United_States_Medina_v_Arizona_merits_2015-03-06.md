@@ -7,7 +7,7 @@
 
 Submitted on the merits briefs. The Second Circuit affirmed James’s and Mallay’s convictions. The Arizona Supreme Court affirmed the capital judgment in Medina after a new aggravation and sentencing proceeding. When were the Guyanese toxicology findings in James and the Arizona homicide findings in Medina testimonial, and what effect did their admission have on the separate judgments? Relief sought: James and Mallay seek relief from the federal convictions. Medina seeks relief from the Arizona capital judgment.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-06 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_JamesMedina.md) and the treatments below. The federal and Arizona judgments receive direct review under 28 U.S.C. §§1254 and 1257 respectively. Their common statement-specific issue does not merge the preserved objections, verdicts or remedies.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. *Crawford v. Washington*, *Bullcoming v. New Mexico* and *Williams v. Illinois* govern the Confrontation Clause objections to the laboratory findings and expert testimony. The federal and Arizona judgments receive direct review under 28 U.S.C. §§1254 and 1257 respectively. Their common statement-specific issue does not merge the preserved objections, verdicts or remedies.
 
 ## Chief Justice
 
@@ -88,7 +88,7 @@ The six supporting vacatur on the Arizona docket would leave the conviction inta
 
 ## Sources and effective status
 
-Research cutoff 2015-03-06. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-06; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-06. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-06.
 
 ## Public Projection
 

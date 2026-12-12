@@ -11,7 +11,7 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 ## Entering law and procedural premises
 
-June 1, 2015, on certiorari from the Tenth Circuit, 731 F.3d 1106, following February 25 argument. The district court granted summary judgment on liability to the EEOC, a damages-only jury awarded $20,000, and the court of appeals directed judgment for the company on personal notice. Title VII’s motive provision, accommodation definition and limited same-decision remedies do distinct work. Hardison governs the cost threshold. Beadle and Brown require examination of specific operational burdens. Opuku-Boateng covers applicants and Chalmers permits practice-specific indirect notice when prospective action remains possible. Desert Palace supplies the proof and relief rules. Tolan bars resolving a genuine conflict in testimony on summary judgment. Young and Ames illustrate scrutiny of competing inferences, without extending their claim-specific features. No intervening event altered the approval premises.
+June 1, 2015, on certiorari from the Tenth Circuit, 731 F.3d 1106, following February 25 argument. The district court granted summary judgment on liability to the EEOC, a damages-only jury awarded $20,000, and the court of appeals directed judgment for the company on personal notice. Title VII’s motive provision, accommodation definition and limited same-decision remedies do distinct work. Hardison governs the cost threshold. Beadle and Brown require examination of specific operational burdens. Opuku-Boateng covers applicants and Chalmers permits practice-specific indirect notice when prospective action remains possible. Desert Palace supplies the proof and relief rules. Tolan bars resolving a genuine conflict in testimony on summary judgment. Young and Ames illustrate scrutiny of competing inferences, without extending their claim-specific features.
 
 ## Chief Justice Stone-Zsela
 
@@ -101,7 +101,7 @@ Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan accept all four 
 
 42 U.S.C. §§ 1981a, 2000e(j), 2000e-2(a)(1), (m), 2000e-5(g)(2); Fed. Rule Civ. Proc. 56; EEOC v. Abercrombie & Fitch Stores, Inc., 731 F.3d 1106, 1111–18 (10th Cir. 2013); petition appendix, No. 14-86, pp. 122a–127a. Trans World Airlines, Inc. v. Hardison, 432 U.S. 63; Desert Palace, Inc. v. Costa, 539 U.S. 90; Tolan v. Cotton, 572 U.S. 650; Beadle v. City of Tampa, decided February 5, 1996; Brown v. Polk County, decided March 17, 1997; Opuku-Boateng v. California, decided April 7, 1997; Chalmers v. Tulon Co. of Richmond, decided June 12, 1997; Staub v. Proctor Hospital, 562 U.S. 411.
 
-Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

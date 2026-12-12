@@ -80,7 +80,7 @@ The affirmative coalition agrees on the overinclusive offense and status proxy a
 
 U.S. Const. amend. XIV. Ariz. Const. art. II, §22(A)(4). Ariz. Rev. Stat. §13-3961. Lopez-Valenzuela v. Arpaio, 770 F.3d 772, 775–87 (9th Cir. 2014) (en banc). In re Rule 7.2, Rules of Criminal Procedure, No. R-14-0030 (Ariz. Dec. 16, 2014). Bell v. Wolfish, 441 U.S. 520 (1979). United States v. Salerno, 481 U.S. 739 (1987). Foucha v. Louisiana, 504 U.S. 71 (1992). Demore v. Kim (Oct. 14, 2003). Zadvydas v. Davis, 533 U.S. 678 (2001).
 
-Research cutoff 2015-06-16. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-16. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

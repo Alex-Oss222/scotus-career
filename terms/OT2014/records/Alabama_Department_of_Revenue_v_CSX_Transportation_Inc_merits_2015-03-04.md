@@ -7,7 +7,7 @@
 
 Argued December 9, 2014. Eleventh Circuit ruled for railroad on diesel sales-tax discrimination. Does Alabama discriminate against rail carriers by collecting its sales tax on their diesel while exempting highway and water carriers? Relief sought: Alabama seeks reversal of the judgment finding discriminatory treatment of CSX.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-04 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_AlabamaCSX.md) and the treatments below. The case returns after CSX I permitted the exemption claim. Its burden of ultimate persuasion remains controlling; the distinct modes of competing carriage require separate adjudication.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The fuel-tax exemption claim arises under 49 U.S.C. §11501(b)(4). The case returns after CSX I permitted the exemption claim. Its burden of ultimate persuasion remains controlling; the distinct modes of competing carriage require separate adjudication.
 
 ## Chief Justice
 
@@ -79,7 +79,7 @@ Thomas and Ginsburg would also reverse, but would instruct entry of judgment for
 
 ## Sources and effective status
 
-Research cutoff 2015-03-04. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-04; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-04. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-04.
 
 ## Public Projection
 

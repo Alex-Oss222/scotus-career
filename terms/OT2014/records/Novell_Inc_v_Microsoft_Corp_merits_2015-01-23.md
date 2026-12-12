@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Grinnell distinguishes exclusionary maintenance from superior product or business ability. Aspen Skiing, Eastman Kodak, CSU v. Xerox, Trinko, United States v. Microsoft, linkLine and FTC v. Rambus distinguish compelled aid, independent exclusion and causation. No earlier January decision resolved the §2 issue.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Novell.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief votes to reverse Rule 50 judgment and retry the sole surviving operating-system claim. He accepts both competitive mechanisms, requires competitive effect and injury to Novell on a supported counterfactual, and would allow the jury to choose between Microsoft’s and Novell’s proofs. His position distinguishes withdrawing support from disabling the calls or lying when they were first disclosed. Full join without fallback.
@@ -32,8 +30,6 @@ Before assignment: Stone-Zsela 1, Scalia 1, Kennedy 2, Thomas 1, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#21-novell-inc-v-microsoft-corp) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#21-novell-inc-v-microsoft-corp).
-
 Kennedy and Ginsburg distinguish inducing reliance and impairing a feasible competitive constraint from simply failing to supply assistance. Breyer, Sotomayor and Kagan consider platform portability and competing middleware sufficiently supported to go to a jury. The Chief agrees. The circulated proposition requires the jury to identify the competitive mechanism, causal effect, justification and injury, preserving the five Associates’ objections to any entitlement to continued support. Scalia, Thomas and Roberts agree proof of lost short-run profits is not invariably necessary; their common objection is the absence of evidence connecting application delay to retention of operating-system monopoly power. Roberts states that sufficiency ground for all three. No historical Supreme Court merits decision exists for comparison.
 
 ## Controlling law
@@ -48,9 +44,7 @@ A developer challenging a monopolist’s withdrawal of platform support may prov
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-01-23. The event enters current term state effective 2015-01-23. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-01-23. The event enters current term state effective 2015-01-23.
 
 ## Public Projection
 

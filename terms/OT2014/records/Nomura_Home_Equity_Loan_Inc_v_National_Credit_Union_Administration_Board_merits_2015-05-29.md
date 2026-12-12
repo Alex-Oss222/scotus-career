@@ -84,7 +84,7 @@ Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan each support replacement
 
 12 U.S.C. §1787(b)(14). Securities Act of 1933 §§11, 12(a)(2), 13, 15 U.S.C. §§77k, 77l(a)(2), 77m. National Credit Union Administration Board v. Nomura Home Equity Loan, Inc., 764 F.3d 1199 (10th Cir. 2014). CTS Corp. v. Waldburger, 573 U.S. 1 (2014). Merck & Co. v. Reynolds, 559 U.S. 633 (2010).
 
-Research cutoff 2015-05-29. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-05-29. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

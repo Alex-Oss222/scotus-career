@@ -89,7 +89,7 @@ No material post-reconciliation change. The original agreements, not the positio
 
 16 U.S.C. §1247(d). 28 U.S.C. §1491(a)(1). West Chelsea Buildings, LLC v. United States, 109 Fed. Cl. 5 (2013), aff’d, No. 2013-5066 (Fed. Cir. Feb. 12, 2014). Certificate of Interim Trail Use, June 13, 2005. Indenture, Aug. 25, 2005.
 
-Research cutoff 2015-06-04. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-04. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

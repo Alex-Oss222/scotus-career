@@ -90,7 +90,7 @@ No historical Supreme Court merits decision exists. The Ninth Circuit majority a
 
 ## Sources and cutoff
 
-Research cutoff May 18, 2015. U.S. Const., Art. I, §8, cl. 3. Clean Air Act §211(c)(4)(B), 42 U.S.C. §7545(c)(4)(B). Cal. Code Regs., tit. 17, §§95480–95490 (2011). *Rocky Mountain Farmers Union v. Corey*, 730 F.3d 1070, 1077–1107 and apps. 1–2 (9th Cir. 2013). [Entering law](../entering-law/OT_2014CHUNK5_66.md). [Record and earlier published positions](../freeze/OT_2014CHUNK5_PREFLIGHT_B.md). [Reconciled commitments](../freeze/OT_2014CHUNK5_RECONCILED.md).
+Research cutoff May 18, 2015. U.S. Const., Art. I, §8, cl. 3. Clean Air Act §211(c)(4)(B), 42 U.S.C. §7545(c)(4)(B). Cal. Code Regs., tit. 17, §§95480–95490 (2011). *Rocky Mountain Farmers Union v. Corey*, 730 F.3d 1070, 1077–1107 and apps. 1–2 (9th Cir. 2013). *Oregon Waste Systems, Inc. v. Department of Environmental Quality* and *Wyoming v. Oklahoma* address discrimination against interstate commerce.
 
 ## Public Projection
 

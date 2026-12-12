@@ -9,7 +9,7 @@ Decided December 12, 2014, on plenary merits submission. On certiorari to the Un
 
 All nine Justices participated at submission and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-Coeur Alaska separates fill permitting from EPA’s enforceable site protections. Arkansas construes the distinct §402 scheme. Fox requires reasoned treatment of serious reliance when changing policy; Sackett preserves review of qualifying final action. None had decided whether issuance ends EPA’s site power. The 2013 statutory appeal and September 2014 APA judgment are distinct. No earlier same-term holding changes the premise. See the [event reading slice](../entering-law/OT_2014CHUNK1_07.md).
+Coeur Alaska separates fill permitting from EPA’s enforceable site protections. Arkansas construes the distinct §402 scheme. Fox requires reasoned treatment of serious reliance when changing policy; Sackett preserves review of qualifying final action. None had decided whether issuance ends EPA’s site power. The 2013 statutory appeal and September 2014 APA judgment are distinct. No earlier same-term holding changes the premise.
 
 ## Chief Justice’s position and compatibility
 
@@ -37,7 +37,7 @@ The opinion of the Court supplies the only published grounds.
 
 ## Sources and status
 
-The research cutoff for adjudication is 2014-12-12. 33 U.S.C. §1344(a)–(d), (p); 5 U.S.C. §706(2)(A). *Mingo Logan Coal Co. v. EPA*, 714 F.3d 608, 610–16 (D.C. Cir. 2013) (permit, withdrawal and statutory judgment); EPA, Final Determination Concerning the Spruce No. 1 Surface Mine, January 13, 2011 (sites and wildlife finding); *Mingo Logan Coal Co. v. EPA*, 70 F. Supp. 3d 151 (D.D.C. 2014) (judgment on remand). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2014-12-12. 33 U.S.C. §1344(a)–(d), (p); 5 U.S.C. §706(2)(A). *Mingo Logan Coal Co. v. EPA*, 714 F.3d 608, 610–16 (D.C. Cir. 2013) (permit, withdrawal and statutory judgment); EPA, Final Determination Concerning the Spruce No. 1 Surface Mine, January 13, 2011 (sites and wildlife finding); *Mingo Logan Coal Co. v. EPA*, 70 F. Supp. 3d 151 (D.D.C. 2014) (judgment on remand). The holdings take effect 2014-12-12.
 
 ## Public Projection
 

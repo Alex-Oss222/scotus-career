@@ -2,9 +2,6 @@
 
 **October Term:** 2014. **Completed events:** 15. **Chronological range:** 2015-05-04 through 2015-05-29.
 
-**Stopped matters:**
-- City and County of San Francisco v. Sheehan (officers’ question) — The officers’ qualified-immunity question remains pending. No disposition received the five votes required from the eight participating Justices, and no further procedural order had majority support.
-
 <!-- source-record: Bullard_v_Blue_Hills_Bank_merits_2015-05-04.md -->
 ## Event
 

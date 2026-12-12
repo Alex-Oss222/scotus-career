@@ -11,7 +11,7 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 ## Entering law and procedural premises
 
-June 1, 2015, on the papers. The Third Circuit had affirmed denial of the two administrators’ qualified-immunity motions. The legal question is reviewable on the supported factual account favorable to the family, without jurisdiction to reject those facts or weigh evidentiary sufficiency on interlocutory review. The governing notice cutoff is November 2004. Farmer, Hope, both Colburn decisions, Doe v. Taylor Independent School District and Camilo-Robles were then available. Johnson and Behrens delimit legal review. Tolan, Pearson, al-Kidd, Carroll and Sheehan supply reviewing principles and cannot contribute conduct-time notice. Use the independent Taylor neutral revalidation for the scope of this appeal. The routine mental-health referral recorded at intake is distinct from special suicide precautions or further suicide-risk assessment, which were absent. Later audit information cannot be imputed to either officer before the death.
+June 1, 2015, on the papers. The Third Circuit had affirmed denial of the two administrators’ qualified-immunity motions. The legal question is reviewable on the supported factual account favorable to the family, without jurisdiction to reject those facts or weigh evidentiary sufficiency on interlocutory review. The governing notice cutoff is November 2004. Farmer, Hope, both Colburn decisions, Doe v. Taylor Independent School District and Camilo-Robles were then available. Johnson and Behrens delimit legal review. Tolan, Pearson, al-Kidd and Carroll supply reviewing principles and cannot contribute conduct-time notice. The routine mental-health referral recorded at intake is distinct from special suicide precautions or further suicide-risk assessment, which were absent. Later audit information cannot be imputed to either officer before the death.
 
 ## Chief Justice Stone-Zsela
 
@@ -87,7 +87,7 @@ All eight Associates retain the historical reversal as to each administrator. Gi
 
 42 U.S.C. §1983. Barkes v. First Correctional Medical, Inc., 766 F.3d 307, 310–26 (3d Cir. 2014). Colburn v. Upper Darby Township, 838 F.2d 663 (3d Cir. 1988), and 946 F.2d 1017 (3d Cir. 1991). Farmer v. Brennan, 511 U.S. 825 (1994). Hope v. Pelzer, 536 U.S. 730 (2002). Johnson v. Jones, 515 U.S. 304 (1995), and Behrens v. Pelletier, 516 U.S. 299 (1996), delimit interlocutory immunity review. Tolan v. Cotton, 572 U.S. 650 (2014), requires the supported account favorable to the party opposing summary judgment. Doe v. Taylor Independent School District (Oct. 16, 1995). Camilo-Robles v. Hoyos (July 20, 1998).
 
-Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

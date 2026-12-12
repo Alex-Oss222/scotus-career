@@ -82,8 +82,6 @@ The historical comparator was 6–2 to vacate with Breyer absent. Five historica
 
 Cutoff: 2015-05-26. 35 U.S.C. §§271(a)–(b), 282(a)–(b). Commil USA, LLC v. Cisco Systems, Inc., 720 F.3d 1361, 1364–78 (Fed. Cir. 2013). Journal of the Supreme Court, October Term 2014, March 31 and May 26.
 
-The [neutral packet](../freeze/OT_2014CHUNK5_NEUTRAL.md), [opening projection](../freeze/OT_2014CHUNK5_OPENING.md), [authority slice](../entering-law/OT_2014CHUNK5_74.md), [case preflight](../freeze/OT_2014CHUNK5_PREFLIGHT_C.md), and [frozen reconciliation](../freeze/OT_2014CHUNK5_RECONCILED.md) identify the decision record and earlier writings. The [Chief Justice’s approved position](../runtime/OT_2014CHUNK5_STONE.md) supplies his vote and grounds.
-
 ## Public Projection
 
 ## Event

@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 The 1943 Republican River Compact and the settlement approved by the Court in 2003 govern. That decree approved the nonseverable stipulation within the Compact. Its conditional dismissal provision concerned pre-December 15, 2002 claims. The 2005–06 breach is a subsequent enforcement matter. The Arkansas River decisions concerning actual loss, model use and supervision supply principles of proof and equity, not a different allocation. No current-term decision governs the exceptions.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Kansas.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief joins all four parts on his approved grounds. The compensatory sum reflects Kansas’s actual usable loss. The Master’s comparisons support a modest surrender of attributable gain after compensation without valuing every increment, basing the award on litigation expense or reopening the evidence. The dry-cell error supplies clear proof of a mistaken implementation of the native-supply allocation. Appendix F remedies that error alone after 2006. He supports the evaporation and combined-year accounting directions and denial of contempt, preset sanctions, a river master and a new injunction, with jurisdiction retained. No fallback.
@@ -33,8 +31,6 @@ Before assignment: Stone-Zsela 2, Scalia 2, Kennedy 2, Thomas 2, Ginsburg 3, Bre
 | Additional concurrence in part and dissent in part | Scalia | Alone | No |
 
 ## Audit annex
-
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#25-kansas-v-nebraska-and-colorado) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#25-kansas-v-nebraska-and-colorado).
 
 Kennedy accepts the gain award because the 2003 decree supplied notice of the interstate entitlement and Nebraska proceeded despite knowing its protection was inadequate. Ginsburg connects a limited surrender and technical correction to actual benefits and agreed rights. Breyer distinguishes measurement from allocation under Kansas v. Colorado and accounts for the practical incentive created by a loss-only award. Sotomayor treats both the bargain and its force as federal law as consequential to the remedy. Kagan limits the award to a portion of a supported excess and the accounting correction to a demonstrated distortion of the native-water allocation. All five join the Chief on all four parts. The record permits the Chief to join those limited grounds without committing the Court to an exact net-profit estimate, to a restitution rule for private contracts or to ordinary judicial revision of compact terms. Scalia and Thomas join Part I but require stronger proof of the basis and amount of a gain award and reject reformation without a mistakenly expressed antecedent agreement. Thomas develops these grounds. Scalia separately questions reliance on a Restatement for a rule its underlying authorities do not establish.
 
@@ -58,7 +54,7 @@ The decree declares breach and orders Nebraska to pay Kansas $5.5 million withou
 
 The Compact, the settlement, the Court’s 2003 decree, the Master’s 2013 report, the filed exceptions and the October argument support the findings and scope of relief. The historical opinion is a comparator for the distinct votes on general equity, the specific award and reformation. The judgment, allocation of parts and joins recorded here rest on the current Court’s commitments and the Chief’s approved position.
 
-Research cutoff for adjudication: 2015-02-24. The event enters current term state effective 2015-02-24. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-24. The event enters current term state effective 2015-02-24.
 
 ## Public Projection
 

@@ -9,7 +9,7 @@ No. 13-9026. Argued December 2, 2014. Decided January 13, 2015. On certiorari to
 
 All nine Justices participated at argument and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-The register effective July 1, 2014 includes Muscarello’s ordinary-meaning construction of accompanied vehicular carrying and Ratzlaf’s residual-lenity rule. Carter requires comparison of the actual elements of §2113 offenses. Watson and Sekhar likewise distinguish conduct meeting the specific element from associated acts of coercion or exchange. None had construed the distance necessary under §2113(e). The governing language and the final post-resentencing judgment are available at the January 13 cutoff. No prior decision of this term controls. See the [event reading slice](../entering-law/OT_2014CHUNK1_11.md).
+The register effective July 1, 2014 includes Muscarello’s ordinary-meaning construction of accompanied vehicular carrying and Ratzlaf’s residual-lenity rule. Carter requires comparison of the actual elements of §2113 offenses. Watson and Sekhar likewise distinguish conduct meeting the specific element from associated acts of coercion or exchange. None had construed the distance necessary under §2113(e). The governing language and the final post-resentencing judgment are available at the January 13 cutoff. No prior decision of this term controls.
 
 ## Chief Justice’s position and compatibility
 
@@ -29,7 +29,7 @@ Stone-Zsela assigns. Counts before assignment, read anew from the earlier opinio
 
 ## Audit annex
 
-The historical judgment was unanimous. Whitfield, 574 U.S. 265, 267–70 (2015). The verified docket is 13-9026; the caption, argument calendar and lower judgment resolve the inventory number discrepancy. Scalia and Ginsburg’s attention to the whole phrase, illustrated by their positions in Smith and Muscarello, is reflected in the need to make the victim go with the offender. Kennedy and Thomas preserve Carter’s element-by-element distinction. Kagan preserves Sekhar’s insistence that coercion cannot replace the specified act. The ten-year floor raised Breyer’s concern about the trigger for punishment in Dean but the enacted words resolve it. Roberts and Sotomayor likewise require proof of the aggravating act. Each joins the complete opinion because short travel together qualifies and force or incidental displacement alone does not. No Associate adds an increased-danger element or revives a death-results enhancement.
+The historical judgment was unanimous. *Whitfield v. United States*, No. 13-9026, 574 U.S. 265, 267–70 (2015). Scalia and Ginsburg’s attention to the whole phrase, illustrated by their positions in Smith and Muscarello, is reflected in the need to make the victim go with the offender. Kennedy and Thomas preserve Carter’s element-by-element distinction. Kagan preserves Sekhar’s insistence that coercion cannot replace the specified act. The ten-year floor raised Breyer’s concern about the trigger for punishment in Dean but the enacted words resolve it. Roberts and Sotomayor likewise require proof of the aggravating act. Each joins the complete opinion because short travel together qualifies and force or incidental displacement alone does not. No Associate adds an increased-danger element or revives a death-results enhancement.
 
 ## Continuity
 
@@ -37,7 +37,7 @@ The opinion of the Court supplies the only published grounds.
 
 ## Sources and status
 
-The research cutoff for adjudication is 2015-01-13. Whitfield v. United States, 574 U.S. 265. 18 U.S.C. §2113(a), (d), (e). *United States v. Whitfield*, 695 F.3d 288 (4th Cir. 2012), on the verdict and the earlier vacatur, and 548 F. App’x 70 (4th Cir. 2013), after resentencing. Transcript of Oral Argument, No. 13-9026 (Dec. 2, 2014). *Muscarello v. United States*, 524 U.S. 125 (1998). *Ratzlaf v. United States*, 510 U.S. 135 (1994). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2015-01-13. Whitfield v. United States, 574 U.S. 265. 18 U.S.C. §2113(a), (d), (e). *United States v. Whitfield*, 695 F.3d 288 (4th Cir. 2012), on the verdict and the earlier vacatur, and 548 F. App’x 70 (4th Cir. 2013), after resentencing. Transcript of Oral Argument, No. 13-9026 (Dec. 2, 2014). *Muscarello v. United States*, 524 U.S. 125 (1998). *Ratzlaf v. United States*, 510 U.S. 135 (1994). The holdings take effect 2015-01-13.
 
 ## Public Projection
 

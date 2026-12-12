@@ -9,7 +9,7 @@ No. 13-975. Argued November 10, 2014. Decided January 14, 2015. On certiorari to
 
 All nine Justices participated at argument and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-City of Arlington supplies rebuttable FCC decision benchmarks, preserves local authority to decide the application and requires judicial review of actual delay. Rancho Palos Verdes explains the purpose and operation of the statutory 30-day expedited action. AT&T v. Iowa Utilities Board separates national implementation of federal obligations from decisions assigned to state and local bodies. None supplied a post-denial publication deadline. No earlier same-term decision answers this question. See the [event reading slice](../entering-law/OT_2014CHUNK1_12.md).
+City of Arlington supplies rebuttable FCC decision benchmarks, preserves local authority to decide the application and requires judicial review of actual delay. Rancho Palos Verdes explains the purpose and operation of the statutory 30-day expedited action. AT&T v. Iowa Utilities Board separates national implementation of federal obligations from decisions assigned to state and local bodies. None supplied a post-denial publication deadline. No earlier same-term decision answers this question.
 
 ## Chief Justice’s position and compatibility
 
@@ -41,7 +41,7 @@ Stone-Zsela would specify expedited review on Roswell’s existing record, decla
 
 ## Sources and status
 
-The research cutoff for adjudication is 2015-01-14. T-Mobile South, LLC v. City of Roswell, 574 U.S. 293. 47 U.S.C. §332(c)(7)(A), (B)(i)–(v). *T-Mobile South, LLC v. City of Roswell*, 731 F.3d 1213 (11th Cir. 2013). Petition and Transcript of Oral Argument, No. 13-975 (Nov. 10, 2014). *SEC v. Chenery Corp.*, 318 U.S. 80 (1943). *United States v. Carlo Bianchi & Co.*, 373 U.S. 709 (1963). *City of Rancho Palos Verdes v. Abrams*, 544 U.S. 113 (2005). *City of Arlington v. FCC*, 569 U.S. 290 (2013). *Pension Benefit Guaranty Corp. v. LTV Corp.*, 496 U.S. 633 (1990). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2015-01-14. T-Mobile South, LLC v. City of Roswell, 574 U.S. 293. 47 U.S.C. §332(c)(7)(A), (B)(i)–(v). *T-Mobile South, LLC v. City of Roswell*, 731 F.3d 1213 (11th Cir. 2013). Petition and Transcript of Oral Argument, No. 13-975 (Nov. 10, 2014). *SEC v. Chenery Corp.*, 318 U.S. 80 (1943). *United States v. Carlo Bianchi & Co.*, 373 U.S. 709 (1963). *City of Rancho Palos Verdes v. Abrams*, 544 U.S. 113 (2005). *City of Arlington v. FCC*, 569 U.S. 290 (2013). *Pension Benefit Guaranty Corp. v. LTV Corp.*, 496 U.S. 633 (1990). The holdings take effect 2015-01-14.
 
 ## Public Projection
 

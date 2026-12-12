@@ -7,7 +7,7 @@
 
 Submitted on the merits briefs. The District Court for the District of Columbia barred further acquisition of the two plaintiffs’ records and required destruction of metadata already collected from their personal Verizon accounts. It stayed its injunction pending appeal. Have two Verizon Wireless customers established a sufficiently likely invasion of their own Fourth Amendment rights to enjoin bulk production and querying under §215? Relief sought: Restore the two plaintiffs’ protection against acquisition and use, or dissolve the preliminary injunction on the Government’s appeal.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-02-27 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Klayman.md) and the treatments below. Certiorari before judgment reaches a case pending in the court of appeals, 28 U.S.C. §1254(1). The docket’s February 27 merits date governs the simulated proceeding. Katzin involves officers’ direct tracking of a van and supplies no premise about collection from these subscribers.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Quorum six; five participating votes control a judgment. Article III standing is governed by *Lujan*, *Summers* and *Clapper*. *Winter* governs preliminary relief. Certiorari before judgment reaches a case pending in the court of appeals, 28 U.S.C. §1254(1). The docket’s February 27 merits date governs the simulated proceeding. Katzin involves officers’ direct tracking of a van and supplies no premise about collection from these subscribers.
 
 ## Chief Justice
 
@@ -73,7 +73,7 @@ No separate opinion was filed.
 
 ## Sources and effective status
 
-Research cutoff 2015-02-27. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-02-27; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-02-27. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-02-27.
 
 ## Public Projection
 

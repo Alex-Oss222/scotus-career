@@ -88,7 +88,7 @@ All seven Associates who reversed historically preserve a full join, as does the
 
 8 U.S.C. §§1227(a)(2)(B)(i), 1229a(c)(3)(A), 1252(a)(2)(D). 21 U.S.C. §802(6). Anti-Drug Abuse Act of 1986, §1751, 100 Stat. 3207–47. Mellouli v. Holder, 719 F.3d 995 (8th Cir. 2013). Matter of Paulus, 11 I. & N. Dec. 274 (BIA 1965). Matter of Martinez Espinoza, 25 I. & N. Dec. 118 (BIA 2009).
 
-Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

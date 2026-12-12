@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Section 1519 governed the 2007 conduct and had no controlling construction of “tangible object.” Aguilar concerned §1503’s pending judicial proceeding. Arthur Andersen concerned wrongful persuasion in contemplation of an official proceeding under former §1512(b). Neither term-effective rule transferred its distinct elements to §1519. Ali, Dolan and Gustafson supplied contextual methods of reading statutory lists. Whitfield’s treatment of an undefined criminal term did not decide this text.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Yates.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief joins the contextual construction in full. The nonfinancial scope, absence of a pending-proceeding requirement and distinction between an information medium and an object measured for its own characteristics preserve his approved holding. He does not join the separate lenity ground. His directions are to dismiss count II, remove its assessment and leave resentencing open only as needed on the surviving seizure conviction. The separate sanction concerning Dr. Cody is outside the grant. No fallback.
@@ -32,8 +30,6 @@ Before assignment: Stone-Zsela 2, Scalia 2, Kennedy 3, Thomas 2, Ginsburg 3, Bre
 | Dissent | Kagan | Scalia, Kennedy, Thomas | No |
 
 ## Audit annex
-
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#28-yates-v-united-states) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#28-yates-v-united-states).
 
 Ginsburg reads the noun list, the false-entry language and the records provision as an integrated offense, consistent with her statute-specific approach in Aguilar. Breyer’s Ressam dissent and Ali concurrence support contextual interpretation with attention to the serious penalty. Roberts’s Bond and Skilling positions support the limiting construction without making prosecutorial choice the test. Sotomayor’s Sekhar position focuses on what the disputed object actually did. Each would reverse, dismiss the legally insufficient count and permit consequential resentencing. Each fully joins the information-function rule. Their historical plurality join and their reconciled support for the context-based reading sustain a separate conditional lenity rationale without making genuine ambiguity essential to their reversal. The Chief’s approved position supplies the fifth direct vote on the meaning reached by ordinary construction, but none on lenity.
 
@@ -57,7 +53,7 @@ From February 25, 2015, five Justices hold directly that §1519 reaches objects 
 
 The Eleventh Circuit’s decision supplies the indictment, trial proof and judgment below. The conduct-date statute, the grant limited to question one and the argued docket date identify the issue presented. The Court accepts the permissible trial inference of deliberate substitution for purposes of statutory review. The Court’s joins and the resulting scope of precedent are its own.
 
-Research cutoff for adjudication: 2015-02-25. The event enters current term state effective 2015-02-25. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-25. The event enters current term state effective 2015-02-25.
 
 ## Public Projection
 

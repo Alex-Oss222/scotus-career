@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Markman assigned both construction and embedded technical disputes to the trial judge while reserving appellate review. Vitronics gives the intrinsic record priority. Nautilus supplies reasonable certainty. Microsoft Corp. v. i4i places a clear-and-convincing burden on proof of facts necessary to show invalidity. Both January 20 matters use law predating that day.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Teva.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief joins the standard of appellate review, including the distinction between scientific fact and ultimate legal meaning. Applying Nautilus independently, he accepts the credited findings but finds the two incompatible representations to the patent office decisive. He votes to affirm Group I invalidity and leave Group II undisturbed. That ground requires a separate writing and precludes him from assigning the lead. No fallback.
@@ -33,8 +31,6 @@ Before assignment: Stone-Zsela 1, Scalia 1, Kennedy 2, Thomas 1, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#17-teva-pharmaceuticals-usa-inc-v-sandoz-inc) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#17-teva-pharmaceuticals-usa-inc-v-sandoz-inc).
-
 Seven Associates vote to vacate. Scalia, Kennedy and Roberts insist on independent review of the public instrument, Ginsburg, Breyer, Sotomayor and Kagan give genuine extrinsic findings the protection of Rule 52. Both groups agree that peak shift on conversion is such a factual issue and the circuit’s decision does not establish an independent disposition that can survive its treatment of the finding. Thomas would affirm because the interpretive issue is legal in the first instance and the public record remains indefinite. His historical dissent confirms the characterization of the public grant and limits his provisional acceptance of independent technical facts. The Chief reaches the same formal judgment as Thomas on a different premise. His narrower join adds an eighth vote for the review standard. The historical merits comparison supports all eight Associates’ judgment votes.
 
 ## Controlling law
@@ -49,9 +45,7 @@ Courts of appeals independently construe patent claims and decide definiteness. 
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-01-20. The event enters current term state effective 2015-01-20. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-01-20. The event enters current term state effective 2015-01-20.
 
 ## Public Projection
 

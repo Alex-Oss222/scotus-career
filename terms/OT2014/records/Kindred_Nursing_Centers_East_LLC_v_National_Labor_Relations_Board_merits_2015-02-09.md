@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 The governing National Labor Relations Act provisions and the health-care amendments precede this case. American Hospital Association concerns acute-care rulemaking, and the unit here arises in a nonacute facility. The agency’s Specialty Healthcare decision and the Sixth Circuit enforcement judgment supply the matter under review. The term-opening holdings on statutory boundaries, actual agency reasons and substantial evidence remain in force. No current-term merits judgment governs these unit boundaries.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Kindred.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief joins the independent, evidence-based unit determination, the employer’s opportunity to challenge it before any burden shifts, the heightened showing for compulsory inclusion and enforcement of the order for the 53 assistants. His express position covers the governing rule, its application and the remedy. No fallback.
@@ -31,8 +29,6 @@ Before assignment: Stone-Zsela 2, Scalia 1, Kennedy 2, Thomas 2, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#24-kindred-nursing-centers-east-llc-v-national-labor-relations-board) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#24-kindred-nursing-centers-east-llc-v-national-labor-relations-board).
-
 Scalia’s Allentown Mack position requires the actual evidence to support the standard the Board professes. Kennedy requires a meaningful comparison where excluded employees have material shared interests. Thomas locates the initial duty in §9(b) and rejects any statutory command to choose a comprehensive unit. Ginsburg’s Health Care & Retirement and Holly Farms positions look to the work actually performed. Breyer accepts policy development by adjudication and substantial-evidence review of competing inferences. Roberts tests whether the Board itself justified the line. Sotomayor requires an answer to the material common interests Kindred identified. Kagan distinguishes a challenge to the unit’s initial validity from the contention that other employees must be added. Comparing the assistants with the workers in the other departments before imposing the inclusion burden supports every join. The Chief’s formulation preserves each commitment. No historical Supreme Court merits decision, individual votes or departures.
 
 ## Controlling law
@@ -49,7 +45,7 @@ The Board must independently find an appropriate unit before assigning an employ
 
 The Sixth Circuit and Board decisions supply the historical representation and unfair-labor-practice proceedings. Plenary submission, judgment and joins in this Court belong to this event. The record supplies direct workplace comparisons and the circumstances of the refusal to bargain.
 
-Research cutoff for adjudication: 2015-02-09. The event enters current term state effective 2015-02-09. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-09. The event enters current term state effective 2015-02-09.
 
 ## Public Projection
 

@@ -9,7 +9,7 @@ Argued October 8 and decided December 9, 2014, No. 13-517. After a federal civil
 
 All nine Justices participated at oral argument and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-Rule 606(b)(1) governs inadmissible juror evidence and (b)(2) supplies the three permitting exceptions. Rule 59 supplies the new-trial vehicle. McDonough governs merits of a juror-dishonesty claim and Tanner identifies other safeguards and distinguishes internal from extraneous influences. The term-opening materials identify no controlling decision on this precise use of deliberative proof. Earlier same-term decisions present no legal dependency. See the [event reading slice](../entering-law/OT_2014CHUNK1_05.md).
+Rule 606(b)(1) governs inadmissible juror evidence and (b)(2) supplies the three permitting exceptions. Rule 59 supplies the new-trial vehicle. McDonough governs merits of a juror-dishonesty claim and Tanner identifies other safeguards and distinguishes internal from extraneous influences. The term-opening materials identify no controlling decision on this precise use of deliberative proof. Earlier same-term decisions present no legal dependency.
 
 ## Chief Justice’s position and compatibility
 
@@ -37,7 +37,7 @@ The opinion of the Court supplies the only published grounds.
 
 ## Sources and status
 
-The research cutoff for adjudication is 2014-12-09. Warger v. Shauers, 721 F.3d 606 (8th Cir. 2013) (verdict, affidavit and new-trial motion); Transcript of Oral Argument, No. 13-517 (Oct. 8, 2014) (questions at jury selection and evidentiary objection); Warger v. Shauers, 574 U.S. 40, 43–53 & n.3 (2014) (record and scope of the bias question); Fed. R. Evid. 606(b); Fed. R. Civ. P. 59; McDonough Power Equipment, Inc. v. Greenwood, 464 U.S. 548, 556 (1984); Tanner v. United States, 483 U.S. 107 (1987). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2014-12-09. Warger v. Shauers, 721 F.3d 606 (8th Cir. 2013) (verdict, affidavit and new-trial motion); Transcript of Oral Argument, No. 13-517 (Oct. 8, 2014) (questions at jury selection and evidentiary objection); Warger v. Shauers, 574 U.S. 40, 43–53 & n.3 (2014) (record and scope of the bias question); Fed. R. Evid. 606(b); Fed. R. Civ. P. 59; McDonough Power Equipment, Inc. v. Greenwood, 464 U.S. 548, 556 (1984); Tanner v. United States, 483 U.S. 107 (1987). The holdings take effect 2014-12-09.
 
 ## Public Projection
 

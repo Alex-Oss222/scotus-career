@@ -77,7 +77,7 @@ The Chief and Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan support di
 
 Silva-Trevino v. Holder, 742 F.3d 197, 200–06 (5th Cir. 2014). Matter of Silva-Trevino, 24 I. & N. Dec. 687 (A.G. 2008), vacated, 26 I. & N. Dec. 550 (A.G. Apr. 10, 2015). 8 U.S.C. §§1182(a)(2)(A)(i)(I), 1252. 8 C.F.R. §1003.1(h).
 
-Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-01. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

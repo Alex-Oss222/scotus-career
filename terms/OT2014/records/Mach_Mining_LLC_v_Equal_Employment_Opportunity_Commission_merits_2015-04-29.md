@@ -15,7 +15,7 @@ The July 1, 2014 opening law distinguishes the Commission’s independent Title 
 
 ## Chief Justice
 
-Stone-Zsela joins the legal scope and proof rules and votes to vacate. His fixed application and one-proffer mandate differ from the eight Associates’ return for verification of both statutory acts, requiring a signed separate. No fallback or correction.
+Stone-Zsela joins the legal scope and proof rules and votes to vacate. His fixed application and one-proffer mandate differ from the eight Associates’ return for verification of both statutory acts, requiring a signed separate. No fallback applies.
 
 ## Judgment, form and assignment
 
@@ -58,11 +58,11 @@ The district court will examine nonconfidential evidence of the required acts. I
 
 The historical decision, 575 U.S. 480, 486–495 (2015), also vacated unanimously and returned the suit for narrow verification. Its eight participating Associates here retain their judgment and operative grounds. Scalia allows the employer to raise omission but rejects compelled repetition under Johnson & Higgins. Kennedy insists on a real opportunity, consistent with Holowecki, without forced participation. Thomas’s Waffle House and Edelman positions support mandatory procedure and reject an extra judicial remedy or exclusive proof form. Ginsburg’s Sackett distinction allows review of compliance independently of discretionary means. Breyer’s Johnson & Higgins and Holowecki positions preserve an effective opportunity with no automatic stay. Roberts allows proof of complete inaction despite the agency’s assurance. Sotomayor preserves the public enforcer’s claim after cure under Waffle House. Kagan distinguishes the attempt required by §706(b) from acceptability under §706(f)(1). Each joins all three parts. The Chief’s application accounts for the difference from the historical unanimity on the remand instructions.
 
-## Sources and validation
+## Sources
 
-The circuit opinion, 738 F.3d 171, supplies the certified route and the parties’ reported discussions. The merits brief, Joint Appendix and argument pages cited in Source Notes support the narrower factual concession relied on in the Chief’s separate. Section 706 supplies the review boundary and stay terms. The frozen reconciliation records all eight Associate positions and corroborates the historical argument and decision dates. No confidential negotiating terms are used to resolve compliance.
+The circuit opinion, 738 F.3d 171, supplies the certified route and the parties’ reported discussions. Mach Mining’s merits brief at 5–6, the Joint Appendix at 15–19 and the argument transcript at 26–28 support the narrower factual concession relied on in the Chief’s separate. Section 706 supplies the review boundary and stay terms. The published decision at 575 U.S. 480 (2015) gives the January 13 argument and April 29 decision dates. No confidential negotiating terms are used to resolve compliance.
 
-The cutoff for research and legal evidence is 2015-04-29. The commitments, disposition and stated writing joins reconcile by component to the participation above. The final publication fields below delimit the ruling, authority and remedy.
+The cutoff for research and legal evidence is 2015-04-29.
 
 ## Public Projection
 

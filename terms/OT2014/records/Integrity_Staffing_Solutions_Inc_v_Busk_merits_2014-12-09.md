@@ -9,7 +9,7 @@ Argued October 8, 2014. Decided December 9, 2014. On certiorari to the Ninth Cir
 
 All nine Justices participated at argument and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-The prior-term labor holdings supply the continuous-workday boundary in Alvarez and the integral-work authorities Steiner and King Packing. Sandifer concerns the contractual clothes-changing exclusion under §203(o); its rule for mixed changing time and its separate canon question do not decide §254(a). No earlier event this term decides the screening issue. See the [event reading slice](../entering-law/OT_2014CHUNK1_06.md).
+The prior-term labor holdings supply the continuous-workday boundary in Alvarez and the integral-work authorities Steiner and King Packing. Sandifer concerns the contractual clothes-changing exclusion under §203(o); its rule for mixed changing time and its separate canon question do not decide §254(a). No earlier event this term decides the screening issue.
 
 ## Chief Justice’s position and compatibility
 
@@ -38,7 +38,7 @@ Sotomayor, joined by Kagan, concurs in full. Indispensability concerns the abili
 
 ## Sources and status
 
-The research cutoff for adjudication is 2014-12-09. Integrity Staffing Solutions, Inc. v. Busk, 574 U.S. 27. 29 U.S.C. §§207(a), 254(a)–(c); 29 C.F.R. §§790.7(g), 790.8 (2014). *Busk v. Integrity Staffing Solutions, Inc.*, 713 F.3d 525, 528–32 (9th Cir. 2013) (allegations and dispositions on screening and meal periods). Oral argument, No. 13-433, October 8, 2014. The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2014-12-09. Integrity Staffing Solutions, Inc. v. Busk, 574 U.S. 27. 29 U.S.C. §§207(a), 254(a)–(c); 29 C.F.R. §§790.7(g), 790.8 (2014). *Busk v. Integrity Staffing Solutions, Inc.*, 713 F.3d 525, 528–32 (9th Cir. 2013) (allegations and dispositions on screening and meal periods). Oral argument, No. 13-433, October 8, 2014. The holdings take effect 2014-12-09.
 
 ## Public Projection
 

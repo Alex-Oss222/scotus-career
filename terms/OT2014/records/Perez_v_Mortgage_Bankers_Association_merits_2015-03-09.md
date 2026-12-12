@@ -7,7 +7,7 @@
 
 Argued December 1, 2014. D.C. Circuit invalidated revised Labor Department interpretation absent notice and comment. Must Labor use notice and comment to revise an authoritative interpretation of its mortgage-loan-officer overtime regulation? Relief sought: Labor seeks reinstatement of its 2010 interpretive guidance.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-09 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Perez.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The Administrative Procedure Act’s interpretive-rule exemption, 5 U.S.C. §553(b)(A), and *Shalala v. Guernsey Memorial Hospital* govern the Department’s change of interpretation.
 
 ## Chief Justice
 
@@ -86,7 +86,7 @@ Part I is independently unanimous. The two separate opinions reserve independent
 
 ## Sources and effective status
 
-Research cutoff 2015-03-09. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-09; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-09. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-09.
 
 ## Public Projection
 

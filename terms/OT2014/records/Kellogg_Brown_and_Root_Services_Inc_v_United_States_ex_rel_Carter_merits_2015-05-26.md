@@ -78,8 +78,6 @@ Historical comparison: a unanimous Court rejected civil suspension and permanent
 
 Cutoff: 2015-05-26. 18 U.S.C. §3287, before and after Pub. L. No. 110-417, §855. 31 U.S.C. §§3730(b)(5), (e)(4), 3731(b). United States ex rel. Carter v. Halliburton Co., 710 F.3d 171, 175–93 (4th Cir. 2013).
 
-The [neutral packet](../freeze/OT_2014CHUNK5_NEUTRAL.md), [opening projection](../freeze/OT_2014CHUNK5_OPENING.md), [authority slice](../entering-law/OT_2014CHUNK5_73.md), [case preflight](../freeze/OT_2014CHUNK5_PREFLIGHT_C.md), and [frozen reconciliation](../freeze/OT_2014CHUNK5_RECONCILED.md) identify the decision record and earlier writings. The [Chief Justice’s approved position](../runtime/OT_2014CHUNK5_STONE.md) supplies his vote and grounds.
-
 ## Public Projection
 
 ## Event

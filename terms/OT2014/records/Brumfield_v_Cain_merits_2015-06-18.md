@@ -88,7 +88,7 @@ The Chief’s vote supplies a sixth for the holding concerning both state factua
 
 28 U.S.C. §2254(d)(1), (d)(2), (e)(1)–(2). State v. Williams, 831 So. 2d 835, 854–61 (La. 2002). Brumfield v. Cain, 854 F. Supp. 2d 366, 388–405 (M.D. La. 2012), and 744 F.3d 918, 919–26 (5th Cir. 2014). Atkins v. Virginia, 536 U.S. 304 (2002). Bobby v. Bies, 556 U.S. 825 (2009). Hall v. Florida, 572 U.S. 701 (2014). Williams v. Taylor, 529 U.S. 420 (2000). Cullen v. Pinholster, 563 U.S. 170 (2011). Wood v. Allen, 558 U.S. 290 (2010). Schriro v. Landrigan, 550 U.S. 465 (2007). Ake v. Oklahoma, 470 U.S. 68 (1985). Ford v. Wainwright, 477 U.S. 399 (1986).
 
-Research cutoff 2015-06-18. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-18. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

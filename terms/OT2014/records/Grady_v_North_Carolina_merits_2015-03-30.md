@@ -52,7 +52,7 @@ The historical comparison is the unsigned opinion at 575 U.S. 306. It returned r
 
 **Historical departure:** On the scope of the justification available below, this Court's Samson requires individualized suspicion for ordinary investigatory parole searches unless independent authority exists. Ginsburg and Breyer joined that holding, and Sotomayor and Kagan's Jones positions make the reach of collection material. Scalia, Kennedy, Thomas and Roberts recognize weight in the actual, bounded parole relationship on which their earlier positions rested. All join language requiring the State to establish the circumstances that could justify the order's reach.
 
-The 2014 state appellate orders, Grady's petition and the identified opposing and reply papers supply the constitutional objection, recidivist determination and lifetime order. N.C. Gen. Stat. §§14-208.40–.45 supplies the program's tracking function. The state record establishes no findings sustaining this extent of surveillance as reasonable. Research cutoff March 30, 2015. The search, rule on justification, distinct mandates and named opinion joins were checked against the reconciled positions.
+The 2014 state appellate orders, Grady's petition and the identified opposing and reply papers supply the constitutional objection, recidivist determination and lifetime order. N.C. Gen. Stat. §§14-208.40–.45 supplies the program's tracking function. The state record establishes no findings sustaining this extent of surveillance as reasonable. Research cutoff March 30, 2015.
 
 ## Public Projection
 

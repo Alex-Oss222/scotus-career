@@ -9,7 +9,7 @@ Decided November 17, 2014, on written submissions, No. 14-95. Frost testified to
 
 All nine Justices participated on the written submissions and at decision. The Court decided the petition and merits without oral argument. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-Fry requires separate review under §2254(d) of each dispositive adjudication, with the §2254(e)(1) presumption separately applicable to historical facts. Richter provides fair-minded deference. Brecht, Fry and Pulido govern the State’s ultimate burden once a preserved trial error is properly reached. Sullivan distinguished invalid reasonable-doubt verdicts, while Neder and Roy permit actual-verdict review for identifiable errors. Herring involved complete foreclosure of closing argument. No material statute displaced. Earlier same-term Lopez failed at the notice gate and established no harmlessness result. See the [event reading slice](../entering-law/OT_2014CHUNK1_04.md).
+Fry requires separate review under §2254(d) of each dispositive adjudication, with the §2254(e)(1) presumption separately applicable to historical facts. Richter provides fair-minded deference. Brecht, Fry and Pulido govern the State’s ultimate burden once a preserved trial error is properly reached. Sullivan distinguished invalid reasonable-doubt verdicts, while Neder and Roy permit actual-verdict review for identifiable errors. Herring involved complete foreclosure of closing argument. No material statute displaced. Earlier same-term Lopez failed at the notice gate and established no harmlessness result.
 
 ## Chief Justice’s position and compatibility
 
@@ -41,7 +41,7 @@ Chief Justice Stone-Zsela’s concurrence in part and dissent in part would clea
 
 ## Sources and status
 
-The research cutoff for adjudication is 2014-11-17. State v. Frost, 160 Wash. 2d 765, 161 P.3d 361 (2007) (restriction, trial evidence by incident and state harmlessness review); Frost v. Van Boening, 757 F.3d 910 (9th Cir. 2014) (en banc) (structural classification and grant); Glebe v. Frost, 574 U.S. 21, 23–26 (2014) (record and scope of review); 28 U.S.C. §2254(d), (e)(1); Herring v. New York, 422 U.S. 853 (1975); Chapman v. California, 386 U.S. 18 (1967); Fry v. Pliler, 551 U.S. 112 (2007); Hedgpeth v. Pulido, 555 U.S. 57 (2008). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2014-11-17. State v. Frost, 160 Wash. 2d 765, 161 P.3d 361 (2007) (restriction, trial evidence by incident and state harmlessness review); Frost v. Van Boening, 757 F.3d 910 (9th Cir. 2014) (en banc) (structural classification and grant); Glebe v. Frost, 574 U.S. 21, 23–26 (2014) (record and scope of review); 28 U.S.C. §2254(d), (e)(1); Herring v. New York, 422 U.S. 853 (1975); Chapman v. California, 386 U.S. 18 (1967); Fry v. Pliler, 551 U.S. 112 (2007); Hedgpeth v. Pulido, 555 U.S. 57 (2008). The holdings take effect 2014-11-17.
 
 ## Public Projection
 

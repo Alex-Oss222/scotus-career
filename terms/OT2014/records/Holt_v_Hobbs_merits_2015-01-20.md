@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Cutter v. Wilkinson sustained §3 and identified the custody-specific showing. Gonzales v. O Centro requires justification as applied. Burwell v. Hobby Lobby Stores denied corporate relief on the proof of personal burden and available substitute coverage. The legal baseline precedes January 20. Christeson and Teva supply no entering law here.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Holt.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief votes to reverse and direct an injunction protecting Holt individually with the findings §3626 requires. Measurement, inspection and photos protect the State’s interests. A concrete change in circumstances may justify judicial modification. The whole opinion fits his express position, including its treatment of the medical exception, third parties and other institutions. No fallback.
@@ -33,8 +31,6 @@ Before assignment: Stone-Zsela 1, Scalia 1, Kennedy 1, Thomas 1, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#16-holt-v-hobbs) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#16-holt-v-hobbs).
-
 Scalia and Thomas apply the custody statute as enacted. Kennedy and Roberts require an individualized justification in light of the secular allowances. Breyer and Kagan accept the institutional interests but find the suggested alternatives unanswered. Ginsburg and Sotomayor agree on the lack of third-party harm, and Sotomayor requires respect for evidenced operational judgments. All eight join the same operative rule and tailored remedy. The Chief’s proposed injunction implements their as-applied judgment without prescribing fixed measures for every facility. The historical Court likewise reversed on both grounds. Its prior grant of corporate relief in Hobby Lobby differs from this Court’s denial. Ginsburg and Sotomayor retain their concern about third-party interests on the actual entering law.
 
 **Historical departure:** The specific injunction on return rests on the complete hearing record and the individual-relief commitments of the participating Justices under the Prison Litigation Reform Act. Ginsburg and Sotomayor distinguish the denial of corporate relief actually in force when explaining their separate position.
@@ -53,9 +49,7 @@ Prison officials must substantiate the need to deny an individual religious acco
 
 ## Sources and status
 
-The neutral packet and dated entering-law slice supply the record below and operative law. The judgment and signed opinions are decisions of this Court. The audit annex checks the independent and reconciled commitments against these sources. The case-specific entry in the historical reconciliation identifies the distinct comparator, where available.
-
-Research cutoff for adjudication: 2015-01-20. The event enters current term state effective 2015-01-20. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-01-20. The event enters current term state effective 2015-01-20.
 
 ## Public Projection
 

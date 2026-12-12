@@ -9,7 +9,7 @@ No. 13-7211. Argued October 15, 2014. Decided January 14, 2015. On certiorari to
 
 All nine Justices participated at argument and decision. Six qualified Justices constitute a quorum. Five votes carry the judgment on this nine-member Court.
 
-American Railway Express and Greenlaw compare rights under the judgment. The term-opening register preserves separate rules for actual appeals under Slack and Gonzalez v. Thaler. Northwest Airlines applies the limit against enlarging a decree. None decides whether a rejected ground for the same conditional sentencing relief requires an appeal or certification. The §2254(d) restrictions and Strickland’s own burden remain for the preserved merits issue. No earlier current-term decision resolved the appellate issue. See the [event reading slice](../entering-law/OT_2014CHUNK1_13.md).
+American Railway Express and Greenlaw compare rights under the judgment. The term-opening register preserves separate rules for actual appeals under Slack and Gonzalez v. Thaler. Northwest Airlines applies the limit against enlarging a decree. None decides whether a rejected ground for the same conditional sentencing relief requires an appeal or certification. The §2254(d) restrictions and Strickland’s own burden remain for the preserved merits issue. No earlier current-term decision resolved the appellate issue.
 
 ## Chief Justice’s position and compatibility
 
@@ -40,7 +40,7 @@ Stone-Zsela, concurring in part and in the remand, would vacate and direct consi
 
 ## Sources and status
 
-The research cutoff for adjudication is 2015-01-14. Jennings v. Stephens, 574 U.S. 271. *Jennings v. Stephens*, 537 F. App’x 326 (5th Cir. 2013). Petition, Question 4, and Transcript of Oral Argument, No. 13-7211 (Oct. 15, 2014). 28 U.S.C. §§2253(c), 2254(d). *United States v. American Railway Express Co.*, 265 U.S. 425, 435 (1924). *Greenlaw v. United States*, 554 U.S. 237 (2008). *Slack v. McDaniel*, 529 U.S. 473 (2000). *In re Bonner*, 151 U.S. 242 (1894). *Hilton v. Braunskill*, 481 U.S. 770 (1987). *Pitchess v. Davis*, 421 U.S. 482 (1975). *Strickland v. Washington*, 466 U.S. 668 (1984). *Williams v. Taylor*, 529 U.S. 362 (2000). *Harrington v. Richter*, 562 U.S. 86 (2011). *Fry v. Pliler*, 551 U.S. 112 (2007). The question, material record, review channel and calendar are identified in the [neutral packet](../freeze/OT_2014CHUNK1_NEUTRAL.md) and [preflight addendum](../freeze/OT_2014CHUNK1_PREFLIGHT.md). The [individual commitments](../freeze/OT_2014CHUNK1_COMMITMENTS.md) and [comparator reconciliation](../freeze/OT_2014CHUNK1_RECONCILED.md) document the basis of the modeled votes. The public holdings below are the controlling law of this Record from its decision date. See [chunk validation](../freeze/OT_2014CHUNK1_VALIDATION.md).
+The research cutoff for adjudication is 2015-01-14. Jennings v. Stephens, 574 U.S. 271. *Jennings v. Stephens*, 537 F. App’x 326 (5th Cir. 2013). Petition, Question 4, and Transcript of Oral Argument, No. 13-7211 (Oct. 15, 2014). 28 U.S.C. §§2253(c), 2254(d). *United States v. American Railway Express Co.*, 265 U.S. 425, 435 (1924). *Greenlaw v. United States*, 554 U.S. 237 (2008). *Slack v. McDaniel*, 529 U.S. 473 (2000). *In re Bonner*, 151 U.S. 242 (1894). *Hilton v. Braunskill*, 481 U.S. 770 (1987). *Pitchess v. Davis*, 421 U.S. 482 (1975). *Strickland v. Washington*, 466 U.S. 668 (1984). *Williams v. Taylor*, 529 U.S. 362 (2000). *Harrington v. Richter*, 562 U.S. 86 (2011). *Fry v. Pliler*, 551 U.S. 112 (2007). The holdings take effect 2015-01-14.
 
 ## Public Projection
 

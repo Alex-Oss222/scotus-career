@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Litton governs contractual obligations that survive the end of a collective agreement. Curtiss-Wright and Amara distinguish the sponsor’s power and actual adoption of an amendment from the governing terms enforceable under ERISA. No earlier current-term decision changes the duration question.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Tackett.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief joins the rejection of Yard-Man and any converse clear-statement rule. He would affirm the injunction for the first four subclasses on the trial evidence and leave subclass five’s loss intact. He would restore covered members’ access and bar the disputed premiums, subject to each agreement’s contribution and eligibility conditions, without freezing plan design. Any individual monetary claims would proceed in the ordinary course. These positions are express. No fallback.
@@ -33,8 +31,6 @@ Before assignment: Stone-Zsela 2, Scalia 1, Kennedy 2, Thomas 1, Ginsburg 2, Bre
 
 ## Audit annex
 
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#22-mg-polymers-usa-llc-v-tackett) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#22-mg-polymers-usa-llc-v-tackett).
-
 Scalia credits operative plan terms under Heimeshoff and Amara, giving the trial findings their proper weight. Kennedy distinguishes duration from eligibility under McCutchen. Thomas gives ordinary force to the general term of years without demanding express lifetime words. Ginsburg treats local practice, pension-linked eligibility and the spousal-survival clause as affirmative evidence of a bargain that could survive expiration. Breyer distinguishes a custom proved in this industry from a judicial assumption about all retirees. Roberts distinguishes the existence of a ceiling on contributions from the period of payment. Sotomayor credits the trial court’s resolution of the competing accounts of local bargaining. Kagan confines relief to the controlling instruments and distinguishes a genuine ambiguity from a gap filled by a favored inference. All eight find the earlier Sixth Circuit construction embedded in the judgment after trial. All join both parts. Ginsburg, Breyer, Sotomayor and Kagan further explain how specific contractual terms and evidence can establish a continuing right. The Chief’s disagreement concerns the sufficiency of the independent evidence to affirm, not the governing rule. Comparison with 574 U.S. 427 confirms the participating Associates’ positions.
 
 **Historical departure:** The historical judgment vacated unanimously. The Chief would sustain the first four subclasses’ injunction because he finds the survivor language, successive instruments, performance and trial findings sufficient under ordinary principles. The eight participating Associates retain their historical disposition and their reasons for reconsidering duration.
@@ -53,7 +49,7 @@ The parties may bargain for retiree welfare coverage beyond the agreement’s te
 
 The two decisions below supply the procedural history, trial evidence and subclass treatment. The first granted question sets the limits of review. The historical decision is a comparator in the annex. The disposition, joins and separate positions here are the Court’s decisions for this event.
 
-Research cutoff for adjudication: 2015-01-26. The event enters current term state effective 2015-01-26. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-01-26. The event enters current term state effective 2015-01-26.
 
 ## Public Projection
 

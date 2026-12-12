@@ -15,7 +15,7 @@ Beach and Heller permit reasonable grounds without legislative proof, while Caro
 
 ## Chief Justice
 
-Stone-Zsela would affirm on current facts under the Due Process Clause without a further evidentiary hearing. Stone-Zsela joins Parts I–V on the ownership, practice, supervision, room and food restrictions. He directs that other rulings and directions concerning other claims stand; he does not supply a separate equal-protection rationale. His reasons and enumerated applications do not address the independently presented prepaid trust. On that component alone the standing fallback supplies his vote for the majority’s judgment sustaining it and no ground. The public handoff accordingly limits his join there to the judgment. No correction. The brief grants discretion only over wording.
+Stone-Zsela would affirm on current facts under the Due Process Clause without a further evidentiary hearing. Stone-Zsela joins Parts I–V on the ownership, practice, supervision, room and food restrictions. He directs that other rulings and directions concerning other claims stand; he does not supply a separate equal-protection rationale. His reasons and enumerated applications do not address the independently presented prepaid trust. On that component alone the standing fallback supplies his vote to sustain the prepaid trust. He joins the judgment alone and adds no ground.
 
 ## Judgment, form and assignment
 
@@ -62,11 +62,11 @@ The Board may enforce the provisions sustained on the facial challenges. The Thi
 
 Scalia and Thomas apply Beach and Heller to each component and reserve the sole-benefit case. Thomas’s Craigmiles and Nordlinger reasoning supports continued reliance without freezing original factual assumptions. Kennedy agrees with the independent public grounds and, under Heller and Romer, would reject an otherwise unjustified private transfer. Ginsburg would reach the same limit under Craigmiles, Moreno and Cleburne. Sotomayor requires a genuine public connection under Heller and Cleburne and finds the modern evidence compatible with local sanitary capacity. Breyer distinguishes real constitutional arbitrariness from policy disagreement under Central State and Olech. Roberts preserves the separate enactments and the Board’s merchandise interpretation, accepting the public bases on facial review. Kagan applies Beach, Central State and Craigmiles rule by rule and confines Dental to its antitrust holding. Each Associate sustains both rational-basis theories and the trust. The separate three do not command five for a rule against a proven pure transfer. No historical Supreme Court merits comparator exists. The published circuit opinion, not a petition disposition, supplies the legal and factual comparison.
 
-## Sources and validation
+## Sources
 
 The Third Circuit opinion in No. 12-3591, Parts I and II.E.1–6, supports the individual restrictions, ownership exceptions, modern evidence and competing trust interpretations. Part III expressly confirms the surviving trade-name protection and the precise reversals and direction to modify the injunction. These remain lower-court dispositions on issues beyond this Court’s review. The term grant and May 1 inventory date supply the event; no distinct Supreme Court oral-argument date is established. The operators’ account is credited for the State’s summary-judgment motion where material.
 
-The cutoff for research and legal evidence is 2015-05-01. The commitments, disposition and stated writing joins reconcile by component to the participation above. The final publication fields below delimit the ruling, authority and remedy.
+The cutoff for research and legal evidence is 2015-05-01.
 
 ## Public Projection
 

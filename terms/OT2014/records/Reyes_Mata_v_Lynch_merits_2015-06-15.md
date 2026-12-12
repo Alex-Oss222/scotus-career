@@ -78,7 +78,7 @@ All agree the Fifth Circuit’s blanket rule is erroneous. It is the statutory d
 
 8 U.S.C. §§1229a(c)(7), 1229b(b)(1)(D), 1252(a)(1), (a)(2)(B)(ii), (b)(6). 8 C.F.R. §1003.2(a), (c). Reyes Mata v. Holder, Fifth Circuit No. 13-60253 (Mar. 5, 2014). Brief for the Respondent and Transcript of Oral Argument, No. 14-185, at 3–6, 18–25, 38–48 (Apr. 29, 2015). Kucana v. Holder, 558 U.S. 233 (2010). Dada v. Mukasey, 554 U.S. 1 (2008). Rosillo-Puga v. Holder (Apr. 26, 2011). Castro v. United States, 540 U.S. 375 (2003). Holland v. Florida, 560 U.S. 631 (2010).
 
-Research cutoff 2015-06-15. The enacted law, judgment below and case record establish the facts and procedural posture. The term-opening trackers and effective Records establish the controlling law. Opinion joins and assignment are inferences from the recorded positions. See the [chunk validation](../freeze/OT_2014CHUNK6_VALIDATION.md).
+Research cutoff 2015-06-15. The enacted law, judgment below and case record establish the facts and procedural posture.
 
 ## Public Projection
 

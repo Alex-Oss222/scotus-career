@@ -7,7 +7,7 @@
 
 Argued December 8, 2014. D.C. Circuit held Amtrak private for nondelegation purposes, invalidating joint metrics authority. Is Amtrak a private recipient of legislative power when it jointly develops passenger-rail performance metrics with the Federal Railroad Administration? Relief sought: The Department seeks reversal of the judgment invalidating §207 on private-delegation grounds.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. The law effective immediately before 2015-03-09 is identified in the [entering-law slice](../entering-law/OT_2014CHUNK3_Railroads.md) and the treatments below. 
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Quorum six; five participating votes control a judgment. *Lebron v. National Railroad Passenger Corp.* governs Amtrak’s governmental status when it acts under §207 of the Passenger Rail Investment and Improvement Act.
 
 ## Chief Justice
 
@@ -77,7 +77,7 @@ Compatibility: the seven Associates joining the Chief on attribution accept the 
 
 ## Sources and effective status
 
-Research cutoff 2015-03-09. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. The [frozen neutral handoff](../freeze/OT_2014CHUNK3_NEUTRAL.md), [independent commitments](../freeze/OT_2014CHUNK3_COMMITMENTS.md) and [reconciliation](../freeze/OT_2014CHUNK3_RECONCILED.md) identify the sources and the limits of the judicial comparison. The opinion joins reflect legal compatibility as set out above. This Record takes effect 2015-03-09; judgment, opinion and mandate correspond to the public blocks below.
+Research cutoff 2015-03-09. The lower-court decision and the enactments and authorities identified below supply the posture, facts and governing text. Earlier decisions of this Court supply their in-force rules. This decision takes effect 2015-03-09.
 
 ## Public Projection
 

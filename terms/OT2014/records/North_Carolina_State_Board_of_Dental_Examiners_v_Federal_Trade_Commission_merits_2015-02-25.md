@@ -11,8 +11,6 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 Parker protects sovereign state restraints. Hallie generally excuses a municipality from active supervision. Midcal and Ticor require clear articulation and actual substantive supervision of private implementation. Phoebe Putney defines clear articulation for a subordinate public authority. Whether interested practitioners’ control brings a licensing board within Midcal was open. The judgment below independently sustained the FTC’s findings on its §5 theory of concerted exclusion, including the rejection of the professional-safety justification on the evidence.
 
-[Event-specific entering law](../entering-law/OT_2014CHUNK2_Dental.md).
-
 ## Chief Justice’s position and compatibility
 
 The Chief joins the whole opinion and votes to affirm enforcement of the corrective order. His approved position applies Ticor’s independently controlling rationale to this Board. He had concurred only in the judgment in Ticor itself. He requires examination of the particular exclusion, assumes clear articulation solely to reach the independently dispositive question of supervision, and preserves North Carolina’s choice of how to regulate or supervise. No fallback.
@@ -31,8 +29,6 @@ Before assignment: Stone-Zsela 2, Scalia 2, Kennedy 2, Thomas 2, Ginsburg 3, Bre
 | Dissent | Thomas | Scalia | No |
 
 ## Audit annex
-
-[Independent positions and grounds](../freeze/OT_2014CHUNK2_COMMITMENTS.md#29-north-carolina-state-board-of-dental-examiners-v-federal-trade-commission) · [Historical comparison and reconciled joins](../freeze/OT_2014CHUNK2_RECONCILED.md#29-north-carolina-state-board-of-dental-examiners-v-federal-trade-commission).
 
 Kennedy’s Ticor ground attributes an interested group’s restraint to the State only if the State actually exercises substantive control. Ginsburg and Breyer distinguish professional expertise from an independently adopted policy, as their California Dental positions distinguish a claimed justification from what a restraint actually does. Sotomayor and Kagan apply Phoebe Putney to the actual delegation and consider selection of a regulator distinct from adoption of a later restraint. Roberts’s provisional ground stressed election by practitioners and the Board’s use of extrajudicial letters. His historical full join on these very facts and his Phoebe Putney and Rambus positions support the full practitioner-control rule. He does not reserve appointed practitioner-controlled boards. These six and the Chief agree on the assumption about clear articulation, the supervision finding and the order.
 
@@ -54,7 +50,7 @@ From February 25, 2015, active market participants’ control of a subordinate r
 
 The Fourth Circuit opinion and the identified Commission decision establish the scheme, methods, findings and enforcement posture. The packet gives December 2 for the FTC order and the circuit cites the reported decision under December 7. The order under review is identifiable without resolving that date difference. The operative date is the docketed Supreme Court merits date. The joins and authorship are determinations of this Court.
 
-Research cutoff for adjudication: 2015-02-25. The event enters current term state effective 2015-02-25. See the [chunk validation](../freeze/OT_2014CHUNK2_VALIDATION.md).
+Research cutoff for adjudication: 2015-02-25. The event enters current term state effective 2015-02-25.
 
 ## Public Projection
 
