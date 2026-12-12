@@ -35,19 +35,19 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2015-12-11 | OT_2015CHUNK2 | Sierra Club v. ICG Hazard, LLC + | 13-5086 | MERITS | Merits decision | Completed: sierra-club-v-icg-hazard-llc_merits_2015-12-11.md | 13 |
 | 2015-12-14 | OT_2015CHUNK2 | White v. Wheeler | 14-1372 | MERITS | Per curiam decision | Completed: white-v-wheeler_merits_2015-12-14.md | 14 |
 | 2015-12-14 | OT_2015CHUNK2 | DIRECTV, Inc. v. Imburgia | 14-462 | MERITS | Merits decision | Completed: directv-inc-v-imburgia_merits_2015-12-14.md | 15 |
-| 2015-12-21 | OT_2015CHUNK3 | Justus v. Colorado + | 12SC906 | MERITS | Merits decision | Open | 16 |
-| 2016-01-05 | OT_2015CHUNK3 | Motorola Mobility LLC v. AU Optronics Corp. + | 14-8003 | MERITS | Merits decision | Open | 17 |
-| 2016-01-12 | OT_2015CHUNK3 | Hurst v. Florida | 14-7505 | MERITS | Merits decision | Open | 18 |
-| 2016-01-12 | OT_2015CHUNK3 | Bruce v. Samuels | 14-844 | MERITS | Merits decision | Open | 19 |
-| 2016-01-15 | OT_2015CHUNK3 | A-1 A-Lectrician, Inc. v. Snipes + | 12-15913; 12-17845 | MERITS | Merits decision | Open | 20 |
-| 2016-01-20 | OT_2015CHUNK3 | Campbell-Ewald Co. v. Gomez | 14-857 | MERITS | Merits decision | Open | 21 |
-| 2016-01-20 | OT_2015CHUNK3 | Harris v. Doe + | 13-15263; 13-15267 | MERITS | Merits decision | Open | 22 |
-| 2016-01-20 | OT_2015CHUNK3 | Montanile v. Board of Trustees of the National Elevator Industry Health Benefit Plan | 14-723 | MERITS | Merits decision | Open | 23 |
-| 2016-01-20 | OT_2015CHUNK3 | Kansas v. Carr / Kansas v. Reginald Dexter Carr, Jr. / Kansas v. Gleason | 14-449; 14-450; 14-452 | MERITS | Merits decision | Open | 24 |
-| 2016-01-20 | OT_2015CHUNK3 | Duncan v. Owens | 14-1516 | MERITS | Per curiam decision after merits submission | Open | 25 |
-| 2016-01-25 | OT_2015CHUNK3 | Amgen Inc. v. Harris | 15-278 | MERITS | Per curiam decision | Open | 26 |
-| 2016-01-25 | OT_2015CHUNK3 | James v. City of Boise | 15-493 | MERITS | Per curiam decision | Open | 27 |
-| 2016-01-25 | OT_2015CHUNK3 | Federal Energy Regulatory Commission v. Electric Power Supply Association / EnerNOC, Inc. v. Electric Power Supply Association | 14-840; 14-841 | MERITS | Merits decision | Open | 28 |
+| 2015-12-21 | OT_2015CHUNK3 | Justus v. Colorado + | 12SC906 | MERITS | Merits decision | Completed: justus-v-colorado_merits_2015-12-21.md | 16 |
+| 2016-01-05 | OT_2015CHUNK3 | Motorola Mobility LLC v. AU Optronics Corp. + | 14-8003 | MERITS | Merits decision | Completed: motorola-mobility-llc-v-au-optronics-corp_merits_2016-01-05.md | 17 |
+| 2016-01-12 | OT_2015CHUNK3 | Hurst v. Florida | 14-7505 | MERITS | Merits decision | Completed: hurst-v-florida_merits_2016-01-12.md | 18 |
+| 2016-01-12 | OT_2015CHUNK3 | Bruce v. Samuels | 14-844 | MERITS | Merits decision | Completed: bruce-v-samuels_merits_2016-01-12.md | 19 |
+| 2016-01-15 | OT_2015CHUNK3 | A-1 A-Lectrician, Inc. v. Snipes + | 12-15913; 12-17845 | MERITS | Merits decision | Completed: a-1-a-lectrician-inc-v-snipes_merits_2016-01-15.md | 20 |
+| 2016-01-20 | OT_2015CHUNK3 | Campbell-Ewald Co. v. Gomez | 14-857 | MERITS | Merits decision | Completed: campbell-ewald-co-v-gomez_merits_2016-01-20.md | 21 |
+| 2016-01-20 | OT_2015CHUNK3 | Harris v. Doe + | 13-15263; 13-15267 | MERITS | Merits decision | Completed: harris-v-doe_merits_2016-01-20.md | 22 |
+| 2016-01-20 | OT_2015CHUNK3 | Montanile v. Board of Trustees of the National Elevator Industry Health Benefit Plan | 14-723 | MERITS | Merits decision | Completed: montanile-v-board-of-trustees_merits_2016-01-20.md | 23 |
+| 2016-01-20 | OT_2015CHUNK3 | Kansas v. Carr / Kansas v. Reginald Dexter Carr, Jr. / Kansas v. Gleason | 14-449; 14-450; 14-452 | MERITS | Merits decision | Completed: kansas-v-carr-and-kansas-v-gleason_merits_2016-01-20.md | 24 |
+| 2016-01-20 | OT_2015CHUNK3 | Duncan v. Owens | 14-1516 | MERITS | Per curiam decision after merits submission | Completed: duncan-v-owens_merits_2016-01-20.md | 25 |
+| 2016-01-25 | OT_2015CHUNK3 | Amgen Inc. v. Harris | 15-278 | MERITS | Per curiam decision | Completed: amgen-inc-v-harris_merits_2016-01-25.md | 26 |
+| 2016-01-25 | OT_2015CHUNK3 | James v. City of Boise | 15-493 | MERITS | Per curiam decision | Completed: james-v-city-of-boise_merits_2016-01-25.md | 27 |
+| 2016-01-25 | OT_2015CHUNK3 | Federal Energy Regulatory Commission v. Electric Power Supply Association / EnerNOC, Inc. v. Electric Power Supply Association | 14-840; 14-841 | MERITS | Merits decision | Completed: ferc-and-enernoc-v-electric-power-supply-association_merits_2016-01-25.md | 28 |
 | 2016-01-25 | OT_2015CHUNK4 | Menominee Indian Tribe of Wisconsin v. United States | 14-510 | MERITS | Merits decision | Open | 29 |
 | 2016-01-25 | OT_2015CHUNK4 | Musacchio v. United States | 14-1095 | MERITS | Merits decision | Open | 30 |
 | 2016-01-25 | OT_2015CHUNK4 | Montgomery v. Louisiana | 14-280 | MERITS | Merits decision | Open | 31 |
