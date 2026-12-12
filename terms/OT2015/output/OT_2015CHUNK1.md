@@ -110,7 +110,7 @@ KENNEDY, J., delivered the opinion of the Court. STONE-ZSELA, C. J., and BREYER,
 | Opinion of the Court | Kennedy | Ginsburg, Sotomayor, Kagan and Kruger | Affirmance | Entire opinion |
 | Opinion of the Court | Kennedy | Stone-Zsela and Breyer | Affirmance | Parts I, II and IV |
 | Opinion of the Court | Kennedy | Thomas and Roberts | Affirmance | Parts I, III and IV |
-| Concurrence in part and in the judgment | Stone-Zsela | Wrote alone | Requires the State to justify the complete ban and finds a compelling justification. | Joins Parts I, II and IV. |
+| Concurrence in part and in the judgment | Stone-Zsela | Wrote alone | Sets out a method for identifying and extending protected liberties, requires the State to justify the complete ban and finds a compelling justification. | Joins Parts I, II and IV. |
 | Concurrence in part and in the judgment | Breyer | Wrote alone | Gives the choice substantial weight and finds the protection sufficient without selecting a general level of review. | Joins Parts I, II and IV. |
 
 #### Controlling Propositions and Authority
@@ -161,9 +161,97 @@ A professional restriction can reach the exercise of parental liberty even when 
 
 #### Separate Positions Relevant to the Decision
 
-**Chief Justice Stone-Zsela, concurring in part and in the judgment.** The Chief Justice joins Parts I, II and IV. In his view New Jersey bears the burden of justifying the complete exclusion of the treatment. As he explained in *Troxel*, significant displacement of a fit parent’s judgment calls for serious harm or a comparably substantial need. *Parham* preserves the child’s independent interests, and *Prince* recognizes public responsibility for the child’s protection. Here the parents seek only to continue a private arrangement their son wants. His wishes and reported benefit strengthen their claim.
+**Chief Justice Stone-Zsela, concurring in part and concurring in the judgment.**
 
-The son will turn eighteen between November 2015 and November 2016. Further factual proceedings would likely outlast the controversy. The Chief Justice finds the legislative record sufficient. Professional assessments identify risks including depression and self-destructive conduct, with little reliable support for the promised therapeutic change. Observational accounts establish neither the incidence of harm nor its cause in this child. Even crediting the family’s experience, the evidence of serious risk to minors gives the State a compelling interest. Informed consent could improve disclosure but could not contain the danger once treatment began. The prohibition fits that danger closely because it reaches the change objective in professional treatment of minors and leaves discussion, support, exploration and religious teaching available. The State has carried its burden.
+I join Parts I, II, and IV of the Court's opinion and concur in the judgment. I cannot join Part III because I would require the State to provide a more substantial justification for its interference with the liberty of these parents to direct the care of their child. I conclude, however, that New Jersey has supplied that justification.
+
+The disagreement concerns more than the standard of review applicable to this particular restriction. It concerns the method by which this Court identifies the liberties protected by the Constitution, determines their reach, and evaluates governmental interference with their exercise.
+
+**I.**
+
+Constitutional adjudication requires us to distinguish the foundation of a claimed protection, its scope, the nature of the governmental interference, and the justification necessary to sustain that interference. These are related but distinct inquiries. The strength of the government's reasons for restricting an activity cannot, by itself, determine whether the Constitution protects the activity in the first place.
+
+I would organize the initial inquiry into substantive liberty around three steps.
+
+First, the Court must determine the nature of the claim. Government may interfere with liberty by directly prohibiting or compelling conduct, preventing voluntary arrangements between private persons, controlling access to the means by which a liberty is exercised, or conditioning a benefit upon its surrender. A demand that government furnish resources, services, or protection presents a distinct question concerning the existence of an affirmative constitutional duty.
+
+The inquiry must attend to the operation of the challenged law upon the claimant. That a prohibition is addressed to another person does not establish that the claimant's liberty remains undisturbed.
+
+Second, the Court must identify the constitutional foundation of the asserted liberty. In my view, fundamental substantive liberty may be established through three routes.
+
+An existing controlling decision may recognize the liberty and govern the circumstances presented. In such a case, the Court applies established law.
+
+Alternatively, an established constitutional principle may extend to materially comparable circumstances not expressly addressed in our precedents. In such a case, the Court develops existing law through reasoned application of its foundations.
+
+Finally, a previously unrecognized liberty may possess substantial roots in American legal tradition and fundamental importance to our constitutional system of ordered liberty. Recognition on this independent foundation requires a correspondingly substantial historical and constitutional showing.
+
+The burden of explanation and evidentiary support properly increases as the Court moves from applying an existing holding to recognizing a previously unestablished fundamental liberty.
+
+Third, where protection is sought through an extension of precedent, the Court must identify the constitutional principle established by that precedent and demonstrate that the proposed extension follows from the reasoning necessary to its decision. It must explain why the material differences between the cases do not defeat the extension, articulate a limiting principle capable of governing future controversies, and ensure consistency with controlling constitutional text and precedent.
+
+The Court must also confront the strongest contrary analogy. It is insufficient to describe a choice as deeply personal, consequential, or important to the individual. Those characteristics may inform our inquiry, but they cannot substitute for a constitutional foundation.
+
+Nor should the Court define an established liberty so narrowly that the very restriction under challenge determines the limits of its protection.
+
+These inquiries do not displace the relevant examination of history and constitutional tradition, the rules governing affirmative governmental obligations, or the standards by which particular restrictions must be justified. Those questions remain to be answered under the applicable constitutional doctrine.
+
+**II.**
+
+Medical decisions illustrate the importance of these distinctions.
+
+The liberty of bodily integrity and informed consent provides a foundation from which certain protections of medical self-determination may properly develop. I would recognize, as a principled extension of that liberty, the choice of a competent adult, acting with a willing licensed clinician, to obtain treatment when the treatment is lawfully available to other patients or for other conditions and is accepted within the relevant profession for the use in question.
+
+Such a choice would satisfy the inquiry into principled extension. It would remain subject to the applicable historical and constitutional limitations and to regulation justified under the governing constitutional standard.
+
+That principle would not itself extend to interventions designed to cause death, treatments not yet shown to be safe and effective through the applicable approval process, or medical decisions concerning minors. Claims falling outside those boundaries must establish their constitutional foundation independently.
+
+Nor would professional acceptance conclusively determine constitutional protection or the validity of regulation. Where qualified experts disagree, their evidence must be examined rather than resolved by granting any professional organization controlling authority over the constitutional question.
+
+The present case does not require the Court to adopt that rule for competent adults. The decision concerning a minor implicates additional constitutional interests, including parental authority, the child's own interests, and the State's responsibility for the protection of children. I would leave the Court's adoption of the adult rule for a controversy properly presenting it.
+
+**III.**
+
+Applying the foregoing methodology, I agree with the Court that New Jersey's prohibition interferes with the exercise of an established parental liberty.
+
+The parents do not seek public funding, the creation of a governmental program, or an order compelling an unwilling practitioner to treat their son. They seek to continue, at their own expense, a private arrangement with a willing professional. The State has prohibited that arrangement.
+
+Our decision in *Troxel v. Granville* recognizes the liberty of fit parents to direct the care and upbringing of their children. *Parham v. J. R.* confirms the substantial role of parental judgment in decisions concerning a child's mental health, while recognizing that the child's interests remain independently significant.
+
+The constitutional principle underlying those decisions is not confined to the particular visitation or institutional arrangements then before the Court. It extends to the ordinary exercise of parental responsibility in choosing care for a child.
+
+That conclusion does not establish a fundamental right to obtain every treatment a parent considers desirable.
+
+*Abigail Alliance v. von Eschenbach* properly distinguishes an established interest in bodily liberty from a claimed entitlement to obtain a particular medical intervention. A willing provider and a serious medical need do not alone establish constitutional protection for the requested intervention.
+
+But the distinction between an underlying liberty and a particular treatment does not permit us to disregard governmental interference with parental judgment. The parents here possess an established constitutional liberty independently of their preference for this particular treatment.
+
+The limiting principle is that constitutional protection attaches to the exercise of parental responsibility, not to an unrestricted entitlement to every medical intervention. The State retains authority to regulate professional practice and protect children from serious harm. Whether a particular exercise of that authority is permissible depends upon the constitutional justification for the interference.
+
+**IV.**
+
+I would therefore place upon New Jersey the burden of justifying its complete prohibition of the chosen treatment for minors.
+
+As I explained in *Troxel*, significant displacement of the judgment of fit parents requires a showing of serious harm or a comparably substantial need. The consent of the parents and the wishes of their son deserve considerable weight. Neither is constitutionally irrelevant, and neither is necessarily conclusive.
+
+*Prince v. Massachusetts* recognizes that parental authority does not extinguish the State's responsibility to protect children against harm. That responsibility supplies a compelling governmental interest where the danger is sufficiently serious.
+
+The professional assessments before the legislature identify serious risks associated with the prohibited intervention, including depression and self-destructive conduct, together with substantial uncertainty concerning its efficacy. The limitations of that evidence must be acknowledged. Observational accounts do not establish the incidence of harm with precision, nor do they demonstrate that this particular child has been harmed.
+
+At this stage of the proceedings, I accept the family's account that their son sought the counseling voluntarily, experienced benefit, and wishes to continue. The constitutional question nevertheless permits consideration of serious risks that may arise even where the child and his parents consent.
+
+Informed consent would improve the quality of the decision, but disclosure alone would not remove the risks associated with the intervention itself. The State need not await injury to a particular child before adopting a justified protective measure.
+
+The prohibition is confined to professional treatment pursuing the specified objective in persons under eighteen. It does not prohibit parental discussion, religious instruction, or professional counseling directed toward support, coping, and exploration. Those remaining avenues are relevant to the scope and justification of the restriction, although their availability does not erase the interference with the family's original choice.
+
+On this record, I conclude that the State has demonstrated a compelling protective interest and a sufficiently close relationship between that interest and the prohibition. I would not require a parental exemption.
+
+**V.**
+
+The Constitution does not require courts to approve every claim of liberty, nor does it permit them to deny constitutional protection merely because government has offered a substantial reason for restricting its exercise.
+
+A principled constitutional inquiry must be capable both of recognizing the reach of established liberties and of respecting the legitimate authority of government. Recognition of a liberty is not the conclusion of constitutional adjudication. It establishes the foundation upon which the remaining inquiry must proceed.
+
+Because I find the interference justified, I concur in the judgment.
 
 **Justice Breyer, concurring in part and in the judgment.** Justice Breyer joins Parts I, II and IV. He gives substantial weight to the loss of continuing care without selecting a general level of scrutiny. In *Abigail Alliance*, supervised access remained possible. Here the family cannot obtain this particular course of care. As in his *Glucksberg* concurrence, he asks what help remains available for the need that prompted the request. Other counseling can address the child’s distress even though it cannot pursue the same aim. The vulnerability of minors, the professional grounds for anticipating harm and the limits of the prohibition justify withholding an exception even for a willing child who reports improvement.
 
