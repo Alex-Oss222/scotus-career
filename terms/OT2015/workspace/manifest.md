@@ -27,14 +27,14 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2015-10-27 | OT_2015CHUNK1 | Stein v. Alabama Secretary of State + | 13-15556 | MERITS | Merits decision | Completed: stein-v-alabama-secretary-of-state_merits_2015-10-27.md | 5 |
 | 2015-11-09 | OT_2015CHUNK1 | Mullenix v. Luna | 14-1143 | MERITS | Per curiam decision | Completed: mullenix-v-luna_merits_2015-11-09.md | 6 |
 | 2015-11-16 | OT_2015CHUNK1 | Markadonatos v. Village of Woodridge + | 12-2619 | MERITS | Merits decision | Completed: markadonatos-v-village-of-woodridge_merits_2015-11-16.md | 7 |
-| 2015-11-23 | OT_2015CHUNK2 | Vermont Right to Life Committee, Inc. v. Sorrell + | 12-2904 | MERITS | Merits decision | Open | 8 |
-| 2015-12-01 | OT_2015CHUNK2 | OBB Personenverkehr AG v. Sachs | 13-1067 | MERITS | Merits decision | Open | 9 |
-| 2015-12-03 | OT_2015CHUNK2 | Kurtz v. Verizon New York, Inc. + | 13-3900 | MERITS | Merits decision | Open | 10 |
-| 2015-12-08 | OT_2015CHUNK2 | Shapiro v. McManus | 14-990 | MERITS | Merits decision | Open | 11 |
-| 2015-12-10 | OT_2015CHUNK2 | Kobach v. U.S. Election Assistance Commission + | 14-3062; 14-3072 | MERITS | Merits decision | Open | 12 |
-| 2015-12-11 | OT_2015CHUNK2 | Sierra Club v. ICG Hazard, LLC + | 13-5086 | MERITS | Merits decision | Open | 13 |
-| 2015-12-14 | OT_2015CHUNK2 | White v. Wheeler | 14-1372 | MERITS | Per curiam decision | Open | 14 |
-| 2015-12-14 | OT_2015CHUNK2 | DIRECTV, Inc. v. Imburgia | 14-462 | MERITS | Merits decision | Open | 15 |
+| 2015-11-23 | OT_2015CHUNK2 | Vermont Right to Life Committee, Inc. v. Sorrell + | 12-2904 | MERITS | Merits decision | Completed: vermont-right-to-life-committee-inc-v-sorrell_merits_2015-11-23.md | 8 |
+| 2015-12-01 | OT_2015CHUNK2 | OBB Personenverkehr AG v. Sachs | 13-1067 | MERITS | Merits decision | Completed: obb-personenverkehr-ag-v-sachs_merits_2015-12-01.md | 9 |
+| 2015-12-03 | OT_2015CHUNK2 | Kurtz v. Verizon New York, Inc. + | 13-3900 | MERITS | Merits decision | Completed: kurtz-v-verizon-new-york-inc_merits_2015-12-03.md | 10 |
+| 2015-12-08 | OT_2015CHUNK2 | Shapiro v. McManus | 14-990 | MERITS | Merits decision | Completed: shapiro-v-mcmanus_merits_2015-12-08.md | 11 |
+| 2015-12-10 | OT_2015CHUNK2 | Kobach v. U.S. Election Assistance Commission + | 14-3062; 14-3072 | MERITS | Merits decision | Completed: kobach-v-u-s-election-assistance-commission_merits_2015-12-10.md | 12 |
+| 2015-12-11 | OT_2015CHUNK2 | Sierra Club v. ICG Hazard, LLC + | 13-5086 | MERITS | Merits decision | Completed: sierra-club-v-icg-hazard-llc_merits_2015-12-11.md | 13 |
+| 2015-12-14 | OT_2015CHUNK2 | White v. Wheeler | 14-1372 | MERITS | Per curiam decision | Completed: white-v-wheeler_merits_2015-12-14.md | 14 |
+| 2015-12-14 | OT_2015CHUNK2 | DIRECTV, Inc. v. Imburgia | 14-462 | MERITS | Merits decision | Completed: directv-inc-v-imburgia_merits_2015-12-14.md | 15 |
 | 2015-12-21 | OT_2015CHUNK3 | Justus v. Colorado + | 12SC906 | MERITS | Merits decision | Open | 16 |
 | 2016-01-05 | OT_2015CHUNK3 | Motorola Mobility LLC v. AU Optronics Corp. + | 14-8003 | MERITS | Merits decision | Open | 17 |
 | 2016-01-12 | OT_2015CHUNK3 | Hurst v. Florida | 14-7505 | MERITS | Merits decision | Open | 18 |
