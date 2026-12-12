@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Civil Rights
 
@@ -2368,6 +2368,35 @@ Section 14-02.1-03(1)'s emergency exception excuses that subsection's ordinary r
 - City of Los Angeles v. Heller, 475 U.S. 796 (1986): applies to a derivative theory resting solely on constitutionally reasonable force; it does not supply a universal bar to a distinct municipal wrong.
 - Leatherman v. Tarrant County Narcotics Intelligence and Coordination Unit, 507 U.S. 163 (1993): preserves ordinary municipal pleading and distinct Rule 56 proof; it neither relaxes Monell/Canton elements nor supplies personal immunity to a municipality.
 
+### Deliberate use of force against a pretrial detainee
+
+#### Kingsley v. Hendrickson, 576 U.S. 389 (2015) — detainee force
+
+**Docket or dockets:** No. 14-6368.
+**Decided:** June 22, 2015.
+
+##### What must a pretrial detainee prove about an officer’s deliberate use of force?
+
+**Holding:** A pretrial detainee must prove by a preponderance of the evidence that the officer purposely or knowingly applied force and that the amount of force was objectively unreasonable. The Fourteenth Amendment does not require proof that the officer intended the injury, intended to punish, or recognized that the force was excessive.
+
+**Proposition-level authority:** Breyer, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan, Part I.
+
+**Material application:** Assess each officer’s conduct from the perspective of a reasonable officer on the scene, with the knowledge available then and due allowance for institutional discipline. The need and amount of force, the seriousness of the security problem, reasonably perceived danger, active resistance, efforts to temper the response and injury may bear on excess. A justified transfer did not itself justify all force used after the detainee was restrained.
+
+**Limits and questions not reached:** Accidental or merely negligent force does not suffice. Whether recklessness about applying the force itself would suffice remains open.
+
+**Treatment of earlier authority:** *Bell v. Wolfish* bars pretrial punishment and reaches measures excessive in relation to a legitimate custodial end. *Graham v. Connor* supplies the officer’s contemporaneous perspective. *Daniels v. Williams* excludes negligence. *Whitley*, *Hudson* and *Wilkins* address force after conviction, *Farmer* addresses disregard of a known risk, and *County of Sacramento v. Lewis* addresses a rapidly unfolding pursuit. None adds a subjective punishment element to deliberate force before trial.
+
+##### Did the jury instruction require an additional showing of subjective recklessness?
+
+**Holding:** The charge erroneously required reckless disregard of the detainee’s rights or safety as well as objectively excessive force. Inviting the jury to weigh objective circumstances elsewhere in the charge left that additional element in place.
+
+**Proposition-level authority:** Breyer, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan, Part II. Six voted to vacate the judgment as to both officers.
+
+**Limits and questions not reached:** Kingsley preserved the objection to the recklessness requirement but acquiesced in the separate revised instruction on harm.
+
+For the appellate prejudice inquiry in *Kingsley*, No. 14-6368, June 22, 2015, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-must-decide-whether-the-erroneous-instruction-prejudiced-kingsley-as-to-each-officer).
+
 ### Equal athletic opportunity and sex-conscious restructuring
 
 #### Kelley v. Board of Trustees of the University of Illinois
@@ -2463,6 +2492,27 @@ Section 14-02.1-03(1)'s emergency exception excuses that subsection's ordinary r
 **Treatment of earlier authority:**
 
 - No earlier Supreme Court decision is materially extended, limited or overruled. The enacted FHA coverage and occupancy exception supply the controlling distinction.
+
+### Causal disparate impact in housing and covered real-estate transactions
+
+#### Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc., 576 U.S. 519 (2015)
+
+**Docket or dockets:** No. 13-1371.
+**Decided:** June 25, 2015.
+
+##### May a housing practice violate the Fair Housing Act through its effects without proof of discriminatory intent?
+
+**Holding:** An aggrieved person may sue under §3613 for an identifiable practice that, without adequate justification, makes housing unavailable because of race under §3604(a), including by perpetuating segregation, or causes racial discrimination in the availability, terms or conditions of a covered residential real-estate-related transaction under §3605(a). The claimant must connect the prohibited effect to a practice the defendant controls. A racial imbalance alone does not establish causation. Relief must remove the proved barrier, respect legitimate housing objectives and use race-neutral means wherever possible.
+
+**Proposition-level authority:** Kennedy for the Court, joined throughout by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Differences in the rates at which Texas approved tax-credit units in different neighborhoods raised a question about a particular allocation practice. Standing alone they did not separate the effect of Texas’s discretionary choices from statutory preferences, sites selected by developers or the preexisting distribution of housing.
+
+**Limits and questions not reached:** The Act preserves reasonable governmental maximum-occupancy restrictions, appraisals based on factors other than protected characteristics, and action based on a conviction for illegal manufacture or distribution of a controlled substance. Review was limited to statutory cognizability. The Court did not decide liability or independently review the Fifth Circuit’s allocation of proof.
+
+**Operative remedy or transition:** Affirmed, 6–3, leaving the Fifth Circuit’s reversal of the liability judgment and its remand in force. Under the 2013 HUD rule applicable there, ICP must first prove that Texas’s identified practice caused or predictably will cause a discriminatory effect. Texas must then prove the practice necessary to a substantial, legitimate, nondiscriminatory interest. ICP can still prevail by proving a less discriminatory alternative that serves that interest. The district court must decide liability and any relief on that record.
+
+**Treatment of earlier authority:** *Griggs* and *Smith* support reading consequences-oriented language to reach the effect of a particular practice. *Meacham* allocates proof on an age-statute defense specific to that law. *Ricci* distinguishes removing an identified barrier from adjusting outcomes by race. *Cuyahoga Falls* requires intent for the constitutional claim and did not decide the withdrawn statutory claim.
 
 ### Governmental racial classifications
 
@@ -4741,6 +4791,52 @@ For this case’s other questions, see First Amendment (Private association requ
 
 For the continuing tax controversy and the House group’s role, see [Federal Courts: Justiciability](../HOLDINGS.md#may-the-united-states-seek-review-of-an-unpaid-refund-judgment-while-agreeing-with-the-taxpayer-that-it-should-be-affirmed). For the estate-tax disposition, see [Federal Taxation](../HOLDINGS.md#was-windsor-entitled-to-the-estate-tax-refund-for-property-passing-to-her-as-the-surviving-spouse).
 
+### Civil marriage licensing and recognition for same-sex couples
+
+#### Obergefell v. Hodges, 576 U.S. 644 (2015)
+
+**Docket or dockets:** Nos. 14-556, 14-562, 14-571 and 14-574.
+**Decided:** June 26, 2015.
+**Companion or consolidated matters:** No. 14-556 (*Obergefell* and *Henry*, Ohio), No. 14-562 (*Tanco v. Haslam*, Tennessee), No. 14-571 (*DeBoer v. Snyder*, Michigan), and No. 14-574 (*Love* and *Bourke v. Beshear*, Kentucky) arose from six appeals decided together by the Sixth Circuit.
+
+See also relief for denial of marriage licenses and recognition in [Federal Courts: Immunities and Remedies](../HOLDINGS.md#which-officials-and-proceedings-the-decrees-reach-in-the-four-licensing-and-recognition-cases).
+
+##### Whether the Fourteenth Amendment requires equal access to a civil marriage license for same-sex couples
+
+**Holding:** A State that licenses civil marriages must license otherwise eligible same-sex couples on equal terms. Equal protection requires the State to show that its deliberate classification by sexual orientation substantially advances an actual, important governmental objective. This requirement applies without proof of hostile motive. Michigan and Kentucky failed to justify excluding these couples.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part I, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Kagan (seven).
+
+**Independent alternative holding:** The Fourteenth Amendment’s guarantee of liberty independently protects the individual choice of an otherwise eligible same-sex spouse. A categorical bar directly and substantially burdens entry into marriage and requires a close fit with a sufficiently important state interest. Neither State established that fit.
+
+**Proposition-level authority for alternative holding:** Sotomayor’s opinion, Part III, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Kagan (six).
+
+**Material application:** Withholding a license from one couple does not induce other parents to marry. The States license different-sex couples regardless of reproductive plans and deny the security of marriage to families already raising children. Private cohabitation and the possibility of travel cannot secure the legal relationship at home.
+
+**Treatment of earlier authority:** *Shahar v. Bowers* supplies intermediate scrutiny of deliberate sexual-orientation classifications. *Diaz v. Brewer* applied it to a deliberate marital-status proxy, and the statutes here draw the line directly. *Lofton* requires a connection between the exclusion and child welfare. *Romer v. Evans* continues to prohibit disadvantage for its own sake, but *Shahar* does not require a finding of such purpose. *Citizens for Equal Protection v. Bruning* protected access to ordinary legislation for nonmarital protections and left the marriage question open. *Loving v. Virginia* locates choice of spouse in the individual. *Zablocki v. Redhail* requires close justification for a substantial barrier. *Turner v. Safley* recognizes marriage’s legal and personal significance apart from procreation. *Washington v. Glucksberg* requires careful identification of the claimed liberty, here the already protected civil institution. *Lawrence v. Texas* left official marital status unresolved.
+
+##### Whether a State must recognize a lawful out-of-state marriage and give effect to its civil incidents when the spouses are of the same sex
+
+**Holding:** Equal protection requires a State to recognize a marriage lawful where celebrated on the same terms as other lawful marriages when its sole objection is that the spouses are of the same sex. Recognition extends to marital rights, obligations and official records, even if the couple never applied for a local license. The States failed to show how categorical nonrecognition substantially serves child welfare.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part II, joined by the same seven Justices as Part I.
+
+**Independent alternative holding:** The liberty to maintain a lawful marriage independently forbids the State from categorically erasing its status or withholding its legal incidents because the spouses are of the same sex. This direct and substantial interference reaches couples who moved after marrying as well as residents who married elsewhere. Offering a new license leaves the existing relationship unprotected.
+
+**Proposition-level authority for alternative holding:** Sotomayor’s opinion, Part IV, joined by the same six Justices as Part III.
+
+**Limits and questions not reached:** Independently justified qualifications for particular benefits remain enforceable. The duties govern civil officials. Private religious solemnization and neutral impediments to marriage were outside the decision.
+
+**Treatment of earlier authority:** *United States v. Windsor* applied heightened scrutiny to categorical federal nonrecognition. Its reasoning about withdrawn marital incidents applies to state refusals while preserving independent benefit conditions. Its separate ordinary-review holding concerns the federal disability. *Loving*, *Zablocki* and *Turner* protect the exercise of the choice of spouse, including continued legal status and family obligations.
+
+##### What force Baker v. Nelson retains on licensing and whether its dismissal decided interstate recognition
+
+**Holding:** *Baker v. Nelson* is overruled insofar as its summary merits dismissal sustained a categorical bar on licensing same-sex couples. The dismissal concerned a license and never decided whether a State must recognize an existing lawful marriage.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part V, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Kagan (seven).
+
+**Treatment of earlier authority:** *Hicks v. Miranda* accords summary merits dismissals precedential force subject to doctrinal developments. *Mandel v. Bradley* limits their reach to issues necessarily decided. The intervening marriage decisions and *Shahar* displaced the premises for retaining *Baker* on licensing.
+
 ### Arrest force and qualified immunity
 
 #### Smith v. Mattox
@@ -6244,6 +6340,37 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 **Limits and questions not reached:** The case decides the preserved civil challenges and no criminal prosecution, notice or mental-state defense. No separate abandoned strict-scrutiny or procedural-due-process claim is revived; the local claims settled with prejudice stay closed. No individual conviction-relief entitlement, never-lost-rights construction or universal firearms disability is established.
 
 For the other questions in Hiley v. Barrett, decided 1998-10-09, Eleventh Circuit No. 97-9006; 155 F.3d 1276. No separately established Supreme Court docket., see Federal Courts, Constitutional Structure.
+
+### State restoration classifications and continuing domestic-violence disqualification
+
+#### Chovan v. United States — equal protection and the right to keep arms
+
+**Docket or dockets:** Judgment below, 735 F.3d 1127 (9th Cir. 2013).
+**Decided:** May 18, 2015.
+
+For the statutory restoration exception in Chovan, see [Criminal Procedure](../HOLDINGS.md#does-expiration-of-a-state-firearm-disability-restore-civil-rights-the-misdemeanant-never-lost).
+
+##### May Congress recognize state restoration of civil rights when other offenders never lost those rights?
+
+**Holding:** Congress may give effect to a convicting jurisdiction’s formal decision to relieve the consequences of a conviction. Differences between States and between offenses in opportunities for restoration are rational, including where one person may regain lost rights and another has kept those rights throughout.
+
+**Proposition-level authority:** Part II of Breyer’s opinion, joined by all eight Associates. Stone-Zsela concurred only in the disposition of the equality objection, rejected 9–0.
+
+**Treatment of earlier authority:** Hiley v. Barrett sustains the federal decision to respect differing state mechanisms for removing conviction disabilities.
+
+##### Does the Second Amendment permit continued disqualification on the record of Chovan’s domestic-violence misdemeanor?
+
+**Holding:** Section 922(g)(9) has constitutional applications and survives the facial challenge. For an individual challenge involving ordinary possession in the home, the Government must justify the substantial restriction by an important objective and a substantial fit that avoids unnecessary suppression of protected conduct. The proven domestic-violence conviction and evidence that such assaults can recur and turn lethal when a gun is available justified continued disqualification on this record.
+
+**Proposition-level authority:** All nine rejected facial invalidation. Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan joined Breyer’s Part III throughout and upheld application to Chovan, 6–3.
+
+**Material application:** A restriction limited to a victim’s presence would leave the gun accessible. Fourteen years after one conviction, Chovan offered employment, no second conviction, general recidivism estimates and the expiration of the state restriction. These did not establish sustained rehabilitation distinguishing him from the risk shown for the statutory class.
+
+**Limits and questions not reached:** Concrete proof of changed circumstances may distinguish a future individual case. The Court did not find that Chovan committed the disputed 2010 assault.
+
+**Operative remedy or transition:** The Ninth Circuit is affirmed. The conditional conviction and five years of probation on Count One stand, without a remand for evidence on the individual challenge.
+
+**Treatment of earlier authority:** Wright ties the justification required to the protection and practical burden at stake. Heller protects ordinary defensive arms in a qualified resident’s home. Skoien’s evidence on recurring domestic violence and lethal escalation also bears on this application after probation. Barton recognizes that concrete evidence of changed circumstances may support an individual challenge.
 
 ### Punitive eligibility turns on culpability toward federal rights, not an additional egregious act
 
@@ -7910,6 +8037,23 @@ For Tuan Anh Nguyen v. INS, June 11, 2001, No. 99-2071, on severance, the former
 
 **Treatment of earlier authority:** Virginia’s demanding substantial-fit review is applied without changing its scrutiny level. Miller’s fragmented merits outcome is not converted into a governing rule. Fiallo retains its admission-preference holding without a general extension to these citizenship conditions.
 
+### Sex equality in derivative citizenship through a sole parent
+
+#### Pierre v. Holder — equal access to the sole-parent benefit
+
+**Docket or dockets:** Second Circuit No. 10-2131-ag, 738 F.3d 39 (2013).
+**Decided:** February 24, 2015.
+
+##### Whether the sole-parent citizenship benefit may exclude a qualifying unmarried father
+
+**Holding:** The Fifth Amendment requires access to the existing sole-parent benefit for an otherwise eligible child who proves that the child’s unmarried naturalized father was a legally recognized parent and alone held enforceable parental rights during the qualifying period. Reliable proof of parentage and protection of another parent’s rights are important interests. Once sole legal parenthood is established, a sex distinction no longer substantially advances either interest.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, Parts II and III, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five).
+
+**Limits and questions not reached:** The comparison is with a mother whose child has no second legal parent. Sole physical custody or the other parent’s indifference cannot establish eligibility if both retain legal rights. The Court did not determine Pierre’s nationality. See Immigration for the [statutory remedy and nationality determination](../HOLDINGS.md#how-a-court-must-determine-nationality-under-the-extended-sole-parent-provision).
+
+**Treatment of earlier authority:** *United States v. Virginia* and *Tuan Anh Nguyen v. INS* require a substantial fit between a sex classification and its actual objective. *Clark v. Jeter* requires substantial fit for a classification burdening children of unmarried parents. *Fiallo v. Bell* concerned admission preferences rather than recognition of existing citizenship.
+
 ### Deliberate deprivation of meaningful exercise in prison
 
 #### Delaney v. DeTella
@@ -8669,6 +8813,33 @@ For Cuyahoga Falls v. Buckeye Community Hope Foundation, March 25, 2003, No. 01-
 **Treatment of earlier authority:**
 
 - Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A., 530 U.S. 1, supplies the source-specific approach that gives enacted actor and remedy conditions independent effect; its bankruptcy holding is unchanged.
+
+### Private interception of addressed wireless communications
+
+#### Google Inc. v. Joffe
+
+**Docket or dockets:** Judgment below, 746 F.3d 920 (9th Cir. 2013) (amended opinion).
+**Decided:** April 21, 2015.
+
+##### Does access to an unencrypted Wi-Fi network establish public access to the contents of another user’s messages?
+
+**Holding:** The exception in 18 U.S.C. §2511(2)(g)(i) turns on whether the transmitting system was configured to give the general public ready access to the particular electronic communication. The ability to detect or join the network and the absence of encryption do not establish that exception. Capturing and reconstructing addressed packets with a device while they are being transmitted adequately alleges acquisition of contents in transit.
+
+**Proposition-level authority:** Part I of Kagan’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The complaint allegations do not establish liability. Each claimant must prove intentional interception and the conditions for a civil remedy under §2520. Google may dispute acquisition or intent, prove consent or actual public configuration, and raise other preserved defenses.
+
+**Treatment of earlier authority:** Konop v. Hawaiian Airlines distinguishes interception during transmission from subsequent access to storage. Bartnicki v. Vopper concerned a lawful downstream recipient who did not participate in the interception.
+
+##### Does the Wiretap Act’s special definition of public accessibility for radio communications apply to these addressed packets?
+
+**Holding:** Privately addressed e-mails and web requests between a computer and its access point retain their character as individual electronic exchanges when radio waves carry part of the route. The technical definition in §2510(16) therefore does not govern those packets. They are governed by the actual public-configuration inquiry in §2511(2)(g)(i).
+
+**Proposition-level authority:** Part II of Kagan’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor (seven).
+
+**Operative remedy or transition:** All nine affirmed the denial of dismissal and remanded the civil claims for further proceedings.
+
+**Treatment of earlier authority:** In re Askin applied the statutory category for the particular cordless-telephone link intercepted under the law then in force. Yamaha Motor Corp. v. Calhoun permits review of the certified order denying dismissal.
 
 ### Litigation use of motor-vehicle records to contact prospective clients
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Environmental Law
 
@@ -373,6 +373,64 @@ For review of EPA’s contemporaneous reasons, see [Administrative Law](../HOLDI
 **Operative remedy or transition:** Reverse the vacatur in both cases and remand with instructions to deny the challenges to EPA’s approval. Arizona’s program remains effective.
 
 **Treatment of earlier authority:** *Department of Transportation v. Public Citizen* connects environmental responsibility to the agency’s preventive authority. The court must first determine from the governing statutes whether the agency has that authority.
+
+### Delta smelt consultation and alternatives for operating water projects
+
+#### State Water Contractors v. Jewell and Stewart & Jasper Orchards v. Jewell — consultation and operating measures
+
+**Docket or dockets:** Nos. 14-402 and 14-377, respectively.
+**Decided:** June 27, 2015.
+**Companion or consolidated matters:** Two petitions from *San Luis & Delta-Mendota Water Authority v. Jewell*, 747 F.3d 581 (9th Cir. 2014), concerning the same 2008 biological opinion.
+
+For record review and consultation handbook, see [Administrative Law](../HOLDINGS.md#when-may-a-court-use-evidence-outside-the-consultation-record-to-review-the-services-biological-opinion).
+
+##### What must a reasonable and prudent alternative to the proposed water-project operations accomplish?
+
+**Holding:** Under Endangered Species Act §7 and the 2008 consultation regulation, the alternative must be capable of implementation consistently with the action’s intended purpose, lie within the action agency’s legal authority and jurisdiction, be economically and technologically feasible, and in the Service Director’s judgment avoid likely jeopardy to the species or destruction or adverse modification of its critical habitat. The basis for each condition must be discernible in the administrative record. The Service need not issue separate findings or put them all in the biological opinion.
+
+**Proposition-level authority:** Kagan’s opinion, Part I, unanimous.
+
+**Material application:** In No. 14-402, lost deliveries and agricultural income matter insofar as they bear on project purpose or the operators’ ability to implement the alternative. Section 7 does not require the Service to balance all downstream losses against protection of the species.
+
+**Treatment of earlier authority:** *National Association of Home Builders v. Defenders of Wildlife* confines consultation to federal discretionary action. *Bennett v. Spear* permits economically injured water users to challenge the completed biological opinion under the APA and distinguishes the economic inquiry Congress required for critical-habitat designation.
+
+##### Did the best-available-data requirement compel population adjustment of fish recovered at the export pumps in No. 14-402?
+
+**Holding:** The Service could use absolute salvage counts to evaluate losses at the pumps in an already depleted population and set Old and Middle River flow limits. A court cannot require adjustment by estimated population when that ratio answers a different question and introduces uncertainty about abundance.
+
+**Proposition-level authority:** Kagan’s opinion, Part II-A, unanimous.
+
+**Material application:** Salvage counts measured observed recoveries rather than total mortality or the share of the population lost. The Service combined the scattered flow and recovery data with particle tracking, fish-distribution, turbidity and survey evidence, then used weekly monitoring to choose flows within the range. It did not claim a unique threshold from the plots.
+
+##### What supported the September and October salinity targets in No. 14-402?
+
+**Holding:** The Service reasonably explained the choice of monthly average X2 positions at or seaward of 74 kilometers in September and October after wet years and 81 kilometers after above-normal years. It had to connect those targets to usable fall habitat under the best available data, without proving that every adjacent location would fail.
+
+**Proposition-level authority:** Kagan’s opinion, Part II-B, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** X2 locates near-bottom salinity of two parts per thousand by distance from the Golden Gate Bridge. Observed habitat, historical wet-year variability, outflow and salinity, and monitoring stations supported the westward targets despite systematic differences between reconstructed conditions and projected operations. Monitoring, peer review and adjustment supplemented reasons already given.
+
+##### Did the consultation record show that the operators could implement the alternative in No. 14-377?
+
+**Holding:** The record showed that storage and deliveries could continue, the operators had discretion over pumping and releases, existing facilities and monitoring could implement changes, and the combined flow and habitat measures would avoid jeopardy and adverse modification. The Service met all four regulatory conditions despite reduced deliveries.
+
+**Proposition-level authority:** Kagan’s opinion, Part III-A, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** Comparable interim operations for nearly a year, the operators’ comments and responsive revisions supported feasibility. Interim operations did not test every component in every type of water year, and Reclamation sought refinement of fall habitat and tidal restoration.
+
+**Treatment of earlier authority:** The Fourth Circuit’s decision in *Dow AgroSciences* required a genuine showing of feasibility for regulated applicants. The operators’ experience and the changes made here supplied affirmative support.
+
+##### Did later legislation give the Service authority to accept jeopardy because of downstream costs in No. 14-377?
+
+**Holding:** The requirement of an implementable alternative and the separate statutory exemption process leave §7’s ordinary priority for avoiding jeopardy in force. Downstream economic loss does not empower the consulting Service to dispense with that duty.
+
+**Proposition-level authority:** Kagan’s opinion, Part III-B, unanimous. Seven joined Part IV in full. Scalia and Thomas joined in preserving the separate NEPA disposition.
+
+**Operative remedy or transition:** Both judgments were affirmed. The 2008 biological opinion and challenged measures remain in effect. The separate Ninth Circuit mandate calls for an environmental impact statement by Reclamation for adoption and implementation and imposes no separate duty on the Service for issuing the opinion.
+
+**Limits and questions not reached:** The grants did not reach the independent NEPA judgment, the incidental-take statement, indirect effects or compensation claims. Under 50 C.F.R. §402.16, reinitiation requires retained or legally authorized federal discretion or control and one of four triggers: authorized take is exceeded, new information reveals previously unconsidered effects, a change in the action causes such an effect, or a newly listed species or newly designated critical habitat may be affected.
+
+**Treatment of earlier authority:** *TVA v. Hill* continues to require avoidance of jeopardy despite substantial project costs.
 
 ### CERCLA liability for pesticide sales and division of cleanup costs
 
@@ -749,6 +807,35 @@ For the weight given to EPA’s project memorandum, see [Administrative Law](../
 **Operative remedy or transition:** Reversed and remanded in both cases to give effect to the district court’s judgment sustaining the tailings permit, the dependent Cascade Point terminal permit and the Forest Service’s mining-plan decision against this challenge. The outlet remains governed by its separate EPA permit.
 
 **Treatment of earlier authority:** *Arkansas v. Oklahoma* requires compliance with standards applicable to a permitted discharge. There a §402 discharge was subject to downstream water-quality requirements.
+
+### Withdrawal of Clean Water Act disposal-site specifications after permit issuance
+
+#### Mingo Logan Coal Co. v. Environmental Protection Agency
+
+**Docket or dockets:** No. 13-599.
+**Decided:** December 12, 2014.
+
+##### May EPA withdraw a disposal-site specification after the Corps issues a §404 dredged-or-fill permit?
+
+**Holding:** The Corps’s site choice under Clean Water Act §404(b) remains subject to §404(c) after issuance. The EPA Administrator may prohibit specification of a defined area, deny or restrict its use for specification, or withdraw an existing specification upon determining that discharge there will have an unacceptable adverse effect on municipal water supplies, shellfish beds and fishery areas including spawning and breeding grounds, wildlife, or recreational areas. No newly discovered harm is required.
+
+**Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
+
+**Material application:** The Administrator must provide notice and opportunity for public hearings, consult the Secretary of the Army before making the determination, and publish written findings and reasons. EPA found unacceptable wildlife effects from future disposal at the two named branches.
+
+**Treatment of earlier authority:** Coeur Alaska preserves the Corps’s authority to issue fill permits and EPA’s authority to protect designated sites. Arkansas v. Oklahoma addressed §402 downstream water-quality standards and supplies no deadline under §404(c).
+
+##### Does the permit shield or the holder’s reliance preserve authority for future disposal at a withdrawn site?
+
+**Holding:** In governmental enforcement under §309 and citizen suits under §505, §404(p) treats conduct complying with the permit when undertaken as compliance with §§301, 307 and 403. A lawful withdrawal ends authority for future disposal at the withdrawn sites. Reliance investments bear on review of EPA’s explanation for changing position and impose no time limit on its statutory power.
+
+**Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The adequacy of EPA’s findings and explanation was outside the statutory judgment under review. The separate September 30, 2014 judgment on the administrative-record challenge remained in its own proceeding.
+
+**Operative remedy or transition:** The 2013 statutory judgment was affirmed. The 2007 permit no longer authorizes future disposal in Pigeonroost Branch, Oldhouse Branch or their identified tributaries. The specification for the Right Fork of Seng Camp Creek and its tributaries survives. The rest of the permit remains operative wherever usable.
+
+**Treatment of earlier authority:** Under FCC v. Fox Television Stations, ordinary reasoned-decision review requires an agency changing position to address contrary material factual premises and serious reliance interests.
 
 ### CERCLA contribution before enforcement litigation
 
@@ -1201,6 +1288,28 @@ For severability of the mercury standards, see [Federal Courts: Immunities and R
 
 **Treatment of earlier authority:** *Massachusetts v. EPA* requires EPA to use the statutory criteria for the power it exercises. The criteria for entering this list differ from those governing removal.
 
+### Costs at the decision to regulate hazardous emissions from utilities
+
+#### Michigan v. Environmental Protection Agency, 576 U.S. 743 (2015) — threshold decision to regulate
+
+**Docket or dockets:** Nos. 14-46, 14-47 and 14-49.
+**Decided:** June 29, 2015.
+**Companion or consolidated matters:** The three consolidated petitions concern the same §112(n)(1)(A) finding.
+
+For return of the utility finding, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-relief-follows-when-epa-expressly-excluded-cost-as-irrelevant-to-its-utility-finding).
+
+##### When must EPA consider costs in deciding whether to regulate power-plant emissions under Clean Air Act §112?
+
+**Holding:** Before finding regulation of electric utility steam generating units appropriate under §112(n)(1)(A), EPA must consider material regulatory burdens and explain their significance in light of the hazards to be addressed. Burdens include compliance expense and may include adverse health or environmental effects. EPA chooses the method and weight and may consider serious harms qualitatively. Neither formal cost-benefit analysis nor a numerical excess of benefits over costs is required.
+
+**Proposition-level authority:** Roberts’s opinion for the Court, joined by Stone-Zsela, Scalia, Kennedy and Thomas.
+
+**Material application:** The study of hazards remaining after other Clean Air Act requirements addresses the need for protection. The separate mercury study’s express cost inquiry does not exhaust the appropriate-finding inquiry. Later choices about source classes and controls above the statutory floor cannot take the place of considering the burdens while entry into the program is still open. EPA cannot waive the floor for cost once a utility is subject to it.
+
+**Limits and questions not reached:** The grant did not reach the independent necessity finding, the individual emission limits or the consequences of judicially setting aside a listing.
+
+**Treatment of earlier authority:** *Whitman v. American Trucking Associations* excludes implementation cost from the different statutory task of setting ambient standards by health and welfare criteria. *Entergy Corp. v. Riverkeeper* permits cost consideration under a cooling-water technology standard. The utility provision makes consideration of material burdens mandatory at entry.
+
 ### Review of the startup, shutdown and malfunction exemption
 
 For the time to challenge a Clean Air Act exemption after EPA removes a binding plan requirement, see [*American Chemistry Council v. Sierra Club*, No. 09-495, decided June 24, 2010](../HOLDINGS.md#when-does-withdrawal-of-a-binding-safeguard-start-a-new-period-for-review-of-an-older-clean-air-act-exemption), under Federal Courts.
@@ -1278,6 +1387,25 @@ For enforcement-stage review and the fair-notice reservation, see [Federal Court
 
 For proprietary standing and the State’s additional territorial interest, see [Federal Courts: Justiciability](../HOLDINGS.md#standing-to-challenge-federal-inaction-contributing-to-loss-of-coastal-land), this case, No. 05-1120, April 2, 2007.
 
+### Federal fuel controls and congressional authorization of state discrimination
+
+#### Rocky Mountain Farmers Union v. Corey — scope of Clean Air Act permission
+
+**Docket or dockets:** Ninth Circuit Nos. 12-15131 and 12-15135, 730 F.3d 1070 (2013).
+**Decided:** May 18, 2015.
+
+For the underlying interstate-commerce rulings in Corey, see [Constitutional Structure](../HOLDINGS.md#do-californias-regional-ethanol-defaults-discriminate-on-their-face).
+
+##### Does the Clean Air Act authorize California to impose fuel restrictions otherwise forbidden by the Commerce Clause?
+
+**Holding:** Clean Air Act §211(c)(4)(B) allows California to impose certain fuel controls despite the federal limit on state regulation. Congressional authorization for an otherwise unconstitutional burden on interstate commerce must be unmistakably clear. Permission to regulate this subject supplies no blanket authorization to discriminate against interstate producers.
+
+**Proposition-level authority:** Part V of Roberts’s opinion, joined by all eight Associates. Stone-Zsela agreed in the judgment only (9–0).
+
+**Limits and questions not reached:** The distinct federal renewable-fuel-standard preemption theory and the effect of the 2007 savings clause were outside the interlocutory judgment.
+
+**Treatment of earlier authority:** Hillside Dairy distinguishes authority to regulate a subject from congressional consent to impose an otherwise prohibited burden.
+
 ### Greenhouse gases in major-source permitting and pollution controls
 
 #### Utility Air Regulatory Group v. Environmental Protection Agency, 573 U.S. 302 (2014) — permit coverage and controls
@@ -1332,3 +1460,30 @@ For review of the underlying permit duty and the disposition of the freestanding
 **Treatment of earlier authority:** *City of Milwaukee v. Illinois* requires displacement when Congress addresses the common-law question through a regulatory program. *Massachusetts v. EPA* establishes greenhouse-gas coverage under the Act. Its motor-vehicle provision sets no limit for these stationary sources.
 
 For the separate threshold rulings in both actions, see *American Electric Power Co. v. Connecticut*, No. 10-174, June 20, 2011, Federal Courts: Justiciability, [Article III and claims for reduction of power-plant emissions](../HOLDINGS.md#what-must-owners-plead-in-each-action-seeking-reductions-in-emissions-that-threaten-their-land).
+
+### Source-state common law and permitted stationary emissions
+
+#### GenOn Power Midwest, L.P. v. Bell
+
+**Docket or dockets:** No. 13-1013.
+**Decided:** March 24, 2015.
+
+##### May residents invoke the source State’s law against emissions from a federally permitted stationary source?
+
+**Holding:** The Clean Air Act preserves a source State’s authority to enforce its own property and tort law against a stationary source for harm its emissions cause to neighboring property in that State, subject to applicable federal requirements. Federal regulation and an operating permit do not categorically bar those claims. Section 304(e) preserves other available rights and remedies. State law must supply the cause of action.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Limits and questions not reached:** Section 116 bars a state standard less stringent than an applicable standard in an effective implementation plan or under §§111 or 112. Its express exceptions concern former §119(c), (e) and (f), motor-vehicle emissions, fuels and aircraft emissions (§§7543, 7545(c)(4), 7573). The Court did not decide whether another affected State’s law could govern the Pennsylvania plant.
+
+**Treatment of earlier authority:** *International Paper v. Ouellette* distinguishes the source State’s authority under the water statute from another State’s attempt to regulate the source. The same distinction supports Pennsylvania’s authority here. *American Electric Power v. Connecticut* displaced federal common-law emissions limits and reserved the state-law question.
+
+##### When does a particular source-state duty or remedy conflict with federal air-pollution law?
+
+**Holding:** A court must identify the duty or relief sought and the federal requirement or deliberately protected choice said to conflict with it. State law yields when compliance with both is impossible or the state duty or remedy would defeat that federal requirement or choice. A permit allowing a plant to operate, without more, does not establish a conflict.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Operative remedy or transition:** The Third Circuit’s reversal of dismissal was affirmed. The residents must establish the elements of their Pennsylvania claims, including source, causation and injury, and the requirements for the relief they seek. Any proposed operational injunction requires its own comparison with the applicable federal law and permit terms. Damages for past deposits need not present the same conflict.
+
+**Treatment of earlier authority:** *Wyeth v. Levine* requires a demonstrated incompatibility. *Geier* preserves choices federal law deliberately protects. Under *Bates*, an incentive to change operations after a damages award does not itself amount to a state command to make a specified change.

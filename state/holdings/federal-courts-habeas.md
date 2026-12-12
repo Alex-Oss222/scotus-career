@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Federal Courts: Habeas and Collateral Review
 
@@ -501,6 +501,71 @@ Under the then-operative paragraph (9), an ex parte finding that investigative, 
 
 **Treatment of earlier authority:** *Mayle v. Felix* governs relation back to a timely claim’s operative facts. *Gonzalez v. Crosby* distinguishes a challenge to a federal proceeding’s integrity from a renewed custody claim. Under *Lindh v. Murphy*, the chapter 153 amendments governing merits and factual review did not attach to Clair’s petition pending on April 24, 1996, absent established chapter 154 qualification. A change of counsel in 2005 did not alter that rule. A separate later proceeding can have its own effective-date rule.
 
+#### Christeson v. Roper, 574 U.S. 373 (2015)
+
+**Docket or dockets:** No. 14-6873.
+**Decided:** January 20, 2015.
+
+##### Whether the denial of replacement capital habeas counsel is independently reviewable
+
+**Holding:** A final order denying substitution under 18 U.S.C. §3599 is independently appealable under 28 U.S.C. §1291 without a certificate of appealability. The Supreme Court has jurisdiction under §1254(1) to review the resulting appellate judgment.
+
+**Proposition-level authority:** Per curiam, Part I, joined by Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan (seven).
+
+**Material application:** The earlier refusal of a certificate for the 2007 federal habeas dismissal concerned a different judgment.
+
+**Treatment of earlier authority:** Harbison v. Bell distinguishes a final representation order from a final order disposing of a habeas petition, for which §2253(c) governs certification.
+
+##### Whether the renewed motion qualified as Christeson’s own request for substitution
+
+**Holding:** Section 3599(e) permits either appointed counsel or the prisoner to request replacement. Through authorized counsel, Christeson made the renewed motion in his own name. Earlier proceedings in which the lawyers had acted as friends of the court did not foreclose that request.
+
+**Proposition-level authority:** Per curiam, Part I, joined by Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan (seven).
+
+**Material application:** Permission to file the motion did not establish client instructions. Counsel represented that Christeson had authorized it. His notarized May consent and June correspondence corroborated the representation independently of the August retainer limited to an earlier appeal.
+
+##### Whether appointed lawyers must be replaced when their defended conduct is central to a potential challenge to a federal time bar
+
+**Holding:** The interests of justice require similarly qualified independent counsel where existing capital habeas counsel cannot independently investigate and present a potentially viable attack on a federal procedural judgment because they would have to examine conduct they have defended. The prisoner need not first establish misconduct, abandonment, or entitlement to tolling or reopening.
+
+**Proposition-level authority:** Per curiam, Part II, joined on the disabling conflict and mandatory substitution by Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan (eight).
+
+**Material application:** The lawyers filed 117 days late, identified themselves to the state court as necessary witnesses on tolling, and defended their deadline calculation in federal court. The submissions established the conflict and legally available work for another lawyer. The court of appeals erred in sustaining the refusal to replace them.
+
+**Treatment of earlier authority:** Martel v. Clair requires an informed interests-of-justice determination, reviewed for abuse of discretion. Timing and cause, the extent of the breakdown, the prisoner’s responsibility and the work available to a replacement bear on that inquiry. If authorization, conflict or available work remains materially disputed, the judge may consult the prisoner, receive declarations or take limited testimony. Unlike the investigation proposed in Clair, this one concerned an available procedural motion. Burden v. Zant precludes deference to a finding the lower court never made. Seven joined this fuller account of the inquiry.
+
+##### Which challenge to the time-bar judgment counsel may investigate and what reopening and tolling would require
+
+**Holding:** A Rule 60 motion may attack the federal timeliness ruling that prevented adjudication of already pleaded claims. A new custody claim, new evidence offered on the merits, or a request to readjudicate the merits is subject to §2244(b), including prior appellate authorization where required. A court must separate such demands in a mixed motion. Relief under Rule 60(b)(6) requires extraordinary circumstances justifying reopening and a motion made within a reasonable time. Equitable tolling separately requires reasonable diligence and an extraordinary circumstance that actually prevented timely filing long enough to account for the delay.
+
+**Proposition-level authority:** Per curiam, Part III. Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan joined in full. Stone-Zsela joined the distinction between procedural and custody claims and the Rule 60(b)(6) and tolling requirements (eight on those propositions).
+
+**Material application:** An ordinary deadline miscalculation cannot establish the extraordinary obstacle required for tolling. A sustained failure to act or communicate may qualify on proof of its effect and duration, without formal withdrawal or bad faith. Section 2254(i) bars relief from custody based solely on collateral counsel’s ineffectiveness.
+
+**Limits and questions not reached:** Rule 60(c)(1) separately imposes a one-year limit for mistake, inadvertence, surprise or excusable neglect, newly discovered evidence that reasonable diligence would not have uncovered in time for a new-trial motion, or an opponent’s fraud, misrepresentation or misconduct. Christeson’s entitlement to tolling or Rule 60(b)(6) relief and the character and timeliness of any actual motion remain for the district court.
+
+**Treatment of earlier authority:** Gonzalez v. Crosby and Abdur’Rahman v. Bell distinguish attacks on the federal procedure from renewed attacks on custody. Holland v. Florida supplies the diligence, extraordinary-obstacle and causation requirements. Maples v. Thomas illustrates counsel’s divided interests. Its rule governing loss of an agent applies to cause for a state procedural default.
+
+##### What appointment the district court must make on return
+
+**Holding:** Under §3599(a)(2) and (e), a financially eligible prisoner challenging a death sentence is entitled to qualified representation through available postconviction proceedings, stay applications and other appropriate motions. The district court must promptly appoint similarly qualified independent counsel for Christeson on return through the Eighth Circuit. The replacement must be able to consult Christeson, investigate, obtain materials lawfully, advise him independently, and litigate any supportable procedural motion. A lawyer answerable to former counsel would not meet that requirement.
+
+**Proposition-level authority:** Per curiam, Part IV, joined on implementation by Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan (seven).
+
+**Material application:** Under §3599(c) at least one appointed lawyer must have five years’ admission to the relevant court of appeals and three years’ experience handling felony appeals there. Section 3599(d) allows another lawyer for good cause if the lawyer’s background, knowledge or experience permits proper representation in light of the penalty and the unusual complexity of the case. Lawyer selection, scheduling and actual requests for materials and services remain with the district judge.
+
+**Material judgment:** On the petition papers the Court granted leave to proceed without prepayment of fees and certiorari, summarily reversed the October 24 appellate judgment, and remanded for mandatory substitution, 8–1, Thomas dissenting. Seven directed prompt appointment on return. The January 31, 2007 time-bar judgment and Missouri’s convictions and sentences remain effective.
+
+##### When the October 28 execution stay ends and what is required for further protection
+
+**Holding:** The October 28 stay ends when the Supreme Court transmits its judgment to the court of appeals. Any further stay requires a separate application to a court with authority and an identified judicial step that execution would prevent and lawful expedition cannot preserve.
+
+**Proposition-level authority:** Per curiam, Part IV. Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan joined in full. Stone-Zsela joined the construction of the October stay’s endpoint (eight on that point).
+
+**Limits and questions not reached:** Under §2251(a)(1)–(2) pendency turns on filing a habeas application. Under §2251(a)(3), a court with jurisdiction over the habeas application may stay execution when a state prisoner under sentence of death seeks initial appointment under §3599(a)(2). That stay ends no later than 90 days after appointment, withdrawal or denial of that application. Postjudgment substitution does not restart that period. The Court granted no further stay.
+
+**Treatment of earlier authority:** McFarland v. Scott protects effective preparation for authorized capital habeas proceedings. Lonchar v. Thomas requires protection of a necessary judicial step where execution would defeat it and lawful expedition cannot suffice. In re Hill applied that rule to a pending original petition.
+
 ### Federal habeas appointments and work in state courts
 
 #### Harbison v. Bell, 556 U.S. 180 (2009)
@@ -631,6 +696,33 @@ For the duty to represent the prisoner in state clemency proceedings, see *Harbi
 **Operative remedy or transition:** The Third Circuit’s judgment denying habeas relief was affirmed.
 
 **Treatment of earlier authority:** *Williams v. Taylor* ties the legal benchmark to the merits adjudication, as *Bobby v. Dixon* applied it to a later ruling on warnings. *Cullen v. Pinholster* separately limits the evidence on review to the state-court record. *Griffith v. Kentucky* continues to govern the application of new constitutional rules on direct review.
+
+### Notice of accomplice liability on federal habeas review
+
+#### Lopez v. Smith, 574 U.S. 1 (2014)
+
+**Docket or dockets:** No. 13-946.
+**Decided:** October 6, 2014.
+
+##### Whether the prosecutor’s change of theory withdrew the notice supplied by the murder charge under clearly established federal law
+
+**Holding:** Where the information adequately charged a single murder and California treats aiders as principals, no Supreme Court holding at the time of the state adjudication required California to treat the prosecutor’s emphasis on personal commission as abandonment of accomplice liability. The late request for an aiding-and-abetting instruction therefore did not entitle Smith to a writ under 28 U.S.C. §2254(d)(1).
+
+**Proposition-level authority:** Per curiam opinion on summary reversal, joined in full by all eight Associate Justices.
+
+**Limits and questions not reached:** The Court did not decide the constitutional notice question on direct review.
+
+**Treatment of earlier authority:** Harrington v. Richter requires an application of Supreme Court law beyond fair-minded disagreement. Greene v. Fisher fixes the cutoff at the state merits decision. Cole v. Arkansas concerned affirmance on a different offense, Russell v. United States an omitted allegation identifying the inquiry at issue, In re Oliver a conviction without notice, and Lankford v. Idaho a misleading signal from the sentencing court. None established withdrawal of notice here. Under Marshall v. Rodgers, a circuit decision could not supply the missing Supreme Court rule.
+
+##### Whether the state court unreasonably determined historical facts about the charge, testimony or timing of the instruction
+
+**Holding:** Section 2254(d)(2) tests findings of historical fact against the state record. The legal sufficiency of notice conveyed by undisputed words and events belongs under §2254(d)(1). The preliminary testimony left open the participation of another person without identifying another killer, and the instruction was requested after the proof closed. Neither fact made the state court’s determination unreasonable.
+
+**Proposition-level authority:** Per curiam opinion on summary reversal, joined in full by all eight Associate Justices.
+
+**Limits and questions not reached:** The general verdict did not identify the jury’s theory. The separate claim that the evidence failed to support the accomplice instruction was outside the appeal.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment sustaining a conditional writ on the notice claim was reversed, 8–1, and the case remanded.
 
 ### Fair warning on collateral review of Michigan’s diminished-capacity ruling
 
@@ -2448,6 +2540,35 @@ The rule does not cover every nonmerits dismissal, immunize deliberate withholdi
 - Terry Williams retains only its adopted statutory propositions, separate constitutional entitlement and remedy. Neither four-Justice exclusive clause construction is imported, and its post-enactment application does not change Slack's district-law temporal premise.
 - Edwards retains the actual adequate, independent and properly applied state-default condition for an assistance claim used as cause, with its recognized excuses. It establishes no Nevada default and does not equate federal successive classification with state default.
 
+### Alternative grounds for defending a conditional writ on appeal
+
+#### Jennings v. Stephens, 574 U.S. 271 (2015)
+
+**Docket or dockets:** No. 13-7211.
+**Decided:** January 14, 2015.
+
+##### Whether defending the same conditional writ on a ground rejected below requires a cross-appeal
+
+**Holding:** On the State’s appeal, a prevailing habeas petitioner may defend the decree on a preserved ground rejected below if success would leave both parties’ enforceable rights unchanged. A cross-appeal is required to enlarge the prisoner’s relief, diminish the State’s rights or add a binding condition to the State’s options. The possible effect of a finding in later litigation does not itself alter the writ.
+
+**Proposition-level authority:** Ginsburg’s opinion on appellate procedure, joined by Scalia, Breyer, Roberts, Sotomayor, Kagan and Stone-Zsela (seven).
+
+**Material application:** The rejected challenge to counsel’s closing concession concerned the same punishment hearing. Success would leave Texas 120 days to hold a new hearing or impose a prison term authorized at the time of the offense, with release required if it took neither step. The writ imposed no instruction for argument at a future hearing.
+
+**Material judgment:** Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan voted to reverse and remand. Stone-Zsela voted to vacate and remand. Kennedy and Thomas voted to affirm. Seven required the Fifth Circuit to hear the summation ground. Whether it sustains conditional relief remains for that court under federal habeas law. The distinct mitigation questions were outside the grant.
+
+**Treatment of earlier authority:** United States v. American Railway Express Co. measures a defense by its effect on the decree. Greenlaw v. United States requires a cross-appeal to enlarge the appellee’s relief. Helvering v. Pfeiffer and Alexander v. Cosden Pipe Line Co. involved distinct liabilities or refunds that could change the amount of the judgment.
+
+##### Whether the habeas appellee needs a certificate to defend the existing decree
+
+**Holding:** Section 2253(c) requires no certificate of appealability for a prisoner who advances an alternative ground to defend the same relief against the State’s appeal.
+
+**Proposition-level authority:** Ginsburg’s opinion on appellate procedure, joined by Scalia, Breyer, Roberts, Sotomayor, Kagan and Stone-Zsela (seven).
+
+**Limits and questions not reached:** Whether a certificate is required when the prisoner must actually cross-appeal during the State’s appeal remains open.
+
+**Treatment of earlier authority:** Slack v. McDaniel applies the certificate requirement to an appeal taken by the habeas applicant.
+
 ### Federal habeas review of capital parole information
 
 #### Ramdass v. Angelone, 530 U.S. 156 (2000)
@@ -2685,6 +2806,41 @@ For the substantive due-process rule concerning a completed adjudication awaitin
 
 **Treatment of earlier authority:** *Williams v. Taylor* supplies the separate statutory barrier to relief. *Early v. Packer* and *Woodford v. Visciotti* require review of the substance of the state adjudication even when the state court did not cite the governing case.
 
+### State harmlessness decisions and lost adversarial testing during jury selection
+
+#### Davis v. Ayala, 576 U.S. 257 (2015) — collateral review
+
+**Docket or dockets:** No. 13-1428.
+**Decided:** June 18, 2015.
+
+For the right to representation at the hearings, see [Criminal Procedure](../HOLDINGS.md#when-must-defense-counsel-participate-in-a-disputed-strike-hearing), *Davis v. Ayala*, No. 13-1428, June 18, 2015.
+
+##### What burdens apply on habeas review when the state court assumed error and found it harmless?
+
+**Holding:** A state court adjudicates the claim on the merits when it assumes a constitutional violation and denies relief because the error was harmless beyond a reasonable doubt. Under 28 U.S.C. §2254(d)(1), the prisoner must show that this dispositive ruling contradicted or unreasonably applied Supreme Court law clearly established when the state court ruled. The assumed violation remains undecided. Only after the prisoner clears that threshold and establishes a preserved constitutional trial error whose effect can be assessed must the State independently prove beyond a reasonable doubt that the error did not contribute to the actual judgment.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Richter* protects reasonable disagreement and *Greene* fixes the date of clearly established law. Under *Fry* and *Glebe*, the federal court’s own doubt about harmlessness cannot clear the statutory threshold. *Brecht* retains the State’s *Chapman* burden once the error is properly reached. *O’Neal* applies it on the whole record when doubt remains, *Roy* permits assessment of an identifiable trial error, and *Coleman* applies the inquiry to the actual capital judgment.
+
+##### Was California’s determination that exclusion from the three strike hearings was harmless objectively unreasonable?
+
+**Holding:** California applied the governing harmlessness rule unreasonably when it discounted concrete rebuttal defense counsel could have offered when the trial judge decided whether to credit the prosecutor. The judge’s personal observations and other plausible explanations did not resolve the available comparisons or the judge’s expressed doubt.
+
+**Proposition-level authority:** Part II of Breyer’s opinion, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan (five).
+
+**Material application:** All seven Black or Hispanic prospective jurors at issue were struck. A seated juror, like Olanders D., described a change of mind about capital punishment. Another shared George S.’s history of applying unsuccessfully for police work. The judge questioned the prosecutor’s account of Olanders’s ability to work with others. Counsel could have tested these explanations with the questionnaires still available.
+
+**Treatment of earlier authority:** *Miller-El* and *Snyder* illustrate juror comparisons. Each postdated California’s 2000 decision and neither supplied clearly established law against which to judge it.
+
+##### Did California exclude any contribution of the denial of counsel to the convictions and death judgment?
+
+**Holding:** California failed to prove harmlessness beyond a reasonable doubt. Effective rebuttal at one hearing could have altered one strike, and thus the jury that convicted and sentenced Ayala. The surviving record supported that possibility without speculation about the content of the lost questionnaires or a finding that the prosecutor intentionally discriminated.
+
+**Proposition-level authority:** Part IV and the judgment of Breyer, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan (five). The four dissenters joined only Part I.
+
+**Operative remedy or transition:** The Ninth Circuit’s conditional writ was affirmed, 5–4. Execution of the affected death judgment is barred. California must begin a lawful retrial within a reasonable period set by the district court or release Ayala from custody under the convictions and resulting sentences.
+
 ### Actual-verdict harmlessness and an independent ineffective-assistance claim
 
 #### Berghuis v. Thompkins, 560 U.S. 370 (2010) — grounds for collateral relief
@@ -2715,6 +2871,35 @@ For the substantive due-process rule concerning a completed adjudication awaitin
 **Operative remedy or transition:** The Court reversed the Sixth Circuit’s independent grant on the instruction claim and reinstated denial of relief on that ground.
 
 **Treatment of earlier authority:** *Strickland v. Washington* assigns the prisoner the burden of showing prejudice from counsel’s omission. *Waddington v. Sarausad* requires consideration of the charge, arguments and paths to the verdict. *Williams v. Taylor* and *Bell v. Cone* require an objectively unreasonable state application before habeas relief is available. For the distinct waiver and performance rulings, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#did-the-state-prove-waiver-before-using-thompkinss-custodial-answer-in-its-case-in-chief) and [Criminal Procedure](../HOLDINGS.md#did-competent-representation-require-an-instruction-limiting-use-of-the-alleged-accomplices-prior-judgments), respectively.
+
+### Limits on defense summation and count-specific harmlessness on collateral review
+
+#### Glebe v. Frost, 574 U.S. 21 (2014)
+
+**Docket or dockets:** No. 14-95.
+**Decided:** November 17, 2014.
+
+##### Whether clearly established law required automatic habeas relief when counsel had to choose between duress and a failure-of-proof argument
+
+**Holding:** No Supreme Court holding at the time of Washington’s 2007 merits adjudication classified this restriction as structural error requiring automatic reversal under §2254(d)(1). Counsel delivered a closing argument for acquittal on duress, the State retained its burden on every element, and the jury returned verdicts whose basis could be examined for harm.
+
+**Proposition-level authority:** Part I of the per curiam opinion on summary reversal, all nine Justices.
+
+**Limits and questions not reached:** Washington’s own ruling recognized constitutional error. The Court decided whether relief was automatic under federal habeas law.
+
+**Treatment of earlier authority:** Herring v. New York dealt with total denial of summation. Sullivan v. Louisiana involved a defective reasonable-doubt charge that left no valid verdict to examine. Arizona v. Fulminante permits review of trial errors whose effect can be assessed. The circuit’s Miguel and Conde decisions could not establish a Supreme Court rule to the contrary.
+
+##### Which party bears each burden in reviewing Washington’s independent harmlessness decision, and who must apply those standards?
+
+**Holding:** Frost must show on the state record that the state harmlessness adjudication was contrary to, or objectively unreasonably applied, then-established Supreme Court law, or rested on an unreasonable factual determination under §2254(d). Section 2254(e)(1) presumes historical findings correct unless rebutted by clear and convincing evidence. If Frost overcomes the adjudication and the preserved trial error is reached, Washington must prove beyond a reasonable doubt that the lost argument did not contribute to the actual verdict on each affected count.
+
+**Proposition-level authority:** All nine Justices join Part II’s legal standards. Scalia and Thomas join them as binding precedent. The eight Associate Justices join Part II’s direction that the Court of Appeals apply them.
+
+**Material application:** Review must address the arguments permitted and barred, the instructions, the evidence of knowing assistance at each incident and the jury’s findings, including Frost’s objection that the state court substituted a hypothetical jury for the actual jury. Proof of participation and correct instructions alone do not resolve the effect of suppressing an argument on disputed knowledge.
+
+**Operative remedy or transition:** The automatic writ was set aside unanimously. The Court reversed and remanded, 8–1, without deciding harmlessness on any count. If the state ruling survives review, or Washington carries its ultimate burden, relief on this ground must be denied. Otherwise Washington must be allowed a reasonable time to retry the affected counts or release Frost from custody under those judgments.
+
+**Treatment of earlier authority:** Chapman and Brecht place the ultimate actual-verdict burden on the State for preserved constitutional trial error. Fry requires distinct review of an independent state harmlessness adjudication. Hedgpeth v. Pulido requires assessing the actual findings in light of the charge, arguments and evidence.
 
 ### An invalid alternative theory in a general verdict on habeas review
 
@@ -4082,6 +4267,25 @@ For the constitutional investigation and prejudice holdings, see Criminal Proced
 
 **Operative remedy or transition:** The en banc judgment is affirmed. A sentence-only remedy would not cure denial during guilt adjudication. If the enforceable condition is unmet, the writ governs relief against custody under the invalid judgment, subject to a separately lawful custody basis.
 
+### Counsel’s absence during testimony about other participants on federal habeas review
+
+#### Woods v. Donald, 575 U.S. 312 (2015)
+
+**Docket or dockets:** No. 14-618.
+**Decided:** March 30, 2015.
+
+##### Did §2254(d)(1) permit a conditional writ based on presumed prejudice during Donald’s counsel’s absence?
+
+**Holding:** Michigan reasonably applied the clearly established rule of *United States v. Cronic* when it declined to presume prejudice from counsel’s seventeen-minute absence during a detective’s testimony about telephone calls among others. The state merits judgment fell within the reasonable disagreement allowed by §2254(d)(1). The federal conditional writ cannot rest on that ground.
+
+**Proposition-level authority:** Summary per curiam opinion joined by Scalia, Kennedy, Thomas, Roberts and Kagan. Those five voted to reverse the Sixth Circuit and remand.
+
+**Material application:** None of the numbers belonged to Donald. His lawyer had identified the chart as undisputed as to him and resumed questioning the detective on returning. The prosecution used the calls to support its common-plan theory, but the state court could reasonably distinguish this examination from repeated loss of counsel during adverse proof. Counsel’s statement was no personal waiver by Donald.
+
+**Limits and questions not reached:** The judgment concerns federal collateral review under the holdings in force at the April 10, 2008 state merits decision. It gives no authorization to take trial evidence without counsel. No majority directed how to dispose of the district court’s alternative finding of actual prejudice under *Strickland*.
+
+**Treatment of earlier authority:** *Cronic* presumes prejudice when counsel is entirely absent at a critical stage. *Burdine v. Johnson* applied it to repeated sleep during substantive adverse evidence. *Bell v. Cone*’s whole-case inquiry into failure to test the prosecution does not replace the critical-stage rule. *Williams v. Taylor*, *Harrington v. Richter* and *Greene v. Fisher* govern the degree of deference and the date for identifying clearly established law.
+
 ### Habeas review of closing advocacy
 
 #### Yarborough v. Gentry, 540 U.S. 1
@@ -4547,6 +4751,43 @@ For Tennard v. Dretke, 542 U.S. 274, 2004-06-24, No. 02-10038, see Criminal Proc
 **Operative remedy or transition:** The Ninth Circuit’s mandatory-jury condition is vacated. Arizona must have the opportunity to decide the claim. Smith may contest an actual burden of proof or an unreliable determination. His convictions stand, but execution must await lawful resolution and is unavailable if disability is established.
 
 **Treatment of earlier authority:** Atkins v. Virginia bars execution once disability is established and requires a reliable determination. Under the implementation principle in Ford v. Wainwright, the State selects its procedure in the first instance, subject to review of a concrete constitutional defect.
+
+### State hearing thresholds and federal disability findings in capital habeas review
+
+#### Brumfield v. Cain, 576 U.S. 305 (2015)
+
+**Docket or dockets:** No. 13-1433.
+**Decided:** June 18, 2015.
+
+##### Could Louisiana reasonably deny factual development on the 2003 state record?
+
+**Holding:** Section 2254(d)(2) was satisfied because two factual premises for denying a hearing were unreasonable on the evidence before the state judge. An IQ score of 75 with its measurement uncertainty could indicate significant intellectual impairment. Fourth-grade reading skills, special education and a history of developmental and psychiatric difficulties supplied evidence of adaptive impairment. Louisiana’s hearing threshold required objective grounds to question eligibility for execution. It did not require a completed diagnosis.
+
+**Proposition-level authority:** Kennedy’s Part I for Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan, 6–3.
+
+**Material application:** A second examiner gave an unspecified higher estimate without another standardized score. Evidence of some practical independence and the mitigation experts’ failure to diagnose disability before *Atkins* did not rule out inquiry. The state court had made no adverse finding on developmental onset.
+
+**Limits and questions not reached:** The Court prescribed no fixed IQ adjustment. Louisiana had not preserved its argument for applying §2254(e)(1)’s factual presumption here.
+
+**Treatment of earlier authority:** *Atkins v. Virginia* bars execution upon proof of intellectual disability. *State v. Williams* supplies Louisiana’s threshold for a hearing. *Bobby v. Bies* distinguishes mitigation evidence from a determination of eligibility. *Hall v. Florida* explains measurement uncertainty but could not supply clearly established law in 2003. *Wood v. Allen* leaves the broader relationship of §§2254(d)(2) and (e)(1) open.
+
+##### Could Brumfield use the evidence developed in federal court after satisfying the state-record threshold?
+
+**Holding:** Yes. Brumfield sought expert assistance in his original state petition, renewed the request after *Atkins* and sought supervisory review. His failure to demand an express funding ruling at the hearing did not make him responsible under §2254(e)(2) for the lack of state evidence. The federal evidence could be considered on disability once he overcame §2254(d)(2) on the state record alone.
+
+**Proposition-level authority:** Kennedy’s Part I for the same six Justices.
+
+**Treatment of earlier authority:** *Williams v. Taylor* ties §2254(e)(2) to the applicant’s responsibility for nondiligent development. *Cullen v. Pinholster* distinguishes review of the state adjudication from subsequent merits review on additional evidence.
+
+##### Who reviews the existing federal findings on disability and under what standard?
+
+**Holding:** Having disposed of the case on deference grounds, the Fifth Circuit must undertake the first appellate review of the district court’s findings on intellectual functioning, adaptive limitations and developmental onset for clear error. Satisfying the threshold for a hearing did not establish those elements. If the supported findings establish intellectual disability, *Atkins* bars execution.
+
+**Proposition-level authority:** Kennedy’s Part II for Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. Five Justices directed vacatur and remand on these terms.
+
+**Limits and questions not reached:** The completed federal hearing afforded the necessary evaluation. The Court left undecided whether §2254(d)(1) affords an independent ground for relief based on a constitutional right to state-funded expert assistance, including the bearing of *Ake v. Oklahoma* and *Ford v. Wainwright*.
+
+**Operative remedy or transition:** The Fifth Circuit’s judgment was vacated for review of the findings already made and disposition of the writ on that record. The murder conviction stands.
 
 ### Retroactivity and collateral relief for an individual-juror mitigation veto
 

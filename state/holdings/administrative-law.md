@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Administrative Law
 
@@ -1284,6 +1284,37 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 - SEC v. Chenery Corp., 332 U.S. 194 — lawful adjudication and the agency’s actual stated ground matter; a court cannot supply a different administrative decision.
 - Good Samaritan Hospital v. Shalala — reasoned implementation remains subject to governing methods and legal limits.
 
+### Revision of interpretive rules and the duty to explain a change
+
+#### Perez v. Mortgage Bankers Association, 575 U.S. 92 (2015) — agency procedure
+
+**Docket or dockets:** Nos. 13-1041 and 13-1052.
+**Decided:** March 9, 2015.
+
+For the employer’s reliance defense, see [Perez v. Mortgage Bankers Association — wage liability](../HOLDINGS.md#when-does-reliance-on-withdrawn-wage-and-hour-guidance-bar-employer-liability-under-259) in Labor and Employment.
+
+##### Must an agency use notice and comment to replace a definitive interpretive rule?
+
+**Holding:** Under 5 U.S.C. §§551(5) and 553(b)(A), the exemption from notice and comment for genuine interpretive rules applies to their amendment and repeal as well as their issuance. Finality of the agency’s earlier reading, its reversal, and reliance on it do not create a procedural duty. A statutory requirement of notice or hearing governs when applicable. An instrument that creates a binding obligation needs legislative-rule authority and the procedures applicable to it.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, joined by all nine Justices.
+
+**Material application:** Labor’s 2006 letter and its 2010 revision read the same overtime regulation. The agency could seek comments voluntarily. The association litigated on the premise that the revision was interpretive and waived its late effort to recharacterize it.
+
+**Operative remedy or transition:** The Court reversed the D.C. Circuit’s procedural invalidation and remanded in both the Secretary’s and the employees’ dockets, each 9–0.
+
+**Treatment of earlier authority:** Vermont Yankee bars court-imposed additions to the APA’s procedures. Guernsey Memorial Hospital distinguishes explanation of existing law from creation of a binding duty. The Court disapproved Paralyzed Veterans to the extent it required notice and comment merely because a prior definitive reading changed.
+
+##### What explanation does a change of agency interpretation require?
+
+**Holding:** An agency must identify the change and explain its reasons. Where the new position rests on findings inconsistent with earlier ones, or earlier policy produced serious reliance interests, the explanation must address the conflict or reliance. These obligations apply even though the change qualifies for the interpretive-rule exemption.
+
+**Proposition-level authority:** Part II of Breyer’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan (seven).
+
+**Limits and questions not reached:** The district court’s separate judgment rejecting the association’s §706 claim was unappealed. The petitions did not present the proper treatment of individual employees’ duties.
+
+**Treatment of earlier authority:** Fox Television Stations governs reasoned changes in policy. Auer concerns weight after independent construction of the regulation, Christopher protects against unfair surprise, and Decker requires independent examination of the text. Those doctrines do not determine notice-and-comment procedure.
+
 ### Vaccine Table onset and compensation burdens
 
 #### Shalala v. Whitecotton
@@ -1598,6 +1629,43 @@ For the outside-sales exemption itself, see [Labor and Employment](../HOLDINGS.m
 
 **Treatment of earlier authority:** *Thunder Basin Coal Co. v. Reich* requires a party to use an available channel for meaningful review. Unlike the review schemes in *United States v. Erika*, *Block v. Community Nutrition Institute* and *United States v. Fausto*, the Act neither gives these owners an adequate channel they can invoke nor evidences a congressional decision to exclude them from review.
 
+### Review of an approved Corps wetlands jurisdictional determination
+
+#### Kent Recycling Services, LLC v. United States Army Corps of Engineers
+
+**Docket or dockets:** No. 14-493. Fifth Circuit No. 13-30262, *Belle Co. v. United States Army Corps of Engineers*, 761 F.3d 383 (5th Cir. 2014).
+**Decided:** June 23, 2015.
+
+##### Does an approved parcel-specific wetlands determination complete the Corps’ decision on coverage?
+
+**Holding:** An approved determination that definitively classifies the parcel after completion of the Corps’ delineation process satisfies the first requirement for final agency action under 5 U.S.C. §704. A subsequent §404 permit proceeding decides whether to authorize the proposed fill. Neither that separate proceeding nor the Corps’ power to reconsider on new information makes its present coverage decision tentative.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Material application:** Belle pursued its administrative delineation appeal. The division engineer directed additional investigation and the district reaffirmed its classification in the February 2012 approved determination.
+
+**Treatment of earlier authority:** *Bennett v. Spear* requires completion of the agency’s decisionmaking on the matter challenged. *Franklin v. Massachusetts* distinguishes that decision from later implementation. The Court adopts *Hawkes*’s distinction between approved delineation and permitting.
+
+##### Does the approved determination have legal consequences even though the Clean Water Act supplies the discharge prohibition?
+
+**Holding:** An approved determination satisfies the second *Bennett* requirement because it binds the Corps’ treatment of the site. A negative decision assures the parties the Corps will treat the area as outside §404 permitting. A positive decision withholds that assurance and commits the Corps to treating the waters as covered. A preliminary advisory delineation has neither effect.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Limits and questions not reached:** Parties ordinarily may rely on an approved determination for five years from its letter. New information may justify earlier revision. After public notice and comment the district engineer may require more frequent verification in a designated area where environmental conditions change rapidly. Neither a penalty in the letter itself nor an obligation imposed by state authorities is necessary to federal finality.
+
+**Treatment of earlier authority:** *Bennett* recognizes legal consequences when a definitive agency decision fixes how the governing statute applies. *National Park Hospitality Association* concerned advisory guidance without that present effect.
+
+##### Must the landowner and option holder pursue a permit or risk enforcement to contest the coverage determination?
+
+**Holding:** The affected landowner and holder of a purchase option conditioned on landfill use may obtain judicial review under APA §§702, 704 and 706. A fresh permit application would subject them to the very authority they dispute, and a permit grant would not resolve coverage. Discharging fill first would expose them to enforcement liability. Congress supplied no other adequate exclusive judicial remedy for that objection.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Operative remedy or transition:** Reversed only as to dismissal of the challenge to the February 2012 determination. On remand the district court must review the administrative record under §706, including the delineation and the bearing of agricultural conversion and changed use. The determination remains effective until lawfully revised or set aside. Separate dismissals concerning the Corps’ appeals system and the Florida-specific Stockton Rules stand.
+
+**Treatment of earlier authority:** *Sackett v. EPA* permits pre-enforcement review of final action with operative legal consequences. Its restoration order differs from this classification, but the Act does not require either party here to risk enforcement to test federal coverage.
+
 ### Review of completed biological consultation
 
 #### Bennett v. Spear
@@ -1697,6 +1765,53 @@ For the scope of §7 and responsibility for development effects, see [Environmen
 **Material application:** The biological opinion found no jeopardy and explained why denial could not prevent the effects of later private development. The final notice recorded the completed consultation and approved the transfer. Neither claimed authority to deny it on species grounds.
 
 **Treatment of earlier authority:** *State Farm* requires an intelligible connection between findings and the agency’s decision, and *Chenery* limits review to reasons the agency itself supplied. EPA’s own record explained its approval.
+
+### Allocation of fraud monitoring to the ordinary debit interchange fee
+
+#### National Association of Convenience Stores v. Board of Governors of the Federal Reserve System — allocation of transaction monitoring
+
+**Docket or dockets:** No. 14-200. Judgment below, 746 F.3d 474 (D.C. Cir. 2014).
+**Decided:** June 25, 2015.
+
+See also debit interchange costs, network availability and merchant routing in [Business and Commercial Law](../HOLDINGS.md#which-issuer-costs-the-board-must-consider-must-exclude-or-may-include-in-the-debit-interchange-fee).
+
+For the terms of the monitoring remand, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-regulation-ii-continues-to-operate-while-the-board-reconsiders-its-treatment-of-monitoring).
+
+##### What explanation the Board owes when it assigns fraud monitoring to the ordinary debit fee
+
+**Holding:** The Board must explain how including dual-purpose transaction monitoring in the ordinary fee respects §920(a)(5), which allows a fraud-prevention adjustment reasonably necessary to cover the costs of an issuer that complies with prevention standards. It must justify the allocation and show how it avoids double recovery, or revise the treatment.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part II, unanimous.
+
+**Material application:** Monitoring before approval can aid both authorization and prevention. Its timing and the absence of duplicate reimbursement do not explain why drawing this boundary respects the conditions on the separate adjustment.
+
+**Treatment of earlier authority:** *Motor Vehicle Manufacturers Association v. State Farm* requires an agency explanation of the material choice. *SEC v. Chenery Corp.* forecloses substituting counsel’s later justification.
+
+### Judicial review of scientific reasons in a biological opinion
+
+#### State Water Contractors v. Jewell and Stewart & Jasper Orchards v. Jewell — record review and consultation handbook
+
+**Docket or dockets:** Nos. 14-402 and 14-377, respectively.
+**Decided:** June 27, 2015.
+**Companion or consolidated matters:** Two petitions from *San Luis & Delta-Mendota Water Authority v. Jewell*, 747 F.3d 581 (9th Cir. 2014), concerning the same 2008 biological opinion.
+
+For consultation and operating measures, see [Environmental Law](../HOLDINGS.md#what-must-a-reasonable-and-prudent-alternative-to-the-proposed-water-project-operations-accomplish).
+
+##### When may a court use evidence outside the consultation record to review the Service’s biological opinion?
+
+**Holding:** APA review tests the scientific and operational grounds the Service actually gave. Outside material may establish whether it considered relevant factors or explained its decision, supply a document it relied on, clarify technical or complex subjects, or examine a supported claim of bad faith. Appointing an expert gives a court no authority to decide the biological merits anew or to supply a missing agency reason.
+
+**Proposition-level authority:** Kagan’s opinion, Part I, unanimous.
+
+**Treatment of earlier authority:** *State Farm* requires a reasoned connection between the evidence and the choice. *Chenery* excludes material justifications supplied later by counsel or witnesses. *Baltimore Gas & Electric* calls for respect for supported scientific predictions despite uncertainty.
+
+##### Could the orchards object to the Ninth Circuit’s consideration of the consultation handbook?
+
+**Holding:** The orchards failed to preserve that objection in No. 14-377 because they had incorporated briefs urging the courts to use the handbook. The court could consider the handbook’s persuasive reasoning alongside the law and the operating record. Guidance cannot dispense with any binding regulatory condition.
+
+**Proposition-level authority:** Kagan’s opinion, Part III-B, unanimous.
+
+**Treatment of earlier authority:** *Skidmore v. Swift & Co.* gives informal guidance weight according to the persuasiveness of its reasoning.
 
 ### Privacy Act retention and continuing pertinence
 
@@ -2742,6 +2857,35 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 **Limits and questions not reached:** The Court did not decide the validity of the October approvals. Approval did not establish compliance as to uncovered measures or dates. For state-officer relief and the docket-specific mandate, see *Douglas*, Nos. 09-958, 09-1158 and 10-283, February 22, 2012, [under Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-continuing-injury-and-scope-of-relief-can-sustain-the-rate-injunctions-after-the-federal-decisions).
 
 **Operative remedy or transition:** The plaintiffs may seek leave to amend or bring a related APA action meeting those conditions. Relief against a state officer cannot set aside the federal decision.
+
+### Federal Medicaid rate approvals and proof of payment inadequacy
+
+#### Armstrong v. Exceptional Child Center, Inc., 575 U.S. 320 (2015) — federal approval and reimbursement
+
+**Docket or dockets:** No. 14-15.
+**Decided:** March 31, 2015.
+
+##### When must a Medicaid rate challenge proceed against the federal agency?
+
+**Holding:** When effective relief requires a court to set aside final federal approval of the particular rate for the disputed period, the plaintiff must challenge the agency’s decision under the Administrative Procedure Act. Sections 702 and 704 govern nonmonetary review of final action for which there is no other adequate judicial remedy. Section 706 requires review on the administrative record.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Federal approval of the methodology and a waiver amendment acknowledging a planned change did not adopt Idaho’s proposed higher rates. A proven defect in state implementation could therefore be remedied against the responsible officer. See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-may-a-medicaid-provider-or-beneficiary-enjoin-an-officers-continuing-enforcement-of-a-payment-measure).
+
+**Treatment of earlier authority:** *Douglas v. Independent Living Center* distinguishes review of federal approval from an injunction against a state measure.
+
+##### What must a provider show to compel adoption of a proposed Medicaid rate?
+
+**Holding:** A State’s refusal to fund a proposed cost-based increase cannot support an order requiring that increase without proof that existing rates violate a federal payment requirement. Section 30(A) requires methods guarding against unnecessary care and services, payments consistent with efficiency, economy and quality, and enough participating providers to make covered services available at least as widely as comparable services are available to the general population in the same geographic area. Cost evidence may establish a violation by showing, for example, that rates drive out providers or impair care. Adequate access does not excuse a failure as to another criterion.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, unanimous.
+
+**Material application:** Idaho’s studies supported a higher rate under the State’s cost methodology. The stipulated record showed available services without a waiting list and identified no federal deficiency in access, quality, efficiency or economy. The legislature’s failure to fund the proposal did not make the higher rate federally mandatory.
+
+**Operative remedy or transition:** The Court unanimously reversed and remanded for dissolution of the rate injunction and judgment for the officers on the submitted claim.
+
+**Treatment of earlier authority:** *Douglas* requires proof of an actual federal conflict. The Ninth Circuit’s cost-based approach in *Orthopaedic Hospital v. Belshe* could not establish such a conflict solely from the difference between existing rates and the State’s cost-based proposal.
 
 ### Medicaid spousal income and resource protection
 
@@ -4006,6 +4150,39 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 
 **Treatment of earlier authority:** MCI is applied: a power to modify statutory requirements does not permit removing a covered service from the statutory category. Iowa Utilities Board's national implementing authority is preserved within the statutory category. Smiley's protection of adequately explained change within lawful authority is unaffected.
 
+### Broadband deployment authority, compelled carriage and disclosure
+
+#### Federal Communications Commission v. Verizon
+
+**Docket or dockets:** D.C. Cir. Nos. 11-1355 and 11-1356, on review of 740 F.3d 623 (2014).
+**Decided:** March 16, 2015.
+
+##### Could the FCC use §706 to impose the 2010 no-blocking and unreasonable-discrimination requirements?
+
+**Holding:** Section 706 does not authorize the FCC to compel common carriage of traffic while it treats the offering at issue as an information service outside Title II. Under 47 U.S.C. §153(51) a carrier is subject to common-carrier regulation only insofar as it offers telecommunications services. The agency must defend each obligation on the legal ground it adopted.
+
+**Proposition-level authority:** Part I of Kagan’s opinion, joined by all nine Justices.
+
+**Material application:** The fixed-network rule assured carriage of lawful content, applications and services and access for nonharmful devices. The mobile rule assured access to lawful websites and competing voice or video applications. Reasonable network management and negotiation for enhanced service left both compulsory floors in place. The fixed-network discrimination rule likewise eliminated meaningful choice of terms for individual traffic suppliers.
+
+**Limits and questions not reached:** An agency may forbear from applicable duties under §160 only if enforcement is unnecessary for just, reasonable and nondiscriminatory charges and practices, unnecessary to protect consumers, and forbearance serves the public interest after consideration of competition. The March 12 replacement order was outside the petition. Its validity and effect were undecided.
+
+**Operative remedy or transition:** The Court affirmed the vacatur of the no-blocking provisions for fixed and mobile service and the unreasonable-discrimination provision for fixed service, each 9–0.
+
+**Treatment of earlier authority:** Brand X classifies a public offering of transmission for a fee separately from information processing, even when bundled. Internal use of another’s transmission differs. A binding statutory construction governs unless Congress left a choice open, and a service label cannot substitute for §160 findings. Chenery bars the reviewing court from supplying a Title II ground the Commission declined to use.
+
+##### Does §706 support an independent transparency rule tied to broadband deployment?
+
+**Holding:** Within the FCC’s assigned communications jurisdiction, §706(a) authorizes regulatory measures that promote competition or remove investment barriers when evidence and reason connect the measure to timely deployment of advanced telecommunications capability. Under §706(b), a finding in the required inquiry that deployment is falling short requires immediate action to accelerate it. The severable 2010 transparency requirement fits that grant without compelling carriage.
+
+**Proposition-level authority:** Part II of Kagan’s opinion of the Court, joined by all except Thomas (eight).
+
+**Material application:** The FCC found inadequate deployment and explained how interference could diminish online services, broadband demand and investment. Disclosure of network-management practices, performance and commercial terms aids competition and consumer choice without fixing delivery or its terms. A general benefit to internet users would not alone suffice.
+
+**Operative remedy or transition:** The Court affirmed the deployment ruling and left the independent disclosure duty for both fixed and mobile service in force, 8–1.
+
+**Treatment of earlier authority:** Mead requires congressional assignment of the choice. City of Arlington requires courts to identify its subject, authorized means and governing limits. Those principles support disclosure on the stated deployment ground and preserve statutory limits on carriage.
+
 ### Judicial review of agency authority and federal timing rules for wireless siting
 
 #### City of Arlington v. Federal Communications Commission, 569 U.S. 290 (2013)
@@ -4031,6 +4208,35 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** The federal timing rule leaves the siting decision with local authorities. The grant did not place the lengths of the periods independently in issue or encompass any particular permit. The judicial remedy for delay and the specific FCC remedy for radio-frequency-emissions disputes allocate enforcement without withdrawing the FCC’s authority over the federal timing standard.
 
 **Treatment of earlier authority:** *AT&T v. Iowa Utilities Board* recognizes the reach of §201(b) over federal statutory duties while preserving decisions assigned elsewhere. *City of Rancho Palos Verdes v. Abrams* identifies the expedited judicial remedy for an aggrieved applicant.
+
+### Written reasons and judicial review of wireless siting denials
+
+#### T-Mobile South, LLC v. City of Roswell, 574 U.S. 293 (2015)
+
+**Docket or dockets:** No. 13-975.
+**Decided:** January 14, 2015.
+
+##### What a locality must put in writing when it denies a personal wireless facility application
+
+**Holding:** Under 47 U.S.C. §332(c)(7)(B)(iii), a state or local government that denies a request to place, construct or modify a personal wireless service facility must make its actual grounds available in writing, with enough clarity for a court to review them for substantial evidence. Detailed minutes or another accessible writing may supply the reasons separately from the denial letter. No formal opinion is necessary.
+
+**Proposition-level authority:** Kagan’s opinion of the Court on the statutory rulings and their application, joined by Stone-Zsela, Scalia, Kennedy, Breyer and Sotomayor (six).
+
+**Material application:** Roswell’s detailed minutes identified the reasons its council adopted. A transcript of a hearing alone may report several possible grounds without showing which ones the council relied on.
+
+**Treatment of earlier authority:** SEC v. Chenery Corp. confines review to the grounds actually adopted. United States v. Carlo Bianchi & Co. measures substantial evidence against the record before the decisionmaker. The duty imposed on the locality comes from the telecommunications statute.
+
+##### When written reasons must be available and whether the 26-day delay violated the Act
+
+**Holding:** Issuance of the final written denial starts the applicant’s 30 days to sue under §332(c)(7)(B)(v). The locality must make its reasons accessible essentially contemporaneously with issuance so the applicant can decide whether and on what grounds to sue. The Act sets no fixed interval between the denial and the reasons.
+
+**Proposition-level authority:** Kagan’s opinion of the Court on the statutory rulings and their application, joined by Stone-Zsela, Scalia, Kennedy, Breyer and Sotomayor (six).
+
+**Material application:** Roswell released the minutes 26 days after issuing the denial. The four days left to sue were insufficient even though T-Mobile timely filed.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment is reversed and remanded for consideration of the substantial-evidence and effective-prohibition issues and appropriate relief under the expedited-review provision. The Court did not reinstate the stayed injunction directing issuance of the permit.
+
+**Treatment of earlier authority:** City of Rancho Palos Verdes v. Abrams treats the 30-day filing period and expedited adjudication as parts of the statutory remedy. City of Arlington v. FCC governs the rebuttable benchmarks for acting on an application before a denial issues.
 
 ### Treasury rulemaking after a binding construction of the tax statute
 
@@ -4133,3 +4339,39 @@ For damages and election of forum, see [Federal Courts: Immunities and Remedies]
 **Treatment of earlier authority:** *Chevron* and *United States v. Mead Corp.* supply the delegation inquiry. *United States v. Haggar Apparel Co.* applied it to a binding customs rule, and *Atlantic Mutual Insurance Co. v. Commissioner* gave effect to a reasonable Treasury choice within a statutory classification. *National Muffler Dealers Assn. v. United States* no longer supplies an independent test for these regulations. *Rowan Cos. v. United States* and *United States v. Vogel Fertilizer Co.* retain their statutory inquiries, but a general grant of rulemaking power alone cannot support lesser weight under either decision.
 
 For the student-employment exception and its full-time classification in *Mayo*, No. 09-837, January 11, 2011, see [Federal Taxation](../HOLDINGS.md#whether-treasury-may-distinguish-full-time-service-from-service-incidental-to-study-under-the-student-fica-exception).
+
+### Judicial determination of Treasury’s delegated authority
+
+#### Internal Revenue Service v. Loving — scope of delegation
+
+**Docket or dockets:** Judgment below, 742 F.3d 1013 (D.C. Cir. 2014).
+**Decided:** April 25, 2015.
+
+For the scope of representative practice under §330 in Internal Revenue Service v. Loving, April 25, 2015, reviewing 742 F.3d 1013, see [Federal Taxation](../HOLDINGS.md#does-preparing-or-filing-a-tax-return-for-compensation-constitute-representative-practice-before-treasury).
+
+##### Who determines whether Treasury may regulate paid return preparers as a class?
+
+**Holding:** The reviewing court determines independently the particular choice Congress assigned to Treasury, the scope of that grant and the means authorized to give its decision binding effect. Treasury’s account of the grant merits consideration for its persuasive force. A reasonable agency choice binds within an actual delegation exercised through authorized means.
+
+**Proposition-level authority:** Part I of Breyer’s opinion for eight Justices. Scalia did not join this part.
+
+**Treatment of earlier authority:** City of Arlington v. FCC puts identification of the assigned choice and its limits with the court. United States v. Mead Corp. requires an actual delegation. Mayo Foundation applies ordinary delegation principles to Treasury’s rules.
+
+### Treasury’s authority over exchange eligibility for premium credits
+
+#### King v. Burwell, 576 U.S. 473 (2015) — Treasury’s authority over the reach of the credit
+
+**Docket or dockets:** No. 14-114.
+**Decided:** June 25, 2015.
+
+See also pre-enforcement review of the federal exchange credit in [Federal Courts: Justiciability](../HOLDINGS.md#whether-the-present-effect-of-the-premium-credit-on-a-purchasers-affordability-exemption-permits-prospective-review) and premium tax credits for coverage on a federal fallback exchange in [Federal Taxation](../HOLDINGS.md#whether-qualifying-coverage-purchased-through-a-federal-fallback-exchange-satisfies-the-exchange-condition-in-36b).
+
+##### Whether Congress delegated the choice of exchanges eligible for premium assistance to Treasury
+
+**Holding:** A court independently determines which exchanges Congress included in 26 U.S.C. §36B. Neither the power to implement that section under §36B(g) nor general tax-rulemaking authority under §7805(a) lets Treasury decide in which insurance markets otherwise eligible residents can receive the credit.
+
+**Proposition-level authority:** Breyer’s opinion, Part II, joined by Kennedy, Ginsburg, Roberts, Sotomayor and Kagan. Six Justices adopted this delegation analysis.
+
+**Material application:** The credit’s nationwide role in insurance-market participation and Congress’s allocation of credit administration to Treasury and exchange oversight to HHS reinforce the reading of these particular grants. The Fourth Circuit’s permissible-agency-choice rationale cannot sustain a power to reverse the statutory result by regulation.
+
+**Treatment of earlier authority:** *United States v. Mead Corp.* requires authority over the particular choice, and *Mayo Foundation* applies the delegation inquiry to Treasury regulations. *City of Arlington v. FCC* and *Internal Revenue Service v. Loving* require the reviewing court to ascertain the grant’s scope. *FDA v. Brown & Williamson Tobacco Corp.* reads the related provisions together in deciding what authority Congress conferred.

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Property and Economic Rights
 
@@ -107,6 +107,41 @@ For this case’s other questions, see *Yee v. City of Escondido*, April 1, 1992
 - Loretto v. Teleprompter Manhattan CATV Corp., 458 U.S. 419 — applied and distinguished: its permanent-occupation rule requires compulsion absent here.
 - Nollan v. California Coastal Commission, 483 U.S. 825 — distinguished: a required easement cannot substitute for proof of forced occupation here.
 - Kaiser Aetna v. United States, 444 U.S. 164 — preserved: the right to exclude is important, but the facial scheme has not compelled this occupation.
+
+### Physical appropriation of growers’ reserve raisins
+
+#### Horne v. Department of Agriculture, 576 U.S. 351 (2015) — the taking of the reserve raisins
+
+**Docket or dockets:** No. 14-275.
+**Decided:** June 22, 2015.
+
+For relief from the reserve charges, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#must-the-reserve-assessment-and-penalties-be-set-aside-without-a-valuation-hearing).
+
+##### Does requiring delivery of identified reserve raisins take personal property?
+
+**Holding:** Government must pay just compensation when it requires delivery of identified personal property for public disposition, just as when it acquires land. The reserve order transferred title to and control over specified raisins to the Raisin Administrative Committee.
+
+**Proposition-level authority:** Roberts for eight Justices, all except Sotomayor, Part I.
+
+**Material application:** Handlers had to reserve 47 percent of the 2002–03 crop and 30 percent of the 2003–04 crop. A limit on quantities grown or marketed could leave possession and disposal with the grower. The reserve order took both from the grower.
+
+**Treatment of earlier authority:** *Loretto*’s physical-possession rule reaches goods. *Brown v. Legal Foundation of Washington* likewise involved acquisition of a private interest. *Andrus v. Allard* allowed a sales restriction that left the goods in their owners’ hands. *Lucas*’s loss-of-use inquiry and *Lingle*’s distinction between use regulation and direct appropriation leave this transfer subject to the physical-taking rule.
+
+##### Does a grower’s contingent share of net proceeds defeat the taking?
+
+**Holding:** An interest in the money, if any, left after the Committee disposes of the reserve and pays expenses may affect compensation, but does not preserve the grower’s control over the fruit or prevent the taking.
+
+**Proposition-level authority:** Roberts for eight Justices, all except Sotomayor, Part II.
+
+**Treatment of earlier authority:** *Brown* separates acquisition of a property interest from the amount actually due for the acquisition.
+
+##### May government condition sale of the rest of the crop on uncompensated delivery of reserve raisins?
+
+**Holding:** Government may not exact the identified privately grown fruit without compensation as a condition of selling the remaining crop in ordinary interstate commerce. The opportunity to leave that market or plant a different crop does not establish consent.
+
+**Proposition-level authority:** Roberts for eight Justices, all except Sotomayor, Part III.
+
+**Treatment of earlier authority:** *Ruckelshaus v. Monsanto Co.* involved a hazardous-product license and *Leonard & Leonard v. Earle* involved access to a state-owned resource. The opportunity to sell privately owned raisins conferred no corresponding public benefit that could support this condition.
 
 ### Government-induced flooding of limited duration
 
@@ -685,6 +720,23 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 **Treatment of earlier authority:** *Dolan* extends to this discretionary substitute for a dedication. *Del Monte Dunes* continues to distinguish ordinary denials without a property demand. *Eastern Enterprises v. Apfel* excludes general monetary liabilities unrelated to an identified parcel. *Lingle v. Chevron U.S.A. Inc.* preserves review of demanded property and excludes regulatory inefficacy as a sufficient basis for compensation.
 
+### Negotiated development rights and compulsory land-use conditions
+
+#### West Chelsea Buildings, LLC v. United States — voluntary exchange of development rights
+
+**Docket or dockets:** No. 14-102 (Federal Circuit No. 2013-5066).
+**Decided:** June 4, 2015.
+
+##### Did the City exact the five owners’ releases as a condition of keeping their existing land-use entitlements?
+
+**Holding:** A municipality’s zoning authority and an owner’s signature do not by themselves establish whether a surrender of property was compulsory. These owners could retain their existing zoning and development rights and continue opposing the High Line project. Their negotiated election of additional transferable rights and redevelopment opportunities in return for the specified covenants required no parcel-by-parcel proportionality finding.
+
+**Proposition-level authority:** Kennedy’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Nollan* requires an essential connection to a legitimate land-use objective when property is demanded as the price of a permit. *Dolan* requires rough proportionality to development impacts. *Koontz* reaches a refused demand and a qualifying monetary substitute. The owners’ actual option to retain their entitlements distinguished this transaction.
+
+For enforcement of the five covenants in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Business and Commercial Law](../HOLDINGS.md#could-the-united-states-enforce-the-five-owners-covenants-covering-the-high-line-trail-use-certificate). For the later purchaser’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#may-a-purchaser-recover-compensation-for-a-completed-federal-trail-use-taking-that-preceded-its-acquisition).
+
 ### Existing businesses and prospective land-use regulation
 
 #### Ambassador Books & Video, Inc. v. City of Little Rock
@@ -721,6 +773,33 @@ For the other questions in this decision, see First Amendment — Adult-business
 - Penn Central Transportation Co. v. New York City, 438 U.S. 104 — partial-deprivation claims retain contextual analysis.
 - Concrete Pipe & Products of California, Inc. v. Construction Laborers Pension Trust (June 14, 1993) — economic impact, reasonable expectations, and governmental character remain interrelated; no numerical-loss safe harbor is created.
 - Dolan v. City of Tigard (June 24, 1994) — an individualized dedication condition is not presented by this locational rule.
+
+### Substantive due process review of a general restriction on new docks
+
+#### Kentner v. City of Sanibel
+
+**Docket or dockets:** Eleventh Circuit No. 13-13893, 750 F.3d 1274 (11th Cir. 2014).
+**Decided:** June 23, 2015.
+
+##### May an owner challenge a general legislative restriction on a state-created property interest under substantive due process?
+
+**Holding:** An owner who asserts an established property interest may challenge general land-use legislation as arbitrary under the Fourteenth Amendment. For a nonfundamental interest, the owner must negate a reasonably conceivable connection between the restriction and a legitimate public purpose. Even assuming the riparian right asserted under Florida law, building a new private dock is not a fundamental federal right.
+
+**Proposition-level authority:** Kagan, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor, Part I. Scalia and Thomas joined only Part II and the judgment.
+
+**Treatment of earlier authority:** *Euclid* and *Nectow* require a rational connection to public welfare. *Craigmiles* places the burden of negating a conceivable public rationale on the challenger. *Cuyahoga Falls* concerned interference with an asserted completed approval. *Lingle* separates arbitrary regulation under due process from a compensable taking.
+
+##### Did the owners’ allegations negate a rational public purpose for Sanibel’s Bay Beach Zone ordinance?
+
+**Holding:** Taking the pleaded facts as true, Sanibel could rationally prohibit new docks and accessory piers across a continuous zone to protect shoreline habitat from cumulative shade and boat disturbance and to preserve its appearance. The ordinance need not rest on evidence of seagrass at every lot or on individualized findings.
+
+**Proposition-level authority:** Kagan for all nine Justices, Part II and the judgment.
+
+**Material application:** Less damaging dock designs, imperfect boundary lines, existing docks, the lack of a variance and the financial advantage to existing owners were compatible with prospective shoreline preservation. The City did not have to establish its actual motive on dismissal.
+
+**Operative remedy or transition:** Affirmed on the pleadings, 9–0. The federal substantive-due-process claims remain dismissed and Sanibel may enforce the ordinance. The decision declining supplemental jurisdiction over state-law claims stands.
+
+**Treatment of earlier authority:** *FCC v. Beach Communications* permits a conceivable public rationale without legislative findings. *Heffner v. Murphy* allows pleaded facts to undermine an asserted public justification while leaving the owners the burden as to any surviving basis.
 
 ### Plant-variety protection and saved seed
 
@@ -2528,6 +2607,61 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 **Operative remedy or transition:** Reverse and remand for dissolution of the injunction protecting these existing merchandise-only retail businesses against the qualification on the granted due-process and equal-protection grounds.
 
 **Treatment of earlier authority:** Beach Communications supplies the conceivable legitimate basis and challenger's burden; Lee Optical allows imperfect economic lines. Nordlinger permits disparities explained by legitimate differences. Heller and Romer retain actual rational connection without requiring the least burdensome alternative. Moreno and Cleburne continue to forbid illegitimate ends and irrational prejudice.
+
+### Present public purposes of funeral-business licensing and operating restrictions
+
+#### Heffner v. Murphy
+
+**Docket or dockets:** No. 14-53. Judgment below, 745 F.3d 56 (3d Cir. 2014), No. 12-3591.
+**Decided:** May 1, 2015.
+
+##### How does a court test the current factual basis for ordinary economic regulation?
+
+**Holding:** A court must consider evidence that a factual premise for present enforcement has disappeared. The challenger retains the burden of negating every reasonably conceivable connection between the particular restriction and a legitimate public purpose. A defunct historical premise cannot alone sustain enforcement, but current reliance on arrangements established under the law may supply a continuing public benefit. On cross-motions for summary judgment, the court evaluates each motion on the opposing party’s supported facts and reasonable inferences.
+
+**Proposition-level authority:** Part I of Thomas’s opinion, unanimous on substantive due process. The eight Associate Justices also adopt the equal-protection application to these classifications.
+
+**Limits and questions not reached:** A material dispute over present operations may require trial. Evidence that a different system would cost less or work better does not suffice while a rational public connection survives. Whether favoring incumbents alone could justify enforcement remains open.
+
+**Treatment of earlier authority:** Carolene Products permits a challenge to facts on which continued enforcement depends. Beach Communications leaves the burden with the challenger and allows reasonable hypotheses without legislative findings. Heller v. Doe permits an imperfect fit. Moreno and Cleburne require a legitimate public purpose. Craigmiles sustained licensing with an independent public justification and reserved bare incumbent protection.
+
+##### May Pennsylvania limit a funeral director’s locations and require a full-time licensed supervisor at each establishment?
+
+**Holding:** The State may restrict a director to one original establishment and one branch, require local accessibility and require a separate full-time licensed supervisor at each establishment. Those provisions rationally preserve identifiable local responsibility to bereaved families despite modern communications and differences in the volume of business at particular sites.
+
+**Proposition-level authority:** Part II of Thomas’s opinion, unanimous on substantive due process. The eight Associate Justices also join the equal-protection application.
+
+##### May Pennsylvania restrict professional ownership while permitting established businesses and families to continue the practice?
+
+**Holding:** Licenses may generally be confined to individual licensed directors, their partnerships and restricted corporations with professional ownership and supervision. Preserving pre-1935 corporate licenses, allowing an estate to continue for up to three years or a surviving spouse to continue while unmarried, and allowing immediate family to inherit shares in a qualifying restricted corporation after the shareholder’s death rationally protect reliance and continuity without excusing professional supervision.
+
+**Proposition-level authority:** Part III of Thomas’s opinion, unanimous on substantive due process. The eight Associate Justices also join the equal-protection application.
+
+**Material application:** A lease may separate ownership of premises or business assets from responsibility for the practice. That possibility does not defeat the public accountability served by the licensing provisions.
+
+##### May an establishment be required to maintain a preparation room when it ordinarily sends remains elsewhere?
+
+**Holding:** Section 7’s on-site preparation-room requirement survives facial review because maintaining local capacity for prompt sanitary handling can reduce transport and the chance of error when handling is needed. The cost of an infrequently used room and evidence of routine centralized embalming do not negate that connection.
+
+**Proposition-level authority:** Part IV of Thomas’s opinion, unanimous on substantive due process. The eight Associate Justices also join the equal-protection application.
+
+**Treatment of earlier authority:** Williamson v. Lee Optical allows the legislature to weigh the cost of an imperfect economic regulation that still serves its public end.
+
+##### May a funeral establishment be barred from serving food and intoxicating beverages?
+
+**Holding:** Section 7 may prohibit food and intoxicating beverages while permitting nonalcoholic drinks in a separate room unused for preparing or conducting funeral services. The distinction retains a rational sanitary basis despite refrigeration, ventilation and the possibility of a safe alternative layout.
+
+**Proposition-level authority:** Part V of Thomas’s opinion, unanimous on substantive due process. The eight Associate Justices also join the equal-protection application.
+
+##### May the State require the entire advance payment for covered funeral services to be held in trust or escrow?
+
+**Holding:** Section 13(c) may require a licensed director to preserve the full advance payment in escrow or trust for its intended funeral services. The prospect of long-delayed performance, insolvency or nonperformance provides a rational basis for protecting the entire payment despite a different trust requirement for merchandise.
+
+**Proposition-level authority:** Part VI of Thomas’s opinion, joined by all eight Associate Justices. Stone-Zsela joined the trust judgment only.
+
+**Material application:** The Future Interment Act requires a 70-percent trust for qualifying prepaid merchandise. Pennsylvania courts held that it coexists with the full service-payment trust. Under the Board’s interpretation, an unlicensed merchandise company partly owned by a director may use the merchandise percentage if it operates separately and does not evade the service trust.
+
+**Operative remedy or transition:** The Court affirmed the facial judgments, 9–0. The Board may enforce the sustained provisions. The district court must conform its order to the Third Circuit’s mandate, including the surviving injunction against the trade-name ban. The panel’s separate dispositions on warrantless inspections, interstate commerce, commissions for unlicensed salespeople and impairment of contracts stand.
 
 ### Retained rights in remains and process before irreversible removal
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Labor and Employment
 
@@ -789,6 +789,27 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Operative remedy or transition:** In Tum, the First Circuit is affirmed on the initial queue and reversed on the final queue and intervening walks. The lower court must measure those intervals and the complete compensable period for the rotating, setup, meatroom, and shipping and receiving employees, resolve preserved negligible-time objections and determine compensation. The maintenance and sanitation workers withdrew their separate claims from the appeal.
 
+### Compensability of postshift theft screenings and queues
+
+#### Integrity Staffing Solutions, Inc. v. Busk, 574 U.S. 27 (2014)
+
+**Docket or dockets:** No. 13-433.
+**Decided:** December 9, 2014.
+
+##### Are warehouse employees entitled to overtime credit for waiting for and undergoing a required exit screening after their last principal activity?
+
+**Holding:** A preliminary or postliminary task is principal work when it is an assigned duty or is both intrinsic to and indispensable to the work the employee is hired to perform. Under 29 U.S.C. §254(a), warehouse workers hired to pick and pack orders do not accrue compensable time for a postshift theft check or its queue when the check can be eliminated without impairing their work.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court.
+
+**Material application:** The workers had finished handling goods and had no exit duty to inspect or account for them. The employer’s requirement, its interest in preventing theft, a wait of up to twenty-five minutes and the possibility of a shorter line did not make screening principal work.
+
+**Limits and questions not reached:** Section 254(b) preserves compensation to the extent an express provision of an applicable written or unwritten contract with the employee or representative covers the time, or an establishment custom or practice then in effect covers it consistently with any applicable contract. Neither basis was pleaded.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment was reversed for dismissal of the federal screening-time claim as pleaded. Its disposition of the meal-period claim stands. Any independent Nevada wage-law issue was left to the lower courts.
+
+**Treatment of earlier authority:** Steiner v. Mitchell treated washing and changing made necessary by battery-making hazards as principal work. Mitchell v. King Packing Co. treated sharpening the knives needed for production similarly. IBP v. Alvarez includes waiting to perform an integral last task within the workday. These employees’ last principal task ended before the wait.
+
 ### Bargained exclusion of time spent changing protective clothes
 
 #### Sandifer v. United States Steel Corp., 571 U.S. 220 (2014)
@@ -1568,6 +1589,37 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Treatment of earlier authority:** Varity Corp. v. Howe's adequacy principle is applied, with adequacy measured against the actual violation. Massachusetts Mutual Life Insurance Co. v. Russell remains confined to the plan-directed remedy of §409.
 
+### Monitoring retirement-plan investments selected outside the six-year period
+
+#### Tibble v. Edison International, 575 U.S. 523 (2015)
+
+**Docket or dockets:** No. 13-550.
+**Decided:** May 18, 2015.
+
+##### What continuing duty does a fiduciary owe for investments retained on a participant-directed plan’s menu?
+
+**Holding:** Under 29 U.S.C. §1104(a)(1)(B), a fiduciary responsible for the menu must use the care, skill, prudence and diligence of a prudent person familiar with such work under the circumstances then prevailing. That responsibility includes periodic review distinct from initial selection and removal of an imprudent investment within a reasonable time. A material change may require earlier or deeper scrutiny, but ordinary monitoring requires no external trigger.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** For retail and institutional shares of the same portfolio, the required inquiry may include actual eligibility, investment minimums, services, revenue credits and net fees when review was due. A lower stated price alone does not establish the plan could obtain preferable terms.
+
+**Treatment of earlier authority:** Hecker v. Deere locates the oversight duty with the fiduciary controlling the plan menu and relates costs to services. Fifth Third Bancorp v. Dudenhoeffer measures retention by the ordinary prudence standard under the circumstances at the time.
+
+##### When can a breach of the duty to monitor an investment selected more than six years before suit support relief?
+
+**Holding:** Section 1113(1)(A) measures six years from the last act forming part of the breach. For an omission, §1113(1)(B) measures from the latest date the fiduciary could have cured it. A participant must identify a review or corrective action independently required within the period. Continuing fees or a continuing power to undo an old selection do not restart the time for suing over the selection itself.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** The 1999 selections preceded the six-year window beginning August 16, 2001. Failure to undertake a review or correction independently due within that window may support a preserved claim. Under §§1109(a) and 1132(a)(2), a proved loss caused by a timely breach may be restored to the plan, including losses reflected in individual accounts.
+
+**Limits and questions not reached:** The Court did not decide preservation, breach, actual availability of the institutional shares, causation or loss for the three funds. The separate plan-document question was outside the grant. The three-year actual-knowledge rule and fraud-or-concealment provision retain their separate operation.
+
+**Operative remedy or transition:** On the first question alone, the Ninth Circuit’s judgment is vacated as to the three funds selected in 1999 and remanded for fund-specific consideration. The judgment for the participants on the three 2002 selections stands and does not establish the investment terms available for the 1999 funds.
+
+**Treatment of earlier authority:** LaRue permits plan recovery of attributable losses to defined-contribution assets even if the losses affect particular individual accounts.
+
 ### Selection, retention and disclosure of expenses in participant-directed retirement plans
 
 #### Hecker v. Deere & Co. — fiduciary duties and pleading
@@ -1836,6 +1888,33 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-can-recover-a-l
 
 **Material judgment:** First Circuit enforcement judgment affirmed in its entirety, 9–0; Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. No separate writing or partial join.
 
+### Bargaining-unit selection and compulsory inclusion of other employees
+
+#### Kindred Nursing Centers East, LLC v. National Labor Relations Board (judgment below, 727 F.3d 552)
+
+**Docket or dockets:** Sixth Circuit Nos. 12-1027 and 12-1174, 727 F.3d 552 (2013).
+**Decided:** February 9, 2015.
+
+##### When the Board may require an employer to show an overwhelming community of interest to enlarge a proposed unit
+
+**Holding:** Under NLRA §§9(b) and 9(c)(5), the petition must identify a recognizable employee group, and the Board must independently justify its boundaries on substantial evidence of workplace interests. The Board may select among several appropriate units and consider the extent of organization, but organization cannot control. The employer may contest appropriateness without carrying a heightened burden, and the Board must answer material comparisons with excluded employees. Once the Board has justified the unit, it may require an employer seeking compulsory inclusion to show interests so alike that excluding the additional employees has no rational basis. Proof that a larger unit would also be appropriate is insufficient.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** If the Board relies solely on internal similarity or the union’s proposed boundary without addressing a material comparison, the reviewing court must deny enforcement and return the unit determination to the Board. The Board may develop and apply the standard by reasoned adjudication.
+
+**Treatment of earlier authority:** *Metropolitan Life* requires reasons demonstrating that organizing extent did not determine the unit. *Bell Aerospace* permits policymaking by adjudication. *Allentown Mack* requires review of the standard the Board actually applied against the evidence for its reasons. The Board’s *Specialty Healthcare* inclusion test applies only after the independent appropriateness finding.
+
+##### Whether substantial evidence supported a Mobile bargaining unit limited to 53 certified nursing assistants
+
+**Holding:** Employees shared facility policies, benefits and some resident-care responsibilities across departments. The assistants’ distinct supervision, training and certification, hands-on work, common uniforms and limited interchange nevertheless gave the Board an independent reason for the unit it selected. It could find that interests shared with other workers did not require their inclusion.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The decision rests on this nonacute facility’s workforce. *American Hospital Association* sustained the Board’s acute-care hospital unit rules, which do not govern this facility.
+
+**Operative remedy or transition:** The Court affirmed enforcement of the order requiring Kindred to bargain under §§8(a)(1) and (5) with the certified representative of the 53 assistants.
+
 ### ERISA preemption of apprenticeship wage incentives
 
 #### California Division of Labor Standards Enforcement v. Dillingham Construction, N.A., Inc.
@@ -1953,6 +2032,23 @@ For the weight of the Secretary’s interpretation, see [Administrative Law](../
 **Material application:** The physician placed no order and retained discretion over every prescription. Field work, independence and incentive pay did not turn the pharmacy’s later sale into the representative’s transaction. Another person may pass title or fill an order the employee actually obtains.
 
 **Operative remedy or transition:** The Ninth Circuit’s judgment was reversed, 5–4. On remand the district court must decide the separate administrative exemption under §§541.200–.202, including compensation, the relation of the primary duty to management or general business operations, and discretion on significant matters. If that defense fails, the court determines collective treatment under §216(b) and each claimant’s hours and wages. Extending the two-year period to three requires the employees to prove willfulness. Reducing additional liquidated damages requires the employer to establish both good faith and reasonable grounds.
+
+### Employer reliance on administrative wage guidance
+
+#### Perez v. Mortgage Bankers Association, 575 U.S. 92 (2015) — wage liability
+
+**Docket or dockets:** Nos. 13-1041 and 13-1052.
+**Decided:** March 9, 2015.
+
+For revision of the underlying guidance in these dockets, see [Perez v. Mortgage Bankers Association — agency procedure](../HOLDINGS.md#must-an-agency-use-notice-and-comment-to-replace-a-definitive-interpretive-rule) in Administrative Law.
+
+##### When does reliance on withdrawn wage and hour guidance bar employer liability under §259?
+
+**Holding:** For covered minimum-wage or overtime failures an employer must plead and prove good faith, actual conformity with, and reliance on a written Wage and Hour Administrator regulation, order, ruling, approval or interpretation, or an administrative practice or enforcement policy of that agency applicable to the employer’s class. An established defense bars liability or punishment for that conduct even if the guidance is later changed, rescinded or held invalid.
+
+**Proposition-level authority:** Part II of Breyer’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan (seven).
+
+**Limits and questions not reached:** The existence of Labor’s 2006 letter alone does not establish any employer’s conformity or reliance. No individual employer’s defense was decided.
 
 ### Wage and hour coverage of companionship services
 
@@ -2431,6 +2527,33 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 
 **Treatment of earlier authority:** Varity's fiduciary and individual-equity holdings remain separate from §510. Mertens preserves the equitable category limit when §502(a)(3) supplies relief; coverage does not itself authorize compensatory damages.
 
+### Duration of retiree health benefits under collective bargaining agreements
+
+#### M&G Polymers USA, LLC v. Tackett, 574 U.S. 427 (2015)
+
+**Docket or dockets:** No. 13-1010.
+**Decided:** January 26, 2015.
+
+##### When a promise of retiree medical benefits survives expiration of a collective bargaining agreement
+
+**Holding:** Under LMRA §301, ordinary contract principles govern whether the parties promised retiree medical coverage after their agreement expired. A general end date has its ordinary effect, but a specific promise can continue by its terms or by fair implication from the whole bargain. Courts should consider established usage when relevant. If ambiguity remains, they may consider admissible evidence of the bargain. Neither a presumption of lifetime coverage nor a requirement of express lifetime language governs.
+
+**Proposition-level authority:** Part I of Thomas’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** ERISA’s statutory pension vesting rules do not extend to welfare benefits. Section 502(a)(1)(B) enforces the governing plan terms. Retirement, silence about duration, pension-linked eligibility, and the lack of a contribution ceiling do not create a preferred inference about duration. An employer’s full contribution can have value during the agreement alone. The separate question of interpretation of a stand-alone ERISA plan was outside the grant.
+
+**Treatment of earlier authority:** *Litton* preserves accrued, vested and otherwise surviving contractual obligations at expiration. The Sixth Circuit’s *Yard-Man* inference favoring lifetime coverage is disapproved. *Curtiss-Wright* requires compliance with the applicable procedure to amend a plan. Under *Amara*, a benefits summary alone does not amend the terms enforceable in a benefits action.
+
+##### Whether the trial findings independently supported lifetime contribution-free coverage for the first four Apple Grove retiree subclasses
+
+**Holding:** The injunction lacked an independent determination of duration under ordinary contract law. The court of appeals treated its earlier inference favoring lifetime benefits as binding after trial. The trial finding that the parties had omitted the cap letters from earlier local bargains established a fact about contributions without resolving the term of the promise.
+
+**Proposition-level authority:** Part II of Thomas’s opinion, joined by the seven other Associate Justices. Eight voted to vacate the injunction judgment and remand.
+
+**Material application:** Under the 2000 bargain a retiree had to qualify for and receive a pension. The company paid a full contribution at 95 combined points of age and completed service, with a two-percent reduction for each point short. Failure to pay the balance could cost a retiree coverage. Earlier bargains differed. Survivor clauses and the parties’ performance could bear on duration. The cap letter incorporated in August 2005 operates according to its terms, subject to rights already acquired under an earlier bargain.
+
+**Operative remedy or transition:** The Sixth Circuit must reconsider the injunction cohort by cohort for subclasses one through four, reviewing contract meaning independently and subsidiary findings about bargaining, local adoption and credibility for clear error. It may use the existing record and must conform relief to the rights proved. M&G’s separate judgment on subclass five stands. The request for pre-2007 plan designs and the dismissed fiduciary claim were outside review.
+
 ### Pension succession and survivor protection
 
 #### Boggs v. Boggs
@@ -2516,6 +2639,45 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 - **Beadle v. City of Tampa:** Applies its distinction between neutral rules and accommodation, its attention to supported materially distinct possibilities, and its permission for concrete noncash costs and professional predictions. Its remand does not establish the feasibility of a particular proposal or require trial in every accommodation case.
 - **Brown v. Polk County:** Applies the statutory accommodation part's practice-specific burden and limits on treating supervisor status or offense as conclusive. Its public-employer constitutional holdings and completed-trial mixed-motive liability determination do not decide this private-employer summary-judgment claim.
 - **Opuku-Boateng v. California:** Applies the distinction between discussion and effective accommodation, supported prospective hardship and evidentiary limitations. Its completed-trial liability determination does not establish Tulon's liability or entitle Chalmers to a particular accommodation.
+
+### Religious practice as a hiring motive and accommodation of a known conflict
+
+#### Equal Employment Opportunity Commission v. Abercrombie & Fitch Stores, Inc., 575 U.S. 768 (2015) — liability and remand
+
+**Docket or dockets:** No. 14-86.
+**Decided:** June 1, 2015.
+
+##### Must an applicant personally request an exception before avoiding a religious accommodation can be a prohibited hiring motive?
+
+**Holding:** Under 42 U.S.C. §§2000e(j) and 2000e-2(a)(1), (m), an applicant need not personally ask for an accommodation. The claimant must prove by a preponderance that the applicant’s actual, sincere religious practice motivated the refusal to hire, even if other considerations also influenced the decision. An employer that acts on a suspicion to avoid accommodating the practice may incur liability. Knowledge or suspicion that played no part in the decision does not suffice.
+
+**Proposition-level authority:** All nine reject a personal-notice prerequisite. Sotomayor’s full motive rule in Part I commands eight votes, all except Thomas.
+
+**Limits and questions not reached:** The employer may establish that reasonable accommodation would cause undue hardship to its business. Whether a decisionmaker who neither knew of nor suspected a religious practice could act with the prohibited motive remains open.
+
+**Treatment of earlier authority:** *Desert Palace v. Costa* permits circumstantial proof of a motivating factor.
+
+##### When does an employer owe an applicant an accommodation for a known conflict?
+
+**Holding:** On a failure-to-accommodate claim, the applicant must establish sincere religious practice, a conflict with an employment requirement, employer knowledge of that conflict, and adverse treatment. Timely, specific information from another person can give notice. General knowledge about a religion alone cannot. The employer may offer an effective reasonable alternative or show that no reasonable accommodation is possible without undue hardship.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part II, joined by all eight Associate Justices.
+
+**Material application:** An operational cost greater than de minimis may establish hardship. A prediction of that cost must be supported and tied to the proposed accommodation and the employer’s operations. A preference for a uniform appearance alone falls short.
+
+**Treatment of earlier authority:** *Hardison* supplies the cost threshold. *Beadle* requires consideration of materially distinct proposals, and *Brown v. Polk County* requires evidence connecting the particular practice to an operational burden. *Opuku-Boateng* applies accommodation to applicants and allows supported cost predictions. *Chalmers* recognizes timely indirect notice of an actual conflict.
+
+##### What disposition of the cross-motions follows from the conflicting evidence of motive?
+
+**Holding:** Under Rule 56 each motion must be judged on the evidence and reasonable inferences favoring its opponent. Cooke’s consultation about Elauf’s scarf and the ensuing reduction of her score could support a finding that avoiding an accommodation motivated the decision. Johnson’s conflicting account of what he was told precluded treating that motive as established on the Commission’s motion.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part III, joined by all eight Associate Justices. All nine reverse the directive to enter judgment for Abercrombie. Eight adopt the full remand.
+
+**Operative remedy or transition:** The Tenth Circuit must reconsider both motions separately, including sincerity and hardship insofar as material and genuinely disputed. Genuine material disputes require trial. The damages jury made no liability finding, and its $20,000 award is not reinstated.
+
+**Treatment of earlier authority:** *Tolan v. Cotton* precludes resolving disputed evidence against the nonmoving party.
+
+For the same-decision limits on relief in *Abercrombie*, No. 14-86, decided June 1, 2015, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-relief-is-available-if-the-employer-proves-it-would-have-refused-to-hire-without-the-prohibited-motive).
 
 ### Voluntary affirmative action and layoffs
 
@@ -2939,6 +3101,33 @@ Related questions in United States ex rel. McKenzie v. BellSouth Telecommunicati
 **Limits and questions not reached:** An ordinary personal grievance alone falls outside those conditions. The Court resolved coverage. Whether Lawson’s accounting report or Zang’s registration-statement report was protected and contributed to that employee’s adverse treatment remains for individual adjudication.
 
 **Operative remedy or transition:** The Court reversed and remanded both actions, 7–2. A prevailing employee receives make-whole relief, including reinstatement with proper seniority, back pay with interest and compensation for resulting special damages, including litigation costs, expert fees and reasonable attorney’s fees.
+
+### Statutory prohibitions on federal employee whistleblower disclosures
+
+#### Department of Homeland Security v. MacLean, 574 U.S. 383 (2015)
+
+**Docket or dockets:** No. 13-894.
+**Decided:** January 21, 2015.
+
+##### Which source of law can specifically prohibit a disclosure under §2302(b)(8)(A)
+
+**Holding:** The exclusion in 5 U.S.C. §2302(b)(8)(A) for a disclosure specifically prohibited by law requires a prohibition that Congress enacted. An agency regulation alone cannot invoke this exclusion. The provision separately excepts information an Executive order specifically requires to be kept secret in the interest of national defense or foreign affairs.
+
+**Proposition-level authority:** Kagan’s opinion on the two statutory rulings, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer and Roberts (seven). All nine agreed on the narrower point that a regulation alone cannot exclude a disclosure.
+
+**Limits and questions not reached:** The absence of Executive classification does not establish that a disclosure satisfies the affirmative statutory conditions for protection.
+
+##### Whether former 49 U.S.C. §114(s)(1) itself prohibited the air marshal’s disclosure
+
+**Holding:** Former §114(s)(1) required the Transportation Security Administration to prescribe rules prohibiting disclosure of information obtained or developed in carrying out security duties when, as relevant here, the agency determined that disclosure would be detrimental to transportation security. Congress imposed a duty to regulate. The agency’s security rule supplied the prohibition on disclosing assignments, so the statutory secrecy exclusion did not defeat MacLean’s whistleblower defense.
+
+**Proposition-level authority:** Kagan’s opinion on the two statutory rulings, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer and Roberts (seven).
+
+**Material application:** MacLean disclosed the cancellation of overnight air-marshal assignments. The earlier judicial decision sustaining TSA’s sensitive-security designation remains effective.
+
+**Operative remedy or transition:** The Federal Circuit’s judgment was affirmed, 7–2. The six Justices joining Kagan’s opinion in full left the remaining defense issues, including reasonable belief and contribution, to the Merit Systems Protection Board. The Board must consider any properly supported clear-and-convincing showing that TSA would have taken the same personnel action absent a protected disclosure, then decide corrective relief.
+
+**Treatment of earlier authority:** Federal Aviation Administration v. Robertson concerns an exemption from compulsory public disclosure. An exemption of that kind does not itself prohibit voluntary disclosure.
 
 ### Title VII attribution for unfulfilled supervisory threats
 
@@ -3993,6 +4182,33 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 
 **Operative remedy or transition:** The Court affirmed. The employees could proceed on Kennedy’s timely charge. FedEx must receive an opportunity to conciliate and the district court may stay proceedings for that purpose. The merits of the discrimination claims remain open.
 
+### Judicial review of the EEOC’s Title VII conciliation efforts
+
+#### Mach Mining, LLC v. Equal Employment Opportunity Commission, 575 U.S. 480 (2015) — presuit duties
+
+**Docket or dockets:** No. 13-1019.
+**Decided:** April 29, 2015.
+
+For the opportunity to cure an omitted effort in Mach Mining, No. 13-1019, April 29, 2015, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-relief-follows-if-the-commission-omitted-a-required-conciliation-step).
+
+##### What steps must the Commission take before bringing a Title VII enforcement action?
+
+**Holding:** After finding reasonable cause, the Commission must tell the employer the practice at issue and the affected person or class with enough specificity to identify the charge. It must then make an oral or written attempt to engage the employer in voluntary resolution. The enforcement court may verify that both steps occurred. The employer may decline, and the Commission controls its methods, disclosures, when to end bargaining and which terms it will accept.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** EEOC v. Johnson & Higgins similarly requires a genuine presuit effort under the age-discrimination statute while allowing the agency to end an unproductive exchange.
+
+##### How can a court verify the statutory steps without reviewing bargaining or disclosing negotiations?
+
+**Holding:** A sworn Commission statement attesting to both steps ordinarily suffices, and other competent evidence may establish them. Credible contrary evidence genuinely disputing notice or an attempt at discussion requires the district court to resolve that factual issue. Disagreement over a demand, pace or concessions does not raise it. Witnesses may attest to contact without revealing admissions or terms.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** Title VII §706(b) restricts the Commission and its personnel from publicizing what was said or done in conciliation. Such material cannot be used as evidence in a later proceeding without written consent from the persons concerned. The employer cannot supply the charging party’s consent.
+
+**Material judgment:** All nine voted to vacate the Seventh Circuit judgment barring judicial review.
+
 ### OSHA workplace coverage and other-agency displacement
 
 #### Chao v. Mallard Bay Drilling, Inc., 534 U.S. 235
@@ -4054,6 +4270,35 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 - **Sutton v. United Air Lines, Inc. and Murphy v. United Parcel Service, Inc., June 22, 1999; Toyota Motor Manufacturing, Kentucky, Inc. v. Williams, January 8, 2002:** Their actual-disability rules remain separate from qualification and accommodation; the seniority decision neither changes those rules nor adjudicates the disputed coverage-preservation matter.
 - **EEOC v. Waffle House, Inc., January 15, 2002:** Its independent public-enforcement and remedy rules remain intact; permission to pursue statutory relief is distinct from establishing actual entitlement.
 - **Olmstead v. L.C., June 22, 1999, and PGA TOUR, Inc. v. Martin, May 29, 2001:** Their respective Title II resource and Title III fundamental-alteration rules retain their own predicates. Neither replaces Title I's reasonable-accommodation and undue-hardship inquiries.
+
+### Disability claims arising from ordinary public employment
+
+#### Brumfield v. City of Chicago — employment coverage and pleading
+
+**Docket or dockets:** Seventh Circuit Nos. 11-2265 and 11-3836, 735 F.3d 619 (2013).
+**Decided:** February 24, 2015.
+
+##### Whether Title II of the ADA reaches personnel decisions affecting a public employee
+
+**Holding:** A public employee cannot use 42 U.S.C. §12132 to challenge ordinary employment discrimination by her employer. Section 12131(2) defines eligibility by receipt of a public service or participation in a public program or activity. That definition governs both prohibitions in §12132. Section 12134 gives the Attorney General authority to implement Title II within that field, so 28 C.F.R. §35.140 cannot create a private employment claim outside it.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, Part I, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Kagan (six).
+
+**Limits and questions not reached:** Employees may invoke Title II in a separate capacity as eligible public-program participants. Brumfield challenged her suspensions and discharge as a Chicago police officer. Title I and, in federally assisted employment, §504 supply the applicable employment protections.
+
+**Treatment of earlier authority:** *Pennsylvania Department of Corrections v. Yeskey* protects public-program participants, *Tennessee v. Lane* concerns access to courts, and *United States v. Georgia* addresses independently unconstitutional conduct. None establishes a separate Title II employment cause of action.
+
+##### What a public employee must plead under §504 for discrimination or failure to accommodate
+
+**Holding:** In federally assisted employment, a disparate-treatment complaint under §504 must plead facts supporting a plausible inference that disability was the sole cause of the adverse action. An accommodation complaint must connect a known work-related limitation to a reasonable adjustment the employer denied that would enable performance of essential functions or equal access to employment benefits and privileges. Section 504(d) incorporates Title I employment standards. Undue hardship is the employer’s defense.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, Part II, unanimous.
+
+**Material application:** Four findings of fitness and a warning of vulnerability to workplace stress identified neither a functional restriction requiring an adjustment nor an adjustment denied. No pleaded fact tied the discipline solely to disability. Disability and qualification were assumed. Fitness is consistent with disability, and counsel’s description of an injury incident on appeal could not establish motive or supplement the complaint.
+
+**Operative remedy or transition:** In No. 11-2265 all nine affirmed the dismissal of the Title II and §504 claims. The separate state judicial-review claim lay outside the federal disposition. For No. 11-3836, see Federal Courts on the [unchallenged preclusion ground](../HOLDINGS.md#what-follows-from-failure-to-challenge-the-independent-preclusion-ground-in-brumfields-second-appeal).
+
+**Treatment of earlier authority:** *US Airways v. Barnett* allocates the accommodation showing and undue-hardship defense. *Raytheon v. Hernandez* distinguishes a possible legitimate ground from proof of actual motive. *Swierkiewicz*, *Twombly* and *Iqbal* require facts supporting a plausible claim without requiring a prima facie evidentiary case, a comparator in every case or proof of pretext at pleading.
 
 ### ADA qualification standards protecting the worker's own health
 
@@ -4333,6 +4578,33 @@ For Miller’s independent deemer and federal-enforcement boundaries, decided Ap
 
 **Treatment of earlier authority:** Rush Prudential concerned insured coverage supplied by a risk-bearing HMO; this holding newly resolves the administrative-only objection through the regulated actor's insurance activity and separate plan status.
 
+### ERISA insurance regulation and reimbursement from tort settlements
+
+#### The Rawlings Co., LLC v. Wurtz — insured settlements and plan funding
+
+**Docket or dockets:** No. 14-487 (Second Circuit No. 13-1695-cv).
+**Decided:** June 16, 2015.
+
+##### How does ERISA treat New York's settlement protection for insured and self-funded benefits?
+
+**Holding:** New York General Obligations Law §5-335 relates to ERISA plans under §514(a) because it affects reimbursement terms. Section 514(b)(2)(A) saves the law as applied to insured coverage. It regulates insurers in that capacity and changes the risk pooled by leaving covered economic losses with the insurer after settlement. A collection agent has only the insurer’s collection rights. The deemer clause, §514(b)(2)(B), shields a self-funded plan from treatment as an insurer even when an outside administrator processes benefits. The administrator’s own insurance activities remain subject to applicable insurance law.
+
+**Proposition-level authority:** Scalia’s unanimous opinion.
+
+**Treatment of earlier authority:** *Kentucky Association of Health Plans v. Miller* supplies the two requirements for insurance regulation. *FMC Corp. v. Holliday* distinguishes insured from self-funded benefits. *Sereboff* and *US Airways v. McCutchen* concern fiduciaries pursuing identified funds under valid reimbursement terms. Neither establishes the validity of a term under state insurance law or changes the participants’ cause of action here.
+
+##### Which settlement proceeds does New York protect and what recovery rights survive?
+
+**Holding:** The 2009 statute excluded covered economic losses paid or owed by a benefit provider from the settlement and protected the settlement against reimbursement or subrogation. It excepted statutory reimbursement rights and excluded subrogation to recover additional first-party automobile benefits. Under the 2013 amendment, personal-injury, malpractice and wrongful-death settlements entered on or after November 12, 2009, including before suit, conclusively exclude health costs, lost earnings and other economic losses to the extent an insurer has paid or owes them under a policy or insurance contract. The protection extends to other settling parties.
+
+**Proposition-level authority:** Scalia’s unanimous opinion.
+
+**Limits and questions not reached:** The amendment retains the exclusion for additional first-party automobile benefits and excepts recovery for Medicare or Medicaid benefits, claims specifically authorized by Insurance Law article 51, and workers’ compensation benefits.
+
+**Operative remedy or transition:** The district court must determine the settlement dates, who bore the risk and what was collected, apply the coverage and exceptions, and decide the remaining state claims, certification and any relief on that proof.
+
+For the jurisdictional ground in this case, see [Federal Courts](../HOLDINGS.md#what-gives-the-federal-court-jurisdiction-over-the-participants-settlement-claims).
+
 ### Pregnancy harassment, employer attribution and transfer proof
 
 #### Gorski v. New Hampshire Department of Corrections, 290 F.3d 466 (judgment below)
@@ -4406,6 +4678,39 @@ For Miller’s independent deemer and federal-enforcement boundaries, decided Ap
 **Operative remedy or transition:** Baxter's disparate-treatment summary judgment and denial of Stout's liability cross-motion are affirmed.
 
 **Treatment of earlier authority:** Reeves permits supported pretext inferences, not discrimination inferred solely from protected status. Swierkiewicz's fair-notice pleading rule leaves Rule 56's evidentiary requirement intact.
+
+### Pregnancy accommodations and intentional disparate treatment
+
+#### Young v. United Parcel Service, Inc., 575 U.S. 206 (2015)
+
+**Docket or dockets:** No. 12-1226.
+**Decided:** March 25, 2015.
+
+##### Which workers are comparable when a pregnant employee seeks an accommodation?
+
+**Holding:** Under the Pregnancy Discrimination Act, an employee affected by pregnancy, childbirth or a related condition may establish an initial case of disparate treatment by showing that she sought and was denied an accommodation and that the employer accommodated others similar in their ability or inability to work. The comparison turns on work capacity, including the ability to do an available alternative job. The employer’s eligibility categories do not control, and an accommodation for one other worker does not establish an automatic entitlement.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, joined by Stone-Zsela, Ginsburg, Roberts, Sotomayor and Kagan.
+
+**Material application:** UPS assigned inside work to some employees who could no longer drive after on-the-job injury, disability or loss of certification. Their capacity for the alternative duties and the evidence of actual assignments raised a genuine dispute about comparable workers.
+
+**Treatment of earlier authority:** The Act displaced *General Electric v. Gilbert*’s treatment of pregnancy exclusions and expressly requires comparison of work capacity for employment and benefits.
+
+##### How can pregnancy-accommodation policies support an inference of intentional discrimination?
+
+**Holding:** Once an employee makes her initial showing, the employer must produce a legitimate, nondiscriminatory explanation. Added expense or inconvenience in accommodating pregnant workers ordinarily cannot alone suffice. A substantial burden on pregnant workers, together with reasons too weak to explain that burden, may support a finding of intent. The employee retains the ultimate burden of persuasion.
+
+**Proposition-level authority:** Part II of Breyer’s opinion, joined by Stone-Zsela, Ginsburg, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Evidence that an employer accommodated many similarly limited nonpregnant workers while denying many pregnant workers may show the burden without a fixed percentage or statistical study. A disparate effect alone does not establish intent. The employer need not prove business necessity. Direct proof remains available. The 2014 agency guidance supplied no independent rule, and later disability-law amendments did not govern Young’s 2006 pregnancy.
+
+**Treatment of earlier authority:** *McDonnell Douglas* and *Burdine* supply the sequence and respective burdens of indirect proof. Under *Hicks* and *Reeves*, the initial showing and evidence undermining the employer’s reason permit, without compelling, a finding of intent. *Stout v. Baxter* involved no supported comparison to favored employees. The alternative assignments here warrant that comparison.
+
+##### Who must decide whether UPS’s reasons present a triable question of pretext?
+
+**Holding:** Because the Fourth Circuit’s comparator analysis did not assess the accommodations’ combined effect and the strength of UPS’s reasons under the governing rule, it must reconsider whether the record creates a genuine dispute about intentional discrimination. It must credit Young’s evidence, draw reasonable inferences in her favor and return the individual disparate-treatment claim for trial if a material factual dispute exists.
+
+**Proposition-level authority:** Part III of Breyer’s opinion, joined by Ginsburg, Roberts, Sotomayor and Kagan. Six voted to set aside summary judgment. These five adopted the remand for reconsideration of pretext.
 
 ### Withholding promotion results to prevent disparate-impact liability
 
@@ -4858,6 +5163,55 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 - Faragher v. City of Boca Raton: its actual-power attribution and ineffective-protection rules remain; the previously reserved complete-defense issue is now resolved.
 - Burlington Industries, Inc. v. Ellerth: its plaintiff-proved material-aid rule and distinction between policy knowledge and effective protection remain. Its complete-defense reservation is replaced by the present five-Justice rule.
 - Meritor Savings Bank v. Vinson: its requirement of an agency analysis remains, rather than automatic liability from supervisory rank or a universal management-notice prerequisite.
+
+### Pregnancy discrimination, lactation and constructive discharge
+
+#### Ames v. Nationwide Mutual Insurance Co. — proof of constructive discharge
+
+**Docket or dockets:** Eighth Circuit No. 12-3780, 760 F.3d 763 (2014) (amended opinion).
+**Decided:** May 1, 2015.
+
+For the effect of an unused remedy on liability and recoverable loss in Ames v. Nationwide Mutual Insurance Co., Eighth Circuit No. 12-3780, May 1, 2015, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-effect-may-an-unused-corrective-process-have-after-authority-aided-discrimination-is-proved).
+
+##### What must a returning employee prove when childbirth-related discrimination allegedly forced her resignation?
+
+**Holding:** Lactation following childbirth is a related medical condition under the first clause of 42 U.S.C. §2000e(k). Under that clause and §2000e-2(a)(1), the employee must prove intentional discrimination, employer-attributable conditions that would compel a reasonable person in her position to resign, and actual resignation caused by those conditions. She need not prove a specific design to procure her resignation, imminent firing or a male comparator.
+
+**Proposition-level authority:** Sotomayor’s opinion, joined by all nine on the substantive law.
+
+**Limits and questions not reached:** Difficulty obtaining a room to express milk alone does not prove discriminatory purpose. A manager’s words and conduct can support an inference of sex-based assumptions about working mothers. Ames preserved constructive discharge only.
+
+**Treatment of earlier authority:** Pennsylvania State Police v. Suders supplies objective compulsion, causation and attribution. Back v. Hastings on Hudson Union Free School District allows proof of purpose through maternal-role stereotyping. Young v. United Parcel Service addresses the distinct comparison of employees’ ability to work under the statute’s second clause.
+
+##### Did Ames offer enough evidence of discriminatory compulsion to reach a jury?
+
+**Holding:** On Nationwide’s motion for summary judgment, a jury could infer that a department head who suggested Ames stay home with her babies, provided paper and dictated a resignation used authority to compel departure for a pregnancy-related reason. Those events must be assessed together with Ames’s pain and requests for help and her supervisor’s workload, overtime and disciplinary demands. The signed resignation did not resolve voluntariness as a matter of law.
+
+**Proposition-level authority:** Sotomayor’s opinion, unanimous on this proposition.
+
+**Material application:** The request for expedited badge access, a proposed alternative room and the department’s work needs permitted a different inference. Rule 56 left that choice to the jury.
+
+**Material judgment:** The eight Associate Justices voted to reverse the federal summary judgment. All nine agreed the evidence supported trial and vacated the dependent Iowa judgment for reconsideration under state law. The Court decided no separate Iowa-law ground.
+
+**Treatment of earlier authority:** Tolan v. Cotton requires crediting the nonmovant’s supported account and drawing reasonable inferences in her favor.
+
+##### How does an opportunity to correct working conditions bear on objective compulsion?
+
+**Holding:** A prompt and workable way to remain employed may weigh against compulsion. The employee need not exhaust internal remedies or establish in advance that reporting was futile. Where the senior manager approached for help allegedly dictates a resignation, a jury can find that waiting or appealing elsewhere offered no practical means of correction despite a written policy.
+
+**Proposition-level authority:** Sotomayor’s opinion, unanimous on this proposition.
+
+**Treatment of earlier authority:** Duncan v. General Motors requires attention to the actual opportunity for correction. A manager’s intervention may determine whether that opportunity existed.
+
+##### When may the discriminatory conduct of workplace managers be attributed to the employer?
+
+**Holding:** A plaintiff may prove that the employer’s delegation of power materially aided the discrimination even if the actor lacked formal firing authority. Alternatively, apparent authority requires manifestations by the employer and reasonable reliance by the employee. Negligence requires an unreasonable failure to prevent or correct discrimination of which the employer knew or should have known.
+
+**Proposition-level authority:** Sotomayor’s opinion, unanimous on this proposition.
+
+**Material application:** Control of assignments, deadlines and discipline, and use of departmental authority to procure the resignation after arranging Ames’s return, could establish the required connection between delegated power and the acts alleged.
+
+**Treatment of earlier authority:** Suders, Vance, Burlington Industries v. Ellerth and Faragher distinguish an employer’s grant of authority that aided discrimination from mere job title or access to the employee.
 
 ### Age-discrimination effects and reasonable nonage factors
 

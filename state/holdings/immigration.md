@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Immigration
 
@@ -177,6 +177,33 @@ For the showing required for a stay and the disposition of Nken’s application,
 **Limits and questions not reached:** The effect of departure on an otherwise timely personal motion remains open. Expiration of these periods supplies no ground for denying the judge’s authority to act independently.
 
 **Treatment of earlier authority:** *Dada v. Mukasey* protects the statutory opportunity within its terms. It does not extend the ordinary periods after enforced removal.
+
+### Review of a statutory reopening denial when the motion seeks equitable tolling
+
+#### Reyes Mata v. Lynch, 576 U.S. 143 (2015)
+
+**Docket or dockets:** No. 14-185 (Fifth Circuit No. 13-60253).
+**Decided:** June 15, 2015.
+
+##### Does an untimely statutory motion or a separate refusal to reopen on the Board’s own initiative defeat jurisdiction over a timely petition for review?
+
+**Holding:** Under 8 U.S.C. §§1229a(c)(7) and 1252(a)(1), (b)(6), a court of appeals has jurisdiction over a timely petition challenging the Board’s denial of a party’s statutory motion to reopen, including a late motion seeking equitable tolling of the ordinary ninety-day period. Even if the party cannot obtain tolling, that conclusion goes to the disposition of the petition. The court may clarify an ambiguous filing but may not recast an actual statutory challenge as one addressing only a separate refusal by the Board to reopen on its own initiative.
+
+**Proposition-level authority:** Breyer’s opinion, Part I, joined by all except Thomas. The jurisdictional dismissal is reversed, 8–1.
+
+**Treatment of earlier authority:** *Dada* identifies a party’s statutory right to move to reopen. *Kucana* holds that regulatory discretion over such a motion leaves judicial review available. *Rosillo-Puga* distinguishes a party’s motion from action on the Board’s own initiative.
+
+##### Who must first address the Board’s grounds for rejecting the statutory motion?
+
+**Holding:** The Fifth Circuit must exercise its jurisdiction and decide the preserved challenge in the first instance. It must address the Board’s grounds, including any independent ground necessary to its disposition, review legal questions under governing law and review the denial of reopening for abuse of discretion.
+
+**Proposition-level authority:** Breyer’s opinion, Part II, joined by Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. These seven direct ordinary appellate review.
+
+**Limits and questions not reached:** The Court does not decide the availability or application of tolling, the classification of Mata’s assault conviction, or reviewability of a purely discretionary refusal to reopen on the Board’s own initiative.
+
+**Operative remedy or transition:** Only the statutory reopening component returns. All nine leave the separate reconsideration disposition intact, and the removal order remains effective.
+
+**Treatment of earlier authority:** *Rosillo-Puga* allowed decision on uncontested dates where no exception was claimed. Here the claimed exception was central to the petition.
 
 ### Review of the statutory exceptions to the one-year asylum filing deadline
 
@@ -680,6 +707,35 @@ For the sex-equality holding in Tuan Anh Nguyen v. INS, June 11, 2001, No. 99-20
 
 **Treatment of earlier authority:** Miller supplies no controlling remedial bar. Westcott supports benefit preservation after correction; Mathews preserves the alternative-remedy inquiry. Pangilinan’s restriction on equitable naturalization contrary to valid law is retained and distinguished from enforcement of the statute after constitutional severance.
 
+### Derivative citizenship through a sole legal parent
+
+#### Pierre v. Holder — statutory eligibility and nationality determination
+
+**Docket or dockets:** Second Circuit No. 10-2131-ag, 738 F.3d 39 (2013).
+**Decided:** February 24, 2015.
+
+The same decision addresses [Pierre’s right to assert his own injury](../HOLDINGS.md#whether-pierre-may-challenge-the-classification-determining-his-own-nationality) in Federal Courts: Justiciability and [equal access for the child of a sole legal father](../HOLDINGS.md#whether-the-sole-parent-citizenship-benefit-may-exclude-a-qualifying-unmarried-father) in Civil Rights.
+
+##### Whether Pierre qualified under the enacted routes in former INA §321(a)
+
+**Holding:** Former §321(a) required naturalization of both parents, of the surviving parent after the other died, of the parent with legal custody following a legal separation, or of the mother of a child born outside marriage whose paternity was unestablished by legitimation. The qualifying naturalization had to occur before age eighteen. The child also had to reside in the United States pursuant to lawful admission for permanent residence at naturalization or begin residing permanently here afterward and before eighteen.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, Part I, unanimous.
+
+**Material application:** Legal separation requires a decree or comparable legally recognized change in the relationship between the parents. Living apart, a parent’s absence or a unilateral relinquishment of custody alone does not meet that condition. Requiring legal separation and legal custody substantially serves the interest in protecting a second parent’s authority. Only Pierre’s father naturalized, his mother was alive, and no legal separation was shown. The maternal clause by its terms did not reach a naturalizing father. The Child Citizenship Act took effect after Pierre turned eighteen.
+
+##### How a court must determine nationality under the extended sole-parent provision
+
+**Holding:** Former §321(a)(3)’s sole-parent route extends to a child whose unmarried naturalized father alone held legally enforceable parental rights during the qualifying period. Section 406 of the INA supports preserving existing grants of citizenship and applying the same benefit to a similarly situated child who proves legal parentage, timely naturalization and residence, and the other surviving conditions.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, Parts II and III, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five).
+
+**Limits and questions not reached:** Pierre’s legitimation was assumed on appeal. His mother’s 1994 affidavit did not establish that her rights had ended during his minority. Article 13 of Haiti’s 1982 decree distinguishes holding parental authority from exercising it while the parents live apart. The separate §1433 application and affidavit were outside the Board’s record, and the request for retroactive approval of that application was outside the mandate.
+
+**Operative remedy or transition:** The Second Circuit’s judgment was vacated, 5–4. Under §1252(b)(5)(A), that court must decide the applicable law and determine nationality on undisputed facts. A genuine dispute of material fact about recognition, custody or timely termination of parental rights requires transfer under subparagraph (B) to the federal district court for Pierre’s district of residence for a new hearing and decision. Disagreement over a document’s legal effect alone does not require transfer. If Pierre proves all conditions, recognize the citizenship acquired in childhood and terminate removal. If his mother retained enforceable rights or another condition failed, deny the derivative claim.
+
+**Treatment of earlier authority:** *Tuan Anh Nguyen v. INS* preserved lawful transmission conditions after setting aside a discriminatory paternal-recognition deadline. Its benefit-preserving remedy applies here to derivative citizenship during minority. *INS v. Pangilinan* bars equitable naturalization when a valid statutory condition fails. The divided decision in *Miller v. Albright* supplies no majority bar to extension, and the equal division in *Flores-Villar v. United States* settled neither the distinct physical-presence issue nor the remedy.
+
 ### Former-law eligibility after preenactment guilty pleas
 
 #### INS v. St. Cyr
@@ -925,6 +981,29 @@ For review of the disputed criminal predicate in Leocal, November 9, 2004, No. 0
 
 **Limits and questions not reached:** The same recklessness reservation and corrective immigration mandate govern both statutory routes.
 
+### Aggravated-felony removal for a lewd act involving a child
+
+#### Rodriguez-Castellon v. Holder — force in the commission of the offense
+
+**Docket or dockets:** Judgment below, 733 F.3d 847 (9th Cir. 2013).
+**Decided:** March 16, 2015.
+
+##### Does California’s lewd-act offense involving a fourteen- or fifteen-year-old categorically present a substantial risk of using force?
+
+**Holding:** A conviction under California Penal Code §288(c)(1) does not establish a crime of violence under 18 U.S.C. §16(b) for aggravated-felony removal. The felony as ordinarily committed must present a substantial risk that the offender will use physical force against another’s person or property in committing it. That risk may follow from the nature of the offense or reliable experience, even without a force element or numerical estimate.
+
+**Proposition-level authority:** Ginsburg’s opinion of the Court, joined throughout by all except Thomas (eight).
+
+**Material application:** Section 288(c)(1) reaches a willful lewd act upon or with a child aged fourteen or fifteen, with intent to arouse, appeal to or gratify sexual desires as specified in §288(a), by someone at least ten years older. California law reaches nonviolent touching and an offender’s inducement of a child to touch himself or herself. The age difference, risk of exploitation or injury, and possibility of resistance do not establish that physical force is a characteristic risk of accomplishing those acts.
+
+**Limits and questions not reached:** The Court decided the classification of this offense. It did not adjudicate an independent charge of child abuse under §1227(a)(2)(E)(i).
+
+**Operative remedy or transition:** Reversed and remanded, 8–1. The Ninth Circuit must grant the petition, set aside the Board’s crime-of-violence determination and return the child-abuse charge to the Board, with an opportunity to contest it. The Board had already rejected the separate sexual-abuse-of-a-minor classification. Proceedings must end if no lawful ground remains.
+
+**Treatment of earlier authority:** *Leocal v. Ashcroft* distinguishes the risk of using force in committing an offense from the risk of resulting harm. That distinction also governs an intentional offense. *James v. United States* and *Chambers v. United States* examined whether an encounter was characteristic or speculative under a different statute measuring the risk of injury.
+
+For judicial review and the Government’s burden, see [*Rodriguez-Castellon*, 733 F.3d 847 below, March 16, 2015, under Federal Courts](../HOLDINGS.md#who-decides-whether-the-conviction-fits-the-aggravated-felony-category-on-which-the-board-sustained-removal).
+
 ### Birthplace destinations and advance acceptance
 
 #### Jama v. Immigration and Customs Enforcement, 543 U.S. 335
@@ -1095,6 +1174,33 @@ See also [continuing eligibility for cancellation after removal (Federal Courts:
 
 - *Leocal v. Ashcroft* compared the elements of an offense with the INA's incorporated federal crime-of-violence definition. The Court applies that method to the separate federal drug-felony definition and to the classification on which a statutory review restriction would depend.
 
+### A state paraphernalia conviction and the federal controlled-substance schedules
+
+#### Mellouli v. Lynch, 575 U.S. 798 (2015)
+
+**Docket or dockets:** No. 13-1034.
+**Decided:** June 1, 2015.
+
+##### What federal drug connection must the offense of conviction establish for removal under §1227(a)(2)(B)(i)?
+
+**Holding:** For an admitted noncitizen convicted after admission, 8 U.S.C. §1227(a)(2)(B)(i) covers violations, attempts and conspiracies under state, federal or foreign law or regulation only when an element necessarily connects the offense to a drug on the five federal schedules incorporated by 21 U.S.C. §802. Paraphernalia offenses can qualify even without a federal crime with identical elements. A law covering only federally scheduled substances can qualify without naming the particular drug. Substantial overlap with broader state schedules does not suffice.
+
+**Proposition-level authority:** Ginsburg, joined by every Justice except Thomas.
+
+**Limits and questions not reached:** Congress excepted a single offense involving possession of 30 grams or less of marijuana for personal use. Mellouli did not invoke the exception and the Court did not decide its application.
+
+**Treatment of earlier authority:** *Moncrieffe* compares the required elements and allows an express statutory mismatch to establish overbreadth. *Carachuri-Rosendo* requires the immigration predicate to come from the conviction itself. The federal connection required in *Matter of Paulus* accords with the statute. The broader paraphernalia rule in *Matter of Martinez Espinoza* receives no deference.
+
+##### Did the Kansas conviction or its permissible judicial record establish the required connection?
+
+**Holding:** The Government must prove deportability by clear and convincing evidence. When state law defines different crimes through alternative elements, the court may examine limited conviction records to identify the crime adjudicated. Alternative ways to commit one offense do not permit an inquiry into actual conduct. Kansas scheduled drugs outside federal law. Even assuming alternative elements, the amended charge and plea established only use of a sock to conceal a Kansas-controlled substance. An officer’s affidavit and a superseded charge could not make Adderall an element of that conviction.
+
+**Proposition-level authority:** Ginsburg, joined by every Justice except Thomas.
+
+**Operative remedy or transition:** Reversed and remanded to set aside the removal order on this charge and terminate the charge. The agency may not reopen the identity of the tablets to reinstate it. Any independently authorized charge requires its own statutory and procedural basis.
+
+**Treatment of earlier authority:** *Descamps* allows limited record inspection only to identify alternative elements, and *Shepard* confines the judicial materials usable to identify the offense established by a plea.
+
 ### Marijuana distribution, aggravated-felony classification and discretionary relief
 
 #### Moncrieffe v. Holder, 569 U.S. 184 (2013)
@@ -1196,6 +1302,53 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 **Operative remedy or transition:** Reversed and remanded. Apply Matter of Wang to the named and class claims. Class members whose original petitions qualify for conversion retain their filing dates.
 
 **Treatment of earlier authority:** Mead and City of Arlington require a judicial determination that a binding choice on this question was delegated. Brand X gives effect to the Board’s reasonable choice. Holder v. Martinez Gutierrez applied bounded administrative choice to a different immigration condition.
+
+### A citizen’s right to an explanation of a spouse’s exclusion
+
+#### Kerry v. Din, 576 U.S. 86 (2015) — process owed a citizen upon refusal of a spouse’s visa
+
+**Docket or dockets:** No. 13-1402.
+**Decided:** June 26, 2015.
+
+See also standing to seek an explanation of a spouse’s visa refusal in [Federal Courts: Justiciability](../HOLDINGS.md#whether-a-citizen-has-standing-to-seek-a-reason-for-her-spouses-exclusion-and-challenge-the-notice-exception-as-applied) and mandamus and declaratory relief for inadequate consular notice in [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-relief-remains-available-on-mandamus-and-declaratory-claims-after-an-inadequately-explained-refusal).
+
+##### Whether an individual visa refusal that substantially burdens an existing marriage requires fair procedure toward the citizen
+
+**Holding:** The Fifth Amendment protects a citizen’s interest in maintaining her lawful marriage at home when an individualized visa refusal directly and substantially interferes with her ability to live with her spouse in the United States. The citizen is entitled to fair procedure concerning that refusal. An approved family petition gives the spouse access to the visa process subject to independent requirements for admission.
+
+**Proposition-level authority:** Breyer’s opinion, Part II-A, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan (five).
+
+**Treatment of earlier authority:** *Obergefell v. Hodges* protects the continuation of a lawful marriage. That same-day decision supplies the liberty applied here and leaves independent benefit qualifications in place. *Shahar v. Bowers* protects an existing intimate association, a principle applied here outside public employment. *United States v. Windsor* preserves independent federal eligibility requirements, and *Fiallo v. Bell* preserves Congress’s power to define family-admission categories.
+
+##### What the Government must tell a citizen to allow correction of a material mistake in a consular refusal
+
+**Holding:** The Government must identify the ground the officer actually applied and ordinarily convey enough about it to permit a meaningful response to a material factual mistake. It may do so after refusal. A sufficiently specific statutory clause can identify both law and factual basis, or the Government may identify the legal ground and briefly describe the attributed conduct or relationship. The citizen need not first allege official dishonesty.
+
+**Proposition-level authority:** Breyer’s opinion, Part III, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+
+**Material application:** The initial citation to §1182(a) and later citation to §1182(a)(3)(B), which encompasses distinct acts, affiliations, support and relationships, gave Din no way to identify a material correction. Her husband’s pleaded payroll work during Taliban rule was never identified as the officer’s ground. The possibility of a connection imagined by a court cannot supply one.
+
+**Treatment of earlier authority:** *Kleindienst v. Mandel* requires an actual, legally sufficient ground before deference attaches. *Mathews v. Eldridge* supports post-refusal explanation and an opportunity to correct material error in light of family separation, the value of simple safeguards and the burden of giving a reason.
+
+##### How the applicant’s statutory notice exception bears on the citizen’s constitutional right and what security may justify withholding
+
+**Holding:** Section 1182(b)(1) ordinarily requires timely written notice to the applicant of inadmissibility and the specific legal provision. Paragraph (2) authorizes a discretionary waiver. Paragraph (3) separately excepts determinations under §1182(a)(2) and (3), including this security refusal, without a waiver. It permits withholding statutory notice to the applicant and leaves the citizen’s independent due-process right in place. To withhold an ordinary explanation on security grounds the Government must identify a particular threatened interest, explain the danger and consider safe alternatives. The citizen must receive what can safely be communicated.
+
+**Proposition-level authority:** Breyer’s opinion, Part III, joined by the same five Justices.
+
+**Material application:** A source-free account, redaction, internal review or a sealed submission, including one for the judge alone, may protect sensitive information consistently with privilege and confidentiality law. The district court may examine a protected account as needed to assess the danger, actual ground and safe alternatives. These pleadings disclosed no particular need to withhold the entire explanation.
+
+**Limits and questions not reached:** The Court reserved whether an entirely private proceeding would suffice if nothing intelligible could safely be conveyed.
+
+##### When judicial examination of the consular ground must end
+
+**Holding:** The court may determine whether the officer identified an actual, lawful disqualification and whether the attributed conduct could legally fall within it. Ordinary inquiry ends upon a facially legitimate and bona fide reason. The citizen’s right to process does not authorize a judicial weighing of the evidence, independent inquiry into whether some evidence supports the charge, or judicial decision on admissibility. Under §1201(g) the consular officer determines eligibility and must withhold a visa from an ineligible applicant.
+
+**Proposition-level authority:** Breyer’s opinion, Parts III and IV, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Din’s general assertion of bad faith and the pleaded description of payroll work did not plausibly show dishonest reliance. The Court left open further inquiry or relief for a properly explained but wholly unsupported charge or a particularized, plausible allegation of dishonesty.
+
+**Treatment of earlier authority:** *Mandel*’s limit on review once the Executive gives a legitimate good-faith reason extends to the citizen’s claim of marital liberty.
 
 ### State licensing sanctions and federal verification of employment eligibility
 

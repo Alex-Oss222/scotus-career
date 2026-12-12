@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Federal Courts: Justiciability
 
@@ -721,6 +721,29 @@ For the disposition of the nationwide injunction and questions left open, see [t
 
 **Treatment of earlier authority:** Friends of the Earth v. Laidlaw Environmental Services recognizes a present injury when an objectively supported threat reasonably causes a person to curtail an activity.
 
+### Personal exposure to bulk collection of telephone records
+
+#### Klayman v. Obama — proof of exposure
+
+**Docket or dockets:** D.C. Cir. No. 14-5004, on review of 957 F. Supp. 2d 1 (D.D.C. 2013).
+**Decided:** February 27, 2015.
+
+For the separate showing for an injunction or destruction order on this appeal, see [Klayman v. Obama — preliminary remedies](../HOLDINGS.md#what-showing-supports-interim-relief-against-acquisition-querying-or-retention-of-call-records) in Federal Courts: Immunities and Remedies.
+
+##### What evidence connects a subscriber to bulk acquisition of call records for purposes of preliminary relief?
+
+**Holding:** A subscriber must show objective grounds for a substantial risk that the Government acquires that subscriber’s call records. Circumstantial evidence of carrier coverage or call routing can establish exposure without a secret selector, an official admission or proof of a completed query. The burden remains with the subscriber even when the Government holds better evidence.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Material application:** The production order covered Verizon Business Network Services. The subscribers used Verizon Wireless. Neither corporate affiliation nor the value of a larger database to the Government showed that either account’s records likely reached the covered network. Secrecy alone counted for neither side.
+
+**Limits and questions not reached:** The Court did not decide final standing, whether §215 authorizes the program or provides a way to challenge it, or whether bulk acquisition of historical call records is a Fourth Amendment search.
+
+**Operative remedy or transition:** On remand through the D.C. Circuit, the district court may receive evidence confined to the connection with a covered provider or order, resolve particular claims of privilege and consider lawful substitutes for privileged evidence. Failure to establish standing requires dismissal without prejudice.
+
+**Treatment of earlier authority:** Lujan requires injury, traceability and redressability for the requested relief. Summers requires a connection to an identifiable plaintiff. Clapper permits an inference of impending exposure supported by evidence of particular communications and collection practices.
+
 ### Article III standing of collection assignees
 
 #### Sprint Communications Co. v. APCC Services, Inc., 554 U.S. 269 (2008) — title to the monetary claim
@@ -1098,6 +1121,27 @@ See Labor and Employment on [continued EEOC investigation after the employee rec
 **Treatment of earlier authority:** Spencer v. Kemna and United States v. Juvenile Male require a continuing consequence of the challenged restraint. Already v. Nike’s voluntary-cessation rule concerns conduct the defendant could resume. Here the original proceeding had ended.
 
 See also [disposition of spent medication orders](../HOLDINGS.md#must-the-court-vacate-the-underlying-orders-after-the-court-of-appeals-correctly-dismissed-the-challenges-as-moot).
+
+### Mootness after a trial subpoena for source-identifying testimony expires
+
+#### Risen v. United States — mootness of the testimonial demand
+
+**Docket or dockets:** Fourth Circuit No. 11-5028, 724 F.3d 482 (2013).
+**Decided:** May 1, 2015.
+
+##### Did the end of Sterling’s trial leave a live controversy over compelled identification of Risen’s source?
+
+**Holding:** When the trial ended, the subpoena expired, and no sanction or redressable use of compelled material survived, the Court could no longer give Risen effective relief. The capable-of-repetition exception requires both a dispute ordinarily too short for full review and a reasonable expectation that the same complaining party will again face it. A possible retrial and renewed subpoena were speculative.
+
+**Proposition-level authority:** Unanimous per curiam opinion after the grant.
+
+**Material application:** The Government narrowed its demand and the trial ended without Risen identifying his source. Neither the ruling’s continuing influence nor other journalists’ interest gave Risen a personal stake in a decision.
+
+**Limits and questions not reached:** The Court lacked jurisdiction to decide whether the First Amendment or Federal Rule of Evidence 501 protects a reporter from identifying a confidential source.
+
+**Treatment of earlier authority:** *Church of Scientology v. United States* preserved a controversy where return of material or a restriction on its use could afford relief. *Already, LLC v. Nike, Inc.* requires scrutiny of voluntary cessation, but the trial’s conclusion independently ended this demand. *United States v. Loughner* requires a concrete prospect of recurrence for the same party.
+
+For the scope of vacatur, see [*Risen*, Fourth Circuit No. 11-5028, May 1, 2015, under Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-much-of-the-fourth-circuits-judgment-should-be-vacated-when-risens-subpoena-dispute-became-moot-during-review).
 
 ### Effective relief after protected disclosure of privileged material
 
@@ -1970,6 +2014,27 @@ For the separate questions in Pic-A-State Pennsylvania, Inc. v. Reno, 1997-04-28
 - Vacco and Glucksberg remain decisions permitting their specified prohibitions. Neither requires prohibition, validates Oregon's safeguards or supplies opponents' standing.
 - Tanford's actual continuing exposure, Jeffries's live-relief boundary, Chicago's distinction between jurisdiction and merits, and Rouse's supported-threat requirement remain intact; none decides this statute's duties.
 
+### Facial review of compulsory hotel-register inspections
+
+#### City of Los Angeles v. Patel, 576 U.S. 409 (2015) — facial challenge
+
+**Docket or dockets:** No. 13-1175.
+**Decided:** June 22, 2015.
+
+##### May hotel operators seek prospective relief against a compulsory inspection command on its face?
+
+**Holding:** Operators repeatedly subjected to the inspection command and threatened with criminal punishment for refusing access may challenge it on its face under §1983. On the stipulated facts every application in which the City needs this command to compel access exposes an objecting operator to punishment before any neutral review. Inspections independently authorized by consent, warrant or emergency, and access to a register already public, fall outside that inquiry.
+
+**Proposition-level authority:** Kennedy for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Refusal exposed an operator to six months in jail and a $1,000 fine. The operators asserted their own interest in their nonpublic registers.
+
+**Operative remedy or transition:** Affirmed, 6–3. Los Angeles Municipal Code §41.49(3)(a) is facially invalid. The City is enjoined from punishing the plaintiff operators for withholding access pending lawful process. Further relief is limited to redressing their established injury. The ninety-day recordkeeping duty survives.
+
+**Treatment of earlier authority:** *United States v. Salerno* measures the facial challenge against uses that depend on the disputed authority. *Sibron v. New York* addressed street encounters requiring an individual inquiry. *Marshall v. Barlow’s, Inc.* permits review of a compulsory commercial inspection program on its terms.
+
+For the inspection and closely regulated industry questions in *Patel*, No. 13-1175, June 22, 2015, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#what-review-must-precede-punishment-for-refusing-a-hotel-register-inspection).
+
 ### Threatened prosecution of immigration assistance and injury to private plaintiffs
 
 #### Arizona v. Valle del Sol, Inc. — injuries supporting interim relief
@@ -1985,6 +2050,23 @@ For the separate questions in Pic-A-State Pennsylvania, Inc. v. Reno, 1997-04-28
 **Proposition-level authority:** Scalia for the Court, joined throughout by all eight Associate Justices including the author.
 
 See also [the independent ground sustaining the Arizona injunction](../HOLDINGS.md#could-arizona-dissolve-the-existing-preliminary-injunction-by-prevailing-on-the-granted-preemption-question) in Federal Courts: Immunities and Remedies.
+
+### Standing to seek an explanation of a spouse’s visa refusal
+
+#### Kerry v. Din, 576 U.S. 86 (2015) — the citizen’s standing
+
+**Docket or dockets:** No. 13-1402.
+**Decided:** June 26, 2015.
+
+See also a citizen’s right to an explanation of a spouse’s exclusion in [Immigration](../HOLDINGS.md#whether-an-individual-visa-refusal-that-substantially-burdens-an-existing-marriage-requires-fair-procedure-toward-the-citizen) and mandamus and declaratory relief for inadequate consular notice in [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-relief-remains-available-on-mandamus-and-declaratory-claims-after-an-inadequately-explained-refusal).
+
+##### Whether a citizen has standing to seek a reason for her spouse’s exclusion and challenge the notice exception as applied
+
+**Holding:** A citizen kept apart from her spouse by an individual visa refusal has standing to seek a reason allegedly owed to her when an order requiring an explanation could enable her to correct a material mistake. A declaration against application of the statutory notice exception can likewise redress her injury. The possibility that the officer will ultimately adhere to the refusal does not defeat standing.
+
+**Proposition-level authority:** Breyer’s opinion, Part I, unanimous. All nine agreed that jurisdictional dismissal of Count 2 was error.
+
+**Limits and questions not reached:** Whether the Fifth Amendment entitles Din to process and whether she has already received it go to the merits. The Ninth Circuit’s decision on Count 2 reached standing only.
 
 ### Ripeness and review of a taking asserted against a final handler penalty
 
@@ -2006,6 +2088,25 @@ For [the capacity in which the marketing order binds the handlers](../HOLDINGS.m
 **Operative remedy or transition:** The Ninth Circuit was reversed and must adjudicate the preserved defense on the administrative and judicial record. It must set aside any assessments or penalties the defense defeats, and adjudicate and enforce the remaining valid obligations if the defense fails.
 
 **Treatment of earlier authority:** Forseth v. Village of Sussex requires a definitive governmental decision and rejects a compulsory prior state compensation suit. Elgin v. Department of the Treasury gives effect to a specialized scheme that affords judicial review of a constitutional objection.
+
+### A subsequent purchaser’s standing to recover for a completed taking
+
+#### West Chelsea Buildings, LLC v. United States — ownership of the accrued compensation claim
+
+**Docket or dockets:** No. 14-102 (Federal Circuit No. 2013-5066).
+**Decided:** June 4, 2015.
+
+##### May a purchaser recover compensation for a completed federal trail-use taking that preceded its acquisition?
+
+**Holding:** To seek compensation under the Fifth Amendment and the Tucker Act, the claimant must show that it owned the affected interest when the taking occurred or that the accrued claim was effectively transferred to it. Later acquisition of the parcel alone does not transfer the former owner’s accrued claim.
+
+**Proposition-level authority:** Kennedy’s opinion, unanimous.
+
+**Material application:** The certificate issued June 13, 2005. The August 25 indenture conveying the land to 437-51 West 13th Street LLC did not convey the June claim. Dismissal of that purchaser’s claim was affirmed. The partial judgments leave the remaining claims in the consolidated litigation unaffected.
+
+**Treatment of earlier authority:** *Preseault v. ICC* preserves Tucker Act compensation for an owner whose property is taken by federal interim trail use. *Palazzolo v. Rhode Island* permits a later owner’s own regulatory-taking claim and supplies no transfer of a predecessor’s accrued claim.
+
+For enforcement of the covenants in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Business and Commercial Law](../HOLDINGS.md#could-the-united-states-enforce-the-five-owners-covenants-covering-the-high-line-trail-use-certificate). For the voluntary land-use exchange, see [Property and Economic Rights](../HOLDINGS.md#did-the-city-exact-the-five-owners-releases-as-a-condition-of-keeping-their-existing-land-use-entitlements).
 
 ### Pre-enforcement review of instruction for a designated organization
 
@@ -2163,6 +2264,25 @@ For political-committee coverage and the separate membership and transaction pro
 **Operative remedy or transition:** Vacate the District Court's constitutional declaration and remand for jurisdictional dismissal, 7–2. Vacatur neither sustains the Act nor orders a merits remand.
 
 **Treatment of earlier authority:** Steel Co. requires resolution of disputed Article III power before disputed merits in this setting; statutory expedition and direct review do not supply constitutional injury.
+
+### Institutional standing to contest displacement of congressional mapmaking power
+
+#### Arizona State Legislature v. Arizona Independent Redistricting Commission, 576 U.S. 787 (2015) — institutional standing
+
+**Docket or dockets:** No. 13-1314.
+**Decided:** June 29, 2015.
+
+For districting authority, see [Election Law](../HOLDINGS.md#may-arizona-voters-assign-congressional-redistricting-to-an-independent-commission-by-initiative).
+
+##### When may the Arizona Legislature sue over the transfer of its congressional districting authority?
+
+**Holding:** A legislature authorized by both chambers has standing to challenge the categorical loss of a defined power it claims under federal law when the defendants exercise that power and a favorable judgment could restore a meaningful legislative role. Political defeat or diminished influence alone is insufficient.
+
+**Proposition-level authority:** Kennedy’s opinion, Part I, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** On the pleadings, a map enacted by both houses would have no effect. Legislative leaders’ role in choosing commissioners and the commission’s duty to consider legislative recommendations gave the Legislature no final say. The institution need not enact a futile map, or prevail on its constitutional claim, to establish injury and redressability.
+
+**Treatment of earlier authority:** *Raines v. Byrd* addressed individual legislators whose votes counted. *Coleman v. Miller* recognized the difference between losing a vote and stripping a sufficient vote of legal effect. *Lance v. Coffman* concerned a voter’s general interest in lawful districting. *Hollingsworth v. Perry* requires a concrete stake or authority to represent the injured party.
 
 ### Official injury and statutory commands
 
@@ -2438,6 +2558,21 @@ For this case’s other questions, see Criminal Procedure (The challenged notifi
 - Craig supplies the six-Justice permission at the stated scope; it creates no common merits or citizenship-remedy ground.
 - Powers and Campbell retain distinct injury, relationship and enforcement-obstacle requirements; no majority here announces a general exemption for parent-child litigation.
 - Lujan's distinct Article III requirements are not displaced by the judgment or the case-specific third-party permission.
+
+### Standing to challenge one's own nationality classification
+
+#### Pierre v. Holder — injury to the child claiming citizenship
+
+**Docket or dockets:** Second Circuit No. 10-2131-ag, 738 F.3d 39 (2013).
+**Decided:** February 24, 2015.
+
+##### Whether Pierre may challenge the classification determining his own nationality
+
+**Holding:** A child whose claimed citizenship and exposure to removal turn on the statutory distinction between naturalizing mothers and fathers may challenge that distinction as an injury to himself. He need not establish that his father was unable to sue.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, Part II, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five).
+
+**Treatment of earlier authority:** *Miller v. Albright* preserves the ordinary limits on asserting a parent’s rights. Pierre asserts his own. The [constitutional ruling](../HOLDINGS.md#whether-the-sole-parent-citizenship-benefit-may-exclude-a-qualifying-unmarried-father) appears under Civil Rights.
 
 ### Ripeness of substantive forest-plan challenges
 
@@ -3182,6 +3317,25 @@ For the other questions in Peoples Rights Organization, Inc. v. City of Columbus
 
 **Treatment of earlier authority:** The established voluntary-cessation burden remains distinct from entitlement to prospective equitable relief.
 
+### Standing of private atmospheric-trust claimants
+
+#### Alec L. v. McCarthy — standing before the merits
+
+**Docket or dockets:** Judgment below, 561 F. App’x 7 (D.C. Cir. 2014).
+**Decided:** March 30, 2015.
+
+##### When may a court reach the merits of a private plaintiff’s atmospheric-trust claim?
+
+**Holding:** Before deciding whether federal officers owe the asserted trust duty, the court must identify at least one plaintiff for each form of relief with a concrete, particular injury fairly traceable to those officers’ conduct that relief within the court’s power would likely reduce to a meaningful extent. Well-pleaded facts are taken as true at the pleading stage. The scale of the alleged injury neither establishes a personal stake nor forecloses meaningful incremental relief.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan. Eight voted to vacate the judgment sustaining dismissal with prejudice. These five ordered the standing determination on remand.
+
+**Operative remedy or transition:** The district court must identify the alleged individual injuries, their connection to acts of the six department heads and the likely effect of the requested relief. If no plaintiff has standing for the requested relief, dismiss without prejudice. If standing exists, the court may decide the sole trust count.
+
+**Limits and questions not reached:** The Court left the existence and scope of a national atmospheric trust and any displacement of a federal common-law remedy undecided. For §1331 jurisdiction, see [Federal Courts](../HOLDINGS.md#does-the-claim-that-federal-sovereignty-imposes-an-atmospheric-trust-arise-under-federal-law).
+
+**Treatment of earlier authority:** *Lujan* requires injury, traceability and redressability at the stage when proof is due. *Massachusetts v. EPA* recognizes incremental redress, while its special consideration for a State does not extend to private claimants. *American Electric Power* requires standing in the particular suit, and *Steel Co.* requires that determination before judgment on the merits.
+
 ### Restoration of environmental injury after a prospective regulatory amendment
 
 #### Decker v. Northwest Environmental Defense Center, 568 U.S. 597 (2013) — continuing controversy
@@ -3619,6 +3773,25 @@ For application of the financing restriction to the three broadcasts, see [Elect
 **Operative remedy or transition:** Both judgments are vacated; the seven-district injunction is dissolved and the asserted complaint must be dismissed for lack of standing. This is jurisdictional dismissal, without map certification, a replacement map, election cancellation, or an invented alternative claim.
 
 **Treatment of earlier authority:** Johnson v. Miller, June 29, 1995, supplies the separate personal-exposure rule and permits shape evidence when connected to the claimant. Bush v. Vera, June 13, 1996, preserves the personal-stake requirement apart from substantive entitlement. Citizens for a Better Environment v. Steel Co., June 2, 1997, requires jurisdiction before contested merits adjudication. Ruhrgas AG v. Marathon Oil Co., May 17, 1999, permits bounded nonmerits sequencing, not assumed Article III injury. Shaw v. Reno, June 28, 1993, and the substantive districting holdings remain unchanged.
+
+### Voter and associational standing to challenge legislative districts
+
+#### Alabama Legislative Black Caucus v. Alabama, 575 U.S. 254 (2015) — district-specific standing
+
+**Docket or dockets:** Nos. 13-895 and 13-1138.
+**Decided:** March 25, 2015.
+
+**Companion or consolidated matters:** Alabama Democratic Conference v. Alabama, No. 13-1138, was decided with the Caucus appeal, No. 13-895.
+
+##### Who may seek relief against Alabama’s challenged district assignments?
+
+**Holding:** A voter must show personal exposure to an identified districting decision and a concrete injury traceable to that decision and redressable by the relief sought. An association must establish an affected member, a claim germane to its purpose and relief that can be adjudicated without participation by individual members. A statewide policy can support challenges in several districts, but evidence of statewide membership alone does not establish standing in each.
+
+**Proposition-level authority:** Part I of Ginsburg’s opinion, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
+
+**Operative remedy or transition:** The Caucus established membership in the majority-Black districts its members represented. The three-judge court must assess the Conference’s existing proof district by district, permit focused supplementation where the deficiency lacked fair notice, and give the State an opportunity to respond. A claim lacking an injured claimant must be dismissed for lack of jurisdiction.
+
+For the claims a voter with standing may pursue and the scope of the mandate, see [the intentional-packing holding](../HOLDINGS.md#what-must-a-voter-prove-to-establish-intentional-racial-packing-in-an-alabama-district) under Election Law.
 
 ### Recurring election controversies after the challenged election
 
@@ -4546,6 +4719,42 @@ For the merits of the transport restriction in this case, see [Civil Rights](../
 
 **Proposition-level authority:** Kennedy for the Court, Part I, unanimous.
 
+### Prospective class relief after a change in state health coverage
+
+#### Korab v. Fink — continuing class injury
+
+**Docket or dockets:** Judgment below, 748 F.3d 875 (9th Cir. 2014).
+**Decided:** May 11, 2015.
+
+For the showing required for a replacement injunction in Korab, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-the-compact-migrant-class-establish-for-preliminary-relief-under-the-new-coverage-arrangements).
+
+##### When does replacement of a benefits program leave a live claim for prospective relief?
+
+**Holding:** After a State replaces the challenged program, the court must determine whether the named officials still impose an injury within the certified class claim that effective relief could redress, or can reasonably be expected to resume the challenged practice. A State relying on voluntary cessation must make it absolutely clear that the wrong cannot reasonably be expected to recur. A successor measure that maintains materially the same barrier can sustain the controversy.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous.
+
+**Material application:** Hawaii’s March 1 transition supplied Medicaid-equivalent state coverage to aged, blind or disabled class members and directed other affected adults to the exchange, with some eligible for premium assistance. The court must examine actual eligibility, enrollment, cost and continuity of necessary care for each affected group. A challenge to a genuinely new practice requires proper pleadings and an opportunity to respond.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment is vacated for expedited consideration of current facts in the district court. The prior injunction remains inoperative. If the appeal can yield no effective interim relief, dismiss that appeal, determine separately whether an underlying claim survives, and consider equitable vacatur if mootness has prevented review.
+
+**Treatment of earlier authority:** Laidlaw places the burden of establishing voluntary cessation on the State. Already requires examination of the change’s breadth and durability. Northeastern Florida Chapter recognizes continuing injury from a materially similar replacement barrier. U.S. Bancorp makes responsibility for lost review relevant to equitable vacatur.
+
+### Continued exposure of a certified class to a mandatory bail exclusion
+
+#### County of Maricopa v. Lopez-Valenzuela — continuing class controversy
+
+**Docket or dockets:** No. 14-825 (Ninth Circuit No. 11-16487).
+**Decided:** June 16, 2015.
+
+##### Did changes in the representatives' detention and Arizona's bail rule moot the certified class challenge?
+
+**Holding:** The class retained a live claim. It had been certified before the representatives’ circumstances changed, and the brief detention of successive members left the class exposed to the same exclusion. Arizona removed the exclusion from its rule and form to implement the judgment under review. The underlying constitutional and statutory commands survived, and the county sought to enforce them again. A judgment binding the officials therefore continued to afford effective relief.
+
+**Proposition-level authority:** All nine Justices agreed that the controversy remained live. Scalia, Thomas and Roberts agreed with Ginsburg’s opinion on jurisdiction alone.
+
+For the due process limit on categorical detention in this case, see [Criminal Procedure](../HOLDINGS.md#may-arizona-deny-bail-to-the-entire-proposition-100-class-without-considering-release-conditions).
+
 ### Causal standing to contest a tobacco settlement
 
 #### Star Scientific, Inc. v. Beales, judgment below 278 F.3d 339 — settlement standing
@@ -4867,6 +5076,25 @@ For the other questions in these cases, see [statutory bar to review](../HOLDING
 **Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by all nine Justices.
 
 **Treatment of earlier authority:** West Virginia v. Department of Health and Human Services allows a State to contest a concrete threatened loss of funding. New York v. United States permits review when avoiding a future statutory obligation requires present action.
+
+### Pre-enforcement review of the federal exchange credit
+
+#### King v. Burwell, 576 U.S. 473 (2015) — pre-enforcement review of the coverage payment
+
+**Docket or dockets:** No. 14-114.
+**Decided:** June 25, 2015.
+
+See also Treasury’s authority over exchange eligibility for premium credits in [Administrative Law](../HOLDINGS.md#whether-congress-delegated-the-choice-of-exchanges-eligible-for-premium-assistance-to-treasury) and premium tax credits for coverage on a federal fallback exchange in [Federal Taxation](../HOLDINGS.md#whether-qualifying-coverage-purchased-through-a-federal-fallback-exchange-satisfies-the-exchange-condition-in-36b).
+
+##### Whether the present effect of the premium credit on a purchaser’s affordability exemption permits prospective review
+
+**Holding:** A purchaser who alleges that the disputed credit eliminates an otherwise available affordability exemption has standing to challenge the credit rule. The resulting obligation to buy coverage or make the §5000A payment presents a current, redressable injury. A later tax refund cannot undo the purchase decision and supplies no adequate remedy under 5 U.S.C. §704. The Anti-Injunction Act permits this prospective challenge.
+
+**Proposition-level authority:** Breyer’s opinion, Part I, unanimous.
+
+**Material application:** At least one Virginia plaintiff alleged that the cheapest available bronze plan would cost more than eight percent of household income without the credit and would fall within that threshold with it. Invalidation would remove the present choice. The case was decided on dismissal of the complaint.
+
+**Treatment of earlier authority:** *National Federation of Independent Business v. Sebelius* controls the treatment of the shared-responsibility payment under the Anti-Injunction Act.
 
 ### Whether officers need state authorization to challenge burdens on their own work
 

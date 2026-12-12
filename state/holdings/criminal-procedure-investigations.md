@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -987,6 +987,33 @@ For the other questions in Ohio v. Robinette, No. 95-891, decided November 18, 1
 
 **Treatment of earlier authority:** The rule/application distinction retained in Evans and the separate consent and causation inquiries in Schneckloth, Royer and Brown govern the scope of remand without enlargement.
 
+### Objectively reasonable mistakes of substantive traffic law
+
+#### Heien v. North Carolina, 574 U.S. 54 (2014)
+
+**Docket or dockets:** No. 13-604.
+**Decided:** December 15, 2014.
+
+##### May an objectively reasonable mistake about the substantive offense supply reasonable suspicion for a stop?
+
+**Holding:** A brief investigative stop can rest on particular facts that suggest an offense under an objectively reasonable though mistaken interpretation of the substantive law. The reviewing court must independently examine the governing legal materials. Honest belief, poor training or ignorance cannot sustain a reading those materials do not support.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer and Kagan (seven).
+
+**Limits and questions not reached:** The standard is more demanding than the damages-immunity inquiry. It does not excuse a mistake about the Fourth Amendment’s own commands or permit punishment for conduct the legislature allowed.
+
+**Treatment of earlier authority:** Terry requires articulable, objective grounds for suspicion. Brinegar recognized objectively reasonable factual error. Michigan v. DeFillippo treated an ordinance’s presumptive validity as relevant to probable cause at the outset. United States v. Riddle concerned a customs officer’s statutory certificate but informed the historical understanding of legal uncertainty in probable cause.
+
+##### Did the failed brake lamp give reasonable suspicion under North Carolina’s 2009 equipment provisions?
+
+**Holding:** Yes. Section 20-129(g) required one working stop lamp and permitted its combination with other rear lamps. Section 20-129(d) required all original rear lamps or equivalents to work. The reference to other rear lamps made it reasonable to read stop lamps as subject to that maintenance duty while retaining their special performance requirements. The observed failure of one brake lamp supported the stop under that reading even though another worked.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer and Kagan (seven).
+
+**Material application:** Subsection (g) required vehicles made after December 31, 1955 to have a foot-brake-actuated red or amber light visible for 100 feet in normal sunlight. Subsection (d) required red rear lights visible for 500 feet under normal atmospheric conditions. State law as construed permitted a single functioning brake light. The lack of a controlling interpretation of the interaction in 2009 did not by itself justify the stop.
+
+**Operative remedy or transition:** The North Carolina judgment was affirmed, 7–2. The denial of suppression and the judgment on the conditional guilty plea stand.
+
 ### Cordless interception and testimonial just cause
 
 #### In re Askin
@@ -1659,6 +1686,45 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 - **United States v. Myers, June 11, 1996:** Its distinction between authority for an intrusion and derivative remedies remains. No earlier unauthorized intrusion is found in this case.
 - **United States v. Leon, 468 U.S. 897:** Not reached. No good-faith exception or reliance finding supplies an alternative holding.
 
+### Retention and later search of nonresponsive computer files
+
+#### United States v. Ganias
+
+**Docket or dockets:** Second Circuit No. 12-240-cr, 755 F.3d 125 (2d Cir. 2014).
+**Decided:** June 22, 2015.
+
+##### May agents retain unrelated computer files after separating the records identified in a warrant?
+
+**Holding:** A full forensic copy may be reasonable when necessary to separate records covered by a warrant. After separation, the Fourth Amendment requires a concrete evidentiary justification for keeping unrelated files and limits access to what that need supports. Possible use in a future investigation does not justify keeping the files searchable.
+
+**Proposition-level authority:** Stone-Zsela for the Court, joined by Scalia, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** By December 2004 agents had segregated the two contractors’ records covered by their November 2003 warrant. They kept complete drive images available for investigation until April 2006 without a finding that authentication or another evidentiary need required that access.
+
+**Limits and questions not reached:** A documented need to authenticate evidence can justify appropriately secured preservation. The Court prescribes no deletion deadline or forensic method. Failure to seek return under Criminal Rule 41(g) does not give consent.
+
+**Treatment of earlier authority:** *United States v. Lacy* permits off-site sorting when necessary to execute a particular warrant. *Riley v. California* distinguishes custody of digital material from authority to search it.
+
+##### Does a second warrant based on independent probable cause supply an independent source for files available only through unlawful retention?
+
+**Holding:** Independent grounds for seeking a warrant do not establish an independent source unless the government also obtains the evidence through a lawful channel independent of its violation. The warrant authorized examination of the images presented to the magistrate. It did not sever the link to the unlawful retention that alone preserved the historic files.
+
+**Proposition-level authority:** Stone-Zsela for the Court, joined by Scalia, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Independent paper evidence prompted the second warrant and the agents disclosed the images’ origins. Ganias’s original drives had changed. The government conceded the historic files would otherwise have been lost and claimed neither another actual source nor inevitable discovery.
+
+**Treatment of earlier authority:** *Murray* requires independence of both the warrant decision and the actual acquisition. *Nix* requires the government to show by a preponderance that lawful discovery would have occurred. *Guerrero* and *Riley* reject hypothetical process as an actual source. Under *Wong Sun*, the second warrant to search these same images did not dissipate the taint.
+
+##### Must the tax evidence and its direct fruits be suppressed despite the warrant for the later search?
+
+**Holding:** Suppression is required when agents directly exploit unrelated files they deliberately kept for future investigation without continuing authority. Neither the initial warrant nor the later warrant authorized the intervening retention. Disclosure to the second magistrate and reasonable reliance on that warrant for the search did not excuse the agents’ earlier conduct.
+
+**Proposition-level authority:** Stone-Zsela for the Court, joined by Scalia, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Operative remedy or transition:** Affirmed, 7–2. Both tax-evasion convictions remain vacated. Any retrial must exclude the evidence from the retained personal files and its direct fruits. Independently admissible evidence may be used, the authorized contractor evidence remains available for its authorized purposes, and the separate juror-contact ruling stands.
+
+**Treatment of earlier authority:** *Leon* and *Skinner* confine judicial reliance to the authority actually supplied. *Pineda-Moreno* and *Katzin* require then-binding precedent specifically authorizing the conduct, absent here. *Herring* attributes direct fruits to the police recordkeeping that produced them despite a later officer’s reliance.
+
 ### Anticipatory warrants and triggering conditions
 
 #### United States v. Grubbs, 547 U.S. 90
@@ -2216,6 +2282,27 @@ No general right in curbside garbage, rule for a collector's private inspection,
 
 **Treatment of earlier authority:** Redmon distinguishes permission to approach from permission to inspect protected residential space. Jones supplies the protection against using constitutionally protected property to gather information. Caballes involved a sniff from a lawful position during a lawful stop. Harris concerns reliability and probable cause after a lawfully obtained alert.
 
+### An officer’s approach to a residential entrance used by ordinary visitors
+
+#### Carroll v. Carman, 574 U.S. 13 (2014) — customary residential approach
+
+**Docket or dockets:** No. 14-212.
+**Decided:** November 10, 2014.
+
+For qualified immunity for the July 2009 approach in Carroll v. Carman, November 10, 2014, No. 14-212, see Federal Courts: Immunities and Remedies.
+
+##### Must an officer seeking to speak with an occupant try the front door before another entrance customarily open to visitors?
+
+**Holding:** The Fourth Amendment permits an officer seeking conversation to follow the route the householder objectively holds open to ordinary callers for that purpose, including a customary entrance other than the front door. Inspection beyond that route or for a different purpose requires independent authority.
+
+**Proposition-level authority:** Unanimous per curiam opinion on summary reversal.
+
+**Material application:** The location and customary use of an entrance bear on the invitation. Visibility of a deck and convenient parking alone do not establish one.
+
+**Limits and questions not reached:** The general defense verdict did not settle the actual extent of the invitation. Permission to approach would not authorize inspection of the shed, and liability for a separate shed search was outside the entry judgment.
+
+**Treatment of earlier authority:** Redmon v. United States distinguished access to a shared approach from investigation of private domestic space. Florida v. Jardines supplies the customary-route and purpose limits for an approach within the home’s curtilage.
+
 ### A home warrant does not authorize unrelated media visitors
 
 #### Wilson v. Layne
@@ -2456,6 +2543,8 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Proposition-level authority:** Part II of Justice Sotomayor's opinion, joined by Scalia, Kennedy, Thomas and Roberts. These five adopt the completed physical use of the vehicle as independently sufficient.
 
+**Current-force modification:** Katzin extends the physical-use holding to police use of an attached device to locate a lawfully possessed vehicle for interception during a shorter trip. Grady applies the physical-use ground to a person compelled to wear a device from the time the State uses the attachment to collect location. Neither case fixes a shorter duration threshold for the independent linked-history rule.
+
 **Independent alternative holding:** Acquiring a continuous, integrated electronic record of a person's movements over four weeks invades a reasonable expectation of privacy even if each trip took place on public roads. Equally revealing electronic monitoring constitutes a search even without physical attachment.
 
 **Proposition-level authority for alternative holding:** Part III of Justice Sotomayor's opinion, joined by Stone-Zsela, Ginsburg, Breyer and Kagan. These five independently adopt the privacy ground.
@@ -2466,7 +2555,7 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Treatment of earlier authority:** Part II applies the protection of effects illustrated by *Entick v. Carrington*. *United States v. McIver* still governs attachment to an exposed exterior on comparable facts. The defendant there did not challenge monitoring. Part III extends *Katz v. United States* to the travel history actually compiled and distinguishes *United States v. Knotts*, which permitted following a particular public journey. *United States v. Karo* involved installation with the prior owner's consent and distinguishes an instrument's capacity from the information its use actually yields.
 
-**Later-authority backlinks:** [United States v. Skinner, March 28, 2013](../HOLDINGS.md#is-repeated-acquisition-of-live-phone-locations-to-discover-and-follow-an-unseen-traveler-a-search-requiring-advance-authorization) — directed acquisition of live phone locations.
+**Later-authority backlinks:** [United States v. Skinner, March 28, 2013](../HOLDINGS.md#is-repeated-acquisition-of-live-phone-locations-to-discover-and-follow-an-unseen-traveler-a-search-requiring-advance-authorization) — directed acquisition of live phone locations. [Katzin v. United States, March 16, 2015](../HOLDINGS.md#does-using-an-attached-tracker-to-discover-and-intercept-a-vehicle-on-a-shorter-trip-constitute-a-search) — completed use to intercept a vehicle. [Grady v. North Carolina, No. 14-593, March 30, 2015](../HOLDINGS.md#when-does-compulsory-use-of-a-body-worn-location-monitor-become-a-fourth-amendment-search) — compelled bodily location tracking.
 
 ##### Was there a preserved justification for reinstating the conviction obtained with the tracking evidence?
 
@@ -2475,6 +2564,128 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 **Proposition-level authority:** Parts I and IV of Justice Sotomayor's opinion, unanimous.
 
 **Operative remedy or transition:** The D.C. Circuit's reversal of the conspiracy conviction stands. Any further prosecution must exclude evidence derived from the unlawful tracking.
+
+### Compulsory acquisition of historical carrier location records and tracing the resulting evidence
+
+#### Guerrero v. United States
+
+**Docket or dockets:** Fifth Circuit Nos. 13-50376 and 13-50379 below, 768 F.3d 351 (5th Cir. 2014).
+**Decided:** June 20, 2015.
+**Companion or consolidated matters:** Consolidated review of the racketeering trial judgment and the separate judgment on Guerrero’s guilty plea to assaulting a correctional officer.
+
+##### Does violation of the Stored Communications Act alone warrant exclusion of the carrier records?
+
+**Holding:** Section 2708 makes the Stored Communications Act’s own remedies exclusive for a nonconstitutional violation. Although officers used a subpoena without the order required here by §2703, that violation alone supplies no ground for suppression. Section 2707 provides civil relief subject to its own conditions. The court must separately decide a claim that acquisition violated the defendant’s own Fourth Amendment rights.
+
+**Proposition-level authority:** Sotomayor’s statutory holding, unanimous.
+
+**Treatment of earlier authority:** *United States v. Hambrick* distinguishes the statutory disclosure remedies from exclusion for an invasion of the defendant’s own constitutional rights.
+
+##### When does compulsory acquisition of a carrier’s location records search a subscriber’s private movement history?
+
+**Holding:** The subscriber must establish that the records actually obtained, taken together, materially reconstruct an otherwise private history of the subscriber’s movements. Examine their duration, frequency, precision, continuity, gaps, and the locations and patterns they reveal. Such an acquisition requires a particularized warrant issued by a neutral judge on probable cause supported by oath unless an established exception applies. Carrier custody and the automatic generation of network records do not establish voluntary disclosure of a travel history.
+
+**Proposition-level authority:** Sotomayor, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five).
+
+**Material application:** An isolated, coarse connection differs from a revealing series of locations. The sectors introduced at trial did not establish the contents of the full subpoena and carrier return. The Court required findings on what the carrier produced and whether it revealed Guerrero’s own protected history.
+
+**Treatment of earlier authority:** *Jones* protects an integrated movement history without requiring physical attachment of a tracking device. *Skinner*’s reasoning on successive live locations applies to comparably revealing stored locations, although its admission ruling concerned judicial orders. *Smith* concerned dialed numbers knowingly supplied. *Guest* distinguishes limited entrustment of information to a provider from general exposure. *Riley* recognizes the importance of the scale and revealing power of digital data.
+
+##### How must a court determine admissibility and the effect of the location evidence on these convictions?
+
+**Holding:** An unauthorized state subpoena cannot serve as a warrant for a qualifying search. Transfer to federal officers does not cure the defect. Reliance on precedent requires binding authority specifically permitting the conduct at the time. A later decision authorizing judicial orders did not permit this earlier subpoena. The court must trace the evidence to its source and decide any independent basis for admission the Government establishes. The possibility of applying for other process does not prove lawful acquisition would have occurred.
+
+**Proposition-level authority:** Sotomayor, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five), on the constitutional ruling and the limited remand of counts 1–3. All nine agreed to the unaffected affirmances.
+
+**Material application:** The sectors could corroborate testimony about the 2006 Mendez killing, departure and disposal of clothing, relevant also to the larger conspiracy. Evidence sufficient to convict could not alone prove beyond a reasonable doubt that this corroboration did not affect this jury.
+
+**Operative remedy or transition:** By five votes the Court vacated the affirmance on counts 1–3. The lower court must obtain the subpoena and return or competent evidence of their contents, determine whether there was an unauthorized search and trace the resulting evidence. Reinstate the affected convictions if the evidence was lawfully obtained or independently admissible. A count set aside for constitutional error may be retried, and the racketeering sentence must reflect the convictions that stand. All nine affirmed the independently supported 2008 Garza convictions on counts 5 and 6 and the separate assault judgment on the guilty plea.
+
+**Limits and questions not reached:** No majority prescribed a further prejudice inquiry after the affected evidence is identified or decided whether to revisit the assault sentence if a sentencing predicate falls.
+
+**Treatment of earlier authority:** *Pineda-Moreno* requires specific contemporaneous authority for precedent-based reliance. *Chapman* requires proof beyond a reasonable doubt that constitutional trial error did not contribute to the actual verdict.
+
+### Vehicle trackers, reliance on precedent and defendant-specific suppression
+
+#### Katzin v. United States
+
+**Docket or dockets:** United States v. Katzin, 769 F.3d 163 (3d Cir. 2014) (en banc), on the Government’s §3731 appeal.
+**Decided:** March 16, 2015.
+
+##### Does using an attached tracker to discover and intercept a vehicle on a shorter trip constitute a search?
+
+**Holding:** Officers search a lawful possessor’s vehicle when they attach a tracker without consent and use successive signals to discover its otherwise unobserved location and intercept it. The completed physical use requires advance judicial authorization based on probable cause or a recognized exception. Four weeks of monitoring need not elapse.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** Two days after attaching the device, agents who had deliberately foregone visual surveillance located Harry Katzin’s van on a trip to and from a pharmacy. They had neither a warrant nor an established exception.
+
+**Limits and questions not reached:** Placement alone, an isolated signal and ordinary observation present different questions. The Court fixed no shorter duration threshold for the independent privacy protection for a linked history of travel.
+
+**Treatment of earlier authority:** United States v. Jones extends to the completed physical use that disclosed the vehicle’s location for interception. Jones’s independent holding on extensive linked movement histories remains in force. McIver governs comparable exterior placement alone.
+
+##### What contemporaneous precedent can justify admission of evidence produced by tracker monitoring?
+
+**Holding:** The Government must identify authority binding in the jurisdiction at the time that specifically authorized the evidence-producing act and trace the evidence to that act. Legal advice, analogy, lack of a prohibition or general reasonableness cannot substitute. Authority for attaching a device does not also authorize exploiting it to discover a previously unknown location.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** No precedent binding in Pennsylvania authorized this monitoring. Another circuit’s public-road monitoring precedent did not govern, and no judicial order authorized the acquisition.
+
+**Treatment of earlier authority:** Pineda-Moreno requires act-specific binding authority and causal tracing. Knotts permitted beeper assistance in following an identified public trip after consensual placement, and Karo distinguished installation from later acquisition. Skinner concerned specific judicial orders. Davis and McCane preserve genuinely independent grounds for admission.
+
+##### Which occupants may challenge the tracking, the stop and evidence obtained afterward?
+
+**Holding:** Each defendant may seek suppression only for a violation of his own rights and must connect each item to that violation. A passenger who submits to the stop may challenge that seizure and its fruits. Mere presence in the vehicle confers no right to object to tracking the possessor. The court must assess reasonable suspicion at the stop using the information lawfully available against each defendant.
+
+**Proposition-level authority:** Part III-A of Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** The tracker information must be excluded from the reasonable-suspicion inquiry as to Harry. It may be used as to a passenger without a protected interest in the van or the locations. For an independent source the Government must show the actual untainted source and acquisition. Attenuation requires a circumstance breaking the connection, and inevitable discovery requires proof by a preponderance of a lawful course that would have led to the item. Surveillance the agents could have undertaken but chose to forgo did not suffice.
+
+**Treatment of earlier authority:** Padilla makes Fourth Amendment rights personal. Brendlin recognizes the passenger’s seizure at the stop. Wong Sun requires a causal inquiry into exploitation, Murray an actual independent source, and Nix proof of inevitable lawful discovery.
+
+##### How must the three suppression motions be resolved on return of the Government’s appeal?
+
+**Holding:** A blanket admission of the evidence on good-faith grounds cannot resolve these motions. The lower courts must separately determine what lawfully supported the stop as to each defendant and how each later observation or seizure followed. Historical findings receive clear-error review and the appellate court independently decides whether the established facts supplied objective justification.
+
+**Proposition-level authority:** Part III-B of Sotomayor’s opinion of the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan (eight).
+
+**Operative remedy or transition:** The Court vacated as to Harry, Mark and Michael, 8–1 on each motion, and remanded for individualized review and necessary findings in the district court. It did not direct admission or suppression for any defendant.
+
+**Treatment of earlier authority:** Pineda-Moreno rested on separately traced lawful trips and independent observations, findings missing here. Ornelas supplies the division between review of historical facts and review of reasonable suspicion or probable cause.
+
+### Compulsory bodily attachment and continuing location monitoring
+
+#### Grady v. North Carolina, 575 U.S. 306 (2015)
+
+**Docket or dockets:** No. 14-593.
+**Decided:** March 30, 2015.
+
+##### When does compulsory use of a body-worn location monitor become a Fourth Amendment search?
+
+**Holding:** When the State requires a person to wear a device and uses that attachment to learn the person’s whereabouts, the State searches the person from the time it begins obtaining location information. Neither delayed transmission nor the civil designation of the monitoring program alters that result.
+
+**Proposition-level authority:** Part I of the summary per curiam opinion, unanimous.
+
+**Treatment of earlier authority:** *United States v. Jones* and *Florida v. Jardines* recognize a search when the government physically uses a protected interest to gather information. *Katzin* distinguishes attaching a device from using it to obtain location. Here the physical attachment and acquisition involve the person.
+
+##### What must the State justify when the bodily monitoring order lasts for life?
+
+**Holding:** The State must establish that both the bodily intrusion and the continuing collection are reasonable in light of the program’s actual purpose, scope and duration. Past convictions establishing statutory eligibility cannot alone justify lifetime monitoring. The justification must support collection for as long as it continues.
+
+**Proposition-level authority:** Part II of the summary per curiam opinion, unanimous.
+
+**Material application:** The state courts relied on Grady’s recidivist status without determining the nature of his present supervision, the reach and use of the information collected, or the basis for continued monitoring.
+
+**Treatment of earlier authority:** *Knights* considered actual probation conditions and individualized suspicion together. *Samson* ordinarily requires particularized reasonable suspicion for a parole search for evidence of crime under a lawful parole condition. Without such grounds the State needs independent authority. A regulatory or supervisory need beyond criminal investigation must fit the actual intrusion.
+
+##### Who decides whether Grady’s monitoring may continue?
+
+**Holding:** Because the state courts decided only that monitoring was not a search, the state courts must first decide its reasonableness, including the justification for lifetime collection. They also determine whether the order continues in operation while they consider that question.
+
+**Proposition-level authority:** Part III of the summary per curiam opinion, joined by all eight Associate Justices. All nine voted to vacate the North Carolina Supreme Court’s judgment and remand.
+
+**Limits and questions not reached:** The Court did not decide whether monitoring Grady was reasonable or direct that collection cease at the mandate.
 
 ### Live cellular location tracking and reliance on judicial orders
 
@@ -3553,6 +3764,37 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 
 **Treatment of earlier authority:** *Chandler* requires a concrete administrative need adequate for the class subjected to a suspicionless search. *Ferguson* requires attention to the program’s actual design, scope and use. *Camara* allows an administrative warrant on a sufficient showing.
 
+### Neutral review of police demands for hotel registers
+
+#### City of Los Angeles v. Patel, 576 U.S. 409 (2015) — compulsory inspection
+
+**Docket or dockets:** No. 13-1175.
+**Decided:** June 22, 2015.
+
+##### What review must precede punishment for refusing a hotel-register inspection?
+
+**Holding:** Before punishing a hotel operator for declining an administrative demand for its private register, the City must give the operator a practical opportunity to contest the authority and scope of the demand before a neutral decisionmaker. A requirement to retain records for ninety days does not open them to the public or waive this protection.
+
+**Proposition-level authority:** Kennedy for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Officers may make unannounced demands. An administrative subpoena reviewable before sanctions or an administrative warrant issued on neutral inspection standards permits compulsory production. A concrete risk of tampering may justify securing the register while obtaining process. Consent and genuine emergencies retain their independent effect. The Court did not decide any guest’s claim.
+
+**Treatment of earlier authority:** *See v. City of Seattle* protects business premises and private records against compulsory inspection. *Donovan v. Lone Steer* permits a demand reviewable before sanctions, and *Barlow’s* recognizes administrative warrants. *Tucson Woman’s Clinic v. Eden* rejects blanket waiver through business regulation.
+
+##### Does the closely regulated industry exception permit immediate compulsory production of these registers?
+
+**Holding:** The hotel industry falls outside the narrow Fourth Amendment exception for closely regulated industries. Traditional duties of innkeepers and licensing, safety and recordkeeping requirements do not establish a tradition of pervasive police inspection of their private papers.
+
+**Proposition-level authority:** Kennedy for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Independent alternative holding:** Even assuming close regulation and a substantial regulatory interest in accurate records, the program fails both the necessity and warrant-substitute requirements. Unannounced inspections and justified preservation measures protect surprise without punishment before review. Specifying the register, location and minimal disruption does not effectively constrain which hotels officers select or the timing and frequency of inspections.
+
+**Proposition-level authority for alternative holding:** Kennedy for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *New York v. Burger* requires close regulation, a substantial regulatory interest, necessity for warrantless inspections and a substitute for a warrant that gives notice and limits officer discretion.
+
+For the facial judgment and the scope of relief in *Patel*, No. 13-1175, June 22, 2015, see [Federal Courts: Justiciability](../HOLDINGS.md#may-hotel-operators-seek-prospective-relief-against-a-compulsory-inspection-command-on-its-face).
+
 ### Anonymous contemporaneous dangerous-driving reports
 
 #### United States v. Wheat, 278 F.3d 722 (judgment below)
@@ -4302,6 +4544,33 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 **Operative remedy or transition:** The Illinois Supreme Court judgment is vacated and remanded. The state courts must apply the confined nonsearch rule and decide genuinely preserved independent grounds. If no independent defect remains, lack of separate drug suspicion supplies no basis for exclusion.
 
 **Treatment of earlier authority:** Place and Jacobsen supply the contraband-only informational distinction while retaining independent detention and physical-search limits. The rule requires an independently lawful initial detention; Whren's unrebutted presumption makes the unchallenged traffic stop reasonable and supplies that initial traffic authority; Robinette governs continued restraint after that authority ends; Knowles requires separate authority for a physical search. Edmond is distinguished by the actual traffic justification and its canine-classification reservation is answered for this setting. Kyllo's protection of concealed lawful domestic information and its separate warrant rule remain intact.
+
+### Duration of traffic stops and independent grounds for a dog sniff
+
+#### Rodriguez v. United States, 575 U.S. 348 (2015)
+
+**Docket or dockets:** No. 13-9972.
+**Decided:** April 21, 2015.
+
+##### When does a dog sniff add time to a traffic seizure?
+
+**Holding:** A traffic violation authorizes detention only for diligent work on the violation, ordinary document and warrant checks, and precautions reasonably needed for traffic safety. An unrelated inquiry or exterior contraband sniff may occur during that work. Any added involuntary detention, however brief, needs an independent lawful basis when it begins. The measure is when a diligent officer finished or reasonably should have finished the traffic work.
+
+**Proposition-level authority:** Part I of Scalia’s opinion for a unanimous Court.
+
+**Material application:** The officer finished the checks and delivered the warning, then detained the occupants for seven or eight minutes to obtain backup and conduct the sniff. Precautions needed for the drug investigation did not extend traffic authority. Efficient completion of traffic tasks earns no extra investigative time. Refusing the sniff supplied neither consent nor reasonable suspicion by itself.
+
+**Treatment of earlier authority:** Ohio v. Robinette distinguishes a voluntary encounter from continued seizure. Illinois v. Caballes permits a limited sniff during independently lawful restraint. Arizona v. Johnson permits unrelated questions within the lawful duration of a stop.
+
+##### On what showing could the Government justify the detention after the warning?
+
+**Holding:** The Government must show that articulable facts known when further detention began, assessed together with justified inferences from experience, gave rise to reasonable suspicion of criminal activity. The duration and scope of the extension must be reasonable for that investigation. A later alert or discovery cannot supply suspicion retroactively.
+
+**Proposition-level authority:** Part II of Scalia’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan (seven).
+
+**Operative remedy or transition:** Seven voted to vacate and remand. The Eighth Circuit must first decide the sufficiency of the facts known before the extension. If the detention was lawful, the lower courts may address preserved issues concerning the sniff, alert and search. Otherwise they must decide the preserved suppression questions, including any independent basis for admission. Success on the issue reserved under Criminal Rule 11(a)(2) permits withdrawal of the conditional plea.
+
+**Treatment of earlier authority:** United States v. Arvizu requires assessment of the combined circumstances. Ornelas v. United States requires clear-error review of historical facts and factual inferences, and independent review of ultimate sufficiency. Florida v. Harris governs probable cause from a lawfully obtained and sufficiently reliable alert.
 
 ### Probable cause from a detection dog’s alert
 

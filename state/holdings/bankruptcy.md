@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Bankruptcy
 
@@ -139,6 +139,26 @@
 - *United States v. Ron Pair Enterprises, Inc.*, 489 U.S. 235 — applied: the enacted Code text governs, and the single meaning of "allowed secured claim" within §506 is not demonstrably at odds with congressional design.
 - *United Savings Association v. Timbers of Inwood Forest Associates*, 484 U.S. 365 — applied: §506(a) measures the secured claim by collateral value, and that measure governs §506(d).
 - *Union Bank v. Wolas*, simulated December 11, 1991 — applied for its refusal to add a limitation the enacted text omits; its §547(c)(2) rule remains intact.
+
+### Chapter 7 avoidance of a junior mortgage with no collateral value
+
+#### Bank of America, N.A. v. Caulkett and Bank of America, N.A. v. Toledo-Cardona, 575 U.S. 790 (2015)
+
+**Docket or dockets:** Nos. 13-1421 and 14-163.
+**Decided:** June 1, 2015.
+**Companion or consolidated matters:** One opinion resolves Caulkett (No. 13-1421) and Toledo-Cardona (No. 14-163), each on the valuation and priority in that debtor’s separate estate.
+
+##### May a Chapter 7 debtor avoid an allowed junior mortgage lien when the senior debt exhausts the estate property’s value?
+
+**Holding:** Once the estate property is valued and higher-priority liens accounted for, an otherwise allowed junior claim is secured under 11 U.S.C. §506(a) only to the extent of the remaining value. Section 506(d) voids the lien to the extent the claim lacks secured value, including the whole lien when the remainder is zero, subject to §506(d)’s two exceptions. Future appreciation does not add to the secured portion on the valuations before the court.
+
+**Proposition-level authority:** Scalia for a unanimous Court in both dockets.
+
+**Limits and questions not reached:** The first exception preserves a lien when disallowance rests only on §502(b)(5) or §502(e). Section 502(b)(5) concerns domestic support unmatured at the petition and excepted from discharge under §523(a)(5). Section 502(e) concerns reimbursement or contribution sought by one liable with the debtor or securing the creditor’s claim, to the extent the creditor’s own claim is disallowed, the reimbursement or contribution claim remains contingent when considered, or the claimant asserts subrogation under §509. The second exception preserves a lien when failure to file a §501 proof of claim is the sole reason the claim is not an allowed secured claim. Neither exception applied to these allowed claims.
+
+**Operative remedy or transition:** Both senior mortgages exceeded the uncontested property values. The two avoidance orders were affirmed, each 9–0. The senior liens retained priority and the allowed junior debts received unsecured treatment in their respective estates.
+
+**Treatment of earlier authority:** *Dewsnup* uses §506(a) valuation of estate property to determine how much of a lien survives under §506(d). Zero is a permissible result of that calculation. *Nobelman* continues to protect a qualifying home mortgage with some secured value against modification under the distinct Chapter 13 plan provision.
 
 ### Ordinary-course preference exception
 
@@ -1612,6 +1632,51 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 
 **Treatment of earlier authority:** Ortiz v. Aurora Health Care lacked the independent intervening district judgment that supplies appellate jurisdiction here.
 
+### Discharge, adverse trust ownership and consent to final bankruptcy adjudication
+
+#### Wellness International Network, Ltd. v. Sharif, 575 U.S. 665 (2015)
+
+**Docket or dockets:** No. 13-935.
+**Decided:** May 26, 2015.
+
+##### Could the bankruptcy judge deny discharge by default on Counts I–IV?
+
+**Holding:** A bankruptcy judge may decide a debtor’s entitlement to discharge under 11 U.S.C. §727, including whether the debtor concealed his own property, and impose default for disobedience of orders to produce evidence needed for that decision. Determining concealment for discharge does not require a judgment fixing every beneficial owner’s rights.
+
+**Proposition-level authority:** Ginsburg’s opinion on discharge, unanimous.
+
+**Material application:** The discovery default supported denial of discharge for concealment of property, deficient records, a knowingly fraudulent oath or account, and unexplained loss of assets. Affirmed on Counts I–IV.
+
+##### Could the separate state-law title declaration on Count V be entered as a necessary part of deciding discharge?
+
+**Holding:** Section 541(a) brings the debtor’s interests at commencement into the estate. A bankruptcy judge may identify estate assets in the debtor’s possession, including property nominally held by another. A binding decree deciding independent and competing private claims to beneficial ownership requires a separate basis for final adjudication. Core classification, overlaps in evidence, prospective enlargement of the estate and a discovery default do not supply that basis or bind an absent adverse beneficiary.
+
+**Proposition-level authority:** Ginsburg, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
+
+**Material application:** Sharif’s management of trust assets bore on concealment. None of the four discharge counts required a binding alter-ego judgment determining beneficial title under state law.
+
+**Treatment of earlier authority:** *Stern* distinguishes proceedings that must be decided to administer bankruptcy from independent private claims, even when both are statutorily core. *Ortiz* applies that distinction to independent private liability arising from a bankruptcy filing.
+
+##### When can informed consent authorize a final bankruptcy judgment on the independent private claim?
+
+**Holding:** In a congressionally authorized reference supervised by the district court, Article III permits final adjudication by the bankruptcy judge if the party relying on consent proves that every necessary party knowingly and voluntarily chose that forum before judgment. Conduct may establish the choice when the party knew of the right to decline and had a meaningful opportunity to exercise it. Consent binds only those for whom it is established.
+
+**Proposition-level authority:** Ginsburg, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The reference remained subject to withdrawal and an Article III forum was available. The rules then required a consent statement in pleadings treating a proceeding as noncore. Count V was pleaded as core. A signature was not indispensable, but admitting core status, defaulting or missing an appellate objection did not by itself establish an informed election.
+
+**Treatment of earlier authority:** The Court answers the consent question reserved in *Stern* and *Ortiz*. *Schor* and *Peretz* require attention to voluntary choice and retained judicial control. *Roell* permits proof of actual consent by informed conduct and leaves intact the safeguards of the magistrate-judge statute.
+
+##### What must the reviewing court determine before giving the Count V decree effect?
+
+**Holding:** Whether the necessary parties actually chose the bankruptcy forum before judgment and whether Sharif forfeited his right to object on appeal require separate determinations. Forfeiture of an objection is not proof of the earlier choice. If the title judgment cannot stand, the bankruptcy decision may serve as proposed findings under §157(c)(1) after notice and opportunity for timely, specific objections. The district judge must decide contested matters independently and enter the final judgment. The existing record may be used.
+
+**Proposition-level authority:** Ginsburg, Kennedy, Breyer, Sotomayor and Kagan adopted this ground and remand instruction. All nine agreed that fees attributable to Count V follow its disposition.
+
+**Operative remedy or transition:** Reversed and remanded on Count V for the Seventh Circuit to address consent and forfeiture or arrange for findings, then obtain independent district judgment if required. Recalculate the affected fees according to the outcome. The Court did not adjudicate trust ownership, find consent, or reinstate the title decree.
+
+**Treatment of earlier authority:** *Arkison* permits independent district adjudication on a bankruptcy order treated as proposed findings. Ordinary deferential appellate review under §158 cannot substitute for that judgment.
+
 ### Private damages claims arising from a creditor’s disclosures in a bankruptcy filing
 
 #### Ortiz v. Aurora Health Care, Inc. (In re Ortiz) — final bankruptcy adjudication and consent
@@ -1723,6 +1788,35 @@ That exception applies only when all three conditions hold: the plan was establi
 
 **Treatment of earlier authority:** Owens Corning and United States v. Noland require a legal basis for bankruptcy relief altering substantive rights. Taylor v. Freeland & Kronz enforces express statutory and rule provisions but reserved the fraud-remedy issue and did not decide conversion for established abuse.
 
+### Undistributed Chapter 13 wages upon conversion to Chapter 7
+
+#### Harris v. Viegelahn, 575 U.S. 510 (2015)
+
+**Docket or dockets:** No. 14-400.
+**Decided:** May 18, 2015.
+
+##### Are wages earned after the petition and held by the Chapter 13 trustee property of the estate upon good-faith conversion?
+
+**Holding:** Section 1306(a)(2) brings postpetition earnings from the debtor’s personal services into Chapter 13. After a good-faith conversion, §348(f)(1)(A) generally includes in Chapter 7 only property of the original petition-date estate still in the debtor’s possession or control at conversion. Section 541(a)(6) excludes those later earnings. Deposit with the Chapter 13 trustee does not change their source.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** Section 348(f)(2) instead looks to the estate at conversion in a bad-faith conversion. Harris converted in good faith. Exclusion from the Chapter 7 estate alone does not resolve any prior transfer of title.
+
+**Treatment of earlier authority:** Marrama recognizes that statutory consequences may turn on established bad faith. Hamilton v. Lanning concerns projected disposable income at confirmation and does not determine estate ownership upon conversion.
+
+##### Who receives unassigned wages the former Chapter 13 trustee still held for creditors when the case converted?
+
+**Holding:** When a confirmed plan retained identifiable postpetition wages in the Chapter 13 estate, the wages had not been transferred to creditors, and the case converts in good faith, the trustee must return the unassigned balance to the debtor. Binding payment terms do not by themselves give a creditor title to particular dollars in custody. Section 348(e) ends service as Chapter 13 trustee, and §§1326(a)(2) and (c) supply no power to pay creditors under the former plan after conversion.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, unanimous.
+
+**Material application:** The plan retained wages in the estate during performance and the confirmation order permitted revesting at conversion. Section 1327 allows such vesting terms. Rule 1019 continues applicable turnover, reporting and accounting duties. Neither the timing of disbursements nor creditors’ subjection to the stay justifies distribution outside the Code.
+
+**Operative remedy or transition:** The Fifth Circuit is reversed. Reinstate the order directing return of $4,319.22 to Harris despite later disbursements. Of $5,519.22 held at conversion, the separate $1,200 assigned and paid to counsel was outside the demand. An accounting may resolve the allocation of the later disbursements.
+
+**Treatment of earlier authority:** Espinosa binds the parties to the actual confirmation terms. Adair distinguishes confirmation from a transfer of particular property. Law v. Siegel precludes equitable distribution contrary to the Code.
+
 ### Changes in income or expenses at Chapter 13 confirmation
 
 #### Ransom v. FIA Card Services, N.A., 562 U.S. 61 (2011)
@@ -1806,6 +1900,25 @@ For the reserved objection under § 506(b) and the bounds of the question grante
 **Operative remedy or transition:** The disallowance was vacated. The lower courts must determine coverage of work on the plan and disclosure statement, enforceability, the amount proved and any independent objection properly open on remand. The stipulation preserved a right to seek allowance subject to objection, without guaranteeing payment.
 
 **Treatment of earlier authority:** Butner and Security Mortgage preserve contractual fee rights enforceable under applicable law unless bankruptcy law displaces them. Raleigh preserves the substantive incidents of the underlying claim. The Ninth Circuit’s Fobian rule is rejected to the extent it made the legal subject of counsel’s work dispositive.
+
+### Professional compensation for fee applications and their defense
+
+#### Baker Botts L.L.P. v. ASARCO LLC, 576 U.S. 121 (2015)
+
+**Docket or dockets:** No. 14-103.
+**Decided:** June 15, 2015.
+
+##### Which fee-application services of a professional employed under §327(a) may the estate pay under §330(a)?
+
+**Holding:** The estate may pay for actual, necessary services to the estate and for preparing a fee application at the level of skill reasonably required. The function and beneficiary of each task control. Supplying records or explaining an entry may complete an application even after an objection. Section 330(a) does not authorize payment for adversarial work to establish the professional’s own entitlement, even if the defense succeeds. The court cannot add that expense to the award for otherwise eligible work under §330(a)(3).
+
+**Proposition-level authority:** Stone-Zsela’s opinion, joined by Scalia, Kennedy, Thomas, Roberts and Sotomayor, 6–3.
+
+**Limits and questions not reached:** A sanction for an improper objection requires independent authority, notice and the findings that authority requires.
+
+**Operative remedy or transition:** The Fifth Circuit’s disallowance of the fee-defense awards stands. Baker Botts and Jordan, Hyden retain their compensation for representing ASARCO, including the independently adjudicated enhancement.
+
+**Treatment of earlier authority:** *Lamie* requires authorized employment. *Woods* ties compensation for service to work for the client. *Alyeska* requires legal authority to shift adversarial expenses. *Commissioner v. Jean* construed a distinct prevailing-party statute. *Travelers* addresses allowance of a pre-existing contractual claim under other Code provisions.
 
 ### Lawyers acting as debt relief agencies
 

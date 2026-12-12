@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Election Law
 
@@ -249,6 +249,35 @@ For standing and APA review in Franklin v. Massachusetts, June 26, 1992, No. 91-
 - Thornburg v. Gingles, 478 U.S. 30 (1986): extended from multimember dilution to the single-member fragmentation claim at issue; its causal prerequisites and totality inquiry remain distinct, and its influence-only reservation remains open.
 
 **Later-authority backlinks:** Valdespino v. Alamo Heights Independent School District, lower docket 98-50227, June 17, 1999: first-condition functional ability-to-elect alternative for a single protected group.
+
+### Assignment of congressional redistricting to an initiative-created commission
+
+#### Arizona State Legislature v. Arizona Independent Redistricting Commission, 576 U.S. 787 (2015) — districting authority
+
+**Docket or dockets:** No. 13-1314.
+**Decided:** June 29, 2015.
+
+For institutional standing, see [Federal Courts: Justiciability](../HOLDINGS.md#when-may-the-arizona-legislature-sue-over-the-transfer-of-its-congressional-districting-authority).
+
+##### May Arizona voters assign congressional redistricting to an independent commission by initiative?
+
+**Holding:** Article I, §4 permits a State to prescribe congressional districts through the lawmaking process established by its constitution. Arizona voters exercised their reserved legislative power through Proposition 106 to assign mapmaking to an independent commission. Its maps take effect without a further act of the elected legislature, subject to governing federal election law. Congress may make or alter state regulations under the Clause except as to the places of choosing Senators.
+
+**Proposition-level authority:** Kennedy’s opinion, Parts II, III-A and IV, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Those six also relied on the state-law reference in the apportionment statutes and its history as evidence of the Clause’s meaning.
+
+**Limits and questions not reached:** The particular boundaries and representational fairness of the commission’s districts were outside the challenge.
+
+**Operative remedy or transition:** Six affirmed dismissal for failure to state a claim and denied the declaration and prospective injunction. The preliminary-injunction motion remains moot. The commission may continue to adopt and certify congressional maps. Of the seven who found standing, Roberts alone voted to reverse.
+
+**Treatment of earlier authority:** *Hildebrant* gave effect to a referendum rejecting a map, and *Smiley v. Holm* gave effect to a gubernatorial veto. Their lawmaking principle extends to an affirmative initiative. *Hawke v. Smith* concerned Article V ratification by designated bodies. *U.S. Term Limits* and *Cook v. Gralike* distinguish regulation of election procedures from dictating outcomes. *Arizona v. Inter Tribal Council* preserves the priority of federal election regulations.
+
+##### When does a commission map end the interim arrangements under 2 U.S.C. §2a(c)?
+
+**Holding:** A congressional map completed by a commission lawfully established under Arizona’s initiative process counts as redistricting in the manner state law provides. Completion of that map ends any occasion to use §2a(c)’s transitional arrangements here.
+
+**Proposition-level authority:** Kennedy’s opinion, Part III-B, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *Branch v. Smith* preserves §2c’s requirement of a feasible single-member plan in a judicial remedy and rejects wholesale implied repeal of §2a(c). The Court did not decide which fallback applies if a State has yet to complete a map.
 
 ### Territorial racial design and constitutional deprivation
 
@@ -4291,6 +4320,43 @@ For [statutory redistricting remedy](../HOLDINGS.md#how-the-three-judge-court-mu
 **Authority of the judgment:** Affirm rejection of the §2 challenge to dismantling former District 24, 5–4. Roberts, Stone-Zsela and Kennedy found the evidence insufficient on this record. Scalia and Thomas rejected the statutory coverage of district-allocation claims. The evidentiary rationale accepts an inquiry the noncoverage rationale would preclude. There is no controlling rationale under Marks on the application.
 
 **Limits and questions not reached:** The judgment establishes no minimum population share and no controlling factual conclusion about crossover capacity. Valdespino and Balderas still permit proof of dependable crossover support for a single group. Brooks requires examination of actual nomination opportunity. The group’s eligible-voter share and the preferred candidate’s race cannot alone resolve that question.
+
+### Racial districting, electoral opportunity and proof of intentional packing
+
+#### Alabama Legislative Black Caucus v. Alabama, 575 U.S. 254 (2015) — district design and voting opportunity
+
+**Docket or dockets:** Nos. 13-895 and 13-1138.
+**Decided:** March 25, 2015.
+
+**Companion or consolidated matters:** The rules and disposition apply to the Caucus and Conference appeals. For standing in the two appeals, see [Federal Courts: Justiciability](../HOLDINGS.md#who-may-seek-relief-against-alabamas-challenged-district-assignments).
+
+##### Does racially predominant design of a territorial voting district alone establish an equal-protection injury?
+
+**Holding:** Selecting residents of a shared territorial constituency predominantly by race does not, by itself, establish a constitutional deprivation. Race may help prove that the lines themselves imposed a disability, excluded voters, intentionally diluted voting power, materially impaired participation or assigned inferior civic membership. A claimant proving such an injury need not show a later official act or a different election winner.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion, joined by Stone-Zsela, Breyer, Sotomayor and Kagan. Rejection of the standalone design claim stood 8–1 in result. Five rejected the claim on its merits where standing existed. Scalia, Thomas and Roberts supplied three votes for the result on procedural grounds alone.
+
+**Treatment of earlier authority:** *Shaw v. Reno*, *Johnson v. Miller* and *Cano v. Davis* distinguish the use of race in drawing a common constituency from an independently cognizable deprivation. *Hunt* and *Easley* require examination of the particular lines, competing explanations and injury.
+
+##### What must a covered State preserve under §5 when drawing districts?
+
+**Holding:** A covered State seeking preclearance must prove both that protected voters retain the practical ability to elect their preferred candidates relative to the lawful benchmark and that the plan lacks a prohibited purpose. Reproducing the earlier racial percentage does not establish either requirement. Influence elsewhere cannot substitute for a lost ability to elect. Preclearance neither adjudicates a voter’s constitutional claim nor shifts that claimant’s initial burden.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
+
+**Material application:** Alabama remained covered. To justify particular transfers as federally necessary, the State must examine the opportunity the benchmark provided and how the transfers protected it, considering such evidence as turnout, voter cohesion, dependable crossover support and representative election results.
+
+**Treatment of earlier authority:** *Shelby County v. Holder* sustained the renewed coverage formula. *Georgia v. Ashcroft* supplies the functional comparison of effective opportunity. *Texas v. United States* separates the effect and purpose inquiries under amended §5.
+
+##### What must a voter prove to establish intentional racial packing in an Alabama district?
+
+**Holding:** On a preserved packing claim the voter must show a material impairment of equal participation, causally connect it to the challenged boundaries by comparison with a practicable lawful configuration, and show that a discriminatory purpose substantially motivated the choice. The State then must prove by a preponderance that its actual independent lawful considerations would have produced materially the same boundaries. If the State fails, the proved injury establishes liability. Factual findings receive clear-error review and legal standards independent review.
+
+**Proposition-level authority:** Part IV of Ginsburg’s opinion, joined by Stone-Zsela, Breyer, Sotomayor and Kagan. Kennedy supplied a sixth vote to vacate in both dockets for inquiry into independent district injuries. The five full signatories adopted the limits on that inquiry.
+
+**Operative remedy or transition:** Both judgments were affirmed in part, vacated in part and remanded. The district court must preserve unaffected findings and determine preservation, impairment, purpose and causation for each district at issue. A remedy must be confined to the injured district and adjoining lines necessarily affected. The legislature gets a practicable first opportunity to redraw, subject to timely judicial relief. The unnoted apportionment, systematic-dilution and county-delegation questions were outside the appeals.
+
+**Treatment of earlier authority:** *Cano* requires material impairment and prohibited purpose, and *Montiel* governs the State’s same-decision defense. *Black Political Task Force* illustrates proof from transfers, voting behavior and feasible alternatives. Its §2 results analysis cannot replace constitutional proof of purpose and causation.
 
 ### Crossover voting and the necessity of dividing a county under the Voting Rights Act
 

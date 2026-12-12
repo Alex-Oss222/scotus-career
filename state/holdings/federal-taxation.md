@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Federal Taxation
 
@@ -1674,6 +1674,29 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 **Treatment of earlier authority:** *Wells Fargo & Co. v. United States* (January 18, 2012) supplies clear-error review for findings about actual economic exposure and independent review of their federal tax characterization. Section 707 governs the substantive classification here.
 
+### Premium tax credits for coverage on a federal fallback exchange
+
+#### King v. Burwell, 576 U.S. 473 (2015) — premium tax credits on a federal exchange
+
+**Docket or dockets:** No. 14-114.
+**Decided:** June 25, 2015.
+
+See also pre-enforcement review of the federal exchange credit in [Federal Courts: Justiciability](../HOLDINGS.md#whether-the-present-effect-of-the-premium-credit-on-a-purchasers-affordability-exemption-permits-prospective-review) and Treasury’s authority over exchange eligibility for premium credits in [Administrative Law](../HOLDINGS.md#whether-congress-delegated-the-choice-of-exchanges-eligible-for-premium-assistance-to-treasury).
+
+##### Whether qualifying coverage purchased through a federal fallback exchange satisfies the exchange condition in §36B
+
+**Holding:** When a State elects against establishing its exchange, will miss the operational deadline, or fails the statutory requirements, the exchange HHS operates under §1321(c)(1) supplies the exchange §1311 prescribes for that State. Otherwise qualifying enrollment there satisfies §36B on the same terms as enrollment through a state-operated exchange. Treasury must administer credits accordingly.
+
+**Proposition-level authority:** Breyer’s opinion, Part III, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan. These seven also affirmed the dismissal.
+
+**Material application:** The local residence rule and the federal exchange’s duty to report advance-credit and eligibility information confirm the fallback’s function. For a qualifying month the credit calculation uses the lesser of the enrolled-plan premium and the excess, if any, of the benchmark silver premium over the applicable contribution. Household, income, other coverage, premium-payment and advance-payment reconciliation conditions continue to apply.
+
+**Limits and questions not reached:** The statutory result requires no prediction about premiums in Virginia. The Court did not decide constitutional coercion or any individual tax assessment.
+
+**Operative remedy or transition:** The Fourth Circuit’s affirmance of dismissal stands, 7–2. Virginia’s federal exchange and the other fallback exchanges remain covered by the regulation. The plaintiffs receive neither an injunction against those credits nor an affordability exemption based on federal operation.
+
+**Treatment of earlier authority:** *Brown & Williamson* requires reading the credit with the linked exchange commands. *NFIB v. Sebelius* explains how broad market participation supports guaranteed issue and community rating.
+
 ### Contingent legal fees and attribution of litigation recoveries
 
 #### Commissioner of Internal Revenue v. Banks, consolidated with Commissioner of Internal Revenue v. Banaitis, 543 U.S. 426
@@ -1866,6 +1889,64 @@ For the general standard of review for Treasury regulations in *Mayo*, No. 09-83
 
 **Proposition-level authority:** Kennedy, Scalia, Breyer, Roberts, Sotomayor and Kagan adopt the burden concerning justification. Stone-Zsela joins the comparative-disadvantage requirement and the remand.
 
+**Current-force modification:** In Alabama Department of Revenue v. CSX Transportation, the Court sustained comparison of stipulated freight competitors buying the same input and placed on the State the duty to identify and substantiate the justification it invokes after the railroad shows favorable treatment of materially comparable competitors. The railroad retains ultimate persuasion. Each exemption requires its own assessment.
+
 **Limits and questions not reached:** The Court left open the proper comparison group, the effect of Alabama’s position below on its ability to dispute that group, the justification for either exemption and the ultimate showing of discrimination. Exempt truckers pay another state fuel charge. No equivalent charge on exempt water carriers was identified. One comparison cannot decide the other by assumption.
 
 **Operative remedy or transition:** The lower courts must hear CSX’s reinstated challenge. An injunction against collection depends on proof of the violation.
+
+**Later-authority backlinks:** [Alabama Department of Revenue v. CSX Transportation, Inc., No. 13-553, March 4, 2015](../HOLDINGS.md#which-carriers-may-a-railroad-compare-under-11501b4-and-who-must-establish-unjustified-disadvantage) — freight-competitor comparison and burden of producing a supported justification.
+
+### Comparison of railroad diesel taxes with competing freight carriers’ burdens
+
+#### Alabama Department of Revenue v. CSX Transportation, Inc., 575 U.S. 21 (2015)
+
+**Docket or dockets:** No. 13-553.
+**Decided:** March 4, 2015.
+
+##### Which carriers may a railroad compare under §11501(b)(4), and who must establish unjustified disadvantage?
+
+**Holding:** A railroad may compare its fuel tax with the treatment of direct freight competitors buying the same fuel for a competing use. Once it establishes materially comparable competitors received better treatment, the State must identify its claimed justification and substantiate its factual premises. The railroad retains the ultimate burden to prove the difference unjustified. A roughly equivalent alternative tax on the competing use or a sufficient independent legal justification can account for the difference.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion of the Court, joined by Stone-Zsela, Scalia, Breyer, Roberts, Sotomayor and Kagan (seven).
+
+**Material application:** The parties stipulated that the truckers and water carriers were principal interstate freight competitors. CSX paid a four-percent tax on its diesel. That common market and input supported the choice of comparators, sustained 7–2.
+
+**Treatment of earlier authority:** CSX Transportation v. Alabama Department of Revenue permits challenges based on exemptions and puts ultimate persuasion on the railroad. ACF Industries applies the express comparator for property taxes under a different clause. That class does not govern a nonproperty fuel tax.
+
+##### How must the competing highway fuel excise be compared with the railroad diesel tax?
+
+**Holding:** The court must test whether the per-gallon excise actually borne by motor carriers on the same fuel roughly equals the tax borne by the railroad. The comparison requires the actual incidence and measures, including relevant local levies, over the transactions and periods at issue. The tax label, an excise nominally substituted for the challenged tax, or an accounting of unrelated state taxes cannot establish equivalence.
+
+**Proposition-level authority:** Kennedy, Scalia, Breyer, Roberts, Sotomayor and Kagan (six) joined Part II of Kennedy’s opinion of the Court.
+
+**Operative remedy or transition:** The Court reversed and remanded on the truck exemption, 6–3. The Eleventh Circuit must review the finding of comparable burdens using the actual levies and purchases. It had treated the truck excise as irrelevant.
+
+##### What must Alabama establish to justify the competing water carriers’ exemption?
+
+**Holding:** The exemption for competing vessels requires its own supported justification for the relevant transactions. A sufficient legal restraint on taxation could supply it, but invoking federal navigation law generally does not show that the exempt interstate diesel purchases all fall within that restraint. A tax borne only by highway carriers cannot explain the water carriers’ advantage.
+
+**Proposition-level authority:** Kennedy, Scalia, Breyer, Roberts, Sotomayor and Kagan (six) joined Part III of Kennedy’s opinion of the Court.
+
+**Material application:** The stipulation established competition and the preference on interstate fuel purchases. Evidence about intrastate market shares did not displace it. The legal reach of any federal constraint and its application to the stipulated purchases still required decision.
+
+**Operative remedy or transition:** The Court reversed and remanded on the vessel exemption, 6–3. If the railroad proves an unjustified disadvantage, §11501(c) permits prospective restraint of discriminatory collection and leaves the choice of lawful equalization to Alabama.
+
+### Licensing paid return preparers as taxpayer representatives
+
+#### Internal Revenue Service v. Loving — practice before Treasury
+
+**Docket or dockets:** Judgment below, 742 F.3d 1013 (D.C. Cir. 2014).
+**Decided:** April 25, 2015.
+
+For the court’s determination of delegation in Internal Revenue Service v. Loving, April 25, 2015, reviewing 742 F.3d 1013, see [Administrative Law](../HOLDINGS.md#who-determines-whether-treasury-may-regulate-paid-return-preparers-as-a-class).
+
+##### Does preparing or filing a tax return for compensation constitute representative practice before Treasury?
+
+**Holding:** Under 31 U.S.C. §330, paid preparation or transmission alone gives Treasury no authority to license the preparer as a representative. The taxpayer adopts the return. Representative practice requires authority to act for the taxpayer and actual dealings with the Department in that capacity, which may occur in an audit or another administrative matter without a formal hearing.
+
+**Proposition-level authority:** Part II of Breyer’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** Subject to 5 U.S.C. §500, Treasury retains authority over qualifications for admission to representative practice and discipline of representatives with notice and an opportunity for a proceeding. Section 330(d) separately addresses written advice about entities, transaction plans or other arrangements of a type Treasury identifies as potentially involving tax avoidance or evasion. Independently authorized preparer identification, fees for identification, targeted statutory penalties and voluntary education remain available.
+
+**Operative remedy or transition:** The D.C. Circuit’s judgment was affirmed, 9–0. The permanent injunction bars mandatory examinations, continuing education and related licensing requirements for persons covered solely by paid return preparation.

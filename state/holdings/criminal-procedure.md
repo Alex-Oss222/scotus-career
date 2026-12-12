@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Criminal Procedure
 
@@ -269,6 +269,25 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Treatment of earlier authority:** *Chapman v. California* places the harmlessness burden on the State for the entire confrontation error.
 
+### Confrontation and a child's identification of an abuser to preschool teachers
+
+#### Ohio v. Clark, 576 U.S. 237 (2015)
+
+**Docket or dockets:** No. 13-1352.
+**Decided:** June 18, 2015.
+
+##### When does a child’s answer to a caregiver serve as testimony against the accused?
+
+**Holding:** The Confrontation Clause applies if a particular answer, viewed objectively when given, principally served as a substitute for the child’s testimony at a criminal trial. Consider what the child and questioner each did as the exchange developed. A private caregiver can elicit testimony, but a legal duty to report suspected abuse does not alone make a teacher an interrogator for the police. A protective aim cannot excuse taking a considered accusation for use at trial.
+
+**Proposition-level authority:** Scalia’s opinion for eight Justices. Thomas joined the judgment alone.
+
+**Material application:** Before police became involved, teachers asked a three-year-old with visible injuries who had hurt him so they could decide who could safely take him home. L.P.’s identification was nontestimonial. His spontaneous answer served that immediate need, although it described past violence and a report was foreseeable. Neither age nor informality decides the question by itself. The child’s later inability to testify did not change the character of his answers.
+
+**Operative remedy or transition:** The Court unanimously reversed the Ohio judgment granting a new trial on the federal ground. The state courts must decide surviving assignments, including any state hearsay and competency issues, before determining whether to reinstate the convictions.
+
+**Treatment of earlier authority:** *Crawford* governs statements serving as trial testimony. *Davis* and *Hammon* distinguish protective exchanges from evidence gathering and require attention to changes in their purpose. *James/Medina* requires examining the particular absent speaker’s assertion and its use. Neither the emergency rationale nor the separate formality ground in *Bryant* acquired controlling force. *White* continues to govern the spontaneous and treatment statements it addressed subject to *Crawford*.
+
 ### Confrontation of analysts certifying facts for trial
 
 #### Melendez-Diaz v. Massachusetts, 557 U.S. 305 (2009)
@@ -322,6 +341,26 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 For the remand under *Chapman*, see [the harmless-error ruling under Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-the-state-establish-to-preserve-the-conviction-despite-the-confrontation-error).
 
 **Later-authority backlinks:** [Williams v. Illinois](../HOLDINGS.md#whom-must-the-prosecution-produce-to-prove-which-crime-scene-specimen-yielded-the-profile), June 18, 2012, on oral attribution of the tested specimen.
+
+### Confrontation and the purpose of a diagnostic toxicology result
+
+#### James v. United States / Medina v. Arizona — diagnostic toxicology
+
+**Docket or dockets:** Nos. 13-632 and 13-735.
+**Decided:** March 6, 2015.
+**Companion or consolidated matters:** The single opinion resolves the federal appeal of James and Mallay (No. 13-632) and Medina’s Arizona capital appeal (No. 13-735).
+
+For the Arizona report and review of its effect on the jury, see [James v. United States / Medina v. Arizona — capital eligibility and penalty](../HOLDINGS.md#could-arizona-use-the-absent-examiners-assertions-to-prove-a-death-eligibility-aggravator) in Criminal Procedure: Sentencing and Capital Punishment.
+
+##### Was the absent Guyanese analyst’s diagnostic toxicology result testimonial in the federal prosecution?
+
+**Holding:** A toxicology finding made principally to determine the medical cause of an unexplained death is nontestimonial when the circumstances at its creation do not establish a primary purpose of proving a completed crime for prosecution. Later courtroom use, an official form and customary police transport of the samples did not change the purpose of tests requested to distinguish possible causes of stomach hemorrhaging.
+
+**Proposition-level authority:** Part I of Roberts’s opinion of the Court, joined by every Justice except Thomas (eight).
+
+**Operative remedy or transition:** The Second Circuit’s judgments of conviction in No. 13-632 were affirmed, 9–0.
+
+**Treatment of earlier authority:** Crawford requires an objective inquiry into the statement’s purpose when made. The certificates in Melendez-Diaz were prepared to establish a fact for a criminal prosecution.
 
 ### Confrontation of the analyst who identifies the source of a DNA profile
 
@@ -505,6 +544,33 @@ For harmless error on all four convictions, see [Federal Courts: Immunities and 
 - Burks v. United States, 437 U.S. 1 — applied: insufficiency requires acquittal and bars retrial to repair the proof.
 - Sherman v. United States, 356 U.S. 369 — applied: matter-of-law entrapment supports termination, not a second prosecution opportunity.
 
+### Government-created offenses and supervisory dismissal
+
+#### Black v. United States — fictitious stash-house prosecution
+
+**Docket or dockets:** Ninth Circuit Nos. 11-10036, 11-10037, 11-10039 and 11-10077.
+**Decided:** June 4, 2015.
+
+##### Did the government’s design of the stash-house robbery require dismissal of the conspiracy and related firearm charges?
+
+**Holding:** Creation of a fictitious target, selection of the reward and recruitment without prior individualized suspicion require examination of how the government secured each defendant’s participation. Dismissal on due process grounds requires conduct so fundamentally unfair that prosecution itself violates due process. An impossible objective does not prevent a knowing agreement among the participants under 21 U.S.C. §§841 and 846, which require no separate overt act.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part I–A, unanimous.
+
+**Material application:** The evidence of negotiation, recruitment, planning and driving linked each of the four to voluntary participation. The findings showed opportunities to withdraw and no sustained pressure that overcame resistance. Each defendant’s conspiracy and related §924(c) conviction was affirmed.
+
+**Treatment of earlier authority:** *Russell* governs fundamental fairness. *Jacobson* separately requires the government, when a personal entrapment defense is properly raised, to prove predisposition independent of improper inducement beyond a reasonable doubt. *Shabani* requires a knowing agreement without an overt act. *Jimenez Recio* preserves the agreement despite factual impossibility.
+
+##### What review applies to the defendants’ unpreserved request for supervisory dismissal?
+
+**Holding:** An unpreserved request for dismissal under federal supervisory authority is subject to plain-error review. The defendants established neither a clear abuse nor an effect on the outcome or a reason for discretionary correction to protect the fairness, integrity or public reputation of the proceedings.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part I–B, joined by all eight Associates. All nine reject supervisory dismissal.
+
+**Treatment of earlier authority:** *United States v. Olano* governs the forfeited objection.
+
+For the punishment attributable to the fictitious quantity and the limited review of three sentences in *Black*, Ninth Circuit Nos. 11-10036, 11-10037, 11-10039 and 11-10077, decided June 4, 2015, see [Criminal Procedure: Sentencing and Capital Punishment](../HOLDINGS.md#what-establishes-a-quantity-that-increases-a-binding-punishment-in-a-fictitious-drug-transaction).
+
 ### Evidence and jury instructions on habeas review
 
 #### Estelle v. McGuire, 502 U.S. 62 (1991)
@@ -601,6 +667,27 @@ For harmless error on all four convictions, see [Federal Courts: Immunities and 
 **Operative remedy or transition:** Actual motive and the resulting admissibility and judgment consequences remain for the seven-respondent remand; the independent-contradiction act alone supplies no forfeiture ground.
 
 **Treatment of earlier authority:** The decision does not change White v. Illinois, January 15, 1992, or United States v. Williams, May 4, 1992. Their exception-sensitive confrontation and confined grand-jury presentation rules remain distinct from trial admissibility and do not create automatic admission.
+
+### Admission of sworn regulatory testimony at a later criminal trial
+
+#### Whitman v. United States — former testimony
+
+**Docket or dockets:** No. 14-29. Judgment below, 555 F. App’x 98 (2d Cir. 2014).
+**Decided:** June 20, 2015.
+
+For actual use of the tip and the insider’s duty of confidence, see [Business and Commercial Law](../HOLDINGS.md#how-much-influence-must-inside-information-have-on-a-trade-under-an-actual-use-instruction), *Whitman v. United States*, No. 14-29, June 20, 2015.
+
+##### When may a defendant use earlier regulatory testimony against the prosecution?
+
+**Holding:** Under Evidence Rule 804(b)(1), the proponent must establish that the party against whom an unavailable witness’s sworn testimony is offered previously had both the opportunity and a substantially similar motive to develop the testimony on the disputed point by direct, cross- or redirect examination. Only in a civil case may a predecessor in interest meet that requirement. A tactical choice to forgo questioning does not itself show a different motive.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material application:** Even assuming party identity and opportunity to examine, the SEC’s exploratory questions to Bhalla did not establish a comparable motive to challenge his denial of tipping Khan. Neither Khan nor Whitman was the SEC’s defendant. Whitman failed to show that the agency then possessed the competing account or that prosecutors directed the examination. The trial court acted within its discretion in excluding the deposition after Bhalla invoked his privilege.
+
+**Operative remedy or transition:** The Court denied a new trial. The two substantive and two conspiracy convictions and sentence remain in force.
+
+**Treatment of earlier authority:** *United States v. Salerno* requires an issue-specific comparison of the prior examiner’s incentive with the incentive at trial.
 
 ### General verdicts
 
@@ -2009,6 +2096,33 @@ For the traditional-prior-restraint classification and independent First Amendme
 - Crandon v. United States, 494 U.S. 152 (1990): applied to prevent policy or legislative materials from enlarging a crime beyond sufficiently clear text.
 - United States v. Bass, 404 U.S. 336 (1971): applied for fair warning and Congress's responsibility to define criminal liability.
 
+### Threatening communications and count-specific instructional error
+
+#### Elonis v. United States, 575 U.S. 723 (2015)
+
+**Docket or dockets:** No. 13-983.
+**Decided:** June 1, 2015.
+
+##### What fault concerning threatening meaning suffices under 18 U.S.C. §875(c)?
+
+**Holding:** For a charge of threatening injury, the jury must find beyond a reasonable doubt that the communication, in context, conveyed a serious threat of unlawful violence. On the statutory ground sustained here, the jury must also find that the speaker meant to convey a threat or knew the communication would be understood as one. Knowing transmission and an ordinary person’s ability to foresee the threatening meaning are insufficient. The Government need not prove the speaker meant or was able to carry out the threat.
+
+**Proposition-level authority:** Roberts’s opinion, Part I, joined by all except Thomas. Part II, joined by the seven Associates other than Thomas, rests on the statutory error and leaves the remaining fault questions open.
+
+**Limits and questions not reached:** The instruction required no finding of conscious disregard of a risk. The Court leaves open both the statutory sufficiency of recklessness and the First Amendment minimum. Audience reactions and the speaker’s claim of artistic performance are evidence in context. Neither determines meaning or fault by itself.
+
+**Treatment of earlier authority:** *Morissette*, *Staples* and *X-Citement Video* attach criminal fault to the feature distinguishing innocent conduct from the offense. *Hamling* distinguishes knowing a message’s character from knowing its legal classification. *Watts* requires contextual examination for hyperbole. *Virginia v. Black* addressed an offense expressly requiring intent. *American Coalition of Life Activists* reserved criminal statutes when it required purpose or knowledge in the civil public-expression case.
+
+##### How must a court review the omitted fault finding on each preserved count?
+
+**Holding:** The Government must prove beyond a reasonable doubt that the error did not contribute to the actual verdict on the particular count. It may point to an equivalent finding the jury necessarily made or to an inference supported by the instructions, findings, contested evidence and material conflicts. The appellate court may neither resolve credibility anew nor substitute the verdict a different jury might have returned.
+
+**Proposition-level authority:** Roberts’s opinion, Part III, joined by Kennedy, Breyer, Roberts, Sotomayor and Kagan. Scalia and Ginsburg also join the count-specific remand in Part II, giving that instruction seven votes. Eight reverse the affirmance of each conviction.
+
+**Operative remedy or transition:** The Third Circuit must examine separately the posts about Elonis’s wife (count 2), the sheriff’s department (3), a kindergarten class (4), and an FBI agent (5). A warning or a listener’s reaction on one count cannot establish harmlessness on the others. A conviction stands against this challenge if the Government carries its burden. Otherwise it must be set aside and retrial under a lawful instruction is permitted. The count 1 acquittal precludes retrial. The separate transmission-instruction objection is unaffected.
+
+**Treatment of earlier authority:** *Chapman* places the harmlessness burden on the Government. *Neder* permits review of the actual verdict using the whole record within the limits stated above.
+
 ### Drug-paraphernalia classification and knowledge
 
 #### Posters ’N’ Things, Ltd. v. United States, 511 U.S. 513
@@ -2065,6 +2179,27 @@ For the traditional-prior-restraint classification and independent First Amendme
 **Treatment of earlier authority:**
 
 - Village of Hoffman Estates v. Flipside, Hoffman Estates, Inc., 455 U.S. 489: applies the design/marketing distinction to an objective commercial classification while reserving marginal applications.
+
+### Knowledge required for distribution of controlled-substance analogues
+
+#### McFadden v. United States, 576 U.S. 186 (2015) — knowledge
+
+**Docket or dockets:** No. 14-378.
+**Decided:** June 18, 2015.
+
+For appellate review of the nine verdicts, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-must-first-assess-whether-omission-of-analogue-knowledge-contributed-to-each-verdict).
+
+##### What knowledge must the United States prove for distribution of a controlled-substance analogue or conspiracy to distribute it?
+
+**Holding:** For conviction under 21 U.S.C. §§813 and 841(a)(1), the Government must prove beyond a reasonable doubt that the distributor knew either that federal controlled-substance law covered what he sold, regardless of its precise identity, or that it possessed the defining characteristics of an analogue, regardless of his knowledge of their legal effect. The substance must in fact qualify and be intended for human consumption. Conspiracy under §846 requires agreement to knowing distribution.
+
+**Proposition-level authority:** Part I of Thomas’s opinion, unanimous.
+
+**Material application:** On the construction of §802(32)(A) accepted for these counts, the characteristic-based route required knowledge of substantial chemical similarity to a Schedule I or II substance and of a substantially similar or greater stimulant, depressant or hallucinogenic effect on the central nervous system, or of the representation or intention that it have such an effect. Awareness of regulation under some other law is insufficient. Chemical terminology, formulas and schedule numbers need not be known. The charge allowed conviction for intentionally distributing a product meant for human consumption without either knowledge finding.
+
+**Limits and questions not reached:** The Court did not decide a disputed construction of the relationship between the structural and effects clauses or the proof of identity required for an already scheduled drug.
+
+**Treatment of earlier authority:** *Staples* supports proof of knowledge through the item’s defining characteristics. *X-Citement Video* extends the knowledge term to the circumstance that makes the conduct criminal.
 
 ### Firearm-characteristic knowledge
 
@@ -2990,6 +3125,27 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 - United States v. Russell: preserves punishment of unsuccessful endeavors but does not eliminate the judicial object.
 - Ratzlaf v. United States; Staples v. United States: preserve offense-specific mens rea construction; their distinct elements do not replace those enacted here.
 - Hubbard v. United States: distinguishes §1001 entity coverage from these obstruction counts.
+
+### Destruction of evidence in federal investigations
+
+#### Yates v. United States, 574 U.S. 528 (2015)
+
+**Docket or dockets:** No. 13-7451.
+**Decided:** February 25, 2015.
+
+##### What qualifies as a tangible object under 18 U.S.C. §1519
+
+**Holding:** Section 1519 reaches a tangible object used to record or preserve information. A physical specimen’s value as evidence, standing alone, does not qualify it. The Government must also prove a knowing act of alteration, destruction, mutilation, concealment, covering up, falsification or making a false entry in a record, document or qualifying tangible object, with intent to obstruct, impede or influence the investigation or proper administration of a matter within a federal department’s or agency’s jurisdiction or a Title 11 case, including conduct in relation to or contemplation of such a matter or case.
+
+**Proposition-level authority:** Stone-Zsela’s opinion of the Court, joined in full by Ginsburg, Breyer, Roberts and Sotomayor (five).
+
+**Material application:** The grouper Yates ordered thrown overboard were to be measured for size. They did not store the measurements. Deliberate removal and substitution could support the independent seizure offense but could not supply the object required for count II.
+
+**Limits and questions not reached:** Section 1519 reaches investigations on any federal subject. The matter need not be pending and the obstruction need not succeed. The exclusion of defense witness Dr. Cody was outside the grant.
+
+**Operative remedy or transition:** The Court reversed on count II, 5–4. On remand the district court must dismiss that count and remove its assessment. It may resentence on the surviving §2232(a) conviction to the extent removal of count II affected the sentence.
+
+**Treatment of earlier authority:** *Ali v. Federal Bureau of Prisons*, *Dolan v. United States Postal Service* and *Gustafson v. Alloyd Co.* look to the neighboring terms and the function of the statutory list. *United States v. Aguilar* requires a known connection to a pending judicial proceeding under §1503. *Arthur Andersen LLP v. United States* applies former §1512(b)’s requirements of knowingly wrongful persuasion and an official proceeding. Neither provision supplies an additional element of §1519.
 
 ### Witness tampering and communication to federal officers
 
@@ -4174,6 +4330,41 @@ For the commerce and state-order holdings in Parker, Third Circuit No. 95-2018, 
 
 **Treatment of earlier authority:** Shabani supports the distinction between agreement and personal performance within its own statutory scope. Reves remains the substantive enterprise rule and had left conspiracy open; its substantive object is preserved without transferring every performance requirement to each conspirator. Wells and Ratzlaf preserve actual statutory conditions, contextual meaning and residual lenity.
 
+### Foreign bribery and government-controlled commercial enterprises
+
+#### Esquenazi v. United States
+
+**Docket or dockets:** Eleventh Circuit No. 11-15331, 752 F.3d 912 (2014).
+**Decided:** May 22, 2015.
+
+##### When is a commercial enterprise an instrumentality of a foreign government under the Foreign Corrupt Practices Act?
+
+**Holding:** To establish instrumentality status under 15 U.S.C. §78dd-2(h)(2)(A), the prosecution must prove beyond a reasonable doubt that the foreign government actually controlled the entity when the payment was made and used it to perform a function the government regarded as its own. A government may undertake a commercial service. Neither a corporation’s private-law charter nor its commercial revenues foreclose the finding, and neither government ownership nor the useful character of the service alone establishes both elements.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Treatment of earlier authority:** *Lebron* illustrates why a corporate charter is not conclusive, without supplying the FCPA test. *Dole Food*’s direct-ownership requirement rests on different statutory language in the Foreign Sovereign Immunities Act.
+
+##### Did the Téléco instruction, trial proof and statute give a lawful basis for the jury’s instrumentality finding?
+
+**Holding:** The instruction as a whole required the jury to find a governmental function and allowed it to consider the government’s actual control and the character of the service. It did not direct conviction upon finding an ownership interest. Haiti’s central bank held 97 percent of Téléco, Haiti’s president chose its management, the State backed its losses and Téléco enjoyed tax privileges and an initial monopoly in providing a national public service. The evidence permitted the jury to find both elements beyond a reasonable doubt. The statute gave fair warning as applied to bribery of the company’s managers.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Limits and questions not reached:** Declarations obtained after trial were outside the evidence supporting the verdict. *Santos* preserves lenity where ordinary interpretation leaves a material ambiguity. No such ambiguity affected these defendants.
+
+##### What must the prosecution prove about an intermediary payment, and did the debt reductions qualify for the facilitating-payment exception?
+
+**Holding:** Section 78dd-2(a) requires a covered person or domestic concern to use the mails or interstate commerce corruptly to further an offer, promise, payment or authorization of something of value. Its object must be to influence official action, induce breach of lawful duty, obtain an improper advantage or secure official influence to obtain, retain or direct business. For payment through an intermediary the defendant must have the statutory knowledge that value will reach a covered recipient. Individual criminal liability under §78dd-2(g)(2)(A) requires willfulness. Recipient status alone establishes none of these elements.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Material application:** Concealed intermediary payments for officials’ discretionary reductions of Terra’s debts supported the requisite purpose for both defendants. Sections 78dd-2(b) and (h)(4) exempt payments to expedite routine governmental action, which can include ordinary telephone service. The exemption does not cover decisions to award or continue business, official action to influence such decisions, or the discretionary debt relief purchased here. Neither §78dd-2(c) defense applied: a payment lawful under the foreign country’s written law and regulations, or a reasonable, bona fide expense directly related to promoting, demonstrating or explaining products or services or to executing or performing a contract with the foreign government or its agency.
+
+**Operative remedy or transition:** Both convictions affirmed on the questions reviewed. Independent conspiracy, money-laundering and sentencing issues were outside the grant.
+
+**Treatment of earlier authority:** *Sun-Diamond* requires the connection between payment and official action specified by the governing statute. *Arthur Andersen* requires proof of the culpability Congress prescribed.
+
 ### Jury instructions on an association-in-fact enterprise
 
 #### Boyle v. United States, 556 U.S. 938 (2009)
@@ -4766,6 +4957,29 @@ For the Second Amendment challenge to this class of disqualifications, see *Schr
 
 **Treatment of earlier authority:** *Taylor v. United States* and *Shepard v. United States* govern identification of the offense of conviction. Their limits on that inquiry leave the prosecution free to prove a separate element of the current charge. The contextual approach of *Barnhart v. Thomas* connects the domestic relationship to the person committing the misdemeanor. Under *United States v. Shabani*, the rule of lenity plays no role once the text and structure resolve the issue.
 
+### Disposition by a prohibited owner of firearms held in federal custody
+
+#### Henderson v. United States, 575 U.S. 622 (2015) — possession and control
+
+**Docket or dockets:** No. 13-1487.
+**Decided:** May 18, 2015.
+
+For the court’s authority to direct a transfer and the equitable defense in Henderson, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#may-a-court-direct-an-independent-disposition-of-property-in-federal-custody-when-the-former-defendant-cannot-receive-it-personally).
+
+##### What control may a disqualified owner exercise in disposing of firearms held by the Government?
+
+**Holding:** Section 922(g)(1) bars a felon from knowing physical possession and from retaining the power and intention to control the firearms. A court may authorize a sale or genuine transfer to a lawful recipient if satisfied the former owner cannot use the guns or direct their use. Choosing the recipient and receiving the proceeds do not alone amount to possession. A dealer can sell the firearms independently, but a dealer is not the only permissible recipient.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion, unanimous.
+
+**Material application:** The proposed buyer did not testify, the bill of sale omitted a price, and payment terms remained unsettled. The alternative was for Henderson’s wife to hold the collection for family members. The lower court’s categorical rule prevented findings on independence and control under either proposal.
+
+**Limits and questions not reached:** The decision preserves Henderson’s disability. It does not approve either named recipient or decide the first-raised question whether particular items were statutory firearms.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment is vacated. On remand the district court may approve an independent sale for Henderson’s net benefit. A contested personal transfer requires findings on control and independence, any third-party claim of title, and compliance with applicable transfer law. The FBI may retain the guns while the disposition is arranged.
+
+**Treatment of earlier authority:** Bean concerns judicial review of an application to restore possession rights under §925(c). The approved procedure here leaves those rights suspended. Howell cannot support a categorical equation of designating an independent transferee with constructive possession.
+
 ### Physical force as an element of a domestic-violence misdemeanor
 
 #### United States v. Castleman, 572 U.S. 157 (2014)
@@ -4794,6 +5008,25 @@ For the Second Amendment challenge to this class of disqualifications, see *Schr
 **Operative remedy or transition:** All nine voted to reverse and remand for reinstatement of the § 922(g)(9) possession counts. The prosecution must prove the remaining federal elements, including the qualifying domestic relationship when the misdemeanor occurred, beyond a reasonable doubt unless admitted.
 
 **Treatment of earlier authority:** *Johnson* requires force capable of causing pain or injury for an ACCA violent felony and left the misdemeanor provision open. *Hayes* permits a general misdemeanor battery to qualify while retaining the separate federal requirement of a domestic relationship.
+
+### Restoration of civil rights after a domestic-violence misdemeanor
+
+#### Chovan v. United States — statutory restoration
+
+**Docket or dockets:** Judgment below, 735 F.3d 1127 (9th Cir. 2013).
+**Decided:** May 18, 2015.
+
+For equal protection and the constitutional challenge to continued disarmament in Chovan, see [Civil Rights](../HOLDINGS.md#may-congress-recognize-state-restoration-of-civil-rights-when-other-offenders-never-lost-those-rights).
+
+##### Does expiration of a state firearm disability restore civil rights the misdemeanant never lost?
+
+**Holding:** Under 18 U.S.C. §921(a)(33)(B)(ii), civil rights may be restored by operation of law, but the person must first have lost those rights in a jurisdiction that provides for their loss for the offense. A qualifying conviction may instead be expunged or set aside, or the person pardoned. The prohibition survives a pardon, expungement or restoration that expressly forbids shipping, transporting, possessing or receiving firearms.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, unanimous.
+
+**Material application:** Chovan kept his rights to vote, hold public office and serve on a jury after conviction. The expiration of California’s ten-year restriction on possessing a firearm did not restore any of those civil rights. No pardon, expungement or set-aside removed his conviction.
+
+**Treatment of earlier authority:** Logan’s distinction between retaining and regaining rights under the felony provision also governs the misdemeanor provision. Hiley v. Barrett had reserved that statutory question.
 
 ### Current unlawful drug use as an element of a firearm offense
 
@@ -5909,6 +6142,25 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 - **Stirone v. United States, 361 U.S. 212 (1960):** Preserves protection of the actual grand-jury charge; its prosecution-created enlargement setting does not itself settle every defendant-requested election.
 - **Mosley v. United States:** The Court's procedural disposition established no bank-larceny elements rule; it supplies no merits authority for this decision.
 
+### Bank robbery and forced accompaniment
+
+#### Whitfield v. United States, 574 U.S. 265 (2015)
+
+**Docket or dockets:** No. 13-9026.
+**Decided:** January 13, 2015.
+
+##### Whether forced accompaniment under §2113(e) requires a minimum distance
+
+**Holding:** During a bank-robbery offense covered by §2113, flight to avoid apprehension for it, or an attempt to escape arrest or confinement for it, §2113(e) requires proof beyond a reasonable doubt that the offender forced the victim, without consent, to go with him from one place to another. Even a few feet within a building suffice. Force or incidental displacement alone does not establish travel together.
+
+**Proposition-level authority:** Breyer’s opinion for a unanimous Court.
+
+**Material application:** Whitfield’s insistence that Parnell move with him from her hallway to the computer room while he eluded police permitted the jury to find the aggravating act that carries the ten-year minimum.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment after resentencing is affirmed. The forced-accompaniment conviction and sentence stand. The earlier vacatur of the uncharged death-results basis for life imprisonment remains effective.
+
+**Treatment of earlier authority:** Muscarello v. United States gives a statutory verb its ordinary reach while requiring the particular conduct it describes. Under Ratzlaf v. United States lenity applies to ambiguity that remains after ordinary construction, and the accompaniment provision leaves no such ambiguity.
+
 ### Firearm-type elements under former section 924(c)
 
 #### Castillo v. United States, 530 U.S. 120 (2000)
@@ -6180,6 +6432,29 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 **Treatment of earlier authority:** Riggins supplies the refusal-interest protection and is extended to the stated advance defense-effects inquiry; its complete ultimate-restoration question remains open. Harper retains justified confinement-safety treatment and is not a categorical answer to pretrial restoration or defense protection.
 
 **Later-authority backlinks:** Sell v. United States, June 16, 2003, resolves the prosecution-only justification for serious nonviolent charges through its individualized conditions, while preserving advance assessment of defense effects and the separate treatment of independently sufficient safety grounds. Weston's original protections remain effective; Sell does not decide every materially different restoration setting.
+
+### Mandatory pretrial detention based on immigration status and the charge
+
+#### County of Maricopa v. Lopez-Valenzuela — Arizona's mandatory bail exclusion
+
+**Docket or dockets:** No. 14-825 (Ninth Circuit No. 11-16487).
+**Decided:** June 16, 2015.
+
+##### May Arizona deny bail to the entire Proposition 100 class without considering release conditions?
+
+**Holding:** Due process forbids Arizona from requiring detention throughout this class on probable cause of unlawful entry or presence and proof evident or presumption great of a qualifying charge, without allowing the accused to show that available release conditions would reasonably secure appearance. A judge may weigh immigration status and the alleged offense in an individual risk assessment.
+
+**Proposition-level authority:** Ginsburg’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan, 6–3.
+
+**Material application:** The exclusion covered class 1 through 4 felonies and aggravated driving under the influence. Reexamination within seven days of a request let the accused contest the two triggers, but gave the judge no authority to release someone whose history of appearing, local ties or available conditions showed that detention was unnecessary.
+
+**Limits and questions not reached:** The independent excessive-bail and federal-preemption grounds were unnecessary to the class relief. The judgment permits lawful detention following an individual assessment.
+
+**Operative remedy or transition:** The Ninth Circuit’s class judgment was affirmed. The county officials may not enforce the automatic exclusion, including against a class member who might be detained after an individualized decision.
+
+**Treatment of earlier authority:** *Bell v. Wolfish* tests whether a pretrial restriction is excessive in relation to its legitimate regulatory purpose. *United States v. Salerno* sustained a scheme permitting a judge to determine whether detention was necessary. *Demore v. Kim* and *Zadvydas v. Davis* addressed federal removal detention and do not govern state criminal bail.
+
+For the continuing controversy in this case, see [Federal Courts: Justiciability](../HOLDINGS.md#did-changes-in-the-representatives-detention-and-arizonas-bail-rule-moot-the-certified-class-challenge).
 
 ### Fair warning and retrospective judicial removal of an offense limit
 
@@ -7339,6 +7614,25 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 **Treatment of earlier authority:** Batson requires a supported inference before explanations and reserves ultimate persuasion for the completed inquiry. Hernandez separates facial neutrality from credibility. Franklyn / Gonzalez requires an actual ultimate purpose finding, without a preliminary probability requirement. Johnson’s May 3, 2004 finality ruling retains its separate jurisdictional force.
 
 Johnson, No. 04-6964, decided June 13, 2005, states the reliable-inquiry or new-trial remedy under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#effective-correction-of-an-omitted-jury-discrimination-inquiry).
+
+### Defense representation when the judge evaluates the reasons for jury strikes
+
+#### Davis v. Ayala, 576 U.S. 257 (2015) — counsel at strike hearings
+
+**Docket or dockets:** No. 13-1428.
+**Decided:** June 18, 2015.
+
+For the two burdens on federal collateral review and the conditional writ, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#what-burdens-apply-on-habeas-review-when-the-state-court-assumed-error-and-found-it-harmless), *Davis v. Ayala*, No. 13-1428, June 18, 2015.
+
+##### When must defense counsel participate in a disputed strike hearing?
+
+**Holding:** A hearing at which the judge receives and evaluates the prosecutor’s explanations for challenged jury strikes is a critical stage. The Sixth and Fourteenth Amendments entitle defense counsel to hear and answer the reasons on which the judge acts. A court may protect genuinely confidential information only on terms that permit meaningful testing of the operative explanation.
+
+**Proposition-level authority:** Part III of Breyer’s opinion, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan (five).
+
+**Material application:** Counsel objected to exclusion from three hearings. Earlier participation in questioning jurors did not permit a response to reasons later given in private. An undifferentiated claim of trial strategy did not justify excluding counsel from all three.
+
+**Treatment of earlier authority:** *Batson* requires assessment of the actual reason for the strike. *Gomez* identifies jury selection as a critical stage, *Cronic* protects representation at that stage, and *Herring* protects counsel’s opportunity to answer before decision. The effects of these discrete exclusions could be assessed.
 
 ### Comparative juror evidence and demeanor on direct review
 

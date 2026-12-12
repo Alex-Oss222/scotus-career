@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## First Amendment
 
@@ -1158,6 +1158,33 @@ Aguilar no longer supplies a categorical constitutional bar to the separately ad
 - Cincinnati v. Discovery Network, March 24, 1993: preserves attention to actual burden and fit without importing a rule against incremental regulation; the present holding does not resolve every exemption's content classification.
 - Metromedia v. San Diego, 453 U.S. 490: preserves its fractured billboard decision and the distinction between regulating a medium's physical effects and suppressing protected expression; no unified rationale is attributed to all its writers.
 
+### Sign restrictions keyed to the subject or function of the message
+
+#### Reed v. Town of Gilbert, 576 U.S. 155 (2015)
+
+**Docket or dockets:** No. 13-502.
+**Decided:** June 18, 2015.
+
+##### What scrutiny governs size and time limits that vary with the message on a private sign?
+
+**Holding:** A rule that changes the display rights of private noncommercial speakers according to their sign’s subject, idea or communicative function regulates content on its face. The town must establish that the distinctions are narrowly tailored to a compelling interest. A benign motive or evenhanded treatment of viewpoints within a subject does not eliminate the distinction. A facially neutral rule also regulates content if its justification depends on the message or officials adopted it because they disagreed with that message.
+
+**Proposition-level authority:** Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Sotomayor (six).
+
+**Limits and questions not reached:** Inspection of words alone does not make a law content based. Message-independent limits on physical hazards remain subject to ordinary time, place and manner review. A rule directed to danger arising from the particular message must satisfy the heightened review it triggers.
+
+**Treatment of earlier authority:** *Turner Broadcasting* distinguishes a regulation’s operation from its professed purpose. *Ward* permits message-independent time, place and manner rules narrowly tailored to a significant interest with ample alternative channels. *Hill* addressed physical approach and *McCullen* a physical boundary, with neutrality and fit reviewed separately.
+
+##### Did Gilbert justify treating temporary event directions less favorably than ideological and political signs?
+
+**Holding:** Even assuming safety and appearance were compelling interests, Gilbert failed strict scrutiny. It allowed ideological and election signs greater size or display time without showing that equally prominent signs impaired sight lines or created clutter differently according to their message.
+
+**Proposition-level authority:** The same six joined Roberts’s application. All nine voted to reverse the Ninth Circuit. Kagan, Ginsburg and Breyer joined the judgment alone.
+
+**Operative remedy or transition:** The church and its pastor receive a declaration and an injunction protecting them from renewed enforcement of the unequal event-sign restrictions. The lower courts must apply local severability law and retain independently operative message-neutral provisions. The town may enact lawful replacement rules.
+
+**Treatment of earlier authority:** *Discovery Network* supplies the comparison between the harms caused by favored and disfavored displays. The Court did not import its commercial-speech standard into this case.
+
 ### Speech injunctions and remedial scope
 
 #### Madsen v. Women’s Health Center, Inc., 512 U.S. 753
@@ -1527,6 +1554,8 @@ For the other questions in this decision, see Federal Courts — Preserved claim
 
 **Proposition-level authority:** Scalia's constitutional-status portion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Thomas, Ginsburg and Breyer: eight Justices.
 
+**Current-force modification:** Department of Transportation v. Association of American Railroads extends constitutional attribution on these combined facts to Amtrak’s joint prescription of passenger-rail performance standards. Attribution does not decide the constitutionality of the way particular governmental power is allocated or exercised.
+
 **Limits and questions not reached:** Federal charter, subsidy, regulation, governmental property, public benefit, a single appointment, temporary investment, or merely the current ownership of shares is not independently sufficient under this rule. Permanent authority to appoint the governing majority, governmental objectives, and special governmental creation must be present together. The Court decides no universal agency status, sovereign immunity, Treasury obligation, federal tort-liability rule, or charter jurisdiction. The 1994 recodification from former 45 U.S.C. §541 to 49 U.S.C. §24301(a) does not itself adjudicate constitutional status. The statutory board includes the Secretary of Transportation; Amtrak's president; three Presidentially appointed, Senate-confirmed directors representing the statutory labor, state-executive, and business categories; two Presidential selections from commuter-authority nominees under the statute; and two preferred-shareholder selections. The governmental preferred shareholder supplies those last two selections on this record. Neither the entire board's consideration of this particular refusal nor a new direct federal order to reject it is found.
 
 **Operative remedy or transition:** The Second Circuit is reversed and remanded, 8–1, to adjudicate the unreviewed First Amendment and forum questions with Amtrak treated as governmental and reconsider associated state-law dispositions under their own rules. The display injunction is not automatically reinstated; no final display, damages, contract or TDI termination relief is awarded.
@@ -1538,6 +1567,8 @@ For the other questions in this decision, see Federal Courts — Preserved claim
 - Jackson v. Metropolitan Edison Co., 419 U.S. 345 (1974), and Blum v. Yaretsky, 457 U.S. 991 (1982): distinguish attribution of a private entity's particular act from identifying an institution that is itself governmental under the combined rule.
 - Hess v. Port Authority Trans-Hudson Corp., decided November 14, 1994: keeps the distinct inquiry into an entity's state sovereign immunity separate; absence of immunity does not imply constitutional privacy.
 - American National Red Cross v. S. G., 505 U.S. 247 (1992): preserves its express charter-jurisdiction rule, which supplies no constitutional actor classification.
+
+**Later-authority backlinks:** [Department of Transportation v. Association of American Railroads, No. 13-1080, March 9, 2015](../HOLDINGS.md#does-amtrak-act-for-the-united-states-in-jointly-making-passenger-rail-performance-standards) — constitutional attribution of joint §207 standards.
 
 ### Ministerial selection and civil liability
 
@@ -5712,6 +5743,35 @@ The confined-relief and Ohio-severability holdings in these consolidated cases, 
 
 The prospective-controversy holding in Republican Party of Minnesota v. White, No. 01-521, decided June 27, 2002, appears under Federal Courts: Justiciability.
 
+### Personal solicitation of campaign funds by a judicial candidate
+
+#### Williams-Yulee v. Florida Bar, 575 U.S. 433 (2015)
+
+**Docket or dockets:** No. 13-1499.
+**Decided:** April 29, 2015.
+
+##### What scrutiny governs a ban on a judicial candidate’s own request for a lawful campaign contribution?
+
+**Holding:** A restriction triggered by a judicial candidate asking for money regulates speech according to its content. The State must show that the restriction is narrowly tailored to a compelling interest. The standard for limits on the amount a donor may give does not govern the candidate’s request.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined throughout by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan (six).
+
+**Treatment of earlier authority:** *Republican Party of Minnesota v. White* requires strict scrutiny of content restrictions on judicial candidates. *Suster v. Marshall* protects judicial-campaign advocacy. *McCutcheon v. Federal Election Commission* and *Preston v. Leake* require the justification to fit the electoral relationship that the restriction burdens.
+
+##### May Florida discipline a judicial candidate for signing a mass fundraising letter when her campaign committee can solicit the same donors?
+
+**Holding:** Florida may apply Canon 7C(1) to a judicial candidate who signs a mass appeal for funds sent by mail and posted online. Preventing pressure on prospective lawyers and litigants and protecting public confidence in impartial adjudication are compelling interests. The distinction between a request from the prospective judge and one from her committee is narrowly tailored to those interests, even when no bargain or actual favoritism has been shown.
+
+**Proposition-level authority:** Roberts’s opinion for the same six Justices.
+
+**Material application:** The signature made the request the candidate’s own. The committee could solicit the same recipients for her campaign, without operating independently of it, and she remained free to address voters. Disclosure, smaller gifts and later recusal would leave the pressure of the personal request in place. Learning who contributed or thanking a donor does not initiate such a request.
+
+**Limits and questions not reached:** The judgment concerns discipline for this signed mass appeal.
+
+**Operative remedy or transition:** Florida’s public reprimand and $1,860.30 assessment of costs were affirmed, 6–3.
+
+**Treatment of earlier authority:** *White* distinguished a candidate’s views about issues from bias toward a party. A signed request for money creates a personal relationship with the recipient. *Caperton v. A. T. Massey Coal Co.* addresses recusal in a particular proceeding on account of extraordinary electoral support.
+
 ### Public project bonds and actual financed function
 
 #### Steele v. Industrial Development Board of Metropolitan Government of Nashville and Davidson County
@@ -6968,6 +7028,33 @@ For taxpayer standing, see [Federal Courts: Justiciability](../HOLDINGS.md#wheth
 
 **Treatment of earlier authority:** Rosenberger and Southworth require viewpoint neutrality toward qualifying private speakers. Finley's nonconclusive artistic criteria and Forbes's neutral selection for a defined debate do not authorize a categorical viewpoint veto. Harper and Reynoldsville preserve direct application in nonfinal civil cases together with independent limits on relief.
 
+### Private affiliation designs on state-issued registration plates
+
+#### Walker v. Texas Division, Sons of Confederate Veterans, Inc., 576 U.S. 200 (2015)
+
+**Docket or dockets:** No. 14-144.
+**Decided:** June 18, 2015.
+
+##### Who speaks through an optional organizational emblem on a Texas license plate?
+
+**Holding:** When the State invites optional organizational designs for motorists to select, the claimant must establish private expression from the way the program operates. The court considers who chose the message, whom observers reasonably understand it to represent, and how the State actually used its design authority. In Texas’s program, independent organizations propose affiliations and motorists choose and pay to display them. The resulting affiliation is private speech. Texas’s ownership and manufacture of the plate, registration marks, history of official slogans and power to approve designs establish the State’s role in registration without establishing that it adopts each affiliation.
+
+**Proposition-level authority:** Stone-Zsela for a unanimous Court.
+
+**Treatment of earlier authority:** *Sons of Confederate Veterans v. Commissioner of the Virginia Department of Motor Vehicles* applies the same distinction between official registration and private affiliation to administrative as well as legislative exclusion. *Johanns* involved a message officials actually directed. *Summum* involved a permanent collection the city presented as its own.
+
+##### May the Board reject an organizational design because it finds the viewpoint offensive?
+
+**Holding:** Within a subject it opens to private organizations, the State must allow access without regard to viewpoint. The Board’s refusal under Texas Transportation Code §504.801 because of public offense at the Confederate battle flag violated that requirement. The applicant need not identify an approved design expressing the opposing view.
+
+**Proposition-level authority:** Stone-Zsela for a unanimous Court.
+
+**Limits and questions not reached:** Texas may apply reasonable, viewpoint-neutral subject limits, enforce lawful neutral identification, legibility, format, fee and administrative requirements, select its own commemorative messages, or lawfully close the private program.
+
+**Operative remedy or transition:** The Court affirmed the Fifth Circuit and directed prospective relief requiring Board officials to reconsider the design on the same lawful terms as other submissions. Virginia’s severability and issuance remedy depended on Virginia law.
+
+**Treatment of earlier authority:** *Rosenberger* requires viewpoint neutrality within a government opportunity for private expression. A lack of approved opposing messages does not excuse exclusion because of this applicant’s view.
+
 ### Library filtering, lawful disabling and facial adult-access challenges
 
 #### United States v. American Library Association, Inc., 539 U.S. 194 — library filtering, lawful disabling and facial adult-access challenges
@@ -7477,6 +7564,35 @@ Religious exercise need not be compelled by or central to a belief system; since
 **Limits and questions not reached:** Security, staffing, cost, coercion and effects on others require evidence appropriate to the particular demand. Neither generic prison-management concerns nor sincerity alone decide the claim, and rationality review cannot replace the enacted test. Courts may examine sincerity and substantial burden without adjudicating theological truth. Separate Spending, Commerce and federalism defenses remain unresolved.
 
 **Treatment of earlier authority:** City of Boerne retains its rejection of RFRA’s universal state-and-local command under Fourteenth Amendment section 5. It does not decide the different power predicates reserved here.
+
+### Religious grooming accommodations for prisoners
+
+#### Holt v. Hobbs, 574 U.S. 352 (2015)
+
+**Docket or dockets:** No. 13-6827.
+**Decided:** January 20, 2015.
+
+For the scope of the individual injunction in Holt v. Hobbs, No. 13-6827, January 20, 2015, see Federal Courts: Immunities and Remedies — Individual injunction for a religious grooming accommodation.
+
+##### Whether a grooming policy burdens sincere religious exercise when the prisoner offers a compromise
+
+**Holding:** Under §3 of the Religious Land Use and Institutionalized Persons Act, 42 U.S.C. §2000cc-1(a), forcing a covered prisoner to violate a sincere religious belief or face discipline substantially burdens that exercise. The practice need not be compulsory or central to the faith. The availability of other forms of observance does not resolve the burden on this practice.
+
+**Proposition-level authority:** Kennedy’s opinion for a unanimous Court.
+
+**Material application:** Holt’s offer to limit the beard his faith called for to half an inch was an accommodation request. His ability to pray, consult a religious adviser or observe dietary rules did not eliminate the burden of the shaving requirement.
+
+##### Whether Arkansas justified denying Holt the half-inch beard he requested
+
+**Holding:** Once a covered prisoner establishes a substantial burden, the State must prove a compelling interest in applying the restriction to that individual and establish that denial of the requested accommodation is the least restrictive means available. An informed security assessment deserves weight, but the State must explain why workable alternatives would not address the risks it identifies.
+
+**Proposition-level authority:** Kennedy’s opinion for a unanimous Court.
+
+**Material application:** Arkansas did not show why inspecting or combing a half-inch beard could not detect contraband, or why photographs both with and without the beard could not address identification after escape. Officials already inspected longer head hair and allowed quarter-inch medical beards. Other prisons’ experience with comparable beards bore on feasibility, subject to material operational differences.
+
+**Limits and questions not reached:** The decision concerns Holt’s request under the statute as applied to him.
+
+**Treatment of earlier authority:** Cutter v. Wilkinson assigns the burdens of proof and gives weight to supported prison security concerns. Gonzales v. O Centro Espírita Beneficente União do Vegetal requires justification for refusing the particular exemption. Burwell v. Hobby Lobby Stores concerned a claimed burden on another’s exercise and an accommodation that would compromise others’ coverage. Holt sought permission for his own observance.
 
 ### Changed circumstances and a complete public-topic speech prohibition
 

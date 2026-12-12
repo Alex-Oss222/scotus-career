@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Constitutional Structure
 
@@ -1411,6 +1411,25 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 **Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
 
 **Operative remedy or transition:** The Court affirmed the injunction against both §1555-C(3)(C) and the second sentence of §1555-D. The first sentence’s separate prohibition on actually knowing transportation of tobacco to a person in Maine unless sender or recipient is licensed remains outside the injunction.
+
+### Motor-carrier preemption of state meal and rest periods
+
+#### Penske Logistics, LLC v. Dilts
+
+**Docket or dockets:** No. 14-801. Judgment below, *Dilts v. Penske Logistics, LLC*, 769 F.3d 637 (9th Cir. 2014).
+**Decided:** June 20, 2015.
+
+##### Did federal motor-carrier law preempt California’s meal and rest requirements as applied to this appliance-delivery class?
+
+**Holding:** For transportation of property, 49 U.S.C. §14501(c)(1) preempts a state requirement that directly binds a covered carrier’s price, route or service or has a significant actual or predictable indirect effect on those choices. California’s meal and rest rules did neither on this summary-judgment record. A carrier can establish the necessary connection for an employment requirement, but costs and scheduling changes alone do not demonstrate it.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Material application:** The 349 workers delivered or installed appliances for Penske’s Whirlpool account. California ordinarily requires a half-hour off-duty meal period for a workday exceeding five hours and a second for one exceeding ten. By mutual consent the first may be waived on a day of six hours or less. By mutual consent the second may be waived on a day of twelve hours or less if the first was not waived. When the work prevents relief from all duty, a revocable written agreement may allow a paid on-duty meal. Employers must authorize ten paid minutes of rest per four hours or major fraction, as near the middle as practicable, except on days under three and a half hours. The employer must relieve workers and genuinely allow the break, without policing its use. Penske retained control over prices, routes and delivery options. Its projected 3.4 percent cost-based price increase on one account identified no lost route, unavailable appointment window or effectively prescribed price.
+
+**Operative remedy or transition:** The Court affirmed reversal of summary judgment for Penske on preemption. Coverage, compliance and the employees’ claims remained for adjudication. For a qualifying failure to provide a required period, California Labor Code §226.7 allows a premium of one additional hour at the regular rate for the workday affected.
+
+**Treatment of earlier authority:** *Morales* reaches significant indirect effects on market choices. *Rowe* concerned a state rule effectively requiring carriers to supply a particular verification service. *Dan’s City Used Cars* requires a connection with transporting property, present for appliance deliveries. *Brinker* defines the California employer’s duty to provide the opportunity for a break.
 
 ### Federal motor-carrier preemption and disposal of a vehicle after towing
 
@@ -2821,6 +2840,27 @@ No Equal Protection or Commerce Clause claim, federal alimony-qualification disp
 - Fulton and Oregon Waste supply analogical support concerning actual tax operation and unsupported offset explanations. Their Commerce Clause tests and Fulton's limited treatment of Darnell remain confined to their fields.
 - McKesson, Harper, Fulton and Reich are applied to preserve conditional backward-looking correction, lawful state remedial choices and the independent protection of a clearly offered postpayment remedy.
 
+### Internal consistency of combined source and residence income taxes
+
+#### Comptroller of the Treasury of Maryland v. Wynne, 575 U.S. 542 (2015) — interstate tax discrimination
+
+**Docket or dockets:** No. 13-485.
+**Decided:** May 18, 2015.
+
+For correction of the Wynnes’ assessment and Maryland’s prospective choices, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-relief-is-due-for-the-interstate-disadvantage-in-the-wynnes-assessment).
+
+##### When does a combination of source and residence taxes discriminate against interstate earnings?
+
+**Holding:** When a State taxes residents’ worldwide income and nonresidents’ local earnings, compare the total burden on equal earnings at home and across a border if every State imposed the same system. A higher total charge inherent in earning the income across the border discriminates against interstate commerce. To justify the difference as compensatory, the State must identify a roughly equivalent local charge on a substantially equivalent event.
+
+**Proposition-level authority:** Kennedy’s opinion, joined throughout by Stone-Zsela, Breyer, Roberts and Sotomayor (5–4).
+
+**Material application:** Maryland imposed state and county taxes at residence, a state tax and special nonresident tax at source, and allowed source-tax credits only against the resident state component. Uniform adoption would add tax to the Wynnes’ interstate S-corporation earnings. Residence, taxation of net income through shareholders, and county services did not explain an equivalent burden on local earnings. No proof of a lost sale or legislative protectionist intent was necessary.
+
+**Limits and questions not reached:** Differing rates or the interaction of independently consistent states’ laws can produce different burdens without this structural defect. A nondiscriminatory tax on residents’ worldwide income remains permissible.
+
+**Treatment of earlier authority:** Complete Auto requires nondiscrimination independently of nexus, apportionment and relation to services. Jefferson Lines and Goldberg isolate burdens inherent in one State’s rules by testing identical adoption. West Lynn Creamery and Associated Industries require comparison of effective burdens under the linked levies. Fulton and Oregon Waste Systems require an identified, equivalent local charge to establish compensation.
+
 ### Machinegun regulation and the commerce power
 
 #### United States v. Kirk
@@ -3848,6 +3888,31 @@ For United States v. Hilario, March 19, 2001, judgment below 218 F.3d 19, Consti
 
 For the firm’s right to bring the structural objection directly in district court, see [Administrative Law, judicial review of a structural challenge to the accounting oversight board](../HOLDINGS.md#judicial-review-of-a-structural-challenge-to-the-accounting-oversight-board).
 
+### Constitutional responsibility for joint passenger-rail standards
+
+#### Department of Transportation v. Association of American Railroads, 575 U.S. 43 (2015)
+
+**Docket or dockets:** No. 13-1080.
+**Decided:** March 9, 2015.
+
+##### Does Amtrak act for the United States in jointly making passenger-rail performance standards?
+
+**Holding:** Amtrak exercises governmental power when it prescribes performance standards jointly with the Federal Railroad Administration under §207 of the Passenger Rail Investment and Improvement Act. Congress created Amtrak by special statute for a public transportation purpose and permanently retained the power to appoint a majority of its board. Its commercial interest in its freight hosts and its statutory for-profit designation do not alter constitutional attribution.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, joined by every Justice except Thomas (eight).
+
+**Treatment of earlier authority:** Lebron attributed Amtrak’s management of advertising space to the Government on account of its creation, purpose and permanent federal control. That constitutional rule extends to Amtrak’s participation in setting standards for other carriers.
+
+##### What issues remain after rejection of the private-delegation ground against the joint rail standards?
+
+**Holding:** Attribution defeats the objection that §207 gives the power to a private entity. The standards can trigger investigation of performance, but a missed benchmark does not itself establish host liability. The Surface Transportation Board determines whether a host’s failure to give Amtrak its statutory preference caused the delay or performance failure before it may award damages or other relief.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, joined by every Justice except Thomas (eight).
+
+**Material application:** Operating agreements must incorporate the benchmarks to the extent practicable. If joint standards are not completed in 180 days, a party to their development may ask the Board to appoint a binding arbitrator. These standards were agreed without one. If on-time performance averages below 80 percent over two consecutive calendar quarters or service quality falls below the §207 minimum for two consecutive calendar quarters, the Board may investigate on its own and must investigate upon complaint by Amtrak, another intercity passenger operator, a freight host whose tracks Amtrak uses, or an entity for which Amtrak operates intercity service.
+
+**Operative remedy or transition:** The Court vacated and remanded, 9–0. The D.C. Circuit must decide remaining preserved objections to the actual allocation or exercise of authority, including commercial-interest due process and any properly presented appointment or authority challenge. Any relief must address the governmental act causing injury. The Court did not decide those objections.
+
 ### Presidential recess appointments and the Senate’s capacity to act
 
 #### National Labor Relations Board v. Noel Canning, 573 U.S. 513 (2014) — recess appointments
@@ -4668,11 +4733,48 @@ For the Organic Act standard and statutory religious-burden inquiry in Guerrero,
 
 **Proposition-level authority:** Paragraph 1 of the Court's unsigned decree; individual votes and numerical tally are undisclosed.
 
+**Current-force modification:** The February 24, 2015 decree in *Kansas v. Nebraska and Colorado* replaces the settlement’s imported-water accounting method with Appendix F’s five-run method for accounting years after 2006. The agreed division of native supply and the 2005–06 breach and valuation continue to govern.
+
 **Limits and questions not reached:** Section VIII makes the agreed rights and obligations nonseverable: refusal to approve the submitted form would void the whole stipulation and prevent use of its terms as evidence in interstate litigation. The complete accounting provisions, technical appendices, schedules and qualifications remain those of the filed instrument; approval does not replace them with a new plan.
 
 **Treatment of earlier authority:** Kansas v. Colorado requires actual Compact obligations and supported accounting. Nebraska v. Wyoming distinguishes enforcement from new allocation and permits lawful agreed settlement. Texas v. New Mexico preserves the enacted bargain; another basin's quantities and accounting are not imported.
 
+**Later-authority backlinks:** [*Kansas v. Nebraska and Colorado*, No. 126, Original, February 24, 2015, Part IV](../HOLDINGS.md#whether-a-shared-modeling-error-permits-correction-of-imported-water-accounting) (imported-water accounting after 2006).
+
 The finite recommittal and conditional-dismissal holding is under Federal Courts: Immunities and Remedies, Kansas v. Nebraska, May 19, 2003, No. 126, Original.
+
+### Enforcement and accounting under the Republican River Compact
+
+#### Kansas v. Nebraska and Colorado, 574 U.S. 445 (2015) — breach and water accounting
+
+**Docket or dockets:** No. 126, Original.
+**Decided:** February 24, 2015.
+
+On the same exceptions to the Special Master’s report, see Federal Courts: Immunities and Remedies for the [compensatory award and further enforcement measures](../HOLDINGS.md#what-relief-kansass-loss-and-nebraskas-subsequent-compliance-support) and the partial recovery of Nebraska’s gain.
+
+##### What establishes Nebraska’s breach of the Republican River Compact in 2005–06
+
+**Holding:** Nebraska consumed 70,869 acre-feet more than its allocation over the two-year accounting period. Excess consumption establishes breach. Nebraska’s knowledge that its measures would fail in water-short conditions bears on relief. The Court decides the exceptions and the terms of its decree independently, giving substantial weight to the Master’s supported findings.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, Part I, unanimous.
+
+**Material application:** Nebraska relied on rain despite knowing that its precautions were inadequate. The evidence established conscious exposure to a shortage. It did not establish a plan to profit from taking Kansas’s water.
+
+**Operative remedy or transition:** The 2015 decree charges Kansas with all calculated evaporation from Harlan County Lake in 2006 and Nebraska with all calculated evaporation from its nonfederal reservoirs. It counts the combined annual excess for the two-year test in 2006.
+
+**Treatment of earlier authority:** The 2003 settlement decree in *Kansas v. Nebraska* governs these later accounting years. *Montana v. Wyoming* and *Tarrant Regional Water District v. Herrmann* require enforcement of the particular entitlement created by the compact at issue.
+
+##### Whether a shared modeling error permits correction of imported-water accounting
+
+**Holding:** The Court may correct a shared technical mistake in a settlement’s accounting instrument when clear and convincing evidence shows that the instrument distorts the agreed division of water and the correction restores it. The States’ unanimity requirement for ordinary administrative changes does not bar that judicial remedy.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, Part IV, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan (six).
+
+**Material application:** The Compact allocates the native supply. The States chose a model they understood would separate imported water. When a modeled stream cell ran dry, its paired runs could charge Nebraska’s native groundwater pumping with depletion attributable to imported water. The States had neither agreed to allocate imported water nor assumed that particular discrepancy.
+
+**Operative remedy or transition:** The Court overruled Kansas’s exceptions and ordered Appendix F’s five-run correction for accounting years after 2006. The negotiated shares and the adjudicated 2005–06 breach and valuation stand.
+
+**Treatment of earlier authority:** *Kansas v. Colorado*, 543 U.S. 86, permits engineering measures that preserve the agreed allocation. Appendix F corrects the instrument implementing the decree approved in *Kansas v. Nebraska*, 538 U.S. 720.
 
 ### State pharmaceutical rebates and interstate competition
 
@@ -4751,6 +4853,27 @@ The separate arms holding is under Civil Rights, Haney, May 19, 2003, judgment b
 
 **Limits and questions not reached:** The merits and proper initial forum of a distinct compliance controversy remain open because the actual order did not adjudicate that controversy or establish its factual basis.
 
+### Natural Gas Act field preemption and shared wholesale and retail price indices
+
+#### Oneok, Inc. v. Learjet, Inc., 575 U.S. 373 (2015)
+
+**Docket or dockets:** No. 13-271.
+**Decided:** April 21, 2015.
+
+##### Does federal regulation of wholesale gas prices displace state antitrust claims for overcharges on direct retail purchases tied to the same index?
+
+**Holding:** The Natural Gas Act leaves States authority to enforce a general prohibition on collusion in direct sales of gas to retail purchasers, even if manipulation of the same index also affected federally regulated wholesale prices. Field preemption turns on the duty asserted, the transactions it governs and the relief sought. A retail loss alone cannot sustain a claim that in operation regulates wholesale terms.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, joined in full by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan (seven).
+
+**Material application:** Section 1(b) assigns the Commission interstate transportation and sales for resale. Section 5(a) gives it prospective authority over unjust, unreasonable, unduly discriminatory or preferential rates and practices affecting jurisdictional rates, upon the required hearing and finding. The retail purchasers sought recovery for the prices they paid for gas for consumption. Their state-law duty did not prescribe wholesale rates or reporting practices, and recovery did not inherently require a court to replace a federal rate or allocation.
+
+**Limits and questions not reached:** Particular conflicts with federal law were outside the question presented. A filed-rate objection depends on whether the actual recovery would undo a binding federal allocation or require a court to choose a substitute wholesale rate. Liability, causation, injury, damages and class certification were not established by the preemption ruling.
+
+**Operative remedy or transition:** Affirmed the Ninth Circuit’s reversal of summary judgment for the sellers, 7–2, and remanded. Individual and properly certified class claims may proceed, subject to preserved objections to the particular duty or recovery.
+
+**Treatment of earlier authority:** *Schneidewind v. ANR Pipeline Co.* and *Northern Natural Gas Co. v. State Corporation Commission* concerned state requirements directed at federally governed activities. *Northwest Central Pipeline Corp. v. State Corporation Commission* preserves regulation in a retained state field despite incidental wholesale effects. *Entergy Louisiana, Inc. v. Louisiana Public Service Commission* protects an identified federal allocation from incompatible state relief.
+
 ### Milk regulation, congressional permission and citizen discrimination
 
 #### Hillside Dairy, Inc. v. Lyons; Ponderosa Dairy v. Lyons, 539 U.S. 59
@@ -4783,6 +4906,63 @@ The separate arms holding is under Civil Rights, Haney, May 19, 2003, judgment b
 **Operative remedy or transition:** Vacate the individual Article IV dismissals in both cases, unanimously. The rejected facial-language prerequisite cannot support renewed dismissal; ordinary procedures govern any needed factual development.
 
 **Treatment of earlier authority:** Chalker rejects a facial-citizenship-language requirement without settling the reserved proxies-versus-effects question here. Lunding supplies the substantial independent reason and close-relationship requirements while allowing genuinely relevant distinctions.
+
+### Lifecycle fuel scoring and the interstate market
+
+#### Rocky Mountain Farmers Union v. Corey — discrimination, territorial reach and incidental burdens
+
+**Docket or dockets:** Ninth Circuit Nos. 12-15131 and 12-15135, 730 F.3d 1070 (2013).
+**Decided:** May 18, 2015.
+
+For the scope of federal permission in Corey, see [Environmental Law](../HOLDINGS.md#does-the-clean-air-act-authorize-california-to-impose-fuel-restrictions-otherwise-forbidden-by-the-commerce-clause). For relief on the surviving claims, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-interim-relief-may-be-entered-against-californias-fuel-standard).
+
+##### Do California’s regional ethanol defaults discriminate on their face?
+
+**Holding:** A regional default scoring the lifecycle emissions of ethanol sold in California does not facially prefer local fuel where geography identifies production and freight inputs that affect emissions and producers may establish an individual pathway. An express origin preference would require strict justification even for an environmental purpose.
+
+**Proposition-level authority:** Part I of Roberts’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Thomas agreed only in the judgment on this question (7–2).
+
+**Material application:** The scores determine credits and deficits on a supplier’s California sales average. A score alone does not exclude a fuel. Production and transport differences can distinguish otherwise identical gallons. Some Brazilian pathways beat domestic corn ethanol scores, and a Midwest producer obtained the lowest individualized ethanol score. The cost of departing from a default bears on discrimination in operation.
+
+**Treatment of earlier authority:** Oregon Waste Systems requires demanding scrutiny for an express preference for local goods.
+
+##### Who must prove discrimination in the purpose or practical operation of the ethanol scoring system?
+
+**Holding:** Challengers initially must prove protectionist purpose or discriminatory effect. Compare suppliers with materially like production and delivery pathways, examine the accuracy and combined operation of the defaults, and test the time, cost and practical availability of individualized scoring. If discrimination is proved, California must show that adequate nondiscriminatory alternatives cannot achieve its legitimate local purpose. Otherwise a surviving challenge to incidental burdens proceeds under Pike.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. These six directed further proceedings on these grounds, 6–3.
+
+**Material application:** Method 2A allows replacement of default factors for an improvement of at least five grams of carbon-dioxide equivalent per megajoule and projected annual California sales above ten million gasoline-equivalent gallons. Method 2B allows a complete individual pathway without either threshold. Approvals ordinarily last until a material change. Success for a large supplier does not establish effective access for a smaller one.
+
+**Operative remedy or transition:** The disputed ethanol purpose and effect claims return for proof. The Court did not find discrimination on either ground.
+
+**Treatment of earlier authority:** Granholm requires equal practical access. West Lynn Creamery requires examining connected measures together. Maine v. Taylor places the justification burden on the State after discrimination is established.
+
+##### Did the 2011 crude-oil scoring rules discriminate by origin?
+
+**Holding:** The 2011 baseline classified crude by established market share and emissions intensity. On the record reviewed, neither its face, its purpose nor its practical effects preferred California production. Each discrimination claim against that version of the crude rule fails.
+
+**Proposition-level authority:** Part III of Roberts’s opinion, joined by all except Thomas. All nine agreed in the judgment on each ground.
+
+**Material application:** A source supplying at least two percent of California’s 2006 market received the existing-source average of 8.07. An emerging source with an intensity at or below 15 grams of carbon-dioxide equivalent per megajoule also received the average. An emerging source above 15 received its actual score. Established California and Venezuelan high-intensity sources benefited, and some lower-intensity California sources were disadvantaged.
+
+**Limits and questions not reached:** The ruling does not determine the incidental-burden claim or a challenge to a later version of the rule.
+
+##### Did the California fuel scoring rules directly regulate out-of-state transactions?
+
+**Holding:** A score attached to a supplier’s California sales average may influence production and shipping elsewhere without directly regulating an independent transaction there. The standard did not make the price or terms of an outside purchase or sale legally depend on compliance.
+
+**Proposition-level authority:** Part IV of Roberts’s opinion, unanimous.
+
+**Treatment of earlier authority:** National Electrical Manufacturers Association v. Sorrell and Pharmaceutical Research and Manufacturers v. Walsh distinguish a local sales condition with outside repercussions from a rule binding an external market. Mills v. Midwest Title Loans bars legal control of a transaction concluded elsewhere.
+
+##### What must challengers establish about incidental interstate burdens from the fuel standard?
+
+**Holding:** Under Pike, challengers must prove that the interstate burden of a specific evenhanded fuel provision is clearly excessive in relation to its putative local benefits. They may establish an interstate market burden without showing geographic discrimination. The court must identify the provision’s contribution to that burden, evaluate its asserted emissions benefits and consider feasible less burdensome means.
+
+**Proposition-level authority:** Part VI of Roberts’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan (7–2).
+
+**Operative remedy or transition:** The partial-summary-judgment record did not resolve the comparison. Further proceedings extend to the live 2011 crude claim and to the ethanol provisions insofar as they operate evenhandedly.
 
 ### Interstate citizenship and access to a State’s public records
 
@@ -6149,6 +6329,35 @@ For the treaty’s one-year rule and the power to return a settled child, see [F
 **Treatment of earlier authority:** *Youngstown* requires constitutional or legislative authority for the domestic act claimed. The executive settlements in *Belmont*, *Pink* and *Dames & Moore* rested on a practice concerning international civil claims. No comparable practice supported displacement of state criminal procedure.
 
 For the treaty's domestic effect and the disposition of the state application in *Medellín*, No. 06-984, March 25, 2008, see [successive applications by nationals named in Avena](../HOLDINGS.md#must-texas-reopen-a-successive-application-because-the-avena-judgment-names-the-prisoner).
+
+### Presidential recognition and official birthplace designations
+
+#### Zivotofsky v. Kerry, 576 U.S. 1 (2015)
+
+**Docket or dockets:** No. 13-628.
+**Decided:** June 8, 2015.
+
+##### Who makes formal recognition decisions, and when may the President resist a contrary statute?
+
+**Holding:** The President alone makes the United States’ formal decision whether to recognize a foreign state, government or territorial claim. When the United States has extended or withheld recognition, Congress may not require an executive officer to contradict that specific determination in an official statement on behalf of the United States.
+
+**Proposition-level authority:** Kagan, Kennedy, Ginsburg, Breyer and Sotomayor join the whole opinion. Stone-Zsela joins only the proposition that formal recognition belongs exclusively to the President, giving that proposition six votes. The five joining the whole opinion establish the rule against compelled contradiction and its applications.
+
+**Limits and questions not reached:** Diplomatic sensitivity alone does not empower the President to resist a statute. The Senate retains its treaty and appointments functions. Congress retains its commerce, naturalization, spending and documentary powers within the recognition limit. The Court does not determine sovereignty over Jerusalem.
+
+**Treatment of earlier authority:** *Youngstown* requires an exclusive constitutional ground for executive resistance to an express statutory command. *Williams v. Suffolk Insurance Co.* and *Banco Nacional de Cuba v. Sabbatino* require judicial respect for recognition decisions and leave the conflict between the branches open. *Curtiss-Wright* involved a delegation. *Garamendi* requires an actual conflict with a legally authorized federal measure, and *Medellín* requires legal authority for executive displacement of domestic law. *Zivotofsky v. Clinton* established justiciability and returned both applications for a merits decision.
+
+##### May §214(d) require the Secretary to record Israel as birthplace on the passport of a citizen born in Jerusalem?
+
+**Holding:** While the United States withholds recognition of any country’s sovereignty over Jerusalem, §214(d) is invalid as applied to a qualifying request by the citizen or guardian for an unqualified Israel entry in the passport’s birthplace field. Although private choice triggers the duty and the entry need not itself effect recognition, the United States would issue the contradictory official attribution to foreign authorities. Congress retains its power over ordinary passport contents and travel rules.
+
+**Proposition-level authority:** Kagan’s opinion, joined by Kennedy, Ginsburg, Breyer and Sotomayor. Thomas also votes to affirm denial of the passport entry on a different ground. The passport judgment is 6–3.
+
+##### Does the distinct citizenship function of a Consular Report of Birth Abroad permit the same required Israel entry?
+
+**Holding:** Section 214(d) is also invalid as applied to the requested entry in the consular report. The report records birth and evidences citizenship rather than requesting safe passage, but the consul would still certify the unqualified country attribution as an official fact. The document gives no indication that the attribution expresses only the family’s view.
+
+**Proposition-level authority:** Kagan’s opinion, joined by Kennedy, Ginsburg, Breyer and Sotomayor, establishes both this rule and the 5–4 judgment affirming denial of the report entry.
 
 ### Compulsory routing to a county waste service
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Business and Commercial Law
 
@@ -667,6 +667,32 @@ The communication and defense provisions invoked in the objection retain their e
 - Inwood Laboratories, Inc. v. Ives Laboratories, Inc., 456 U.S. 844, 850 n.10: applies the essential-use-or-purpose and cost-or-quality functionality boundary to the asserted color feature; functionality remains independent of source significance.
 - Two Pesos, Inc. v. Taco Cabana, Inc., June 26, 1992: preserves the separate nonfunctionality requirement; neither its holding nor this decision confers rights in useful designs or generic subject matter.
 
+### Trademark priority and continuing commercial impression
+
+#### Hana Financial, Inc. v. Hana Bank, 574 U.S. 418 (2015)
+
+**Docket or dockets:** No. 13-1211.
+**Decided:** January 21, 2015.
+
+##### When a changed trademark keeps the earlier mark’s priority date and who decides equivalence
+
+**Holding:** A party claiming the priority date of an earlier mark must prove that the relevant consumers would see the marks as legal equivalents conveying one continuing commercial impression. Similarity, likely confusion or continued operation of the same business is insufficient. When reasonable consumers could differ, a jury trying the case decides equivalence under the court’s instructions. In a bench trial the judge finds the facts. On summary judgment or under Rule 50 the court may decide equivalence when reasonable factfinders could reach only one answer.
+
+**Proposition-level authority:** Sotomayor’s opinion for a unanimous Court.
+
+**Material application:** A 1994 advertisement combined the club name, the Korean-language reference to Hana Bank and the Bank’s logo. Considering the later names and the way the services were marketed to Korean-speaking depositors, a jury could reasonably find continuity of source impression. The Bank’s priority verdict was affirmed.
+
+**Treatment of earlier authority:** Markman v. Westview Instruments and Teva Pharmaceuticals v. Sandoz assign construction of a public patent instrument to the judge. In trademark tacking, consumer perception itself decides priority. Reeves v. Sanderson Plumbing Products measures the sufficiency of the jury’s inference on the whole record.
+
+### Trademark confusion findings in registration and infringement proceedings
+
+#### B&B Hardware, Inc. v. Hargis Industries, Inc., 575 U.S. 138 (2015) — registration and infringement
+
+**Docket or dockets:** No. 13-352.
+**Decided:** March 24, 2015.
+
+For the effect of a Board decision in a later infringement suit, see [the preclusion requirements](../HOLDINGS.md#when-does-a-board-determination-of-likely-confusion-bind-the-parties-in-a-later-infringement-suit) and [comparison of the trademark uses](../HOLDINGS.md#how-must-a-court-compare-trademark-uses-before-giving-a-board-finding-preclusive-effect) under Federal Courts.
+
 ### National bank annuity brokerage
 
 #### NationsBank of North Carolina, N.A. v. Variable Annuity Life Insurance Co. / Ludwig v. Variable Annuity Life Insurance Co.
@@ -828,6 +854,27 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 
 - AT&T Technologies, 475 U.S. 643: preserves decisionmaker/merits distinctions.
 - Volt, 489 U.S. 468: actual agreement explains arbitral deference; it insulates no district-court legal conclusion.
+
+### Failure of an essential arbitral forum
+
+#### CashCall, Inc. v. Inetianbor
+
+**Docket or dockets:** No. 14-775. Judgment below, 768 F.3d 1346 (11th Cir. 2014).
+**Decided:** June 25, 2015.
+
+##### Whether §5 of the Federal Arbitration Act permits appointment outside an unavailable institutional forum that the parties made a condition of arbitration
+
+**Holding:** A court must honor the agreed method of selecting an arbitrator. On application it must appoint when there is no method, a party fails to use it, or selection or filling a vacancy lapses, provided the parties’ promised proceeding remains possible. If the agreement makes a particular institution’s administration essential and that institution cannot provide it, §5 does not authorize private arbitration under a different authority. The court determines what the parties submitted unless they clearly delegated that threshold question.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, unanimous.
+
+**Material application:** This loan agreement required the Cheyenne River Sioux Tribe to conduct the arbitration, authorize the decisionmaker and furnish the procedural rules. Inetianbor’s attempts to proceed and the Tribe’s response supported the finding that those arrangements were unavailable. Contract interpretation receives independent appellate review and the unavailability finding is reviewed for clear error.
+
+**Limits and questions not reached:** Severability can save an arbitration agreement if an appointment term alone fails. Removing these three institutional conditions would eliminate the parties’ submission. Actual authorization by the institution could allow a replacement who can conduct the promised proceeding.
+
+**Operative remedy or transition:** On immediate appeal from the refusal to compel under 9 U.S.C. §16(a)(1)(B), the Eleventh Circuit’s judgment was affirmed. The district court resumes adjudication of defamation, usury and federal credit-reporting claims, including CashCall’s defenses.
+
+**Treatment of earlier authority:** *First Options of Chicago v. Kaplan* assigns the threshold assent and delegation inquiry to the court. *Granite Rock v. Teamsters* requires judicial resolution of whether the proceeding was agreed to. *Stolt-Nielsen v. AnimalFeeds* requires consent to a material change in the arbitral proceeding, including a change of institutional administration.
 
 ### Copyright in command interfaces
 
@@ -1372,6 +1419,31 @@ Independent procedural challenges and section 43's distinct notice, comment, pub
 
 **Treatment of earlier authority:** Markman preserves the distinction between construction and factual application. Warner-Jenkinson preserves each material claim boundary and provides no new equivalents contention or authority to weigh disputed infringement evidence.
 
+#### Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc., 574 U.S. 318 (2015)
+
+**Docket or dockets:** No. 13-854.
+**Decided:** January 20, 2015.
+
+##### How an appellate court reviews factual findings underlying the construction of a patent claim
+
+**Holding:** Rule 52(a)(6) requires clear-error review of a trial judge’s genuine subsidiary findings about disputed extrinsic facts underlying patent claim construction. The rule applies to documents as well as testimony, with due regard for the trial judge’s opportunity to assess credibility. The appellate court independently interprets the patent, specification and prosecution history, construes the claim in light of the facts established, and decides definiteness.
+
+**Proposition-level authority:** Breyer’s opinion on the standard of review, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan (eight).
+
+**Material application:** What a scientific convention would communicate to a skilled person, or how a conversion affects a graph, may require a factual finding. Even a practically decisive finding remains subject to clear-error review.
+
+**Treatment of earlier authority:** Markman v. Westview Instruments assigned construction to the trial judge and reserved appellate review of subsidiary factual findings. Vitronics Corp. v. Conceptronic gives priority to the intrinsic patent record. Microsoft Corp. v. i4i Limited Partnership requires clear and convincing proof at trial of disputed facts needed to establish invalidity.
+
+##### Whether the Federal Circuit could set aside the Group I claims on its treatment of Figure 1
+
+**Holding:** The Group I indefiniteness judgment could not stand where the Federal Circuit substituted its reading of Figure 1 without finding clear error in the trial judge’s finding that conversion could shift the peak. Conflicting weight measures in related prosecutions bore on reasonable certainty, but the appellate court did not establish that they independently resolved the issue on the accepted technical premise.
+
+**Proposition-level authority:** Breyer’s opinion on Group I, joined by Scalia, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan (seven).
+
+**Operative remedy or transition:** Vacated and remanded, 7–2, for the Federal Circuit to review the subsidiary finding for clear error and independently decide construction and definiteness in light of the complete intrinsic record. Stone-Zsela and Thomas voted to affirm. The distinct Group II distribution-range claims remain upheld.
+
+**Treatment of earlier authority:** Nautilus, Inc. v. Biosig Instruments supplies the legal requirement of reasonable certainty as to the scope of the claims.
+
 ### Notice of patent claim boundaries and proof of indefiniteness
 
 #### Nautilus, Inc. v. Biosig Instruments, Inc., 572 U.S. 898 (2014)
@@ -1750,6 +1822,35 @@ For the other questions in Atherton v. Federal Deposit Insurance Corporation, No
 
 **Operative remedy or transition:** Mail-fraud reversal and remand are unanimous in judgment, with seven adopting the Court's rationale. Reinstatement of reviewed convictions is appropriate only to the extent they survive preserved instruction, sufficiency, harmless-error and other lawful challenges. No conviction is unconditionally restored; the unreviewed laundering reversal stands.
 
+### Actual use and derivative duty in criminal insider trading
+
+#### Whitman v. United States — trading on inside information
+
+**Docket or dockets:** No. 14-29. Judgment below, 555 F. App’x 98 (2d Cir. 2014).
+**Decided:** June 20, 2015.
+
+For exclusion of the unavailable insider’s regulatory deposition, see [Criminal Procedure](../HOLDINGS.md#when-may-a-defendant-use-earlier-regulatory-testimony-against-the-prosecution), *Whitman v. United States*, No. 14-29, June 20, 2015.
+
+##### How much influence must inside information have on a trade under an actual-use instruction?
+
+**Holding:** On a criminal charge requiring actual use, a tip is used if it played any genuine part in the transaction, even when the trader had independent reasons to buy or sell. The prosecutor must prove beyond a reasonable doubt that the trader knowingly and willfully exploited the insider’s deceptive breach. Whether the information mattered to a reasonable investor determines materiality. Whether it influenced this trader determines actual use. There is no additional requirement that the tip outweighed other reasons or was itself a significant factor.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Limits and questions not reached:** The jury instruction required actual influence, so the Court reserved the validity of an awareness-only charge. Under 15 U.S.C. §78ff(a), a defendant who proves lack of knowledge of a violated rule or regulation cannot be imprisoned for its violation.
+
+**Treatment of earlier authority:** *SEC v. Zandford* requires a connection between the fraud and the securities transaction. Actual influence establishes that connection here.
+
+##### What duty and knowledge support criminal liability for a downstream tippee?
+
+**Holding:** In a classical insider-tipping prosecution, the insider must have breached an actual duty of confidence by disclosing material nonpublic information for personal benefit. The defendant must know of that benefit-bearing breach, without having to know the benefit’s precise form. Corporate, employment or other law governing the relationship can establish the duty. Section 10(b) and Rule 10b-5 determine the federal consequence of its knowing exploitation without requiring that state law separately define securities fraud.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material judgment:** The Court affirmed both substantive securities-fraud convictions and both conspiracy convictions. The charge required the findings necessary for classical insider tipping.
+
+**Treatment of earlier authority:** *Dirks* requires a personal benefit and makes the tippee’s duty derivative. *Chiarella* requires an actual duty beyond unequal access to information. *O’Hagan* continues to govern misappropriation from a source, a distinct theory.
+
 ### Credit-union membership
 
 #### National Credit Union Administration v. First National Bank & Trust Co.; AT&T Family Federal Credit Union v. First National Bank & Trust Co.
@@ -1880,6 +1981,35 @@ The agency extension requires an agency empowered to enforce the subchapter to i
 - Reich retains its protection against a State's withdrawal of a held-out tax remedy; it supplies no extension of this private statutory right.
 - Brockamp is applied for attention to an integrated timing scheme, while its reservation of separate recoupment theories remains intact.
 - Bay Area Laundry supports distinguishing different statutory clocks and their consequences; its collection-accrual rule is unchanged.
+
+### Written exercise and enforcement of mortgage rescission rights
+
+#### Jesinoski v. Countrywide Home Loans, Inc., 574 U.S. 259 (2015)
+
+**Docket or dockets:** No. 13-684.
+**Decided:** January 13, 2015.
+
+##### Must a borrower sue before the Truth in Lending Act rescission period expires, or does written notice exercise the right?
+
+**Holding:** For a covered consumer credit transaction secured by the borrower’s principal dwelling, timely written notice to the creditor exercises an existing right to rescind under 15 U.S.C. §1635(a), even if the creditor disputes entitlement. No suit or creditor assent is required. Under Regulation Z, notice is given upon mailing, filing for telegraphic transmission, or, for other written means, delivery to the creditor’s designated place of business.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Material application:** The ordinary right runs to midnight of the third business day after consummation or delivery of the required rescission information, forms and material credit disclosures, whichever comes later. Under §1635(f), even absent required disclosures an unexercised right ordinarily expires at sale or three years from consummation, whichever occurs first. If an authorized agency starts a §1635 enforcement proceeding within three years of consummation, finds a violation, and the borrower’s right rests at least partly on a matter involved, expiration is the later of the ordinary endpoint and one year after conclusion of the proceeding, judicial review or time for judicial review. No agency proceeding was claimed here.
+
+**Limits and questions not reached:** Section 1635(g) permits additional §1640 relief for violations unrelated to rescission when a court finds a §1635 violation. It imposes no requirement to obtain a decree to exercise the right. The limitations period for a later enforcement action remains undecided.
+
+**Treatment of earlier authority:** Beach v. Ocwen Federal Bank forecloses first invoking rescission after the right expired, including as a foreclosure defense. It left the means of timely exercise open.
+
+##### What return, lien-release and tender obligations follow if the borrowers establish the right they exercised?
+
+**Holding:** Under §1635(b), valid rescission voids the security interest and relieves the borrower of finance and other charges. Unless a court changes the statutory procedure, the creditor must, within twenty days of receipt of notice, return the borrower’s money or property, including any down payment or earnest money, and take the steps needed to reflect termination of the security interest. The borrower may retain the creditor’s property until that performance.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Material application:** The borrower must then tender the property or, if return in kind is impracticable or inequitable, its reasonable value. Tender may be made at the property’s location or the borrower’s residence. If the creditor fails to take possession within twenty days after tender, ownership vests in the borrower free of an obligation to pay.
+
+**Operative remedy or transition:** The Eighth Circuit’s judgment on the pleadings was reversed, 9–0. The anniversary mailing timely exercised whatever right remained. The lower court must determine what the creditors delivered and any substantive defenses. A signed §1635(c) acknowledgment creates a rebuttable presumption of delivery. Apply §1635(b) if the right is established and enter judgment accordingly if adequate disclosure or another defense defeats it.
 
 ### Filed telecommunications tariffs and service preferences
 
@@ -2601,6 +2731,23 @@ The 1999 unregistered-trade-dress nonfunctionality provision supplies no distinc
 
 For the decision to retain federal jurisdiction in *Smith*, No. 03-16962, decided June 5, 2006, see Federal Courts.
 
+### Enforcement of a covenant by its intended beneficiary
+
+#### West Chelsea Buildings, LLC v. United States — enforcement of the trail-use covenants
+
+**Docket or dockets:** No. 14-102 (Federal Circuit No. 2013-5066).
+**Decided:** June 4, 2015.
+
+##### Could the United States enforce the five owners’ covenants covering the High Line trail-use certificate?
+
+**Holding:** Under New York law a third party may enforce a valid promise intended for its immediate benefit. The five owners expressly agreed to forgo claims against the United States arising from the June 13, 2005 certificate. The City’s own benefit from the bargain and a general provision concerning successors do not defeat the specific undertaking. It covers both rail preservation and interim trail use authorized by that certificate.
+
+**Proposition-level authority:** Kennedy’s opinion, unanimous.
+
+**Operative remedy or transition:** The covenants bar recovery on these claims by West Chelsea Buildings, 22-23 Corp., 26-10 Corp., Tenth Avenue Realty Associates and Somatic Realty.
+
+For the voluntary character of the exchange in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Property and Economic Rights](../HOLDINGS.md#did-the-city-exact-the-five-owners-releases-as-a-condition-of-keeping-their-existing-land-use-entitlements). For the later purchaser’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#may-a-purchaser-recover-compensation-for-a-completed-federal-trail-use-taking-that-preceded-its-acquisition).
+
 ### Effective financial access to arbitration
 
 #### Green Tree Financial Corp.-Alabama v. Randolph, 531 U.S. 79
@@ -2845,6 +2992,31 @@ For the §1 exclusion of a separately signed arbitration and delegation form req
 **Holding:** Continued collection of the same previously disclosed premium ordinarily requires no new notice. If credit information causes an increase over the prior charge, notice may be due even if the new premium remains below the original price calculated without credit information.
 
 **Proposition-level authority:** Part III of Souter’s opinion on renewals, joined by Scalia, Kennedy, Thomas, Breyer and Roberts. Scalia relied on the statute alone.
+
+### Debit interchange costs, network availability and merchant routing
+
+#### National Association of Convenience Stores v. Board of Governors of the Federal Reserve System — debit interchange fees and network choice
+
+**Docket or dockets:** No. 14-200. Judgment below, 746 F.3d 474 (D.C. Cir. 2014).
+**Decided:** June 25, 2015.
+
+See also allocation of fraud monitoring to the ordinary debit interchange fee in [Administrative Law](../HOLDINGS.md#what-explanation-the-board-owes-when-it-assigns-fraud-monitoring-to-the-ordinary-debit-fee).
+
+##### Which issuer costs the Board must consider, must exclude or may include in the debit interchange fee
+
+**Holding:** Section 920(a) of the Electronic Fund Transfer Act requires consideration of the incremental issuer cost of authorizing, clearing and settling a particular debit transaction and excludes expenses lacking a specific connection to a transaction. The Board may include intermediate costs if it explains their connection to particular purchases and why they belong in a reasonable and proportional fee.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part I, unanimous.
+
+**Material application:** Dedicated fixed processing costs may be allocated by transaction volume. Issuer-paid network fees and losses incurred in settling identifiable fraudulent purchases bear the necessary connection. This supports the 21-cent base fee and five-basis-point fraud-loss component. Dividing general overhead or card-production expenses by purchase volume does not establish that connection. Expenses of preventing fraud are governed separately.
+
+##### Whether the Act requires two debit routes per authentication method and which routes merchants may select
+
+**Holding:** Section 920(b)(1)(A) permits a minimum of two unaffiliated networks per card, even if one accepts a PIN and the other accepts a signature. Section 920(b)(1)(B) separately protects a merchant’s right to select any enabled route capable of processing the purchase. Issuers and networks may not disable that choice by contractual or technical restrictions.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part III, unanimous.
+
+**Limits and questions not reached:** A merchant’s choice of authentication technology may leave a single available route for an individual purchase. The facial challenge establishes no particular issuer’s interference. The routing rule remains operative.
 
 ### Utility patents and the distinct plant-protection regimes
 
@@ -3844,6 +4016,33 @@ See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Court
 
 **Operative remedy or transition:** The evidence supported affirmance of the inducement verdict under the correct standard despite the Federal Circuit’s use of deliberate indifference.
 
+### An inducer’s belief about patent validity and proof of infringement
+
+#### Commil USA, LLC v. Cisco Systems, Inc., 575 U.S. 632 (2015)
+
+**Docket or dockets:** No. 13-896.
+**Decided:** May 26, 2015.
+
+##### Does a mistaken belief that an issued patent is invalid defeat knowledge of infringement under §271(b)?
+
+**Holding:** A belief that the patent should not have issued is no defense to knowing inducement under 35 U.S.C. §271(b). A genuine belief that the conduct falls outside the claims bears on knowledge of infringement. Exclude evidence offered solely to show a mistaken belief in invalidity. If an item also bears on whether the defendant believed a claimed step would be performed, assess that independent use under ordinary evidence rules and limit its use as appropriate. A defendant may still establish actual invalidity under §282.
+
+**Proposition-level authority:** Thomas, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan. Breyer did not participate.
+
+**Limits and questions not reached:** The first jury’s validity finding and a later reexamination do not themselves establish Cisco’s knowledge when it encouraged its customers’ conduct.
+
+**Treatment of earlier authority:** *Medtronic* puts proof of infringement on the patent owner. *Microsoft v. i4i* requires the challenger to prove disputed factual predicates of invalidity by clear and convincing evidence, with legal issues for the judge. *Cardinal Chemical* recognizes the independence of the validity controversy from the infringement question.
+
+##### What instruction and retrial does the inducement claim require?
+
+**Holding:** The patentee must prove by a preponderance that another person directly infringed, that the defendant took affirmative steps intended to bring about the infringing acts, and that the defendant knew those acts constituted infringement. For a method patent, one person must perform or be legally responsible for every step. Actual knowledge can be inferred. Willful blindness requires both a subjective belief in a high probability of infringement and deliberate action to avoid confirmation. Patent notice, notice of an accusation, negligence, recklessness and failure to investigate are insufficient alone.
+
+**Proposition-level authority:** Thomas, joined on these rules by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan. All eight participants preserved retrial because the instruction permitted liability for what Cisco should have known.
+
+**Operative remedy or transition:** Kennedy, Thomas, Ginsburg, Sotomayor and Kagan vacated the Federal Circuit’s judgment and remanded. Inducement and associated damages must be retried. Findings settled outside the partial retrial retain their effect. The Court did not reinstate the second verdict, decide infringement or damages, or review whether the issues were separable for retrial.
+
+**Treatment of earlier authority:** *Global-Tech* supplies the knowledge requirement and both conditions for willful blindness. *Limelight* requires direct infringement of the complete method by one legally responsible actor.
+
 ### Induced infringement of a method performed by several actors
 
 #### Limelight Networks, Inc. v. Akamai Technologies, Inc., 572 U.S. 915 (2014)
@@ -3907,6 +4106,35 @@ See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Court
 **Operative remedy or transition:** The Federal Circuit’s judgment is reversed. LGE cannot enforce the asserted patent claims against Quanta for the intended combinations of these components. Ordinary proceedings on return are bound by that ruling.
 
 **Treatment of earlier authority:** *General Talking Pictures* retains its rule for a manufacturer that sells outside an actual field-of-use limit. Intel’s sales were within its grant.
+
+### Patent royalties accruing after expiration
+
+#### Kimble v. Marvel Entertainment, LLC, 576 U.S. 446 (2015)
+
+**Docket or dockets:** No. 13-720.
+**Decided:** June 22, 2015.
+
+##### May a seller collect a patent royalty on use of the invention after expiration?
+
+**Holding:** A patent seller or licensor may enforce a royalty earned by use within the statutory term even when payment is due later. It may not enforce a patent-derived charge that accrues on use after expiration. A payment for a separately identifiable continuing nonpatent right remains collectible on the agreed terms.
+
+**Proposition-level authority:** Ginsburg for the Court, joined by Stone-Zsela, Scalia, Kennedy, Breyer, Sotomayor and Kagan.
+
+**Material application:** The settlement set one royalty of three percent on specified net product sales, without allocating any post-expiration amount to nonpatent rights. Settling additional claims did not make that royalty independently payable for later sales.
+
+**Limits and questions not reached:** The parties may defer payment for earlier use, tie a multipatent license to expiration of the last covered patent, separately price continuing know-how without a prescribed percentage, or share proceeds from a genuine joint undertaking.
+
+**Operative remedy or transition:** Affirmed, 7–2. Marvel owes royalties earned on pre-expiration sales, but the declaration for Marvel forecloses recovery on later use.
+
+**Treatment of earlier authority:** *Brulotte v. Thys Co.* controls when a patent royalty accrues. *Aronson v. Quick Point Pencil Co.* illustrates how a separate agreed rate can identify nonpatent consideration.
+
+##### Should enforceability of a patent royalty on post-expiration use turn on its competitive effects?
+
+**Holding:** The Court retains *Brulotte* as a settled limit on the patent price. Enforceability does not turn on proof of market power or a case-specific restraint on competition. The ability to structure payment in advance and Congress’s authority to change the statutory rule support adherence despite the economic uses of royalties paid from later sales.
+
+**Proposition-level authority:** Ginsburg for the same seven Justices.
+
+**Treatment of earlier authority:** *Illinois Tool Works* rejects a presumption of market power from a patent. *FTC v. Actavis* examines the competition restricted by a patent settlement in an antitrust claim. *Leegin* and *State Oil v. Khan* reconsidered per se antitrust rules. None displaces *Brulotte*’s patent-law limit.
 
 ### Patent exhaustion and successive crops of patented seed
 
@@ -4200,6 +4428,51 @@ For consideration of the defendant’s offer of price-impact evidence in this ca
 
 See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-hear-a-defense-offered-solely-to-disprove-classwide-materiality).
 
+### Statements of opinion in securities registration statements
+
+#### Omnicare, Inc. v. Laborers District Council Construction Industry Pension Fund, 575 U.S. 175 (2015)
+
+**Docket or dockets:** No. 13-435.
+**Decided:** March 24, 2015.
+
+##### What facts does an issuer assert when it expresses an opinion under §11(a)?
+
+**Holding:** An issuer expressing a belief represents that it holds that belief. Any material fact the issuer separately asserts in expressing the opinion can be tested for truth. An error in the conclusion alone fails to establish a false statement of material fact.
+
+**Proposition-level authority:** Part I-A of Kagan’s opinion for eight Justices, all except Thomas.
+
+**Material application:** Neither assurance of legal compliance asserted a supporting fact, and the investors disclaimed any need to allege disbelief. All nine agreed the pleaded affirmative-misstatement theory failed.
+
+##### Does disbelief alone make an objectively correct pure opinion actionable?
+
+**Holding:** An issuer’s undisclosed disagreement with a pure opinion whose conclusion is objectively true does not alone establish an actionable substantive misrepresentation about its subject. A materially false supporting fact stated separately remains actionable.
+
+**Proposition-level authority:** Part I-B of Kagan’s opinion, joined by Scalia, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Treatment of earlier authority:** *Virginia Bankshares v. Sandberg* distinguishes the factual content of a professed belief or reason from disbelief alone. That distinction applies to §11’s affirmative-misstatement provision.
+
+##### When does omitting a fact about the basis of an honest opinion violate §11(a)?
+
+**Holding:** The plaintiff must identify a particular fact about the issuer’s inquiry or information that, if omitted, makes the opinion materially misleading at the time the registration statement takes effect. The court asks what basis a reasonable investor would understand the issuer to convey in the setting of the offering and the document as a whole, and whether the omitted fact materially conflicts with that understanding. The issuer’s sincerity does not defeat such a claim, and the plaintiff need not show intent to deceive.
+
+**Proposition-level authority:** Part II of Kagan’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Limits and questions not reached:** An investor may infer an inquiry suited to the subject and speaker without expecting every adviser to agree. Later events, a disagreement or an incomplete investigation alone do not establish a misleading omission. The investors asserted no independent requirement to disclose the omitted information.
+
+**Treatment of earlier authority:** *Matrixx Initiatives v. Siracusano* measures the materiality of an omission in the context of the statement made. The intent requirement in that Exchange Act case does not govern issuer liability under §11.
+
+##### How must the lower courts assess the omissions alleged in Omnicare’s registration statement?
+
+**Holding:** Reinstatement based solely on the objective falsity of the compliance assurances cannot stand. The lower courts must decide in the first instance whether the facts pleaded, taken as true and read with the disclosures, plausibly identify a material conflict with the assurances.
+
+**Proposition-level authority:** Part III of Kagan’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. The eight Associate Justices voted to vacate and remand.
+
+**Material application:** The significance of counsel’s alleged warning depends on counsel’s role, the other information the issuer possessed, and the registration statement’s warnings about enforcement and contrary interpretations. The alleged market-share, data and consulting payments must be compared with the arrangements the statement actually portrayed.
+
+**Operative remedy or transition:** The lower courts should consider whether to allow amendment if the omissions pleading is deficient. Dismissal of the accounting claims stands.
+
+**Treatment of earlier authority:** *Twombly* and *Iqbal* supply the plausibility requirement for the omission allegations.
+
 ### Securities disclosures about adverse drug events and pleading scienter
 
 #### Matrixx Initiatives, Inc. v. Siracusano, 563 U.S. 27 (2011)
@@ -4308,6 +4581,32 @@ See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-h
 
 **Operative remedy or transition:** The Court affirmed reinstatement of the action. The parties may develop the facts on remaining defenses and the merits.
 
+### The NCUA Board’s filing period for inherited securities claims
+
+#### Nomura Home Equity Loan, Inc. v. National Credit Union Administration Board
+
+**Docket or dockets:** Tenth Circuit Nos. 12-3295 and 12-3298, 764 F.3d 1199 (2014).
+**Decided:** May 29, 2015.
+**Companion or consolidated matters:** Both certified appeals concerned securities actions the Board brought after its appointment as conservator of U.S. Central and Western Corporate.
+
+##### How do Securities Act §13 and the Board’s statutory filing period apply across succession to an institution’s claim?
+
+**Holding:** Section 13 first determines whether the institution still owned an enforceable claim at succession. Each §11 and §12(a)(2) claim must remain within one year of actual discovery of the misstatement or omission, or of discovery by reasonable diligence. The §11 claim must also be within three years of the bona fide public offering and the §12(a)(2) claim within three years of the sale in question. For a claim that survives, 12 U.S.C. §1787(b)(14) substitutes its own start and duration for §13’s deadlines when the Board acts as conservator or liquidating agent. The seller cannot rely on intervening expiration of the original repose period.
+
+**Proposition-level authority:** Kagan, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Limits and questions not reached:** This rule addresses claims alive at succession. It supplies no revival of an extinguished claim and leaves private investors subject to §13.
+
+**Treatment of earlier authority:** *CTS Corp. v. Waldburger* distinguishes repose measured from the defendant’s conduct from limitations running on accrual or discovery. CERCLA’s substitution of a commencement date left independent state repose intact. The Board’s statute supplies the entire filing period.
+
+##### Which clock governs the Board’s suits and what remains for decision on remand?
+
+**Holding:** Section 1787(b)(14) measures from the later of appointment or accrual and gives the Board the longer of the applicable state period or six years for contract claims, or the longer of the state period or three years for tort claims. A change from conservatorship to liquidation does not alone restart the clock. The securities misrepresentation claims sound in tort and the Board filed both complaints within three years of the March 2009 appointments.
+
+**Proposition-level authority:** Kagan, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Operative remedy or transition:** Both certified judgments refusing dismissal on the asserted repose ground were affirmed. On remand the district court must determine survival at succession by institution, offering and sale, apply appointment, accrual and state-period facts to each claim, and adjudicate any surviving claims and preserved defenses.
+
 ### Private securities-fraud claims against suppliers to an issuer
 
 #### Stoneridge Investment Partners, LLC v. Scientific-Atlanta, Inc., 552 U.S. 148 (2008)
@@ -4404,6 +4703,37 @@ For §27 jurisdiction over the purchasers’ suit, see [Federal Courts](../HOLDI
 **Proposition-level authority:** Kennedy’s Part III was joined by all seven participating Associate Justices. Stone-Zsela joined only the disposition of this count.
 
 **Operative remedy or transition:** Dismissal of both federal counts was affirmed on the merits under Rule 12(b)(6).
+
+### Domestic security-based swaps referencing foreign shares
+
+#### Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE, 763 F.3d 198 (2d Cir. 2014) (judgment below) — territorial coverage
+
+**Docket or dockets:** Second Circuit Nos. 11-403, 11-418, 11-428 and 11-447.
+**Decided:** June 27, 2015.
+
+For jurisdiction, see [Federal Courts](../HOLDINGS.md#does-the-place-of-a-security-based-swap-determine-federal-jurisdiction-over-the-claim-against-porsche).
+
+For the terms of the swap remand, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-must-decide-whether-each-parkcentral-complaint-adequately-locates-the-binding-commitment).
+
+##### What makes a swap referencing foreign shares a domestic transaction under the 2008 version of §10(b)?
+
+**Holding:** For a covered off-exchange swap, the purchase or sale is domestic if the parties incurred irrevocable obligations under the swap in the United States. The place of trading in the reference shares, the place of the alleged misstatements and the defendant’s absence from the swap agreement supply no additional territorial defense.
+
+**Proposition-level authority:** Thomas’s opinion, Parts I and II, unanimous.
+
+**Material application:** The investors acquired contractual payment rights from dealers tied to Volkswagen’s share price. Residence, preliminary work by a manager, or a choice-of-law clause alone does not locate the binding commitment. Execution of a confirmation in the United States matters if execution bound the parties.
+
+**Limits and questions not reached:** The 2000 amendments extended the substantive antifraud prohibition to covered swap agreements while excepting preventive reporting, recordkeeping, procedural and standards requirements.
+
+**Treatment of earlier authority:** *Morrison* directs attention to the purchase or sale at issue. *Chadbourne & Parke v. Troice* distinguishes the instrument affected by the deception from one used for reference under a different statute.
+
+##### What remains to be pleaded once an investor alleges a domestic swap?
+
+**Holding:** An investor must plead actionable deception in connection with the swap and the other elements of the private claim, including materiality, scienter, reliance and economic loss caused by the fraud. Direct dealings with the alleged wrongdoer are unnecessary. A properly presented control-person claim requires a viable primary violation. A change in the price of the foreign shares followed by a loss on the domestic swap does not itself establish those elements.
+
+**Proposition-level authority:** Thomas’s opinion, Part II, unanimous.
+
+**Treatment of earlier authority:** *United States v. O’Hagan* and *SEC v. Zandford* explain the connection between deception and a transaction. *Janus* and *Wright* govern responsibility for making or publicly adopting a statement. Under *Central Bank* and *Stoneridge*, affirmative substantial assistance requires knowledge or severe recklessness as to the fraud and the assisting role, legally sufficient reliance on the underlying violation, causation and recoverable loss. Reliance on the concealed assistance itself is unnecessary. *Dura Pharmaceuticals* requires economic loss caused by the fraud.
 
 ### Utility-patent reproduction restrictions
 

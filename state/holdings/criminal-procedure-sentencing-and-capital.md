@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -797,6 +797,40 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 **Treatment of earlier authority:** *Zant v. Stephens* concerned an invalid eligibility finding without a comparable formal role in selecting punishment. *Tuilaepa v. California* allows broad consideration of the crime in choosing the penalty. *Stringer v. Black* requires correction once invalid aggravation enters that choice even though eligibility survives.
 
 For the habeas burden, available cures and conditional writ in *Brown v. Sanders*, No. 04-980, decided January 11, 2006, see Federal Courts: Habeas and Collateral Review.
+
+### Confrontation at capital eligibility and the effect of error on the actual penalty
+
+#### James v. United States / Medina v. Arizona — capital eligibility and penalty
+
+**Docket or dockets:** Nos. 13-632 and 13-735.
+**Decided:** March 6, 2015.
+**Companion or consolidated matters:** The single opinion resolves the federal appeal of James and Mallay (No. 13-632) and Medina’s Arizona capital appeal (No. 13-735).
+
+For the diagnostic finding used in No. 13-632, see [James v. United States / Medina v. Arizona — diagnostic toxicology](../HOLDINGS.md#was-the-absent-guyanese-analysts-diagnostic-toxicology-result-testimonial-in-the-federal-prosecution) in Criminal Procedure.
+
+##### Could Arizona use the absent examiner’s assertions to prove a death-eligibility aggravator?
+
+**Holding:** When the State offers an examiner’s observations for their truth to prove an aggravating fact that makes death available, findings made principally to establish evidence about an apparent homicide are testimonial. Unless a recognized exception applies, such as forfeiture by wrongdoing intended to prevent testimony, using the absent examiner’s findings requires both unavailability and a prior adequate opportunity to cross-examine. A testifying expert may independently interpret admissible photographs, but cannot supply confrontation for another examiner’s observations.
+
+**Proposition-level authority:** Part II of Roberts’s opinion of the Court, joined by Stone-Zsela, Scalia, Ginsburg, Sotomayor and Kagan (six).
+
+**Material application:** The signed report documented the injuries and their timing in an apparent vehicular homicide. Arizona used the absent examiner’s account of timing to prove gratuitous violence. That evidentiary purpose could precede identification of a suspect.
+
+**Limits and questions not reached:** The confrontation holding concerns a jury’s determination of an eligibility aggravator. The penalty-selection question arises in reviewing the effect of the error.
+
+**Treatment of earlier authority:** Bullcoming requires confrontation of the author of a testimonial assertion. Williams distinguishes an expert’s independent conclusion from assertions that must be taken as true to support it. Ring treats the eligibility aggravator as an element for jury determination.
+
+##### How must Arizona resolve preservation and the effect of the confrontation error on Medina’s capital judgment?
+
+**Holding:** A state court that assumed preservation to reject a federal confrontation claim on its merits may decide a genuinely open, adequate and independent state preservation ground on remand. For preserved error the State must prove beyond a reasonable doubt that the violation did not contribute to the aggravating finding or resulting sentence. Another valid aggravator or sufficient admissible evidence alone does not establish the effect on the actual jury.
+
+**Proposition-level authority:** Part III of Roberts’s opinion of the Court, joined by Scalia, Thomas, Ginsburg, Sotomayor and Kagan (six).
+
+**Material application:** The jury did not separate relishing the crime from gratuitous violence in its finding of heinousness or depravity. Arizona must distinguish the expert’s independent evidence from the absent examiner’s findings and consider the actual instructions, aggravating bases and mitigating proof.
+
+**Operative remedy or transition:** In No. 13-735 Stone-Zsela, Scalia, Thomas, Ginsburg, Roberts, Sotomayor and Kagan voted to vacate the sentence (7–2), leaving the conviction intact. By 6–3 it returned preservation and, for preserved error, harmlessness to Arizona for first decision. Arizona may enforce an applicable independent and adequate rule and apply its resulting state standard. If relief is required, death may be imposed again only after a lawful new penalty proceeding.
+
+**Treatment of earlier authority:** Chapman supplies the State’s burden for preserved constitutional error. Brown v. Sanders requires examination of improper aggravating use even if another aggravator supported eligibility.
 
 ### Effective capital mitigation under Texas special issues
 
@@ -1798,6 +1832,27 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 **Material application:** Under *Shepard*, only facts necessarily admitted by a plea may be taken as established by it. The present pleas did not admit the sequence or relationship of the earlier robberies. The possibility of 120 months under advisory Guidelines cannot sustain a binding-range sentence. *Gatewood* forecloses a categorical prior-conviction exception based on *Almendarez-Torres*.
 
 **Operative remedy or transition:** Vacate the affirmance of the 120-month prison sentence on the challenged grounds and remand for appellate review. Two independently sufficient lawful predicates or failure to show the requisite prejudice may sustain the sentence. Any new enhancement proceeding needs its own charging and procedural authority. Both convictions and the separate modification of supervised release limiting the substance restriction to alcohol and unprescribed narcotic or controlled drugs stand.
+
+### Supplemental review of a communication-facility conviction as a career-offender predicate
+
+#### Joseph v. United States — review of the prior drug conviction
+
+**Docket or dockets:** No. 13-10639. Eleventh Circuit No. 12-16167.
+**Decided:** April 21, 2015.
+
+For the restriction on categorical refusal to hear a new ground in Joseph v. United States, No. 13-10639, April 21, 2015, see [Federal Courts](../HOLDINGS.md#may-omission-from-an-opening-brief-foreclose-a-prompt-request-to-raise-a-ground-made-material-by-intervening-authority).
+
+##### How must the circuit decide Joseph’s challenge to use of his June 2002 conviction?
+
+**Holding:** The Eleventh Circuit must accept supplemental briefing, allow the United States to answer and decide whether counting the prior conviction under 21 U.S.C. §843(b) produced correctable plain error. Under the applicable §4B1.2 commentary, the prior offense had to establish an underlying qualifying felony punishable by more than one year involving manufacture, import, export, distribution or dispensing of a controlled or counterfeit substance, or possession with intent to undertake one of those acts.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five). These five directed briefing under 28 U.S.C. §2106.
+
+**Material application:** If the statute defines alternative crimes by their elements, the court may identify the alternative necessarily established from the charge, instructions and verdict at trial, or from the charge, written plea, colloquy or comparable judicial finding expressly accepted in a plea. If the alternatives are factual means, or the permissible records do not resolve which crime was established, only the elements necessarily found or admitted count. Neither an account of the call nor Joseph’s current offenses supplies a missing element.
+
+**Operative remedy or transition:** Because Joseph forfeited the objection at sentencing, he must show error that is clear or obvious at appellate decision and a reasonable probability of a different sentence, taking account of other sufficient predicates and the lawful binding range. Correction remains discretionary and requires serious impairment of the fairness, integrity or public reputation of judicial proceedings. The court may affirm on a sufficient ground or vacate for resentencing. The convictions and denial of the acceptance-of-responsibility adjustment stand. The Court did not classify the prior crime or set a new sentence.
+
+**Treatment of earlier authority:** Descamps distinguishes alternative elements from factual means. Shepard limits inquiry into plea records to necessary admissions. Salinas excludes simple possession, and Abuelhawa holds that a misdemeanor buyer’s calls alone do not establish facilitation of the seller’s felony. Olano and Henderson govern forfeiture, plainness on appeal, prejudice and discretionary correction.
 
 ### Contempt sentencing
 
@@ -3129,6 +3184,35 @@ The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2
 
 **Treatment of earlier authority:** Olano preserves separate requirements and the defendant's ordinary prejudice burden. Johnson and Cotton preserve record-specific discretionary correction; Harris's completed findings do not supply them here. Neder's preserved-error inquiry and Government burden remain distinct.
 
+### Government-selected drug quantities and binding sentencing ranges
+
+#### Black v. United States — individual quantity findings and sentencing review
+
+**Docket or dockets:** Ninth Circuit Nos. 11-10036, 11-10037, 11-10039 and 11-10077.
+**Decided:** June 4, 2015.
+
+##### What establishes a quantity that increases a binding punishment in a fictitious drug transaction?
+
+**Holding:** A quantity fixed by the government establishes the terms offered. To increase a binding minimum or maximum for a particular defendant, the quantity must be charged and found by a jury beyond a reasonable doubt, admitted as an element, or found beyond a reasonable doubt after a valid jury waiver. A judge may assess willingness and other evidence to choose a sentence within a lawfully established range.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part II–A, unanimous.
+
+**Material application:** Five kilograms triggered the ten-year minimum under 21 U.S.C. §§841(b)(1)(A)(ii) and 846. The government’s offer of at least 23 kilograms and the sentencing judge’s refusal to reduce the range below five kilograms did not establish the required element finding for any appellant. Nor did the account of mitigation establish that the sentencing element had been omitted.
+
+**Treatment of earlier authority:** *Harris* and *Alleyne* require element procedures for facts increasing a statutory minimum. *Angle*, *Booker* and *Jones* protect facts that enlarge a binding Guidelines range while permitting judicial discretion within the authorized range.
+
+##### What review must precede affirmance of the three disputed sentences?
+
+**Holding:** The appellate court must identify the range authorized for each appellant from the charges, instructions, findings, admissions or waivers and determine the scope of the challenge actually presented. A mitigation objection does not preserve a distinct instructional error. The Government must prove a preserved constitutional omission harmless beyond a reasonable doubt. A forfeited claim requires plain error affecting substantial rights and warranting discretionary correction. A valid waiver or absence of prejudicial error leaves the sentence in place.
+
+**Proposition-level authority:** Sotomayor’s opinion, Part II–B, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Operative remedy or transition:** The appellate affirmances of Black’s, Mahon’s and Timmons’s sentences were vacated, 6–3. Their district sentences remain effective during the limited individual review. Resentencing requires a material defect warranting relief under the applicable review standard. Alexander’s sentence and all four defendants’ convictions stand, 9–0.
+
+**Treatment of earlier authority:** *Olano* supplies the plain-error standard for a forfeited element challenge.
+
+For the due process and supervisory dismissal questions in *Black*, Ninth Circuit Nos. 11-10036, 11-10037, 11-10039 and 11-10077, decided June 4, 2015, see [Criminal Procedure](../HOLDINGS.md#did-the-governments-design-of-the-stash-house-robbery-require-dismissal-of-the-conspiracy-and-related-firearm-charges).
+
 ### Chemically basic cocaine and the statutory drug-quantity thresholds
 
 #### DePierre v. United States, 564 U.S. 70 (2011)
@@ -3750,6 +3834,31 @@ For the underlying action and the scope of relief, see [Habeas and Collateral Re
 
 **Treatment of earlier authority:** *Marks* permits only a genuinely shared narrower ground. *Nelson* and *Hill* allow a challenge to a severable procedure, with an independent equitable showing required for a stay. *Helling* permits preventive review of sufficiently serious harm. The writings did not agree on how to apply *Farmer*'s distinction between objective risk and individual culpability or *Resweber*'s treatment of an accident. *Gregg* continues to govern the constitutionality of capital punishment itself.
 
+### Substantial risk of severe suffering on a preliminary execution record
+
+#### Glossip v. Gross, 576 U.S. 863 (2015) — Eighth Amendment standard and likelihood of success
+
+**Docket or dockets:** No. 14-7955.
+**Decided:** June 29, 2015.
+
+For civil action and preliminary relief, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-entitled-glossip-grant-and-cole-to-preliminary-protection-in-their-1983-action).
+
+##### What must a prisoner show about the danger of severe suffering under the challenged execution procedure?
+
+**Holding:** The Eighth Amendment forbids a procedure whose design or demonstrated operation creates an objectively substantial risk of severe suffering inadequately addressed by state safeguards. The prisoner must establish the concrete danger, its gravity and the safeguards’ inadequacy. A feasible, readily implemented alternative can show avoidability. Providing a replacement is not a universal condition of pleading or proving the claim.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Treatment of earlier authority:** *Baze v. Rees* sustains Kentucky’s procedure on its evidence and excludes merely speculative mishaps. Its comparative-risk, deliberate-cruelty and contextual approaches do not nest under *Marks*. None establishes a governing requirement to propose an alternative.
+
+##### Did these three prisoners show a likelihood of prevailing on the preliminary evidence?
+
+**Holding:** Yes. The district court clearly erred in inferring dependable protection from conscious severe suffering during the painful part of the procedure from evidence of incapacitation. The prisoners supplied affirmative expert evidence explaining why the observations did not measure continued protection at that point. A lack of conclusive studies alone would not carry their burden.
+
+**Proposition-level authority:** Sotomayor’s opinion for the same five Justices.
+
+**Limits and questions not reached:** Rule 52(a) protects a trial court’s choice between plausible expert accounts. The subsidiary findings concerning the state expert’s qualifications, loss of consciousness and the safeguards remained in place. This determination concerns likelihood of success. Permanent relief depends on the full merits record.
+
 ### Present competence for execution
 
 #### Panetti v. Quarterman, 551 U.S. 930 (2007) — competence for execution
@@ -3886,6 +3995,39 @@ For Tennard v. Dretke, 542 U.S. 274, 2004-06-24, No. 02-10038, see Federal Court
 **Limits and questions not reached:** Notice of broader felony exposure is neither admission of the aggravating element nor waiver of its adjudication. The judge's repeated finding, evidentiary strength or hypothetical replacement verdict does not cure the omission.
 
 **Operative remedy or transition:** Reverse the sentence-sustaining judgment and vacate the 90-month sentence. The plea and conviction remain intact. On the existing admissions, sentence within the lawful standard range; further aggravated proceedings need independent Washington authority and compliance with charging, plea, waiver and double-jeopardy limits.
+
+### Acquitted conspiracy and binding federal sentencing ranges
+
+#### Jones v. United States — acquitted conspiracy
+
+**Docket or dockets:** No. 13-10026, on review of 744 F.3d 1362 (D.C. Cir. 2014).
+**Decided:** March 3, 2015.
+
+##### May a judge find an acquitted conspiracy to raise the binding range for individual sales?
+
+**Holding:** A fact necessary to raise either endpoint of a binding federal Guidelines range must be charged unless indictment is lawfully waived, and must be validly admitted as an element or proved beyond a reasonable doubt to a jury or, after a valid jury waiver, to a judge. A judge may weigh reliable evidence underlying an acquittal within the independently authorized range. A lower sentencing burden cannot establish the agreement or collective quantities needed for a higher range, even if the statutory maximum would permit the sentence.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Failure to object to an assertion in a presentence report does not alone establish a knowing admission of an element. The acquittal forecloses a retrial of the conspiracy.
+
+**Treatment of earlier authority:** Booker and Fanfan retain binding Guidelines subject to element protections. Angle applies those protections to each enforceable endpoint and Gatewood to a necessary recidivism predicate. Witte and Watts/Putra permit consideration of reliable conduct, including conduct underlying acquitted charges, within authority already established.
+
+##### Did sentencing below ranges calculated from the acquitted conspiracy cure the errors for Jones, Thurston and Ball?
+
+**Holding:** The court must first calculate the legally authorized range for each defendant. A term selected by working downward from an unlawfully raised range can still depend on that error. A departure requires a lawful ground and reasons particular to the defendant. The general purposes in §3553(a) confer no independent power to vary.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** The distribution verdicts established neither the conspiracy nor its quantities. All three terms derived from inflated ranges, with no independent lawful calculation and supported departure. For a preserved constitutional objection the Government had to prove harmlessness beyond a reasonable doubt. The sentencing explanations showed that the error affected each term, defeating that showing.
+
+**Independent alternative holding:** Even under review for forfeited error, each sentence required correction. The error in deriving the binding range from the acquitted conspiracy was evident, the effect on the term affected each defendant’s substantial rights, and using a judge’s finding to supply sentencing authority missing from the verdict compromised the fairness of all three proceedings.
+
+**Proposition-level authority for alternative holding:** Stone-Zsela’s opinion for a unanimous Court.
+
+**Operative remedy or transition:** All three sentences were vacated, each 9–0. The convictions and acquittals stand. On resentencing the judge must disclose sentencing material, hear Rule 32 objections and resolve contested facts used for lawful purposes. A departure must satisfy §3742(g), rest on a circumstance inadequately considered by the Commission under §3553(b)(1), and be explained on the individual record.
+
+**Treatment of earlier authority:** Koon requires statutory authority for a departure. Gall requires an explanation supported by the facts of the individual case.
 
 ### Jury findings for sentencing enhancements and actual-verdict review
 
@@ -4866,9 +5008,13 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Proposition-level authority:** Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Souter, Breyer and Roberts.
 
+**Current-force modification:** Florida attempted dwelling burglary can no longer count on the residual ground recognized here. The separate rule for classifying a charged and admitted conviction survives. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
+
 **Limits and questions not reached:** The Court classified this defined offense under the residual provision in force for James’s prosecution. It did not decide a facial vagueness challenge, the separate drug predicate or the challenges to §922(g) under the Commerce Clause.
 
 **Treatment of earlier authority:** *Taylor v. United States* supplies the categorical comparison with generic burglary. *Jones v. State* requires a directed overt act beyond preparation, and *State v. Hamilton* supplies the enclosed-curtilage limit. Together the elements and the listed analogue resolve the classification without resort to lenity.
+
+**Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — Florida attempted dwelling burglary as a residual predicate.
 
 ##### Whether a sentencing judge may classify the charged and admitted conviction
 
@@ -4895,9 +5041,13 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Proposition-level authority:** Justice Stevens’s opinion for Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Roberts. Scalia supplied a seventh vote for resentencing on a different ground.
 
+**Current-force modification:** The exclusion of New Mexico felony DUI stands. Comparable danger in kind and degree no longer determines eligibility under the residual clause. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
+
 **Operative remedy or transition:** The Tenth Circuit’s judgment is reversed. The sentencing court must recalculate the range without counting the DUI convictions toward the fifteen-year minimum. The firearm conviction stands.
 
 **Treatment of earlier authority:** *Taylor* requires classification by elements. *James* continues to cover Florida attempted dwelling burglary because an overt act directed toward entry creates the characteristic confrontation risk of completed burglary. *Leocal* distinguishes accidental injury from the active use of force under a different statute. *Shepard* limits the records used to identify a conviction on a plea, and *Gatewood* requires a verdict or valid admission for a disputed historical fact essential to an increased range. The established convictions here present a question of law.
+
+**Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — the comparison of felony DUI with the enumerated offenses.
 
 ### Indiana vehicle flight under the Armed Career Criminal Act
 
@@ -4912,7 +5062,11 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Proposition-level authority:** Ginsburg’s opinion, Part I, unanimous.
 
+**Current-force modification:** Identification of the statutory alternative stays necessary under the surviving definitions. A court may no longer use the ordinary conduct of that alternative to classify its risk under the residual clause. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
+
 **Treatment of earlier authority:** *Taylor v. United States* supplies the categorical inquiry. *Shepard v. United States* limits the records that may establish which alternative a defendant admitted. *Chambers v. United States* requires separate attention to legally distinct offenses and to whether an anticipated encounter occurs during the offense.
+
+**Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — identifying the Indiana alternative and evaluating ordinary residual risk.
 
 ##### How does the residual clause compare an intentional offense with a listed crime?
 
@@ -4920,7 +5074,11 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Proposition-level authority:** Ginsburg’s opinion, Part II, joined by Stone-Zsela, Kennedy, Breyer, Roberts, Sotomayor and Kagan.
 
+**Current-force modification:** The comparison of risk in degree and kind no longer authorizes classification or enhancement under the invalid residual clause. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
+
 **Treatment of earlier authority:** *Begay v. United States* supplies the two comparisons. *James v. United States* identifies the characteristic risk of confrontation during an overt attempt at dwelling burglary.
+
+**Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — the residual comparison for intentional offenses.
 
 ##### What did the Justices decide about simple vehicle flight as Sykes’s third predicate?
 
@@ -4930,9 +5088,34 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Proposition-level authority:** Sotomayor’s concurrence and the injury-risk portion of Kennedy’s dissent, supported by Kennedy, Thomas, Breyer and Roberts.
 
+**Current-force modification:** The majority’s conclusion about the degree of danger of simple vehicle flight can no longer bear on residual eligibility. The judgment excluding this predicate stands, and the divided grounds for exclusion supplied no controlling rationale. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
+
 **Limits and questions not reached:** The Court did not decide whether another vehicle-flight statute qualifies, how the separate dangerous-operation alternative should be classified, whether the elements clause applies, or whether the residual clause is constitutional.
 
 **Operative remedy or transition:** The district court must resentence Sykes without the simple-flight conviction as his third predicate. His firearm conviction stands.
+
+**Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — the comparable-danger proposition and the surviving exclusion of Indiana simple flight.
+
+### Vagueness of the Armed Career Criminal Act’s residual clause
+
+#### Johnson v. United States, 576 U.S. 591 (2015)
+
+**Docket or dockets:** No. 13-7120.
+**Decided:** June 26, 2015.
+
+##### Whether the Armed Career Criminal Act may increase a sentence under its residual definition of violent felony
+
+**Holding:** The residual clause of 18 U.S.C. §924(e)(2)(B)(ii) is void for vagueness under the Fifth Amendment. It requires a court to construct an ordinary version of an offense and measure its imagined danger against dissimilar listed crimes without providing a standard for either judgment. The resulting failure of notice and constraint on sentencing discretion invalidates the clause in all its applications. The force clause, enumerated offenses and serious-drug-offense provision remain effective. An enhancement requires three qualifying convictions under those provisions for offenses committed on different occasions.
+
+**Proposition-level authority:** Stone-Zsela’s opinion of the Court, joined by Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Seven joined the constitutional holding. The judgment requiring resentencing was unanimous.
+
+**Material application:** Minnesota possession of a short-barreled shotgun is neither an enumerated offense nor one with an element of using, attempting or threatening physical force against another. Without that conviction, Johnson had only two qualifying predicates.
+
+**Limits and questions not reached:** The ruling applies on direct review. It does not decide relief or the requirements for relief in a collateral proceeding attacking a final sentence. Risk standards applied to proved conduct present a different question.
+
+**Operative remedy or transition:** The Court reversed the Eighth Circuit, set aside the 180-month sentence, and remanded for resentencing within the ordinary ten-year maximum, without a fifteen-year minimum. The guilty plea and firearm conviction stand.
+
+**Treatment of earlier authority:** *James v. United States* is overruled as to its residual classification of Florida attempted burglary. Its distinction between classifying an offense and identifying a conviction survives. *Begay* and *Chambers* continue to exclude the impaired-driving and failure-to-report offenses they addressed. Their residual comparisons no longer determine eligibility, while legally distinct offenses must still be distinguished. *Sykes*’s judgment excluding Indiana simple flight stands, while its residual methodologies are superseded. *Taylor*’s elements-based classification and *Shepard*’s limits on conviction records remain applicable. *Gatewood*, *Alleyne* and *Descamps* continue to require proper charging and proof of indispensable disputed predicate facts by jury finding beyond a reasonable doubt or a valid admission.
 
 ### Violent force under the Armed Career Criminal Act
 
@@ -4974,9 +5157,13 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Proposition-level authority:** Justice Breyer’s opinion, Part I, unanimous.
 
+**Current-force modification:** Courts must still distinguish legally different offenses and identify the offense established by the conviction. They may no longer use the risk of its imagined ordinary commission to impose a residual-clause enhancement. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
+
 **Material application:** Chambers was convicted of failing to appear for weekend confinement. He could complete the offense simply by remaining away. It has no force element and is not an enumerated offense.
 
 **Treatment of earlier authority:** *Taylor* requires classification of the legal offense. *Shepard* restricts identification of the offense after a plea to the permissible conviction records. *James* allows classification of the established offense without a new determination of the defendant’s historical conduct.
+
+**Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — identification of the offense survives invalidation of the residual inquiry.
 
 ##### Does failure to report for periodic confinement qualify under the Armed Career Criminal Act’s residual clause?
 
@@ -4984,15 +5171,21 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Proposition-level authority:** Justice Breyer’s opinion, Part II, unanimous.
 
+**Current-force modification:** The judgment excluding failure to report stands. Comparing the degree of risk of an ordinary nonreporting offense to that of the listed crimes no longer determines eligibility. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
+
 **Independent alternative holding:** Failure to report also differs in kind from the listed crimes. Deliberately remaining away requires no act toward a violent or aggressive encounter, and possible resistance on capture is a distinct act. Comparison concerns the ordinary conduct creating the danger and does not require intent to injure.
 
 **Proposition-level authority for alternative holding:** Justice Breyer’s opinion, Part III, joined by Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Ginsburg and Roberts.
+
+**Current-force modification of alternative holding:** The alternative comparison of the kind of danger likewise ceases to determine residual eligibility. The exclusion judgment stands. [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony).
 
 **Limits and questions not reached:** Escape from actual custody has different elements and remains outside the holding.
 
 **Operative remedy or transition:** The Seventh Circuit’s judgment was reversed. The firearm conviction stands. The district court must exclude the failure-to-report conviction, determine the effect of the remaining established predicates and resentence Chambers.
 
 **Treatment of earlier authority:** *Begay* requires similarity to the listed offenses in both kind and degree of risk. *James* involved attempted dwelling burglary, where an overt step toward entry itself creates a characteristic chance of confrontation.
+
+**Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — the degree and kind comparisons for failure to report.
 
 ### Armed Career Criminal Act and state repeat-offender maximums
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2013
-**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
-**Edition:** December 9, 2026
+**Last completed October Term:** 2014
+**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
+**Edition:** December 11, 2026
 
 ## Antitrust
 
@@ -54,6 +54,10 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 - California Retail Liquor Dealers Assn. v. Midcal Aluminum, Inc., 445 U.S. 97 (1980): applied to defeat immunity where particular private prices lack actual state control.
 - FTC v. Superior Court Trial Lawyers Assn., 493 U.S. 411 (1990): applied for the gravity of horizontal price fixing; this case does not expand the category of challenged conduct beyond the private rate agreements before it.
 
+### Retail gas price-fixing claims and wholesale rate regulation
+
+For field preemption of state antitrust claims based on a shared wholesale and retail index, see [*Oneok, Inc. v. Learjet, Inc.*, No. 13-271, April 21, 2015, under Constitutional Structure](../HOLDINGS.md#does-federal-regulation-of-wholesale-gas-prices-displace-state-antitrust-claims-for-overcharges-on-direct-retail-purchases-tied-to-the-same-index).
+
 ### State-action immunity for a public hospital acquisition
 
 #### Federal Trade Commission v. Phoebe Putney Health System, Inc., 568 U.S. 216 (2013) — state authorization to displace hospital competition
@@ -74,6 +78,35 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 **Operative remedy or transition:** The Court reversed the immunity dismissal and directed reinstatement of the FTC’s §13(b) action to assess the antitrust showing and any available relief after closing. The Court determined neither ultimate liability nor divestiture. The continued availability of effective relief appears under [Federal Courts: Justiciability](../HOLDINGS.md#did-closing-the-hospital-acquisition-moot-the-ftcs-pending-13b-action).
 
 **Treatment of earlier authority:** *Parker* protects state sovereign choices, and *Boulder* requires affirmative policy beyond neutrality. In *Hallie* and *Omni* the restraint ordinarily followed from the state’s service or zoning policy. *Goldfarb* and *Cantor* distinguish industry regulation from authorization of a particular restraint. *Midcal* and *Ticor* retain actual state supervision as a distinct requirement for private implementation of qualifying state policy. *Hallie* generally dispenses with that requirement for a public subdivision implementing its own qualifying policy.
+
+### State-action immunity for regulation by active market participants
+
+#### North Carolina State Board of Dental Examiners v. Federal Trade Commission, 574 U.S. 494 (2015)
+
+**Docket or dockets:** No. 13-534.
+**Decided:** February 25, 2015.
+
+##### When a practitioner-controlled licensing board must show active supervision to claim state-action immunity
+
+**Holding:** A subordinate regulatory board whose decisions are controlled by active participants in the regulated market must prove both a clearly articulated state policy displacing competition and active state supervision of the challenged restraint. The displacement must be inherent in, logically follow from or ordinarily result from the delegated policy. Express authorization of the precise restraint is unnecessary. The supervision requirement turns on actual control of the decision, regardless of how the practitioners were chosen and without proof of bad faith.
+
+**Proposition-level authority:** Kennedy’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Whether other boards require supervision depends on who controls their restraints. A State may adopt its own restraint or use a properly authorized and supervised board. The Court assumed clear articulation for chemical whitening. It did not decide whether the statute reserving dentistry and the removal of stains or deposits to licensees contemplated this exclusion.
+
+**Treatment of earlier authority:** *Parker* protects the sovereign State’s own restraint. *Midcal* supplies the distinct articulation and supervision requirements. *Hallie* retains the rule for politically accountable municipalities. *Phoebe Putney* supplies the required connection to delegated policy. *Omni Outdoor Advertising* forecloses a bad-faith exception to immunity.
+
+##### Whether North Carolina actually supervised its dental board’s exclusion of nondentist whiteners
+
+**Holding:** A state supervisor independent of participants in the regulated market must examine the substance of the particular restraint and have authority to reject or modify it. The review must show the State exercised its own judgment. States may select their procedures without any prescribed hearing, written findings or minimum number of decisions disapproved. General legislative oversight and an unused opportunity for judicial enforcement did not satisfy this requirement.
+
+**Proposition-level authority:** The same seven Justices joined Kennedy’s opinion on supervision and the order.
+
+**Material application:** Six practicing dentists controlled the eight-member Board. Its demands induced providers to withdraw whitening services, and it pressed shopping centers to withhold space from providers, although the Board lacked power to issue binding stop orders to unlicensed providers. No independent state official reviewed or approved the exclusion.
+
+**Operative remedy or transition:** The Court affirmed denial of the Board’s petition for review. The FTC’s findings of concerted, unreasonable exclusion under §5 on a Sherman Act §1 theory had been sustained below. With the immunity defense defeated, the order ending the unsupervised demands and requiring corrective notices and compliance reports remains enforceable.
+
+**Treatment of earlier authority:** *Ticor* requires actual independent judgment on the restraint. *Patrick* distinguishes substantive public control from review limited to procedure.
 
 ### Tying and aftermarket monopolization
 
@@ -660,6 +693,72 @@ For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third
 - NYNEX Corp. v. Discon, Inc.: preserves the distinction between injury to one supplier and injury to the competitive process; its section 1 categories are not converted into a new section 2 exemption.
 - Brunswick Corp. v. Pueblo Bowl-O-Mat, Inc.: preserves the independent antitrust-injury requirement.
 
+### Withdrawal of software interface support and monopoly maintenance
+
+#### Novell, Inc. v. Microsoft Corp. (judgment below, 731 F.3d 1064)
+
+**Docket or dockets:** Tenth Circuit No. 12-4143.
+**Decided:** January 23, 2015.
+
+##### When withdrawal of support for a previously disclosed interface can maintain an operating-system monopoly
+
+**Holding:** A platform monopolist that induces developers to invest in a disclosed interface and times its withdrawal of support to impair a feasible source of competitive entry or expansion may violate Sherman Act §2. The independent exclusion must materially help maintain monopoly power in the charged market, and a private plaintiff must show injury flowing from that impairment. A prior profitable sale, a quantified sacrifice of immediate revenue and a fraudulent promise at disclosure are unnecessary to this theory.
+
+**Proposition-level authority:** Opinion of the Court by Stone-Zsela, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The platform owner ordinarily chooses its design and whether to help a rival. Favoring its own application, delaying a rival’s launch or causing lost application sales alone cannot establish impairment of operating-system competition.
+
+**Treatment of earlier authority:** *Grinnell* requires exclusionary maintenance of monopoly power. *Eastman Kodak* directs attention to actual constraints on that power. *Aspen Skiing* treats past profitable dealing and a short-term sacrifice as evidence of exclusion. *Trinko* and *CSU v. Xerox* preserve ordinary choices about supplying aid and intellectual property while permitting proof of independently exclusionary conduct. *linkLine* gives a rival no protected margin or entitlement to wholesale assistance absent a duty to deal.
+
+##### Whether Novell produced sufficient evidence of monopoly maintenance and resulting injury for a new trial
+
+**Holding:** Viewed in Novell’s favor under Rule 50, the evidence permitted a jury to find that a timely office suite usable across platforms could have reduced users’ cost of switching operating systems, and that Novell’s applications and middleware could have drawn developers to interfaces usable outside Windows. The jury could find that the loss of those opportunities helped preserve Windows’ monopoly and injured Novell.
+
+**Proposition-level authority:** The same six Justices joined Stone-Zsela’s opinion on sufficiency and the new trial.
+
+**Material application:** PerfectFit’s 1,555 interfaces, more than 1,000 developer partners, Microsoft’s assessment of AppWare and the roughly nine-month delay supported those inferences. Continued access to unsupported calls, alternative designs, Novell’s engineering choices, its earlier sales decline and the lack of a second-platform release could support a different finding about what would have happened with continued support.
+
+**Operative remedy or transition:** The Court reversed judgment as a matter of law for Microsoft and ordered a new trial solely on the surviving operating-system monopoly-maintenance claim. Liability, causal injury and any damages remain for proof.
+
+**Treatment of earlier authority:** *United States v. Microsoft* recognizes that the availability of applications can impede entry by other operating systems. *FTC v. Rambus* requires comparison with a supported account of competition absent the challenged conduct, including explanations under which the defendant would have retained its power.
+
+### Customer licensing restraints and independent predatory-pricing claims
+
+#### MiniFrame, Ltd. v. Microsoft Corp.
+
+**Docket or dockets:** No. 14-60. Judgment below, 551 F. App’x 1 (2d Cir. 2013), No. 13-1607-cv.
+**Decided:** February 9, 2015.
+
+##### Whether the lack of past dealing defeats a §2 claim that a monopolist used its customer license to exclude a competing product
+
+**Holding:** A restriction imposed on customers and enforced through threats to them or their distributors can independently impair competition. The rival need not allege a prior course of dealing with the monopolist. For a completed offense the plaintiff must plead monopoly power in the relevant market and its exclusionary acquisition or maintenance. For an attempt it must plead anticompetitive conduct, specific intent and a dangerous probability of success. Under either theory its own injury must follow from reduced competition.
+
+**Proposition-level authority:** Ginsburg’s opinion on the independent-exclusion rule, joined by Kennedy, Breyer, Sotomayor, Kagan and Stone-Zsela (six).
+
+**Limits and questions not reached:** A platform may charge for additional seats and ordinarily need not assist a competing product. The absence of prior approval for SoftXpand bears on a claimed duty to supply it, while the competitive effect of the license on customers presents a distinct question.
+
+**Treatment of earlier authority:** *Grinnell* and *Spectrum Sports* supply the respective elements of completed and attempted monopolization. *Trinko* and *Novell* distinguish demands for a monopolist’s assistance from independent impairment of a competitive constraint. *CSU v. Xerox* preserves legitimate intellectual-property justifications, and *United States v. Microsoft* distinguishes customer and distribution restrictions from superior product design.
+
+##### Whether Microsoft’s alleged restraints on SoftXpand customers could be dismissed solely as a refusal to deal
+
+**Holding:** The complaint’s preserved allegations supplied a plausible means of diverting customers through a license restriction. Rule 12(b)(6) did not permit dismissal solely for want of a duty to deal with MiniFrame. The court must consider independent pleading objections to each surviving nonprice theory.
+
+**Proposition-level authority:** Ginsburg, Kennedy, Breyer, Sotomayor and Kagan joined the application and limited vacatur. On the federal mandate five voted to vacate, Stone-Zsela voted to reverse, and Scalia, Thomas and Roberts voted to affirm.
+
+**Material application:** The alleged change from a per-computer license to a prohibition on simultaneous users, pressure on distributors, Hewlett-Packard’s switch and a bank’s offer for 80,000 licenses connected the alleged restraint to customer choice. Whether workable alternatives were available, which products were substitutes, and whether Microsoft possessed or threatened market power still required examination. Ownership of Windows alone establishes neither a distinct PC-sharing market nor power in it.
+
+**Operative remedy or transition:** The federal nonprice dismissal was vacated for reconsideration on independent grounds. The Washington §19.86.040 claim, New York Donnelly Act claim and tortious-interference claim return insofar as each dismissal depended on the federal ruling (6–3, the five plus Stone-Zsela). An agreement remains necessary under the Donnelly Act, and the interference claim remains subject to its own elements and defenses. All nine left intact independent state grounds, including dismissal under Washington §19.86.020 for failure to show capacity to deceive a substantial portion of the public or a per se unfair practice on the grounds pleaded. Count X for unfair competition was outside the appeal.
+
+**Treatment of earlier authority:** *Twombly* and *Iqbal* require facts supporting a plausible inference, drawing reasonable inferences for the plaintiff. *FTC v. Rambus* requires impairment of a competitive constraint beyond lost sales to a rival. *Eastman Kodak* directs examination of substitutes and switching costs.
+
+##### Whether a retail bundle comparison adequately pleads an independent predatory-pricing claim
+
+**Holding:** A predatory-pricing claim under §2 requires a plausible allegation of pricing below an appropriate measure of the defendant’s costs and a dangerous probability of recoupment. Comparing the retail prices of Windows with and without MultiPoint supplied no cost measure or allegation of a below-cost sale. These pricing elements apply solely to the predatory-pricing theory.
+
+**Proposition-level authority:** All eight Associate Justices adopted Ginsburg’s pricing ground. All nine agreed to leave the pricing dismissal intact. Stone-Zsela left it outside the grant.
+
+**Treatment of earlier authority:** *Brooke Group* and *linkLine* supply the below-cost and recoupment requirements for the separate pricing claim.
+
 ### Platform and browser tying under the rule of reason
 
 #### United States v. Microsoft Corp.
@@ -789,6 +888,29 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 **Limits and questions not reached:** A worldwide-cartel allegation does not establish domestic-effects causation. The reviewed question assumes independent foreign injury; the alternative’s sufficiency remains undecided.
 
 **Operative remedy or transition:** Vacate unanimously among the eight participants and remand. Dismiss independent-injury theories; determine whether the domestic-price-dependence theory was preserved and, if so, its statutory sufficiency. O’Connor did not participate.
+
+### Foreign component manufacturing and injury caused by domestic effects
+
+#### Lotes Co. v. Hon Hai Precision Industry Co. — foreign commerce and causation
+
+**Docket or dockets:** Second Circuit No. 13-2280, 753 F.3d 395 (2014).
+**Decided:** May 29, 2015.
+
+For jurisdiction, contractual waiver, amendment and the disposition of state claims in this case, see [Federal Courts](../HOLDINGS.md#does-6a-restrict-the-courts-jurisdiction-over-a-substantial-sherman-act-claim), *Lotes*, May 29, 2015, Second Circuit No. 13-2280.
+
+##### When does §6a reach a restraint on foreign manufacture, and must its domestic effect cause the producer’s loss?
+
+**Holding:** Actual import trade is outside 15 U.S.C. §6a’s general exclusion of nonimport foreign commerce. Otherwise the conduct must have a direct, substantial and reasonably foreseeable effect on United States domestic or import trade or on the export trade of a person conducting that business in the United States. The qualifying effect must cause or sustain the plaintiff’s own antitrust injury. If coverage rests solely on the export branch, recovery is limited to injury to export business in the United States.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Material application:** The challenged licensing and enforcement concerned manufacture in China. Downstream imports of finished computers by others did not make that restraint import activity. Even assuming a qualifying American price effect, the complaint traced higher prices to the exclusion of Lotes from Chinese production and did not allege how the higher prices enabled or prolonged the exclusion. A common cause of two injuries does not make one the cause of the other.
+
+**Limits and questions not reached:** The Court did not choose between immediate consequence and reasonably proximate cause as the measure of directness. Intermediate manufacturing stages alone do not decide causation.
+
+**Operative remedy or transition:** The federal merits dismissal was affirmed on the second effects requirement.
+
+**Treatment of earlier authority:** *Empagran* requires the domestic effect to give rise to this claimant’s injury and reserved a foreign loss dependent on domestic prices. *Hartford Fire* concerned intended and actual substantial injury in the American insurance market and does not dispense with the causal link to a foreign claimant’s loss.
 
 ### Patent-based tying claims
 
