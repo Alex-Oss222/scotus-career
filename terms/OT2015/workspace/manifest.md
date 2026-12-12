@@ -83,19 +83,19 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-04-04 | OT_2015CHUNK5 | Woods v. Etherton | 15-723 | MERITS | Per curiam decision | Completed: woods-v-etherton_merits_2016-04-04.md | 53 |
 | 2016-04-04 | OT_2015CHUNK5 | Nichols v. United States | 15-5238 | MERITS | Merits decision | Completed: nichols-v-united-states_merits_2016-04-04.md | 54 |
 | 2016-04-04 | OT_2015CHUNK5 | Evenwel v. Abbott | 14-940 | MERITS | Merits decision | Completed: evenwel-v-abbott_merits_2016-04-04.md | 55 |
-| 2016-04-08 | OT_2015CHUNK6 | Rubin v. Padilla + | A140387 | MERITS | Merits decision | Open | 56 |
-| 2016-04-13 | OT_2015CHUNK6 | Green Party of Tennessee v. Hargett + | 14-5435 | MERITS | Merits decision | Open | 57 |
-| 2016-04-18 | OT_2015CHUNK6 | Welch v. United States | 15-6418 | MERITS | Merits decision | Open | 58 |
-| 2016-04-19 | OT_2015CHUNK6 | Franchise Tax Board of California v. Hyatt | 14-1175 | MERITS | Merits decision | Open | 59 |
-| 2016-04-19 | OT_2015CHUNK6 | Hughes v. Talen Energy Marketing, LLC / CPV Maryland, LLC v. Talen Energy Marketing, LLC | 14-614; 14-623 | MERITS | Merits decision | Open | 60 |
-| 2016-04-20 | OT_2015CHUNK6 | Harris v. Arizona Independent Redistricting Commission | 14-232 | MERITS | Merits decision | Open | 61 |
-| 2016-04-20 | OT_2015CHUNK6 | Bank Markazi v. Peterson | 14-770 | MERITS | Merits decision | Open | 62 |
-| 2016-04-20 | OT_2015CHUNK6 | Molina-Martinez v. United States | 14-8913 | MERITS | Merits decision | Open | 63 |
-| 2016-04-22 | OT_2015CHUNK6 | DeMasters v. Carilion Clinic + | 13-2278 | MERITS | Merits decision | Open | 64 |
-| 2016-04-26 | OT_2015CHUNK6 | Heffernan v. City of Paterson | 14-1280 | MERITS | Merits decision | Open | 65 |
-| 2016-04-27 | OT_2015CHUNK6 | Sun-Times Media, LLC v. Dahlstrom + | 14-2295 | MERITS | Merits decision | Open | 66 |
-| 2016-04-28 | OT_2015CHUNK6 | Meshal v. Higgenbotham + | 14-5194 | MERITS | Merits decision | Open | 67 |
-| 2016-05-02 | OT_2015CHUNK6 | Ocasio v. United States | 14-361 | MERITS | Merits decision | Open | 68 |
+| 2016-04-08 | OT_2015CHUNK6 | Rubin v. Padilla + | A140387 | MERITS | Merits decision | Completed: rubin-v-padilla_merits_2016-04-08.md | 56 |
+| 2016-04-13 | OT_2015CHUNK6 | Green Party of Tennessee v. Hargett + | 14-5435 | MERITS | Merits decision | Completed: green-party-of-tennessee-v-hargett_merits_2016-04-13.md | 57 |
+| 2016-04-18 | OT_2015CHUNK6 | Welch v. United States | 15-6418 | MERITS | Merits decision | Completed: welch-v-united-states_merits_2016-04-18.md | 58 |
+| 2016-04-19 | OT_2015CHUNK6 | Franchise Tax Board of California v. Hyatt | 14-1175 | MERITS | Merits decision | Completed: franchise-tax-board-of-california-v-hyatt_merits_2016-04-19.md | 59 |
+| 2016-04-19 | OT_2015CHUNK6 | Hughes v. Talen Energy Marketing, LLC / CPV Maryland, LLC v. Talen Energy Marketing, LLC | 14-614; 14-623 | MERITS | Merits decision | Completed: hughes-and-cpv-v-talen-energy-marketing_merits_2016-04-19.md | 60 |
+| 2016-04-20 | OT_2015CHUNK6 | Harris v. Arizona Independent Redistricting Commission | 14-232 | MERITS | Merits decision | Completed: harris-v-arizona-independent-redistricting-commission_merits_2016-04-20.md | 61 |
+| 2016-04-20 | OT_2015CHUNK6 | Bank Markazi v. Peterson | 14-770 | MERITS | Merits decision | Completed: bank-markazi-v-peterson_merits_2016-04-20.md | 62 |
+| 2016-04-20 | OT_2015CHUNK6 | Molina-Martinez v. United States | 14-8913 | MERITS | Merits decision | Completed: molina-martinez-v-united-states_merits_2016-04-20.md | 63 |
+| 2016-04-22 | OT_2015CHUNK6 | DeMasters v. Carilion Clinic + | 13-2278 | MERITS | Merits decision | Completed: demasters-v-carilion-clinic_merits_2016-04-22.md | 64 |
+| 2016-04-26 | OT_2015CHUNK6 | Heffernan v. City of Paterson | 14-1280 | MERITS | Merits decision | Completed: heffernan-v-city-of-paterson_merits_2016-04-26.md | 65 |
+| 2016-04-27 | OT_2015CHUNK6 | Sun-Times Media, LLC v. Dahlstrom + | 14-2295 | MERITS | Merits decision | Completed: sun-times-media-llc-v-dahlstrom_merits_2016-04-27.md | 66 |
+| 2016-04-28 | OT_2015CHUNK6 | Meshal v. Higgenbotham + | 14-5194 | MERITS | Merits decision | Completed: meshal-v-higgenbotham_merits_2016-04-28.md | 67 |
+| 2016-05-02 | OT_2015CHUNK6 | Ocasio v. United States | 14-361 | MERITS | Merits decision | Completed: ocasio-v-united-states_merits_2016-05-02.md | 68 |
 | 2016-05-05 | OT_2015CHUNK7 | Discount Inn, Inc. v. City of Chicago + | 14-3678 | MERITS | Merits decision | Open | 69 |
 | 2016-05-10 | OT_2015CHUNK7 | Delaware Strong Families v. Attorney General of Delaware + | 14-1887 | MERITS | Merits decision | Open | 70 |
 | 2016-05-16 | OT_2015CHUNK7 | Kernan v. Hinojosa | 15-833 | MERITS | Per curiam decision | Open | 71 |

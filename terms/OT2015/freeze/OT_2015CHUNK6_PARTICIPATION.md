@@ -1,0 +1,31 @@
+# OT2015 chunk 6 participation preflight
+
+At both checks the [neutral projection](../workspace/neutral-projection.md) supplies nine seated Justices in seniority order. All nine in every cell are Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. No vacancy, replacement, recusal or absence is established. Six constitute a quorum and five control judgment. The [neutral packet](../runtime/OT_2015CHUNK6_NEUTRAL.md) supplies the dates. Submission denotes review without a supplied argument date. Each check uses evidence through that milestone.
+
+## Rubin
+
+[Appendices A and B, pp. 1a, 2a and 37a](https://ballot-access.org/wp-content/uploads/2015/07/Rubin-last-stand.pdf#page=27) show that Margulies, Humes and Banke decided A140387 on January 29, 2015. On April 29, during Kruger’s state service beginning [January 5](https://archive.gov.ca.gov/archive/gov39/2014/12/22/news18812/index.html), the Supreme Court of California denied review en banc in S224970. Chief Justice Cantil-Sakauye signed. The [state reply](https://ballot-access.org/wp-content/uploads/2015/04/Siegel-April-2015.pdf) links both numbers.
+
+The order notes no absence or individual vote. Ordinary participation is consistent with [Canon 3B(1)](https://courts.ca.gov/sites/default/files/courts/default/2024-08/ethics_ab1058.pdf#page=6). Personal participation remains unconfirmed. [State procedures III.C–E, IV.G–J and XII–XIII](https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2021-11/iopp07.pdf) permit a four-member quorum, voting in absentia, routine denials and optional recording of denial votes. The [minutes index](https://supreme.courts.ca.gov/case-information/minutes) omits April 2015 and the [docket service](https://appellatecases.courtinfo.ca.gov/search.cfm?dist=0) refused access. No separate individual notation was recovered.
+
+Even ordinary participation in that denial leaves the decision under review entirely the work of the appellate panel. [Camper, 3 Cal. 4th 679, n. 8](https://scocal.stanford.edu/opinion/camper-v-workers-comp-appeals-bd-31456/) establishes that denial of review expresses no merits opinion. Kruger tried no issue before this Court and would review no merits ruling of her own. Nothing established reasonably calls her impartiality into question under [28 U.S.C. §455(a), (b)(1)–(3)](https://www.govinfo.gov/content/pkg/USCODE-2015-title28/html/USCODE-2015-title28-partI-chap21-sec455.htm) or brings the matter within [§47](https://www.govinfo.gov/content/pkg/USCODE-2015-title28/html/USCODE-2015-title28-partI-chap3-sec47.htm).
+
+## Case checks
+
+Applied Part II across predecessors, remands, related filings and counsel at both stages. No same-matter private engagement or representation during either firm association was established. Neither Wilmer lead matches. No OSG argument, party, invitation or amicus role by Kruger surfaced. The [09-958 invitation filing](https://www.justice.gov/sites/default/files/osg/briefs/2010/01/01/2009-0958.pet.ami.inv.pdf) concerns separate Medicaid litigation. No identified OLC advice or request links her to a proceeding here. Unpublished assignments cannot be excluded. Shared clients and overlapping tenure alone establish no ground.
+
+| Matter | Argument or submission | Decision | Earlier and related proceedings checked |
+|---|---|---|---|
+| Rubin | Submission, 9 | 2016-04-08, 9 | State proceedings above. |
+| Green Party | Submission, 9 | 2016-04-13, 9 | [14-5435](https://www.opn.ca6.uscourts.gov/opinions.pdf/15a0136p-06.pdf), Woodruff and Kleinfelter for parties. |
+| Welch | 2016-03-30, 9 | 2016-04-18, 9 | [10-14649](https://media.ca11.uscourts.gov/opinions/pub/files/201014649.pdf), [12-7520 response waiver and counsel](https://www.supremecourt.gov/docketfiles/12-7520.htm) and [15-6418 collateral review](https://www.justice.gov/osg/brief/welch-v-united-states). |
+| Hyatt | 2015-12-07, 9 | 2016-04-19, 9 | [02-42 briefs](https://archive.org/details/micro_IA40385014_0582) and [Nevada counsel](https://nvcourts.gov/supreme/arguments/recordings/franchise_tax_board_vs_hyatt). |
+| Hughes and CPV | 2016-02-24, 9 each | 2016-04-19, 9 each | [Nazarian and PPL invitation](https://www.justice.gov/osg/brief/nazarian-v-ppl-enerty-plus-llccpv-md-llc-v-ppl-energy-plus-llccpv-power-dev-inc-v-ppl) including New Jersey cases and [both Maryland dockets](https://www.justice.gov/osg/brief/hughes-v-talen-energy-mktg-llc-cpv-md-llc-v-talen-energy-mktg-llc). |
+| Harris | 2015-12-08, 9 | 2016-04-20, 9 | Arizona preclearance and 2:12-cv-00894 distinguished from [federal amicus filing](https://www.justice.gov/osg/brief/harris-v-arizona-indep-redist-comm). |
+| Bank Markazi | 2016-01-13, 9 | 2016-04-20, 9 | Peterson judgments and turnover traced in [invitation](https://www.justice.gov/osg/brief/bank-markazi-v-peterson) and [merits brief](https://www.justice.gov/osg/brief/bank-markazi-v-peterson-0). |
+| Molina-Martinez | 2016-01-12, 9 | 2016-04-20, 9 | [13-40324](https://www.ca5.uscourts.gov/opinions/unpub/13/13-40324.0.pdf) and [14-8913 briefs](https://archive.org/details/micro_IA40385016_0589), including Meisler for the government. |
+| DeMasters | Submission, 9 | 2016-04-22, 9 | [EEOC brief](https://www.eeoc.gov/sites/default/files/migrated_files/eeoc/litigation/briefs/demasters.html) by Starr and agency counsel. |
+| Heffernan | 2016-01-19, 9 | 2016-04-26, 9 | [2006 suit and appeal](https://www2.ca3.uscourts.gov/opinarch/141610p.pdf) and [amicus filing](https://www.justice.gov/osg/brief/heffernan-v-city-paterson). |
+| Sun-Times | Submission, 9 | 2016-04-27, 9 | Dahlstrom below. [Federal counsel](https://www.justice.gov/osg/brief/sun-times-media-v-dahlstrom) included McIntosh and Tenny. |
+| Meshal | Submission, 9 | 2016-04-28, 9 | [2009 action and appeal, pp. 1–2](https://www.govinfo.gov/content/pkg/USCOURTS-caDC-14-05194/pdf/USCOURTS-caDC-14-05194-0.pdf). Whitaker argued for the agents with Machen, Collette and Mason on brief. |
+| Ocasio | 2015-10-06, 9 | 2016-05-02, 9 | Fourth Circuit, 750 F.3d 399, [opposition](https://www.justice.gov/osg/brief/ocasio-v-united-states-0) and [merits brief](https://www.justice.gov/osg/brief/ocasio-v-united-states-1). |

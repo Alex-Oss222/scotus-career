@@ -1,0 +1,54 @@
+# October Term 2015 · Chunk 6 validation
+
+**Passed.** All 13 scheduled matters in rows 56–68 were decided between April 8 and May 2, 2016. Both Hughes petitions were decided together. No matter stopped, no new source admission or carryover, and no outstanding issue requiring another instruction on these decisions. Remands are proceedings below. The five added grants retain their lower-court identifiers and use plenary submission. The calendar establishes proper presentation in all 13 matters.
+
+## Sequence and record integrity
+
+The opening trackers are synchronized through June 29, 2015, with the September 21 appointment and circuit order. The starting projections reflected the 59 decisions through April 4. The separate [reading slices](../entering-law/OT_2015CHUNK6.md), numbered case files, [statutory extracts](../entering-law/OT_2015CHUNK6_Statutes.md), [neutral packet](OT_2015CHUNK6_NEUTRAL.md) and [addendum](OT_2015CHUNK6_PREFLIGHT.md) preserve the authorities and record for each event. The force of each passage follows its content, including operative conditions under limits. No same-day event supplied entering law. The [April 8 update](../entering-law/OT_2015CHUNK6_Refresh_57.md) brought Rubin into the Tennessee review. Other comparisons included Montgomery for Welch, Electric Power Supply Association for Hughes, Shapiro and Evenwel for Harris, Musacchio for Ocasio and De La Paz for Meshal. The calendar supplies no later prerequisite for an earlier case.
+
+Scoped contexts separated control, independent modeling, historical reconciliation and assembly. Neutral preparation used the current neutral projection, authorized sources and the published record of prior positions. Separate control review verified the 13 approvals and all 16 issue sections against the grants. At assembly each approved position was rechecked against the effective law, record, grant and relief. Its only discretion was nonmaterial wording. No fallback or change to an approved position was needed.
+
+The [earlier writings addendum](OT_2015CHUNK6_WRITINGS.md) reproduces selections by script from OT1991–2014 public decisions and the available final OT1993–2014 Material Published Noncontrolling Positions blocks. There are 358 case references across the 13 matters, 321 distinct earlier cases and 273 entries with matching continuity material. The render supplies the joins and grounds in OT2006 Wilkie. Its conflicting continuity description is flagged in sections 67 and 68 and supplies no position. Prior writings inform individual inference only.
+
+The [participation check](OT_2015CHUNK6_PARTICIPATION.md) covers both milestones, including Part II screening of representative work. The state appellate panel in Rubin did not include Kruger. The April 29, 2015 en banc denial of review in S224970 gives no individual vote or absence. Her participation in that discretionary act cannot be established. Even ordinary participation in that denial would leave the merits decision entirely the work of the appellate panel. No disqualification is established. Nine Justices sat throughout, quorum six and five required for judgment. No vote, vacancy, opinion form or tie was imported. The short Part I extract went to neutral work and modeling. Part III remained in [control and audit](OT_2015CHUNK6_CONTROL.md). Kruger’s earlier positions on this Court and applicable law support her votes. No later law, later event or historical comparator supplied a Kruger vote.
+
+## Handoffs and reconciliation
+
+The [independent commitments](OT_2015CHUNK6_COMMITMENTS.md) preserve a distinct position, authority and join boundary for each of eight Associates on each matter. Independent work preceded comparator access in a separate reconciliation context. [Reconciliation](OT_2015CHUNK6_RECONCILED.md) preceded opening the corresponding Section II for assembly. All 14 independent installments, including the supplemental assessment in Welch, and all 13 reconciliations were preserved byte for byte in the two cumulative handoffs. Runtime copies match. The intervening comparisons, strongest competing grounds and final joins are recorded by matter. No circulation change required another reconciliation.
+
+The participation search encountered the treatment of Welch’s earlier direct-review petition, a different proceeding from the collateral appeal. It supplied no disposition or lineup for the present matter. A later check identified a gap in the initial account of what Welch had raised. The [neutral procedural supplement](OT_2015CHUNK6_PREFLIGHT_58.md) was validated and separately modeled without the withheld resolution. Published recitations in Welch, 578 U.S. 120, Part II and the dissent’s account and note, support the filing sequence and the references to App. 15a, 20a, 96a–97a and 187a and the Government’s reply at 22. These are reported references. Independent recovery of every original filing is not claimed. No default, extra filing, reconstructed event or merits inference was supplied by a missing source.
+
+The supplemented presentation record changed Thomas’s vote in Welch. Reconciliation also restored his independent retroactivity objection. The other seven Associates expressly accepted reversal with equivalent certification directions. Reconciliation changed Thomas’s conditional damages vote in Hyatt, Sotomayor’s vote in Bank Markazi and Roberts’s vote in Ocasio on their own identified grounds. The unnamed division on Hall supplied no individual position. In Hughes, the supplied description of an injunction and the reported declaration support the same enforcement bar. The decree preserves that bar without adding relief. Harris applies Montiel’s different allocation of proof. Molina-Martinez applies the binding Guidelines regime. Each Record identifies the Justice-specific basis for the departure. No decision expressly displaced a necessary predicate of a later scheduled case.
+
+## Section 8 review
+
+Each signed opinion’s scope, component coalitions and full joins were settled before selection. Each count was taken anew from earlier opinion tables with assignment checks, including earlier Records in this Run. April 19 ran Hyatt then Hughes under the full captions. April 20 ran Bank Markazi, Harris, Molina-Martinez. The sequence is for assignments only. A single author could carry each opinion. The Chief assigned for the components he supported. Kennedy assigned the disputed remand directions in Harris and Molina-Martinez. In Meshal the Chief assigned on both restorations and Ginsburg assigned for the formal vacaturs. The same author could express both.
+
+| Event | Prior counted leads | Author | Component and join check |
+|---|---:|---|---|
+| Rubin | 49 | Stone-Zsela | All nine affirm on access and advancement. |
+| Green Party | 50 | Breyer | Seven on retention, nine on the oath and justiciability. |
+| Welch | 51 | Sotomayor | Seven on presentation and eight on retroactivity, certification and return. |
+| Hyatt | 52 | Kruger | Six on forum authority and seven on parity. Kennedy joins the second conditionally. |
+| Hughes and CPV | 53 | Kagan | Nine on each petition. One opinion counts once. |
+| Bank Markazi | 54 | Ginsburg | Seven sustain turnover. Five join the additional foreign-property reasoning. |
+| Harris | 55 | Thomas | Nine on each disposition. Eight return the initial showing as well as the defense. |
+| Molina-Martinez | 56 | Breyer | Nine on prejudice and eight on the circuit’s remaining discretion. |
+| DeMasters | 57 | Roberts | Nine on both questions and reinstatement. |
+| Heffernan | 58 | Kennedy | Eight reverse. Seven join Part II. The Chief gives a separate conditional remedial direction. |
+| Sun-Times | 59 | Kruger | Nine on coverage, six prescribe intermediate scrutiny and seven sustain the acquisition restriction. |
+| Meshal | 60 | Sotomayor | Six restore seizure and seven restore coercion. Five and six respectively vacate. The Chief would reverse both. |
+| Ocasio | 61 | Stone-Zsela | Six affirm. Breyer joins throughout. The Chief was alone in the pool. |
+
+The 62 counted leads after Ocasio divide six to Stone-Zsela and seven to each Associate. Ten earlier actions do not count. Names, component totals, final joins, assignment eligibility, balance pools, last counted events, mandates and disputed directions reconcile. No controlling proposition requires a common-denominator inference from separate opinions.
+
+## Section 15 negative-statement check
+
+**Passed for all 13 Records.** Reviewed Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action and their underlying directions under §8. No excluded list of unmade findings, unrequested relief or proceedings, redundant disclaimer of a separate position or private join barrier remains. The retained limits identify a question beyond the grant or inadequately raised, relief actually sought or ordered, the continuing force of a judgment or order, or an operative boundary adopted by the controlling opinion. Examples include the scope of acquisition review in Sun-Times, the status of the plan in Harris and the distinct grounds for responsibility in Meshal. Factual and remedial work on return is distinguished from open law. The reasons answer the principal contrary grounds within the actual joins.
+
+## Mechanical verification
+
+- The approved brief split is current. The independent files contain 104 individual assessments plus eight supplemental assessments. The statutory copy check passed for seven matters, 23 extracts and 25 official links. Home-register paths and natural anchors for 312 references in the reading copies resolved, as did workspace paths, the carryover anchor and the Records’ internal handoffs.
+- All 13 natural keys appear in the manifest and ledger. The 130 scheduled events are distinct and in date order. The ledger has 72 Records. The 58 future events and twelve unscheduled carryovers retain their stages. Next is Discount Inn on May 5. The seven continuity blocks and neutral projection agree on law and published noncontrolling positions. The case-list check for a later Miller identifier remains outside this chunk.
+- All 13 lineage lines read Original decision. The generated [Render Input](../render-inputs/OT_2015CHUNK6.md) contains 143 ordered blocks. Each complete Public Projection matches, including Holdings, the Chief Justice’s full surname, remedy and joins. The longest individually headed holding including its heading is 320 words. No public output was generated by this Run.
+- The ledger was rebuilt without history. No hash references required a lookup. The term checker passed with zero warnings on the Holdings volumes, ten split checks, inventory and manifest, six Render Inputs, 72 Records and five earlier outputs. No repository operation, tracker change or term-close publication was performed.
