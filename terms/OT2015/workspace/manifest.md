@@ -68,21 +68,21 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-03-07 | OT_2015CHUNK4 | V.L. v. E.L. | 15-648 | MERITS | Per curiam decision | Completed: v-l-v-e-l_merits_2016-03-07.md | 39 |
 | 2016-03-07 | OT_2015CHUNK4 | Brewer v. Arizona Dream Act Coalition + | 13-16248; 15-15307 | MERITS | Merits decision | Completed: brewer-v-arizona-dream-act-coalition_merits_2016-03-07.md | 40 |
 | 2016-03-07 | OT_2015CHUNK4 | Americold Realty Trust v. ConAgra Foods, Inc. | 14-1382 | MERITS | Merits decision | Completed: americold-realty-trust-v-conagra-foods-inc_merits_2016-03-07.md | 41 |
-| 2016-03-14 | OT_2015CHUNK5 | United States v. Davis + | 12-12928 | MERITS | Merits decision | Open | 42 |
-| 2016-03-21 | OT_2015CHUNK5 | Caetano v. Massachusetts | 14-10078 | MERITS | Per curiam decision | Open | 43 |
+| 2016-03-14 | OT_2015CHUNK5 | United States v. Davis + | 12-12928 | MERITS | Merits decision | Completed: united-states-v-davis_merits_2016-03-14.md | 42 |
+| 2016-03-21 | OT_2015CHUNK5 | Caetano v. Massachusetts | 14-10078 | MERITS | Per curiam decision | Completed: caetano-v-massachusetts_merits_2016-03-21.md | 43 |
 | 2016-03-22 | OT_2015CHUNK4 | Van Hollen v. FEC + | 15-5016; 15-5017 | MERITS | Merits decision | Completed: van-hollen-v-fec_merits_2016-03-22.md | 130 |
-| 2016-03-22 | OT_2015CHUNK5 | Nebraska v. Parker | 14-1406 | MERITS | Merits decision | Open | 44 |
-| 2016-03-22 | OT_2015CHUNK5 | Tyson Foods, Inc. v. Bouaphakeo | 14-1146 | MERITS | Merits decision | Open | 45 |
-| 2016-03-22 | OT_2015CHUNK5 | Sturgeon v. Frost | 14-1209 | MERITS | Merits decision | Open | 46 |
-| 2016-03-22 | OT_2015CHUNK5 | Hawkins v. Community Bank of Raymore | 14-520 | MERITS | Per curiam decision after merits submission | Open | 47 |
-| 2016-03-24 | OT_2015CHUNK5 | Remijas v. Neiman Marcus Group, LLC + | 14-3122 | MERITS | Merits decision | Open | 48 |
-| 2016-03-29 | OT_2015CHUNK5 | Friedrichs v. California Teachers Association | 14-915 | MERITS | Per curiam decision after merits submission | Open | 49 |
-| 2016-03-29 | OT_2015CHUNK5 | Sweeney v. Pence + | 13-1264 | MERITS | Merits decision | Open | 50 |
-| 2016-03-30 | OT_2015CHUNK5 | Luis v. United States | 14-419 | MERITS | Merits decision | Open | 51 |
-| 2016-03-31 | OT_2015CHUNK5 | United States v. Camou + | 12-50598 | MERITS | Merits decision | Open | 52 |
-| 2016-04-04 | OT_2015CHUNK5 | Woods v. Etherton | 15-723 | MERITS | Per curiam decision | Open | 53 |
-| 2016-04-04 | OT_2015CHUNK5 | Nichols v. United States | 15-5238 | MERITS | Merits decision | Open | 54 |
-| 2016-04-04 | OT_2015CHUNK5 | Evenwel v. Abbott | 14-940 | MERITS | Merits decision | Open | 55 |
+| 2016-03-22 | OT_2015CHUNK5 | Nebraska v. Parker | 14-1406 | MERITS | Merits decision | Completed: nebraska-v-parker_merits_2016-03-22.md | 44 |
+| 2016-03-22 | OT_2015CHUNK5 | Tyson Foods, Inc. v. Bouaphakeo | 14-1146 | MERITS | Merits decision | Completed: tyson-foods-inc-v-bouaphakeo_merits_2016-03-22.md | 45 |
+| 2016-03-22 | OT_2015CHUNK5 | Sturgeon v. Frost | 14-1209 | MERITS | Merits decision | Completed: sturgeon-v-frost_merits_2016-03-22.md | 46 |
+| 2016-03-22 | OT_2015CHUNK5 | Hawkins v. Community Bank of Raymore | 14-520 | MERITS | Per curiam decision after merits submission | Completed: hawkins-v-community-bank-of-raymore_merits_2016-03-22.md | 47 |
+| 2016-03-24 | OT_2015CHUNK5 | Remijas v. Neiman Marcus Group, LLC + | 14-3122 | MERITS | Merits decision | Completed: remijas-v-neiman-marcus-group-llc_merits_2016-03-24.md | 48 |
+| 2016-03-29 | OT_2015CHUNK5 | Friedrichs v. California Teachers Association | 14-915 | MERITS | Per curiam decision after merits submission | Completed: friedrichs-v-california-teachers-association_merits_2016-03-29.md | 49 |
+| 2016-03-29 | OT_2015CHUNK5 | Sweeney v. Pence + | 13-1264 | MERITS | Merits decision | Completed: sweeney-v-pence_merits_2016-03-29.md | 50 |
+| 2016-03-30 | OT_2015CHUNK5 | Luis v. United States | 14-419 | MERITS | Merits decision | Completed: luis-v-united-states_merits_2016-03-30.md | 51 |
+| 2016-03-31 | OT_2015CHUNK5 | United States v. Camou + | 12-50598 | MERITS | Merits decision | Completed: united-states-v-camou_merits_2016-03-31.md | 52 |
+| 2016-04-04 | OT_2015CHUNK5 | Woods v. Etherton | 15-723 | MERITS | Per curiam decision | Completed: woods-v-etherton_merits_2016-04-04.md | 53 |
+| 2016-04-04 | OT_2015CHUNK5 | Nichols v. United States | 15-5238 | MERITS | Merits decision | Completed: nichols-v-united-states_merits_2016-04-04.md | 54 |
+| 2016-04-04 | OT_2015CHUNK5 | Evenwel v. Abbott | 14-940 | MERITS | Merits decision | Completed: evenwel-v-abbott_merits_2016-04-04.md | 55 |
 | 2016-04-08 | OT_2015CHUNK6 | Rubin v. Padilla + | A140387 | MERITS | Merits decision | Open | 56 |
 | 2016-04-13 | OT_2015CHUNK6 | Green Party of Tennessee v. Hargett + | 14-5435 | MERITS | Merits decision | Open | 57 |
 | 2016-04-18 | OT_2015CHUNK6 | Welch v. United States | 15-6418 | MERITS | Merits decision | Open | 58 |

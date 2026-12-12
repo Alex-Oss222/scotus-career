@@ -2,7 +2,7 @@
 
 ## Scope and Chronology Cursor
 
-**October Term 2015 through chunk 4.** Forty-five decisions are complete. The latest effective decision is *Van Hollen v. FEC* on March 22, 2016. The next scheduled review is *United States v. Davis*, No. 12-12928, March 14 in chunk 5, followed by *Caetano* on March 21. Both precede *Van Hollen*. March 22 rows 44–47 share its entering baseline. Apply only earlier effective law at each event. No intervening source admission changes that baseline. The September 21 succession and allotment order form part of the opening baseline.
+**October Term 2015 through chunk 5.** Fifty-nine decisions are complete through April 4, 2016, when the Court decided *Evenwel*, *Nichols* and *Woods*. The next scheduled review is *Rubin v. Padilla*, No. A140387, on April 8 in chunk 6. Check participation in California review first. The September 21 succession and allotment order remain in force. No intervening source admission changes the baseline.
 
 The three opening trackers share the **December 11, 2026 edition**. Each is processed through **June 29, 2015**, after all 117 completed OT2014 Court events.
 
@@ -12,7 +12,7 @@ The three opening trackers share the **December 11, 2026 edition**. Each is proc
 
 The divergence date is **October 7, 1991**, when Chief Justice Stone-Zsela replaced Rehnquist. Standing State §1 and the Composition register’s OT1991 reset agree with the governing term instructions. The register also retains earlier OT1992 opening language. It does not change the controlling start date or the OT2015 Court.
 
-The [Full-Term Event Manifest](manifest.md) incorporates the [index](../case-list.md) in its original order and adds a separate [carryover table](manifest.md#unscheduled-carryovers). The ten chunks contain 7, 8, 13, 17, 14, 13, 15, 15, 15 and 13 events in order. 45 reviews are complete. The remaining 85 scheduled matters are open at the merits stage. The first date is 2015-10-05 and the last is 2016-06-27. The 50 grants marked **+** use assigned dates and lower-court dockets. *De La Paz v. Coy / Frias v. Torrez* is one of those grants. Each scheduled matter is properly before the Court on its date regardless of the timing of the decision below. The calendar labels leave the form of action, participation, votes and results open. A per curiam label carries no historical division.
+The [Full-Term Event Manifest](manifest.md) incorporates the [index](../case-list.md) in its original order and adds a separate [carryover table](manifest.md#unscheduled-carryovers). The ten chunks contain 7, 8, 13, 17, 14, 13, 15, 15, 15 and 13 events in order. 59 reviews are complete. The remaining 71 scheduled matters are open at the merits stage. The first date is 2015-10-05 and the last is 2016-06-27. The 50 grants marked **+** use assigned dates and lower-court dockets. *De La Paz v. Coy / Frias v. Torrez* is one of those grants. Each scheduled matter is properly before the Court on its date regardless of the timing of the decision below. The calendar labels leave the form of action, participation, votes and results open. A per curiam label carries no historical division.
 
 Process changes by effective date. Each event takes the law effective immediately before its date, including earlier effective decisions and admitted changes. All decisions released on the same date share that baseline unless expressly dependent. No same-day dependency is supplied. Combine their effects for later dates only. The shared dates across chunks are November 9, December 1 and December 8, 2015, and January 25, March 22, May 23 and June 13, 2016.
 
@@ -536,6 +536,75 @@ The Court summarily reverses the denial of relief, vacates Wearry’s conviction
 
 If Louisiana elects to retry Wearry, the state court must set a prompt trial date and verify before trial that the State disclosed the favorable evidence in time for effective use. If the State does not provide a prompt retrial with timely disclosure, it must release Wearry from custody under this judgment. At retrial the State may contest the defense evidence.
 
+### 2016-03-14 · United States v. Davis
+
+[United States v. Davis, No. 12-12928](../records/united-states-v-davis_merits_2016-03-14.md)
+
+**Affirmed, 9–0.** The carrier records remain admissible and the convictions stand.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+The judgment of the Eleventh Circuit remains in force.
+
+### 2016-03-21 · Caetano v. Massachusetts
+
+[Caetano v. Massachusetts, No. 14-10078](../records/caetano-v-massachusetts_merits_2016-03-21.md)
+
+**Reversed and remanded with directions, 7–2.** Set aside the finding of guilt and any sanctions based on it and terminate the possession charge.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor and Kruger.
+
+**Opposing the direction** — Breyer and Kagan would vacate and remand for the state court to apply the governing standard.
+
+The Massachusetts courts must carry out the directed relief.
+
+### 2016-03-22 · Hawkins v. Community Bank of Raymore
+
+[Hawkins v. Community Bank of Raymore, No. 14-520](../records/hawkins-v-community-bank-of-raymore_merits_2016-03-22.md)
+
+| Disposition | Vote | Supporting | Opposing |
+|---|---|---|---|
+| Affirm summary judgment denying damages and affirmative equitable or declaratory relief. Retain dismissal of the bank’s counterclaims without prejudice under 28 U.S.C. §1367(c)(3). | 5–4 | Stone-Zsela, Kennedy, Thomas, Roberts, Kruger | Ginsburg, Breyer, Sotomayor, Kagan |
+| Vacate the ruling to the extent it forecloses the federal defense to enforcement. | 8–1 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger | Thomas |
+
+PHC’s debt and any independently lawful security remain intact. Neither guarantor receives automatic discharge.
+
+The counterclaims remain dismissed without prejudice. Either guarantor may raise the signature defense if the bank sues to collect.
+
+### 2016-03-22 · Nebraska v. Parker
+
+[Nebraska v. Parker, No. 14-1406](../records/nebraska-v-parker_merits_2016-03-22.md)
+
+**Affirmed, 9–0.** The declaration that the disputed territory remains within the Omaha Reservation stands.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+The parties must use the undiminished boundary in applying the decree.
+
+### 2016-03-22 · Sturgeon v. Frost
+
+[Sturgeon v. Frost, No. 14-1209](../records/sturgeon-v-frost_merits_2016-03-22.md)
+
+**Reversed and remanded, 9–0.** Direct the district court to enter judgment declaring §2.17(e) inapplicable to Sturgeon’s travel on the disputed reach and enjoining the Service from enforcing it against that use.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+The case returns through the Ninth Circuit for entry of the decree.
+
+### 2016-03-22 · Tyson Foods, Inc. v. Bouaphakeo
+
+[Tyson Foods, Inc. v. Bouaphakeo, No. 14-1146](../records/tyson-foods-inc-v-bouaphakeo_merits_2016-03-22.md)
+
+**Affirmed and remanded, 8–1.** Sustain the Iowa class, the federal collective proceeding and the verdict against the present challenge. Return the case for distribution proceedings.
+
+**Supporting** — Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Opposing** — Thomas would set aside the combined award and require renewed certification review and trial.
+
+All nine agree that no worker without a compensable shortfall may recover.
+
+The district court resumes administration under Parts IV and V.
+
 ### 2016-03-22 · Van Hollen v. FEC
 
 [Van Hollen v. FEC, Nos. 15-5016 and 15-5017](../records/van-hollen-v-fec_merits_2016-03-22.md)
@@ -545,6 +614,97 @@ The Court reverses the consolidated judgment in Nos. 15-5016 and 15-5017 and rem
 **9–0. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
 
 On mandate the Court of Appeals must return the case for implementation of the restored judgment. The Commission must administer the statutory duty on the existing deadlines and give regulated speakers accurate guidance without relying on the exclusion. It must use authorized procedures for any replacement rule or necessary protection. The District Court may oversee compliance with its judgment and resolve concrete transition, compliance or protective disputes within its authority.
+
+### 2016-03-24 · Remijas v. Neiman Marcus Group, LLC
+
+[Remijas v. Neiman Marcus Group, LLC, No. 14-3122](../records/remijas-v-neiman-marcus-group-llc_merits_2016-03-24.md)
+
+**Affirmed.** The customers may proceed with their damages action.
+
+| Basis for reinstatement | Supporting | Opposing |
+|---|---|---|
+| Personal fraud with remaining loss, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Exposure shown by the alleged connection to the attacked system, including the cost of responding to that danger, 8–1 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | Thomas, who would vacate and remand this part |
+
+On return the district court must examine each claimant’s connection to the breach and remaining loss, dismiss any claim lacking jurisdiction without prejudice and permit development of exposure, causation and actual loss on the remaining claims. The court must account for reimbursement and mitigation before any award. Recovery for others requires the applicable showing of participation or class certification.
+
+### 2016-03-29 · Friedrichs v. California Teachers Association
+
+[Friedrichs v. California Teachers Association, No. 14-915](../records/friedrichs-v-california-teachers-association_merits_2016-03-29.md)
+
+**Affirmed in part, reversed in part and remanded.**
+
+| Component | Supporting | Opposing |
+|---|---|---|
+| Affirm as to compulsory, substantiated representation costs, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Reverse as to automatic expiration of continuing objections and direct prospective protection, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Affirm as to requiring a first objection to properly disclosed ordinary annual deductions, 5–4 | Ginsburg, Breyer, Sotomayor, Kagan and Kruger | Stone-Zsela, Kennedy, Thomas and Roberts, who would require prior affirmative authorization for all nonchargeable expression |
+
+The Ninth Circuit shall return the case to the district court for declaratory relief and prospective protection against expiration of continuing objections. The district court must apply Part II to the employees’ actual instructions, tailor injunctive relief against the defendants administering deductions to the needs of the plaintiffs and properly represented members, and address the requests for fees and costs.
+
+### 2016-03-29 · Sweeney v. Pence
+
+[Sweeney v. Pence, No. 13-1264](../records/sweeney-v-pence_merits_2016-03-29.md)
+
+**Affirmed, 9–0 on each claim.** Indiana may enforce its prohibition. The claims for an injunction and compensation fail.
+
+**Supporting both dispositions** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+The dismissals conclude the case. The union remains responsible for fair representation of members and nonmembers on equal terms.
+
+### 2016-03-30 · Luis v. United States
+
+[Luis v. United States, No. 14-419](../records/luis-v-united-states_merits_2016-03-30.md)
+
+**Reversal and remand, 7–2.** Reverse insofar as the order permits restraint for equivalent recovery of untainted assets reasonably necessary for retained trial counsel.
+
+**Supporting** — Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger.
+
+**Opposing** — Kennedy and Kagan would affirm.
+
+**Terms of return, 6–3.** Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger require a prompt opportunity to establish the threshold for a focused hearing and the release showing stated in Part III. Stone-Zsela would proceed directly to the hearing on different terms. Kennedy and Kagan would require neither additional proceeding nor release.
+
+The district court must proceed promptly under Part III. Determine the present source and amount of the mixed holdings on the evidence. Upon the required showing, release without delay the lesser of the unmet reasonable fee and the available eligible assets, subject to any independent lawful restraint. Otherwise the counsel claim supplies no release. Preserve the supported remainder within the lawful value limit.
+
+### 2016-03-31 · United States v. Camou
+
+[United States v. Camou, No. 12-50598](../records/united-states-v-camou_merits_2016-03-31.md)
+
+**Affirmed, 9–0.** The Ninth Circuit’s reversal of the denial of suppression stands. Both the evidence obtained by operating the phone on August 1 and the images obtained under the August 5 warrant must be excluded.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+On return Camou may withdraw his conditional guilty plea under Federal Rule of Criminal Procedure 11(a)(2) because he prevailed on the reserved suppression issue. The Government may proceed on lawfully obtained evidence.
+
+### 2016-04-04 · Evenwel v. Abbott
+
+[Evenwel v. Abbott, No. 14-940](../records/evenwel-v-abbott_merits_2016-04-04.md)
+
+**Affirmed, 9–0.** The merits dismissal stands. The requested injunction is denied. Texas may continue to use S172.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+The dismissal concludes the case.
+
+### 2016-04-04 · Nichols v. United States
+
+[Nichols v. United States, No. 15-5238](../records/nichols-v-united-states_merits_2016-04-04.md)
+
+**Reversed and remanded, 9–0.** Set aside the conviction and sentence under 18 U.S.C. §2250 on this count and dismiss the count. End punishment resting on it. Independently lawful custody, supervision and registration obligations remain in force.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+The case returns through the Tenth Circuit for implementation of the dismissal.
+
+### 2016-04-04 · Woods v. Etherton
+
+[Woods v. Etherton, No. 15-723](../records/woods-v-etherton_merits_2016-04-04.md)
+
+**Reversed, 9–0.** The award of habeas relief is set aside. Etherton’s conviction stands against this challenge.
+
+**Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+The Sixth Circuit shall reinstate the District Court’s denial of the writ on the appellate-assistance claim. The mandate leaves only implementation of that direction.
 
 ## Current Law
 
@@ -2223,6 +2383,217 @@ The written record resolves the uses of the evidence. Treating these distinct ch
 
 The settled disclosure rule applies even when the jury heard other reasons to doubt the principal witness. The decisive question is what the defense could have made of all the withheld evidence in the trial as a whole.
 
+### 2016-03-14 · United States v. Davis
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Sotomayor | Stone-Zsela, Ginsburg, Breyer, Kagan and Kruger join throughout. Kennedy, Thomas and Roberts join I and III. |
+| Concurrence in part and in the judgment | Kennedy | Thomas and Roberts join. They would also affirm for failure to prove a search. |
+
+All nine join Parts I and III of Justice Sotomayor’s opinion. Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger join Part II.
+
+**I. Protection for the user’s history.** A person challenging compulsory production of stored location records must show that the actual return, taken together, materially reconstructs an otherwise private history of that person’s movements. That acquisition is a search. Unless a recognized exception applies, a neutral judge must authorize it in advance by a particularized warrant on probable cause supported by oath or affirmation.
+
+Under *Guerrero v. United States*, courts examine the duration, frequency, precision, continuity and gaps in the observations and the places or patterns they reveal. The question is whose movements they disclose. A participant identified Davis as the user of the number ending in 5642 and another phone associated it with his nickname. That evidence establishes the personal connection. As *United States v. Jones* explains, a linked history can itself invade privacy. A continuous four-week account was sufficient there. Neither four weeks nor uninterrupted observation is a prerequisite.
+
+**II. This acquisition required a warrant.** MetroPCS returned timed tower and sector associations for 5,803 calls from August 1 through October 6, 2010. The series revealed recurring areas of presence over more than nine weeks. That pattern allowed the prosecution to relate the bearer’s movements to the robberies. Sector coverage varied, and a call fixed neither an address nor a route to the next call. Those limitations affect the precision of the inference. They do not erase the repeated geographic associations that made this history informative.
+
+*Smith v. Maryland* and *United States v. Miller* concern information conveyed in ordinary transactions. Using the network to connect a call does not voluntarily disclose the resulting private movement history. *United States v. Skinner* involved successive live reports. *Guerrero* applies the protection to the stored series here.
+
+Under 18 U.S.C. §2703(c) and (d), specific and articulable facts giving reasonable grounds to believe the data relevant and material to an ongoing criminal investigation can support production. A judicial order can satisfy the Fourth Amendment if the judge actually grants the particular authority on the constitutionally required showing. The statutory finding here establishes only the lesser determination. Even strong evidence in the application cannot replace the judicial determination of probable cause. No exception appears.
+
+**III. Reliance on the production order.** The Government may use the records because it proved objectively reasonable reliance on actual judicial authorization. Under *United States v. Leon* and *Skinner*, the Government must identify the authority obtained, trace the evidence to execution within it and show why the submission and the order justified reliance when officers acted. Knowing or reckless deception, abandonment of judicial neutrality, a submission plainly lacking factual support or a facially defective order defeats that justification.
+
+The February 2011 application identified four numbers, the kinds of historical data sought and the period. Two accomplices’ statements and DNA evidence from getaway cars gave the magistrate concrete investigative grounds. The order expressly covered this carrier, number, information and date range. The return used against Davis matched it. Nothing suggests deception, surrender of neutrality or an apparent defect making execution unreasonable. The difference between the statutory standard and probable cause did not make reliance on this particular direction unreasonable at the time. Unlike the unauthorized subpoena in *Guerrero*, the officers had and obeyed the judicial direction itself. The possibility of obtaining a warrant could not substitute for it.
+
+- *Guerrero* governs stored histories. The absence of judicial authorization there distinguishes its treatment of admission.
+- *Jones* supplies independent protection for the combined picture of movements.
+- *Smith* retains its rule for dialed numbers.
+- *Miller* retains its rule for bank records voluntarily entrusted in transactions.
+- *Skinner* governs the distinction between warrant authority and reliance on a particular order.
+- *Leon* supplies the objective reliance limits applied here.
+
+A dense, intermittent series can establish a protected history under the existing test. Prosecutors seeking comparable data must obtain constitutionally sufficient process absent an exception. Admissibility depends separately on the authority actually obtained and followed.
+
+### 2016-03-21 · Caetano v. Massachusetts
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Per curiam | Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kruger join throughout. Thomas joins I, II and IV. Breyer and Kagan join I. |
+| Concurrence in part and in the judgment | Thomas | Joins the application in IV under existing law and gives an independent historical reason. |
+| Concurrence in part and dissent in part | Breyer | Kagan joins. Both seek vacatur for first application. |
+
+**I. Review and the state court’s tests.** All nine Justices agree. Caetano challenged the prohibition before trial and objected to renewed filing without sentence. The State’s highest court entertained her appeal and decided the federal question. The operative finding of guilt supplies a concrete injury and the definitive judgment is reviewable under 28 U.S.C. §1257(a).
+
+The Second Amendment protects individual keeping and bearing of arms. Under *District of Columbia v. Heller* and *McDonald v. City of Chicago* that protection applies to Massachusetts through the Fourteenth Amendment’s Due Process Clause. *United States v. Wright* directs attention to the arm and the activity. The constitutional guarantee extends to bearable arms of modern design. Absence at the founding cannot show that an arm is unusual today. Danger alone does not establish the historical exclusion for dangerous and unusual arms. Military suitability is unnecessary because individual defense is itself a protected purpose. Each ground the state court used to exclude the claim fails.
+
+**II. Protected possession.** Stone-Zsela, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor and Kruger agree that the guarantee covers Caetano’s possession of a portable stun device for personal defense outside a supermarket. She obtained it for protection after abuse by a former partner. The conviction rests on possession alone, without a finding of assaultive use or personal disqualification. *Williams v. Maryland* recognizes protection for ordinary defensive bearing in public. The nature of this arm and the activity bring them within that protection. The State cannot require proof of historical military employment as a substitute for examining them.
+
+**III. Degree of interference.** Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kruger apply *Wright* and *Heller II*. Courts measure interference by the practical access the law leaves. An incidental rule that leaves access materially intact receives reasonableness review. A substantial burden requires an important objective, a substantial relationship to that objective and preservation of meaningful access without unnecessary elimination of protected activity. Effective deprivation of ordinary public defense requires a compelling interest and narrow tailoring, including the absence of a comparably effective, materially less restrictive alternative.
+
+The prohibition removes a meaningful defensive choice entirely. That is substantial interference. The record does not establish loss of ordinary defensive access altogether. The substantial-burden standard suffices here. *Heller*’s categorical protection of ordinary functional defensive arms in the home addresses a different setting.
+
+**IV. Failure of justification.** The seven Justices joining Part II agree that the Commonwealth failed to justify this application even under intermediate scrutiny. Preventing assault and detecting misuse are important interests. Difficulty detecting misuse does not explain why the State must criminalize possession by a person in Caetano’s circumstances. The State supplied no substantial connection between that problem and the breadth of the prohibition. Rules directed to harmful conduct or established danger address the risk more directly.
+
+The possibility of other defensive choices bears on severity. Even assuming meaningful alternatives, it cannot establish the necessary fit. The Commonwealth had the opportunity and burden to make that showing. The record settles the conduct punished, and further findings on access could only increase the justification required. The proper remedy is to set aside this conviction.
+
+- *Wright* governs coverage and the State’s justification burden.
+- *Heller* supplies the individual guarantee and its distinct home protection.
+- *McDonald* applies that guarantee to the States.
+- *Williams* supplies the public-defense principle.
+- *Heller II* requires practical assessment of the restriction’s severity.
+
+A modern arm may qualify for protection in ordinary public defense. On a record like this one a State eliminating that choice must at least justify the full reach of its prohibition under intermediate scrutiny.
+
+### 2016-03-22 · Hawkins v. Community Bank of Raymore
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Kruger | Stone-Zsela, Kennedy and Roberts join throughout. Thomas joins I–III. Ginsburg, Breyer, Sotomayor and Kagan join I, II and IV. |
+| Concurring in part and dissenting in part | Ginsburg | Breyer, Sotomayor and Kagan join. Dissent from III. |
+| Concurring in part and dissenting in part | Thomas | Dissents from IV. |
+
+All nine Justices join Parts I and II of Justice Kruger’s opinion. Stone-Zsela, Kennedy, Thomas, Roberts and Kruger join III. All except Thomas join IV.
+
+**I. The lender’s duty.** The bank’s demand exposes the wives to personal loss, giving them a concrete stake. Whether the Act authorizes them to sue is a separate question. The Board could prohibit a creditor from requiring an unnecessary spousal signature, including through a guarantor of a corporate loan.
+
+Section 1691(a) forbids discrimination on grounds including marital status in any aspect of a credit transaction. Under *Brand X* and *City of Arlington*, a court independently determines the limits of the statute, the choice Congress delegated and whether the agency exercised it through authorized binding means with the required process and reasoned support. A lawful choice within that grant controls. Section 1691b(a)(1) directs implementation and authorizes classifications, adjustments and exceptions necessary or proper to serve the Act, prevent evasion or facilitate or substantiate compliance. The Board exercised that authority in Regulation B.
+
+Commercial purpose alone supplies no exemption. Section 1691b(a)(2)–(3) permits exemptions by regulation for classes outside primarily personal, family or household purposes or financial institutions’ business or commercial loans. Exempting a particular type within a class requires an express finding that application would not contribute substantially to the statutory purposes. An exemption lasts at most five years and requires a renewed determination for extension. None covers these loans.
+
+For the signature rule, 12 C.F.R. §202.2(e) includes guarantors, sureties, endorsers and similar parties. Otherwise a bank could require a supporter and then insist on that person’s spouse, imposing the forbidden condition one step removed. That risk exists even when the borrower is a corporation like PHC.
+
+**II. Which signatures a creditor may require.** Under §202.7(d)(1), (5) and (6), if the applicant qualifies for the requested amount and terms under the creditor’s standards, the creditor may not demand another signature except from a genuine joint applicant or under the property rules below. Evidence of joint assets, including a joint financial statement, does not establish joint application. If another person’s liability is necessary under those standards, the creditor may require an acceptable additional obligor. A spouse may volunteer. The creditor cannot insist on the spouse or subject an additional obligor to a requirement forbidden as to the applicant.
+
+Under (2)–(4) the instrument must be necessary, or reasonably believed necessary, under applicable state law for the permitted purpose.
+
+- For unsecured credit based in part on jointly owned property, the co-owner may be required to sign only to make that property reachable at death or default under the law where it lies.
+- For unsecured credit where a married applicant lives in a community-property State or relies on property there, the spouse may be required to make community property available at default only if state law denies the applicant control of enough community property to qualify and separate property is also insufficient.
+- For secured credit a signature may be required to make the offered security available at default. Section 1691d protects requests to create a valid lien, pass clear title, waive inchoate property rights or assign earnings. State property law may bear on creditworthiness. Section 1691(b)(1) allows marital inquiry to determine rights and remedies. Neither permission allows sex or marital status to determine creditworthiness.
+
+Patterson’s deed must be assessed by its own function. The need to reach collateral alone cannot justify personal liability on all assets.
+
+**III. Affirmative claims.** Under §1691a(b) and (d) a person applies directly by requesting an extension, renewal or continuation of credit, the right to incur debt or make purchases with payment deferred or to defer payment of an existing debt. The indirect route concerns use of an existing plan above a previously established limit. A person may request credit for another without receiving the proceeds. A true co-applicant qualifies regardless of label.
+
+The wives rely solely on their guaranties. A promise to answer for PHC may enable the loan, as the dissent emphasizes. Yet a person can answer a bank’s demand for security without asking the bank to grant credit. Neither wife claims a separate request or use of an existing plan above its limit. The phrase covering every aspect of a transaction identifies regulated conduct. It cannot replace the act of applying.
+
+Section 1691a(g) includes valid regulatory requirements among the duties imposed under the Act. Section 1691e separately identifies the claimant. Both damages under (a) and (b) and necessary equitable or declaratory relief under (c) require an aggrieved applicant. Asking for cancellation instead of money leaves that condition in place. *Alexander v. Sandoval* found a bounded equitable action in the particular Title VI scheme. It gives these guarantors no way around Congress’s express restriction.
+
+**IV. Defense to collection.** A signer may defeat enforcement to the extent she proves that the creditor unlawfully required the very promise it asks the court to enforce. Under *Kaiser Steel Corp. v. Mullins*, a court must distinguish such a promise from a lawful obligation associated with a separate violation. Enforcing an unlawfully compelled personal guaranty would give the lender the precise condition federal law forbids. Refusing that demand gives the signer no affirmative recovery.
+
+Dismissal without prejudice leaves the bank free to sue again. That is why the categorical rejection cannot remain conclusive against the wives. In any collection proceeding the court must consider compulsion as to each undertaking and modification, the bank’s underwriting requirements, voluntary participation and any authority to obtain a property signature. The signatures alone do not settle those facts.
+
+- *Brand X* governs the force of a lawful delegated choice.
+- *City of Arlington* requires independent review of the boundary of that delegation.
+- *Sandoval* remains specific to the statutory basis for private enforcement there.
+- *Kaiser Steel* applies to the prohibited undertaking itself.
+
+Protection under the signature rule can extend beyond the class entitled to sue. A guarantor relying on the promise alone may invoke the rule defensively upon proof of prohibited compulsion.
+
+### 2016-03-22 · Nebraska v. Parker
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Thomas | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+All nine Justices join both holdings of the Court.
+
+**Congress retained the boundary.** Only Congress can reduce an Indian reservation. The choice must be clear. The Act of August 7, 1882, ch. 434, 22 Stat. 341, authorized sales for the Omaha Tribe’s account. It left the western lands, including Pender, within the reservation. Under 18 U.S.C. §1151(a), land inside that boundary remains Indian country despite the issuance of private patents.
+
+*Solem v. Bartlett* gives greatest weight to what Congress directed. No particular formula is essential. The railroad line identified parcels to survey and sell. The Tribe would receive the proceeds as purchasers paid. Congress thus provided for the disposition of title on the Tribe’s behalf. It did not restore the area to the public domain as in *Hagen v. Utah*, or take a comprehensive surrender in exchange for a fixed obligation to pay regardless of resale as in *South Dakota v. Yankton Sioux Tribe*. The difference matters because a sale to an individual can change who owns a parcel without changing the reservation around it.
+
+The 1854 and 1865 treaty transactions show how a relinquishment could be expressed in dealings with this Tribe. The negotiations and circumstances of the later opening give reason to expect extensive settlement. That expectation is consistent with sale within the reservation and supplies no clear additional disposition of territory.
+
+**Evidence after enactment.** Later treatment may help resolve uncertainty about what Congress enacted. It receives less weight than the text and contemporary circumstances and cannot supply the missing congressional decision. If the evidence still leaves doubt, the boundary survives.
+
+Pender’s predominantly non-Indian population and long reliance on state and local institutions give the challengers their strongest practical argument. Those developments would also be expected after sales for the Tribe’s benefit. Even long exercise of local authority cannot itself diminish the reservation. *City of Sherrill v. Oneida Indian Nation* separates the existence of a right from the availability of particular equitable relief. The grant concerns the boundary alone. It leaves authority over individual licensees and any equitable defense to enforcement outside this decision.
+
+- *Solem* supplies the order of inquiry and the requirement of clear congressional intent.
+- *Hagen* retains the force it gave an operative restoration to the public domain.
+- *Yankton Sioux* retains the force it gave a comprehensive cession and unconditional purchase.
+- *Sherrill* governs equitable limits within its remedial setting.
+
+The statutory sale for the Omaha Tribe left reservation status unchanged. Later settlement is evidence of congressional intent only to the extent it sheds light on the enactment.
+
+### 2016-03-22 · Sturgeon v. Frost
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Stone-Zsela | Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+All nine Justices join the Court’s opinion.
+
+**The boundary and the property within it.** A rule that applies by virtue of membership in the National Park System can reach only those interests that Congress included in the Alaska unit. Its nationwide reach does not enlarge the unit.
+
+Under §§102(1)–(3) and 103(c), 16 U.S.C. §§3102 and 3103(c), identify the land, water or interest in question. Only public lands within the exterior line count as part of the unit. In Alaska that requires United States title to the particular interest after December 2, 1980. Congress excluded Statehood Act selections tentatively approved or validly selected, other federal confirmations, valid selections or grants to the Territory or State, and unconveyed Native Corporation selections under the Alaska Native Claims Settlement Act unless invalidated or relinquished. Lands described in §19(b) of that Act are also excluded.
+
+Property conveyed to the State, a Native Corporation or a private person at any time is protected from regulations that apply solely to public lands in these units. If the owner wishes to convey, the Secretary may acquire the property according to law. It then becomes part of the unit for administration.
+
+The Ninth Circuit read the protection as confined to Alaska-specific rules. But a national rule may depend entirely on park status wherever it operates. Extending it to other parks or naming both categories of land cannot confer the power Congress tied to inclusion. Otherwise the Service could obtain by drafting the very authority Congress provided for upon acquisition.
+
+**The federal water interest.** A reserved right to use water can support protection of the particular interest held. That right alone does not make an entire navigable river federal public land. Under *PPL Montana v. Montana*, title to the bed of a navigable reach ordinarily passed at statehood. Navigability and Alaska’s title to this bed are agreed. Federal power over navigation is distinct from ownership.
+
+*Winters v. United States* recognizes implied reservation of necessary water. *Cappaert v. United States* and *United States v. New Mexico* tie the right to the water necessary for the reservation’s primary purposes. Even assuming that right qualifies as a federal interest here, the Government identifies no withdrawal, reduction in flow or interference with any reserved use attributable to this passage. The amount needed for the preserve cannot change the outcome. The limited interest supplies no authority for this prohibition.
+
+**Boating authority.** The general boating grant, formerly 16 U.S.C. §1a–2(h), now 54 U.S.C. §100751(b), operates on or in relation to waters within System areas. It includes waters subject to federal jurisdiction and requires rules complementary to, and consistent with, Coast Guard authority. The jurisdictional reference leaves the System-area condition intact.
+
+As *City of Arlington* and *FERC v. Electric Power Supply Association* require, the Court identifies the statutory limits of agency power and the activity actually regulated. Congress’s specific Alaska provision determines the extent of the System area here. Sturgeon’s passage falls outside the asserted park authority even accepting the Government’s account of its interest. That resolves both defenses to relief on the undisputed facts. The Service must allow this use subject to navigation laws that apply independently of park status.
+
+- *PPL Montana* governs bed title, distinct from regulatory power.
+- *Winters* supplies the implied water-right principle.
+- *Cappaert* ties protection of a reserved supply to the reservation’s needs.
+- *New Mexico* confines the implied right to primary purposes.
+- *City of Arlington* requires independent identification of the statutory grant.
+- *FERC* requires applying the grant to the actual regulated activity.
+
+In Alaska the particular public interest held within the line determines the reach of unit regulation. A generally applicable federal power can support regulation on its own terms. The park boating grant depends on inclusion in the System.
+
+### 2016-03-22 · Tyson Foods, Inc. v. Bouaphakeo
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Ginsburg | Kennedy, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. Stone-Zsela joins I–IV. Thomas joins I and the entitlement rule in IV. |
+| Concurrence | Roberts | Joins throughout. Explains the constitutional and practical obstacles to distribution. |
+| Concurrence in part and dissent in part | Thomas | Joins the compensation and no-recovery rules. Dissents from sustaining the proceedings and award. |
+
+Justice Ginsburg writes for the Court. All nine join I. All except Thomas join II–IV, and Thomas also joins the first paragraph of IV. Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join V.
+
+**I. What the worker must prove.** Under 29 U.S.C. §207 a covered employee must show compensable work exceeding forty hours in an actual workweek and a shortfall after crediting pay for that work. Overtime requires at least one and a half times the regular rate. The Iowa claim likewise depends on wages owed.
+
+Under *IBP v. Alvarez* and *Integrity Staffing Solutions v. Busk*, changing gear counts as principal work when intrinsic to the productive activity and indispensable to performing it. An employer’s insistence alone cannot establish that connection. Walking between the first and last principal activities falls within the continuous workday. Section 254(a) ordinarily excludes travel to and from work and preliminary and concluding activities outside those limits. Section 254(b) preserves coverage to the extent provided by an applicable express contract term, written or unwritten, or a consistent custom or practice at the establishment.
+
+**II. Representative evidence.** A group may use a study to the extent each worker could reasonably rely on it to prove that worker’s own claim. The question is what the observations prove about the individuals, not whether the evidence takes the form of an average.
+
+Where the employer’s records are inadequate, *Anderson v. Mt. Clemens Pottery* requires workers to show uncompensated work and give a just and reasonable basis for inferring its extent. The employer may supply precise figures or negate that inference. Approximation addresses missing time records. The workers retain the burden of establishing an overtime violation. Ordinary evidence of comparable tasks can establish the time worked, including whether the week passed forty hours.
+
+The experts made 744 observations and separately estimated 18 minutes for fabrication workers and 21 for kill-department workers. The estimates measure the very changes and walks missing from the records. The shared work within each department connects those observations to other employees performing it. Timesheets and pay credits then locate the effect in particular workweeks. Variations in gear could defeat an inference for a worker with materially different tasks. Tyson could challenge the matches, the observations and each individual’s hours and compensation. The proof here allows such testing without requiring a worker to have been personally timed. It differs from replacing disputed employment decisions with the success rate of other people’s claims.
+
+**III. Common adjudication.** For the Iowa class the judge must determine whether the prerequisites of Rule 23(a) are met, including a material question capable of a common answer. Under Rule 23(b)(3) common issues must predominate and class treatment must be superior to available alternatives. Members receive notice and an opportunity to opt out.
+
+Under *Wal-Mart Stores v. Dukes* and *Comcast v. Behrend*, the judge must resolve factual disputes about the model’s capacity to establish loss attributable to the challenged practice, even when they overlap the merits. Admission of expert testimony does not settle that issue. Once capacity is established, how persuasive the common proof is remains for trial. That distinction follows *Amgen*.
+
+The task match, departmental separation and ability to combine the estimates with individual records establish common capacity here. Unlike the model in *Comcast*, these estimates isolate the disputed work. Its compensability and the common reconstruction predominate over individual calculations. Repeating the same proof in thousands of suits offers no advantage over manageable common treatment with individual defenses preserved.
+
+For the federal collective action, §216(b) independently requires employees to be similarly situated. Additional employees become parties by filing written consents, as *Genesis HealthCare* explains. Comparable tasks, the same pay practice and shared departmental evidence justify collective consideration among consenting workers.
+
+**IV. Recovery and distribution.** Only a worker for whom the proof establishes a compensable shortfall may receive back pay. The 212 workers with no loss on the employees’ own model must receive zero. The remainder must establish their own qualifying weeks. Membership alone supplies no entitlement.
+
+The smaller lump-sum verdict does not identify the minutes the jury allowed for either department. Reducing every worker’s dollars proportionately could pay someone whose adjusted time never crossed forty hours. Disagreement over who was responsible for the verdict form resolves neither eligibility nor amount.
+
+Before disbursement the district court must require the employees to submit a schedule supported by the study, timesheets, prior credits and a reasoned reading of the verdict. Hear the parties, make findings and hold disputed sums pending proof. The court must protect absent members and consider preserved objections affecting Tyson’s own obligations, including further exposure. Redistribution within fixed liability alone shows no added monetary burden on Tyson. No plan has yet been tested. The general verdict alone supplies no basis to retry damages now.
+
+**V. Failure of allocation.** If the workers cannot identify lawful recipients and amounts consistently with the verdict, the court must withhold unsupported payments and consider appropriate relief against the affected award. A judge cannot reconstruct the jury’s findings by choosing time values merely because they produce the same total. If a new trial proves necessary, determinations may be preserved only to the extent they are genuinely separable. Interdependent issues must be tried together.
+
+- *Alvarez* identifies the endpoints of the continuous workday.
+- *Busk* supplies the test for an integral and indispensable task.
+- *Mt. Clemens* permits reasonable reconstruction subject to contrary proof.
+- *Dukes* requires genuine common proof and protects individual defenses.
+- *Comcast* requires attribution to the certified practice.
+- *Amgen* distinguishes a common merits contest from a fact necessary to certification.
+- *Genesis HealthCare* supplies the written-consent rule for collective participation.
+
+Representative proof is available on its individual evidentiary merits. The court must determine common capacity and each procedure’s prerequisites independently. A successful common case still requires a verdict-supported basis for each payment.
+
 ### 2016-03-22 · Van Hollen v. FEC
 
 | Writing | Author | Joins and scope |
@@ -2308,6 +2679,334 @@ Here the report identifies qualifying sources of the spender’s funds. It attri
 - *Sorrell v. IMS Health Inc.* retains its requirement that a selective restriction on commercial use of prescribing data fit the privacy interest asserted.
 
 Under §30104(f)(2)(F), the Commission may require neither an earmark for a particular advertisement nor a donor’s purpose to finance electioneering communications as a class once a contribution otherwise qualifies. The statute continues to determine which receipts qualify. The Commission may clarify receipt and account classifications and reporting procedures within its delegated powers. Even a fuller explanation cannot cure the statutory defect. Ordinary administrative review and the existing burdens for electoral disclosure and protective relief continue to govern.
+
+### 2016-03-24 · Remijas v. Neiman Marcus Group, LLC
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Roberts | Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger join throughout. Thomas joins I and II, including the judgment on personal fraud with remaining loss. |
+| Concurrence in part and dissent in part | Thomas | Alone. Disagrees with III and would vacate and remand as to claims dependent on the inference from potential exposure. |
+
+All nine Justices join Parts I and II. Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join Part III, which also speaks for the Court.
+
+**I. What the customer must show.** At filing, each claimant must have an actual or impending personal injury fairly traceable to the challenged conduct and likely to be relieved by the particular remedy sought. A substantial, objectively supported risk of impending misuse of the claimant’s own card can supply injury before a fraudulent charge posts.
+
+Under *Steel Co.* the court must settle its authority under Article III before resolving contested liability. *Lujan* requires support appropriate to the stage of litigation. On this facial challenge the court accepts well-pleaded facts and draws reasonable inferences in the customers’ favor. At summary judgment the customer must support disputed elements with specific evidence tied to the account.
+
+*Clapper v. Amnesty International USA* permits an inference of impending exposure from proof of the means and likely reach of a collection practice. *Klayman v. Obama* requires a connection to the individual even when the operation is extensive. The connection can be shown by circumstances. An unexplained weakness in security, without credible evidence of acquisition or use, would require other grounds for anticipating harm.
+
+**II. Present loss, causation and relief.** Personal fraud that leaves a customer with uncompensated loss supports a claim for damages. Time reasonably spent restoring an account or incremental expense reasonably incurred to prevent misuse can itself constitute present injury if the threat has objective support independent of the precautions.
+
+*Laidlaw* recognized a concrete burden when a reasonable concern changed how people used a river. *Monsanto* recognized costs of protection against a demonstrated route of contamination. Under *Clapper* the same distinction separates a burden imposed by a real danger from a cost a plaintiff incurs solely out of apprehension.
+
+Frank alleges fraud on the joint account identified in a notice to her husband. Farnoush alleges fraud after using the retailer’s services. In the setting of the reported attack, the misuse alleged is precisely the danger created by exposing card information. The thieves’ intervention therefore fits the alleged causal chain. Other breaches could explain a particular charge. That possibility bears on proof and leaves the pleaded connection plausible.
+
+Repaying a charge can make the customer whole for that debit while leaving time lost and protective costs unpaid. A monitoring offer matters to the extent it actually meets a need for protection. Compensation would relieve the remaining burdens. A threat alone does not explain how damages would avert it. Prospective protection requires a continuing personal danger likely to be reduced by the requested order.
+
+**III. The inference from this attack.** A customer plausibly linked to the payment information targeted in a theft can rely at the pleading stage on actual fraudulent use of cards in that set to show a substantial personal risk. The allegations here support that inference and allow the customers to pursue compensation for the resulting disruption and reasonable precautions.
+
+Neiman Marcus reported an attack on payment information from July through October 2013. About 350,000 cards were potentially exposed. About 9,200 were used fraudulently. Remijas used her card at the chain during the attack. Kao received notices from the retailer and her bank identifying compromise of her card. The allegations of Frank and Farnoush further illustrate the connection between affected transactions and the harm feared.
+
+The size of a group alone would present the problem in *Summers*, where the evidence failed to connect an identified member to a threatened activity. Here the customers identify transactions or notices linking their accounts to the very process attacked. The successful fraud supports an inference both that the thieves could obtain usable information through that process and that they would exploit it. The individual card next selected may be uncertain. Requiring confirmation of access to each card before drawing that inference would deprive evidence of how the theft worked of its ordinary force. Mere patronage apart from a link to the affected processing would supply no such inference.
+
+The offer of a year’s monitoring corroborates the retailer’s assessment of exposure. The retailer reported no compromise of Social Security numbers or birth dates. Precautions against identity theft more generally require independent factual support.
+
+- *Steel Co.* continues to require resolution of jurisdiction before disputed liability.
+- *Lujan* supplies the elements of standing and the changing demands of pleading and proof.
+- *Clapper* applies to threatened card misuse and precautions independently justified by that threat.
+- *Klayman* permits circumstantial proof specific to the claimant and requires separate support for each remedy.
+- *Friends of the Earth v. Laidlaw* supports recognizing a present burden caused by a reasonable response to danger.
+- *Monsanto v. Geertson Seed Farms* supports recognizing precautions against an identified means of exposure.
+- *Summers v. Earth Island Institute* continues to bar substitution of group size for an individual connection.
+
+A targeted payment breach followed by misuse within the affected set can support standing for customers who plausibly connect their own cards to that exposure. The requirements of personal injury, traceability and likely redress remain in force at each stage.
+
+### 2016-03-29 · Friedrichs v. California Teachers Association
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Sotomayor | Ginsburg, Breyer, Kagan and Kruger join throughout. Stone-Zsela, Kennedy, Thomas and Roberts join I and II. |
+| Joint dissent in part | Stone-Zsela, Kennedy, Thomas and Roberts | All four join throughout. They would reverse on III as well. |
+
+All nine Justices join Parts I and II. Ginsburg, Breyer, Sotomayor, Kagan and Kruger join Part III, which also speaks for the Court.
+
+**I.A. Compulsory representation costs.** The Court retains *Abood v. Detroit Board of Education*. In ordinary public employment, when the majority’s chosen representative must fairly represent the whole bargaining unit, the First Amendment permits the State to require each nonmember’s substantiated, proportionate share of negotiating and administering employment terms the public employer can bind itself to provide.
+
+The teachers face deductions and a continuing renewal requirement under California’s arrangement, Cal. Gov’t Code §3546. They preserved both legal challenges by seeking prompt judgment on the pleadings. An order governing deductions can relieve the threatened burden now. In the second program in *Harris v. Quinn*, by contrast, the workers had rejected representation and a charge depended on future events.
+
+Teachers can reasonably regard bargaining over salaries as a choice about the public budget. The subsidy burdens expression even though employees remain free to disavow the union, speak for themselves and petition officials. What justifies sharing the expense is the representative’s independent obligation to negotiate and administer employment terms fairly for everyone. Voluntary support might keep an organization in business while leaving those who volunteer to bear the cost of serving all. California may secure orderly bargaining and distribute that necessary cost among those the union must serve. In *United Foods*, a benefit to producers from the very promotion they had to finance supplied no independent collective function.
+
+The boundary turns on the function performed. Negotiating the school employer’s binding salary terms differs from campaigning to influence public spending. *Harris* recently applied that distinction. Established bargaining arrangements rely on it. Allocation can be contested, but the rules for distinguishing and testing charges make the boundary workable. The pleadings supply no basis for finding those protections unworkable or for upsetting the settled arrangements.
+
+**I.B. The permissible share and protection of disputed money.** For every charge the union must show a connection to collective bargaining or contract administration, justification by orderly representation and fair sharing of its costs, and no significant additional burden on expression. Political and unrelated advocacy must be excluded from the compulsory share.
+
+Under *Lehnert* even a prospect of higher wages cannot alone turn a public appropriations campaign into bargaining. The union must allocate and document mixed and affiliate costs. *Locke* permits a fair share of pooled litigation only if the subject would be chargeable locally and the arrangement gives this unit a reasonable expectation of comparable help. If challenged the union must substantiate access and the proportion charged. Affiliation or the hope of a useful precedent alone is insufficient. Reciprocal protection has value even in a year without local litigation and requires neither an exact return nor guaranteed payment on demand.
+
+Under *Hudson* the union must give an adequate advance explanation with verification sufficient to evaluate the allocation, offer prompt impartial review and protect reasonably disputed amounts in interest-bearing escrow pending decision. Known nonchargeable sums must come out of the compulsory share in advance. A refund with interest would still let the organization use an objector’s money temporarily for contested speech. Under *Miller*, offering private arbitration does not require an employee who never agreed to it to exhaust that procedure before suing. The pleadings present the validity of the system. The amount attributable to any individual expense lies outside those questions.
+
+**II. A continuing objection survives the annual notice.** An employee’s effective general objection to paying for nonchargeable speech continues across collection years. The collecting parties must honor its terms, including any express time limit, withdrawal or superseding instruction. Silence at an annual deadline alone cannot end it.
+
+*Gibson* protected a general objector to compulsory bar spending against repeated demands to identify particular causes. *Knox* preserved an existing objection when the union announced a new assessment. Once opposition is known the organization has the information needed to protect the employee. A new estimate calls for a new explanation. The need to calculate a new amount supplies no reason to presume the employee has changed instructions. California’s renewal practice would let an overlooked deadline authorize the very use the teacher had opposed. The defendants must give effect to continuing objections before further deductions.
+
+For a separate electoral assessment through the public payroll, *Knox* requires fresh notice of the amount and political purpose and each nonmember’s affirmative authorization in advance. Even an employee silent at the annual notice must assent. A second chance to object is insufficient.
+
+**III. The first objection.** For an ordinary annual collection the First Amendment permits the union to collect the disclosed nonchargeable share from a nonmember who has expressed no objection, if the union provides the safeguards in Part I and a timely, informed opportunity to object before collection. An effective general objection suffices to bar that use.
+
+*Street* required dissent under the Railway Labor Act. *Abood* allows the ordinary fee system to ask employees to make opposition known. The employee identifies the wish to withhold support. The union must do the work of distinguishing and justifying charges. One objection reaches the whole nonchargeable share and can remain in force. These protections make the employee’s choice effective before the money can be used.
+
+The dissent correctly observes that an annual date cannot turn silence into affirmative consent. The question is when affirmative consent is indispensable. An ordinary assessment allocates an existing annual budget which includes the cost of representation the employee must share. Full advance disclosure permits the employee to exclude the rest in one step. A distinct electoral levy adds a new demand on wages for a political project outside that ordinary allocation. *Knox* protects employees against enlistment by default in that separate undertaking even upon fresh notice. The objection procedure for the disclosed annual allocation protects dissent without requiring a declaration of support from every employee who has never objected. *Davenport* leaves States free to insist on affirmative permission for electoral uses of compulsory fees.
+
+- *Abood* remains controlling for ordinary public employment, including its distinction between shared representation costs and speech an objector cannot be made to finance.
+- *Harris* supplies the employer’s authority to bind itself, the representative’s duty and the limits on charges. Its dismissal where no fee was imminent remains intact.
+- *United States v. United Foods* continues to require a justification independent of the expression financed. Fair representation supplies it here.
+- *Lehnert v. Ferris Faculty Association* supplies the three conditions on charging representation costs.
+- *Locke v. Karass* continues to require a chargeable local subject and substantiated reciprocal access to pooled litigation services.
+- *Chicago Teachers Union v. Hudson* governs advance explanation, protection of disputed sums and prompt neutral review.
+- *Air Line Pilots Association v. Miller* preserves access to federal court for employees who never agreed to private arbitration.
+- *Gibson v. Florida Bar* extends to the attempted annual expiration of continuing objections in public employment.
+- *Knox v. SEIU* retains its fresh notice and affirmative authorization rule for separately imposed electoral assessments.
+- *Machinists v. Street* retains its statutory dissent rule and informs the distinction between initial and repeated objections.
+- *Davenport v. Washington Education Association* preserves state authority to demand affirmative consent for electoral spending.
+
+The ordinary annual system must give employees an informed chance to object before collection and may act on silence only in the absence of an effective objection. A continuing objection binds the collecting entities across annual cycles. Compulsory representation costs and special electoral assessments remain subject to their distinct requirements.
+
+### 2016-03-29 · Sweeney v. Pence
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Kagan | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger join throughout. |
+| Concurrence | Stone-Zsela | Joins the Court and adds a ground concerning economic regulation. |
+
+All nine Justices join each holding of the Court.
+
+**Review of Indiana’s restriction.** The courts may decide this facial challenge to state enforcement. The State has definitively barred the payment condition. The union may challenge the resulting burden without first seeking compensation unsuccessfully in state court.
+
+*Marquez* assigns a dispute alleging only a statutory violation in a union’s handling of a security clause to the National Labor Relations Board in the first instance. Here the question is the State’s power to prohibit the clause itself. The law fixes what Indiana will allow private parties to agree to. Under *Forseth* and *Kurtz* that final decision permits consideration of the taking claim.
+
+**Employment conditioned on a fee.** Section 14(b) preserves state power to forbid making or applying an agreement that requires a worker to pay the union to obtain or keep a job. That power reaches a fee confined to the worker’s fair share of collective bargaining, contract administration and grievance expenses. It does not reach a voluntary payment independent of job security.
+
+Sections 8(a)(3) and 14(b) address the same condition of employment. The former allows a qualified exception to the general prohibition of employment discrimination based on union membership. Under *NLRB v. General Motors*, the enforceable obligation under that exception is financial. The employee can decline formal membership. *Marquez* makes clear that use of the statutory term in an agreement leaves all limits on enforcement in place, including those against misleading notice and collection of unauthorized charges.
+
+The union says a nonmember paying only for required services has assumed less than the burden of a member paying full dues. That is true, but *Communications Workers v. Beck* limits what can be exacted of an objector to the cost of representation in the first place. The reduced fee therefore performs the very function federal law permits a compulsory membership term to perform. *Retail Clerks v. Schermerhorn* reads the reserved state power to cover the equivalent financial condition. Restricting that power to full dues or formal membership would leave the federally enforceable obligation largely beyond its reach. Indiana may prohibit the condition even when the allocation is exact.
+
+**Property and responsibility for the service.** The opportunity to obtain a future compulsory fee by agreement creates no vested right to that fee where Congress has reserved the State’s power to forbid it. Independently, even treating the union’s labor and resources as property, Indiana takes none of that property by closing this means of financing services federal law requires.
+
+The Fifth Amendment protects property against uncompensated public acquisition. In *Horne* the government obtained control over goods the owners had to surrender. The union identifies no accrued debt, fund or other existing asset transferred under Indiana’s law. Its stronger contention is that a worker may consume the union’s services at the union’s expense. The expense is real. But §9(a) makes the majority’s choice the exclusive bargaining representative for all employees in the unit. Federal law attaches to that authority the duty of fair representation, including fair treatment of nonmembers’ grievances. Indiana directs no service of its own by denying an agreement to collect for that work on pain of losing employment.
+
+The possibility of giving up the representative’s role would not by itself establish consent to a taking. Nor does the value of exclusive status have to match the cost of serving nonmembers. Exclusivity explains the source and reach of the duty. With no acquisition attributable to Indiana, the question of valuing that authority as compensation never arises.
+
+- *Marquez v. Screen Actors Guild* preserves the difference between lawful contract language and enforcement, and the Board’s initial role in a separate claim of unlawful union conduct.
+- *Forseth v. Village of Sussex* retains finality and dispenses with prior unsuccessful state compensation litigation.
+- *Kurtz v. Verizon New York* applies that distinction once the challenged action is definite.
+- *NLRB v. General Motors* supplies the limited financial meaning of compulsory membership.
+- *Communications Workers v. Beck* defines the permissible compulsory share for an objecting nonmember.
+- *Retail Clerks v. Schermerhorn* reaches the fee equivalent even when the sum is reduced to the cost of representation.
+- *Horne v. Department of Agriculture* governs compelled delivery of existing goods. A restriction on future financing entails no comparable transfer here.
+
+A State exercising its §14(b) power may leave private workers free to decline even a representation fee without losing employment. The federal duty to serve the unit continues. That combination alone creates no state compensation obligation.
+
+### 2016-03-30 · Luis v. United States
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Roberts | Thomas, Ginsburg, Breyer, Sotomayor and Kruger join throughout. Stone-Zsela joins I and II. |
+| Concurring in part and dissenting in part | Stone-Zsela | Would require the focused hearing now and apply a different allocation on disputed tracing. |
+| Dissent | Kennedy | Would affirm the restraint on its merits. |
+| Dissent | Kagan | Would affirm under controlling precedent. |
+
+Justice Roberts delivers the Court’s opinion. Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger join Parts I and II. Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger join Part III.
+
+**I. Authority to preserve equivalent property.** Under 18 U.S.C. §1345(a)(2), when a person disposes of or alienates property obtained from or traceable to a covered federal health-care offense, or intends to do so, the Attorney General may seek an injunction against that conduct or a restraint reaching property of equivalent value. The Government must substantiate its statutory ground, the required dissipation or intent and the value to be preserved. The substitute itself need have no connection to the offense.
+
+*United States v. Bollin* limited 21 U.S.C. §853(e) to the property identified there. Possible later substitution under §853(p) could not supply the omitted pretrial power. Section 1345 expressly supplies it here. The evidence of fraud and dissipation supports a genuine preservation interest. The statute authorizes a judicial choice within its bounds. It neither transfers ownership nor commands a total freeze. Reading out equivalent property to avoid the constitutional question would defeat the express grant.
+
+**II. Counsel of choice.** The Sixth Amendment forbids a pretrial restraint for equivalent recovery to the extent it deprives the accused of the use of her own untainted property reasonably necessary to pay a willing, available and qualified trial lawyer of her choice. Under *United States v. Gonzalez-Lopez* the right protects the choice itself. It carries the means indispensable to exercising it with one’s own property. Ordinary admission rules, disqualification for actual or serious potential conflicts and reasonable trial management remain applicable under *Wheat v. United States*. Appointing a competent substitute cannot restore the lost choice.
+
+*United States v. Monsanto* and *Caplin & Drysdale v. United States* permit preservation of property subject to forfeiture because of its connection to the offense. An expectation of compensation for victims gives the Government no corresponding present claim superior to the accused’s right to use independent assets for this purpose. That distinction rests on what supports the claim to the particular property. It does not require a final adjudication of title before trial.
+
+Spending the proceeds first may make recovery harder, as the dissents argue. But neither the order of spending nor the interchangeability of money creates a criminal source for remaining lawful property. Congress may address dissipation by preserving equivalent value within constitutional limits. A larger anticipated recovery cannot overcome the right once lawful source and necessity are established. The categorical refusal to consider those facts was error.
+
+**III. Hearing and burdens on return.** A substantial, specific showing that identified property under continuing civil restraint may be legitimate and is needed to retain counsel entitles the accused to prompt adversary review of source and actual need. *United States v. Farmer* requires timely testing while the opportunity to hire counsel survives. Under *Mathews v. Eldridge* the cost of an erroneous denial and the value of examining mixed holdings justify a focused hearing that preserves the Government’s interest during the inquiry.
+
+The stipulation establishes that unrelated revenue entered some accounts and real estate. It settles neither the surviving amount nor the need for these assets. The unverified compilation of $15 million in past non-Medicare receipts cannot establish current balances. Counsel gave no proposed fee. The past hearing addressed fraud and dissipation. Luis must have a prompt opportunity to supplement that record. The stipulation makes the source issue real but does not alone establish the preliminary showing of need. On a sufficient showing the court must hear the disputed matters promptly.
+
+For release under *Farmer*, Luis must prove by a preponderance that she owns the particular assets, they are untainted, continued custody as proceeds or traceable property lacks probable cause, and she actually needs those assets to retain counsel. She must establish a real opportunity to retain the lawyer, a reasonable fee and the shortfall after other available resources. The Government may contest each element. Evenly balanced proof fails on an element she must establish.
+
+That burden concerns release for counsel. The Government must independently justify the restraint and show probable cause for each connection it claims to the offense. Under *Kaley v. United States*, the indictment settles probable cause for the charged conduct, not the source of each dollar. Luis need not disprove the offense, dissipation or equivalent value. Failure to prove need cannot sustain an otherwise unjustified order.
+
+- *Bollin* remains a construction of §853’s narrower preservation power.
+- *Monsanto* continues to govern pretrial restraint of forfeitable proceeds.
+- *Caplin & Drysdale* preserves the limit on paying counsel from forfeitable assets.
+- *Gonzalez-Lopez* protects actual choice of retained counsel.
+- *Wheat* preserves the court’s authority over qualifications and conflicts.
+- *Farmer* supplies the preliminary threshold, prompt process and civil release burden, applied here to the claim for access to equivalent property.
+- *Mathews* informs the timing and scope of factual review.
+- *Kaley* separates offense probable cause from the required showing for each asset.
+
+A claim for equivalent value must yield to established need for legitimate defense funds. The preliminary hearing showing, the civil burden for access and the Government’s independent burden to justify restraint remain distinct. Ultimate forfeiture burdens are unchanged.
+
+### 2016-03-31 · United States v. Camou
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Kennedy | Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+All nine Justices join each holding of the Court.
+
+**The automobile exception stops at the device.** Probable cause to search a readily mobile vehicle permits officers to search places and physical containers inside that can conceal the object sought. That authority can permit securing a phone as evidence. Operating the phone to retrieve concealed digital information is a separate Fourth Amendment search, ordinarily requiring a prior warrant particularly describing the search and issued by a neutral judge on probable cause supported by oath or affirmation.
+
+Assume the truck was readily mobile and the agents had the probable cause they claim. Under *Maryland v. Dyson* the agents need show no further urgency for a physical search. Securing the occupants and gaining control of the truck therefore do not settle the question. *Ross* measures permissible physical scope by the object of the search. Under *Acevedo* that rule applies when probable cause focuses on a container inside the car. *Houghton* applied it to a detached purse capable of concealing the drugs sought, despite the passenger’s ownership.
+
+The Government reasons that a phone can contain evidence just as a purse can. A call or photograph might indeed prove what happened in the truck. But finding a physical object within the space the officers may search and making a device disclose a record are different acts. Operating the phone gains access to an archive of communications and images whose scope bears little relation to the space the handset occupies. Even probable cause to think relevant records will be there establishes a reason to seek judicial authority. It does not extend the vehicle exception to that archive.
+
+Under *Riley* and *Wurie*, lawful custody permits a physical safety inspection and observation of what a screen already exposes to lawful view. Retrieving stored information on a basic handset and doing so on a smartphone require the same separate justification. Here the agent operated Camou’s phone to open stored calls, videos and photographs.
+
+**Arrest and emergency.** Neither the arrest nor an emergency justified this access. A search of the passenger compartment incident to a recent occupant’s lawful custodial arrest must be contemporaneous and must rest on actual reach at the time of search or an objectively reasonable belief that the compartment holds evidence of the arrest offense. Emergency access to digital information requires a specific imminent threat of serious harm or loss of evidence before a warrant can reasonably be obtained and must stay within that need.
+
+Under *Gant* the secured occupants lacked access. About eighty minutes had passed before the agent searched the phone. That investigation was no longer contemporaneous with the arrest. Even a timely search for offense evidence in the cab could have justified securing the handset under *Flores-Lopez* without authorizing its operation.
+
+The limited authority in *Ortiz* and *Hurtado* covers contemporaneous retrieval of numerical messages on a numerical pager carried on the person at arrest. The arrest-scene operation in *Flores-Lopez* extended only to displaying the carried phone’s own number. The device here came from the cab, and the agent later examined its files.
+
+As *Riley* explains, the general possibility of remote erasure or encryption gives no reason to think particular evidence will be lost before process is available. Officers can retain the phone and, when practicable, isolate it from the network. The record identifies no immediate danger requiring access during the period the device was secure.
+
+**Reliance and exclusion.** The law governing a case still on direct review determines whether the search was lawful. To obtain admission based on reliance on precedent, the Government must trace the evidence to conduct specifically authorized by authority binding in the jurisdiction when officers acted and establish objectively reasonable reliance on that authority. It has failed to do so for the August 1, 2009 search.
+
+*Riley* and *Wurie* govern this review. Their later date leaves the inquiry into reliance in 2009 intact. Under *Pineda-Moreno* and *Katzin* the Government must identify permission for the act that produced the evidence. *McCane* requires attention to whether any circuit authority still governed under this Court’s law on that date. The Government identifies no binding permission for this delayed retrieval. An analogy to a physical container, uncertainty in the decisions and an investigator’s own belief cannot take its place.
+
+The Government invokes deterrence under *Herring*. There the Court required exclusion even though an arresting officer relied on another police employee’s mistaken report of an active warrant. Here the investigator made the decision to open the files himself. Excluding what that deliberate step disclosed bears directly on the choice whether to seek authority before searching. In *United States v. Davis* the officers obtained a judicial order before acquiring the records and reasonably followed its terms. The first search here preceded any order.
+
+**The later images.** A warrant obtained through the unlawful discovery supplies no independent source for the same evidence. The Government must show that the earlier search neither prompted the decision to seek the warrant nor supplied information material to its issuance. The August 5 application fails both requirements.
+
+Under *Murray*, the discovery of the images prompted the application. Removing what the agent learned by operating the phone leaves no demonstrated independent probable cause for those images. The judicial act of issuing the resulting warrant thus continued the same chain. Under *Wong Sun* the passage of four days with no intervening independent event here leaves the connection intact.
+
+Under *Nix* the Government could also establish by a preponderance of the evidence that lawful investigation would inevitably have disclosed the images. The possibility of an earlier warrant application fails to show that lawful discovery would have occurred. An inventory theory under *McCane* requires proof both of lawful impoundment and of discovery through the standardized inventory procedure officers actually would have used. Nothing shows such a course leading to these files. An inventory recording the handset’s presence would reveal only the device. The warrant evidence must also be suppressed.
+
+- *United States v. Ross* continues to limit physical search locations by the object sought.
+- *California v. Acevedo* preserves the physical search rule for a container in the vehicle when probable cause centers on that container.
+- *Wyoming v. Houghton* remains controlling for capable detached physical containers despite passenger ownership.
+- *Maryland v. Dyson* dispenses with additional urgency for a supported search of a readily mobile vehicle.
+- *Riley v. California* governs separate authority for concealed phone data and the emergency limit.
+- *United States v. Wurie* distinguishes lawful observation from operation to retrieve stored information. That distinction applies to a phone taken from a vehicle.
+- *Arizona v. Gant* governs the two grounds for searching the compartment incident to arrest.
+- *United States v. Ortiz* and *United States v. Hurtado* retain their confined rule for numerical pagers carried at arrest.
+- *United States v. Flores-Lopez* preserves the distinction between a carried phone’s own number at arrest and the custody of a phone found in a vehicle.
+- *United States v. Pineda-Moreno* separates the law on direct review from authority binding when the search took place.
+- *Katzin v. United States* requires specific permission for the act producing the evidence.
+- *McCane v. United States* requires still-effective precedent for reliance and proof of actual inventory practices for inevitable discovery.
+- *Herring v. United States* continues to require exclusion of the direct fruits of the police warrant error there. An investigator’s own unsupported retrieval presents a direct occasion for deterrence.
+- *United States v. Davis* preserves admission on reasonable reliance on actual prior judicial authority.
+- *Murray v. United States* requires independence in both the decision to apply and the basis for issuance.
+- *Wong Sun v. United States* governs whether later events broke the connection to unlawful discovery.
+- *Nix v. Williams* requires proof that lawful discovery would have occurred.
+
+The automobile exception permits physical searches within its existing limits. Retrieving concealed phone data requires a warrant or an independent exception that covers the access undertaken. The established rules of reliance, independent source, intervening events and inevitable discovery govern admission.
+
+### 2016-04-04 · Evenwel v. Abbott
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Thomas | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+All nine Justices join Justice Thomas’s opinion.
+
+**Review of the voters’ own assignments.** Voters who plausibly allege that the challenged lines give them a smaller share in electing their own representative, and that a new map could relieve the disparity, may obtain judicial review of the population measure. Under *Alabama Legislative Black Caucus v. Alabama*, the injury must be personal. These voters identify their own districts, compare the voting populations and attribute the difference to S172. A redraw could alleviate that difference. Whether the Constitution entitles them to that relief is a manageable question of law.
+
+Under 28 U.S.C. §2284, three judges must hear a constitutional challenge to statewide legislative apportionment unless the claim is wholly insubstantial, obviously frivolous or clearly foreclosed. *Shapiro v. McManus* distinguishes that exception from failure on the merits. *Chen v. City of Houston* addressed a city council. It left a substantial question about requiring two measures for a state senate. The voters needed no expert map to plead it. The required panel’s merits dismissal denied the injunction and is directly reviewable under §1253.
+
+**Equality of representation.** The Equal Protection Clause permits a State to apportion its legislature by substantially equal numbers of residents. The State need not also equalize eligible voters, even where disparities in voting populations are substantial and simultaneous equalization is feasible.
+
+*Reynolds v. Sims* requires substantial population equality in both houses of a state legislature. In *Chen* the Court held that a city could count all residents despite differences in citizen voting-age population. Its reason applies with equal force here. Senators legislate for all who live in their districts. Children and noncitizens live under those laws, seek assistance from their representatives and rely on public services. Counting residents gives approximately equal numbers of people a representative to answer those needs.
+
+The constitutional practice of apportioning the House by persons while separately addressing restrictions on voting illustrates the distinction between those represented and those entitled to vote. Section 2 of the Fourteenth Amendment concerns allocation among States. It supports the compatibility of a resident count with equal protection without prescribing the measure a State must use internally.
+
+The appellants are right that a voter in a larger electorate has a smaller numerical share in selecting the senator. *Gaffney v. Cummings* recognized that population and electorate can differ. *Burns v. Richardson* sustained the particular registration measure there by examining its relation to a permissible population distribution. Neither makes electorates a compulsory second measure. The possibility of meeting a second goal cannot turn a permissible representational choice into a violation. Registration omits eligible nonregistrants and citizenship and age estimates miss other voting qualifications. Even accepting the asserted disparities in full, the claim fails. The validity of a plan based exclusively on eligible voters lies outside this appeal.
+
+**Application to S172.** Courts must identify the permissible population base before testing departures from equality within it. The maximum deviation is the spread between the largest positive and negative percentage departures from the ideal. Under *Voinovich v. Quilter* a spread exceeding ten percent requires the State to show that a rational policy actually and consistently explains the deviations and that they remain within constitutional bounds. Under *Montiel v. Davis* a spread below ten percent alone fails to establish a violation.
+
+The appellants’ figures show an 8.04 percent spread in total population. Differences in voter counts cannot replace that measure to trigger the State’s burden. A smaller spread remains open to proof of arbitrary or discriminatory weighting. Where a violation turns on improper purpose, proof that the purpose was a substantial or motivating factor puts the burden on the State to show by a preponderance that it would have made materially the same decision without that purpose. The challenge here rests solely on the choice of measure.
+
+- *Alabama Legislative Black Caucus* requires an individual connection to the challenged assignment.
+- *Shapiro* distinguishes the three-judge requirement from the merits.
+- *Reynolds* continues to require substantial equality in state legislative apportionment.
+- *Chen* now governs the same representational choice for state legislative districts.
+- *Gaffney* recognizes the difference between resident and voting populations.
+- *Burns* retains its limited approval of the measure examined there.
+- *Voinovich* supplies the justification requirement for deviations above ten percent.
+- *Montiel* supplies the complementary rule for smaller deviations and the independent purpose inquiry.
+
+A State using resident population may defend that choice on representation of the entire constituency. Equality within the chosen lawful measure and any independently alleged discrimination remain separate inquiries.
+
+### 2016-04-04 · Nichols v. United States
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Kruger | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan join throughout. |
+
+All nine Justices join both holdings of Justice Kruger’s opinion.
+
+**Where and when to report.** Under the Sex Offender Registration and Notification Act in force at the time of this move, a registrant who leaves a State and retains no residence, employment or student status there has no federal duty to update that State solely because it was the former residence.
+
+Section 16913(a) of Title 42 requires current registration in each jurisdiction where the person resides, is employed or studies. Under §16911, residence turns on a home or habitual living. Initial registration also includes the jurisdiction of conviction if different from the jurisdiction of residence. That addition applies only at the initial stage.
+
+Under §16913(c) a registrant changing name, residence, employment or student status must appear in person within three business days after the change in at least one jurisdiction involved under subsection (a) and supply all required changes. The receiving jurisdiction must immediately transmit the information to the others where registration is required. A continued job or course of study can keep a former home State on the list.
+
+Kansas was involved in the move in ordinary speech. But Congress tied involvement to subsection (a), which asks about present connections. The update period runs after the change. Treating the old registration as an additional connection would turn a direction to keep current registrations accurate into a continuing duty to return to a former jurisdiction. Requiring notice before departure would also change the time Congress allowed.
+
+Nichols left Kansas to live in the Philippines. He retained no home, habitual residence, work or student status in Kansas. The Philippines falls outside the jurisdictions defined in §16911. The resulting gap can leave Kansas with stale information. That consequence cannot create another place of personal appearance or replace governmental transmission with an advance departure duty.
+
+**The federal offense.** Section 2250(a) requires a federal registration obligation, the applicable federal connection and a knowing failure to register or update as federal law requires. A connection sufficient for federal prosecution cannot by itself supply a missing duty.
+
+*Carr v. United States* requires, on the interstate-travel route for a state offender, an existing federal duty, then qualifying travel and then knowing default. The travel need not have an evasive purpose. *Reynolds v. United States* addresses when the duty first attaches for those convicted before enactment. Nichols’s federal conviction supplies the independent connection under §2250(a)(2)(A). As *United States v. Kebodeaux* illustrates for military convictions, that route does not require interstate travel. It still requires an actual federal default.
+
+Because Kansas ceased to be a reporting jurisdiction for Nichols, the charged omission fails as a matter of law. A separate state requirement cannot supply the federal element. Congress’s February 2016 provision concerning foreign-travel information postdates the move and cannot supply it either. The grant covers only the former-state duty. The petition’s delegation question and any independent destination obligation lie outside it.
+
+- *Carr* preserves the statutory sequence for the interstate branch and the need for an existing federal duty.
+- *Reynolds* preserves the distinct inquiry into antecedent coverage.
+- *Kebodeaux* illustrates a conviction-based connection independent of travel.
+
+The former reporting rule uses present statutory connections after the change. A move abroad cannot sustain a §2250 conviction on the sole theory that the former State remained involved because the move began there.
+
+### 2016-04-04 · Woods v. Etherton
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Lead | Per curiam | Kennedy, Thomas, Breyer, Roberts and Kagan join throughout. Stone-Zsela, Ginsburg, Sotomayor and Kruger join Parts I and II only. All nine join the judgment. |
+
+All nine Justices join Parts I and II of the Court’s opinion. Part II suffices for reversal. Part III gives a second, independently sufficient ground joined by Justices Kennedy, Thomas, Breyer, Roberts and Kagan.
+
+**I. The state decision under review.** When a state court rejects a federal claim on the merits, 28 U.S.C. §2254(d) bars a federal writ unless the decision contradicts or unreasonably applies clearly established federal law as determined by this Court, or rests on an unreasonable determination of fact in light of the state evidence. A reasonable rejection of either element of ineffective assistance defeats relief.
+
+The Ionia County Circuit Court distinguished the claims omitted on direct appeal from the claim that counsel was ineffective in omitting them. On November 30, 2009, it decided the latter on both performance and prejudice. The reasoned ruling and the ensuing denials of leave in 2010 show that discretionary review ended with that merits ruling in place. Under *Greene v. Fisher* and *Cullen v. Pinholster*, we use this Court’s holdings in force on November 30 and the evidence then before the state judge.
+
+Under *Williams v. Taylor*, a conflicting rule or an opposite result on materially indistinguishable facts would satisfy the first clause of §2254(d)(1). Michigan applied the governing standard to this record. The dispute concerns the legal effect of the evidence. Even crediting Etherton’s account of the uses of the tip, the state ruling rests on a supportable view of the facts under §2254(d)(2). Under *Harrington v. Richter*, room for fair-minded disagreement about the application of the governing law defeats relief. That later decision explains federal review. The constitutional measure remains this Court’s holdings in 2009. A freestanding decision on the tip’s admissibility on direct review falls outside the question of appellate representation presented here.
+
+**II. Prejudice on appeal.** Even assuming a confrontation violation and deficient advocacy at trial and on appeal, Michigan could reasonably reject prejudice from both omissions together. Under *Strickland v. Washington*, Etherton had to show a reasonable probability of a different appellate result, enough to undermine confidence in the outcome even if the chance fell below half.
+
+Under *Crawford v. Washington*, *Davis v. Washington* and *Hammon v. Indiana*, courts ask objectively whether the statement principally substituted for testimony when made and separately whether the prosecution used it for its truth. An anonymous report of two men transporting cocaine in a white Audi could prompt police action. Explaining the stop would not license use of an untested testimonial accusation to prove possession.
+
+Without an objection, Michigan required plain error, a clear or obvious error affecting substantial rights, ordinarily by affecting the outcome. Correction then remained discretionary for conviction of an actually innocent person or serious harm to the fairness, integrity or public reputation of proceedings. On the trial-counsel claim, assume a timely objection would have removed the accusation. Would a different verdict have been reasonably probable?
+
+Three witnesses conveyed one account, including recorded material. In rebuttal the prosecutor stressed the match with the discovery. The qualified instruction left room for concern that the jury could use the report as corroboration. That could suggest joint knowledge. Pollie had been alone in the car, handled the package and secured a favorable plea. The jury knew his opportunity and incentive to shift blame.
+
+Yet Pollie described Etherton showing him the cocaine and recounting the purchase. Police recovered 125.2 grams beneath an empty snack bag in the driver’s door. That location and firsthand account bore on Etherton’s knowledge. The caller never said which man knew of or handled the package. A reasonable judge could retain confidence in the verdict without that corroboration and reject prejudice on both appellate routes.
+
+**III. Selection of issues.** Michigan could independently find that Etherton failed to prove deficient performance on appeal. Under *Jones v. Barnes* and *Strickland*, counsel may select among plausible arguments. The defendant must overcome the presumption of professional competence by showing that the choice fell outside the range of reasonable advocacy when made. Section 2254(d)(1) also allows the state court room for reasonable judgment in applying that standard.
+
+The repetition, recording and rebuttal gave counsel substantial reason to consider a challenge. Under *Crawford*, when the prosecution uses a testimonial assertion for its truth, the Sixth Amendment requires the speaker’s appearance for adequate cross-examination unless the prosecution shows both unavailability and an adequate prior opportunity for cross-examination or establishes an exception recognized at the founding. Agreement with other evidence cannot replace confrontation.
+
+But the report described travel under way and invited immediate action. A lawyer could reasonably doubt that its character as a substitute for testimony would be clear enough to establish plain error. The separate challenge to trial counsel’s omission avoided the need to show obvious error but required showing unreasonable trial advocacy and a reasonable probability of a different verdict under *Strickland*. Even allowing the strongest objection, counsel could rate the prospect of establishing that prejudice as slight given the evidence of knowledge independent of the caller. These difficulties bear on the value of both points at the time of selection. They support the state ruling without attributing an unreported strategy to either lawyer.
+
+- *Williams v. Taylor* (Terry Williams) preserves the distinct inquiries into conflict with established law and objectively unreasonable application.
+- *Greene v. Fisher* fixes the legal benchmark at the last merits decision on this claim.
+- *Cullen v. Pinholster* confines review under §2254(d)(1) to the evidence before the deciding state court.
+- *Harrington v. Richter* sustains a defensible state application of either element of ineffective assistance and requires assessment of prejudice on the whole record.
+- *Strickland v. Washington* governs both the professional choice and the probability of a different lawful outcome.
+- *Jones v. Barnes* preserves counsel’s authority to select appellate issues even among arguments with merit.
+- *Crawford v. Washington* requires confrontation for testimonial assertions used for their truth, subject to its historical exceptions.
+- *Davis v. Washington* directs attention to what information served an immediate need when the speaker supplied it.
+- *Hammon v. Indiana* illustrates the distinct evidentiary function of an account obtained to establish a completed crime.
+
+Existing law governs. Courts assessing an omitted appellate issue must consider its prospects under the review actually available. Here both avenues depended on the effect of one accusation. Its repeated use could bolster a witness even though the witness and the physical evidence supplied the distinct proof of knowledge that made the state court’s assessment reasonable.
 
 ## Material Published Noncontrolling Positions
 
@@ -2605,15 +3304,59 @@ He joins the full decision in No. 15-15307 and offers a second ground for affirm
 
 **Justice Thomas, dissenting.** The State should have full briefing and argument before this Court reverses. The incremental force of the withheld evidence calls for close comparison with the entire trial even though the record needs no separate evidentiary hearing. If required to decide now, he would affirm. As in his dissents in *Smith* and *Kyles*, he would measure the additional impeachment against what the jury already knew. The defense had exposed Scott’s inconsistencies. Suspected recruitment, hopes of favorable treatment and doubt about particular acts can coexist with an accurate account of Wearry’s participation. Weighing those points together with the alibi and the other incriminating evidence, he finds confidence in guilt intact and would leave the conviction and sentence in force.
 
+### 2016-03-14 · United States v. Davis
+
+**Justice Kennedy, joined by Thomas and Roberts, concurring in part and in the judgment.** The claimant bears the burden under *Guerrero*. Even this many calls establish frequency more readily than they establish what private movements the sectors disclose. Variable areas and the gaps between observations leave the geographic connections insufficiently demonstrated. *Jones* involved a linked course of travel and a distinct physical intrusion. Under *Smith* and *Miller* ordinary carrier transactions remain available absent the further showing. The three would affirm on that additional ground and join the Court’s independent reliance holding under *Skinner*.
+
+### 2016-03-21 · Caetano v. Massachusetts
+
+**Justice Thomas, concurring in part and in the judgment.** The constitutional text and the personal defensive tradition recognized in *Heller* supply an independent reason for relief. The Commonwealth identifies no historical basis for excluding this ordinary defensive possession. Other options cannot supply that basis. He joins the application of binding law without endorsing a general scale of scrutiny.
+
+**Justice Breyer, joined by Kagan, concurring in part and dissenting in part.** The state court used invalid exclusions. Under *Wright*, *Woollard* and *Heller II*, the state court should first assess present ordinary use, the actual range of alternatives, and evidence of distinctive risk. Personal defensive purpose alone does not answer those questions. They would vacate and require application of the corresponding level of justification if coverage is established, allowing the conviction to stand only if the activity falls outside protection or the Commonwealth meets its burden.
+
+### 2016-03-22 · Hawkins v. Community Bank of Raymore
+
+**Justice Ginsburg, joined by Breyer, Sotomayor and Kagan, concurring in part and dissenting in part.** The statute requires a direct application, not receipt of the money. A person who undertakes personal liability directly with the lender to secure an extension participates in applying for that credit. Under *Brand X* the Board’s express classification and anti-evasion power permits it to recognize that participation for this practice. Section 1691a(g) incorporates the resulting duty and §1691e supplies the action. That reading enforces the statutory remedy within its bounds as *Sandoval* requires. The four would reverse and remand to examine each wife’s undertaking, any violation, actual loss, the statutory basis for punitive relief against a private creditor and the necessity of equitable relief. They would return the dependent dismissal for reconsideration.
+
+**Justice Thomas, concurring in part and dissenting in part.** He would affirm throughout. The dismissal leaves no collection judgment to review. *Kaiser Steel* concerned a promise itself prohibited by law. Whether the asserted wrong in obtaining a signature also makes the precise promise unenforceable should await an actual demand for judicial enforcement.
+
+### 2016-03-22 · Tyson Foods, Inc. v. Bouaphakeo
+
+**Justice Roberts, concurring.** Article III requires personal injury before an individual may obtain judicial relief. *Dukes* and *Comcast* require evidence connecting the challenged practice to that injury. The estimates here could support an individual claim. But different combinations of reduced estimates can produce the same total and shift different workers below forty hours. The verdict might therefore resist any lawful allocation. The opportunity to test the schedule and obtain relief if the problem proves insoluble is essential to his join.
+
+**Justice Thomas, concurring in part and dissenting in part.** *Mt. Clemens* permits estimation of amount after liability is shown. Ordinary proof could establish a particular worker’s hours from genuinely comparable observations. Under *Dukes* and *Comcast*, however, the proponent had to demonstrate that comparability despite the different gear routines within each department. The number of observations and a shared pay policy do not show it. Variations can determine liability itself. The error defeats predominance and manageability, affects both proceedings and cannot be repaired by dividing the award. He would set it aside, reassess Rule 23 and §216(b) separately, consider supported narrower groups or separable issues and require trial on a lawful basis.
+
 ### 2016-03-22 · Van Hollen v. FEC
 
 **Chief Justice Stone-Zsela, concurring in part and in the judgment.** He joins I–III and V and both judgments. Applying *State Farm* and *Fox*, he joins the standard in IV and finds the 2007 reasons as stated inadequate. The expense of recording receipts leaves unanswered the cost of determining purpose. Accurate reporting could separate financial support from endorsement. Particular protection could address actual risks while preserving information about pooled support. He would rely independently on those omissions only after confirming against the entire contemporaneous record that the Commission supplied no adequate explanation addressing them. If the record supplies that connection, he would reject the alternative ground. The statutory violation alone requires the full relief ordered in both appeals.
 
 **Justice Kennedy, joined by Justices Thomas and Roberts, concurring in part and in the judgment.** They join I–III and V and both judgments. In their view the agency’s reasons meet ordinary review if one assumes power to draw this line. The evidence of overlapping union obligations and varied nonprofit income supports a practical judgment that wider identification would be expensive. A reader may take a name on a report about an electoral message as a sign of approval, even if the form distinguishes general gifts. That risk can deter support before a contributor can show particular harm. The Commission could infer that naming only those who gave for electioneering would reduce those burdens despite the resulting loss of information. In their view *State Farm* and *Fox* permit that judgment without a comparative study of tracking intent, using existing records or refining the reports. A sufficient explanation cannot create the authority Congress withheld.
 
+### 2016-03-24 · Remijas v. Neiman Marcus Group, LLC
+
+**Justice Thomas, concurring in part and dissenting in part, alone.** He agrees that the suit may proceed for adequately alleged personal fraud leaving an uncompensated burden. Under *Summers* and the substantial-risk inquiry in *Clapper*, he would require facts showing why this card was likely accessed, remained usable and faced impending selection. Actual compromise identified by notice or comparable evidence could suffice before any charge. A warning of possible exposure and fraud on other accounts leave those steps uncertain. Precautions cannot cure that uncertainty. He would vacate reinstatement for claims depending on that inference and remand for examination of the facts alleged for each account.
+
+### 2016-03-29 · Friedrichs v. California Teachers Association
+
+**Chief Justice Stone-Zsela and Justices Kennedy, Thomas and Roberts, jointly dissenting in part.** They join Parts I and II and would reverse on Part III. Under *Abood* and *Harris* the duty of fair representation justifies compelled payment only for the substantiated cost of that work. When that justification ends, using public payroll authority to transfer wages for expression requires the employee’s permission. *Davenport* permits a State to demand consent for electoral uses. *Knox* requires it for a special electoral assessment. The four would extend that protection to every nonchargeable expressive deduction. The same advocacy can be financed by adding it to an annual budget. Neither predictability nor an opportunity to object establishes assent. The union can separate the compulsory amount and accept a continuing voluntary instruction for the rest.
+
+They would require the collecting entities to substantiate the allocation and informed authorization after disclosure of purposes and amount or ascertainable share. Assent may cover recurring payments within its terms while effective. Going beyond those terms, expiration or lawful revocation requires fresh assent before further collection. They would direct a declaration and an injunction before the next covered deduction against the defendants administering collections for the plaintiff teachers and association members properly represented, to the extent needed for complete relief. *Hudson* would continue to protect challenges to the claimed representation share.
+
+### 2016-03-29 · Sweeney v. Pence
+
+**Chief Justice Stone-Zsela, concurring.** He joins the Court and would also reject the taking claim under *Penn Central*. Indiana regulates a prospective employment term in a field Congress expressly left open to contrary state policy. The loss of compulsory financing has real economic consequences, but there is no sound investment-backed expectation of perpetual access to that arrangement. The union retains voluntary dues and the benefits of collective representation. The economic impact, limited basis for reliance and character of this general regulation defeat the facial claim on that additional ground.
+
+### 2016-03-30 · Luis v. United States
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting in part.** The stipulated unrelated inflow and the claim to funds for counsel cross *Farmer*’s preliminary threshold. He would order the focused hearing immediately. Accepting the stipulation, he would require Luis to prove by a preponderance the legitimate amount still available and the unmet reasonable fee. The Government could contest both. Under *Kaley* it would have to support continued restraint of disputed proceeds by tracing them. He would not additionally require Luis to disprove probable cause for that custody. He would promptly release the smaller proved amount.
+
+**Justice Kennedy, dissenting.** *Monsanto* allows protection of a supported prospect of recovery before title is final. Section 1345 expressly covers equivalents. The showing of dissipation, value limit and completed adversary hearing supply a lawful independent basis of the kind *Farmer* preserves. A preservation order that limits resources differs from judicial exclusion of a retained lawyer under *Gonzalez-Lopez*. The Court gives an advantage to a defendant who spends proceeds first and imposes the resulting loss on victims. He would affirm even assuming necessity, leaving modification to the court’s discretion.
+
+**Justice Kagan, dissenting.** She doubts the original justification for *Monsanto*’s restraint before guilt and forfeiture are established, but reconsidering that decision lies outside this question. Under it the Government’s interest remains contingent before conviction for either kind of property. Unlike the statute considered in *Montanile*, this one authorizes resort to substitute assets. With interchangeable funds, spending order cannot justify opposite constitutional results. The hearing and independent statutory ground satisfy *Farmer*. She would permit discretionary adjustment and affirm.
+
 ## Current Procedure and Institution
 
-The 45 matters decided in chunks 1–4 are closed in this Court. Remand work remains below as specified in the completed-event entries. All nine participated at each merits milestone, with six constituting a quorum and five required for judgment. The March 22 group spans chunks 4 and 5. The other 85 calendar matters await merits review.
+The 59 matters decided in chunks 1–5 are closed in this Court. Remand work remains below as specified in the completed-event entries. All nine participated at each merits milestone, with six constituting a quorum and five required for judgment. The March 22 group spans chunks 4 and 5. The other 71 calendar matters await merits review.
 
 The [Composition register](../../../foundation/COURT_COMPOSITION.md) and Standing State §§1–2 agree on the OT2015 Court. Justice Scalia retired effective September 21, 2015, when Justice Leondra R. Kruger took the judicial oath and her seat. There was no vacancy. Justice Kruger was seated for the September 28 opening conference. All nine seats remain occupied for every OT2015 event. Justice Scalia casts no vote this term. Justice Alito never joined this Court.
 
@@ -2658,13 +3401,13 @@ No OT2015 event date is scheduled for any of these twelve matters. The stages be
 
 ## Blockers and Revalidation Needs
 
-Every index row appears once in the schedule. No matter in chunks 1–4 stopped. No approved position requires renewal for those decisions. One docket discrepancy requires verification before the affected review.
+Every index row appears once in the schedule. No matter in chunks 1–5 stopped. No approved position requires renewal for those decisions. One docket discrepancy requires verification before the affected review.
 
 **Row 125, chunk 10, Miller v. Federal Election Commission** (2016-06-27). The index supplies 13-5252. The neutral docket field gives D.C. Circuit No. 13-5162 for *Wagner v. Federal Election Commission*, 793 F.3d 1 (2015) (en banc). Standing State identifies the same reported decision. Keep 13-5252 in the calendar and verify the docket against the lower-court record at Run before relying on it. There is one scheduled matter.
 
 ### Participation
 
-[Engine §6](../../../foundation/ENGINE.md) requires a participation determination at argument or submission and another at decision. Verify the participating roster, quorum and voting threshold at each point. All nine participated at submission or argument and decision for all 45 completed cases. No case-specific absence has been established for the remaining calendar. A petition-stage absence alone does not decide participation on the merits. Supply no reason by inference.
+[Engine §6](../../../foundation/ENGINE.md) requires a participation determination at argument or submission and another at decision. Verify the participating roster, quorum and voting threshold at each point. All nine participated at submission or argument and decision for all 59 completed cases. No case-specific absence has been established for the remaining calendar. A petition-stage absence alone does not decide participation on the merits. Supply no reason by inference.
 
 - **Every OT2015 matter.** At neutral preflight, apply Part II of the Kruger profile to screen for Justice Kruger’s earlier representative work.
 - **Row 56, chunk 6, Rubin v. Padilla** (2016-04-08). The California Court of Appeal decided the case on January 29, 2015. Determine whether the Supreme Court of California acted on a petition for review during Justice Kruger’s service beginning January 5, 2015 and whether she took part.
@@ -2676,20 +3419,20 @@ The two argument notes in *FERC v. Electric Power Supply Association* (row 28) a
 
 ### Same-term dependencies
 
-The three early speech decisions govern in date order. *Marquan M.* precedes *Osinger*. Both precede *Obsidian*. Their specific rules and limits appear in Current Law. The law at *Van Hollen* includes the earlier effective election and agency decisions. Recheck the two earlier March reviews for any material interaction when their records are supplied.
+The three early speech decisions govern in date order. *Marquan M.* precedes *Osinger*. Both precede *Obsidian*. Their specific rules and limits appear in Current Law. The law at *Van Hollen* includes the earlier effective election and agency decisions. The earlier March decisions concern location privacy and individual arms protection. Neither changes the election disclosure or agency questions in *Van Hollen*. March 22 decisions share a single entering baseline.
 
 These are checks for possible dependencies from the neutral companion fields. At each later event, check what the earlier decision actually resolved. Refresh entering law where the decision bears on that issue. No outcome or controlling relationship is assumed. A later case supplies no law to an earlier one.
 
-- **2016-03-29 · Friedrichs and Sweeney** (rows 49–50) share one baseline. Keep public employment and compulsory deductions separate from private employment, state limits on fees and the alleged taking. Neither case precedes the other.
-- **2016-03-31 · Camou** (row 52). Check *Davis* (row 42). Distinguish files on a seized device from location records held by a carrier.
-- **2016-04-04 · Evenwel** (row 55). Account for *Shapiro* (row 11) on referral. Separate the choice of population measure from the choice of forum for a map challenge.
+- **2016-03-29 · Friedrichs and Sweeney** (rows 49–50). These independent decisions share one baseline. California may authorize substantiated public representation costs, subject to the objection and consent rules. Federal law leaves Indiana free to prohibit a private employment condition even at the cost of representation.
+- **2016-03-31 · Camou** (row 52). The judicial direction in *Davis* preceded and covered the carrier production. The August 5 warrant in *Camou* depended on an unauthorized examination of stored files. No prior order covered that examination.
+- **2016-04-04 · Evenwel** (row 55). *Shapiro* governed the panel requirement. *Evenwel* reached the permissible resident measure after direct review of the panel’s merits dismissal.
 - **2016-04-13 · Green Party of Tennessee** (row 57). Check *Rubin* (row 56). Distinguish retention of party status from advancement of individual candidates.
 - **2016-04-18 · Welch** (row 58). Apply *Montgomery* (row 31) at its actual reach. The substantive limit on a mandatory juvenile penalty operated in an available state proceeding. Examine the change to the enhancement and the federal collateral channel separately.
 - **2016-04-19 · Hughes and companion** (row 60). Apply *FERC and companion* (row 28) to the precise transaction regulated. Distinguish a state payment tied to participation in a wholesale auction from the wholesale operator’s duty to compensate accepted performance.
-- **2016-04-20 · Harris v. Arizona Independent Redistricting Commission** (row 61). Apply *Shapiro* (row 11) on referral and check *Evenwel* (row 55). Separate the reasons for population deviations from questions of forum and population measure.
+- **2016-04-20 · Harris v. Arizona Independent Redistricting Commission** (row 61). Apply *Shapiro* on referral and *Evenwel* on the distinction between a permissible base and the reasons for deviations within it. A range under ten percent alone establishes no initial violation. Test any independent claim on its own terms.
 - **2016-04-28 · Meshal** (row 67). The personal remedy in *De La Paz / Frias* (row 33) concerns officers’ own direct domestic seizures. Assess the different causal chain, available remedies and objections for detention abroad.
 - **2016-05-10 · Delaware Strong Families** (row 70). Apply *Vermont Right to Life* (row 8) only within its scope. Distinguish donor disclosure from the independence of affiliated committees.
-- **2016-05-16 · Spokeo** (row 74). Check *Remijas* (row 48). Compare the allegation that false information was available to others with the risk of future fraud after a breach.
+- **2016-05-16 · Spokeo** (row 74). Apply *Remijas* to the extent it bears on a plaintiff’s individual exposure and relief. Distinguish an exploited payment-card system from the alleged availability of false information about one person.
 - **2016-05-19 · CRST** (row 79). Keep *James v. City of Boise* (row 27) on the federal fee threshold in state court distinct from prevailing-party status under Title VII.
 - **2016-05-31 · Johnson v. Lee** (row 86). Check *Kernan* (row 71). Distinguish adequacy of an express state bar from classification of an unexplained denial.
 - **2016-06-13 · United States v. Bryant** (row 98). Check *Puerto Rico v. Sánchez Valle* (row 94). Separate use of prior tribal judgments from the source of a prosecuting government’s power.
@@ -2698,4 +3441,4 @@ These are checks for possible dependencies from the neutral companion fields. At
 
 ## Source and Research Cutoff
 
-Opening law through June 29, 2015, with the September 21 roster and circuit order. Each linked Record identifies the earlier law, judicial record and research cutoff as of its own effective date. The latest cutoff is March 22, 2016 in *Van Hollen*. No external follow-up has been admitted. Check later events against the effective Records and the manifest, including the named dependencies above.
+Opening law through June 29, 2015, with the September 21 roster and circuit order. Each linked Record identifies the earlier law, judicial record and research cutoff as of its own effective date. The latest cutoff is April 4, 2016. No external follow-up has been admitted. Check later events against the effective Records and the manifest, including the named dependencies above.
