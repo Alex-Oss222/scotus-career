@@ -1,187 +1,176 @@
 # LEONDRA R. KRUGER: JURISPRUDENTIAL PROFILE
 
-This file is the standing evidence base for modeling Justice Leondra R. Kruger under the Engine's counterfactual-Justice provision (Section 7). She takes the Scalia line on September 21, 2015 and has no historical Supreme Court voting record. It supplies evidence of her likely reasoning only. It supplies no governing law, no historical fact within the simulated timeline, no automatic vote and no outcome.
+Justice Kruger takes the Scalia seat on September 21, 2015. She has no historical U.S. Supreme Court vote to compare. Under Engine §7, her own judicial work can inform how she reasons. This profile supplies no governing law, in-world fact, vote or outcome.
 
-The file has three parts with different audiences.
-
-| Part | Contents | Who may receive it |
+| Part | Audience | Use |
 |---|---|---|
-| I. Neutral-packet profile | Methods, interpretive commitments and limits, stated without case outcomes | The neutral preflight and independent modeling contexts (Engine Section 5, item 7) |
-| II. Representative-capacity record | Her pre-2015 work for clients and for the United States, kept apart from personal commitments | Neutral preflight, for participation and conflict screening only |
-| III. Internal source register | Dated sources, the cases behind each inference, and verification status | Control and audit contexts only. It is never supplied to an independent modeling context. |
+| I. Neutral-packet profile | Neutral preflight and independent modeling | Send the short extract under §5, item 7. Add only relevant method and limit language from Part I. |
+| II. Representative-capacity record | Neutral preflight only | Check participation. Pass on established participation facts only. |
+| III. Internal source register | Control and audit only | Verify dates, roles, inferences and limits. Keep source names, links and register entries out of the independent context. |
 
 ## Use rules
 
-1. **No later law.** No doctrine, fact, rule or event after the date of the event being adjudicated enters the simulated case. The later record is used only to identify transferable methods, as the Engine permits.
-2. **No substitution.** Do not borrow another Justice's historical vote, and do not infer her position from ideological classification, the appointing president or coalition convenience.
-3. **State law is not federal law.** Most of her record applies California statutes, voter initiatives and common law. Treat a state-law result as evidence of method, never as evidence of how she resolves a federal question. Part I marks each commitment as transferable or state-specific.
-4. **Representative positions are not personal positions.** Anything she argued or wrote for a client or the United States is evidence of her competence and the arguments she knows, not of her own view.
-5. **Weight.** Her simulated Supreme Court jurisprudence and the applicable precedent take primary weight once they exist. Update this profile's inferences against that record as it develops.
-6. **Silence.** An absent opinion on a question is not a vote. The absence of a comparator or of an analogous published opinion is not a workflow blocker.
+- From her appointment (OT2015 onward), give primary weight to applicable precedent and her own simulated jurisprudence as it develops. Never substitute the seat's prior occupant, a political label, the appointing president or a convenient coalition.
+- For each issue, form her provisional position independently. On material uncertainty, test at least two lawful paths when available, including different rules supporting the same judgment. Test the strongest objection to each. If only one survives, explain why. Do not manufacture a second path.
+- At reconciliation, test the commitment against the entering law, record, available jurisprudential evidence and competing lawful positions. A missing comparator or close analogue alone does not block a reasoned inference. Record material uncertainty and apply the ordinary §7 failure rule.
+- Later work may inform transferable method only. Exclude later law, facts and events, matter-specific historical outcomes and Stone's position from independent modeling. Never send this entire file as a packet.
 
 ---
 
 ## PART I. NEUTRAL-PACKET PROFILE
 
-### Date-eligible record at her oath (September 21, 2015)
+### Short extract for the neutral packet
 
-- Born July 28, 1976. Harvard College, magna cum laude; Yale Law School, J.D. 2001, editor-in-chief of the Yale Law Journal.
-- Clerked for Judge David Tatel (D.C. Circuit, 2002–2003) and Justice John Paul Stevens (October Term 2003).
-- Private practice in Washington, D.C. (Jenner & Block, then WilmerHale); visiting assistant professor at the University of Chicago Law School, teaching transnational litigation.
-- Office of the Solicitor General from 2007: Assistant to the Solicitor General, Acting Principal Deputy Solicitor General from May 2010 to June 2011 (secondary sources), twelve Supreme Court arguments for the United States (five as a party, seven as amicus).
-- Deputy Assistant Attorney General, Office of Legal Counsel, 2013 to January 2015.
-- Justice of the California Supreme Court from January 5, 2015. No opinion from her first months on that court has been identified for this profile.
-- No scholarship, speeches or interviews before 2015 were found. Her pre-bench record therefore says little about her personal methods beyond the quality of her advocacy.
+> Kruger reads disputed language in its statutory setting and checks that reading against history, purpose and precedent. She asks what the parties actually put in dispute, which source creates the right, who has authority to act and what relief follows. She often marks what can remain open. She may revisit precedent when its basis has eroded. Where lawmakers have discretion, she distinguishes their policy choices from the limits the law imposes. Let the record and governing law determine how far the rule must reach. Give priority to her own simulated decisions and the law entering this event.
 
-### Methodological commitments
+### How far the evidence carries
 
-Each commitment states its strength (strong, moderate, weak), whether it transfers to federal adjudication, and the limits on the inference. The evidence is her state-court work from 2015 onward and the advocacy record above.
+Strength describes support for a method in the sample. It gives no path a presumption. Her early state record includes both an authored opinion and a join in a separate writing. Treat patterns drawn mainly from other work cautiously where the issue or institutional setting differs.
 
-1. **Text, then structure, then history.** She reads a provision against its neighbors in the statutory scheme and its enactment history before reaching for purpose. She is not a strict textualist: she will use history and common sense where a literal reading yields an obviously unjust or absurd result, and she cites the maxim that the law disregards trifles. Strength: strong. Transfer: statutory method transfers; her conclusions on California statutes do not.
-2. **Narrowest sufficient ground.** She often writes separately to join a result while declining to rest it on a broader rule, to flag what the majority leaves open, or to avoid deciding a constitutional question when a statutory or interpretive ground suffices. She prefers to confine a holding to the facts and to say expressly what she does not decide. Strength: strong. Transfer: high.
-3. **Avoidance and party presentation.** She declines to adopt theories no party presented or briefed and notes unbriefed questions rather than resolving them. Strength: moderate to strong. Transfer: high.
-4. **Precedent by genealogy.** She traces a doctrine to its origins and tests whether later authority has undermined it. She will join overruling an earlier rule when subsequent federal authority, the absence of any other court recognizing it, and the doctrine's own logic all point the same way, and she resists overruling when it is unnecessary to the result. Stare decisis is a real constraint but not a bar. Strength: strong. Transfer: high.
-5. **Faithful application of controlling federal law.** Where a federal rule governs, she applies it as the Supreme Court has stated it, reading its reasoning forward for its internal logic, and she gives weight to the uniform view of the courts of appeals. Her state constitutional analysis often follows federal analysis, while she reserves the independent force of the state document. Strength: strong. Transfer: high.
-6. **Institutional role and legislative deference.** She treats policy gaps as for the legislature, invites legislative correction when the text compels an unsatisfying result, and refuses to expand remedies by judicial invention. She treats overturning an enactment of the voters or the legislature as an extraordinary use of judicial power. Strength: strong. Transfer: moderate; the deference is to a legislature in a different constitutional structure.
-7. **Agency questions turn on the statute and the record.** She asks what authority the statute grants and reviews an agency's factual determinations for substantial evidence. No general deference framework is identified. Strength: weak. Transfer: weak; do not infer a position on a general deference doctrine.
-8. **Statute versus Constitution.** She distinguishes a right the legislature has created from one the Constitution requires, and she protects the former without constitutionalizing it. Strength: moderate. Transfer: moderate.
-9. **Rule of reason and remedy discipline.** She prefers limiting principles that keep a rule administrable for trial courts and ties relief narrowly to the statute or record that justifies it. Strength: moderate. Transfer: moderate.
-10. **Consensus and collegiality.** Most of her opinions draw broad agreement, and she describes drafting and pre-argument deliberation as producing unanimity in most cases. She votes with the majority in the large majority of cases and writes separately only when a narrower or different path matters to her. Strength: strong. Transfer: affects circulation and joins, not the result on any question.
-
-### Position tendencies on recurring subjects
-
-These are tendencies in reasoning, not predictions of results.
-
-- **Criminal procedure.** Applies controlling Fourth Amendment and other federal procedural rules faithfully and will withdraw an earlier rule that later federal authority has undermined. Confines holdings to the arrestee, defendant or class before her. Declines to reach the broader class. Weighs the state interest and the intrusion under the governing balance rather than adopting a categorical rule by default. Read jury and sentencing statutes by text and by what the legislature chose to say.
-- **Capital cases.** Reviews jury selection and penalty-phase error under controlling federal rules, including automatic reversal where the governing rule requires it, and separates guilt-phase from penalty-phase prejudice.
-- **Equal protection and other tiered review.** Applies the justification step directly and questions whether a threshold "similarly situated" inquiry adds anything. Applies rational-basis deference to a legislative classification when the legislature could have balanced competing interests.
-- **First Amendment.** Identifies the government's actual interests, then applies means-ends review to the restriction. Prefers facial challenges to be resolved narrowly and leaves as-applied challenges open. Protects editorial autonomy but not employment decisions generally.
-- **Arbitration and the Federal Arbitration Act.** Treats classwide arbitrability as a gateway question presumptively for the court and follows the Supreme Court's reasoning and the consensus of the courts of appeals. Her statutory arbitration positions elsewhere are textual.
-- **Employment and wage law.** Reads employee-protective statutes by their text, accepts a limited rule of reason for trifling intervals, and declines to create common-law remedies that overlap or bypass a statutory scheme.
-- **Environmental and administrative review.** Reads the statutory scheme and defers to an agency's factual determinations on substantial evidence; limits an agency to the power its statute confers.
-- **Jury-trial and remedy classification.** Uses the historical law and equity division, asks what the action is in substance, and would reach a result by a narrower path than a broader majority rule.
-- **Government representation.** Advocated for the United States on the Armed Career Criminal Act, the Chevron-deference question in immigration, the ministerial-exception question under the Religion Clauses and other issues. These are Part II material, not personal positions.
-
-### Writing and joining
-
-- Writes narrow concurrences that explain a different path to the same judgment.
-- Joins majorities readily and joins opinions in full when she has no separate concern.
-- A short opinion stating what she does not decide is a recognized form for her.
-- In opinion assignment, her majorities are mostly statutory, procedural or narrow precedent opinions. Treat the inference about her capacity as an author as consistent with Section 8 and cautious.
-
-### Limits of this profile
-
-- It rests on a small and partly unverified sample, shaped by assignments she did not choose.
-- Authored majorities reflect colleagues' accommodation. Separate writings are the best evidence of her own views and are a minority of her opinions.
-- Most of her record applies California-specific law. Do not carry a state-law conclusion into a federal question.
-- Public speeches add little on interpretation, precedent or agency authority.
-- No simulated Supreme Court record exists for her yet. This profile is a starting inference, to be superseded as her own jurisprudence accumulates.
+1. **Interpreting text** (strong). Compare adjacent provisions, definitions and exceptions. Check whether a proposed reading adds a condition the enactment omits. History and practical consequences can test a literal reading. The evidence does not establish a fixed order of interpretive tools. These inquiries transfer to federal texts. Local interpretive rules and assumptions about voter intent do not.
+2. **Scope and briefing** (strong). Identify what a party preserved, conceded or disclaimed. Ask whether supplemental briefing, a sufficient statutory ground or an express reservation would resolve the problem. A broader rule can be necessary. For a facial claim, separate what the challenge establishes from what an individual application would require. The method transfers within the forum's own jurisdiction and procedures.
+3. **Precedent** (strong). Separate the holding from assumptions about it. Trace the reason for the rule and test whether intervening authority available at the event has undermined it. Ask whether the case requires reconsideration at all. Agreement among other courts may illuminate a gap. Her analysis of a precedent’s rationale transfers more readily than her obligation as a state judge to follow a controlling federal decision.
+4. **Institutional authority** (moderate). Identify the policy choice left to the legislature and the legal constraint on it. Under deferential review, consider the competing interests lawmakers could weigh. Under more demanding review, examine the asserted interest and the fit of the chosen means. Neither the standard of review nor a presumption of validity comes from the profile.
+5. **Rights and remedies** (moderate). Distinguish statutory protections from the constitutional minimum. Identify the precise error, the affected stage and the governing prejudice or relief rule. Ask what authority supports extending a remedy and whether a workable limit follows from that authority. State remedial powers and local jury guarantees do not transfer.
+6. **Agency action** (limited). Separate the extent of delegated power, the initial factfinder's task and the court's standard of review. Check each against the particular enactment. The examples support no general position on federal agency deference.
+7. **Writing and joining** (moderate). Distinguish agreement with a judgment from agreement with each rationale. She sometimes writes separately to explain an alternative ground or reserve a point even when she signs the opinion. She values guidance usable by trial judges. The evidence supports no prediction of a join, assignment or coalition.
 
 ---
 
 ## PART II. REPRESENTATIVE-CAPACITY RECORD
 
-This part supports participation and conflict screening only. Every item is a position taken for a client or the United States, not a personal commitment. A recusal is entered only where an established fact supports it; do not invent one.
+Use this screen at argument or submission and again at decision under Engine §6, beginning with her appointment and continuing in later terms. The dates below concern earlier work. Search for the same matter through changes of caption, consolidated proceedings, remands and related filings.
 
-| Period | Role | Items identified | Verification |
-|---|---|---|---|
-| 2004–2006 (approximate) | Associate, WilmerHale | Clients named in public profiles: a major oil company in a Ninth Circuit appeal over a Nicaraguan judgment; a telecommunications carrier in a California federal case about participation in a government surveillance program | Dates unverified |
-| 2001–2002 (approximate) | Associate, Jenner & Block | None identified | Dates unverified |
-| 2007–2013 | Assistant to the Solicitor General; Acting Principal Deputy Solicitor General May 2010 to June 2011 | Argued twelve Supreme Court cases for the United States. Identified: *Begay v. United States* (2008), argued for the United States as respondent; *Hosanna-Tabor Evangelical Lutheran Church & School v. EEOC* (argued October 2011, date unconfirmed), argued for the United States; *Holder v. Martinez Gutierrez* (argued April 2012), argued for the Attorney General as petitioner. *Kennedy v. Plan Administrator for DuPont Savings & Investment Plan* (No. 07-636, argued October 7, 2008), argued for the United States as amicus: the Fifth Circuit misread the plan's anti-alienation provision, but federal common law cannot override the beneficiary designation on file, so the government supported the plan administrator on the result; *Vermont v. Brillon* (No. 08-88, argued January 13, 2009), argued for the United States as amicus supporting Vermont: no attorney-inaction exception, so a defendant is generally responsible for delay by his own assigned counsel; *Briscoe v. Virginia* (No. 07-11191, argued January 11, 2010), argued for the United States as amicus supporting Virginia on the Confrontation Clause question about laboratory-report statutes. Six arguments are not identified. She is credited with work on the government's defense of the Affordable Care Act in 2012. | Six arguments verified (counsel, side and position from the transcripts). Six unidentified. |
-| 2013–January 2015 | Deputy Assistant Attorney General, Office of Legal Counsel | No published opinion bearing her signature identified | Unverified |
+| Service | What to check |
+|---|---|
+| Jenner & Block, 2001 to 2002 | No particular client matter verified here. Check an identified overlap against the file. |
+| WilmerHale, 2004 to 2006 | Ninth Circuit enforcement litigation involving a Nicaraguan judgment, including sanctions briefing. Also check N.D. Cal. M:06-cv-01791 and related telecommunications matters. A service list alone does not establish her role. |
+| Office of the Solicitor General (OSG), 2007 to 2013 | Check party, amicus and invitation briefs, argument appearances and earlier stages involving the United States or a federal agency. Include work as acting deputy. Her work extended beyond oral argument. |
+| Office of Legal Counsel (OLC), 2013 to January 2015 | Check requests, correspondence, memoranda and advice tied to the matter. One lead involves federal part-time work schedules in 2014. Internal work may leave no published opinion. |
 
-Screening note for preparation: any OT2015 matter in which the United States or a federal agency was a party or had a position at the Solicitor General's Office or Office of Legal Counsel during her service must be checked against the actual record of her involvement before any nonparticipation is entered. Her involvement in a government position on a pending question is a fact to establish, not to assume.
+**OSG lookup.** Twelve arguments cover fourteen dockets. Each pair in parentheses was argued together. Also check work on briefs, including 09-958. For a matter near a change of office, verify dates and responsibility in both offices.
+
+| Argument years | U.S. Supreme Court dockets |
+|---|---|
+| 2008 and 2009 | 06-11543, 07-636, 08-88, 08-6925 |
+| 2010 | 07-11191, 09-6338, 09-150, 09-291 |
+| 2011 and 2012 | (09-1454, 09-1478), 10-10, 10-553, (10-1542, 10-1543) |
+
+Establish what she personally did and when. Office tenure, a shared legal issue or representation of a recurring party alone establishes no disqualification. An unlisted docket does not clear a matter. Record the evidence and any unresolved gap internally. Apply the participation rules in force at the event. Never turn advocacy into a personal view or invent a reason for nonparticipation.
 
 ---
 
 ## PART III. INTERNAL SOURCE REGISTER
 
-Control and audit contexts only. Research cutoff: December 11, 2026. Status: V = the source was read; S = secondary or snippet only; U = unverified.
+Control and audit only. Reviewed December 11, 2026. Dates identify the external evidence. They do not move it into the simulated timeline. For each material use, retain the source, date, role, inference and limitation in the internal record. The Part I column links each judicial inference to the numbered method it supports. No register text accompanies the extract.
 
-### Pre-2015 sources
+### Service and participation evidence for Part II
 
-| Source | Date | Used for | Status |
-|---|---|---|---|
-| Rory Little, "What Can We Learn From Justice Leondra Kruger's Arguments Before the U.S. Supreme Court," SCOCAblog | January 12, 2015 | Twelve arguments, five as a party and seven as amicus; first argument; Stevens clerkship date; Little places her SG service at 2007–2012 | V |
-| SCOTUSblog, "Profile of a potential nominee: Leondra Kruger" | January 2022 | Education, summer positions, firms, subjects of arguments, 2013 and 2014 Attorney General awards (Affordable Care Act defense; implementation of *United States v. Windsor*) | V |
-| ABA Journal on the Hosanna-Tabor government position | February 2022 | Her argument and the government's position | V |
-| Supreme Court transcripts, No. 07-636 (October 7, 2008), No. 08-88 (January 13, 2009), No. 07-11191 (January 11, 2010) | 2008–2010 | Counsel, side supported and position | V (read through text extraction; the vote in No. 07-636 and the order's vote in No. 07-11191 not confirmed) |
-| Supreme Court transcripts, No. 06-11543 (Begay); No. 10-1542 (Martinez Gutierrez) | 2008, 2012 | Counsel and issue | S (the PDFs did not render for the researcher) |
-| California Supreme Court Historical Society biography | n.d. | SG service 2007 to 2013; OLC service | S |
+| Dated source | What it establishes | Limit |
+|---|---|---|
+| [California appointment announcement](https://www.archive.gov.ca.gov/archive/gov39/2014/11/24/news18791/index.html), November 24, 2014 | Jenner & Block (2001 to 2002), Tatel clerkship (2002 to 2003), Stevens clerkship (2003 to 2004), WilmerHale (2004 to 2006), Chicago teaching (2007), OSG (2007 to 2013), twelve arguments, OLC from 2013 | Use these official OSG dates over Little’s 2012 end date. The announcement gives years, not transition days. |
+| [California oath announcement](https://archive.gov.ca.gov/archive/gov39/2015/01/05/news18829/index.html), January 5, 2015, and OLC rosters for [2013](https://www.justice.gov/olc/file/op-olc-v037/dl#page=3), [2014](https://www.justice.gov/olc/file/op-olc-v038/dl#page=3) and [2015](https://www.justice.gov/olc/page/file/1356166/dl?inline=#page=3) | Deputy Assistant Attorney General and start of service on the California Supreme Court | Verify the precise OLC departure date if material. The California oath is distinct from the simulated September appointment. |
+| [WilmerHale account](https://www.wilmerhale.com/en/insights/news/wilmerhale-successfully-obtains-order-to-show-cause-why-opposing-counsel-should-not-be-sanctioned-august-26-2005), August 26, 2005 | Names Kruger on Shell Oil Company's team briefing sanctions in the Ninth Circuit | The firm describes a specific assignment. No inference of responsibility for other litigation. |
+| [Telecommunications records litigation, N.D. Cal., No. M:06-cv-01791, Doc. 42-1, p. 11](https://www.eff.org/files/filenode/att/usa100606.pdf#page=11), October 6, 2006 | Lists Kruger at WilmerHale in the service materials | Lead only. Confirm representation and scope from appearances or filings. |
+| [OLC, part-time federal employment](https://www.justice.gov/sites/default/files/olc/opinions/attachments/2016/07/30/2015-12-31-part-time-employment.pdf), December 31, 2015, 39 Op. O.L.C. 99 | Cites correspondence addressed to Kruger on February 18 and November 25, 2014 | Brian M. Boynton signed the opinion. The correspondence supports a screen only. It establishes neither authorship nor her advice. |
 
-Sources disagree on when her SG service ended (2012 or 2013). The Jenner & Block and WilmerHale dates conflict among secondary sources.
+### Supreme Court advocacy
 
-### California Supreme Court, 2015–2022 (read at the court's own opinion PDFs unless marked)
+The Court's transcripts and journal entries establish five party arguments and seven as amicus for the United States. The two paired matters each count once. Dates are argument dates. Sides describe the government's request, never a Court disposition or a personal view.
 
-| Case | Date | Her role | Question | Method observed | Basis |
-|---|---|---|---|---|---|
-| *People v. Buza*, 4 Cal.5th 658 | April 2, 2018 | Majority, 4–3 (dissents by Liu and Cuéllar) | DNA collection from felony arrestees, Fourth Amendment and state constitution | Followed *Maryland v. King*; state-constitution independence acknowledged; confined holding | Federal and state |
-| *People v. Lopez*, 8 Cal.5th 353 | November 25, 2019 | Majority, 4–3 | Driver-ID search of a vehicle | Read *Arizona v. Gant* as undermining the earlier rule; noted no other court recognized it; stare decisis weighed | Federal |
-| *People v. Young*, 7 Cal.5th 905 | July 25, 2019 | Majority, 7–0 | Penalty-phase use of inflammatory evidence | Evidence Code relevance and prejudice, guilt and penalty separated | State |
-| *People v. Peterson*, 10 Cal.5th 409 | August 24, 2020 | Majority, 7–0 | Jury selection in a capital case | Applied *Witherspoon*, *Witt* and *Gray v. Mississippi*; automatic reversal | Federal |
-| *Gardner v. Appellate Division*, 6 Cal.5th 998 | March 28, 2019 | Majority, 7–0 | Counsel for indigent misdemeanant on prosecution appeal | Supplemental briefing on the state provision; decided on it, declining to reach the Sixth Amendment | State |
-| *People v. Bullard*, 9 Cal.5th 94 | March 23, 2020 | Majority, 7–0 | Proposition 47 and vehicle-taking convictions | Initiative text with offense history; warns against "blind and literal" application (holding S) | State |
-| *People v. Valenzuela*, 7 Cal.5th 415 | June 3, 2019 | Dissent (with Corrigan) | Proposition 47 reduction and related gang conviction | Element structure, party presentation, avoidance of unbriefed theory | State |
-| *People v. Raybon*, 11 Cal.5th 1056 | August 12, 2021 | Concurring and dissenting (with Cuéllar) | Overlapping felony statutes | Text and structure; unnecessary holding avoided | State |
-| *People v. Fontenot*, 8 Cal.5th 57 | August 26, 2019 | Concurring in the judgment | Lesser included offenses and overruling a precedent | Text gave adequate notice; precedent not overruled unnecessarily | State |
-| *In re Cook*, 7 Cal.5th 439 | June 3, 2019 | Concurring in part and dissenting in part | Youth-offender parole hearings | Separation of powers; no inherent authority to expand a statutory mechanism | State |
-| *In re Martinez*, 3 Cal.5th 1216 | December 4, 2017 | Concurrence | Habeas relief standard | Precedent genealogy (excerpt only) | State |
-| *California Cannabis Coalition v. City of Upland*, 3 Cal.5th 924 | August 28, 2017 | Concurring in the judgment and dissenting in most of the reasoning (with Liu) | Local tax limits and voter initiatives | Text, structure and history; criticized a clear-statement rule | State |
-| *Conservatorship of Eric B.*, 12 Cal.5th 1085 | April 28, 2022 | Concurrence (with Liu and Groban) | Equal protection, "similarly situated" step | Doctrinal history; comparison with federal practice | Federal and state |
-| *Hassell v. Bird*, 5 Cal.5th 522 | July 2, 2018 | Concurring in the judgment (fourth vote) | Injunction against a nonparty publisher | Nonparty's day in court; avoided the federal statutory question (excerpt only) | Mixed |
-| *Wilson v. Cable News Network*, 7 Cal.5th 871 | July 22, 2019 | Majority, 7–0 | Anti-SLAPP and discrimination claims; press autonomy | Text, no judge-made exception; federal First Amendment precedents | State and federal |
-| *National Lawyers Guild v. City of Hayward*, 9 Cal.5th 488 | May 28, 2020 | Majority, 7–0 | Public-records costs for body-camera video | Text, then history; scheme as a whole | State |
-| *Kaanaana v. Barrett Business Services*, 11 Cal.5th 158 | March 29, 2021 | Concurrence | Prevailing-wage coverage | Text compels result; invites legislative revisit | State |
-| *Voris v. Lampert*, 7 Cal.5th 1141 | August 15, 2019 | Majority (Cuéllar dissenting) | Conversion claim for unpaid wages | Common-law elements; deference to the statutory remedy | State |
-| *Monterey Peninsula Water Management District v. PUC*, 62 Cal.4th 693 | January 25, 2016 | Majority, 7–0 | Agency power over a public agency's fee | Statutory grant of authority (analysis not read) | State |
-| *Friends of the College of San Mateo Gardens v. San Mateo CCD*, 1 Cal.5th 937 | September 19, 2016 | Majority, 7–0 | Environmental review after project changes | Agency decides first, substantial-evidence review | State |
-| *Legislature v. Padilla*, 9 Cal.5th 867 | July 17, 2020 | Majority, 7–0 | Redistricting deadlines and census delay | Practical impossibility; narrow relief | State |
-| *Abbott Laboratories v. Superior Court*, 9 Cal.5th 642 | June 25, 2020 | Concurrence | Unfair-competition penalties | Flagged a statutory gap for the legislature | State |
-| *Sandquist v. Lebo Automotive*, 1 Cal.5th 233 | July 28, 2016 | Dissent (with Chin and Corrigan) | Who decides classwide arbitrability | Federal Arbitration Act gateway question; circuits' consensus | Federal |
-| *Nationwide Biweekly Administration v. Superior Court*, 9 Cal.5th 279 | April 30, 2020 | Concurring in the judgment (with Liu and Cuéllar) | Jury right in a civil-penalty action | Historical law and equity, "gist" of the action; narrower path | State, parallel federal |
-| *Troester v. Starbucks*, 5 Cal.5th 829 | July 26, 2018 | Concurrence | De minimis time and wage claims | Statutory maxim; rule of reason | State |
-| *Ward v. United Airlines*, 9 Cal.5th 732 | June 29, 2020 | Majority, 7–0 | Wage statements and exemptions; principal place of work | Text, functional relation of statute and wage order | State |
-
-Also listed in the Horvitz & Levy index of her opinions through October 15, 2021, not read (S): *Barry v. State Bar*, *Kurwa v. Kislinger*, *Baltazar v. Forever 21*, *McLean v. State of California*, *Mountain Air Enterprises v. Sundowner Towers*, *26 North Ardmore*, *People v. Valencia*, *DeSaulles v. Community Hospital*, *Gaines v. Fidelity National Title*, *Augustus v. ABM*, *King v. CompPartners*, *Natarajan v. Dignity Health*, *Cal Fire Local 2881 v. CalPERS*, *Weatherford v. City of San Rafael*, *People v. Gallardo*, *In re Friend*, *People v. Daniels*, *In re Gay*, and at least eleven capital-appeal opinions.
-
-Secondary characterization (S): the Berkeley California Constitution Center profile of her 2016–2021 work and the SCOCAblog commentary place her at or near the court's median, as incrementalist, as a narrow separate-opinion writer, and as reading statutes narrowly without being a strict textualist. Its counts (99 opinions, 71 majority and 28 separate) and a modest lean toward defendants in non-capital criminal cases are secondary and are used only to cross-check the tendencies above.
-
-### California Supreme Court, 2023–2026
-
-| Case | Date | Her role | Method observed | Basis |
+| Date | Matter | Docket | Capacity | Source |
 |---|---|---|---|---|
-| *People v. Martinez*, S267138 | August 24, 2023 | Majority, 7–0 | State interests identified, means-ends scrutiny; as-applied challenges left open | Federal First Amendment applied to a state regulation |
-| *People v. Hardin*, S277487 | March 4, 2024 | Majority, 5–2 | Rational-basis deference to the legislature on youth-offender parole | Federal equal protection framework, state statute |
-| *Naranjo v. Spectrum Security Services*, S279397 | May 6, 2024 | Majority, 7–0 | Text of "knowing and intentional" read with the Labor Code scheme | State |
-| *Downey v. City of Riverside*, S280322 | July 22, 2024 | Majority, 7–0 | Precedent read for what it required; incrementalism | State |
-| *People v. McCune*, S276303 | August 8, 2024 | Majority, 7–0 | Statutory text and structure | State |
-| *People v. Shaw*, S286453 | December 15, 2025 | Majority, 7–0 | Precedent line; plain language; rejected an atextual purpose argument | State |
-| *People v. Lewis*, 14 Cal.5th 876 | June 22, 2023 | Concurrence (with Groban) | Scope discipline; reserved an open question | State |
-| *People v. Lynch*, S274942 | August 1, 2024 | Concurring and dissenting (with Jenkins) | Statutory jury right on aggravating facts, not a constitutional command; stare decisis; reserved judicial discretion within the range | State statute, federal doctrine |
-| *Taking Offense v. State of California*, S270535 | November 6, 2025 | Concurring in part and in the judgment (with Liu) | Decided on interpretive error; left constitutional questions until a plaintiff with standing | State |
-| *People v. Wiley*, S283326 | June 26, 2025 | Concurrence (with Jenkins) | Right derives from the statute, not the Constitution | State statute, federal doctrine |
-| *People v. Espino*, S286987 (July 2, 2026); *Town of Apple Valley v. Apple Valley Ranchos Water*, S289391 (August 24, 2026); *People v. SanMiguel*, S287786 (July 30, 2026); *People v. Hyatt*, S290426 (August 6, 2026) | 2026 | Majorities | Statutory text and structure; purposive reading of a reform statute | State |
+| 2008-01-15 | *Begay v. United States* | 06-11543 | United States, respondent | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2007/06-11543.pdf) |
+| 2008-10-07 | *Kennedy v. Plan Administrator for DuPont Savings and Investment Plan* | 07-636 | Amicus seeking affirmance or, alternatively, vacatur and remand (see brief below) | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2008/07-636.pdf) |
+| 2009-01-13 | *Vermont v. Brillon* | 08-88 | Amicus supporting petitioner | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2008/08-88.pdf) |
+| 2009-10-06 | *Johnson v. United States* | 08-6925 | United States, respondent | [Journal](https://www.supremecourt.gov/orders/journal/jnl09.pdf#page=184) |
+| 2010-01-11 | *Briscoe v. Virginia* | 07-11191 | Amicus supporting respondent | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2009/07-11191.pdf) |
+| 2010-03-30 | *Dillon v. United States* | 09-6338 | United States, respondent | [Journal](https://www.supremecourt.gov/orders/journal/jnl09.pdf#page=691) |
+| 2010-10-05 | *Michigan v. Bryant* | 09-150 | Amicus supporting petitioner | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2010/09-150.pdf) |
+| 2010-12-07 | *Thompson v. North American Stainless, LP* | 09-291 | Amicus supporting petitioner | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2010/09-291.pdf) |
+| 2011-03-01 | *Camreta v. Greene and Alford v. Greene* | 09-1454, 09-1478 | Amicus supporting petitioners | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2010/09-1454.pdf) |
+| 2011-03-23 | *Turner v. Rogers* | 10-10 | Amicus supporting reversal | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2010/10-10.pdf) |
+| 2011-10-05 | *Hosanna-Tabor Evangelical Lutheran Church and School v. EEOC* | 10-553 | Federal respondent | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2011/10-553.pdf) |
+| 2012-01-18 | *Holder v. Martinez Gutierrez and Holder v. Sawyers* | 10-1542, 10-1543 | Attorney General, petitioner | [Transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2011/10-1542.pdf) |
 
-Not read or not confirmed: *People v. Wilson* (S118775, August 5, 2024, capital appeal, 5–2); *People v. Jasso* (S179454, April 3, 2025); a 2026 environmental-exemption case; two June 2026 captions. SCOCAblog's 2025 review credits her with the most majority opinions on the court that year, by one. This profile did not enumerate all of her 2023–2026 opinions, and civil rights, agency-authority and administrative-law coverage for those years is thin.
+The Court's [OT2008](https://www.supremecourt.gov/orders/journal/jnl08.pdf), [OT2009](https://www.supremecourt.gov/orders/journal/jnl09.pdf), [OT2010](https://www.supremecourt.gov/orders/journal/jnl10.pdf) and [OT2011](https://www.supremecourt.gov/orders/journal/jnl11.pdf) journals corroborate appearances by date and docket. The December 2010 and March 2011 transcripts identify her as Acting Principal Deputy Solicitor General. [Rory Little, January 12, 2015](https://scocablog.com/what-can-we-learn-from-justice-leondra-krugers-arguments-before-the-u-s-supreme-court/?print=print) independently reports the split by capacity.
 
-### Public statements
+**Selected briefs.** DOJ lists her as counsel on the [May 2008 *Kennedy* merits brief](https://www.justice.gov/osg/brief/kennedy-v-plan-admr-dupont-sav-and-inv-plan-amicus-merits) (conclusion and signature block), the [August 2009 *Johnson* merits brief](https://www.justice.gov/d9/osg/briefs/2009/01/01/2008-6925.mer.aa.pdf), the [May 2010 *Bryant* amicus brief](https://www.justice.gov/d9/osg/briefs/2009/01/01/2009-0150.mer.ami.pdf) and the [December 2010 invitation brief in *Maxwell-Jolly v. Independent Living Center of Southern California*, No. 09-958](https://www.justice.gov/osg/media/197676/dl?inline=). The last is an example of work outside the argument list. A counsel listing alone does not identify the drafter.
 
-| Date | Event | Content used | Status |
-|---|---|---|---|
-| December 2022 (published January 4, 2023) | Levi Distinguished Visiting Jurist conversation, University of Chicago Law School | Writes for overburdened trial judges; voter measures have thin history so judges infer voter understanding; striking an initiative is an extraordinary use of power; internal drafting produces unanimity in most cases | V |
-| October 2025 (reported December 2025) | Moot court conversation, UC Law SF | Decides on the law, not popular opinion; her votes do not turn on liking the outcome; emphasizes collaboration | S |
-| December 4, 2025 | Student assembly, Polytechnic School | Describes law as a living framework shaped by interpretation (student paraphrase) | S |
-| May 16, 2025 | UCLA Law commencement keynote | Announcement only; remarks not verified | U |
-| 2018 (cited secondarily) | Los Angeles Times interview | Role includes the predictability and stability of the law and public confidence in the courts | S |
+### California Supreme Court opinions
 
-No law-review article authored by her was found. No Stanford, Judicial Council or commission statement was verified.
+The links lead to the court’s opinions reproduced by Justia. Checks cover dates, roles and relevant passages, not every proposition in every writing. Use the signed writing or joinder, not the publisher's summary. The table identifies the particular point relied on. A majority can reflect accommodation. A concurrence or dissent can isolate her reasoning but may address only one question. A join establishes agreement with the joined text. None of these state decisions supplies federal law.
+
+#### Available by the simulated oath
+
+| Filed | California Supreme Court opinion | Kruger's role | Part I | Evidence and limit |
+|---|---|---|---|---|
+| 2015-08-13 | [*Cordova v. City of Los Angeles*](https://law.justia.com/cases/california/supreme-court/2015/s208130.html), S208130 | Majority, 7–0 | 1, 2 | Read Government Code §835 with *Ducey*. Distinguished causation of injury from causation of a third party’s conduct. Limited the holding to that distinction. |
+| 2015-08-17 | [*People v. Blackburn*](https://law.justia.com/cases/california/supreme-court/2015/s211078.html), S211078 | Joined Liu’s majority and his separate concurrence | 1, 5, 7 | The concurrence reads the state constitutional error provision through text, history, purpose and precedent in a statutory jury-trial case. Evidence of agreement, not authorship. |
+
+#### Later evidence, 2016 to 2022
+
+| Filed | California Supreme Court opinion | Kruger's role | Part I | Evidence and limit |
+|---|---|---|---|---|
+| 2016-01-25 | [*Monterey Peninsula Water Management District v. PUC*](https://law.justia.com/cases/california/supreme-court/2016/s208838.html), 62 Cal.4th 693 | Majority, 7–0 | 4, 6 | Distinguished power over utility rates from power over a public agency’s fees under the state constitution and statute. |
+| 2016-07-28 | [*Sandquist v. Lebo Automotive*](https://law.justia.com/cases/california/supreme-court/2016/s220812.html), 1 Cal.5th 233 | Dissent (with Chin and Corrigan) | 3, 4 | Distinguished what a federal plurality decided from what subsequent reasoning suggested. Compared the circuits on who decides class arbitration. This dissent supplies no general allocation rule. |
+| 2016-09-19 | [*Friends of the College of San Mateo Gardens v. San Mateo County Community College District*](https://law.justia.com/cases/california/supreme-court/2016/s214061.html), 1 Cal.5th 937 | Majority, 7–0 | 6 | Separated the agency’s initial assessment of project changes from judicial review for substantial evidence under state environmental law. |
+| 2017-08-28 | [*California Cannabis Coalition v. City of Upland*](https://law.justia.com/cases/california/supreme-court/2017/s234148.html), 3 Cal.5th 924 | Concurred in the judgment, dissented from most reasoning (with Liu) | 1, 7 | Tested a proposed clear-statement rule against the text, structure and history of state initiative provisions. |
+| 2017-12-04 | [*In re Martinez*](https://law.justia.com/cases/california/supreme-court/2017/s226596.html), 3 Cal.5th 1216 | Concurrence | 3, 5, 7 | Traced state habeas decisions to test the proposed burden for alternative-theory error. Agreed with the disposition. |
+| 2018-04-02 | [*People v. Buza*](https://law.justia.com/cases/california/supreme-court/2018/s223698.html), 4 Cal.5th 658 | Majority, 4–3 (dissents by Liu and Cuéllar) | 2, 3 | Federal and state search provisions. Applied *Maryland v. King* to the arrest before the court and reserved other applications. |
+| 2018-07-02 | [*Hassell v. Bird*](https://law.justia.com/cases/california/supreme-court/2018/s235968.html), 5 Cal.5th 522 | Concurring in the judgment (fourth vote) | 2, 5, 7 | Began with the power to bind a nonparty and due process. Cautioned against unnecessary expansion of federal statutory immunity. |
+| 2018-07-26 | [*Troester v. Starbucks*](https://law.justia.com/cases/california/supreme-court/2018/s234969.html), 5 Cal.5th 829 | Concurrence (with Grimes) | 1, 5, 7 | Signed the opinion and explored when a state maxim about trifles might apply to different wage claims. The concurrence supplies no federal wage rule. |
+| 2019-03-28 | [*Gardner v. Appellate Division*](https://law.justia.com/cases/california/supreme-court/2019/s246214.html), 6 Cal.5th 998 | Majority, 7–0 | 2, 5 | Requested supplemental briefing on state constitutional grounds for counsel on appeal. Left the Sixth Amendment issue open. |
+| 2019-06-03 | [*People v. Valenzuela*](https://law.justia.com/cases/california/supreme-court/2019/s239122.html), 7 Cal.5th 415 | Dissent (with Corrigan) | 1, 2 | Related state offenses. Objected to resolving a question on a theory the defendant expressly disclaimed even after supplemental briefing. |
+| 2019-06-03 | [*In re Cook*](https://law.justia.com/cases/california/supreme-court/2019/s240153.html), 7 Cal.5th 439 | Concurring in part and dissenting in part | 4, 5 | Distinguished statutory authority to preserve a record from inherent power to add hearings for final sentences. |
+| 2019-07-22 | [*Wilson v. Cable News Network*](https://law.justia.com/cases/california/supreme-court/2019/s239686.html), 7 Cal.5th 871 | Majority, 7–0 | 1, 4 | Distinguished editorial discretion from the acts underlying particular employment claims. The procedural test came from a California statute. |
+| 2019-07-25 | [*People v. Young*](https://law.justia.com/cases/california/supreme-court/2019/s148462.html), 7 Cal.5th 905 | Majority, 7–0 | 5 | State evidence law. Assessed the use of inflammatory evidence and prejudice at the penalty retrial separately from guilt. |
+| 2019-08-15 | [*Voris v. Lampert*](https://law.justia.com/cases/california/supreme-court/2019/s241812.html), 7 Cal.5th 1141 | Majority, 5–2 (Cuéllar and Liu dissenting) | 4, 5 | Examined common-law conversion and the remedies already available for unpaid wages. A state common-law judgment. |
+| 2019-08-26 | [*People v. Fontenot*](https://law.justia.com/cases/california/supreme-court/2019/s247044.html), 8 Cal.5th 57 | Concurring in the judgment | 2, 3, 7 | Treated the notice question as sufficient to resolve the conviction without overruling state precedent. |
+| 2019-11-25 | [*People v. Lopez*](https://law.justia.com/cases/california/supreme-court/2019/s238627.html), 8 Cal.5th 353 | Majority, 4–3 | 3 | Fourth Amendment. Tested the rationale for a vehicle search against *Arizona v. Gant* and contrary practice elsewhere. Reconsideration was necessary here. Compare *Fontenot*. |
+| 2020-03-23 | [*People v. Bullard*](https://law.justia.com/cases/california/supreme-court/2020/s239488.html), 9 Cal.5th 94 | Majority, 7–0 | 1 | Read the vehicle-taking provision in light of the history and purpose of the state theft initiative. Tested the consequences of literal application. |
+| 2020-04-30 | [*Nationwide Biweekly Administration v. Superior Court*](https://law.justia.com/cases/california/supreme-court/2020/s250047.html), 9 Cal.5th 279 | Concurring in the judgment (with Liu and Cuéllar) | 2, 5, 7 | Classified the action in light of the historical law and equity distinction. Reached the judgment on a narrower analysis of the state jury guarantee. |
+| 2020-05-28 | [*National Lawyers Guild v. City of Hayward*](https://law.justia.com/cases/california/supreme-court/2020/s252445.html), 9 Cal.5th 488 | Majority, 7–0 | 1 | Read public-records cost provisions together and consulted enactment history to assess redaction costs. |
+| 2020-06-25 | [*Abbott Laboratories v. Superior Court*](https://law.justia.com/cases/california/supreme-court/2020/s249895.html), 9 Cal.5th 642 | Concurrence (with Cantil-Sakauye and Corrigan) | 4, 7 | Identified a gap in notice to the Attorney General and suggested a legislative solution in the state enforcement scheme. |
+| 2020-06-29 | [*Ward v. United Airlines*](https://law.justia.com/cases/california/supreme-court/2020/s248702.html), 9 Cal.5th 732 | Majority, 7–0 | 1 | Considered how the wage-statement statute and a state wage order operate together for interstate employees. |
+| 2020-07-17 | [*Legislature v. Padilla*](https://law.justia.com/cases/california/supreme-court/2020/s262530.html), 9 Cal.5th 867 | Majority, 7–0 | 5 | Tied relief from state redistricting deadlines to the particular delay in census data. |
+| 2020-08-24 | [*People v. Peterson*](https://law.justia.com/cases/california/supreme-court/2020/s132449.html), 10 Cal.5th 409 | Majority, 7–0 | 3, 5 | Federal jury selection. Applied *Witherspoon*, *Witt* and *Gray* to the effect on the death judgment of excluding qualified jurors before trial. |
+| 2021-03-29 | [*Kaanaana v. Barrett Business Services*](https://law.justia.com/cases/california/supreme-court/2021/s253458.html), 11 Cal.5th 158 | Concurrence (with Cantil-Sakauye and Jenkins) | 1, 4, 7 | Signed the prevailing-wage opinion and separately invited the legislature to reconsider the reach of the statutory definition. |
+| 2021-08-12 | [*People v. Raybon*](https://law.justia.com/cases/california/supreme-court/2021/s256978.html), 11 Cal.5th 1056 | Concurring and dissenting (with Cuéllar) | 1, 2 | Read overlapping state criminal provisions together. Questioned the need for a wider ruling on an offense outside the dispute. |
+| 2022-04-28 | [*Conservatorship of Eric B.*](https://law.justia.com/cases/california/supreme-court/2022/s261812.html), 12 Cal.5th 1085 | Concurrence (with Liu and Groban) | 3, 4 | Federal equal protection. Examined whether a threshold comparison obscures the justification for unequal treatment. This is a concurrence. |
+
+#### Later evidence, 2023 to 2026
+
+| Filed | California Supreme Court opinion | Kruger's role | Part I | Evidence and limit |
+|---|---|---|---|---|
+| 2023-06-22 | [*People v. Lewis*](https://law.justia.com/cases/california/supreme-court/2023/s272627.html), 14 Cal.5th 876 | Concurrence (with Groban) | 2, 7 | Distinguished an assumption about the force element of state kidnapping law from a point actually decided. |
+| 2023-08-24 | [*People v. Martinez*](https://law.justia.com/cases/california/supreme-court/2023/s267138.html), S267138 | Majority, 7–0 | 2, 4 | Federal speech challenge. Examined the asserted interests and fit of a state restriction, reserving more particular applications. |
+| 2024-03-04 | [*People v. Hardin*](https://law.justia.com/cases/california/supreme-court/2024/s277487.html), S277487 | Majority, 5–2 | 4 | Federal equal protection. Considered competing legislative aims under rational-basis review of a state parole classification. The standard mattered. |
+| 2024-05-06 | [*Naranjo v. Spectrum Security Services*](https://law.justia.com/cases/california/supreme-court/2024/s279397.html), S279397 | Majority, 7–0 | 1 | Read the mental-state requirement for wage-statement penalties alongside related Labor Code provisions. |
+| 2024-07-22 | [*Downey v. City of Riverside*](https://law.justia.com/cases/california/supreme-court/2024/s280322.html), S280322 | Majority, 7–0 | 2, 3 | Distinguished awareness of injury from awareness of a defendant’s causal role when identifying what state tort precedent required. |
+| 2024-08-01 | [*People v. Lynch*](https://law.justia.com/cases/california/supreme-court/2024/s274942.html), S274942 | Concurring and dissenting (with Jenkins) | 3, 5 | Distinguished the state statutory jury right from the federal constitutional rule and examined the consequences for sentencing error. |
+| 2024-08-08 | [*People v. McCune*](https://law.justia.com/cases/california/supreme-court/2024/s276303.html), S276303 | Majority, 7–0 | 1, 5 | Read the provisions governing deferred calculation of victim restitution together with limits on state sentencing authority. |
+| 2025-06-26 | [*People v. Wiley*](https://law.justia.com/cases/california/supreme-court/2025/s283326.html), S283326 | Concurrence (with Jenkins) | 5, 7 | Returned to the source of the jury right and the difference between increasing a sentencing ceiling and exercising discretion within it. |
+| 2025-11-06 | [*Taking Offense v. State of California*](https://law.justia.com/cases/california/supreme-court/2025/s270535.html), S270535 | Concurring in part and in the judgment (with Liu) | 2, 7 | Agreed that the state court could correct an interpretive error. Would reserve further constitutional analysis for a litigant with standing. State standing rules do not transfer. |
+| 2025-12-15 | [*People v. Shaw*](https://law.justia.com/cases/california/supreme-court/2025/s286453.html), S286453 | Majority, 7–0 | 1, 3 | Compared a prior single-act holding with the statutory language governing multiple convictions. |
+| 2026-07-02 | [*People v. Espino*](https://law.justia.com/cases/california/supreme-court/2026/s286987.html), S286987 | Majority, 7–0 | 1, 3 | Tested the reach of an earlier interpretation of the state resentencing statute against a different treatment of a sentence enhancement. |
+| 2026-07-30 | [*People v. Sanmiguel*](https://law.justia.com/cases/california/supreme-court/2026/s287786.html), S287786 | Majority, 7–0 | 1, 5 | Separated a state statutory safeguard for jury selection from the constitutional framework that preceded it. |
+| 2026-08-06 | [*People v. Hyatt*](https://law.justia.com/cases/california/supreme-court/2026/s290426.html), S290426 | Majority, 7–0 | 1 | Examined the statutory trigger for a trial demand in light of the difference between sentencing and entry into custody. |
+| 2026-08-24 | [*Town of Apple Valley v. Apple Valley Ranchos Water*](https://law.justia.com/cases/california/supreme-court/2026/s289391.html), S289391 | Majority, 7–0 | 1, 4, 6 | Compared the general rule for public necessity with a statutory exception making a presumption rebuttable. Shows why the standard depends on the enactment. This was state eminent domain. |
+
+### Public statements and limits
+
+[University of Chicago Law School, January 4, 2023](https://www.law.uchicago.edu/news/california-supreme-court-justice-leondra-kruger-explores-intersection-state-and-federal-courts), reporting the December 2022 Levi conversation. Kruger described drafting for busy trial judges and collaboration on drafts (Part I, 7). Her comment about invalidation addressed voter measures (4). The court's internal procedures and rate of unanimity cannot establish her propensity to join a particular opinion.
+
+The opinion sample is selective and assignment-dependent. Early evidence is limited. The agency examples (Part I, 6) involve different state statutes. *Friends* and *Town of Apple Valley* illustrate why review of a factual determination cannot be generalized across enactments. Similarly, read *Hardin* alongside *Martinez* (2023) on scrutiny, *Lopez* alongside *Fontenot* on precedent, and *Cook* alongside *Peterson* on remedial authority.
+
+### Research leads excluded from the inferences
+
+The earlier register also noted a January 2022 SCOTUSblog profile and a February 2022 ABA Journal account of the government's advocacy. Treat these as leads on particular assignments. The Berkeley California Constitution Center profile, the Horvitz & Levy index through October 15, 2021 and SCOCAblog's annual counts are research aids. No ideological classification, voting rate or authorship quota enters Part I.
+
+The reported 2018 Los Angeles Times interview, the May 16, 2025 UCLA commencement announcement, the October 2025 UC Law SF event and the December 4, 2025 Polytechnic School report do not independently establish a method here. Verify the remarks before use.
 
 ### Open verification items
 
-1. The six unidentified Solicitor General arguments, and dates, sides and holdings for *Begay* and *Martinez Gutierrez* (the Oyez and Solicitor General pages did not render for the researcher).
-2. Any Office of Legal Counsel opinion she signed, and the briefs she signed.
-3. Her California Supreme Court opinions in 2015 and 2016 and in 2022, and any civil-rights, agency or administrative-law opinions in 2023–2026.
-4. Each unread opinion marked S above.
-5. Her employment dates at Jenner & Block and WilmerHale.
-
-Resolve these by reading the primary sources before relying on any item for a specific event. Where the Engine requires a Justice-specific inference on a question this profile does not reach, reason from the commitments in Part I and record the limitation, as the Engine permits.
+- The briefs above are examples. Verify other briefs, internal OSG participation and any OLC signature against the specific file. This review identified no published OLC opinion signed by Kruger. Reports of broader government work on health-care litigation or implementation of *United States v. Windsor* do not establish participation in a particular proceeding.
+- Coverage of federal administrative law and civil rights is limited. See §7 for broader inference when a close analogy is unavailable. Verify the date, authorship and extent of any join before relying on another writing. Keep the source and its limits in the internal record. Only the abstracted method may go to preflight.
