@@ -1,18 +1,22 @@
 # OT2015 Full-Term Event Manifest
 
-The [case index](../case-list.md) schedules 126 merits events in ten chunks on 69 dates, from 2015-10-05 through 2016-06-27. The first table follows the index, including its row numbers and the order within each date. Each consolidated row counts once. The twelve pending matters in the second table have no scheduled event.
+The [case index](../case-list.md) schedules 130 merits events in ten chunks on 69 dates, from 2015-10-05 through 2016-06-27. The first table follows the index, including its row numbers and the order within each date. Each consolidated row counts once. The twelve pending matters in the second table have no scheduled event.
 
 ## Calendar rules
 
-Every listed matter is properly before the Court on its scheduled date regardless of when the court below decided it. The 46 captions ending in **+** identify the cases granted for merits review in [Standing State §4](../../../state/STANDING_STATE.md). Their dates are assigned within the term. For each such case, the docket cell gives the lower court’s own number or numbers. The reporter citations in Standing State identify the decisions below. Its *De La Paz v. Coy* entry includes *Frias v. Torrez* in row 33. Unmarked rows use the supplied Supreme Court dockets and decision dates.
+Every listed matter is properly before the Court on its scheduled date regardless of when the court below decided it. The 50 captions ending in **+** identify the cases granted for merits review in [Standing State §4](../../../state/STANDING_STATE.md). Their dates are assigned within the term. For each such case, the docket cell gives the lower court’s own number or numbers. The reporter citations in Standing State identify the decisions below. Its *De La Paz v. Coy* entry includes *Frias v. Torrez* in row 33. Unmarked rows use the supplied Supreme Court dockets and decision dates.
 
-All 126 matters open at the MERITS stage. The three event labels describe only the calendar. They prescribe no form of decision, participation, vote, division or result. Neither per curiam label imports a historical division. No separate petition, application or argument event is scheduled.
+All 130 matters open at the MERITS stage. The three event labels describe only the calendar. They prescribe no form of decision, participation, vote, division or result. Neither per curiam label imports a historical division. No separate petition, application or argument event is scheduled.
 
 Each event takes the law effective immediately before its event date. Apply earlier effective Records in date order. All rows dated alike form one group, including those split between chunks. Preserve one entering baseline for the entire group unless an express dependency establishes a sequence. None is supplied. Combine the group’s decisions only for later dates.
 
 **Hold the common baseline across these chunk boundaries.**
 
+- **2015-11-09** covers row 6 in chunk 1 and row 127 in chunk 4.
+- **2015-12-01** covers row 9 in chunk 2 and row 128 in chunk 4.
+- **2015-12-08** covers row 11 in chunk 2 and row 129 in chunk 4.
 - **2016-01-25** covers rows 26–28 in chunk 3 and 29–31 in chunk 4.
+- **2016-03-22** covers row 130 in chunk 4 and rows 44–47 in chunk 5.
 - **2016-05-23** covers rows 82–83 in chunk 7 and 84 in chunk 8.
 - **2016-06-13** covers row 98 in chunk 8 and 99–100 in chunk 9.
 
@@ -26,11 +30,14 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2015-10-20 | OT_2015CHUNK1 | Saint Alphonsus Medical Center-Nampa, Inc. v. St. Luke's Health System, Ltd. + | 14-35173 | MERITS | Merits decision | Completed: saint-alphonsus-medical-center-nampa-inc-v-st-luke-s-health-system-ltd_merits_2015-10-20.md | 4 |
 | 2015-10-27 | OT_2015CHUNK1 | Stein v. Alabama Secretary of State + | 13-15556 | MERITS | Merits decision | Completed: stein-v-alabama-secretary-of-state_merits_2015-10-27.md | 5 |
 | 2015-11-09 | OT_2015CHUNK1 | Mullenix v. Luna | 14-1143 | MERITS | Per curiam decision | Completed: mullenix-v-luna_merits_2015-11-09.md | 6 |
+| 2015-11-09 | OT_2015CHUNK4 | People v. Marquan M. + | 24 N.Y.3d 1; N.Y. Ct. App. No. 139 | MERITS | Merits decision | Open | 127 |
 | 2015-11-16 | OT_2015CHUNK1 | Markadonatos v. Village of Woodridge + | 12-2619 | MERITS | Merits decision | Completed: markadonatos-v-village-of-woodridge_merits_2015-11-16.md | 7 |
 | 2015-11-23 | OT_2015CHUNK2 | Vermont Right to Life Committee, Inc. v. Sorrell + | 12-2904 | MERITS | Merits decision | Completed: vermont-right-to-life-committee-inc-v-sorrell_merits_2015-11-23.md | 8 |
 | 2015-12-01 | OT_2015CHUNK2 | OBB Personenverkehr AG v. Sachs | 13-1067 | MERITS | Merits decision | Completed: obb-personenverkehr-ag-v-sachs_merits_2015-12-01.md | 9 |
+| 2015-12-01 | OT_2015CHUNK4 | United States v. Osinger + | 11-50338 | MERITS | Merits decision | Open | 128 |
 | 2015-12-03 | OT_2015CHUNK2 | Kurtz v. Verizon New York, Inc. + | 13-3900 | MERITS | Merits decision | Completed: kurtz-v-verizon-new-york-inc_merits_2015-12-03.md | 10 |
 | 2015-12-08 | OT_2015CHUNK2 | Shapiro v. McManus | 14-990 | MERITS | Merits decision | Completed: shapiro-v-mcmanus_merits_2015-12-08.md | 11 |
+| 2015-12-08 | OT_2015CHUNK4 | Obsidian Finance Group v. Cox + | 12-35238; 12-35319 | MERITS | Merits decision | Open | 129 |
 | 2015-12-10 | OT_2015CHUNK2 | Kobach v. U.S. Election Assistance Commission + | 14-3062; 14-3072 | MERITS | Merits decision | Completed: kobach-v-u-s-election-assistance-commission_merits_2015-12-10.md | 12 |
 | 2015-12-11 | OT_2015CHUNK2 | Sierra Club v. ICG Hazard, LLC + | 13-5086 | MERITS | Merits decision | Completed: sierra-club-v-icg-hazard-llc_merits_2015-12-11.md | 13 |
 | 2015-12-14 | OT_2015CHUNK2 | White v. Wheeler | 14-1372 | MERITS | Per curiam decision | Completed: white-v-wheeler_merits_2015-12-14.md | 14 |
@@ -63,6 +70,7 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-03-07 | OT_2015CHUNK4 | Americold Realty Trust v. ConAgra Foods, Inc. | 14-1382 | MERITS | Merits decision | Open | 41 |
 | 2016-03-14 | OT_2015CHUNK5 | United States v. Davis + | 12-12928 | MERITS | Merits decision | Open | 42 |
 | 2016-03-21 | OT_2015CHUNK5 | Caetano v. Massachusetts | 14-10078 | MERITS | Per curiam decision | Open | 43 |
+| 2016-03-22 | OT_2015CHUNK4 | Van Hollen v. FEC + | 15-5016; 15-5017 | MERITS | Merits decision | Open | 130 |
 | 2016-03-22 | OT_2015CHUNK5 | Nebraska v. Parker | 14-1406 | MERITS | Merits decision | Open | 44 |
 | 2016-03-22 | OT_2015CHUNK5 | Tyson Foods, Inc. v. Bouaphakeo | 14-1146 | MERITS | Merits decision | Open | 45 |
 | 2016-03-22 | OT_2015CHUNK5 | Sturgeon v. Frost | 14-1209 | MERITS | Merits decision | Open | 46 |
@@ -149,7 +157,7 @@ Each event takes the law effective immediately before its event date. Apply earl
 
 ## Unscheduled carryovers
 
-Standing State §4 carries the following twelve matters from OT2014. No OT2015 event date is scheduled for any of them. They remain open outside the 126 events. The stages below describe outstanding business and establish no later filing, report or action.
+Standing State §4 carries the following twelve matters from OT2014. No OT2015 event date is scheduled for any of them. They remain open outside the 130 events. The stages below describe outstanding business and establish no later filing, report or action.
 
 | Case or matter | Stage at opening | OT2015 event date |
 |---|---|---|
@@ -176,7 +184,7 @@ Standing State §4 carries the following twelve matters from OT2014. No OT2015 e
 - **Row 108, chunk 9, RJR Nabisco, Inc. v. European Community** (2016-06-20). The neutral field notes that Justice Sotomayor did not participate in proceedings on the petition. Establish her participation at both merits stages.
 - **Row 118, chunk 10, Fisher v. University of Texas at Austin** (2016-06-23). The neutral field notes that Justice Kagan did not participate in proceedings on the petition. Establish her participation at both merits stages.
 
-The two argument notes in *FERC v. Electric Power Supply Association* (row 28) and *Puerto Rico v. Franklin California Tax-Free Trust* (row 99) concern Alito, who never sat on this Court. They affect no seated Justice. The other 122 matters identify no case-specific issue in the participation field.
+The two argument notes in *FERC v. Electric Power Supply Association* (row 28) and *Puerto Rico v. Franklin California Tax-Free Trust* (row 99) concern Alito, who never sat on this Court. They affect no seated Justice. The other 126 matters identify no case-specific issue in the participation field.
 
 ## Scope and docket checks for Run
 
@@ -188,7 +196,9 @@ The two argument notes in *FERC v. Electric Power Supply Association* (row 28) a
 
 These are checks for possible dependencies from the neutral companion fields. At each later event, check what the earlier decision actually resolved. Refresh entering law where the decision bears on that issue. No outcome or controlling relationship is assumed. A later case supplies no law to an earlier one.
 
+- **2015-12-01 · Osinger** (row 128). Check *Marquan M.* (row 127). Distinguish a federal stalking course with specific intent and substantial harm from a broadly worded county ban on harmful communications.
 - **2015-12-03 · Kurtz** (row 10). Check *Markadonatos* (row 7). Compare the timing of an objection to installation of equipment with review of a booking charge.
+- **2015-12-08 · Obsidian** (row 129). Check *Marquan M.* (row 127) and *Osinger* (row 128). Distinguish civil liability for factual falsehood and reputational injury from criminal punishment of abusive communications.
 - **2016-01-15 · A-1 A-Lectrician** (row 20). Check *Vermont Right to Life* (row 8). Distinguish an advertiser’s own spending and contractor contributions from the question of common control of funds.
 - **2016-01-20 · Harris v. Doe** (row 22). Check *Litmon* (row 3). Distinguish online identity disclosure from personal verification of residence.
 - **2016-01-20 · Kansas v. Carr and companions** (row 24). Check *Hurst* (row 18). Distinguish mitigation at sentencing from the question whether a jury must find the facts that make a defendant eligible for death.

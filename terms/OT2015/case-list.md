@@ -1,8 +1,8 @@
 # OT2015 case index
 
-**+ = one of the 46 expressly listed simulated grants.** For those entries, the docket shown is the lower court’s own docket. The event date is organizationally assigned within the term. Unmarked entries use historical Supreme Court dockets and decision dates. Stone approval status is stated separately in Section II.
+**+ = one of the 50 expressly listed simulated grants.** For those entries, the docket shown is the lower court’s own docket. The event date is organizationally assigned within the term. Unmarked entries use historical Supreme Court dockets and decision dates. Stone approval status is stated separately in Section II.
 
-126 matters: 126 MERITS. 10 chunks (7 in chunk 1, 8 in chunk 2, 13 each in chunks 3 and 4, 14 in chunk 5, 13 in chunk 6, 15 each in chunks 7 through 9, and 13 in chunk 10). Listed applications and petition-stage events: none. The comprehensive supplied list controls membership. Consolidated companions count once.
+130 matters: 130 MERITS. 10 chunks (7 in chunk 1, 8 in chunk 2, 13 in chunk 3, 17 in chunk 4, 14 in chunk 5, 13 in chunk 6, 15 each in chunks 7 through 9, and 13 in chunk 10). Listed applications and petition-stage events: none. The comprehensive supplied list controls membership. Consolidated companions count once.
 
 | No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
 |---:|---:|---|---|---|---|---|---|
@@ -43,6 +43,9 @@
 
 | No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
 |---:|---:|---|---|---|---|---|---|
+| 127 | 4 | People v. Marquan M. + | 24 N.Y.3d 1; N.Y. Ct. App. No. 139 | 2015-11-09 | Merits decision | MERITS | First Amendment — May a state criminalize online speech aimed at a minor with intent to harass or humiliate, and must a court narrow the statute before striking it? |
+| 128 | 4 | United States v. Osinger + | 11-50338 | 2015-12-01 | Merits decision | MERITS | First Amendment — Does the federal cyberstalking statute survive First Amendment challenge as applied to nonconsensual intimate images, and what mental state must the government prove? |
+| 129 | 4 | Obsidian Finance Group v. Cox + | 12-35238; 12-35319 | 2015-12-08 | Merits decision | MERITS | First Amendment — Do Gertz protections apply equally to online speakers and the press, and what must a private-figure plaintiff prove over public-concern speech? |
 | 29 | 4 | Menominee Indian Tribe of Wisconsin v. United States | 14-510 | 2016-01-25 | Merits decision | MERITS | Federal Indian law — Can reliance on a putative class action and litigation risk justify tolling a tribal contract claim deadline? |
 | 30 | 4 | Musacchio v. United States | 14-1095 | 2016-01-25 | Merits decision | MERITS | Criminal procedure — Do extra jury instructions govern sufficiency review, and may a limitations defense first be raised on appeal? |
 | 31 | 4 | Montgomery v. Louisiana | 14-280 | 2016-01-25 | Merits decision | MERITS | Juvenile sentencing — May the Court review the state collateral ruling, and does the ban on mandatory juvenile life without parole apply retroactively? |
@@ -56,6 +59,7 @@
 | 39 | 4 | V.L. v. E.L. | 15-648 | 2016-03-07 | Per curiam decision | MERITS | Family law — May Alabama refuse to recognize a Georgia adoption decree based on an alleged error in applying Georgia law? |
 | 40 | 4 | Brewer v. Arizona Dream Act Coalition + | 13-16248; 15-15307 | 2016-03-07 | Merits decision | MERITS | Civil rights — Who made the licensing distinction among deferred-action recipients, and does it satisfy equal protection? |
 | 41 | 4 | Americold Realty Trust v. ConAgra Foods, Inc. | 14-1382 | 2016-03-07 | Merits decision | MERITS | Federal courts — Whose citizenship determines diversity when a real estate investment trust is sued in its own name? |
+| 130 | 4 | Van Hollen v. FEC + | 15-5016; 15-5017 | 2016-03-22 | Merits decision | MERITS | Campaign finance — May the FEC limit electioneering disclosure to donors who gave for that specific purpose, consistent with the statute, the APA and the First Amendment? |
 
 | No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
 |---:|---:|---|---|---|---|---|---|

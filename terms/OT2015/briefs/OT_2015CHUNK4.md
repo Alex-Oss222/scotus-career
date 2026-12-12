@@ -1887,8 +1887,8 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 
 ## E. SOURCES
 
-* [Official New York Court of Appeals opinion, 24 N.Y.3d 1, including Local Law No. 11 and dissent](https://www.nycourts.gov/Reporter/3dseries/2014/2014_04881.htm), pp. 3–15.
-* [Initial slip opinion](https://law.justia.com/cases/new-york/court-of-appeals/2014/139.html) (age discrepancy).
+* Official New York Court of Appeals opinion, 24 N.Y.3d 1, including Local Law No. 11 and dissent, pp. 3–15.
+* Initial slip opinion (age discrepancy).
 * First and Fourteenth Amendments; 28 U.S.C. §1257; New York Education Law §§10–13.
 * Simulated First Amendment and criminal-procedure holdings, and corresponding operative standards, effective through the stated baseline. No material conflict identified in the provisions consulted.
 
@@ -1896,9 +1896,13 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
-* **Current-Through Baseline:** Completed OT 2014, subject to earlier effective OT 2015 decisions.
-* **Conditions:** Assumes a proper merits vehicle and no superseding material holding.
+* **Approval Status:** Approved.
+
+* **Approval Date or Turn:** December 12, 2026.
+
+* **Current-Through Baseline:** Immediately before 2015-11-09.
+
+* **Discretion Envelope:** Nonmaterial wording consistent with the approved disposition, reasoning and remedy.
 
 ## B. JUDGMENT AND REMEDY
 
@@ -1963,7 +1967,7 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 * **Historical Opinion Structure:** Graffeo authored the majority, joined by Lippman, Read, Rivera and Abdus-Salaam. Smith dissented, joined by Pigott.
 * **Historical Holding:** The ordinance was substantially overbroad and the proposed narrowing exceeded permissible judicial construction.
 * **Historical Authority:** State appellate judgment only.
-* **Historical Sources:** [Official published opinion](https://www.nycourts.gov/Reporter/3dseries/2014/2014_04881.htm).
+* **Historical Sources:** Official published opinion.
 
 ---
 
@@ -2042,8 +2046,8 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 
 ## E. SOURCES
 
-* [Ninth Circuit opinion and concurrence](https://law.justia.com/cases/federal/appellate-courts/ca9/11-50338/11-50338-2014-06-04.html), 753 F.3d 939.
-* [18 U.S.C. §2261A, 2010 edition](https://www.govinfo.gov/content/pkg/USCODE-2010-title18/html/USCODE-2010-title18-partI-chap110A-sec2261A.htm); 18 U.S.C. §§2261(b)(5), 2266(2); Public Law 109-162, §114; Public Law 113-4, §107.
+* Ninth Circuit opinion and concurrence, 753 F.3d 939.
+* 18 U.S.C. §2261A, 2010 edition; 18 U.S.C. §§2261(b)(5), 2266(2); Public Law 109-162, §114; Public Law 113-4, §107.
 * First and Fifth Amendments; Federal Rule of Criminal Procedure 52.
 * Simulated First Amendment and criminal-procedure holdings, including Elonis v. United States, and corresponding standards. No material conflict identified in the provisions consulted.
 
@@ -2051,9 +2055,13 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved; revised proposed judgment is affirm rather than the earlier proposed vacatur.
-* **Current-Through Baseline:** Completed OT 2014, subject to the actual earlier merits holding in People v. Marquan M. and any other effective OT 2015 decision.
-* **Conditions:** The offense-date statute governs. Confirm the actual earlier Marquan disposition and any intervening effective holdings. No unproduced jury instruction, alternative jury finding, preserved objection or uncharged offense is assumed. The proposed disposition rejects the additional injury-related fault rule; it does not decide an independent instructional claim not properly before the Court.
+* **Approval Status:** Approved.
+
+* **Approval Date or Turn:** December 12, 2026.
+
+* **Current-Through Baseline:** Immediately before 2015-12-01.
+
+* **Discretion Envelope:** Nonmaterial wording consistent with the approved disposition, reasoning and remedy.
 
 ## B. JUDGMENT AND REMEDY
 
@@ -2118,7 +2126,7 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 * **Historical Opinion Structure:** Rawlinson authored the panel opinion, with Graber and Watford joining; Watford concurred separately.
 * **Historical Holding:** The panel rejected overbreadth, vagueness and as-applied challenges, treating the communications as part of the prohibited stalking course; it also rejected the separate sentencing challenges. The concurrence explained the integration of speech with independently wrongful nonspeech conduct.
 * **Historical Authority:** Federal appellate precedent only. The later Supreme Court decision concerning §875(c) was not part of this panel's entering law.
-* **Historical Sources:** [Ninth Circuit opinion and concurrence](https://law.justia.com/cases/federal/appellate-courts/ca9/11-50338/11-50338-2014-06-04.html).
+* **Historical Sources:** Ninth Circuit opinion and concurrence.
 
 ---
 
@@ -2198,10 +2206,10 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 
 ## E. SOURCES
 
-* [Ninth Circuit opinion, Nos. 12-35238 and 12-35319](https://law.justia.com/cases/federal/appellate-courts/ca9/12-35238/12-35238-2014-01-17.html), 740 F.3d 1284, including preservation, plaintiff status, public concern and cross-appeal.
+* Ninth Circuit opinion, Nos. 12-35238 and 12-35319, 740 F.3d 1284, including preservation, plaintiff status, public concern and cross-appeal.
 * District court decisions: 812 F. Supp. 2d 1220 (D. Or. 2011) and 2012 WL 1065484 (D. Or. Mar. 27, 2012), as described and cited in the appellate opinion. Complete exhibits and transcripts were not independently retrieved.
-* [Gertz v. Robert Welch, Inc.](https://supreme.justia.com/cases/federal/us/418/323/), 418 U.S. 323, 347–350.
-* [Milkovich v. Lorain Journal Co.](https://supreme.justia.com/cases/federal/us/497/1/), 497 U.S. 1, 18–21.
+* Gertz v. Robert Welch, Inc., 418 U.S. 323, 347–350.
+* Milkovich v. Lorain Journal Co., 497 U.S. 1, 18–21.
 * Inherited authorities: New York Times Co. v. Sullivan; Philadelphia Newspapers, Inc. v. Hepps; Dun & Bradstreet, Inc. v. Greenmoss Builders, Inc.; Rosenblatt v. Baer.
 * First and Fourteenth Amendments; 28 U.S.C. §1254; Federal Rules of Civil Procedure 51, 56, 59 and 61.
 * Simulated First Amendment holdings, including Bartnicki v. Vopper, Snyder v. Phelps and United States v. Alvarez, and corresponding operative standards. No material conflict identified in the provisions consulted.
@@ -2210,9 +2218,13 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
-* **Current-Through Baseline:** Completed OT 2014, subject to actual earlier OT 2015 holdings.
-* **Conditions:** Assumes the three supplied questions properly include review of both appellate judgment components. The actual new-trial scope is subject to the district court's lawful administration of the retrial and the unchallenged issues.
+* **Approval Status:** Approved.
+
+* **Approval Date or Turn:** December 12, 2026.
+
+* **Current-Through Baseline:** Immediately before 2015-12-08.
+
+* **Discretion Envelope:** Nonmaterial wording consistent with the approved disposition, reasoning and remedy.
 
 ## B. JUDGMENT AND REMEDY
 
@@ -2277,7 +2289,7 @@ ConAgra Foods, Inc. v. Americold Logistics, LLC, 776 F.3d 1175 (10th Cir. 2015).
 * **Historical Opinion Structure:** Hurwitz authored the opinion for Alarcón, Milan D. Smith, Jr. and Hurwitz. No separate opinion.
 * **Historical Holding:** The panel extended Gertz to noninstitutional speakers, found the tried tax accusation to involve public concern, required at least negligence for liability and actual malice for presumed damages, and rejected public-official status based on the trustee appointment. It ordered a new trial on that post and affirmed summary judgment concerning the remaining posts. Each party bore its own appellate costs.
 * **Historical Authority:** Published federal appellate judgment, not a United States Supreme Court merits precedent.
-* **Historical Sources:** [Ninth Circuit opinion](https://law.justia.com/cases/federal/appellate-courts/ca9/12-35238/12-35238-2014-01-17.html).
+* **Historical Sources:** Ninth Circuit opinion.
 
 ---
 
@@ -2372,20 +2384,24 @@ The defending parties emphasize compelled identification, possible association w
 
 ## E. SOURCES
 
-* [D.C. Circuit, January 21, 2016 opinion, consolidated Nos. 15-5016 and 15-5017](https://law.justia.com/cases/federal/appellate-courts/cadc/15-5016/15-5016-2016-01-21.html).
-* [D.C. Circuit, September 18, 2012 opinion, No. 12-5117](https://law.justia.com/cases/federal/appellate-courts/cadc/12-5117/12-5117-2012-09-18.html).
-* [FEC case archive: judicial decisions, parties' briefs, rule challenge and procedural record](https://www.fec.gov/legal-resources/court-cases/van-hollen-v-fec/); [November 2014 district court disposition](https://www.fec.gov/updates/van-hollen-v-fec-district-court-2014/).
-* BCRA, Pub. L. 107-155, § 201; [52 U.S.C. § 30104(f), statutory reporting provisions](https://uscode.house.gov/us/usc/t52/s30104/). The subsection's operative text is independently reproduced in the January 2016 opinion; the online code's later edition is not used to import later amendments.
-* FEC, Electioneering Communications, 72 Fed. Reg. 72899–72915 (Dec. 26, 2007); [Commission's contemporaneous rule summary](https://www.fec.gov/updates/final-rules-and-explanation-for-electioneering-communications/); [final rule text and explanation](https://thefederalregister.org/documents/E7-24797/electioneering-communications).
+* D.C. Circuit, January 21, 2016 opinion, consolidated Nos. 15-5016 and 15-5017.
+* D.C. Circuit, September 18, 2012 opinion, No. 12-5117.
+* FEC case archive: judicial decisions, parties' briefs, rule challenge and procedural record; November 2014 district court disposition.
+* BCRA, Pub. L. 107-155, § 201; 52 U.S.C. § 30104(f), statutory reporting provisions. The subsection's operative text is independently reproduced in the January 2016 opinion; the online code's later edition is not used to import later amendments.
+* FEC, Electioneering Communications, 72 Fed. Reg. 72899–72915 (Dec. 26, 2007); Commission's contemporaneous rule summary; final rule text and explanation.
 * 5 U.S.C. §§ 702, 704, 706; 28 U.S.C. § 1254; First Amendment. Governing simulated holdings and reusable standards in the supplied election, administrative and federal-courts registers control their respective propositions.
 
 # SECTION II: STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Approval Status:** User-supplied controlled judgment and core statutory position: reverse. The supplied material also specifies remand to set aside the regulation, rejection of its alternative APA and constitutional defenses, and a proposed five-component consolidation. The detailed formulations below implement those supplied positions; they are proposed and unapproved as final opinion language. No separate approval of opinion assignment, fallback or precise new framework is inferred from the recommendation text.
-* **Current-Through Baseline:** June 29, 2015, subject to material earlier effective OT 2015 decisions through the assigned event.
-* **Conditions:** A live informational controversy, proper simulated merits grant, and the described administrative record. A materially inconsistent earlier effective holding requires reconciliation before adjudication. No opinion authorship or non-Stone vote is assigned.
+* **Approval Status:** Approved.
+
+* **Approval Date or Turn:** December 12, 2026.
+
+* **Current-Through Baseline:** Immediately before 2016-03-22.
+
+* **Discretion Envelope:** Nonmaterial wording consistent with the approved disposition, reasoning and remedy.
 
 ## B. JUDGMENT AND REMEDY
 
@@ -2457,4 +2473,4 @@ The defending parties emphasize compelled identification, possible association w
 * **Historical Opinion Structure:** Circuit Judge Janice Rogers Brown wrote the opinion of the court, joined by Senior Circuit Judges David B. Sentelle and A. Raymond Randolph. No separate opinion.
 * **Historical Holding:** The panel upheld the Commission's purpose limitation under the historical Chevron framework and ordinary State Farm review. It considered the contribution language ambiguous and the agency's interpretation permissible, found the combined attribution, burden and privacy rationales adequately discernible despite unresolved questions about the burden explanation, and declined to decide the broader constitutional questions. The district court's vacatur was reversed. This historical judgment did not establish a constitutional requirement for a categorical donor-purpose exemption.
 * **Historical Authority:** Published D.C. Circuit judgment, not a historical Supreme Court merits precedent. The underlying real-world Supreme Court financing and administrative-deference decisions differ in material respects from the simulation's holdings.
-* **Historical Sources:** [January 21, 2016 opinion](https://law.justia.com/cases/federal/appellate-courts/cadc/15-5016/15-5016-2016-01-21.html); [FEC announcement of judgment](https://www.fec.gov/updates/court-of-appeals-issues-opinion-in/); [FEC litigation archive](https://www.fec.gov/legal-resources/court-cases/van-hollen-v-fec/).
+* **Historical Sources:** January 21, 2016 opinion; FEC announcement of judgment; FEC litigation archive.
