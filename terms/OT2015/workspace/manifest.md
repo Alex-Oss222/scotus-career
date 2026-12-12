@@ -111,21 +111,21 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-05-20 | OT_2015CHUNK7 | Schumann v. Collier Anesthesia, P.A. + | 14-13169 | MERITS | Merits decision | Completed: schumann-v-collier-anesthesia-p-a_merits_2016-05-20.md | 81 |
 | 2016-05-23 | OT_2015CHUNK7 | Green v. Brennan | 14-613 | MERITS | Merits decision | Completed: green-v-brennan_merits_2016-05-23.md | 82 |
 | 2016-05-23 | OT_2015CHUNK7 | Wittman v. Personhuballah | 14-1504 | MERITS | Merits decision | Completed: wittman-v-personhuballah_merits_2016-05-23.md | 83 |
-| 2016-05-23 | OT_2015CHUNK8 | Foster v. Chatman | 14-8349 | MERITS | Merits decision | Open | 84 |
-| 2016-05-26 | OT_2015CHUNK8 | O'Bannon v. NCAA + | 14-16601; 14-17068 | MERITS | Merits decision | Open | 85 |
-| 2016-05-31 | OT_2015CHUNK8 | Johnson v. Lee | 15-789 | MERITS | Per curiam decision | Open | 86 |
-| 2016-05-31 | OT_2015CHUNK8 | Lynch v. Arizona | 15-8366 | MERITS | Per curiam decision | Open | 87 |
-| 2016-05-31 | OT_2015CHUNK8 | United States Army Corps of Engineers v. Hawkes Co. | 15-290 | MERITS | Merits decision | Open | 88 |
-| 2016-06-02 | OT_2015CHUNK8 | California Building Industry Association v. City of San Jose + | S212072 | MERITS | Merits decision | Open | 89 |
-| 2016-06-06 | OT_2015CHUNK8 | Ross v. Blake | 15-339 | MERITS | Merits decision | Open | 90 |
-| 2016-06-06 | OT_2015CHUNK8 | Simmons v. Himmelreich | 15-109 | MERITS | Merits decision | Open | 91 |
-| 2016-06-07 | OT_2015CHUNK8 | American Farm Bureau Federation v. Environmental Protection Agency + | 13-4079 | MERITS | Merits decision | Open | 92 |
-| 2016-06-08 | OT_2015CHUNK8 | Sierra Club v. U.S. Army Corps of Engineers + | 14-5205 | MERITS | Merits decision | Open | 93 |
-| 2016-06-09 | OT_2015CHUNK8 | Puerto Rico v. Sánchez Valle | 15-108 | MERITS | Merits decision | Open | 94 |
-| 2016-06-09 | OT_2015CHUNK8 | Dietz v. Bouldin | 15-458 | MERITS | Merits decision | Open | 95 |
-| 2016-06-09 | OT_2015CHUNK8 | Williams v. Pennsylvania | 15-5040 | MERITS | Merits decision | Open | 96 |
-| 2016-06-10 | OT_2015CHUNK8 | Ohio v. Sierra Club + | 12-3169; 12-3182; 12-3420 | MERITS | Merits decision | Open | 97 |
-| 2016-06-13 | OT_2015CHUNK8 | United States v. Bryant | 15-420 | MERITS | Merits decision | Open | 98 |
+| 2016-05-23 | OT_2015CHUNK8 | Foster v. Chatman | 14-8349 | MERITS | Merits decision | Completed: foster-v-chatman_merits_2016-05-23.md | 84 |
+| 2016-05-26 | OT_2015CHUNK8 | O'Bannon v. NCAA + | 14-16601; 14-17068 | MERITS | Merits decision | Completed: o-bannon-v-ncaa_merits_2016-05-26.md | 85 |
+| 2016-05-31 | OT_2015CHUNK8 | Johnson v. Lee | 15-789 | MERITS | Per curiam decision | Completed: johnson-v-lee_merits_2016-05-31.md | 86 |
+| 2016-05-31 | OT_2015CHUNK8 | Lynch v. Arizona | 15-8366 | MERITS | Per curiam decision | Completed: lynch-v-arizona_merits_2016-05-31.md | 87 |
+| 2016-05-31 | OT_2015CHUNK8 | United States Army Corps of Engineers v. Hawkes Co. | 15-290 | MERITS | Merits decision | Completed: united-states-army-corps-of-engineers-v-hawkes-co_merits_2016-05-31.md | 88 |
+| 2016-06-02 | OT_2015CHUNK8 | California Building Industry Association v. City of San Jose + | S212072 | MERITS | Merits decision | Completed: california-building-industry-association-v-city-of-san-jose_merits_2016-06-02.md | 89 |
+| 2016-06-06 | OT_2015CHUNK8 | Ross v. Blake | 15-339 | MERITS | Merits decision | Completed: ross-v-blake_merits_2016-06-06.md | 90 |
+| 2016-06-06 | OT_2015CHUNK8 | Simmons v. Himmelreich | 15-109 | MERITS | Merits decision | Completed: simmons-v-himmelreich_merits_2016-06-06.md | 91 |
+| 2016-06-07 | OT_2015CHUNK8 | American Farm Bureau Federation v. Environmental Protection Agency + | 13-4079 | MERITS | Merits decision | Completed: american-farm-bureau-federation-v-environmental-protection-agency_merits_2016-06-07.md | 92 |
+| 2016-06-08 | OT_2015CHUNK8 | Sierra Club v. U.S. Army Corps of Engineers + | 14-5205 | MERITS | Merits decision | Completed: sierra-club-v-u-s-army-corps-of-engineers_merits_2016-06-08.md | 93 |
+| 2016-06-09 | OT_2015CHUNK8 | Puerto Rico v. Sánchez Valle | 15-108 | MERITS | Merits decision | Completed: puerto-rico-v-sanchez-valle_merits_2016-06-09.md | 94 |
+| 2016-06-09 | OT_2015CHUNK8 | Dietz v. Bouldin | 15-458 | MERITS | Merits decision | Completed: dietz-v-bouldin_merits_2016-06-09.md | 95 |
+| 2016-06-09 | OT_2015CHUNK8 | Williams v. Pennsylvania | 15-5040 | MERITS | Merits decision | Completed: williams-v-pennsylvania_merits_2016-06-09.md | 96 |
+| 2016-06-10 | OT_2015CHUNK8 | Ohio v. Sierra Club + | 12-3169; 12-3182; 12-3420 | MERITS | Merits decision | Completed: ohio-v-sierra-club_merits_2016-06-10.md | 97 |
+| 2016-06-13 | OT_2015CHUNK8 | United States v. Bryant | 15-420 | MERITS | Merits decision | Completed: united-states-v-bryant_merits_2016-06-13.md | 98 |
 | 2016-06-13 | OT_2015CHUNK9 | Puerto Rico v. Franklin California Tax-Free Trust / Acosta-Febo v. Franklin California Tax-Free Trust | 15-233; 15-255 | MERITS | Merits decision | Open | 99 |
 | 2016-06-13 | OT_2015CHUNK9 | Halo Electronics, Inc. v. Pulse Electronics, Inc. / Stryker Corp. v. Zimmer, Inc. | 14-1513; 14-1520 | MERITS | Merits decision | Open | 100 |
 | 2016-06-14 | OT_2015CHUNK9 | Apple Inc. v. United States + | 13-3741; 13-3748; 13-3783; 13-3857; 13-3864; 13-3867 | MERITS | Merits decision | Open | 101 |
@@ -180,7 +180,7 @@ Standing State §4 carries the following twelve matters from OT2014. No OT2015 e
 
 - **Every OT2015 matter.** At neutral preflight, apply Part II of the Kruger profile to screen for Justice Kruger’s earlier representative work.
 - **Row 56, chunk 6, Rubin v. Padilla** (2016-04-08). The California Court of Appeal decided the case on January 29, 2015. Determine whether the Supreme Court of California acted on a petition for review during Justice Kruger’s service beginning January 5, 2015 and whether she took part.
-- **Row 89, chunk 8, California Building Industry Association v. City of San Jose** (2016-06-02). Establish whether Justice Kruger took part in the Supreme Court of California’s June 15, 2015 decision. Apply §6 to the established facts in each California matter.
+- **Row 89, chunk 8, California Building Industry Association v. City of San Jose** (2016-06-02). Justice Kruger joined the opinion under review (S212072, filed June 15, 2015, p. 64). She took no part at submission or decision. The [participation findings](../freeze/OT_2015CHUNK8_PARTICIPATION.md) identify the source.
 - **Row 108, chunk 9, RJR Nabisco, Inc. v. European Community** (2016-06-20). The neutral field notes that Justice Sotomayor did not participate in proceedings on the petition. Establish her participation at both merits stages.
 - **Row 118, chunk 10, Fisher v. University of Texas at Austin** (2016-06-23). The neutral field notes that Justice Kagan did not participate in proceedings on the petition. Establish her participation at both merits stages.
 
@@ -213,7 +213,7 @@ These are checks for possible dependencies from the neutral companion fields. At
 - **2016-05-10 · Delaware Strong Families** (row 70). Check *Vermont Right to Life* (row 8). Distinguish donor disclosure from the independence of affiliated committees.
 - **2016-05-16 · Spokeo** (row 74). Check *Remijas* (row 48). Compare the allegation that false information was available to others with the risk of future fraud after a breach.
 - **2016-05-19 · CRST** (row 79). Check *James v. City of Boise* (row 27). Separate prevailing-party status under Title VII from the defense-fee standard under §1988.
-- **2016-05-31 · Johnson v. Lee** (row 86). Check *Kernan* (row 71). Distinguish adequacy of an express state bar from classification of an unexplained denial.
-- **2016-06-13 · United States v. Bryant** (row 98). Check *Puerto Rico v. Sánchez Valle* (row 94). Separate use of prior tribal judgments from the source of a prosecuting government’s power.
+- **2016-05-31 · Johnson v. Lee** (row 86). *Kernan* (row 71) classified a silent denial. *Johnson* determined the adequacy of an express state bar.
+- **2016-06-13 · United States v. Bryant** (row 98). *Puerto Rico v. Sánchez Valle* (row 94) preserved retained tribal authority. *Bryant* addressed the federal use of the resulting judgments.
 - **2016-06-20 · RJR Nabisco** (row 108). Check *Motorola Mobility* (row 17). Compare injury for private RICO relief with statutory causation for foreign antitrust purchases.
 - **2016-06-23 · United States v. Texas** (row 120). Check *Brewer* (row 40). Distinguish the federal directive at issue in Texas from Arizona licensing under the earlier deferred-action policy.
