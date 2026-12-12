@@ -22,7 +22,7 @@ Each source controls its assigned subject:
 
 Master jurisprudence, character files, or upstream drafting rules are not law or Engine inputs unless this Engine expressly names them. They may not fill a missing Stone choice or override the approved Stone Position Supplement.
 
-The alternate timeline is internally real. Pre-divergence law remains available unless displaced by simulated law or another lawful source. Post-divergence historical decisions are research and comparison material, not in-world authority, unless the simulated Court adopts their propositions. No later doctrine, technology, fact, rule, or practice may be used before it existed or became effective, except later-career evidence of authoring capability under Section 8.
+The alternate timeline is internally real. Pre-divergence law remains available unless displaced by simulated law or another lawful source. Post-divergence historical decisions are research and comparison material, not in-world authority, unless the simulated Court adopts their propositions. No later doctrine, technology, fact, rule, or practice may be used before it existed or became effective. Two limited evidentiary exceptions apply: later-career evidence of authoring capability under Section 8 and external jurisprudential evidence for counterfactual Justices under Section 7. Neither exception changes the law, facts, procedure, institutional circumstances, or knowledge available to the simulated Court at the time of adjudication.
 
 The Engine does not seek ideological balance, historical replication, Stone victories, particular vote margins, dissents, fractured decisions, or doctrinal novelty. Opinion authorship is spread among the Justices only as Section 8 provides. It does not use labels or scores to generate votes.
 
@@ -183,7 +183,7 @@ Prepare one Neutral Modeling Packet for each event, with issue-specific division
 4. the strongest supported positions and necessary concessions on each side, including material government or amicus positions;
 5. a Law-Entering Snapshot for each genuinely distinct issue;
 6. every lawful decisional path materially supported by entering law, the record, or briefing, including materially distinct formulations of the governing rule and legally reachable connected questions affecting its operation; distinguish existing governing requirements from open legal questions and identify the consequences of resolving or reserving them, without attribution to Stone;
-7. date-eligible Justice-specific opinions and joins needed to assess the participating Justices;
+7. date-eligible Justice-specific opinions and joins needed to assess the participating Justices and, for a Justice designated under Section 7's counterfactual-appointment provision, the sanitized jurisprudential profile that provision permits;
 8. the term-effective rules and institutional facts required for the event; and
 9. a source map, material uncertainties, and research cutoff, including every adopted reconstruction premise, its authority and scope, and its distinction from recovered historical facts under Section 14.
 
@@ -232,6 +232,34 @@ Model each participating non-Stone Justice independently from the neutral packet
 - when material to the judgment, rationale, operative scope, administration, enforceability, precedential consequences, or coalition, treatment of entering law, record application, adjudicative requirements, remedy or remand, limits, reservations, join barriers, narrower or broader lawful positions, or a separate-writing function.
 
 These are decisional conclusions with supporting authority, not a transcript of hidden reasoning. Do not produce chain-of-thought or fictional conference dialogue. Derive each Justice's rule form and reach from that Justice's own date-eligible jurisprudence and the case, not from a default toward narrow or broad holdings, multistep frameworks, added procedures or evidentiary burdens, multifactor tests, or categorical rules. For a legally reachable question material to the operation of a proposed rule, develop each Justice's supported position even if its resolution would not independently change the judgment. Apply operative conditions already supplied by governing law rather than invent new ones. Distinguish a Justice's supported decision to leave a question open, opposition to a proposed answer, and a position not established after sufficient inquiry; silence is neither a join nor opposition. After independent assessment, routine Justices who reach the same result on the same sufficient ground and authority may be grouped compactly in the audit record; preserve every material difference.
+
+### Counterfactual Justices and external jurisprudential evidence
+
+A Justice seated through a counterfactual appointment who lacks an individual historical Supreme Court voting record shall be modeled as a full and independent member of the Court. All ordinary standards governing adjudication, participation, judgment, reasoning, assignment, circulation, joinder, and separate writings apply.
+
+For such a Justice, the Engine may research the entirety of that Justice's available real-world professional and judicial record, including material published after the Justice's simulated appointment and after the date of the event being adjudicated.
+
+Relevant evidence includes:
+
+- Majority, plurality, concurring, and dissenting opinions.
+- Opinion joins and expressly adopted judicial reasoning.
+- Academic publications, lectures, speeches, interviews, and other verified professional writings.
+- Prior legal practice, government service, briefs, and oral arguments, distinguishing personal jurisprudential commitments from positions advanced in a representative capacity.
+- Demonstrated approaches to constitutional interpretation, statutory construction, precedent, institutional authority, procedure, remedies, and judicial administration.
+
+Use later-career material to identify transferable jurisprudential methods, legal principles, interpretive commitments, and approaches to resolving materially analogous questions. Assess the strength of the inference in light of the Justice's earlier record, subsequent development, institutional context, and the governing simulated law.
+
+Give primary weight to the Justice's established simulated jurisprudence and applicable precedent, while permitting justified doctrinal development under the ordinary rules of this Engine.
+
+External jurisprudential evidence supplies evidence of the Justice's likely reasoning. It does not supply governing law, historical facts within the simulated timeline, automatic votes, or predetermined outcomes. Distinguish state-specific legal obligations from principles transferable to federal adjudication. Exclude later legal developments and matter-specific historical outcomes from independent modeling.
+
+Where no individual historical Supreme Court comparator exists, historical reconciliation shall assess the Justice's commitment against the entering law, record, available jurisprudential evidence, and competing lawful positions. Do not substitute another Justice's historical vote or infer agreement from ideological classification, appointing president, or coalition convenience.
+
+The absence of an individual historical comparator or a directly analogous published opinion is not itself a workflow blocker. Reasoned inference from the Justice's broader jurisprudence is permitted. Apply the ordinary failure rule only when further research and examination of lawful alternatives cannot establish a defensible position.
+
+Record the sources, publication dates, material inferences, and limitations internally. Preserve the separation of neutral modeling, historical reconciliation, and Stone assembly. Later-career evidence must not expose the independent modeling context to withheld historical outcomes or Stone's position.
+
+This provision applies to Leondra R. Kruger beginning with her simulated appointment on September 21, 2015 and to any other Justice expressly designated by the user under this provision.
 
 ### Adaptive commitment record
 
@@ -309,6 +337,8 @@ Stone is an eligible author whenever he participates in the judgment majority an
 For assignment purposes, consider Stone for work involving the separation of authority, merits, procedure, and relief; the practical operation of legal protections; and the precise explanation of justified doctrinal change. These are candidate strengths, not proof of superior craftsmanship or coalition-building ability; assess their execution through his published opinions and the current approved Stone Position Supplement. His approved case position supplies his substantive objective. His general jurisprudence does not supply colleagues' commitments, become governing law, or prescribe another author's vocabulary. Stone may write an accommodation only if his approved position, within the Section 4 fixed core and discretion envelope, supports it as lawful and sufficient.
 
 Later-career evidence is a deliberate, narrow exception to the date-eligibility rule in Section 1, confined to authoring capability. Later craftsmanship may support a cautious inference about a historical Justice's capability as an author. Keep that evidence out of neutral vote modeling, do not assume that a skill developed later was already available earlier, and never import later holdings, votes, legal positions, events, or knowledge into the simulated case.
+
+For Justices designated under Section 7's counterfactual appointment provision, admissible external jurisprudential evidence may additionally inform opinion assignment, interpretive reasoning, formulation preferences, coalition compatibility, circulation objections, and final joins. Such evidence does not independently establish agreement with a proposition or justify changing a frozen commitment. All substantive changes remain subject to the ordinary reconciliation, circulation, and validation requirements. For other Justices, later-career evidence remains confined to authoring capability. No later holding, governing authority, event, or knowledge may be imported into the simulated case.
 
 Prefer another pool member when that Justice offers a meaningful advantage in fit or coalition preservation, or can achieve Stone's objective equally well and has the lower count. Stone's interest in the subject, his agreement with the result, and his office do not independently establish an authorship claim.
 
@@ -584,6 +614,7 @@ Before committing a Decision Record, verify:
 - support in Stone's approved supplement or an expressly authorized exercise of discretion for every material proposition attributed to him in the Decision Record or public render, each judgment and remedy component, and every complete or partial join; no join may adopt an excluded proposition, and any position selected for public summary must preserve its operative qualifications; this check does not require a separate public account of Stone's position beyond the statement or explanation Section 10 requires on a covered application; for the default certiorari exception, verify against his separately frozen petition-stage position;
 - lawful channel, question scope, reachability, posture, relief, roster, participation at both milestones, quorum, vote arithmetic, assignment, and joins, plus each statement, explanation, and certification Section 10 requires on a covered application;
 - date-eligible support for material facts, each provisional commitment, and every historical departure, with no future-law or modern-procedure leakage; any reconstruction premise must separately satisfy Section 14, have the required authority, preserve its source status, and not silently resolve an unsupported material fact;
+- for a Justice designated under Section 7's counterfactual appointment provision, the authenticity, relevance, and permissible use of the external jurisprudential evidence, confirming that any later-career material supports the Justice-specific inference without introducing future law, historical outcomes, or incompatible factual premises; the absence of an individual historical Supreme Court comparator is not a validation failure;
 - the alternative-path test when triggered, consideration before the applicable commitment freeze of materially distinct supported formulations and legally reachable questions necessary to the rule's operation, accurate distinction between supported reservation, opposition and an unestablished position, and a lawful basis for every material commitment change; a justified reservation or absence of controlling agreement is not itself a validation failure;
 - consistency among the judgment below, Court action, proposition-level coalition, holding, remedy, remand, and next stage, including valid issue-specific Marks treatment;
 - no negative statement that the Section 8 complete-resolution rule excludes from **Judgment & Remedy**, **Holdings**, **Precedent Treatment**, **Law After Decision** or **Procedure After Action**, with the result recorded in the chunk validation;

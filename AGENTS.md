@@ -66,7 +66,7 @@ Follow Engine §14, including its adopted incomplete-and-counterfactual-record p
 
 **General opinion and judgment-below text** (fill gaps the sources above don't cover, or confirm a lower court's holding):
 
-4. CourtListener and the Caselaw Access Project (courtlistener.com search and API; static.case.law) — the judgment below in every case, and any earlier opinion in full text, including each Justice's date-eligible opinions and joins.
+4. CourtListener and the Caselaw Access Project (courtlistener.com search and API; static.case.law) — the judgment below in every case, and any earlier opinion in full text, including each Justice's date-eligible opinions and joins; for a Justice designated under the Engine's counterfactual-appointment provision (Section 7), the external jurisprudential evidence that provision permits, used only as the Engine states.
 5. openjurist.org (`openjurist.org/<volume>/<reporter>/<page>`, e.g. `openjurist.org/514/us/549`) — a good supplement to source 4 for full opinion text at both the Supreme Court and lower-court level, with useful citation-network context (later decisions citing the case, what it relies on) alongside the opinion itself.
 6. loc.gov — the United States Reports; and the 1988 edition of the United States Code for statutory text as it stood in 1991.
 7. supremecourt.gov — opinions, orders, Journals, transcripts. Strongest from 2007 onward.

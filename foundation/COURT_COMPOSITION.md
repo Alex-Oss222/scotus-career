@@ -10,7 +10,7 @@ This is the simulation’s operational roster and circuit-allotment register. It
 1. **Stone directly replaces Rehnquist at the opening of OT1992 on October 5, 1992.** Alex-Lamar Stone-Zsela is Chief Justice from OT1992 through OT2026. Rehnquist is never a separate member of the simulation Court, Stone does not enter through a later vacancy, and Rehnquist’s real-world death in 2005 creates no simulation event.
 2. **OT1992 is the simulation’s first October Term.** Stone is seated as Chief Justice when the Term opens on October 5, 1992 and therefore participates throughout the term, subject only to an established case-specific nonparticipation. Byron White remains an Associate Justice through his retirement effective June 28, 1993 and participates in the OT1992 decisions issued that day.
 3. **The Court always has only the seats shown below.** Stone’s substitution for Rehnquist does not move White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, or any later associate, create an extra seat, or start a chain of displaced justices.
-4. **The later roster is user-pinned.** White is succeeded by Ginsburg before OT1993. Blackmun is succeeded by Breyer before OT1994. O’Connor remains on the Court through January 31, 2006; Roberts then takes O’Connor’s associate seat at the real-world Alito timing/slot and remains an associate. Alito never enters. Scalia’s seat passes to Leondra R. Kruger in September 2016; Gorsuch does not receive the Scalia seat. Kennedy’s seat passes to Neil M. Gorsuch in October 2018; Kavanaugh never enters. Barrett and Jackson enter on the seat lines shown below.
+4. **The later roster is user-pinned.** White is succeeded by Ginsburg before OT1993. Blackmun is succeeded by Breyer before OT1994. O’Connor remains on the Court through January 31, 2006; Roberts then takes O’Connor’s associate seat at the real-world Alito timing/slot and remains an associate. Alito never enters. Scalia retires effective September 21, 2015 and his seat passes to Leondra R. Kruger the same day; Gorsuch does not receive the Scalia seat. Kennedy’s seat passes to Neil M. Gorsuch in October 2018; Kavanaugh never enters. Barrett and Jackson enter on the seat lines shown below.
 5. **Seat lineage, seniority, and circuit allotment are separate systems.** A change in one does not mechanically alter either of the others. Circuit assignments are administrative responsibilities, not inherited judicial seats.
 6. **Seniority controls opinion assignment.** The Chief outranks every associate. Associates are ranked by the date they took their Supreme Court seats. Every new associate enters as the most-junior justice.
 7. **Membership is date-specific.** A justice who joins during a term does not participate in a case argued before that justice took the judicial oath unless the case is reargued. A justice who dies or leaves before a decision is issued does not cast a vote in that decision.
@@ -40,7 +40,7 @@ The effective date below is the circuit-reallotment date, not necessarily the Ju
 | Roberts replaces O'Connor | Feb. 1, 2006 | Roberts: Third; Souter: First; Breyer: Eighth and Tenth; Kennedy: Ninth; Thomas: Eleventh | Roberts receives a Mid-Atlantic institutional circuit; the Ninth stays with the Justice with the deepest Ninth Circuit experience |
 | Sotomayor replaces Souter | Aug. 8, 2009 | Sotomayor: Second; Ginsburg: Third; Breyer: First; Roberts: Eighth and Tenth | Sotomayor receives her former circuit; Ginsburg shifts to the adjacent Third and Roberts takes the central circuits |
 | Kagan replaces Stevens | Aug. 7, 2010 | Kagan: Sixth; Roberts: Seventh and Tenth; Breyer: First and Eighth | The departing Stevens's Midwest workload is divided by institutional and administrative fit rather than inherited as a block |
-| Kruger replaces Scalia | Sept. 2016, upon oath | Kruger: Ninth; Thomas: Fifth and Eleventh; Kennedy: Eighth and Tenth | Kruger's California Supreme Court experience makes the Ninth the strongest fit; Thomas consolidates southern circuits and Kennedy handles the central-western pair |
+| Kruger replaces Scalia | Sept. 21, 2015, upon oath | Kruger: Ninth; Thomas: Fifth and Eleventh; Kennedy: Eighth and Tenth | Kruger's California Supreme Court experience makes the Ninth the strongest fit; Thomas consolidates southern circuits and Kennedy handles the central-western pair |
 | Gorsuch replaces Kennedy | Oct. 19, 2018 | Gorsuch: Eighth and Tenth; Kruger remains Ninth; Thomas remains Fifth and Eleventh | Gorsuch receives his former Tenth Circuit plus the neighboring Eighth; Kruger retains the California-centered Ninth |
 | Barrett replaces Ginsburg | Nov. 20, 2020 | Barrett: Seventh; Roberts: Third; Sotomayor: Second; Gorsuch: Eighth and Tenth | Barrett receives her former circuit; Roberts takes the Mid-Atlantic Third and the existing strongest fits remain stable |
 | Jackson replaces Breyer | Sept. 28, 2022 | Jackson: Eleventh; Kagan: First and Sixth; Thomas: Fifth; Barrett: Seventh; Kruger: Ninth; Gorsuch: Eighth and Tenth | Jackson's Florida roots favor the Eleventh; Kagan absorbs the First while retaining the Sixth, and the remaining assignments are balanced around experience and workload |
@@ -171,11 +171,7 @@ Kagan's accession triggers a complete effectiveness reallotment.
 | Eleventh Circuit | Clarence Thomas, Associate Justice |
 | Federal Circuit | **Alex-Lamar Stone-Zsela, Chief Justice** |
 
-### Interim order after Scalia’s death, effective February 25, 2016
-
-Until Kruger takes the oath, Clarence Thomas assumes the Fifth Circuit in addition to the Eleventh Circuit. Kennedy continues to hold the Ninth; Breyer the First and Eighth; Roberts the Seventh and Tenth; Sotomayor the Second; Ginsburg the Third; Kagan the Sixth; and Stone the D.C., Fourth, and Federal Circuits.
-
-### Order effective upon Kruger’s September 2016 oath
+### Order effective September 21, 2015, upon Kruger’s oath
 
 Kruger's accession triggers a complete effectiveness reallotment. Her California Supreme Court experience, combined with substantial federal Supreme Court litigation experience, supports assignment to the Ninth Circuit.
 
@@ -291,9 +287,7 @@ The Chief is Stone in every row. Associates are listed **senior to junior**. Not
 | **OT2006–OT2008** *(3 terms)* | Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, **Roberts** | Roberts occupies the O’Connor line as an associate; Alito absent |
 | **OT2009** | Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, **Sotomayor** | Souter → Sotomayor before the term |
 | **OT2010–OT2014** *(5 terms)* | Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, **Kagan** | Stevens → Kagan before OT2010 |
-| **OT2015, before Feb. 13, 2016** | Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan | Nine-member Court |
-| **OT2015, after Feb. 13, 2016** | Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan | Scalia line vacant; eight-member Court |
-| **OT2016–OT2017** *(2 terms)* | Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, **Kruger** | Leondra R. Kruger seated before OT2016 |
+| **OT2015–OT2017** *(3 terms)* | Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, **Kruger** | Scalia retires and Leondra R. Kruger is seated on Sept. 21, 2015, before OT2015; nine-member Court throughout |
 | **OT2018, before Oct. 6, 2018** | Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger | Kennedy line vacant; eight-member Court |
 | **OT2018–OT2019, after Oct. 6, 2018** | Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger, **Gorsuch** | Gorsuch joins during OT2018 |
 | **OT2020, before Oct. 27, 2020** | Thomas, Breyer, Roberts, Sotomayor, Kagan, Kruger, Gorsuch | Ginsburg line vacant; eight-member Court |
@@ -315,7 +309,7 @@ Confirmation and seating are different events. The participation date is the dat
 | **O’Connor → Roberts** | O’Connor’s service ends Jan. 31, 2006; after her departure, Roberts takes the judicial oath as an associate that day in the simulation | Roberts takes the O’Connor line as the most-junior associate at the real-world Alito timing/slot; Alito is absent. No other seat line moves. Roberts does not participate in OT2005 cases argued before his oath unless reargued. |
 | **Souter → Sotomayor** | Sotomayor confirmed Aug. 6, 2009; took seat Aug. 8 | Sotomayor participates throughout OT2009 |
 | **Stevens → Kagan** | Kagan confirmed Aug. 5, 2010; took seat Aug. 7 | Kagan participates throughout OT2010 |
-| **Scalia → Kruger** | Scalia died Feb. 13, 2016 during OT2015; the simulation stipulates Kruger’s confirmation and judicial oath in Sept. 2016 | Eight-member Court for the remainder of OT2015; Kruger participates throughout OT2016. Her 2016 federal confirmation is a counterfactual assumption. |
+| **Scalia → Kruger** | Scalia announces his retirement July 1, 2015, effective upon his successor’s oath; Obama nominates Kruger July 13; the Senate confirms her Sept. 17; Kruger takes the judicial oath Sept. 21, 2015. The simulation stipulates each of these dates and the bipartisan confirmation; none is historical fact | Scalia participates through the OT2014 decisions and not thereafter; Kruger is seated before the opening of OT2015 and participates throughout that term, beginning with the opening conference on Sept. 28, 2015. No vacancy occurs. Scalia dies in retirement on Feb. 13, 2016, which creates no Court event. |
 | **Kennedy → Gorsuch** | Kennedy retired July 31, 2018; the simulation stipulates Gorsuch’s confirmation and judicial oath Oct. 6, 2018 | Gorsuch takes the Kennedy line rather than the Scalia line and does not participate in OT2018 cases argued before Oct. 6 unless reargued. |
 | **Ginsburg → Barrett** | Ginsburg died Sept. 18, 2020; Barrett confirmed Oct. 26 and took judicial oath Oct. 27 | Barrett does not participate in OT2020 cases argued before Oct. 27 unless reargued |
 | **Breyer → Jackson** | Jackson confirmed Apr. 7, 2022; Breyer retired and Jackson took seat June 30 | Jackson participates throughout OT2022 |
@@ -329,7 +323,7 @@ Confirmation and seating are different events. The participation date is the dat
 |---|---|---|
 | Chief Justice line, 1992 | Rehnquist remains Chief in real history | Stone directly substitutes for Rehnquist before OT1992; this is the simulation’s opening divergence, not a later vacancy |
 | O’Connor vacancy, 2005–06 | Roberts is first nominated for O’Connor’s seat, then becomes Chief after Rehnquist’s death; Alito receives O’Connor’s seat on Jan. 31, 2006 | Stone is already Chief, so Roberts stays on the O’Connor succession path and takes her associate seat after she leaves on Jan. 31, 2006; Roberts occupies the real-world Alito timing/slot and Alito never enters |
-| Scalia vacancy, 2016–17 | Gorsuch takes Scalia’s seat in 2017 | Leondra R. Kruger is confirmed under Obama and seated before OT2016; Gorsuch instead joins on Kennedy’s line in 2018 |
+| Scalia seat, 2015–17 | Scalia dies Feb. 13, 2016 while sitting; Gorsuch takes the seat in 2017 | Scalia retires effective Sept. 21, 2015 and Leondra R. Kruger, confirmed under Obama, is seated that day; Scalia dies in retirement Feb. 13, 2016; Gorsuch instead joins on Kennedy’s line in 2018 |
 | Kennedy vacancy, 2018 | Brett M. Kavanaugh takes Kennedy’s seat | Neil M. Gorsuch takes Kennedy’s seat in October 2018 instead; Kavanaugh never enters |
 | Ginsburg vacancy, 2020 | Barrett | Barrett, user-pinned |
 | Breyer vacancy, 2022 | Jackson | Jackson, user-pinned |
