@@ -1,0 +1,25 @@
+# OT2015 · Chunk 4 · Control record
+
+## Inventory and chronology
+
+Opening register cutoff June 29, 2015 in the December 11, 2026 edition. The doctrinal volumes agree with the continuous view. The September 21 succession and allotments in Composition agree with Standing State. All 28 predecessor filenames occur in both the ledger and continuity. For each, judgment, holdings, precedent treatment, law after decision and procedure were checked against the current neutral projection. The inventory and manifest already include the four supplemental grants in Standing State. Refresh the superseded 126-event totals in the two projections to 130. The unscheduled docket of twelve stands apart.
+
+Rows 127–129 use their calendar dates. November 9 supplies no law to the other decision of November 9. The same applies on December 1, December 8 and January 25. The later completed decisions have independent predicates. In particular, the campaign decisions concern common control, funding and reporting. *Harris* addresses the burden of an identification duty for pseudonymous speakers. Neither rests on a rule permitting message-based punishment for injury, a rule governing culpability for stalking or a press-only privilege. The compelled-charge problem in *Musacchio* concerns a different statute, the measure of sufficiency and a limitations defense. The two-date checks for *Osinger* and *Obsidian* require refreshed law in sequence. The March 14 and 21 settings remain for chunk 5, as do the independent March 22 cases. No later March holding enters an earlier review.
+
+## Intake
+
+The mechanical split yields seventeen distinct packets in each stream. All seventeen Section II status fields say Approved. Section I, the manifest and the precise grant terms from Standing State §4 fix identity and scope, including both appeals in *Brewer*, the two personal actions in *De La Paz* and both components in *Obsidian*. The §4 supplement comparison belongs at each assembly, after its second freeze. The four additions receive the merits treatment specified by their scheduled grants. No separate order or docket proof is needed. The independent stream uses Section I, neutral preflight, the writing index, effective-law copies and the applicable Engine provisions. Each substantive handoff is frozen by matter, with the later stages exposed only to the corresponding authorized sections.
+
+No enactment here requires assuming a new response to a displaced holding. In *Van Hollen*, the challenged reporting rule and the administrative record are express §I.A premises. The donor restriction is the object of review, not a codification, abrogation or amendment of a judgment on treasury financing. The earlier constitutional litigation supplies neither authority to override the disclosure statute nor an adjudication of the donor question. No new noncase-law change is admitted.
+
+## Counterfactual seat
+
+The participation screen is preserved separately. The neutral short extract is the sole profile language for independent assessment. The internal register in Part III supports the following bounded inferences. These examples identify transferable methods and dates only. Their law, outcomes, party settings and any special state procedural requirements have no operative force here.
+
+- *People v. Martinez* (August 24, 2023, majority) supports examining the interest and fit of speech restrictions in the dispute actually presented. *Taking Offense* (November 6, 2025, partial concurrence and concurrence in judgment) supports distinguishing authority to correct a reading from authority to pronounce on a broader constitutional problem.
+- *People v. Raybon* (August 12, 2021, partial dissent) and *Naranjo* (May 6, 2024, majority) support testing competing readings and fault requirements against connected provisions. *People v. Shaw* (December 15, 2025, majority) illustrates comparison of a prior rule with the transaction actually covered by another statute.
+- *In re Martinez* (December 4, 2017, concurrence) and *Lynch* (August 1, 2024, separate opinion) support checking the source and procedural consequences of an asserted error. Neither supplies a federal retroactivity or materiality standard.
+- *Voris* (August 15, 2019, majority) supports examining the interest protected and the relief that existing remedies actually provide. *Lopez* (November 25, 2019, majority) examines how an asserted rationale fits an actual intrusion. Neither decides whether a federal damages action lies.
+- *Conservatorship of Eric B.* (April 28, 2022, concurrence) and *Hardin* (March 4, 2024, majority) inform comparison of affected groups and testing the actual justification under the applicable standard. They supply no immigration-status rule.
+
+Kruger’s effective decisions on this Court take priority, including the particular review, evidentiary and remedial distinctions she joined or wrote. No earlier representative position supplies a personal merits commitment. No historical comparison is available for her. Other historical members outside this roster and differences in the number sitting cannot supply a vacancy, public form or vote.

@@ -30,14 +30,14 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2015-10-20 | OT_2015CHUNK1 | Saint Alphonsus Medical Center-Nampa, Inc. v. St. Luke's Health System, Ltd. + | 14-35173 | MERITS | Merits decision | Completed: saint-alphonsus-medical-center-nampa-inc-v-st-luke-s-health-system-ltd_merits_2015-10-20.md | 4 |
 | 2015-10-27 | OT_2015CHUNK1 | Stein v. Alabama Secretary of State + | 13-15556 | MERITS | Merits decision | Completed: stein-v-alabama-secretary-of-state_merits_2015-10-27.md | 5 |
 | 2015-11-09 | OT_2015CHUNK1 | Mullenix v. Luna | 14-1143 | MERITS | Per curiam decision | Completed: mullenix-v-luna_merits_2015-11-09.md | 6 |
-| 2015-11-09 | OT_2015CHUNK4 | People v. Marquan M. + | 24 N.Y.3d 1; N.Y. Ct. App. No. 139 | MERITS | Merits decision | Open | 127 |
+| 2015-11-09 | OT_2015CHUNK4 | People v. Marquan M. + | 24 N.Y.3d 1; N.Y. Ct. App. No. 139 | MERITS | Merits decision | Completed: people-v-marquan-m_merits_2015-11-09.md | 127 |
 | 2015-11-16 | OT_2015CHUNK1 | Markadonatos v. Village of Woodridge + | 12-2619 | MERITS | Merits decision | Completed: markadonatos-v-village-of-woodridge_merits_2015-11-16.md | 7 |
 | 2015-11-23 | OT_2015CHUNK2 | Vermont Right to Life Committee, Inc. v. Sorrell + | 12-2904 | MERITS | Merits decision | Completed: vermont-right-to-life-committee-inc-v-sorrell_merits_2015-11-23.md | 8 |
 | 2015-12-01 | OT_2015CHUNK2 | OBB Personenverkehr AG v. Sachs | 13-1067 | MERITS | Merits decision | Completed: obb-personenverkehr-ag-v-sachs_merits_2015-12-01.md | 9 |
-| 2015-12-01 | OT_2015CHUNK4 | United States v. Osinger + | 11-50338 | MERITS | Merits decision | Open | 128 |
+| 2015-12-01 | OT_2015CHUNK4 | United States v. Osinger + | 11-50338 | MERITS | Merits decision | Completed: united-states-v-osinger_merits_2015-12-01.md | 128 |
 | 2015-12-03 | OT_2015CHUNK2 | Kurtz v. Verizon New York, Inc. + | 13-3900 | MERITS | Merits decision | Completed: kurtz-v-verizon-new-york-inc_merits_2015-12-03.md | 10 |
 | 2015-12-08 | OT_2015CHUNK2 | Shapiro v. McManus | 14-990 | MERITS | Merits decision | Completed: shapiro-v-mcmanus_merits_2015-12-08.md | 11 |
-| 2015-12-08 | OT_2015CHUNK4 | Obsidian Finance Group v. Cox + | 12-35238; 12-35319 | MERITS | Merits decision | Open | 129 |
+| 2015-12-08 | OT_2015CHUNK4 | Obsidian Finance Group v. Cox + | 12-35238; 12-35319 | MERITS | Merits decision | Completed: obsidian-finance-group-v-cox_merits_2015-12-08.md | 129 |
 | 2015-12-10 | OT_2015CHUNK2 | Kobach v. U.S. Election Assistance Commission + | 14-3062; 14-3072 | MERITS | Merits decision | Completed: kobach-v-u-s-election-assistance-commission_merits_2015-12-10.md | 12 |
 | 2015-12-11 | OT_2015CHUNK2 | Sierra Club v. ICG Hazard, LLC + | 13-5086 | MERITS | Merits decision | Completed: sierra-club-v-icg-hazard-llc_merits_2015-12-11.md | 13 |
 | 2015-12-14 | OT_2015CHUNK2 | White v. Wheeler | 14-1372 | MERITS | Per curiam decision | Completed: white-v-wheeler_merits_2015-12-14.md | 14 |
@@ -55,22 +55,22 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-01-25 | OT_2015CHUNK3 | Amgen Inc. v. Harris | 15-278 | MERITS | Per curiam decision | Completed: amgen-inc-v-harris_merits_2016-01-25.md | 26 |
 | 2016-01-25 | OT_2015CHUNK3 | James v. City of Boise | 15-493 | MERITS | Per curiam decision | Completed: james-v-city-of-boise_merits_2016-01-25.md | 27 |
 | 2016-01-25 | OT_2015CHUNK3 | Federal Energy Regulatory Commission v. Electric Power Supply Association / EnerNOC, Inc. v. Electric Power Supply Association | 14-840; 14-841 | MERITS | Merits decision | Completed: ferc-and-enernoc-v-electric-power-supply-association_merits_2016-01-25.md | 28 |
-| 2016-01-25 | OT_2015CHUNK4 | Menominee Indian Tribe of Wisconsin v. United States | 14-510 | MERITS | Merits decision | Open | 29 |
-| 2016-01-25 | OT_2015CHUNK4 | Musacchio v. United States | 14-1095 | MERITS | Merits decision | Open | 30 |
-| 2016-01-25 | OT_2015CHUNK4 | Montgomery v. Louisiana | 14-280 | MERITS | Merits decision | Open | 31 |
-| 2016-02-01 | OT_2015CHUNK4 | Lost Tree Village Corp. v. United States + | 2014-5093 | MERITS | Merits decision | Open | 32 |
-| 2016-02-05 | OT_2015CHUNK4 | De La Paz v. Coy / Frias v. Torrez + | 13-50768; 14-10018 | MERITS | Merits decision | Open | 33 |
-| 2016-02-09 | OT_2015CHUNK4 | Southern New England Telephone Co. v. NLRB + | 11-1099; 11-1143 | MERITS | Merits decision | Open | 34 |
-| 2016-02-19 | OT_2015CHUNK4 | Cottonwood Environmental Law Center v. U.S. Forest Service + | 13-35624 | MERITS | Merits decision | Open | 35 |
-| 2016-03-01 | OT_2015CHUNK4 | Lockhart v. United States | 14-8358 | MERITS | Merits decision | Open | 36 |
-| 2016-03-01 | OT_2015CHUNK4 | Gobeille v. Liberty Mutual Insurance Co. | 14-181 | MERITS | Merits decision | Open | 37 |
-| 2016-03-07 | OT_2015CHUNK4 | Wearry v. Cain | 14-10008 | MERITS | Per curiam decision | Open | 38 |
-| 2016-03-07 | OT_2015CHUNK4 | V.L. v. E.L. | 15-648 | MERITS | Per curiam decision | Open | 39 |
-| 2016-03-07 | OT_2015CHUNK4 | Brewer v. Arizona Dream Act Coalition + | 13-16248; 15-15307 | MERITS | Merits decision | Open | 40 |
-| 2016-03-07 | OT_2015CHUNK4 | Americold Realty Trust v. ConAgra Foods, Inc. | 14-1382 | MERITS | Merits decision | Open | 41 |
+| 2016-01-25 | OT_2015CHUNK4 | Menominee Indian Tribe of Wisconsin v. United States | 14-510 | MERITS | Merits decision | Completed: menominee-indian-tribe-of-wisconsin-v-united-states_merits_2016-01-25.md | 29 |
+| 2016-01-25 | OT_2015CHUNK4 | Musacchio v. United States | 14-1095 | MERITS | Merits decision | Completed: musacchio-v-united-states_merits_2016-01-25.md | 30 |
+| 2016-01-25 | OT_2015CHUNK4 | Montgomery v. Louisiana | 14-280 | MERITS | Merits decision | Completed: montgomery-v-louisiana_merits_2016-01-25.md | 31 |
+| 2016-02-01 | OT_2015CHUNK4 | Lost Tree Village Corp. v. United States + | 2014-5093 | MERITS | Merits decision | Completed: lost-tree-village-corp-v-united-states_merits_2016-02-01.md | 32 |
+| 2016-02-05 | OT_2015CHUNK4 | De La Paz v. Coy / Frias v. Torrez + | 13-50768; 14-10018 | MERITS | Merits decision | Completed: de-la-paz-v-coy-frias-v-torrez_merits_2016-02-05.md | 33 |
+| 2016-02-09 | OT_2015CHUNK4 | Southern New England Telephone Co. v. NLRB + | 11-1099; 11-1143 | MERITS | Merits decision | Completed: southern-new-england-telephone-co-v-nlrb_merits_2016-02-09.md | 34 |
+| 2016-02-19 | OT_2015CHUNK4 | Cottonwood Environmental Law Center v. U.S. Forest Service + | 13-35624 | MERITS | Merits decision | Completed: cottonwood-environmental-law-center-v-u-s-forest-service_merits_2016-02-19.md | 35 |
+| 2016-03-01 | OT_2015CHUNK4 | Lockhart v. United States | 14-8358 | MERITS | Merits decision | Completed: lockhart-v-united-states_merits_2016-03-01.md | 36 |
+| 2016-03-01 | OT_2015CHUNK4 | Gobeille v. Liberty Mutual Insurance Co. | 14-181 | MERITS | Merits decision | Completed: gobeille-v-liberty-mutual-insurance-co_merits_2016-03-01.md | 37 |
+| 2016-03-07 | OT_2015CHUNK4 | Wearry v. Cain | 14-10008 | MERITS | Per curiam decision | Completed: wearry-v-cain_merits_2016-03-07.md | 38 |
+| 2016-03-07 | OT_2015CHUNK4 | V.L. v. E.L. | 15-648 | MERITS | Per curiam decision | Completed: v-l-v-e-l_merits_2016-03-07.md | 39 |
+| 2016-03-07 | OT_2015CHUNK4 | Brewer v. Arizona Dream Act Coalition + | 13-16248; 15-15307 | MERITS | Merits decision | Completed: brewer-v-arizona-dream-act-coalition_merits_2016-03-07.md | 40 |
+| 2016-03-07 | OT_2015CHUNK4 | Americold Realty Trust v. ConAgra Foods, Inc. | 14-1382 | MERITS | Merits decision | Completed: americold-realty-trust-v-conagra-foods-inc_merits_2016-03-07.md | 41 |
 | 2016-03-14 | OT_2015CHUNK5 | United States v. Davis + | 12-12928 | MERITS | Merits decision | Open | 42 |
 | 2016-03-21 | OT_2015CHUNK5 | Caetano v. Massachusetts | 14-10078 | MERITS | Per curiam decision | Open | 43 |
-| 2016-03-22 | OT_2015CHUNK4 | Van Hollen v. FEC + | 15-5016; 15-5017 | MERITS | Merits decision | Open | 130 |
+| 2016-03-22 | OT_2015CHUNK4 | Van Hollen v. FEC + | 15-5016; 15-5017 | MERITS | Merits decision | Completed: van-hollen-v-fec_merits_2016-03-22.md | 130 |
 | 2016-03-22 | OT_2015CHUNK5 | Nebraska v. Parker | 14-1406 | MERITS | Merits decision | Open | 44 |
 | 2016-03-22 | OT_2015CHUNK5 | Tyson Foods, Inc. v. Bouaphakeo | 14-1146 | MERITS | Merits decision | Open | 45 |
 | 2016-03-22 | OT_2015CHUNK5 | Sturgeon v. Frost | 14-1209 | MERITS | Merits decision | Open | 46 |
