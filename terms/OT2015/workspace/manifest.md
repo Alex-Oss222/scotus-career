@@ -126,21 +126,21 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-06-09 | OT_2015CHUNK8 | Williams v. Pennsylvania | 15-5040 | MERITS | Merits decision | Completed: williams-v-pennsylvania_merits_2016-06-09.md | 96 |
 | 2016-06-10 | OT_2015CHUNK8 | Ohio v. Sierra Club + | 12-3169; 12-3182; 12-3420 | MERITS | Merits decision | Completed: ohio-v-sierra-club_merits_2016-06-10.md | 97 |
 | 2016-06-13 | OT_2015CHUNK8 | United States v. Bryant | 15-420 | MERITS | Merits decision | Completed: united-states-v-bryant_merits_2016-06-13.md | 98 |
-| 2016-06-13 | OT_2015CHUNK9 | Puerto Rico v. Franklin California Tax-Free Trust / Acosta-Febo v. Franklin California Tax-Free Trust | 15-233; 15-255 | MERITS | Merits decision | Open | 99 |
-| 2016-06-13 | OT_2015CHUNK9 | Halo Electronics, Inc. v. Pulse Electronics, Inc. / Stryker Corp. v. Zimmer, Inc. | 14-1513; 14-1520 | MERITS | Merits decision | Open | 100 |
-| 2016-06-14 | OT_2015CHUNK9 | Apple Inc. v. United States + | 13-3741; 13-3748; 13-3783; 13-3857; 13-3864; 13-3867 | MERITS | Merits decision | Open | 101 |
-| 2016-06-15 | OT_2015CHUNK9 | In re Google Inc. Cookie Placement Consumer Privacy Litigation + | 13-4300 | MERITS | Merits decision | Open | 102 |
-| 2016-06-16 | OT_2015CHUNK9 | Kirtsaeng v. John Wiley & Sons, Inc. | 15-375 | MERITS | Merits decision | Open | 103 |
-| 2016-06-16 | OT_2015CHUNK9 | Kingdomware Technologies, Inc. v. United States | 14-916 | MERITS | Merits decision | Open | 104 |
-| 2016-06-16 | OT_2015CHUNK9 | Universal Health Services, Inc. v. United States ex rel. Escobar | 15-7 | MERITS | Merits decision | Open | 105 |
-| 2016-06-17 | OT_2015CHUNK9 | McWane, Inc. v. Federal Trade Commission + | 14-11363 | MERITS | Merits decision | Open | 106 |
-| 2016-06-20 | OT_2015CHUNK9 | Taylor v. United States | 14-6166 | MERITS | Merits decision | Open | 107 |
-| 2016-06-20 | OT_2015CHUNK9 | RJR Nabisco, Inc. v. European Community | 15-138 | MERITS | Merits decision | Open | 108 |
-| 2016-06-20 | OT_2015CHUNK9 | Cuozzo Speed Technologies, LLC v. Lee | 15-446 | MERITS | Merits decision | Open | 109 |
-| 2016-06-20 | OT_2015CHUNK9 | Utah v. Strieff | 14-1373 | MERITS | Merits decision | Open | 110 |
-| 2016-06-20 | OT_2015CHUNK9 | United States v. Lichtenberger + | 14-3540 | MERITS | Merits decision | Open | 111 |
-| 2016-06-20 | OT_2015CHUNK9 | Encino Motorcars, LLC v. Navarro | 15-415 | MERITS | Merits decision | Open | 112 |
-| 2016-06-21 | OT_2015CHUNK9 | Sensational Smiles, LLC v. Mullen + | 14-1381 | MERITS | Merits decision | Open | 113 |
+| 2016-06-13 | OT_2015CHUNK9 | Puerto Rico v. Franklin California Tax-Free Trust / Acosta-Febo v. Franklin California Tax-Free Trust | 15-233; 15-255 | MERITS | Merits decision | Completed: puerto-rico-v-franklin-california-tax-free-trust_merits_2016-06-13.md | 99 |
+| 2016-06-13 | OT_2015CHUNK9 | Halo Electronics, Inc. v. Pulse Electronics, Inc. / Stryker Corp. v. Zimmer, Inc. | 14-1513; 14-1520 | MERITS | Merits decision | Completed: halo-electronics-inc-v-pulse-electronics-inc_merits_2016-06-13.md | 100 |
+| 2016-06-14 | OT_2015CHUNK9 | Apple Inc. v. United States + | 13-3741; 13-3748; 13-3783; 13-3857; 13-3864; 13-3867 | MERITS | Merits decision | Completed: apple-inc-v-united-states_merits_2016-06-14.md | 101 |
+| 2016-06-15 | OT_2015CHUNK9 | In re Google Inc. Cookie Placement Consumer Privacy Litigation + | 13-4300 | MERITS | Merits decision | Completed: in-re-google-inc-cookie-placement-consumer-privacy-litigation_merits_2016-06-15.md | 102 |
+| 2016-06-16 | OT_2015CHUNK9 | Kirtsaeng v. John Wiley & Sons, Inc. | 15-375 | MERITS | Merits decision | Completed: kirtsaeng-v-john-wiley-sons-inc_merits_2016-06-16.md | 103 |
+| 2016-06-16 | OT_2015CHUNK9 | Kingdomware Technologies, Inc. v. United States | 14-916 | MERITS | Merits decision | Completed: kingdomware-technologies-inc-v-united-states_merits_2016-06-16.md | 104 |
+| 2016-06-16 | OT_2015CHUNK9 | Universal Health Services, Inc. v. United States ex rel. Escobar | 15-7 | MERITS | Merits decision | Completed: universal-health-services-inc-v-united-states-ex-rel-escobar_merits_2016-06-16.md | 105 |
+| 2016-06-17 | OT_2015CHUNK9 | McWane, Inc. v. Federal Trade Commission + | 14-11363 | MERITS | Merits decision | Completed: mcwane-inc-v-federal-trade-commission_merits_2016-06-17.md | 106 |
+| 2016-06-20 | OT_2015CHUNK9 | Taylor v. United States | 14-6166 | MERITS | Merits decision | Completed: taylor-v-united-states_merits_2016-06-20.md | 107 |
+| 2016-06-20 | OT_2015CHUNK9 | RJR Nabisco, Inc. v. European Community | 15-138 | MERITS | Merits decision | Completed: rjr-nabisco-inc-v-european-community_merits_2016-06-20.md | 108 |
+| 2016-06-20 | OT_2015CHUNK9 | Cuozzo Speed Technologies, LLC v. Lee | 15-446 | MERITS | Merits decision | Completed: cuozzo-speed-technologies-llc-v-lee_merits_2016-06-20.md | 109 |
+| 2016-06-20 | OT_2015CHUNK9 | Utah v. Strieff | 14-1373 | MERITS | Merits decision | Completed: utah-v-strieff_merits_2016-06-20.md | 110 |
+| 2016-06-20 | OT_2015CHUNK9 | United States v. Lichtenberger + | 14-3540 | MERITS | Merits decision | Completed: united-states-v-lichtenberger_merits_2016-06-20.md | 111 |
+| 2016-06-20 | OT_2015CHUNK9 | Encino Motorcars, LLC v. Navarro | 15-415 | MERITS | Merits decision | Completed: encino-motorcars-llc-v-navarro_merits_2016-06-20.md | 112 |
+| 2016-06-21 | OT_2015CHUNK9 | Sensational Smiles, LLC v. Mullen + | 14-1381 | MERITS | Merits decision | Completed: sensational-smiles-llc-v-mullen_merits_2016-06-21.md | 113 |
 | 2016-06-22 | OT_2015CHUNK10 | Turkmen v. Hasty + | 13-981; 13-999; 13-1002; 13-1003; 13-1662 | MERITS | Merits decision | Open | 114 |
 | 2016-06-23 | OT_2015CHUNK10 | Mathis v. United States | 15-6092 | MERITS | Merits decision | Open | 115 |
 | 2016-06-23 | OT_2015CHUNK10 | Birchfield v. North Dakota / Bernard v. Minnesota / Beylund v. Levi | 14-1468; 14-1470; 14-1507 | MERITS | Merits decision | Open | 116 |
@@ -181,7 +181,7 @@ Standing State §4 carries the following twelve matters from OT2014. No OT2015 e
 - **Every OT2015 matter.** At neutral preflight, apply Part II of the Kruger profile to screen for Justice Kruger’s earlier representative work.
 - **Row 56, chunk 6, Rubin v. Padilla** (2016-04-08). The California Court of Appeal decided the case on January 29, 2015. Determine whether the Supreme Court of California acted on a petition for review during Justice Kruger’s service beginning January 5, 2015 and whether she took part.
 - **Row 89, chunk 8, California Building Industry Association v. City of San Jose** (2016-06-02). Justice Kruger joined the opinion under review (S212072, filed June 15, 2015, p. 64). She took no part at submission or decision. The [participation findings](../freeze/OT_2015CHUNK8_PARTICIPATION.md) identify the source.
-- **Row 108, chunk 9, RJR Nabisco, Inc. v. European Community** (2016-06-20). The neutral field notes that Justice Sotomayor did not participate in proceedings on the petition. Establish her participation at both merits stages.
+- **Row 108, chunk 9, RJR Nabisco, Inc. v. European Community** (2016-06-20). Justice Sotomayor took no part at argument on March 21 or decision on June 20. The Court’s Journal, pp. 644 and 919–920, states no reason.
 - **Row 118, chunk 10, Fisher v. University of Texas at Austin** (2016-06-23). The neutral field notes that Justice Kagan did not participate in proceedings on the petition. Establish her participation at both merits stages.
 
 The two argument notes in *FERC v. Electric Power Supply Association* (row 28) and *Puerto Rico v. Franklin California Tax-Free Trust* (row 99) concern Alito, who never sat on this Court. They affect no seated Justice. The other 126 matters identify no case-specific issue in the participation field.
@@ -215,5 +215,5 @@ These are checks for possible dependencies from the neutral companion fields. At
 - **2016-05-19 · CRST** (row 79). Check *James v. City of Boise* (row 27). Separate prevailing-party status under Title VII from the defense-fee standard under §1988.
 - **2016-05-31 · Johnson v. Lee** (row 86). *Kernan* (row 71) classified a silent denial. *Johnson* determined the adequacy of an express state bar.
 - **2016-06-13 · United States v. Bryant** (row 98). *Puerto Rico v. Sánchez Valle* (row 94) preserved retained tribal authority. *Bryant* addressed the federal use of the resulting judgments.
-- **2016-06-20 · RJR Nabisco** (row 108). Check *Motorola Mobility* (row 17). Compare injury for private RICO relief with statutory causation for foreign antitrust purchases.
+- **2016-06-20 · RJR Nabisco** (row 108). The territorial reach of the private RICO remedy is distinct from the statutory link between a U.S. effect and the particular antitrust loss in *Motorola Mobility* (row 17).
 - **2016-06-23 · United States v. Texas** (row 120). Check *Brewer* (row 40). Distinguish the federal directive at issue in Texas from Arizona licensing under the earlier deferred-action policy.
