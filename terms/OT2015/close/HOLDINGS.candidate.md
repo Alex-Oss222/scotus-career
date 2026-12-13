@@ -7446,6 +7446,44 @@ See also [the duty to investigate a source of impeachment](#investigation-of-a-p
 
 **Treatment of earlier authority:** *Hinton v. Alabama* likewise reviewed counsel’s performance directly on review of a state postconviction judgment.
 
+### Review of a state ruling denying retroactive sentence relief
+
+#### Montgomery v. Louisiana — review of the federal ground
+
+**Docket or dockets:** No. 14-280.
+**Decided:** January 25, 2016.
+
+See also [the substantive restriction after finality](#retroactive-effect-of-the-ban-on-mandatory-juvenile-life-without-parole) under Federal Courts: Habeas and Collateral Review and [the sentencing and parole remedies](#correction-of-a-compulsory-juvenile-homicide-sentence) under Criminal Procedure: Sentencing and Capital Punishment, *Montgomery v. Louisiana*, No. 14-280, January 25, 2016.
+
+##### Is Louisiana’s refusal to apply a federal sentencing restriction to a final term reviewable?
+
+**Holding:** Under 28 U.S.C. §1257(a) the Court may review a final denial of relief in an available illegal-sentence proceeding when the result turns on whether federal law bars continuing the punishment. Article VI requires enforcement of that binding restriction in a proceeding entertaining the claim.
+
+**Proposition-level authority:** Justice Kagan’s Part I, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kruger.
+
+**Material application:** Louisiana heard the article 882 motion and denied relief on federal retroactivity grounds. No independent state filing rule sustained the result.
+
+**Limits and questions not reached:** Federal habeas limits do not oblige States to open collateral proceedings. Voluntary borrowing of federal guidance alone would be insufficient if state law controlled the outcome.
+
+**Treatment of earlier authority:** *Michigan v. Long* governs identification of an independent state ground. *Kulbicki* permits direct review of the state collateral judgment. *Danforth* preserves broader state remedies subject to binding federal limits.
+
+### Direct review of a state denial of relief for withheld evidence
+
+#### Wearry v. Cain — governing mode of review
+
+**Docket or dockets:** No. 14-10008.
+**Decided:** March 7, 2016.
+
+See also [the combined effect of withheld evidence and terms of retrial](#suppression-affecting-the-origin-corroboration-and-feasibility-of-testimony) under Criminal Procedure, *Wearry v. Cain*, No. 14-10008, March 7, 2016.
+
+##### Does federal habeas deference govern review of Louisiana’s final postconviction judgment?
+
+**Holding:** The Court reviews the judgment directly under 28 U.S.C. §1257(a), without §2254(d) deference. The written record established the uses of the withheld evidence. The clear misapplication of settled law permitted summary reversal.
+
+**Proposition-level authority:** Per curiam opinion joined by all except Thomas.
+
+**Treatment of earlier authority:** *Smith v. Cain* supplies the direct route of review.
+
 ### Preservation of a challenge to the reach of bank discovery after judgment
 
 #### Republic of Argentina v. NML Capital, Ltd., 573 U.S. 134 (2014) — preservation and scope of review
@@ -9864,6 +9902,27 @@ For the securities-transaction requirements applied in these three dockets, see 
 
 **Treatment of earlier authority:** Matsushita is applied to lawful rendering-state effect, consent judgments and the distinction between recognition and additional coercive control; its collateral-review reservation remains open. Richards retains the constitutional prerequisites for binding absent persons without creating a universal nonparty exception. Celotex is distinguished by its actual jurisdictional connection, authority, covered restraint and qualified relief/review mechanism; its orderly-review rule remains intact, including the preserved United Mine Workers and Walker qualifications. No precedent is overruled.
 
+### Interstate recognition of adoptive parenthood
+
+#### V.L. v. E.L.
+
+**Docket or dockets:** No. 15-648.
+**Decided:** March 7, 2016.
+
+##### May a State withhold recognition because the adoption decree preserved the biological mother’s rights?
+
+**Holding:** Article IV, §1 and 28 U.S.C. §1738 require the same effect on parenthood that the rendering State gives a final adoption decree entered by a court with jurisdiction over adoptions. A claimed error in applying a condition on the relief available, even a mandatory one, belongs on direct review in that State.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court on summary review of Alabama’s final refusal under §1257(a).
+
+**Material application:** Even allowing inquiry into jurisdiction, Georgia Code §19-8-2(a) entrusts adoptions to superior courts. Whether E.L. had to surrender her rights was within that authority. The decree bound E.L., who participated and consented. Consent alone could not confer jurisdiction. Notice was uncontested.
+
+**Limits and questions not reached:** The Court leaves the correctness of Georgia’s application of adoption law and the actual visitation arrangements undecided.
+
+**Operative remedy or transition:** Summary reversal and remand for an evidentiary hearing solely on visitation. Alabama must recognize V.L. and E.L. as parents, hear both and apply lawful child-welfare standards. The initial schedule entered without a hearing stays inoperative.
+
+**Treatment of earlier authority:** *Matsushita* looks to the rendering State’s law for the effect of a consent judgment. *Baker* forecloses a local policy exception while distinguishing enforcement methods. *Durfee* and *Underwriters National Assurance* bar reopening a fully and fairly litigated, final jurisdictional determination. *Troxel* protects parental choice against nonparent claims and presupposes identification of the parents.
+
 ### Enforcement of a prior Supreme Court mandate
 
 #### Scheidler v. National Organization for Women, Inc., 547 U.S. 9 — effect of the prior mandate
@@ -10934,6 +10993,37 @@ For the other questions in Abebe-Jira v. Negewo, No. 95-8873; Eleventh Circuit N
 **Operative remedy or transition:** The Court reversed the jurisdictional ruling and remanded for consideration of the preserved challenges to the district court’s judgment.
 
 **Treatment of earlier authority:** *Strawbridge v. Curtiss* requires complete diversity. *Navarro Savings Assn. v. Lee* excludes nominal parties. *Knapp v. Railroad Co.* and *Little v. Giles* recognize an actual party’s stake in answering a judgment. *Carden v. Arkoma Associates* attributes the partners’ citizenship to a partnership that actually litigates. *Grupo Dataflux v. Atlas Global Group, L.P.* fixes citizenship at commencement subject to established exceptions. *Caterpillar Inc. v. Lewis* addresses a defect cured before trial, whereas removal here was proper at the outset.
+
+### Diversity citizenship and proof on removal by a real estate investment trust
+
+#### Americold Realty Trust v. ConAgra Foods, Inc.
+
+**Docket or dockets:** No. 14-1382.
+**Decided:** March 7, 2016.
+
+##### Whose citizenship counts when a separately suable unincorporated trust is itself a party?
+
+**Holding:** State organizational law identifies all the trust’s members. Federal diversity law attributes each member’s citizenship to the entity. This Maryland real estate investment trust includes its shareholders even though trustees manage it.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion of the Court.
+
+**Material application:** Maryland authorized the trust to sue and be sued in its own name and created beneficial shares. The entity was the actual defendant in the warehouse fire suit. Identifying its members adds no hypothetical parties.
+
+**Treatment of earlier authority:** *Lincoln Property* identifies the real litigants. *Navarro* counted trustees who held title, controlled the litigation and sued in their own names. *Carden* governs all members of this unincorporated party. Corporate resemblance does not bring it within the incorporation and principal-place-of-business rule of §1332(c)(1) construed in *Hertz*.
+
+##### Can a federal judgment stand when the removing defendants fail to establish complete diversity even after an opportunity to supplement?
+
+**Holding:** Under 28 U.S.C. §§1332 and 1441, removing defendants must establish by competent proof when called upon that no plaintiff shared citizenship with any defendant at removal. The appellate court must check jurisdiction even after a merits judgment. Absent proof or actual cure, neither consent nor judgment supplies jurisdiction, and §1447(c) requires remand.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion of the Court.
+
+**Material application:** Despite a specific invitation to supplement, the defendants failed to identify the shareholders and establish their citizenship at removal. The court made no finding that a shareholder and a plaintiff actually shared citizenship. Section 1653 can correct allegations of existing jurisdiction but cannot supply missing facts.
+
+**Limits and questions not reached:** Section 1254(1) permits review of the court of appeals’ direction to remand after vacating the merits judgment. Section 1447(d) poses no obstacle because the order under review came from the court of appeals.
+
+**Operative remedy or transition:** Affirmed. The federal merits judgment remains vacated. The district court clerk must transmit a certified copy of the remand order to the Kansas state court for further litigation.
+
+**Treatment of earlier authority:** *Lincoln Property* places the burden on the removing party and *Hertz* requires competent evidence. *Grupo Dataflux* requires the facts at the controlling time. In *Caterpillar* a lawful dismissal before trial established actual diversity that persisted through judgment. No such cure appeared here.
 
 ### Precertification stipulations and the amount in controversy on removal
 
@@ -13642,6 +13732,36 @@ See also [appellate relief and the scope of remand](#whether-2106-permits-an-app
 
 **Treatment of earlier authority:** Chevron Oil’s considerations do not justify prospective-only application here. Harper governs comparable pending cases once the rule applies to the litigants. Reynoldsville Casket allows an independently justified remedy but forecloses a temporal exemption based on reliance alone.
 
+### Preserving objections and showing prejudice in a civil defamation trial
+
+#### Obsidian Finance Group v. Cox — preservation and the two independent grounds for a new trial
+
+**Docket or dockets:** Ninth Circuit Nos. 12-35238 and 12-35319.
+**Decided:** December 8, 2015.
+**Companion or consolidated matters:** No. 12-35238 concerns a new trial on the tax accusation. No. 12-35319 concerns the remaining posts on cross-appeal.
+
+See also [speaker protection, proof of injury and the meaning of each accusation](#individual-publishers-and-public-concern-in-defamation-actions) under First Amendment, *Obsidian Finance Group v. Cox*, Ninth Circuit Nos. 12-35238 and 12-35319, December 8, 2015.
+
+##### Were Cox’s constitutional objections reviewable despite the new trial and her failure to renew them?
+
+**Holding:** Section 1254(1) permits review of the appellate decision despite the trial work remaining below. A definitive pretrial ruling rejecting the specific constitutional objections preserved them under Rule 51 without repetition at the instruction conference. Neither self-representation nor the later Rule 59 motion supplied preservation.
+
+**Proposition-level authority:** The Court’s unanimous exercise of review under §1254(1) and Part III of Justice Kennedy’s unanimous opinion on preservation.
+
+##### Which errors independently required a new trial on the December 25, 2010 accusation?
+
+**Holding:** Under Rules 59 and 61, omission of the fault requirement prejudiced both awards. Finding the tax accusation false and defamatory did not establish that Cox failed to exercise reasonable care.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part III.
+
+**Independent alternative holding:** Even assuming negligence, permitting presumed injury without a finding of actual malice independently required a new trial for each plaintiff. The amounts awarded could not establish what harm the jury found.
+
+**Proposition-level authority for alternative holding:** Justice Kennedy’s unanimous opinion of the Court, Part III.
+
+**Operative remedy or transition:** The new-trial order in No. 12-35238 is affirmed. The case returns through the Ninth Circuit to the District of Oregon. The $1.5 million award to Padrick and $1 million award to Obsidian remain set aside. Preserve the unchallenged factual character, falsity and defamatory meaning insofar as fairly separable. Retry fault, causation, injury and permissible damages separately for each plaintiff. Enter judgment for Cox where fault fails and limit recovery to supported injury unless the additional damages requirements are met.
+
+**Treatment of earlier authority:** *Kingsley* requires examining what the jury actually decided under the instructions. *Hensley* bars saving awards through speculative allocation.
+
 ### Preclusion in continuing original actions
 
 #### Arizona v. California, 530 U.S. 392 (2000)
@@ -13903,6 +14023,26 @@ For [mandatory death at equipoise](#whether-kansas-may-require-death-when-aggrav
 
 **Treatment of earlier authority:** Cox Broadcasting permits immediate review when the federal issue has been finally decided and will escape review in every later posture.
 
+### Immediate review of federal limits on new Kansas penalty hearings
+
+#### Kansas v. Carr / Kansas v. Reginald Dexter Carr, Jr. / Kansas v. Gleason — finality of the federal requirements
+
+**Docket or dockets:** Nos. 14-449, 14-450 and 14-452.
+**Decided:** January 20, 2016.
+**Companion or consolidated matters:** The federal restrictions on resentencing were reviewable in each case, though the two Carr brothers had a joint hearing and Gleason a separate one.
+
+See also [mitigation, the joint hearing and compulsory death at equal weight](#mitigation-and-individual-choice-in-the-kansas-penalty-hearings) under Criminal Procedure: Sentencing and Capital Punishment, *Kansas v. Carr* and consolidated cases, Nos. 14-449, 14-450 and 14-452, January 20, 2016.
+
+##### May the Court review federal restrictions on further penalty hearings before those hearings occur?
+
+**Holding:** The Kansas Supreme Court conclusively settled the federal conditions for further sentencing. Under 28 U.S.C. §1257(a) the Court may review those rulings now because compliance would leave Kansas no later opportunity to challenge them.
+
+**Proposition-level authority:** Justice Kennedy’s Part I, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Limits and questions not reached:** Kansas remains free to require clearer instructions or separate proceedings under its own law. That possibility supplies no independent ground for the federal restrictions.
+
+**Treatment of earlier authority:** *Kansas v. Marsh*, Part I, governs a conclusive federal requirement that would otherwise escape review.
+
 ### Review of state judgments and clarification remands
 
 #### Bush v. Palm Beach County Canvassing Board, 531 U.S. 70
@@ -14045,6 +14185,27 @@ For the distinct stop, custody, impoundment and inventory rules and the bounded 
 **Operative remedy or transition:** Dismissal for nonpayment after Coleman had 28 days to pay the $350 fee is affirmed. The claims about confinement conditions received no merits determination.
 
 **Treatment of earlier authority:** Jones v. Bock requires enforcement of the conditions Congress enacted for prisoner litigation. Denton v. Hernandez calls for care in identifying dismissals that affect later fee applications.
+
+### Concurrent collection of prisoner filing fees
+
+#### Bruce v. Samuels
+
+**Docket or dockets:** No. 14-844.
+**Decided:** January 12, 2016.
+
+##### How much must a prisoner pay each month when fees remain due on several filings?
+
+**Holding:** Under 28 U.S.C. §1915(b)(2), after the initial installment on each civil action or appeal covered by §1915(b), the prisoner owes a separate monthly payment for each unpaid fee at 20 percent of the same preceding month’s credited income. The custodian must forward payments whenever the account exceeds $10, up to the funds available and the balance lawfully due on each fee. The threshold leaves no protected reserve.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** Each filing carries its full fee. A prisoner proceeding without prepayment must submit an asset affidavit and certified statements from each institution of confinement for the preceding six months. The court assesses each initial installment at 20 percent of the greater of average monthly deposits or average monthly balance and collects it when funds exist. Bruce’s appeal adds a monthly installment alongside his earlier ones even if together they exhaust his deposits.
+
+**Limits and questions not reached:** The Court leaves allocation of a shortfall, priority among custodians, costs, indigency and any independent obstruction of court access outside the collection question.
+
+**Operative remedy or transition:** The concurrent order is affirmed. Each month the custodian must reconcile deductions with income, funds and fee balances, credit each filing separately, stop at full payment and correct any excess without increasing liability.
+
+**Treatment of earlier authority:** *Coleman v. Tollefson* keeps §1915(b)(4) distinct from §1915(g). Lack of both assets and means to pay the initial installment cannot alone bar a civil action or an appeal from a civil or criminal judgment. For a new separate civil action or appeal, three or more effective dismissals for frivolity, maliciousness or failure to state a claim in federal actions or appeals brought while confined bar proceeding without prepayment unless the prisoner faces imminent danger of serious physical injury.
 
 ### Prisoner injury restrictions and postfiling release
 
@@ -23107,6 +23268,25 @@ See also [a capital jury’s use of evidence of future adjustment to prison (Cri
 
 **Treatment of earlier authority:** *Teague* limits federal habeas relief on final convictions. *Whorton* holds that *Crawford* announced a new procedural rule outside the watershed exception to *Teague* and thus unavailable on federal habeas for a conviction final before its announcement. *Crawford* continues to supply the Sixth Amendment standard for testimonial evidence, and *Griffith* requires application of new rules on direct review.
 
+### Retroactive effect of the ban on mandatory juvenile life without parole
+
+#### Montgomery v. Louisiana — application to final sentences
+
+**Docket or dockets:** No. 14-280.
+**Decided:** January 25, 2016.
+
+See also [review of the federal ground](#review-of-a-state-ruling-denying-retroactive-sentence-relief) under Federal Courts and [the sentencing and parole remedies](#correction-of-a-compulsory-juvenile-homicide-sentence) under Criminal Procedure: Sentencing and Capital Punishment, *Montgomery v. Louisiana*, No. 14-280, January 25, 2016.
+
+##### Does the prohibition on mandatory life without parole for juvenile homicide apply to terms already final when Miller was decided?
+
+**Holding:** In a lawful corrective proceeding the Eighth and Fourteenth Amendments forbid continued enforcement of an automatic life term without parole for a homicide committed before eighteen, even after finality. The rule is substantive because the conviction alone may no longer compel that term and a lesser sentence must be legally available.
+
+**Proposition-level authority:** Justice Kagan’s Part II, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** Montgomery was seventeen at the homicide. A prediction that a sentencer with discretion would choose the same term cannot cure the absence of that discretion.
+
+**Treatment of earlier authority:** *Teague*’s substantive exception gives *Miller* and *Jackson* retroactive effect. Jackson’s own collateral relief had left that disputed question open. *Ring* reallocated an existing eligibility finding. *Summerlin* retains both its procedural classification of that change and its confined watershed exception for the indispensable capital finding in a jury-tried case.
+
 ### Successive challenges to the conviction and sentence in one judgment
 
 #### Burton v. Stewart, 549 U.S. 147 (2007)
@@ -24447,6 +24627,37 @@ See also [defense of the reinstatement decree (Federal Courts)](#may-an-employee
 **Operative remedy or transition:** The Third Circuit’s reversal of dismissal was affirmed, and the wage claim returned for adjudication. The dismissal of separate state claims was outside the appeal.
 
 **Treatment of earlier authority:** Church of Scientology and Chafin ask whether any effective relief remains. Loughner involved an adjudication displacing the relief sought. Knox distinguishes a proposal from satisfaction. Already concerned an enforceable covenant that removed the injury.
+
+### Unaccepted individual relief before class certification
+
+#### Campbell-Ewald Co. v. Gomez — individual controversy and opportunity for certification
+
+**Docket or dockets:** No. 14-857.
+**Decided:** January 20, 2016.
+
+See also [protection for the contractor’s execution of the Navy’s instructions](#federal-contractor-protection-for-recruiting-messages) under Federal Courts: Immunities and Remedies, *Campbell-Ewald Co. v. Gomez*, No. 14-857, January 20, 2016.
+
+##### Do an unaccepted private proposal and an expired Rule 68 offer of complete relief end the plaintiff’s own case?
+
+**Holding:** Neither proposal moots an unpaid Telephone Consumer Protection Act claim under Article III when neither offer has been accepted and neither payment nor enforceable relief has been secured. Even assuming both offers covered every individual remedy, the court can still award effective relief. Possible cost consequences of withdrawal under Rule 68(b) give the plaintiff no right to collect.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Material application:** Under 47 U.S.C. §227(b)(3) a judgment could award Gomez the greater of actual monetary loss or $500 per violation, with an increase up to threefold in the court’s discretion for a knowing or willful violation. That potential recovery sufficed by itself.
+
+**Limits and questions not reached:** No deposit or enforceable judgment secured relief. The effect of actual satisfaction remains open.
+
+**Treatment of earlier authority:** *Genesis HealthCare Corp. v. Symczyk* extends from an expired Rule 68 offer for unpaid wages to both proposals for damages and an injunction. *Markadonatos* still requires a concrete personal threat of recurrence for prospective relief.
+
+##### Can the same offers foreclose the request to represent a class?
+
+**Holding:** Before certification the named plaintiff must retain a personal stake independent of the proposed class. While his claim remains live he must have a fair opportunity to seek certification under Rule 23. The unaccepted proposals do not cut off that opportunity.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** The Court affirms the refusal to dismiss for mootness. The district court must consider certification under the ordinary Rule 23 requirements before awarding any class relief.
+
+**Treatment of earlier authority:** The written consent required for employees to join the statutory wage proceeding in *Genesis* does not govern Rule 23.
 
 ### Standing and representation injury
 
@@ -25919,6 +26130,26 @@ For political-committee coverage and the separate membership and transaction pro
 
 **Treatment of earlier authority:** Brown Group separates statutory enforcement authority from Article III. Bennett requires an actual authorized channel, and Legi-Tech preserves lawful agency reconsideration and statutory prerequisites. The agency's interpretation of constitutional decisions is not conclusive because it administers FECA.
 
+### Denial of electoral financing information by a final Commission rule
+
+#### Van Hollen v. FEC — informational standing and independent appellate interests
+
+**Docket or dockets:** D.C. Circuit Nos. 15-5016 and 15-5017.
+**Decided:** March 22, 2016.
+**Companion or consolidated matters:** Both appeals concern the Commission’s 2007 rule on contributor identification.
+
+See also [coverage, contributor identification and protection against exposure](#financing-electioneering-communications-from-pooled-and-segregated-funds) under Election Law and [statutory authority, the independent defect in explanation and vacatur](#authority-and-reasons-for-narrowing-electioneering-disclosure) under Administrative Law, *Van Hollen v. FEC*, D.C. Circuit Nos. 15-5016 and 15-5017, March 22, 2016.
+
+##### Who may challenge or defend the Commission’s restriction on source reporting?
+
+**Holding:** A person continuing to seek specific electoral information for personal electoral participation suffers concrete injury when a final rule directly prevents its disclosure. Restoring a statutory reporting process capable of supplying it redresses that injury. An intervenor independently subject to broader duties upon invalidation has its own appellate interest.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part I.
+
+**Material application:** Van Hollen could seek review of the final legislative rule under 5 U.S.C. §§702 and 704 without an intervening political committee determination. The Center for Individual Freedom and the Hispanic Leadership Fund each faced expanded duties and could appeal independently. Jurisdiction lay under 28 U.S.C. §1254(1).
+
+**Treatment of earlier authority:** *Lujan* requires stage-appropriate proof of injury, causation and likely redress. *Akins* recognizes a personal informational loss shared by many.
+
 ### A purchaser’s injury from a paid settlement-service referral
 
 #### First American Financial Corp. v. Edwards, 567 U.S. 756 (2012)
@@ -26303,6 +26534,25 @@ Assertions in later briefing concerning motorcycles, heavy machinery, road closu
 - New York v. United States and Pic-A-State Pennsylvania v. Reno: distinguished because their challenged rules imposed established present burdens; pre-enforcement review remains available on that basis.
 - Lujan v. Defenders of Wildlife: its concrete-interest procedural protection is preserved; this decision supplies no separate standing determination.
 
+### Present injury from omitted forest plan consultation
+
+#### Cottonwood Environmental Law Center v. U.S. Forest Service — standing and timing of review
+
+**Docket or dockets:** Ninth Circuit No. 13-35624.
+**Decided:** February 19, 2016.
+
+See also [the consultation duty and additional project relief](#renewed-consultation-on-binding-forest-plans-and-restraint-of-projects) under Environmental Law, *Cottonwood Environmental Law Center v. U.S. Forest Service*, Ninth Circuit No. 13-35624, February 19, 2016.
+
+##### Who may enforce an omitted plan consultation before project operations injure habitat?
+
+**Holding:** A person who uses affected habitat and has concrete plans to return may enforce a presently omitted, discrete consultation duty under 16 U.S.C. §1540(g)(1)(A) when revising the plan could protect that use. Review need not await project injury or a showing sufficient to halt work.
+
+**Proposition-level authority:** Part I of Justice Kruger’s opinion of the Court, unanimous.
+
+**Material application:** Cottonwood’s members regularly used identified sites including the Bozeman Municipal Watershed and East Boulder areas and planned to return. Changed management direction could affect operations threatening those visits.
+
+**Treatment of earlier authority:** *Lujan* requires a personal interest and *Summers* requires concrete plans linked to affected places. *Bennett* permits enforcement of the duty. *Ohio Forestry* distinguishes a present procedural omission from a challenge dependent on future project choices.
+
 ### Association standing to challenge unequal bidding opportunity
 
 #### Engineering Contractors Association of South Florida v. Metropolitan Dade County
@@ -26514,6 +26764,42 @@ See also [vacatur and dismissal of the appeal (Federal Courts: Immunities and Re
 **Operative remedy or transition:** The writ is dismissed as moot. For the disposition of the judgment under review in these dockets, see [the §2106 vacatur holding](#whether-alabamas-agreement-to-the-final-decree-warrants-vacating-the-preliminary-judgment).
 
 **Treatment of earlier authority:** *Church of Scientology of California v. United States* permits review if meaningful partial relief remains possible. *Frew v. Hawkins* gives lawful terms of an agreed decree binding force until judicially modified.
+
+### Successive appeals from preliminary and permanent licensing injunctions
+
+#### Brewer v. Arizona Dream Act Coalition — mootness, vacatur and review before judgment
+
+**Docket or dockets:** Ninth Circuit Nos. 13-16248 and 15-15307.
+**Decided:** March 7, 2016.
+**Companion or consolidated matters:** No. 13-16248 concerns the preliminary injunction. No. 15-15307 concerns the permanent decree.
+
+See also [state responsibility, equal protection and statewide relief](#equal-treatment-of-federal-work-authorizations-in-driver-licensing) under Civil Rights, *Brewer v. Arizona Dream Act Coalition*, Ninth Circuit Nos. 13-16248 and 15-15307, March 7, 2016.
+
+##### Did the preliminary appeal survive entry of the permanent decree?
+
+**Holding:** An appeal limited to preliminary relief is moot when a permanent decree independently imposes the same duty on the same officials and reversal would afford no partial relief. The licensing obligations would remain unchanged in No. 13-16248.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court, Part I.A.
+
+**Treatment of earlier authority:** *Bentley* asks what this appeal can change. *Korab* separates the dispute over interim relief from the continuing claim.
+
+##### Should the superseded appellate judgment be vacated?
+
+**Holding:** Under 28 U.S.C. §2106, equity favors vacatur here because ordinary adjudication prevented review despite Arizona’s continued opposition and prompt appeal. Review of the final decree could not restore review of the grounds for interim relief.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, Part I.B, joined by Kennedy, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger (8–1).
+
+**Operative remedy or transition:** Vacated the Ninth Circuit judgment in No. 13-16248 and remanded for dismissal of that appeal.
+
+**Treatment of earlier authority:** *U.S. Bancorp* weighs responsibility for loss of review. *Lakey* supports vacatur on ordinary supersession. *Bentley* required exceptional reasons after voluntary acceptance of a superseding restraint.
+
+##### May the Court separately review the permanent injunction before appellate judgment?
+
+**Holding:** Section 1254(1) permits review of the pending appeal in No. 15-15307 before circuit judgment. A favorable decision would allow Arizona to resume exclusion. Excluding two additional categories left the barrier to equal consideration in place because the State still accepted comparable documents.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court, Part II.A.
+
+**Treatment of earlier authority:** *Northeastern Florida Chapter* recognizes unequal consideration as injury. *Vermont Right to Life* preserves review when a replacement policy maintains the barrier.
 
 ### Mootness of preliminary-injunction review after voluntary dismissal of the underlying suit
 
@@ -27226,6 +27512,23 @@ For the treatment of the absent sovereigns and the disposition of the fund, see 
 **Proposition-level authority:** Part I of Roberts’s opinion, unanimous.
 
 **Treatment of earlier authority:** *North Carolina Right to Life v. Bartlett* permits review of a credible threat to electoral participation. For the different majorities on facial and individual relief, see [the Election Law entry](#preston-v-leake--lobbyist-contributions).
+
+### Prospective relief from electoral duties and restrictions on contractor gifts
+
+#### A-1 A-Lectrician, Inc. v. Snipes — continuing compliance and planned campaign activity
+
+**Docket or dockets:** Ninth Circuit Nos. 12-15913 and 12-17845.
+**Decided:** January 15, 2016.
+
+See also [committee reports, advertising and the contractor restriction](#commercial-campaign-financing-and-contributions-by-current-contractors) under Election Law, *A-1 A-Lectrician, Inc. v. Snipes*, Ninth Circuit Nos. 12-15913 and 12-17845, January 15, 2016.
+
+##### May a registered business challenge ongoing disclosure duties and restrictions on proposed contributions before enforcement?
+
+**Holding:** A registered company may seek review of continuing accounting obligations and credible restrictions on concrete planned spending or gifts before enforcement. A-1 intended further spending and identified gifts to legislative candidates. Prospective relief could remove each challenged barrier.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part I, unanimous.
+
+**Treatment of earlier authority:** *Keating* preserves review after registration and *McKee* allows review of credible obligations on planned campaign activity. Neither *Mariani* nor *Beaumont* imposes its federal restriction on these state gifts.
 
 ### Pre-enforcement review of electoral speech restrictions
 
@@ -29235,6 +29538,24 @@ For this decision’s other questions, see [Whether the actual information-relat
 
 **Material application:** Supplemented allegations and sworn materials identified planned anonymous publications on ballot matters, public-comment rules and redistricting; the reported prior prosecution supported the self-censorship threat.
 
+### Preenforcement review of compulsory identification of online speakers
+
+#### Harris v. Doe — the injury before enforcement
+
+**Docket or dockets:** Ninth Circuit Nos. 13-15263 and 13-15267.
+**Decided:** January 20, 2016.
+**Companion or consolidated matters:** Both appeals challenge the same preliminary injunction.
+
+See also [justification for collection, updates and further use](#compulsory-police-identification-of-pseudonymous-online-speakers) under First Amendment and [the scope and continuation of preliminary relief](#interim-protection-against-compulsory-internet-identification) under Federal Courts: Immunities and Remedies, *Harris v. Doe*, Ninth Circuit Nos. 13-15263 and 13-15267, January 20, 2016.
+
+##### Must a speaker await prosecution or release of the link between name and pseudonym?
+
+**Holding:** A speaker already using a pseudonym in lawful discussion may challenge a credible identification duty backed by criminal sanctions before prosecution or public disclosure. Dissolution of the injunction would immediately force a choice among compliance, silence and the risk of prosecution.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part I.
+
+**Treatment of earlier authority:** *ACLU of Nevada v. Heller* permits review of a credible threat bearing on concrete speech plans. *A-1 A-Lectrician* recognizes present injury from continuing reporting duties.
+
 ### Continuing speech restraints after the beneficiary’s death
 
 #### Tory v. Cochran, 544 U.S. 734 — continuing controversy
@@ -30394,6 +30715,33 @@ For the other questions in National Private Truck Council, Inc. v. Oklahoma Tax 
 **Operative remedy or transition:** The Court vacated the judgment sustaining the full award. On remand the applicants may substantiate incremental expense and Fox may contest it. Overlapping work and the litigation’s focus on the concededly frivolous federal claims did not show the costs the state claims alone would have required. The state litigation proceeds independently.
 
 **Treatment of earlier authority:** Hensley v. Eckerhart permits practical estimates, but its treatment of related work for a prevailing plaintiff does not lift a defendant’s burden to show added expense. Ino Ino, Inc. v. City of Bellevue distinguishes common defense costs from charges attributable to an independent state-law ground. Section 1988 governs this allocation.
+
+### Defense fees for a state appeal challenging qualified immunity
+
+#### James v. City of Boise
+
+**Docket or dockets:** No. 15-493.
+**Decided:** January 25, 2016.
+
+##### What limits a state court’s award of fees to the prevailing defendant on a §1983 appeal?
+
+**Holding:** Article VI binds a state court applying 42 U.S.C. §1988(b) to the same limits as a federal court. A prevailing defendant may receive reasonable fees only for a claim found frivolous, unreasonable or groundless, or for litigation continued after it clearly became so, and only to the extent the defendant proves the expense would otherwise have been avoided.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court on summary review.
+
+**Limits and questions not reached:** Shared work qualifies only to the extent the groundless claim increased its cost. A court may estimate that increase from the evidence and its knowledge of the case with an explanation permitting review. The whole reasonable bill qualifies only if all of it was additional.
+
+**Treatment of earlier authority:** *Christiansburg* distinguishes objective groundlessness from defeat and *Hughes v. Rowe* applies that protection to §1983. *Fox v. Vice* controls allocation on appeal. Under *Ino Ino*, relabeling protected expenses cannot shift them. Independent state work needs its own fee authority and sanctions require actual misconduct.
+
+##### Did the lack of authority overcoming immunity make James’s appeal groundless?
+
+**Holding:** James had an arguable basis throughout the appeal to challenge the use of force and distinguish the circumstances of decisions granting immunity. The lack of authority overcoming immunity did not make those arguments groundless. Boise therefore incurred no qualifying defense expense.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court on summary review.
+
+**Material application:** Despite warnings, darkness and the possibility of an armed intruder, a canine instructor’s affidavit gave James a factual basis to dispute the danger she posed and the need to release the dog, and to suggest other means of apprehension. The instructor could not establish constitutional law.
+
+**Operative remedy or transition:** The federal appellate fee award is reversed. Idaho must deny Boise’s §1988 request, remove the award and conform collection proceedings. Summary judgment on immunity, ordinary costs and denial of fees under Idaho Code §§12-117 and 12-121 stand.
 
 ### Prevailing-party fees after a preliminary injunction and final defeat
 
@@ -34031,6 +34379,27 @@ For the tying rule in United States v. Microsoft Corp., January 22, 2002, lower-
 - Richardson v. McKnight (June 23, 1997): its immunity rule is distinguished from the separate cause-of-action question and is not converted into a holding on corporate liability.
 - Alexander v. Sandoval (April 24, 2001): its Title VI-specific holding applying Powell v. Ridge's bounded direct prospective action to valid section 602 disparate-impact regulations remains distinct; it supplies neither a universal rule for implied remedies nor a rule governing constitutional damages.
 
+### Federal contractor protection for recruiting messages
+
+#### Campbell-Ewald Co. v. Gomez — authority to contact recipients
+
+**Docket or dockets:** No. 14-857.
+**Decided:** January 20, 2016.
+
+See also [the two offers and the opportunity to seek certification](#unaccepted-individual-relief-before-class-certification) under Federal Courts: Justiciability, *Campbell-Ewald Co. v. Gomez*, No. 14-857, January 20, 2016.
+
+##### When may a communications contractor claim the protection of federal instructions?
+
+**Holding:** A contractor may claim protection for communications services within validly delegated federal authority. If the Government authorizes contact only with consenting recipients, general approval of the campaign cannot protect a message that violates that restriction.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Material application:** Even assuming lawful authority for the Navy campaign, the evidence viewed in Gomez’s favor permitted a finding that he had never consented to the subcontractor’s text. The dispute concerned compliance with the direction itself.
+
+**Operative remedy or transition:** The Ninth Circuit’s reversal of summary judgment is affirmed. On remand the district court must resolve consent, Campbell-Ewald’s responsibility for its subcontractor, liability and any relief.
+
+**Treatment of earlier authority:** *Yearsley v. W. A. Ross Construction Co.* extends beyond property damage in public works while retaining the requirement of compliance with lawful federal directions.
+
 ### Personal damages against private prison employees
 
 #### Minneci v. Pollard, 565 U.S. 118 (2012)
@@ -34359,9 +34728,13 @@ For the Hobbs Act predicate in Robbins’s civil racketeering claim, see [Busine
 
 **Proposition-level authority:** Thomas’s opinion, unanimous.
 
+**Current-force modification:** *Montanile* resolves the question of dissipation. The charge still attaches on acquisition without tracing the plan’s payments into the recovery. At enforcement the fiduciary must identify proceeds or traceable substitutes still in the participant’s possession or control. Recovery cannot exceed either their value or the share due. Consumption without a traceable substitute leaves no recourse against unrelated assets.
+
 **Material application:** The beneficiaries received a $750,000 settlement and preserved the disputed $74,869.37 in an account. Their refusal to sign additional lien papers did not undo the plan agreement. Preservation kept the property available to satisfy the lien that attached on receipt. The Court decides no claim against dissipated proceeds.
 
 **Treatment of earlier authority:** *Mertens* looks to the forms of relief historically available in equity. *Barnes v. Alexander* permits an agreement to charge a specified future fund on receipt. *Walker v. Brown* confirms the rule extends beyond agreements about legal fees. *Great-West v. Knudson* bars personal recovery where the beneficiaries do not hold the property sought. *McLeod* concerns surcharge for loss caused by fiduciary breach, and *Harris Trust* concerns recipients of property from a prohibited transaction. Each retains its distinct prerequisites.
+
+**Later-authority backlinks:** [Montanile v. Board of Trustees of the National Elevator Industry Health Benefit Plan — property remaining subject to the lien](#erisa-reimbursement-after-spending-or-mixing-settlement-proceeds), No. 14-723, January 20, 2016.
 
 ##### How the plan’s reimbursement terms measure the lien against the preserved settlement
 
@@ -34399,6 +34772,45 @@ For the Hobbs Act predicate in Robbins’s civil racketeering claim, see [Busine
 **Operative remedy or transition:** Vacate the Third Circuit’s judgment and remand to identify the covered proceeds within McCutchen’s control and deduct the plan’s share of the reasonable costs. The $41,500 in escrow establishes possession of that sum but does not fix the expense allowance or establish personal liability for the balance sought.
 
 **Treatment of earlier authority:** Firestone supplies ordinary construction principles. Boeing supplies the shared-expense default for a common fund. Sereboff enforced an express proration clause. Amara preserves the priority of contrary governing plan terms over a summary description.
+
+### ERISA reimbursement after spending or mixing settlement proceeds
+
+#### Montanile v. Board of Trustees of the National Elevator Industry Health Benefit Plan
+
+**Docket or dockets:** No. 14-723.
+**Decided:** January 20, 2016.
+
+##### When does an agreed reimbursement lien attach and how is the plan’s share measured?
+
+**Holding:** A plan agreement designating a fund and a share charges the fund when the beneficiary acquires it. The trustees must establish enforceable terms, a covered recovery, possession or control by the beneficiary and the amount due. The plan need not have owned the proceeds or trace medical payments into them.
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, Part I, unanimous.
+
+**Limits and questions not reached:** The Court assumed an enforceable agreement and did not construe its expense provisions.
+
+**Treatment of earlier authority:** *Sereboff* applies *Barnes* on future funds and *Walker* on charges beyond fee agreements. Under *McCutchen*, express share, priority and expense terms govern despite incomplete compensation. Priority alone leaves expenses open. Absent allocation, the plan bears its proportionate share of reasonable costs of obtaining the recovery.
+
+##### What property remains available for collection under ERISA §502(a)(3)?
+
+**Holding:** The fiduciary may collect only the lesser of the amount due and the value of covered property the fiduciary identifies in the participant’s possession or control at enforcement. Traceable purchases and identifiable portions of mixed accounts remain subject to the lien. Consumption removes the portion spent without a traceable substitute. Complete consumption leaves no lien remedy against general assets.
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, Part II, joined by Chief Justice Stone-Zsela and Justices Kennedy, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** The Court prescribes no universal method for tracing property.
+
+**Treatment of earlier authority:** *Sereboff* resolved attachment on preserved proceeds and left dissipation open. *Great-West* bars personal collection of the debt even from a former holder. *Mertens* preserves traditional trust remedies. *McLeod* and *Amara* permit monetary restoration without tracing for loss caused by fiduciary breach. A beneficiary’s reimbursement promise alone establishes neither fiduciary misconduct nor an independent right to profits.
+
+##### May a court permit execution without finding what remains of the recovery?
+
+**Holding:** Before allowing execution the court must find the amount due and identify and value the property still subject to the lien. The trustees may seek preservation on a proper showing. Delay alone does not forfeit the lien.
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, Part III, joined by Justices Kennedy, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Neither the plan’s outlay nor the gross settlement established the balance. Montanile’s account of spending most of his distribution on family and home expenses left both cash and identifiable purchases unresolved.
+
+**Operative remedy or transition:** Reversed and remanded through the Eleventh Circuit for those findings, execution confined to identified property up to the sum due, and denial of any deficiency.
+
+**Material judgment:** The seven joining Part III voted to reverse. Chief Justice Stone-Zsela also supported remand for findings but voted to vacate. Justice Ginsburg voted to affirm.
 
 ### Equitable remedies for misleading ERISA disclosures
 
@@ -34739,6 +35151,40 @@ For the underlying Fifth Amendment violation, see [Civil Rights](#when-does-an-i
 **Limits and questions not reached:** An independently sufficient lawful basis defeats recovery for the interval it covers. A prior ruling binds a claimant on an identical issue only if it was actually litigated, necessarily decided and fairly open to contest. The eventual withholding of removal and release establish no earlier causal loss.
 
 **Operative remedy or transition:** The Court reversed in part, vacated the dismissal of the personal Fifth Amendment claim against Castillo and MacDowell, and returned that claim alone for reinstatement, individual defenses and proof of compensable detention. The tort, conspiracy and witness-intimidation dispositions stand.
+
+### Personal damages for domestic seizures by federal immigration patrols
+
+#### De La Paz v. Coy and Frias v. Torrez — interlocutory review and personal action
+
+**Docket or dockets:** Fifth Circuit Nos. 13-50768 (De La Paz) and 14-10018 (Frias).
+**Decided:** February 5, 2016.
+**Companion or consolidated matters:** Both denials of qualified immunity present the availability of personal damages. De La Paz concerns the pleadings and Frias the summary judgment record.
+
+See also [the separate inquiries for the two stops and arrests](#suspicion-arrest-and-fair-warning-on-two-interior-patrols) under Criminal Procedure: Search, Seizure and Interrogation, *De La Paz v. Coy* and *Frias v. Torrez*, Fifth Circuit Nos. 13-50768 and 14-10018, February 5, 2016.
+
+##### Can an appellate court decide the existence of the damages action on immediate review of an immunity denial?
+
+**Holding:** Under 28 U.S.C. §1291 the court may decide whether federal law supplies a personal damages action on the facts it must accept. It takes adequately pleaded facts as true at dismissal and accepts the claimant’s supported account with favorable reasonable inferences at summary judgment. Genuine evidentiary disputes remain for trial.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion of the Court in both cases, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Wilkie* permits immediate consideration of the cause of action. *Johnson v. Jones*, *Behrens* and *Mullenix* preserve the distinction between legal consequences and contested proof.
+
+##### Do undocumented passengers have a personal Fourth Amendment action for an unreasonable interior stop or arrest?
+
+**Holding:** *Bivens* reaches an officer’s own unreasonable seizure on domestic roving immigration patrol regardless of the passenger’s undocumented status. The plaintiff must prove by a preponderance each officer’s objectively unlawful participation and the injury that officer actually and proximately caused. Neither retaliation nor fabrication is required.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion of the Court in both cases, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Independent alternative holding:** Even on independent examination of alternative remedies and institutional objections, personal damages are available here. Removal review and release cannot remedy the completed roadside injury with no order left to review. The overlapping state-law tort remedy against the United States protects a different right against a different defendant. Adjudicating the officers’ grounds for restraint requires no review of removal policy or prosecutorial discretion.
+
+**Proposition-level authority for alternative holding:** Justice Sotomayor’s Part II, joined in both cases by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Limits and questions not reached:** Congress may substitute a different remedy without matching every benefit. Section 2679(b)(2)(A) preserves otherwise available constitutional claims. Lawful later custody may limit attributable loss and recovery for the same injury must be credited against any overlapping award.
+
+**Operative remedy or transition:** Both dismissal directions are reversed, 8–1, and the actions reinstated. The separate remands for review of immunity carry seven votes.
+
+**Treatment of earlier authority:** *Iqbal* requires plausible allegations specific to each defendant. *Wilkie* supplies the inquiry into substitutes and institutional objections. *Mirmehdi* permits separating personal harm from the immigration judgment. *Minneci* involved private employees and direct state remedies.
 
 ### Grand-jury witness immunity and independent investigative acts
 
@@ -36581,6 +37027,28 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 
 **Operative remedy or transition:** Affirm and remand for entry of the fitted preliminary injunction identifying the restrained access, accompaniment, segregation and dependent enforcement provisions, including covered fines and operating-right sanctions. Preserve severable unchallenged sexual-content provisions and lawful duties; proceed to final adjudication on ordinary proof.
 
+### Interim protection against compulsory Internet identification
+
+#### Harris v. Doe — the scope and continuation of preliminary relief
+
+**Docket or dockets:** Ninth Circuit Nos. 13-15263 and 13-15267.
+**Decided:** January 20, 2016.
+**Companion or consolidated matters:** Both appeals challenge the same preliminary injunction.
+
+See also [the injury before enforcement](#preenforcement-review-of-compulsory-identification-of-online-speakers) under Federal Courts: Justiciability and [justification for collection, updates and further use](#compulsory-police-identification-of-pseudonymous-online-speakers) under First Amendment, *Harris v. Doe*, Ninth Circuit Nos. 13-15263 and 13-15267, January 20, 2016.
+
+##### May the certified class obtain interim protection against both lists and both update duties?
+
+**Holding:** Review legal premises independently, factual findings for clear error and the injunction for abuse of discretion. The class showed likely success and likely irreparable harm before judgment from irreversible identification or lost occasions for speech. The hardships and public interest favored suspending both fields and both deadlines.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Parts I and V.
+
+**Material application:** Delaying updates leaves the lists intact. Restrictions on sharing alone leave all collection duties. No confined provider requirement was independently justified. Loss of leads was outweighed given other registration duties, ordinary investigative powers and enforcement against unlawful acts.
+
+**Operative remedy or transition:** Affirmed on both appeals. Continue the certified class injunction against identifier and service-provider reporting, including written updates within 24 hours. Reassess scope and all four requirements upon material changes in law, binding construction, safeguards or evidence. Permanent relief requires determination on the merits record.
+
+**Treatment of earlier authority:** *Winter* requires separate justification for each restraint.
+
 ### Interim relief for unlawful removal-hearing closure
 
 #### North Jersey Media Group, Inc. v. Ashcroft, 308 F.3d 198 (judgment below)
@@ -37946,6 +38414,27 @@ For the effect of the annual appropriations ceiling on liability, see [Federal I
 **Proposition-level authority:** Thomas’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Sotomayor and Kagan.
 
 **Operative remedy or transition:** Each class member must establish the contract, performance, allowable costs and loss. Amounts already paid for the same costs must be credited. The remedy enforces an established debt without compelling the Secretary to transfer program funds from another tribe or spend beyond the annual cap.
+
+### Equitable tolling of annual tribal contract demands
+
+#### Menominee Indian Tribe of Wisconsin v. United States
+
+**Docket or dockets:** No. 14-510.
+**Decided:** January 25, 2016.
+
+##### Can reliance on class litigation and the cost of a separate suit excuse late presentment of contract support claims?
+
+**Holding:** Assuming the Contract Disputes Act permits equitable tolling of the six years from accrual under 41 U.S.C. §7103(a)(4)(A), the claimant must show reasonable diligence and an extraordinary circumstance beyond its control that actually prevented timely submission to the contracting officer. The delay caused must suffice to make each annual claim timely. Evidence may overlap, but neither requirement can compensate for failure of the other.
+
+**Proposition-level authority:** Justice Sotomayor’s unanimous opinion of the Court.
+
+**Material application:** Even crediting diligence, the Tribe remained free each year to submit its demand to the Indian Health Service while awaiting *Cherokee Nation* without funding a separate suit. Uncertainty, expense and the federal trust relationship together showed no prevention. No official induced the Tribe to forgo submission or blocked it.
+
+**Limits and questions not reached:** Whether the deadline allows tolling generally remains open. The Court did not adjudicate the underlying right to payment.
+
+**Operative remedy or transition:** Denial of tolling affirmed for each disputed year. Timely submissions remain separately assessable.
+
+**Treatment of earlier authority:** *Holland* requires both showings in light of all the circumstances. *Wong* and *June* require a causal account of time lost. *American Pipe* protects claims within the class without performing an independent administrative step. The contrary reasoning of *Arctic Slope* is rejected insofar as it dispenses with prevention.
 
 ### Finite groundwater-model references and conditional dismissal
 
@@ -44202,6 +44691,37 @@ For the traditional-prior-restraint classification and independent First Amendme
 
 **Treatment of earlier authority:** *Chapman* places the harmlessness burden on the Government. *Neder* permits review of the actual verdict using the whole record within the limits stated above.
 
+### Federal stalking and culpability for resulting distress
+
+#### United States v. Osinger — the prohibited course and fault as to its consequences
+
+**Docket or dockets:** Ninth Circuit No. 11-50338.
+**Decided:** December 1, 2015.
+
+See also [the speech and sexual privacy issues](#invasive-electronic-stalking-and-disclosure-of-intimate-images) under First Amendment, *United States v. Osinger*, Ninth Circuit No. 11-50338, December 1, 2015.
+
+##### What must the Government prove under the 2006 version of 18 U.S.C. §2261A(2)(A)?
+
+**Holding:** The Government must prove beyond a reasonable doubt that the defendant used the mail, an interactive computer service or an interstate or foreign commerce facility in a course of at least two acts showing continuity of purpose. The required intent is to kill, injure, harass or cause substantial emotional distress, or to conduct surveillance for the purpose of killing, injuring, harassing or intimidating. Harassment requires deliberate pursuit or targeted interference. The target must be in another State or tribal jurisdiction or within special federal maritime and territorial jurisdiction. The course must actually cause substantial emotional distress or cause reasonable fear that the target, a member of the immediate family, a spouse or an intimate partner will suffer death or serious bodily injury.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court, Part I.
+
+**Material application:** The physical pursuit, persistent contact, impersonation and directed exposure here fell within the law on fair notice.
+
+**Limits and questions not reached:** Intimidation appears only in the surveillance alternative. The later alternatives of attempted or reasonably expected distress do not govern.
+
+##### Must the defendant also anticipate the degree of distress caused?
+
+**Holding:** Once the Government proves an independently punishable course with a statutory wrongful purpose and actual causation of substantial distress, neither the statute nor the First Amendment adds a requirement of purpose, knowledge or conscious disregard of a substantial unjustifiable risk as to that degree of harm. Foreseeability and intent to communicate alone cannot substitute for wrongful purpose. The alternative of reasonable fear of death or serious bodily injury requires that fear but no showing of distress.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court, Part II.
+
+**Limits and questions not reached:** No particular jury choice among the statutory purposes was necessary to the ruling. No distinct preserved instructional objection was established. Independent challenges to the indictment or sentence lay outside review. The constitutional minimum for criminal threats remains open.
+
+**Operative remedy or transition:** Affirmed the conviction under §§2261A(2)(A) and 2261(b)(5), 46 months’ imprisonment and three years of supervised release.
+
+**Treatment of earlier authority:** *Morissette*, *Staples* and *X-Citement Video* attach fault to the feature separating crime from innocent activity. Here the wrongful aim performs that function. *Elonis* requires purpose or knowledge regarding threatening meaning under §875(c) and preserves its reservations on recklessness and constitutional fault and its review of the actual verdict on instructional error. *Black* retains its rule for intentional intimidation.
+
 ### Drug-paraphernalia classification and knowledge
 
 #### Posters ’N’ Things, Ltd. v. United States, 511 U.S. 513
@@ -47314,6 +47834,29 @@ Related questions in Lucas v. Johnson, 1998-09-28, dockets Fifth Circuit No. 96-
 
 **Treatment of earlier authority:** Brady v. Maryland establishes the disclosure duty and United States v. Bagley extends it to material impeachment. Kyles v. Whitley charges prosecutors with investigating officers’ knowledge, requires cumulative assessment and forecloses a second harmlessness inquiry. Napue v. Illinois and Giglio v. United States separately govern the State’s knowing use or failure to correct false testimony, including testimony bearing on credibility, where there is any reasonable likelihood it affected the judgment.
 
+### Suppression affecting the origin, corroboration and feasibility of testimony
+
+#### Wearry v. Cain — cumulative materiality and relief
+
+**Docket or dockets:** No. 14-10008.
+**Decided:** March 7, 2016.
+
+See also [direct review without federal habeas deference](#direct-review-of-a-state-denial-of-relief-for-withheld-evidence) under Federal Courts, *Wearry v. Cain*, No. 14-10008, March 7, 2016.
+
+##### Can further impeachment of a witness already challenged at trial undermine confidence in guilt?
+
+**Holding:** The defendant must show that the prosecution team withheld favorable evidence whose lawful uses in investigation, preparation and trial, taken together against the whole record, create a reasonable probability of a different result sufficient to undermine confidence in the verdict. Materiality establishes prejudice without a further harmlessness inquiry.
+
+**Proposition-level authority:** Per curiam opinion joined by all except Thomas.
+
+**Material application:** Despite known inconsistencies in Scott’s indispensable account, rejection of the alibi and surviving incriminating evidence, three distinct challenges reinforced one another. Inmate reports supported inquiry into recruitment of accusers. Brown’s requests for favorable treatment undermined apparent corroboration. Medical evidence called another participant’s physical ability into question. Together they gave the alibi new force and undermined confidence in guilt.
+
+**Limits and questions not reached:** No single item had to suffice. Wearry had no burden to show probable acquittal, legally insufficient proof or innocence. These uses required no admission of each report for its truth or proof of fabrication, a bargain or physical impossibility.
+
+**Operative remedy or transition:** Denial of relief summarily reversed, conviction and death sentence vacated and case remanded, 8–1. For retrial the state court must set a prompt date and verify beforehand that disclosure permitted effective use. Louisiana may contest the evidence at retrial. Without prompt retrial after timely disclosure, Louisiana must release Wearry from custody under this judgment.
+
+**Treatment of earlier authority:** *Brady* imposes the disclosure duty under the Fourteenth Amendment. *Kyles* requires combined assessment and bars a second prejudice inquiry. *Youngblood* includes impeachment and preparation. *Banks* calls for testing the independence of corroboration and *Strickler* for considering the remaining evidence. *Smith v. Cain* supports relief where the State depends on the account in question.
+
 ### Meaningful standards for dispersal
 
 #### City of Chicago v. Morales
@@ -48484,6 +49027,39 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 - In re Winship: applies its proof-beyond-a-reasonable-doubt requirement to an existing state-law element; the seriousness of other conduct cannot supply the omitted proof.
 - Jackson v. Virginia: applies its protection against conviction without evidence sufficient to establish each necessary element.
 - Fiore v. White, November 30, 1999: completes the reserved federal inquiry after the authoritative state answer; the earlier certification itself supplied neither state-law meaning nor a federal merits judgment.
+
+### Sufficiency after an added jury requirement and late invocation of the time bar
+
+#### Musacchio v. United States
+
+**Docket or dockets:** No. 14-1095.
+**Decided:** January 25, 2016.
+
+##### Does an unopposed instruction adding a requirement enlarge the proof needed to sustain a conviction?
+
+**Holding:** When the charge to the jury retains every statutory element and adds a requirement by mistake, even an unopposed addition leaves sufficiency measured by the statutory elements of the crime charged. Considering all admitted evidence favorably to the prosecution, a rational jury must be able to find those elements beyond a reasonable doubt.
+
+**Proposition-level authority:** Justice Roberts’s Part I, unanimous.
+
+**Material application:** The superseding §1030 conspiracy count charged obtaining information through unauthorized access. The jury had to find that route as well as exceeding authorized access. Musacchio’s direction to former colleagues after his own access ended supported the required agreement.
+
+**Limits and questions not reached:** Independent challenges to the instructions, notice or a variance lay outside review.
+
+**Treatment of earlier authority:** *Jackson* governs sufficiency and *McDaniel* requires the entire evidentiary record. A mistaken instruction lacks the force of a prior adjudication under *Concrete Works*. *Evans v. Michigan* protects an actual acquittal based on a mistaken element.
+
+##### Is failure to apply the five-year noncapital time limit without a defense objection plain error?
+
+**Holding:** Unless a statute expressly provides otherwise, failure to indict or institute an information within five years of a noncapital offense gives the defendant a defense under 18 U.S.C. §3282(a) without limiting jurisdiction under §3231. A timely objection supported by sufficient facts below requires the Government to meet the defense, including any dispute about relation back. The defense binds the court when properly invoked. Neither the court nor the prosecution must raise it unasked.
+
+**Proposition-level authority:** Justice Roberts’s Part II, unanimous.
+
+**Material application:** Because Musacchio first raised the defense on appeal, there was no trial error to correct under Rule 52(b), even treating silence as forfeiture without intentional waiver.
+
+**Limits and questions not reached:** The Court left the timeliness of the superseding charge and relation back undecided.
+
+**Operative remedy or transition:** Affirmed on both questions. The conviction stands.
+
+**Treatment of earlier authority:** *Cotton* distinguishes objections to a charge from limits on judicial power. *Olano* requires error before considering plainness and prejudice.
 
 ### Involuntary pretrial medication and advance defense protection
 
@@ -53263,6 +53839,28 @@ For reviewability and the state court's federal-law duty, see Federal Courts - R
 
 **Operative remedy or transition:** The unlawful-stop ground is reversed. Applicable appellate review must address the preserved voluntariness and scope objections before the entire suppression denial or conviction is finally restored.
 
+### Suspicion, arrest and fair warning on two interior patrols
+
+#### De La Paz v. Coy and Frias v. Torrez — the two immunity records
+
+**Docket or dockets:** Fifth Circuit Nos. 13-50768 (De La Paz) and 14-10018 (Frias).
+**Decided:** February 5, 2016.
+**Companion or consolidated matters:** The Court reviewed the two stops together but returned each defense on its own record.
+
+See also [immediate review and the Fourth Amendment action](#personal-damages-for-domestic-seizures-by-federal-immigration-patrols) under Federal Courts: Immunities and Remedies, *De La Paz v. Coy* and *Frias v. Torrez*, Fifth Circuit Nos. 13-50768 and 14-10018, February 5, 2016.
+
+##### What must the Fifth Circuit examine separately for each stop, arrest and claim of immunity?
+
+**Holding:** A roving patrol stop requires particularized, articulable grounds for reasonable suspicion on the circumstances together when the officer acts. Apparent ancestry alone cannot suffice. Assess probable cause and authority for a later arrest on the facts then known. Distinguish reasonable factual mistake from the separate immunity inquiry into whether the law clearly warned each officer at the time on the assumed facts.
+
+**Proposition-level authority:** Part III of Justice Sotomayor’s opinion of the Court in both cases, joined by Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** In De La Paz, the location about 100 miles from the border, trip from work and eastward turn alone supplied no link to smuggling. The court must test Garcia’s allegations against Coy and Vega separately. His complaint omits his answer to a citizenship question. The court cannot assume what he said to resolve the arrest claim. In Frias, the testimony about the freshly cleaned, empty cab bears on whether Torrez could reasonably have perceived bodies in the truck. Frias’s later admission of unlawful presence may affect arrest and causation but cannot justify the earlier stop.
+
+**Operative remedy or transition:** By 7–2 in each case, the Fifth Circuit must resume the appeals and resolve the legal defenses within its jurisdiction, leaving disputed facts and surviving claims to the respective district courts. The Court leaves each officer’s liability and immunity unresolved.
+
+**Treatment of earlier authority:** *Brignoni-Ponce* requires grounds particular to the stop and *Arvizu* requires considering the circumstances together.
+
 ### Known probation conditions and suspicion-based residential searches
 
 #### United States v. Knights, 534 U.S. 112
@@ -56161,6 +56759,63 @@ For review of Oregon’s federal evidentiary direction, see [Federal Courts](#wh
 
 **Treatment of earlier authority:** Spaziano v. Florida, 468 U.S. 447, is applied to judicial final sentencing; Tedder v. State, 322 So. 2d 908, is not made a federal constitutional command. Espinosa v. Florida, June 29, 1992, retains its rule concerning invalid-factor advice carrying required great weight, without deciding every Alabama advice error. Romano v. Oklahoma, June 13, 1994, retains its contextual protection against an irrelevant separate death decision distorting responsibility. Stringer v. Black, March 9, 1992, continues to require a lawful cure for an invalid aggravator; no such error is found on this question. Tuilaepa/Proctor preserves independent selection-error review.
 
+### Jury findings of death eligibility in an advisory sentencing system
+
+#### Hurst v. Florida
+
+**Docket or dockets:** No. 14-7505.
+**Decided:** January 12, 2016.
+
+##### Can a jury’s recommendation of death supply a missing statutory aggravating fact?
+
+**Holding:** The Sixth and Fourteenth Amendments require the jury to find beyond a reasonable doubt each statutory fact about the offense necessary to authorize death, unless validly admitted as an element. A lawful jury waiver changes who makes the finding while preserving that burden. A guilt verdict necessarily deciding the fact suffices. Advice that leaves the decision to the judge does not.
+
+**Proposition-level authority:** Justice Kennedy’s Part I, joined by Stone-Zsela, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Florida Statutes §921.141 required at least one aggravator beyond first-degree murder. The general verdict allowed premeditation without robbery and neither route to guilt required exceptional cruelty. The seven jurors recommending death could have relied on different aggravators. The judge independently found robbery and exceptional cruelty.
+
+**Limits and questions not reached:** The defect concerns the authority to decide, regardless of the seven-to-five division. No particular verdict form or general unanimity rule is prescribed. Intellectual disability lay outside the grant.
+
+**Treatment of earlier authority:** *Apprendi* and *Ring* identify the fact authorizing greater punishment as an element, with the jury and proof protections of *Gaudin* and *Winship*. As *Ring* displaced *Walton* on judicial determination of eligibility, *Hildwin v. Florida* and *Spaziano v. Florida* are overruled to the extent they let the judge supply a missing eligibility fact. *Sochor* precludes inferring a particular aggravator from this recommendation. The influence of advice recognized in *Espinosa* does not make it binding.
+
+##### Who may choose death after the necessary facts have been established?
+
+**Holding:** The Eighth Amendment permits a judge to weigh the circumstances and choose among authorized penalties with meaningful consideration of the jury’s advice, individualized findings and review. Supported mitigation must receive full effect and death requires an affirmative choice. Equal weight cannot compel death.
+
+**Proposition-level authority:** Justice Kennedy’s Part II, joined by Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Spaziano* survives as to selection. *Harris v. Alabama* permits consideration without a fixed numerical weight. *Kansas v. Marsh* governs an equal balance. Any additional fact indispensable to eligibility remains subject to *Ring*.
+
+##### How can the State establish that omission of the jury finding was harmless on direct review?
+
+**Holding:** The State must prove beyond a reasonable doubt that the omission made no contribution to the actual adjudication. A necessarily equivalent jury finding suffices. A reliable inference from the entire record can also suffice if grounded in what the jury decided under the instructions, considering the issues, required findings, evidence submitted and material conflicts.
+
+**Proposition-level authority:** Justice Kennedy’s Part III-A, joined by Stone-Zsela, Thomas, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Overwhelming proof alone, a predicted verdict and fresh credibility determinations cannot establish noncontribution.
+
+**Treatment of earlier authority:** *Chapman* places the burden on the State. *Neder* and *Ring* permit review tied to the actual decision. *Mitchell v. Esparza* distinguishes this discrete omission from *Sullivan*’s defective proof standard undermining every finding. Appellate reweighing under *Clemons* concerns selection and cannot make up the missing finding.
+
+##### Does reversal of the affirmance require immediate vacatur of Hurst’s death sentence?
+
+**Holding:** The Florida Supreme Court must first examine the full trial and resentencing record, including both sets of instructions. The verdict, divided advice and judicial findings alone do not establish harmlessness, but the lack of an equivalent jury finding leaves other reliable inferences open.
+
+**Proposition-level authority:** Justice Kennedy’s Part III-B and the conditional mandate, joined by Thomas, Roberts, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** Florida may reinstate a consistent sentence judgment if it carries its burden. Otherwise it must vacate death.
+
+**Material judgment:** The eight Associate Justices voted for reversal and remand. Stone-Zsela voted to vacate and remand. Six required harmlessness review before sentence relief. All nine left the conviction intact.
+
+##### Would double jeopardy bar another capital proceeding if Florida cannot sustain the sentence?
+
+**Holding:** Correction of this trial error allows renewed pursuit of death because neither penalty proceeding ended in an acquittal of death or a final mandatory life judgment after a completed capital opportunity.
+
+**Proposition-level authority:** Justice Kennedy’s Part IV, unanimous.
+
+**Operative remedy or transition:** Impose a lawful noncapital sentence unless Florida independently authorizes and pursues new capital proceedings within constitutional limits. Any new hearing must meet the eligibility requirements before selection.
+
+**Treatment of earlier authority:** *Bullington* protects an acquittal of death. Under *Poland*, rejection of a particular aggravator alone is insufficient. *Sattazahn* separately protects a conclusive mandatory life judgment.
+
 ### Retrospective loss of parole consideration
 
 #### California Department of Corrections v. Morales
@@ -56620,6 +57275,27 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 **Material application:** Under *Shepard*, only facts necessarily admitted by a plea may be taken as established by it. The present pleas did not admit the sequence or relationship of the earlier robberies. The possibility of 120 months under advisory Guidelines cannot sustain a binding-range sentence. *Gatewood* forecloses a categorical prior-conviction exception based on *Almendarez-Torres*.
 
 **Operative remedy or transition:** Vacate the affirmance of the 120-month prison sentence on the challenged grounds and remand for appellate review. Two independently sufficient lawful predicates or failure to show the requisite prejudice may sustain the sentence. Any new enhancement proceeding needs its own charging and procedural authority. Both convictions and the separate modification of supervised release limiting the substance restriction to alcohol and unprescribed narcotic or controlled drugs stand.
+
+### State sexual abuse convictions triggering the possession minimum
+
+#### Lockhart v. United States
+
+**Docket or dockets:** No. 14-8358.
+**Decided:** March 1, 2016.
+
+##### Which state sexual abuse predicates under 18 U.S.C. §2252(b)(2) require a minor or ward?
+
+**Holding:** A state conviction relating to aggravated sexual abuse or sexual abuse triggers the ten-year minimum for possession of child pornography even if the victim was an adult. Only the third category, a conviction relating to abusive sexual conduct, requires a minor or ward.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, joined by Kennedy, Thomas, Roberts, Sotomayor and Kruger.
+
+**Material application:** The first two categories follow the sequence of offenses covering adults in chapter 109A. The change in wording at the third confines the victim restriction to that item. Lockhart’s New York first-degree sexual abuse conviction qualified.
+
+**Limits and questions not reached:** Federal convictions count under their own chapter references. State offenses need not duplicate federal names or elements. As in *Shepard* and *Descamps*, the inquiry concerns the conviction without new factfinding about conduct. The parties accepted its classification apart from the victim restriction.
+
+**Operative remedy or transition:** Affirmed, 6–3. The conviction and sentence stand.
+
+**Treatment of earlier authority:** *Barnhart v. Thomas* makes context decisive in attaching a modifier to the nearest term. The structure resolves the competing readings, leaving no serious uncertainty for lenity under *Granderson*.
 
 ### Supplemental review of a communication-facility conviction as a career-offender predicate
 
@@ -58948,6 +59624,52 @@ For the collateral-review grounds in *Smith v. Spisak*, No. 08-724, January 12, 
 
 **Treatment of earlier authority:** *Beck v. Alabama* and *Schad v. Arizona* address distortion of a guilt verdict when a supported lesser offense is unavailable. *California v. Ramos* distinguishes penalty selection after conviction. The instructions preserved consideration of mitigation under *Lockett v. Ohio* and *Eddings v. Oklahoma*, including each juror’s ability under *Mills v. Maryland* to give it effect independently.
 
+### Mitigation and individual choice in the Kansas penalty hearings
+
+#### Kansas v. Carr / Kansas v. Reginald Dexter Carr, Jr. / Kansas v. Gleason — instructions, joint sentencing and compulsory death
+
+**Docket or dockets:** Nos. 14-449, 14-450 and 14-452.
+**Decided:** January 20, 2016.
+**Companion or consolidated matters:** One opinion addresses mitigation in all three cases, the joint hearing of Jonathan Carr (14-449) and Reginald Carr (14-450), and the effect of the separate instruction given for Sidney Gleason (14-452).
+
+See also [immediate review of the federal sentencing restrictions](#immediate-review-of-federal-limits-on-new-kansas-penalty-hearings) under Federal Courts, *Kansas v. Carr* and consolidated cases, Nos. 14-449, 14-450 and 14-452, January 20, 2016.
+
+##### Must the jury be told expressly that mitigation need not be proved beyond a reasonable doubt?
+
+**Holding:** No express disclaimer is required when each juror can give supported mitigation independent effect in choosing life despite disagreement from others. The Eighth and Fourteenth Amendments require correction if the instructions, evidence and trial as a whole show a reasonable likelihood that a juror lacked that freedom.
+
+**Proposition-level authority:** Justice Kennedy’s Part I, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Both charges put proof beyond a reasonable doubt on the State. Neither required comparable certainty to credit a reason for mercy. Gleason’s jurors could consider mercy itself. Each Carr juror could withhold assent unless aggravation outweighed mitigation.
+
+**Treatment of earlier authority:** *Lockett* and *Eddings* secure consideration and leave weight to the sentencer, as do *Tuilaepa* and *Proctor* on weighing. *Boyde* requires contextual review and *Buchanan* asks whether jurors could choose life. Unlike *Penry v. Johnson*, neither verdict required a contradictory factual certification. *Walton* continues to allow assigning proof of mitigation to the defense while the State proves aggravation, subject to *Marsh* on equal weight. No express defense burden was at issue.
+
+##### Did the joint hearing deprive either Carr brother of a fair and individual sentencing decision?
+
+**Holding:** Conflicting claims for mercy alone do not require separate hearings. The Fourteenth Amendment forbids uses of evidence that make the hearing fundamentally unfair to either defendant. The Eighth Amendment separately requires an effective choice for each based on his own conduct and mitigation. The directions and evidence permitted both decisions here.
+
+**Proposition-level authority:** Justice Kennedy’s Part II and both Carr judgments, joined by Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Jurors could disregard the prosecutor’s unsupported assertion that Jonathan boasted of shooting while assessing their sister’s account of Reginald’s own admission. They could consider Reginald’s influence on Jonathan without adding an aggravator against Reginald or discounting his childhood and prospects for adjustment. Reginald’s challenge to Jonathan’s account left jurors free to credit it. Separate verdict forms alone would not settle these questions.
+
+**Limits and questions not reached:** No independent confrontation or admissibility ruling. No general presumption that instructions cure prejudice.
+
+**Operative remedy or transition:** Both Carr judgments setting aside death were reversed, 7–2, and remanded for remaining claims and independent state grounds. Neither death sentence returns automatically. All three convictions stand.
+
+**Treatment of earlier authority:** *Zafiro* illustrates how to compare concrete dangers with the directions given. Federal Criminal Rule 14 does not govern the state hearing.
+
+##### Must Gleason prove an actual tie to defeat restoration of the death verdict on direct review?
+
+**Holding:** An instruction compelling death when aggravation and mitigation balance invalidates the verdict on ordinary direct review without proof of an actual tie. The Eighth and Fourteenth Amendments demand an affirmative individual choice after giving mitigation full effect.
+
+**Proposition-level authority:** Justice Kennedy’s Part III and the Gleason judgment, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Four aggravators established eligibility. Even unanimous certainty that mitigation did not outweigh aggravation could reflect compliance with the command at equality. The Carr instruction required aggravation to predominate.
+
+**Operative remedy or transition:** The judgment setting aside Gleason’s death sentence is affirmed, 8–1. Kansas must determine authority for another capital hearing, including severability and any remaining accomplice-liability question. If it lawfully seeks death again, it must secure the required eligibility determination and eliminate compulsory death at equality. Otherwise impose the applicable noncapital sentence.
+
+**Treatment of earlier authority:** *Hurst* distinguishes eligibility from selection. *Marsh*, Part II, independently bars restoration of Gleason’s sentence despite the State’s success on the granted mitigation question.
+
 ### Capital mitigation relevance, coherent verdicts and preserved-error relief
 
 #### Smith v. Texas, 543 U.S. 37
@@ -59475,9 +60197,13 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Proposition-level authority:** Kagan, Kennedy, Ginsburg, Breyer and Sotomayor join the opinion throughout. Stone-Zsela joins the prohibition on mandatory sentences and the reversal of both judgments, giving that holding six votes.
 
+**Current-force modification:** *Montgomery* holds that the prohibition is substantive and binding in an available corrective proceeding even for sentences already final when *Miller* was decided. A State may cure the compulsory term by providing a genuine opportunity for parole during life based on demonstrated maturity and rehabilitation or by individualized resentencing with authority to impose less. A lawful discretionary sentence without parole remains possible.
+
 **Material application:** The decision must allow consideration of immaturity, home and family circumstances, pressure from others, participation and intent, disadvantages in navigating criminal proceedings, and capacity for change.
 
 **Treatment of earlier authority:** Roper recognizes children’s diminished culpability and greater capacity for change. Graham supplies the importance of finality and retains its release-opportunity rule for nonhomicide. Eddings distinguishes weighing mitigation from excluding it. Harmelin continues to govern the adult sentence it upheld. Later review for gross disproportionality cannot cure a juvenile sentencing law that kept the judge from considering youth in the first place.
+
+**Later-authority backlinks:** *Montgomery v. Louisiana*, No. 14-280, January 25, 2016, on [retroactivity in a lawful corrective proceeding](#retroactive-effect-of-the-ban-on-mandatory-juvenile-life-without-parole) and [parole eligibility or resentencing](#correction-of-a-compulsory-juvenile-homicide-sentence).
 
 ##### What individualized determination is required on Miller’s direct appeal and Jackson’s state habeas claim?
 
@@ -59488,6 +60214,29 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Limits and questions not reached:** The Court requires neither later release consideration for every homicide committed at fourteen nor a separate finding that Jackson killed or intended to kill before a discretionary sentence without parole. The mandate establishes no right to release.
 
 **Operative remedy or transition:** Both convictions stand. Alabama must resentence Miller with authority to impose a lesser term. Arkansas must grant relief from Jackson’s mandatory sentence on state collateral review and provide an individualized sentencing decision that considers his actual participation.
+
+### Correction of a compulsory juvenile homicide sentence
+
+#### Montgomery v. Louisiana — parole eligibility or individualized resentencing
+
+**Docket or dockets:** No. 14-280.
+**Decided:** January 25, 2016.
+
+See also [review of the federal ground](#review-of-a-state-ruling-denying-retroactive-sentence-relief) under Federal Courts and [the substantive restriction after finality](#retroactive-effect-of-the-ban-on-mandatory-juvenile-life-without-parole) under Federal Courts: Habeas and Collateral Review, *Montgomery v. Louisiana*, No. 14-280, January 25, 2016.
+
+##### How may a State correct a mandatory sentence of life without parole for juvenile homicide?
+
+**Holding:** The State may give the offender a genuine opportunity for parole during life based on demonstrated maturity and rehabilitation. Discretionary clemency alone is insufficient. Alternatively, it may resentence after an individualized hearing with real authority to impose less.
+
+**Proposition-level authority:** Justice Kagan’s Part III and the judgment, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** Resentencing requires consideration of immaturity, home circumstances, susceptibility to pressure, actual role and intent, disadvantages in criminal proceedings, and capacity for change including subsequent development. Transfer to adult court, receiving mitigation without power to act on it and later review for disproportionality are insufficient.
+
+**Limits and questions not reached:** Parole eligibility does not guarantee release. Life without parole remains available after a lawful discretionary choice, without a separate finding of permanent incorrigibility.
+
+**Operative remedy or transition:** Denial reversed, mandatory sentence vacated and case remanded, 7–2. The conviction stands. Louisiana must promptly afford effective parole eligibility or a new hearing at which both sides can address youth, the offense and subsequent development.
+
+**Treatment of earlier authority:** *Graham* explains meaningful opportunity for release while its categorical bar remains limited to nonhomicide offenses. *Miller* requires actual sentencing discretion and consideration of youth.
 
 ### Capital eligibility for civilian rape of a child
 
@@ -69073,6 +69822,46 @@ See also [the scope of reconsideration under Article I, §10](#retrospective-pun
 
 **Treatment of earlier authority:** *Heller v. Doe* requires a reason for the added burden itself. *W.P. v. Verniero* addresses process for individualized notification and *Connecticut Department of Public Safety v. Doe* the facts open to contest in a conviction-based system. Neither decides the substantive validity of this interval.
 
+### Equal treatment of federal work authorizations in driver licensing
+
+#### Brewer v. Arizona Dream Act Coalition — state responsibility, equal protection and statewide relief
+
+**Docket or dockets:** Ninth Circuit Nos. 13-16248 and 15-15307.
+**Decided:** March 7, 2016.
+**Companion or consolidated matters:** No. 13-16248 concerns the preliminary injunction. No. 15-15307 concerns the permanent decree.
+
+See also [mootness, vacatur and review before judgment](#successive-appeals-from-preliminary-and-permanent-licensing-injunctions) under Federal Courts: Justiciability, *Brewer v. Arizona Dream Act Coalition*, Ninth Circuit Nos. 13-16248 and 15-15307, March 7, 2016.
+
+##### Who is responsible for Arizona’s refusal of work cards issued under Deferred Action for Childhood Arrivals?
+
+**Holding:** Arizona chose which documents to accept under Ariz. Rev. Stat. §28-3153. Neither federal law nor executive action required exclusion of cards under the 2012 Deferred Action for Childhood Arrivals policy (DACA). The federal rules in 8 C.F.R. §274a.12 govern work authorization.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court, Part II.A.
+
+**Limits and questions not reached:** Deferred action postpones enforcement and a work card grants no immigration status. The validity of DACA and entitlement to status lay outside review. Ordinary driving entails no political function.
+
+**Treatment of earlier authority:** *Korab* requires identifying the decisionmaker. *Mathews v. Diaz* governs federal eligibility choices. *Graham* retains searching review of state alienage restrictions. The Court did not decide whether to extend it to this distinction among noncitizens.
+
+##### Can Arizona reject DACA cards while accepting materially equivalent evidence for the same license?
+
+**Holding:** The exclusion denies equal protection even on rational-basis review. Although the State may proceed incrementally on reasonable predictions without formal proof, the applicants negated every reasonably conceivable link between this disadvantage and a legitimate licensing interest.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, Part II.B, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger (8–1).
+
+**Material application:** Valid cards establish identity and duration, involve equivalent verification and reveal nothing about competence. Accepted authorizations likewise face cancellation and uncertain renewal. Doubts about future forbearance do not discredit present authorization. A license can expire with the card.
+
+**Treatment of earlier authority:** *Beach Communications* permits reasonable generalizations and places the burden on challengers. *Heller* and *Litmon* require a reason for the added disadvantage. *Romer* permits invalidation on ordinary review without a hostility finding.
+
+##### How far does permanent relief extend?
+
+**Holding:** The proven statewide policy warrants statewide equal processing unless the State shows narrower relief would fully cure the injury. Interference with travel to work and school resists monetary compensation. Preserving ordinary qualifications while removing the barrier serves the public interest and the balance of hardships.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, Part II.B, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger (8–1).
+
+**Operative remedy or transition:** Permanent decree affirmed in No. 15-15307. All Arizona offices must apply the same identity, competence, document validity and duration rules to comparable applicants. Those denied solely under the exclusion may obtain reconsideration. Issuance depends on ordinary qualifications.
+
+**Treatment of earlier authority:** *Anderson v. Spear* measures protection by policy reach unless a narrower remedy supplies a complete cure.
+
 ### Municipal attribution of private referendum hostility
 
 #### Cuyahoga Falls v. Buckeye Community Hope Foundation, 538 U.S. 188
@@ -75789,6 +76578,37 @@ Incorporated section 18.2-390 definitions:
 
 **Treatment of earlier authority:** Daily Mail, Florida Star and Landmark extend to this bounded unlawful-source application without erasing privacy law. Both Turner decisions retain their actual fit and predictive-judgment limits. Rice's purposeful, materially effective assistance remains distinct from awareness of completed wrongdoing and is not the exclusive measure of all valid publication restrictions. Sheets, Denius and Sterling preserve confined official-conduct protections without supplying private-publication damages liability. New York Times v. United States's prior-restraint rule is not mechanically transferred to later civil damages.
 
+### Invasive electronic stalking and disclosure of intimate images
+
+#### United States v. Osinger — the speech and sexual privacy issues
+
+**Docket or dockets:** Ninth Circuit No. 11-50338.
+**Decided:** December 1, 2015.
+
+See also [the prohibited course and fault as to its consequences](#federal-stalking-and-culpability-for-resulting-distress) under Criminal Procedure, *United States v. Osinger*, Ninth Circuit No. 11-50338, December 1, 2015.
+
+##### When may the Government punish stalking accomplished through communications?
+
+**Holding:** The Government must show that the acts implement a legally regulable invasion of personal security, privacy or freedom from unwanted pursuit. The course may be entirely electronic and its individual acts lawful in isolation. Merely making a communication criminal cannot establish the necessary connection. Recurring criticism or reporting and the distress its message causes cannot alone establish the wrong.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court, Part I.
+
+**Material application:** Sustained wrongful purpose and actual injury or fear confined the offense. Realistic protected applications were not shown substantial compared with the law’s reach to invasive surveillance, pursuit and coercion. Osinger’s physical pursuit continued through unwanted contact, impersonation and disclosures to the victim’s acquaintances.
+
+**Treatment of earlier authority:** *Giboney*, *Rice* and *Williams* require a connection to actual wrongdoing, illustrated by effective intentional assistance and unlawful offers. *Stevens* distinguishes depiction from participation. *Snyder* and *Phelps-Roper* distinguish intrusion from distress at a message. *Marquan M.* rejects hostile intent alone and applies the *Hicks* and *Stevens* comparison of protected with lawful reach.
+
+##### Does unauthorized publication of intimate images escape First Amendment review?
+
+**Holding:** Consent to creation, receipt or private sharing does not authorize public distribution. Unauthorized disclosure remains within First Amendment scrutiny. This application survives even strict scrutiny because liability is confined to deliberate stalking with proved consequences and serves compelling interests in preventing serious pursuit and loss of sexual privacy.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court, Part III.
+
+**Material application:** A physical separation order could not stop exposure by impersonation and directed emails. Later correction could not restore privacy.
+
+**Limits and questions not reached:** The decision concerns disclosure in the course of stalking. No independent publication offense was before the Court.
+
+**Treatment of earlier authority:** *Stevens* precludes creating an exclusion by weighing harms. Explicitness alone satisfies neither *Miller* on obscenity nor *Ferber* on exploitation in production. *Bartnicki* protected a lawful recipient uninvolved in interception who disclosed a public matter and reserved intimate information. *Alvarez* supplies strict scrutiny for direct suppression by content.
+
 ### Compelled advertising in an independent market
 
 #### United States v. United Foods, Inc.
@@ -76013,6 +76833,48 @@ For the taxpayers' standing, see [Federal Courts: Justiciability](#could-detroit
 - Masson v. New Yorker Magazine, Inc., 501 U.S. 496 (1991): applied to separate material falsity, contextual meaning, fault and injury, reject a constitutionally compelled incremental-harm defense, and preserve ordinary state tort rules.
 - Bartnicki v. Vopper (May 21, 2001): its accuracy-dependent protection at its stated factual scope supplies no article-wide immunity for distinct false accusations.
 - The Second Circuit's Herbert subsidiary-meaning rule: displaced to the extent it insulates a materially distinct accusation from the required fault inquiry solely because other accusations are protected.
+
+### Individual publishers and public concern in defamation actions
+
+#### Obsidian Finance Group v. Cox — speaker protection, proof of injury and the meaning of each accusation
+
+**Docket or dockets:** Ninth Circuit Nos. 12-35238 and 12-35319.
+**Decided:** December 8, 2015.
+**Companion or consolidated matters:** No. 12-35238 concerns a new trial on the tax accusation. No. 12-35319 concerns the remaining posts on cross-appeal.
+
+See also [preservation and the two independent grounds for a new trial](#preserving-objections-and-showing-prejudice-in-a-civil-defamation-trial) under Federal Courts, *Obsidian Finance Group v. Cox*, Ninth Circuit Nos. 12-35238 and 12-35319, December 8, 2015.
+
+##### Do individual bloggers receive the same defamation safeguards as institutional publishers?
+
+**Holding:** For speech on a public concern, the constitutional protections for falsity, fault and damages apply regardless of medium or professional credentials. Each plaintiff bears the burden of proving material falsity when disputed. Editorial practices may bear on care.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part I.
+
+**Treatment of earlier authority:** The Court extends *Gertz* on fault and damages and *Hepps* on falsity to individual publishers. *Bartnicki* protects publication and *Snyder* public discussion across speaker categories. *Alvarez* preserves the requirements of defamation beyond bare falsity.
+
+##### How do the subject and the plaintiffs’ status affect liability and damages?
+
+**Holding:** Courts independently assess public concern by considering content, form and context together and determine each plaintiff’s status separately. For defamatory assertions of fact on a public matter, each private plaintiff must prove material falsity, at least negligence and, absent actual malice, actual injury caused to that plaintiff. Ordinary civil proof suffices subject to greater state protection. Presumed or punitive damages require state authorization and clear and convincing proof of actual malice, meaning knowledge of falsity or subjective reckless disregard of truth, subject to independent review.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part II.
+
+**Material application:** The $174,000 tax accusation concerned management of a bankrupt estate affecting investors after misappropriation. Online accessibility alone would not establish public concern. Padrick’s appointment and compensation as Chapter 11 trustee and his firm’s retention conferred no substantial governmental responsibility. Both plaintiffs were private parties.
+
+**Limits and questions not reached:** Proved reputational harm, financial loss or legally compensable humiliation or suffering may establish actual injury without exact valuation. Hostility or poor practice alone cannot establish actual doubt about the charge. No separate public-figure argument was pursued on appeal.
+
+**Treatment of earlier authority:** *Snyder* governs review of public concern and *Rosenblatt* the governmental responsibility inquiry. *Sullivan* and *Gertz* preserve actual malice for liability under their public-official and public-figure rules. *Dun & Bradstreet* concerned private speech. *Behar* requires testing actual doubt accusation by accusation.
+
+##### When can heated online accusations support a factual reading?
+
+**Holding:** Each materially different statement or depiction must reasonably convey, expressly or implicitly, a verifiable defamatory fact about the plaintiff. Examine its particular terms, overall tone, circumstances and suggested factual basis. Resolve the issue as a matter of law when no reasonable factual reading exists. Neither a label of opinion nor the forum settles meaning.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part IV.
+
+**Material application:** The December 25 tax charge identified a testable obligation. Even with favorable inferences for the plaintiffs under Rule 56, the other posts as described conveyed only generalized invective about corruption and wrongdoing.
+
+**Operative remedy or transition:** Affirmed summary judgment for Cox on the other posts in No. 12-35319.
+
+**Treatment of earlier authority:** *Milkovich* reaches factual implications across media. *Greenbelt* protects exaggeration and *Hustler* nonfactual parody. *Behar* requires separate consideration of distinct accusations.
 
 ### Neutral park permits and constrained administrative discretion
 
@@ -76547,6 +77409,44 @@ The confined-relief and Ohio-severability holdings in these consolidated cases, 
 **Treatment of earlier authority:** Suster’s rejection of a judicial-office exemption extends to direct content restrictions without enlarging its own preliminary remedy. Kruse rejects remaining available speech as sufficient justification. Eu supplies demanding political-expression scrutiny. Laird distinguishes prior views from disqualifying bias. Liteky’s informed-observer federal recusal rule remains independent; it creates no categorical campaign-view prohibition.
 
 The prospective-controversy holding in Republican Party of Minnesota v. White, No. 01-521, decided June 27, 2002, appears under Federal Courts: Justiciability.
+
+### Compulsory police identification of pseudonymous online speakers
+
+#### Harris v. Doe — justification for collection, updates and further use
+
+**Docket or dockets:** Ninth Circuit Nos. 13-15263 and 13-15267.
+**Decided:** January 20, 2016.
+**Companion or consolidated matters:** Both appeals challenge the same preliminary injunction.
+
+See also [the injury before enforcement](#preenforcement-review-of-compulsory-identification-of-online-speakers) under Federal Courts: Justiciability and [the scope and continuation of preliminary relief](#interim-protection-against-compulsory-internet-identification) under Federal Courts: Immunities and Remedies, *Harris v. Doe*, Ninth Circuit Nos. 13-15263 and 13-15267, January 20, 2016.
+
+##### What must California show to require reporting of online identifiers and service providers?
+
+**Holding:** Even assuming content neutrality, each disclosure must bear a substantial relationship to a sufficiently important interest, with justification commensurate with its practical burden. Challenging the collection and continuing duty on that basis requires no particular threat of reprisals or showing that a leak is probable.
+
+**Proposition-level authority:** Justice Kennedy’s opinion of the Court, Part II, joined by Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** This minimum suffices to resolve the preliminary question. The Court did not decide the classification or whether stricter review applies.
+
+**Treatment of earlier authority:** *Doe v. Reed* supplies the relationship inquiry and retains its separate rule for particular reprisals. *A-1 A-Lectrician* requires examining each demand. The electoral functions of verifying ballot signatures and tracing campaign spending are absent from ordinary debate.
+
+##### How do the two lists and one-day updates burden speech after supervision?
+
+**Holding:** Anonymous political and ordinary online speech remains protected after supervision. California Penal Code §§290.014 and 290.015 likely burden substantially more expression than investigative needs justify by requiring registered sex offenders to identify all Internet names and services and report each change in writing within 24 hours.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part III.
+
+**Material application:** Police have a substantial interest in tracing aliases and locating providers promptly. Both lists aid tracing, even though a provider alone reveals less. Neither comprehensive coverage of lawful activity nor immediate reporting of each change was justified. Uncertain coverage backed by criminal sanctions can deter first use of a new name or service.
+
+**Treatment of earlier authority:** *McIntyre* protects anonymous authorship and retains narrow tailoring for identification on content-defined leaflets. *Watchtower* informs loss of spontaneity and *Reno* deterrence by uncertain criminal coverage. *Litmon* concerned movement and equality objections to scheduled verification. *Smith v. Doe* concerns retrospective punishment.
+
+##### When must restrictions on further use be enforceable?
+
+**Holding:** If limited police use helps justify collection, enforceable protections must adequately limit access, purposes, reuse and redistribution when identification is compelled. Practice alone cannot supply those limits. Even complete protection against public disclosure leaves the State to justify initial collection and updates.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part IV.
+
+**Limits and questions not reached:** The disputed protections did not establish adequate safeguards on the preliminary record. Precise coverage and sharing rights remained contested. No single form of protection was required.
 
 ### Personal solicitation of campaign funds by a judicial candidate
 
@@ -77135,6 +78035,49 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 **Operative remedy or transition:** The judgment setting aside the convictions on all three sales is affirmed.
 
 **Treatment of earlier authority:** Broadrick v. Oklahoma and Virginia v. Hicks require a realistic comparison of protected and legitimate applications across the statute. New York v. Ferber and Ashcroft v. Free Speech Coalition tie the child-exploitation rationale to abuse in making the depiction. American Amusement Machine Association v. Kendrick rejects a violence-by-analogy exception to speech protection. United States v. Williams concerned an offer of an unlawful transaction, and Rice v. Paladin Enterprises concerned intentional criminal assistance. Neither ground was an element here. Milavetz permits a narrowing interpretation grounded in the statutory text.
+
+### Criminal punishment of electronic ridicule and abuse of children
+
+#### People v. Marquan M., 24 N.Y.3d 1 (judgment below)
+
+**Docket or dockets:** New York Court of Appeals No. 139.
+**Decided:** November 9, 2015.
+
+##### Can a court narrow the Albany County offense to sexual communications about minors intended to cause emotional injury?
+
+**Holding:** Before testing the breadth of a speech restriction a court must apply authoritative constructions the text permits. It may sever provisions only as local law allows and only if a lawful prohibition can stand independently.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part I.
+
+**Material application:** Under New York’s binding construction of Local Law No. 11 of 2010, §§2–4, annoyance, humiliation and serious injury were alternative aims. Section 7 supplied no power to combine a new injury requirement with new limits on subject and victim. Removing adult and business coverage alone would leave the offense invalid.
+
+**Treatment of earlier authority:** *Williams* requires construction first. *Reno* permits preserving independent prohibitions. Under *Stevens*, promises about enforcement cannot narrow the law.
+
+##### May the County punish an electronic message because the speaker means to harass or humiliate a child?
+
+**Holding:** An intent to annoy, ridicule, harass or humiliate does not strip speech of First Amendment protection even when the speaker knowingly communicates without legitimate purpose. Criminal punishment of protected speech for the hurt its content is meant to cause requires a compelling interest, narrow tailoring and a showing that materially less restrictive measures would fail.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part II.
+
+**Material application:** Disclosure of intimate details could itself seriously injure a child. The offense required no such invasion, and the threats in response came from other people.
+
+**Limits and questions not reached:** Threats, incitement, obscenity, exploitation, defamation, coercion, privacy invasions and words implementing unlawful conduct remain subject to their distinct requirements. The prosecution must prove the elements charged beyond a reasonable doubt.
+
+**Treatment of earlier authority:** *Reed* reaches classifications based on communicative function. *Alvarez* distinguishes independently defined injuries and supplies strict scrutiny. *Stevens* bars new exclusions based on relative social value. *Snyder* protects public debate from liability for distress at the message. *Phelps-Roper* permits regulation of actual or deliberately attempted disruption. *Black* and *Elonis* retain their respective rules for intimidation and threatening communications.
+
+##### Does protecting children change the showing of substantial overbreadth?
+
+**Holding:** The challenger must still show substantial realistic coverage of protected expression relative to the law’s legitimate applications. Child protection informs that lawful reach and the government’s justification. Reliable evidence and responsible predictions tied to the children, risk and conduct covered may justify prevention of serious targeted psychological harm without completed injury, violence or scientific certainty.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part III.
+
+**Material application:** Even allowing for threats, coercion and serious abuse, ordinary quarrels, isolated ridicule and truthful criticism intended to embarrass constitute substantial protected coverage. The County failed to explain why narrower laws against threats, stalking, exploitation or defined privacy invasions would be inadequate.
+
+**Limits and questions not reached:** The guilty plea preserved the facial challenge regardless of the protection due individual posts. New York’s construction settled the offense’s reach without providing an independent state ground for dismissal. Vagueness lay outside review.
+
+**Operative remedy or transition:** Affirmed facial invalidation and dismissal of the charge. The County cannot enforce the offense.
+
+**Treatment of earlier authority:** *Hicks* and *Stevens* supply the relative comparison. *Brown* governs preventive justification, *Reno* requires fit online and *Ginsberg* remains limited to obscenity for minors.
 
 ### Criminal punishment for false claims of military honors
 
@@ -80597,6 +81540,60 @@ For the pre-enforcement challenge, see [the justiciability holding](#could-prest
 
 **Treatment of earlier authority:** *Randall v. Sorrell* calls for attention to practical burdens and limits relief to the defect proved. *FEC v. Beaumont* sustained a restriction on a corporate donor with a voluntary fund. *McConnell v. FEC* required evidence to justify barring genuine personal gifts by minors even where evasion through nominal donors was a legitimate concern.
 
+### Commercial campaign financing and contributions by current contractors
+
+#### A-1 A-Lectrician, Inc. v. Snipes — committee reports, advertising and the contractor restriction
+
+**Docket or dockets:** Ninth Circuit Nos. 12-15913 and 12-17845.
+**Decided:** January 15, 2016.
+**Companion or consolidated matters:** One opinion resolves A-1’s claims in both appeals from *Yamada v. Snipes*.
+
+See also [continuing compliance and planned campaign activity](#prospective-relief-from-electoral-duties-and-restrictions-on-contractor-gifts) under Federal Courts: Justiciability, *A-1 A-Lectrician, Inc. v. Snipes*, Ninth Circuit Nos. 12-15913 and 12-17845, January 15, 2016.
+
+##### May Hawaii impose continuing noncandidate committee duties on a commercial business financing candidate campaigns?
+
+**Holding:** Under exacting scrutiny Hawaii must show a substantial relationship between each disclosure and a sufficiently important interest in informing voters. Hawaii may require registration, records and recurring reports under §§11-302 and 11-321 for A-1’s substantial campaign financing. Reporting extends only to covered electoral transactions and those financing them for that purpose.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part II, unanimous.
+
+**Material application:** Contributions of more than $50,000 in 2010 alone cleared the $1,000 election-cycle threshold. Neither coverage at the bare threshold nor classification of each newspaper text was necessary to the decision. A-1 planned more spending. Registration identifies the financier, records permit verification and periodic reports reveal cumulative sources and recipients beyond what single advertisements show.
+
+**Limits and questions not reached:** Ordinary receipts and unrelated funds remain outside. Sections 11-326 and 11-339 substitute one electronic final election-period report for preliminary and final primary, general and special-election reports when aggregate contributions and expenditures for the period total $1,000 or less. Supplemental and other required reports continue until termination. Termination requires a request form, disclosure of unreported contributions and expenditures, neither surplus nor deficit, a closing bank statement copy and commission approval.
+
+**Treatment of earlier authority:** *Akins* and *McKee* allow duties fitted to actual financing despite another principal business. Under *Bartlett* and *Real Truth*, context may clarify an express or unmistakable electoral appeal about an identified candidate. A reasonable issue appeal remains protected despite incidental electoral effects. The federal major-purpose inquiry for independent advocacy supplies no exemption here.
+
+##### May Hawaii require the sponsor’s identity and a statement of candidate approval on paid electoral advertising?
+
+**Holding:** Independently of committee status, §11-391 may require A-1 to identify the payer and state whether the candidate approved the message on paid candidate appeals. Exacting scrutiny requires separate justification for each fact and its display on the message. Readers need both facts at publication and a separate filing cannot serve that need.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part III, unanimous.
+
+**Limits and questions not reached:** The statement entails no prior permission, ideological endorsement or admission of coordination. For either advertising or committee disclosures, a reasonable probability of threats, harassment or reprisals, or other concrete disproportionate burden, requires tailored protection and justification of remaining exposure. A-1 showed none.
+
+**Treatment of earlier authority:** *Stengel* supports payer identification. *Heller* requires justification of the precise exposure. *Citizens United* distinguishes notice to the audience from reporting and protects against demonstrated burdens. *McIntyre* continues to protect anonymous individual issue leaflets.
+
+##### What must Hawaii establish to exclude a source from contributing at any amount?
+
+**Holding:** Complete exclusion must closely fit a sufficiently important interest supported by objective evidence of the danger or appearance of exchanging money for official action and must preserve meaningful association. Access, common views and equalizing influence alone do not suffice. The State need show neither a completed exchange nor adoption of the least restrictive imaginable alternative.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part IV, unanimous.
+
+**Treatment of earlier authority:** *Buckley* distinguishes contributions from independent speech. *Russell* measures actual burdens, *Beaumont* examines the particular treasury and recipient, and *McCutcheon* requires justification beyond existing safeguards. Unlike the independent funds in *Barland* or shared expenses in *Vermont Right to Life*, the proposed gifts would themselves enter candidates’ control.
+
+##### May Hawaii bar the contracting company’s direct treasury gifts to legislative candidates without individual contract-award authority?
+
+**Holding:** Section 11-355 may exclude A-1’s treasury contributions during its contracts because legislators collectively control appropriations and the evidence connects campaign support to influence over procurement. Personal power to award a contract is unnecessary.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part V, joined by Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Procurement scandals and committee consideration of measures affecting contractors demonstrated the risk without proving an exchange. Even a modest gift can signal continuing support. Disclosure and enforcement against bribery or disguised payments leave the appearance created by the direct financial tie.
+
+**Limits and questions not reached:** A-1 remains free to speak independently and participate in legislative proceedings. Principals may give personally in their own names within ordinary limits without reimbursement.
+
+**Operative remedy or transition:** Affirmed as to A-1 on both dockets. Injunctions against all three applications denied. Other plaintiffs’ dispositions, fees and the abandoned cross-appeal remain undisturbed.
+
+**Treatment of earlier authority:** *Preston* protected a lobbyist’s personal gifts up to $25 on the evidence there. This restriction follows the commercial source during the contract and reaches offices connected to its business.
+
 ### Contribution limits require actual anticorruption fit; two candidate categories fail here
 
 #### Russell v. Burris
@@ -83202,6 +84199,48 @@ See also [recurrence of the restriction for this speaker](#whether-expiration-of
 **Operative remedy or transition:** Affirm denial of an exemption on each advertisement.
 
 **Treatment of earlier authority:** *McIntyre* protects anonymous individual political leaflets. *McConnell* permits source identification on paid, candidate-specific broadcasts.
+
+### Financing electioneering communications from pooled and segregated funds
+
+#### Van Hollen v. FEC — coverage, contributor identification and protection against exposure
+
+**Docket or dockets:** D.C. Circuit Nos. 15-5016 and 15-5017.
+**Decided:** March 22, 2016.
+**Companion or consolidated matters:** Both appeals concern the Commission’s 2007 rule on contributor identification.
+
+See also [informational standing and independent appellate interests](#denial-of-electoral-financing-information-by-a-final-commission-rule) under Federal Courts: Justiciability and [statutory authority, the independent defect in explanation and vacatur](#authority-and-reasons-for-narrowing-electioneering-disclosure) under Administrative Law, *Van Hollen v. FEC*, D.C. Circuit Nos. 15-5016 and 15-5017, March 22, 2016.
+
+##### What communications and disbursements trigger reporting under 52 U.S.C. §30104(f)?
+
+**Holding:** Section 30104(f)(3) reaches broadcast, cable and satellite messages identifying a federal candidate during the 60 days preceding a general, special or runoff election. The period is 30 days for a primary, preference election, nominating convention or caucus. House and Senate messages must be receivable by at least 50,000 people in the relevant district or State. Public distribution after aggregate direct production or airing costs exceed $10,000 in a calendar year triggers reporting within 24 hours of the disclosure date. Each further aggregate exceeding $10,000 triggers another report. An executed purchase commitment may count before payment.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part II.
+
+**Limits and questions not reached:** Exclude news, commentary and editorials carried by facilities outside candidate, political committee or party ownership or control, communications already classified as expenditures or independent expenditures, qualifying forums or debates and promotions devoted solely to those events by or for their sponsors.
+
+**Treatment of earlier authority:** *McConnell* supplies the coverage and reporting triggers. *Wisconsin Right to Life* leaves reporting and sponsor identification in force when treasury funds may pay for legislative appeals.
+
+##### Which contributors and transactions must a corporation or labor organization report?
+
+**Holding:** Identify each source of qualifying contributions totaling at least $1,000 from January 1 of the preceding year through the disclosure date. Under §30104(f)(2)(E), count only contributors to the paying account if all deposits come directly from individual citizens, nationals or lawful permanent residents for electioneering communications, even if the account pays other expenses. Under (F), other financing requires identification of qualifying contributors to the spender, including unrestricted or pooled support without designation for an advertisement or for electioneering communications generally.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Parts II–III.
+
+**Material application:** Reports identify the spender, directors or controllers of the activity, records custodian, principal place of business, payments over $200, recipients, candidates and elections. Speakers must keep records and meet deadlines. In contested enforcement the enforcing authority bears the ordinary burden of proving statutory coverage.
+
+**Limits and questions not reached:** Apply §30101(8), including applicable electoral purpose, restrictions on gifts and statutory exclusions. A gift to influence a federal election need not specify the means. Ordinary commercial receipts and other noncontributions are excluded. Political activity of the recipient or customer, shareholder, employee or member status alone proves no contribution. Section 30104(c)(2)(C) separately addresses independent expenditures.
+
+**Treatment of earlier authority:** *McConnell* distinguishes account and spender financing. *Citizens United* applies that distinction without an advertisement earmark. The same statutory division forecloses requiring a purpose to fund the category under (F).
+
+##### Does freedom of association require an exemption for contributors who lacked a purpose to fund electioneering communications?
+
+**Holding:** Lack of an electioneering purpose supplies no categorical exemption. Under exacting scrutiny the government must show a substantial relationship between each disclosure and a sufficiently important interest. Its justification must match the actual speech, privacy and association burdens. Identifying sources of pooled electoral financing can independently inform voters without implying endorsement, bribery or coordination. Apply transaction requirements and exclusions objectively and impartially. Status or participation in debate alone cannot trigger disclosure.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part V.
+
+**Limits and questions not reached:** A challenge to justification requires no threat. Objection or lack of consent alone creates no exemption. For individual relief the claimant must establish that threats, harassment or reprisals are reasonably probable or show another concrete burden on association disproportionate to the informational benefit. Evidence concerning similarly situated people may suffice. Give effective protection, including lawful redaction or exemption, confined to affected people and information. Government still must justify disputed remaining exposure. Routine uncontested reports need no individual findings.
+
+**Treatment of earlier authority:** *Buckley*, *McConnell* and *Citizens United* preserve voter information and relief for demonstrated injury. *Real Truth* requires impartial application. *Harris* separates justification from reprisals. *Brown* and *Doe v. Reed* support relief for probable retaliation or comparable concrete burdens. *Keating* permits tracing pooled support of a dedicated electoral association. The candidate and referendum decisions in *McKee* and Hawaii’s *A-1 A-Lectrician* retain their distinct transaction limits protecting unrelated support. Where purpose matters, designation, solicitation, circumstances or use may establish it without written earmarking. *McIntyre* concerns anonymous individual leaflets and *Sorrell* a selective commercial restriction on prescribing data.
 
 ### Separate political funds for independent candidate expenditures in Montana
 
@@ -86555,6 +87594,40 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 
 **Treatment of earlier authority:** *Edison Electric Institute v. Piedmont Environmental Council* governs the statutory conditions for compulsory federal siting. Approval of the auction quantity did not exercise that power.
 
+### Wholesale electricity payments for accepted demand reductions
+
+#### Federal Energy Regulatory Commission v. Electric Power Supply Association / EnerNOC, Inc. v. Electric Power Supply Association
+
+**Docket or dockets:** Nos. 14-840 and 14-841.
+**Decided:** January 25, 2016.
+**Companion or consolidated matters:** Consolidated challenges to the vacatur of Order No. 745. Both rulings and the remand apply to each docket.
+
+##### Does the Federal Power Act authorize regulation of the operator’s acceptance and payment of bids to reduce consumption?
+
+**Holding:** Sections 205 and 206 authorize regulation of these wholesale auction practices where accepted reductions directly determine interstate wholesale rates and the rule leaves retail sales and charges to the States. Section 201(b)(1) requires identification of the service and obligation regulated. A reduction need not itself be a sale for resale.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, Part I, joined by all except Justice Thomas.
+
+**Material application:** Paying for a reduction in place of calling on the next generator can change which offers clear and what every accepted purchase costs. The order binds the wholesale operator. An ordinary retail change affecting demand alone would not establish federal authority.
+
+**Limits and questions not reached:** No retail purchase or curtailment is compelled. States retain retail service, pricing and reserved facilities authority and may bar participation.
+
+**Treatment of earlier authority:** *City of Arlington* and *Kobach* require independent determination of delegated power and means. Agency reasoning carries persuasive weight, but expertise and ambiguity cannot confer power. *New York v. FERC* identifies the regulated service. *Oneok* illustrates effects across markets under the gas statute. *Connecticut Department of Public Utility Control* extends from auction capacity quantities to bids for reductions directly determining price.
+
+##### Could the Commission require the full local wholesale price without deducting retail savings?
+
+**Holding:** On this record the Commission reasonably valued a verified reduction capable of replacing generation at the locational marginal price, the cost of the next unit at that location, when the market’s net-benefits test is met. It explained the substitution value, competing incentives and protection of purchasers collectively.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, Part II, joined by all except Justice Thomas.
+
+**Material application:** The Commission found inadequate incentives left costlier generation setting prices. Retail savings plus payment can overreward a bidder, but a deduction could deter beneficial offers already facing barriers. Measurement against a baseline verifies performance. The price decline must offset the higher burden on remaining purchases from reduced sales volume. That condition assures neither optimal incentives nor gains to each purchaser.
+
+**Limits and questions not reached:** The order governs subject to participation, measurement, verification and net-benefits requirements. A materially different design needs its own justification.
+
+**Operative remedy or transition:** Reversed in both cases, 8–1. The D.C. Circuit must decide only the California Independent System Operator’s and California Public Utilities Commission’s separate preserved challenges to which wholesale purchasers bear the payments. The order remains subject to relief on those challenges.
+
+**Treatment of earlier authority:** Under *New York v. FERC*, the Commission or complainant must establish the existing defect under §206. If the hearing establishes an unjust or unreasonable practice, undue discrimination or an undue preference, the Commission must choose a lawful prospective remedy and explain it. Under APA §706(2)(A), *State Farm* requires the agency’s own reasons to connect evidence and choice and answer material objections. *Fox Television* requires acknowledgment and explanation of change with attention to material contrary evidence, prior factual premises and serious reliance interests, without proof that the choice is best.
+
 ### Wholesale electricity tariffs and refunds for misbilling
 
 #### Entergy Services, Inc. v. Federal Energy Regulatory Commission, 400 F.3d 5 (judgment below)
@@ -87989,6 +89062,40 @@ See also [authority over registration and proof of necessity](#required-state-in
 **Operative remedy or transition:** Affirmed in each appeal. The compulsory order remains reversed and the January 17, 2014 denial stands. Kansas and Arizona must process completed Federal Forms without the requested attachment. Its absence alone cannot establish ineligibility. Individual investigation remains available.
 
 **Treatment of earlier authority:** *Norton v. Southern Utah Wilderness Alliance* limits compulsion to a specific legal duty. The agency fulfilled its duty to consider the requests.
+
+### Authority and reasons for narrowing electioneering disclosure
+
+#### Van Hollen v. FEC — statutory authority, the independent defect in explanation and vacatur
+
+**Docket or dockets:** D.C. Circuit Nos. 15-5016 and 15-5017.
+**Decided:** March 22, 2016.
+**Companion or consolidated matters:** Both appeals concern the Commission’s 2007 rule on contributor identification.
+
+See also [informational standing and independent appellate interests](#denial-of-electoral-financing-information-by-a-final-commission-rule) under Federal Courts: Justiciability and [coverage, contributor identification and protection against exposure](#financing-electioneering-communications-from-pooled-and-segregated-funds) under Election Law, *Van Hollen v. FEC*, D.C. Circuit Nos. 15-5016 and 15-5017, March 22, 2016.
+
+##### What explanation must accompany a change narrowing disclosure obligations?
+
+**Holding:** The agency must acknowledge the change, connect it to the statutory task and address material objections, practical alternatives, contrary evidence, earlier factual premises and serious reliance interests. Reasonable inferences may suffice without a formal cost analysis, proof of superiority or discussion of every possible option.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part IV on the standard of review, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *State Farm* requires reasoned attention to important consequences and alternatives. *Fox Television* governs changes under ordinary review. *Chenery* limits review to reasons the agency adopted.
+
+##### May the Commission impose the donor-purpose exclusion in 11 C.F.R. §104.20(c)(9)?
+
+**Holding:** Requiring otherwise qualifying contributors to have intended to fund electioneering communications imports into 52 U.S.C. §30104(f)(2)(F) a condition Congress attached only to the account route in (E). The exclusion is contrary to law under 5 U.S.C. §706(2)(A) and exceeds delegated authority under §706(2)(C). This statutory conflict requires setting the provision aside regardless of further explanation.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part III.
+
+**Limits and questions not reached:** Sections 30107(a)(8) and 30111(a)(8) permit binding implementation on genuine receipt and account classifications and procedures. Power to exempt communications does not extend to covered messages promoting, supporting, attacking or opposing a federal candidate and cannot remove qualifying contributors.
+
+**Treatment of earlier authority:** *Chevron* and *Mead* respect reasonable choices within actual delegation exercised by authorized means. *Brand X* preserves settled judicial constructions. *City of Arlington* requires independent judgment on statutory limits, giving agency reasons persuasive weight. Under *King*, general rulemaking power cannot reverse a congressional decision. The ambiguity ruling in *Center for Individual Freedom v. Van Hollen* governed the remand below without establishing authority for this exclusion.
+
+**Independent alternative holding:** Assuming discretion, the 2007 explanation was arbitrary and capricious under §706(2)(A). The Commission acknowledged its change but failed to weigh the lost information about pooled support against any savings from requiring proof of purpose. It left the costs of that inquiry, existing records, separate classification of commercial receipts, simpler reports and the segregated account option inadequately considered. It did not explain why separating support from endorsement or protecting donors against demonstrated injury would be inadequate.
+
+**Proposition-level authority for alternative holding:** Justice Ginsburg’s opinion of the Court, Part IV, joined on this independent ground by Breyer, Sotomayor, Kagan and Kruger. Stone-Zsela joined the standard of review only.
+
+**Operative remedy or transition:** Unanimous reversal in both appeals and remand to restore the November 25, 2014 judgment setting aside §104.20(c)(9) for all covered corporations and labor organizations. Independent provisions and statutory deadlines remain operative. The Commission must give accurate guidance without the exclusion and follow authorized procedures for replacement or protection. The District Court may supervise compliance and decide concrete transition or protective disputes within its authority.
 
 ### Written reasons and judicial review of wireless siting denials
 
@@ -91030,6 +92137,48 @@ For the prospective order enforcing the federal duty of the officials responsibl
 - *Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc.*, 467 U.S. 837, and *Maislin Industries, U.S., Inc. v. Primary Steel, Inc.*, 497 U.S. 116 — general deference remains; a later agency approach must respect a governing judicial statutory construction.
 - *Jean Country*, 291 N.L.R.B. 11 — rejected insofar as its universal balancing replaces the antecedent inaccessibility inquiry for nondiscriminatory exclusion of nonemployee organizers; other contexts are not adjudicated.
 
+### Customer trust and restrictions on union protest clothing
+
+#### Southern New England Telephone Co. v. NLRB
+
+**Docket or dockets:** D.C. Circuit Nos. 11-1099 and 11-1143.
+**Decided:** February 9, 2016.
+**Companion or consolidated matters:** The company’s review petition and the Board’s enforcement proceeding concern the same restriction.
+
+##### What must an employer show to restrict union insignia on customer assignments?
+
+**Holding:** Under National Labor Relations Act §§7 and 8(a)(1), discipline for a concerted display interferes with protected activity unless the employer proves special circumstances justifying the restriction to its actual extent. The message and setting may themselves establish a reasonable prediction of material risk to safety or customer relations on particular assignments without prior complaints or losses.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court, Part I.
+
+**Material application:** The technicians’ joint protest during bargaining was protected despite omission of the union’s name and the issue under negotiation.
+
+**Treatment of earlier authority:** *Republic Aviation* protects employee expression subject to special circumstances. *Lechmere* concerns outside organizers’ access. Under *Kentucky River*, the employer’s burden on justification leaves the General Counsel’s ordinary burden to establish an unfair practice intact.
+
+##### How must the Board and the reviewing court evaluate the predicted harm?
+
+**Holding:** The Board decides by a preponderance under §10(c). Under §§10(e) and (f), courts decide the legal rule independently and review the Board’s application for substantial evidence on the whole record, including contrary proof. Courts must distinguish permissible discounting of a prediction from an unannounced requirement of actual harm.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court, Part I.
+
+**Treatment of earlier authority:** *Universal Camera* requires whole-record review. *Allentown Mack* requires the Board to use the standard it announces.
+
+##### Could the Board reject the restriction when customers had to admit technicians into their homes?
+
+**Holding:** The particular importance of trust at the door and the chance a customer would see the inmate designation on the front of the shirt first gave the company’s prediction weight without making it conclusive. Substantial evidence supported the finding of insufficient risk to access or trust.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, Part II, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger (6–3).
+
+**Material application:** The recent local home invasion made the prospect of alarm a serious concern. Marked vehicles, identification, frequent appointments, the words on the back identifying the employer as the supposed jailer and prior tolerance of provocative displays supported the Board’s finding. Earlier displays need not have been identical.
+
+##### Could the Board reject the restriction for other public work?
+
+**Holding:** Substantial evidence also supported rejection where no customer had to admit the technician. Visibility, possible distaste and an inference that the company used prison labor did not compel a finding of material harm given the full display, service context and prior tolerance.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, Part III, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger (8–1).
+
+**Operative remedy or transition:** Reversed on the shirts in both proceedings and remanded for enforcement in both settings. The company must end the prohibition, undo all 183 one-day suspensions and meet the Board’s posting and proof requirements on schedule. Independent portions of the judgment stand.
+
 ### Union-constitution enforcement
 
 #### Wooddell v. International Brotherhood of Electrical Workers, Local 71, 502 U.S. 93 (1991)
@@ -92103,6 +93252,33 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Treatment of earlier authority:** Dillingham preserves independent questions after the appellate ERISA ground fails.
 
+### State reporting of claims and eligibility under self-funded plans
+
+#### Gobeille v. Liberty Mutual Insurance Co.
+
+**Docket or dockets:** No. 14-181.
+**Decided:** March 1, 2016.
+
+##### Can a State compel a parallel report of plan operations through an independently covered administrator?
+
+**Holding:** ERISA §514(a) displaces a state requirement that a self-funded plan or its administrator assemble and submit plan records under a parallel reporting system. Direct control of reporting under §§101–104 suffices even absent conflicting requirements, measurable costs or altered benefit decisions.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, joined by Justices Kennedy, Thomas, Breyer, Roberts and Kruger.
+
+**Material application:** Liberty Mutual had a concrete stake in preventing disclosure and an obligation to indemnify Blue Cross. Its self-funded plan covered 137 Vermont residents, below the 200-person threshold. Blue Cross met it independently. Vermont required recurring submissions in state formats on a state timetable with state liability for noncompliance. The demand required an accounting of the plan’s operations despite the health research purpose and completion of the transactions.
+
+**Treatment of earlier authority:** *Dillingham* separates a reference to ERISA plans from a connection with their administration. Vermont’s database can function without ERISA plans, yet *Ward* reaches duties assigned in administering one. *Egelhoff*’s beneficiary substitution is another form of control. *Travelers* and *Dillingham* involved indirect incentives. *De Buono* preserves regulation of independent provider activity.
+
+##### Does ERISA’s insurance exception save the demand for these files?
+
+**Holding:** Section 514(b)(2)(A) does not save this reporting obligation. Even where the administrator also conducts insurance business, collecting the files leaves the coverage bargain and pooling of risk unchanged.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, joined by Justices Kennedy, Thomas, Breyer, Roberts and Kruger.
+
+**Operative remedy or transition:** Affirmed, 6–3. The injunction bars enforcement of Vermont’s August 2011 subpoena against Blue Cross Blue Shield of Massachusetts for this plan’s eligibility, medical-claims and pharmacy-claims files.
+
+**Treatment of earlier authority:** *Miller* requires both specific direction at entities acting as insurers and a substantial effect on pooling of risk between insurer and insured.
+
 ### Pension withdrawal-liability installments
 
 #### Milwaukee Brewery Workers' Pension Plan v. Jos. Schlitz Brewing Co.
@@ -92659,6 +93835,27 @@ See [Federal Courts: Immunities and Remedies](#who-can-recover-a-loss-caused-by-
 **Material application:** Suspending purchases, removing the stock option or disclosing adverse news could prevent overpayment but also signal trouble and depress shares the fund already holds. The advantage to new buyers alone does not establish a plausible breach.
 
 **Operative remedy or transition:** The Court unanimously vacated the Sixth Circuit’s judgment on the prudence claim. On remand the court must assess the public information and the proposed alternatives on inside information under their respective standards, with ordinary rules for amendment. Under *LaRue v. DeWolff, Boberg & Associates*, §§409 and 502(a)(2) permit recovery for the plan of losses a proven breach caused to assets held in individual accounts.
+
+### Pleading a duty to suspend purchases of employer stock
+
+#### Amgen Inc. v. Harris
+
+**Docket or dockets:** No. 15-278.
+**Decided:** January 25, 2016.
+
+##### Did allegations of continued overpayment support an inside-information claim for failing to halt purchases or disclose adverse news?
+
+**Holding:** For an ERISA prudence claim based on inside information, the complaint must plausibly identify a lawful action within the defendant’s fiduciary powers that a prudent fiduciary in that position could not have considered more harmful than helpful to the fund. The facts known then must support that inference for the fund as a whole, including existing shares even when the proposed halt requires no sale.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court on the merits.
+
+**Material application:** Assuming lawful suspension, the halted and terminated drug trial, marketing allegations and assurances supported possible savings on new purchases. They gave no reason to expect a muted market reaction or an equivalent correction at the same time anyway. Suspension or earlier disclosure could depress existing holdings. Later losses did not fill that gap. Imminent unavoidable disclosure and mounting preventable losses could affect the comparison.
+
+**Limits and questions not reached:** Section 514(d) preserves securities trading and disclosure rules. No unlawful insider sale is required. An officer’s speaking power for the issuer does not confer plan authority, nor does an issuer’s correction duty authorize a plan fiduciary to speak for it. Presumed reliance on filings incorporated into plan descriptions was outside this investment claim.
+
+**Operative remedy or transition:** Reversed and remanded for dismissal of this theory as pleaded. The district court may consider a properly tendered Rule 15 amendment. Independently based claims remain subject to the existing mandate.
+
+**Treatment of earlier authority:** *Fifth Third* requires ordinary investment prudence under §404(a)(1)(B) for participants’ financial interests and reasonable plan expenses, without an employer-stock presumption or impending-collapse requirement. For qualifying employer securities in eligible individual account plans §404(a)(2) excuses diversification and prudence only insofar as it requires diversification. *Twombly* and *Iqbal* require a plausible inference from the allegations together tied to each defendant under Rules 8 and 12(b)(6), without proof of market response or exclusion of every innocent explanation. *Hecker* requires a link between the discretionary choice and avoidable loss.
 
 ### Age discrimination
 
@@ -101974,6 +103171,45 @@ For review of EPA’s contemporaneous reasons, see [Administrative Law](#whether
 
 **Treatment of earlier authority:** *Department of Transportation v. Public Citizen* connects environmental responsibility to the agency’s preventive authority. The court must first determine from the governing statutes whether the agency has that authority.
 
+### Renewed consultation on binding forest plans and restraint of projects
+
+#### Cottonwood Environmental Law Center v. U.S. Forest Service — regional review and project injunctions
+
+**Docket or dockets:** Ninth Circuit No. 13-35624.
+**Decided:** February 19, 2016.
+
+See also [standing to challenge the omitted consultation now](#present-injury-from-omitted-forest-plan-consultation) under Federal Courts: Justiciability, *Cottonwood Environmental Law Center v. U.S. Forest Service*, Ninth Circuit No. 13-35624, February 19, 2016.
+
+##### When does newly designated critical habitat require consultation again on an approved plan?
+
+**Holding:** Under Endangered Species Act §7(a)(2) and 50 C.F.R. §402.16(d) (2015), an agency must reopen consultation if a previously reviewed action may affect newly designated critical habitat and the agency retains or has legal authority to exercise discretionary control or involvement capable of protecting that habitat. The agencies must use the best available scientific and commercial information to assess jeopardy and destruction or adverse modification of critical habitat.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The 2007 review of the Canada lynx amendments assumed no designated habitat on federal land. The 2009 lynx designation reached eleven of the eighteen forests. The Service could revise continuing constraints on thinning, fire management and recreation. Local project opinions did not assess how the regional standards operate across that habitat.
+
+**Operative remedy or transition:** Affirmed, 7–2. On mandate the Forest Service must reopen consultation with the Fish and Wildlife Service on the operative regional direction.
+
+**Treatment of earlier authority:** *Home Builders* concerned a mandatory transfer beyond protective discretion. *Norton v. Southern Utah Wilderness Alliance* addresses continuing major federal action for environmental supplementation. Approval alone does not resolve the express duty to consult again.
+
+##### Does the consultation violation require a project halt?
+
+**Holding:** The omission requires correction but creates no presumption of irreparable harm. A plaintiff seeking interim restraint must show likely success and likely irreparable injury before judgment. Permanent relief requires actual success, irreparable injury or a real likelihood of it and inadequate legal remedies. Either remedy requires favorable equities, consistency with the public interest and proof of the protection the particular restraint would add.
+
+**Proposition-level authority:** Part III of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. Thomas and Roberts also agree with the equitable standard in the alternative.
+
+**Limits and questions not reached:** Once consultation begins, §7(d) independently forbids irreversible or irretrievable commitments of resources that would foreclose formulation or implementation of reasonable and prudent alternatives consistent with §7(a)(2). No such commitment was established.
+
+**Treatment of earlier authority:** *Winter* governs interim relief and *eBay* and *Monsanto* govern permanent restraint. *TVA v. Hill* involved demonstrated substantive danger.
+
+##### Could the court of appeals permit more proof after the district court found no likely irreparable injury?
+
+**Holding:** After displacing the former presumption of harm, the court of appeals could allow Cottonwood a focused opportunity to prove the added protection restraint would provide. Cottonwood retains the burden. The 2013 findings of no likely irreparable harm from either project or other identified work stand on the existing evidence. That evidence supports no general halt.
+
+**Proposition-level authority:** Part IV of Justice Kruger’s opinion of the Court, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Operative remedy or transition:** Remand affirmed, 6–3. The district court may consider additional evidence of operational timing, safeguards and the interval before consultation can protect the habitat. Any restraint must be confined to the threat proved and the extra protection it would afford.
+
 ### Delta smelt consultation and alternatives for operating water projects
 
 #### State Water Contractors v. Jewell and Stewart & Jasper Orchards v. Jewell — consultation and operating measures
@@ -108190,6 +109426,33 @@ For reviewability of the original categorical-prohibition period, see Lucas v. S
 - Loretto v. Teleprompter Manhattan CATV Corp., 458 U.S. 419 (1982), and Kaiser Aetna v. United States, 444 U.S. 164 (1979): preserve physical-occupation and exclusion protections and illuminate the difference between existing limitations and a new imposed servitude; this decision concerns regulatory loss.
 - Webb's Fabulous Pharmacies, Inc. v. Beckwith, 449 U.S. 155 (1980): applies the prohibition on converting private property into public property by governmental assertion alone.
 
+### Residual market value after the loss of all economic use
+
+#### Lost Tree Village Corp. v. United States
+
+**Docket or dockets:** Federal Circuit No. 2014-5093.
+**Decided:** February 1, 2016.
+
+##### Does a positive sale price defeat a claim of total deprivation after a final permit refusal?
+
+**Holding:** Under the Fifth Amendment an owner who proves a definitive restriction eliminated all economically beneficial use of the whole parcel is entitled to just compensation unless the Government establishes that preexisting state property or nuisance law already barred the use. A positive residual price defeats the showing of total loss only insofar as it demonstrates an available economic use, which can include realizable conservation rights or transferable development benefits.
+
+**Proposition-level authority:** Part I of Justice Thomas’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** The Corps definitively refused the fill needed to build on Plat 57. A prior appeal fixed the parcel at 4.99 acres. Applying independent legal review and reviewing findings for clear error, the Court sustained the finding that $27,500 reflected the wetland’s environmental character without identifying any realizable economic activity or right. The Government proved no independent title limitation.
+
+**Limits and questions not reached:** Neither transferability nor the percentage loss determines whether a use survives. The complete loss independently supports recovery without reaching the alternative *Penn Central* analysis for partial deprivation.
+
+**Treatment of earlier authority:** *Suitum* requires a definitive decision and *Tahoe-Sierra* requires assessment of the entire parcel. *Lucas* supplies the complete-loss rule and title exception. *Dodd* involved profitable timber use and *Palazzolo* actual residential potential. *Lingle* keeps the categorical inquiry distinct from ordinary regulatory review.
+
+##### How does retained value affect the award for Plat 57?
+
+**Holding:** The full residual price reduces compensation even when it fails to establish surviving economic use. Deducting $27,500 from the $4,245,387.93 value with a permit, already net of development costs, leaves a compensable loss of $4,217,887.93.
+
+**Proposition-level authority:** Part II of Justice Thomas’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Operative remedy or transition:** The Tucker Act judgment is affirmed, 8–1. The United States must pay $4,217,887.93 plus the interest awarded and may retain the restriction upon payment.
+
 ### Contract obligations and retroactive economic legislation
 
 #### General Motors Corp. v. Romein, 503 U.S. 181 (1992)
@@ -108232,6 +109495,27 @@ For reviewability of the original categorical-prohibition period, see Lucas v. S
 - Pension Benefit Guaranty Corp. v. R.A. Gray & Co., 467 U.S. 717 — applied: retroactivity itself must rationally serve a legitimate purpose.
 - Usery v. Turner Elkhorn Mining Co., 428 U.S. 1 — applied: reasonable retrospective economic burdens can survive reliance objections.
 - United States v. Sperry Corp., 493 U.S. 52 — applied: rational allocation of comparable financial burdens is legitimate.
+
+### Duration of a statutory promise to increase public pensions
+
+#### Justus v. Colorado
+
+**Docket or dockets:** Colorado Supreme Court No. 12SC906.
+**Decided:** December 21, 2015.
+
+##### Did Colorado contract to pay the annual increase in effect at retirement or eligibility for the rest of a retiree’s life?
+
+**Holding:** The Contract Clause protects a particular formula for future pension adjustments only if the legislature clearly committed to its duration, expressly or by necessary implication from the statute and the exchange it offered. The Court determines formation independently, giving weight to the state court’s construction. Colorado made no such promise of a permanent 3.5 percent rate.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion of the Court.
+
+**Material application:** Sections 24-51-1001 and 24-51-1002 fixed increases while in force. Changes in eligibility conditions and calculation illuminated the scope of the bargain. Amendment alone cannot extinguish an established obligation. Neither completed service nor reliance fixed the formula permanently, even for existing retirees.
+
+**Limits and questions not reached:** The lifetime pension and accrued installments remain secure. The Court assumed a right to annual adjustments and had no occasion to decide substantial impairment, solvency or the availability of less impairing measures. The record lacked findings on fiscal alternatives.
+
+**Operative remedy or transition:** Affirmed. Senate Bill 10-001 governs future increases on the ordinary payment schedule with a 2 percent ceiling. No restoration, recalculation of past payments or arrears.
+
+**Treatment of earlier authority:** *Brand* governs independent federal review. *Romein* requires assent to the precise term in dispute. *United States Trust* retains independent review of necessity, reasonableness and realistic less impairing alternatives upon substantial impairment of a State’s own obligation.
 
 ### Physical takings and voluntary tenancies
 
@@ -112225,6 +113509,37 @@ For jurisdiction, contractual waiver, amendment and the disposition of state cla
 **Operative remedy or transition:** The federal merits dismissal was affirmed on the second effects requirement.
 
 **Treatment of earlier authority:** *Empagran* requires the domestic effect to give rise to this claimant’s injury and reserved a foreign loss dependent on domestic prices. *Hartford Fire* concerned intended and actual substantial injury in the American insurance market and does not dispense with the causal link to a foreign claimant’s loss.
+
+### Imported finished goods and assigned claims for foreign component purchases
+
+#### Motorola Mobility LLC v. AU Optronics Corp.
+
+**Docket or dockets:** Seventh Circuit No. 14-8003.
+**Decided:** January 5, 2016.
+
+##### Does planned and completed importation of phones make their foreign panel purchases import commerce?
+
+**Holding:** The Foreign Trade Antitrust Improvements Act, 15 U.S.C. §6a, generally excludes nonimport foreign commerce from the Sherman Act. For a substantial federal claim that limit goes to the merits, leaving jurisdiction intact. Import coverage depends on the trade the defendants restrained. An overseas component sale does not qualify merely because the buyer plans and carries out importation of the finished product. Who ships it is not decisive.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion of the Court.
+
+**Material application:** Motorola’s foreign subsidiaries ordered, received and paid for both groups of panels abroad. The evidence supported an alleged restraint on panel sales alone, including for panels assembled into phones shipped here. The other group remained abroad.
+
+**Treatment of earlier authority:** *Lotes* governs the merits character of the inquiry and separates restraint of foreign activity from its effects on imports.
+
+##### What must an assignee show about the connection between American effects and overcharges abroad?
+
+**Holding:** For other foreign trade, §6a(1) requires a direct, substantial and reasonably foreseeable effect on domestic or import commerce or on the export business of a person engaged in that trade in the United States. Under §6a(2) the effect must cause or sustain the original purchaser’s injury. Reliance on the export provision alone reaches only injury to export business here. Assignment leaves those limits intact.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion of the Court.
+
+**Material application:** Negotiations in Illinois and a common pricing plan did not permit a reasonable inference that American market prices set or maintained either group’s foreign charges. Evidence of such dependence could suffice despite intermediate manufacturing. Any effect on domestic phone prices followed the overcharges. No American export injury was asserted.
+
+**Limits and questions not reached:** A qualifying effect was assumed under both immediate consequence and reasonable proximity, leaving directness unresolved. The abandoned pass-through claim supplies no ruling on indirect purchasers. Public enforcement is unaffected.
+
+**Operative remedy or transition:** Affirmed partial summary judgment excluding both groups of assigned claims. Proceedings continue on Motorola’s own domestic purchases, about 1 percent of the panels.
+
+**Treatment of earlier authority:** *Lotes* applies at summary judgment. *Empagran* excludes independent foreign loss even from a common cartel. In *Hartford Fire* the American effects gave rise to the claims themselves.
 
 ### Patent-based tying claims
 
