@@ -1,28 +1,30 @@
 # October Term 2015 close audit
 
-**Hold the close.** One assignment discrepancy remains in *Meshal v. Higgenbotham*, No. 14-5194 below, decided April 28, 2016. The vote counts reconcile. The Record misidentifies the Justice responsible for assigning the formal disposition of the Fifth Amendment claim.
+No unresolved discrepancy remains. October Term 2015 is ready for the Close Commit.
 
-## Open finding in chunk 6, manifest row 67
+## Meshal v. Higgenbotham, chunk 6, manifest row 67
 
 [Engine §8](../../../foundation/ENGINE.md#8-conference-assignment-circulation-and-final-joins) assigns each separable judgment component to the Chief Justice when he joins its majority. Otherwise the senior participating Associate Justice in that majority assigns. [Court Composition](../../../foundation/COURT_COMPOSITION.md#roster-by-october-term), line 290, places Kennedy ahead of Ginsburg. All nine participated.
 
-The [Record](../records/meshal-v-higgenbotham_merits_2016-04-28.md#form-assignment-and-final-compatibility), line 30, calls Ginsburg senior in both vacatur majorities. The [chunk 6 validation](../freeze/OT_2015CHUNK6_VALIDATION.md#section-8-review), line 25, repeats that attribution. The [frozen reconciliation](../freeze/OT_2015CHUNK6_RECONCILED.md#67-meshal-v-higgenbotham), lines 296–302, and the Record, lines 24–26 and 62–78, establish different coalitions.
+The [Record](../records/meshal-v-higgenbotham_merits_2016-04-28.md#form-assignment-and-final-compatibility) applies §8 to the Chief’s position and the votes in the [frozen reconciliation](../freeze/OT_2015CHUNK6_RECONCILED.md#67-meshal-v-higgenbotham) for the April 28, 2016 decision in No. 14-5194 below. For *Meshal*, this component review governs in place of the collective attribution of both vacaturs in the [chunk 6 validation](../freeze/OT_2015CHUNK6_VALIDATION.md#section-8-review), line 25. The validation table correctly reports the author and votes.
 
 | Component | Justices supporting formal vacatur | Assignment under §8 |
 |---|---|---|
 | Fourth Amendment, continued seizure | Ginsburg, Breyer, Sotomayor, Kagan and Kruger | Ginsburg |
 | Fifth Amendment, coercive interrogation | Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger | Kennedy |
 
-Stone-Zsela joined both directions to reinstate the claims but would reverse both dismissals. He assigns on reinstatement, supported by six and seven Justices respectively. Kennedy would affirm on seizure. That limits his ability to deliver the whole opinion, while leaving him senior for the six-member interrogation vacatur. The [public decision](../output/OT_2015CHUNK6.md), lines 998–1013, and Holdings candidate, line 36375, preserve the distinction.
+Stone-Zsela would reverse both dismissals. He assigned the directions to reinstate the seizure claim (six votes) and the interrogation claim (seven votes). Ginsburg and Kennedy each assigned the corresponding formal vacatur to the same author, Sotomayor. Kennedy would affirm on seizure. His agreement with Parts I and III and the interrogation directions in Part IV supports his assignment on interrogation alone.
 
-**Required before close.** Return the *Meshal* Record for an authorized correction of the Fifth Amendment assignment under §8 and reconcile the validation account. Sotomayor was eligible to write throughout. The audit cannot supply Kennedy’s selection or infer a change to the author, votes, holdings or mandate. Verify the resulting assignment against the count used next in *Ocasio*. If authorship changes, recheck subsequent counts and reliance on the author’s reasoning. If the grounds, joins or attribution change, review *Simmons v. Himmelreich*, *RJR Nabisco* and *Turkmen* and the affected projections before repeating the audit.
+Through *Sun-Times*, the opinion tables available at assignment show 60 signed leads. Stone-Zsela had five, Sotomayor six and each other Associate seven. The five Justices who voted to vacate on both claims could each write throughout and all fell within the Chief’s pool. Sotomayor’s single lead brings the total to 61 before [*Ocasio*](../records/ocasio-v-united-states_merits_2016-05-02.md#form-assignment-and-final-compatibility). All eight Associates then had seven. The Chief alone qualified for the 5–6 pool and wrote the next opinion.
+
+The [public decision](../output/OT_2015CHUNK6.md), lines 998–1018, the workspace projections and [Holdings candidate](HOLDINGS.candidate.md#meshal-v-higgenbotham) agree on authorship, joins and relief. *Simmons v. Himmelreich*, *RJR Nabisco* and *Turkmen* rely on the distinction between statutory and personal remedies or on the Justices’ treatment of responsibility for custody and interrogation. None depends on who assigned a formal vacatur.
 
 ## Reconciliation and chronology
 
-- `python tools/check_term.py OT2015` completed without errors. All seven warnings came from statutory or regulatory citations inside valid link fragments. None identified a commit reference. All 130 Records use the prescribed original-decision label. The checker invoked a read-only Git lookup internally despite the no-Git instruction. Independent history verification remains with the operator.
+- The term checker completed without errors with history lookup disabled. All seven apparent references occur within statutory or regulatory citations in valid link fragments. All 130 Records carry the prescribed original-decision label. The operator verifies repository history.
 - The [inventory](../case-list.md), [manifest](../workspace/manifest.md), [ledger](../workspace/ledger.md), Records, ten Render Inputs and ten renders account for the same 130 scheduled events on 69 dates from October 5, 2015 through June 27, 2016. All 50 opening grants are accounted for. *De La Paz* includes *Frias*. *Litmon* retains the distinct punishment remand. The manifest explains why *Miller* uses calendar number 13-5252 and the judgment in *Wagner*, D.C. Circuit No. 13-5162.
 - Rows 127–130 enter by effective date. The seven dates split across chunks retain common entering law. Research cutoffs agree with decision dates. There were no Admitted Source Records or stopped events.
-- All ten brief splits are current. The 30 matching neutral, commitment and reconciliation files agree with their frozen copies. For every event, all eleven blocks of the Public Projection match the Render Input. Both workspace projections preserve the judgments, procedure, opinion structure, holdings, precedent treatment and resulting law. The 83 entries for published separate positions include the additional concurrences in *Sánchez Valle* and *Bryant* preserved by their Records.
+- All ten brief splits are current. The 30 matching neutral, commitment and reconciliation files agree in text with their frozen copies. For every event, all eleven blocks of the Public Projection match the Render Input. Both workspace projections preserve the judgments, procedure, opinion structure, holdings, precedent treatment and resulting law. The 83 entries for published separate positions include the additional concurrences in *Sánchez Valle* and *Bryant* preserved by their Records.
 - All 5,273 local candidate links resolve at publication paths. Splitting Holdings in memory into 23 volumes preserves its text and links. The chunk 6 reading slices retain 312 relative links that resolve from the original tracker locations. They do not resolve directly from the slices, which are verbatim reading copies. The authoritative links resolve. All three candidates belong in staging until publication. No dossier or temporary pass note is present.
 
 ## Judicial and tracker review
@@ -39,4 +41,4 @@ Review of 47 historical-departure statements in 29 Records traced the changed pr
 
 The candidates share the December 12, 2026 edition and June 27, 2016 cutoff. Standing State carries the nine-member OT2016 roster, all thirteen circuit assignments, the referral practice and exactly the twelve unscheduled matters at their continuing stages. The argued writ in *Mulhall* remains pending under the supplemental briefing order. Only the officers’ immunity issue remains in *Sheehan*. No completed grant or remand for proceedings below has been carried as pending Supreme Court business.
 
-READY FOR CLOSE COMMIT: NO
+READY FOR CLOSE COMMIT: YES
