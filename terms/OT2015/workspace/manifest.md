@@ -6,7 +6,7 @@ The [case index](../case-list.md) schedules 130 merits events in ten chunks on 6
 
 Every listed matter is properly before the Court on its scheduled date regardless of when the court below decided it. The 50 captions ending in **+** identify the cases granted for merits review in [Standing State §4](../../../state/STANDING_STATE.md). Their dates are assigned within the term. For each such case, the docket cell gives the lower court’s own number or numbers. The reporter citations in Standing State identify the decisions below. Its *De La Paz v. Coy* entry includes *Frias v. Torrez* in row 33. Unmarked rows use the supplied Supreme Court dockets and decision dates.
 
-All 130 matters open at the MERITS stage. The three event labels describe only the calendar. They prescribe no form of decision, participation, vote, division or result. Neither per curiam label imports a historical division. No separate petition, application or argument event is scheduled.
+All 130 scheduled merits matters are complete. The three event labels describe only the calendar. They prescribe no form of decision, participation, vote, division or result. Neither per curiam label imports a historical division. No separate petition, application or argument event is scheduled.
 
 Each event takes the law effective immediately before its event date. Apply earlier effective Records in date order. All rows dated alike form one group, including those split between chunks. Preserve one entering baseline for the entire group unless an express dependency establishes a sequence. None is supplied. Combine the group’s decisions only for later dates.
 
@@ -141,19 +141,19 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-06-20 | OT_2015CHUNK9 | United States v. Lichtenberger + | 14-3540 | MERITS | Merits decision | Completed: united-states-v-lichtenberger_merits_2016-06-20.md | 111 |
 | 2016-06-20 | OT_2015CHUNK9 | Encino Motorcars, LLC v. Navarro | 15-415 | MERITS | Merits decision | Completed: encino-motorcars-llc-v-navarro_merits_2016-06-20.md | 112 |
 | 2016-06-21 | OT_2015CHUNK9 | Sensational Smiles, LLC v. Mullen + | 14-1381 | MERITS | Merits decision | Completed: sensational-smiles-llc-v-mullen_merits_2016-06-21.md | 113 |
-| 2016-06-22 | OT_2015CHUNK10 | Turkmen v. Hasty + | 13-981; 13-999; 13-1002; 13-1003; 13-1662 | MERITS | Merits decision | Open | 114 |
-| 2016-06-23 | OT_2015CHUNK10 | Mathis v. United States | 15-6092 | MERITS | Merits decision | Open | 115 |
-| 2016-06-23 | OT_2015CHUNK10 | Birchfield v. North Dakota / Bernard v. Minnesota / Beylund v. Levi | 14-1468; 14-1470; 14-1507 | MERITS | Merits decision | Open | 116 |
-| 2016-06-23 | OT_2015CHUNK10 | City of St. Louis v. Tupper + | SC94212 | MERITS | Merits decision | Open | 117 |
-| 2016-06-23 | OT_2015CHUNK10 | Fisher v. University of Texas at Austin | 14-981 | MERITS | Merits decision | Open | 118 |
-| 2016-06-23 | OT_2015CHUNK10 | Dollar General Corp. v. Mississippi Band of Choctaw Indians | 13-1496 | MERITS | Per curiam decision after merits submission | Open | 119 |
-| 2016-06-23 | OT_2015CHUNK10 | United States v. Texas | 15-674 | MERITS | Per curiam decision after merits submission | Open | 120 |
-| 2016-06-24 | OT_2015CHUNK10 | Arizona Libertarian Party v. Reagan + | 13-16254 | MERITS | Merits decision | Open | 121 |
-| 2016-06-27 | OT_2015CHUNK10 | Voisine v. United States | 14-10154 | MERITS | Merits decision | Open | 122 |
-| 2016-06-27 | OT_2015CHUNK10 | Justice v. Hosemann + | 13-60754 | MERITS | Merits decision | Open | 123 |
-| 2016-06-27 | OT_2015CHUNK10 | Whole Woman's Health v. Hellerstedt | 15-274 | MERITS | Merits decision | Open | 124 |
-| 2016-06-27 | OT_2015CHUNK10 | Miller v. Federal Election Commission + | 13-5252 | MERITS | Merits decision | Open | 125 |
-| 2016-06-27 | OT_2015CHUNK10 | McDonnell v. United States | 15-474 | MERITS | Merits decision | Open | 126 |
+| 2016-06-22 | OT_2015CHUNK10 | Turkmen v. Hasty + | 13-981; 13-999; 13-1002; 13-1003; 13-1662 | MERITS | Merits decision | Completed: turkmen-v-hasty_merits_2016-06-22.md | 114 |
+| 2016-06-23 | OT_2015CHUNK10 | Mathis v. United States | 15-6092 | MERITS | Merits decision | Completed: mathis-v-united-states_merits_2016-06-23.md | 115 |
+| 2016-06-23 | OT_2015CHUNK10 | Birchfield v. North Dakota / Bernard v. Minnesota / Beylund v. Levi | 14-1468; 14-1470; 14-1507 | MERITS | Merits decision | Completed: birchfield-v-north-dakota-bernard-v-minnesota-beylund-v-levi_merits_2016-06-23.md | 116 |
+| 2016-06-23 | OT_2015CHUNK10 | City of St. Louis v. Tupper + | SC94212 | MERITS | Merits decision | Completed: city-of-st-louis-v-tupper_merits_2016-06-23.md | 117 |
+| 2016-06-23 | OT_2015CHUNK10 | Fisher v. University of Texas at Austin | 14-981 | MERITS | Merits decision | Completed: fisher-v-university-of-texas-at-austin_merits_2016-06-23.md | 118 |
+| 2016-06-23 | OT_2015CHUNK10 | Dollar General Corp. v. Mississippi Band of Choctaw Indians | 13-1496 | MERITS | Per curiam decision after merits submission | Completed: dollar-general-corp-v-mississippi-band-of-choctaw-indians_merits_2016-06-23.md | 119 |
+| 2016-06-23 | OT_2015CHUNK10 | United States v. Texas | 15-674 | MERITS | Per curiam decision after merits submission | Completed: united-states-v-texas_merits_2016-06-23.md | 120 |
+| 2016-06-24 | OT_2015CHUNK10 | Arizona Libertarian Party v. Reagan + | 13-16254 | MERITS | Merits decision | Completed: arizona-libertarian-party-v-reagan_merits_2016-06-24.md | 121 |
+| 2016-06-27 | OT_2015CHUNK10 | Voisine v. United States | 14-10154 | MERITS | Merits decision | Completed: voisine-v-united-states_merits_2016-06-27.md | 122 |
+| 2016-06-27 | OT_2015CHUNK10 | Justice v. Hosemann + | 13-60754 | MERITS | Merits decision | Completed: justice-v-hosemann_merits_2016-06-27.md | 123 |
+| 2016-06-27 | OT_2015CHUNK10 | Whole Woman's Health v. Hellerstedt | 15-274 | MERITS | Merits decision | Completed: whole-womans-health-v-hellerstedt_merits_2016-06-27.md | 124 |
+| 2016-06-27 | OT_2015CHUNK10 | Miller v. Federal Election Commission + | 13-5252 | MERITS | Merits decision | Completed: miller-v-federal-election-commission_merits_2016-06-27.md | 125 |
+| 2016-06-27 | OT_2015CHUNK10 | McDonnell v. United States | 15-474 | MERITS | Merits decision | Completed: mcdonnell-v-united-states_merits_2016-06-27.md | 126 |
 
 ## Unscheduled carryovers
 
@@ -176,21 +176,21 @@ Standing State §4 carries the following twelve matters from OT2014. No OT2015 e
 
 ## Participation checks for Run
 
-[Engine §6](../../../foundation/ENGINE.md) requires a participation determination at argument or submission and another at decision. Verify the participating roster, quorum and voting threshold at each point. At opening, no case-specific recusal or nonparticipation has been established for the scheduled merits events. A petition-stage absence alone does not decide participation on the merits. Supply no reason by inference.
+[Engine §6](../../../foundation/ENGINE.md) requires a participation determination at argument or submission and another at decision. Verify the participating roster, quorum and voting threshold at each point. At both stages 127 matters had nine participants and three had eight. A petition-stage absence alone does not decide participation on the merits. Supply no reason by inference.
 
 - **Every OT2015 matter.** At neutral preflight, apply Part II of the Kruger profile to screen for Justice Kruger’s earlier representative work.
-- **Row 56, chunk 6, Rubin v. Padilla** (2016-04-08). The California Court of Appeal decided the case on January 29, 2015. Determine whether the Supreme Court of California acted on a petition for review during Justice Kruger’s service beginning January 5, 2015 and whether she took part.
+- **Row 56, chunk 6, Rubin v. Padilla** (2016-04-08). The California Court of Appeal decided the case on January 29, 2015. California denied review on April 29, 2015, S224970. No individual participation in the merits judgment was established. All nine sat here.
 - **Row 89, chunk 8, California Building Industry Association v. City of San Jose** (2016-06-02). Justice Kruger joined the opinion under review (S212072, filed June 15, 2015, p. 64). She took no part at submission or decision. The [participation findings](../freeze/OT_2015CHUNK8_PARTICIPATION.md) identify the source.
 - **Row 108, chunk 9, RJR Nabisco, Inc. v. European Community** (2016-06-20). Justice Sotomayor took no part at argument on March 21 or decision on June 20. The Court’s Journal, pp. 644 and 919–920, states no reason.
-- **Row 118, chunk 10, Fisher v. University of Texas at Austin** (2016-06-23). The neutral field notes that Justice Kagan did not participate in proceedings on the petition. Establish her participation at both merits stages.
+- **Row 118, chunk 10, Fisher v. University of Texas at Austin** (2016-06-23). Justice Kagan took no part at argument on December 9 or at decision. The OT2015 Journal, pp. 349–350 and 931, states no reason.
 
-The two argument notes in *FERC v. Electric Power Supply Association* (row 28) and *Puerto Rico v. Franklin California Tax-Free Trust* (row 99) concern Alito, who never sat on this Court. They affect no seated Justice. The other 126 matters identify no case-specific issue in the participation field.
+The two argument notes in *FERC v. Electric Power Supply Association* (row 28) and *Puerto Rico v. Franklin California Tax-Free Trust* (row 99) concern Alito, who never sat on this Court. They affect no seated Justice. The remaining cases required no additional adjustment to the participating roster.
 
 ## Scope and docket checks for Run
 
 **Row 3, chunk 1, Litmon v. Harris** (2015-10-13). Standing State §4 treats the ex post facto ruling separately from the two questions granted. Preserve its direction to vacate that ruling and remand for reconsideration under *Smith v. Doe* within the single scheduled matter.
 
-**Row 125, chunk 10, Miller v. Federal Election Commission** (2016-06-27). The index supplies 13-5252. The neutral docket field gives D.C. Circuit No. 13-5162 for *Wagner v. Federal Election Commission*, 793 F.3d 1 (2015) (en banc). Standing State identifies the same reported decision. Keep 13-5252 in the calendar and verify the docket against the lower-court record at Run before relying on it. There is one scheduled matter.
+**Row 125, chunk 10, Miller v. Federal Election Commission** (2016-06-27). The index supplies 13-5252. The neutral docket field gives D.C. Circuit No. 13-5162 for *Wagner v. Federal Election Commission*, 793 F.3d 1 (2015) (en banc). Standing State identifies the same reported decision. The July 7, 2015 en banc decision and order in *Wagner* (D.C. Circuit documents 1561227 and 1561228) confirm No. 13-5162. The calendar preserves 13-5252 for this single review.
 
 ## Same-term checks for Run
 
@@ -216,4 +216,4 @@ These are checks for possible dependencies from the neutral companion fields. At
 - **2016-05-31 · Johnson v. Lee** (row 86). *Kernan* (row 71) classified a silent denial. *Johnson* determined the adequacy of an express state bar.
 - **2016-06-13 · United States v. Bryant** (row 98). *Puerto Rico v. Sánchez Valle* (row 94) preserved retained tribal authority. *Bryant* addressed the federal use of the resulting judgments.
 - **2016-06-20 · RJR Nabisco** (row 108). The territorial reach of the private RICO remedy is distinct from the statutory link between a U.S. effect and the particular antitrust loss in *Motorola Mobility* (row 17).
-- **2016-06-23 · United States v. Texas** (row 120). Check *Brewer* (row 40). Distinguish the federal directive at issue in Texas from Arizona licensing under the earlier deferred-action policy.
+- **2016-06-23 · United States v. Texas** (row 120). The federal directive is distinct from the licensing classification decided in *Brewer* (row 40).
