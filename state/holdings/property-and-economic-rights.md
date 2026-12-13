@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Property and Economic Rights
 
@@ -38,6 +38,33 @@ For reviewability of the original categorical-prohibition period, see Lucas v. S
 - Scranton v. Wheeler, 179 U.S. 141 (1900): applies its antecedent-title-limit principle; a previously existing servitude is distinct from a newly imposed public burden.
 - Loretto v. Teleprompter Manhattan CATV Corp., 458 U.S. 419 (1982), and Kaiser Aetna v. United States, 444 U.S. 164 (1979): preserve physical-occupation and exclusion protections and illuminate the difference between existing limitations and a new imposed servitude; this decision concerns regulatory loss.
 - Webb's Fabulous Pharmacies, Inc. v. Beckwith, 449 U.S. 155 (1980): applies the prohibition on converting private property into public property by governmental assertion alone.
+
+### Residual market value after the loss of all economic use
+
+#### Lost Tree Village Corp. v. United States
+
+**Docket or dockets:** Federal Circuit No. 2014-5093.
+**Decided:** February 1, 2016.
+
+##### Does a positive sale price defeat a claim of total deprivation after a final permit refusal?
+
+**Holding:** Under the Fifth Amendment an owner who proves a definitive restriction eliminated all economically beneficial use of the whole parcel is entitled to just compensation unless the Government establishes that preexisting state property or nuisance law already barred the use. A positive residual price defeats the showing of total loss only insofar as it demonstrates an available economic use, which can include realizable conservation rights or transferable development benefits.
+
+**Proposition-level authority:** Part I of Justice Thomas’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** The Corps definitively refused the fill needed to build on Plat 57. A prior appeal fixed the parcel at 4.99 acres. Applying independent legal review and reviewing findings for clear error, the Court sustained the finding that $27,500 reflected the wetland’s environmental character without identifying any realizable economic activity or right. The Government proved no independent title limitation.
+
+**Limits and questions not reached:** Neither transferability nor the percentage loss determines whether a use survives. The complete loss independently supports recovery without reaching the alternative *Penn Central* analysis for partial deprivation.
+
+**Treatment of earlier authority:** *Suitum* requires a definitive decision and *Tahoe-Sierra* requires assessment of the entire parcel. *Lucas* supplies the complete-loss rule and title exception. *Dodd* involved profitable timber use and *Palazzolo* actual residential potential. *Lingle* keeps the categorical inquiry distinct from ordinary regulatory review.
+
+##### How does retained value affect the award for Plat 57?
+
+**Holding:** The full residual price reduces compensation even when it fails to establish surviving economic use. Deducting $27,500 from the $4,245,387.93 value with a permit, already net of development costs, leaves a compensable loss of $4,217,887.93.
+
+**Proposition-level authority:** Part II of Justice Thomas’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Operative remedy or transition:** The Tucker Act judgment is affirmed, 8–1. The United States must pay $4,217,887.93 plus the interest awarded and may retain the restriction upon payment.
 
 ### Contract obligations and retroactive economic legislation
 
@@ -82,6 +109,27 @@ For reviewability of the original categorical-prohibition period, see Lucas v. S
 - Usery v. Turner Elkhorn Mining Co., 428 U.S. 1 — applied: reasonable retrospective economic burdens can survive reliance objections.
 - United States v. Sperry Corp., 493 U.S. 52 — applied: rational allocation of comparable financial burdens is legitimate.
 
+### Duration of a statutory promise to increase public pensions
+
+#### Justus v. Colorado
+
+**Docket or dockets:** Colorado Supreme Court No. 12SC906.
+**Decided:** December 21, 2015.
+
+##### Did Colorado contract to pay the annual increase in effect at retirement or eligibility for the rest of a retiree’s life?
+
+**Holding:** The Contract Clause protects a particular formula for future pension adjustments only if the legislature clearly committed to its duration, expressly or by necessary implication from the statute and the exchange it offered. The Court determines formation independently, giving weight to the state court’s construction. Colorado made no such promise of a permanent 3.5 percent rate.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion of the Court.
+
+**Material application:** Sections 24-51-1001 and 24-51-1002 fixed increases while in force. Changes in eligibility conditions and calculation illuminated the scope of the bargain. Amendment alone cannot extinguish an established obligation. Neither completed service nor reliance fixed the formula permanently, even for existing retirees.
+
+**Limits and questions not reached:** The lifetime pension and accrued installments remain secure. The Court assumed a right to annual adjustments and had no occasion to decide substantial impairment, solvency or the availability of less impairing measures. The record lacked findings on fiscal alternatives.
+
+**Operative remedy or transition:** Affirmed. Senate Bill 10-001 governs future increases on the ordinary payment schedule with a 2 percent ceiling. No restoration, recalculation of past payments or arrears.
+
+**Treatment of earlier authority:** *Brand* governs independent federal review. *Romein* requires assent to the precise term in dispute. *United States Trust* retains independent review of necessity, reasonableness and realistic less impairing alternatives upon substantial impairment of a State’s own obligation.
+
 ### Physical takings and voluntary tenancies
 
 #### Yee v. City of Escondido, 503 U.S. 519 (1992)
@@ -107,6 +155,31 @@ For this case’s other questions, see *Yee v. City of Escondido*, April 1, 1992
 - Loretto v. Teleprompter Manhattan CATV Corp., 458 U.S. 419 — applied and distinguished: its permanent-occupation rule requires compulsion absent here.
 - Nollan v. California Coastal Commission, 483 U.S. 825 — distinguished: a required easement cannot substitute for proof of forced occupation here.
 - Kaiser Aetna v. United States, 444 U.S. 164 — preserved: the right to exclude is important, but the facial scheme has not compelled this occupation.
+
+### State prohibition of a method of financing union services
+
+#### Sweeney v. Pence — compulsory fees and union resources
+
+**Docket or dockets:** Seventh Circuit No. 13-1264.
+**Decided:** March 29, 2016.
+
+See also [forum and finality](../HOLDINGS.md#judicial-review-of-a-state-ban-on-compulsory-representation-payments) under Federal Courts and [state authority over fee conditions](../HOLDINGS.md#private-employment-conditioned-on-payment-for-representation) under Labor and Employment, *Sweeney v. Pence*, Seventh Circuit No. 13-1264, March 29, 2016.
+
+##### Does Indiana take union property by forbidding a compulsory fee while the duty of representation continues?
+
+**Holding:** Where Congress reserves state power to prohibit a payment condition, the prospect of negotiating such a fee creates no vested property right. Indiana acquired no accrued debt, existing fund or other asset.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Independent alternative holding:** Even assuming the union’s labor and resources are property, barring this financing arrangement takes none of them. Federal law attaches the duty of fair representation, including fair handling of nonmember grievances, to exclusive authority under §9(a). Indiana directs no service by closing this means of payment.
+
+**Proposition-level authority for alternative holding:** Kagan’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Ability to surrender representative status alone would not establish consent to a taking. The Court need not value exclusive authority as compensation.
+
+**Operative remedy or transition:** Dismissal of the compensation claim affirmed.
+
+**Treatment of earlier authority:** *Horne* involved compelled transfer of existing goods to government control. Indiana’s restriction on future agreements effects no comparable acquisition.
 
 ### Physical appropriation of growers’ reserve raisins
 
@@ -736,6 +809,37 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 **Treatment of earlier authority:** *Nollan* requires an essential connection to a legitimate land-use objective when property is demanded as the price of a permit. *Dolan* requires rough proportionality to development impacts. *Koontz* reaches a refused demand and a qualifying monetary substitute. The owners’ actual option to retain their entitlements distinguished this transaction.
 
 For enforcement of the five covenants in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Business and Commercial Law](../HOLDINGS.md#could-the-united-states-enforce-the-five-owners-covenants-covering-the-high-line-trail-use-certificate). For the later purchaser’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#may-a-purchaser-recover-compensation-for-a-completed-federal-trail-use-taking-that-preceded-its-acquisition).
+
+### Affordable home sales and alternative permit conditions
+
+#### California Building Industry Association v. City of San Jose
+
+**Docket or dockets:** California Supreme Court No. S212072.
+**Decided:** June 2, 2016.
+
+##### Does San Jose’s on-site affordable sales rule demand property as the price of a permit?
+
+**Holding:** Ordinary land-use review governs a rule limiting buyers and prices for a share of homes a developer offers for sale when permission to build requires no separate surrender of property or access. San Jose’s enacted terms permit that classification on their face before any individual permit decision.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Kruger took no part.
+
+**Material application:** For projects of at least 20 homes the ordinance generally requires sale of 15 percent at restricted prices to eligible households, with recorded resale limits. The developer markets the units, retains title until sale and receives the regulated price. The shortfall from market value identifies no fund to be surrendered. No separate right of entry, occupation or disposition passes.
+
+**Limits and questions not reached:** The decision leaves open the treatment of a legislative demand that actually exacts property. An arbitrariness challenge sounds in due process. The facial record cannot determine a particular parcel’s loss under *Penn Central*, which considers economic impact, interference with distinct investment-backed expectations and the character of the government action.
+
+**Treatment of earlier authority:** *Lingle* requires identification of the interference under the Fifth and Fourteenth Amendments. Failure to advance a regulatory objective alone establishes no taking. *Yee*’s distinction between transaction limits and compulsory occupation applies to these sales. *Horne* involved required transfer of control despite possible proceeds. *Nollan* requires an essential connection to a legitimate basis for restricting development once a qualifying concession is demanded. Under *Dolan* the government must show that the nature and extent of an individualized dedication roughly correspond to project impacts.
+
+##### Do off-site compliance and a fee amount to compulsory alternatives?
+
+**Holding:** If a lawful on-site route to approval of the same project is genuinely open, offering off-site performance or payment does not make either a condition of approval. An owner may challenge a required dedication or a discretionary monetary substitute tied to the parcel even after refusing it.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Kruger took no part.
+
+**Material application:** On-site compliance allowed the proposed development itself. Permission to build fewer homes would have changed the project. No individual decision established a demand for an alternative in practice.
+
+**Operative remedy or transition:** California Supreme Court affirmed. The City may continue applying the ordinance. The direction to the trial court to consider the challenge under ordinary land-use principles stands.
+
+**Treatment of earlier authority:** *Koontz* requires the owner to show that approval depended on the concession. It covers refused demands and discretionary requirements to finance or perform public improvements in place of a parcel-specific dedication.
 
 ### Existing businesses and prospective land-use regulation
 
@@ -1609,6 +1713,47 @@ See also [association’s injury and scope of review](../HOLDINGS.md#could-the-a
 **Operative remedy or transition:** Reverse and remand. Suspend enforcement of the transfer and immediate-possession judgment against Jones and restore an effective opportunity to redeem. The state court determines title, possession, lawful taxes, penalties, interest and costs, and any purchaser remedy or refund. Adequate notice must precede a renewed sale.
 
 **Treatment of earlier authority:** *Mullane* measures the chosen means against the circumstances known before deprivation. *Mennonite* requires practicable direct notice to a reasonably identifiable person whose interest a tax sale threatens. *Dusenbery* permitted reliance on a demonstrated delivery route without proof of receipt and expressly distinguished a route known to have failed.
+
+### Process before a utility occupies private land
+
+#### Kurtz v. Verizon New York, Inc. — state attribution, advance objections and relief
+
+**Docket or dockets:** Second Circuit No. 13-3900.
+**Decided:** December 3, 2015.
+
+See also [readiness of the independent procedural claim](../HOLDINGS.md#federal-review-of-a-lost-opportunity-to-contest-entry-on-land) under Federal Courts, *Kurtz v. Verizon New York, Inc.*, Second Circuit No. 13-3900, December 3, 2015.
+
+##### When is a telephone company’s installation on private land attributable to the State?
+
+**Holding:** Owners must show a protected interest, a state-created power or rule causing the deprivation and governmental responsibility for the actor’s conduct. Actual exercise of delegated compulsory authority can satisfy both attribution requirements. A franchise, deception alone or purely private trespass cannot.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** The owners alleged that Verizon invoked public authority to install equipment serving neighbors and misrepresented consent as necessary for service. At dismissal, accepting telephone service did not establish voluntary permission for those installations. Section 27’s public-road provision did not settle private parcel rights.
+
+**Limits and questions not reached:** An easement or genuine consent covering the installation may defeat the claim. Authority and consent remain to be tried where genuinely disputed.
+
+**Treatment of earlier authority:** *Lugar* requires both a governmental source for the deprivation and fair attribution of the actor’s conduct.
+
+##### When must a landowner have a chance to object to installation?
+
+**Holding:** For a planned occupation on these allegations, reasonable advance notice and a meaningful opportunity to contest authority, title, consent, scope or location are required while an objection can affect entry. Weigh loss of control, error risk and the practical value of earlier review against cost, feasibility and urgency. A valuation dispute alone need not delay installation.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** An accessible, adequate route may suffice even if unused. Obstruction or misleading directions can make it ineffective. Bare notice after installation cannot supply a lost chance to prevent entry. Continued deprivation requires separate assessment.
+
+**Treatment of earlier authority:** *Mathews* governs the balance and *James Daniel Good* recognizes the opportunity to act before planned interference with identified land. Unlike the conceded assessment in *Markadonatos*, an objection here could change the result. *West Covina* ordinarily requires no individualized guide to public remedies. Under *Jones v. Flowers*, officials who know direct notice failed must make another reasonable attempt if a practical means remains before the interest is extinguished. Under *Zinermon*, foreseeable delegated action with feasible safeguards differs from the unpredictable unauthorized losses in *Parratt* and *Hudson*, for which adequate later remedies may suffice when advance protection is impracticable. *Gilbert* separates continued loss.
+
+##### What relief follows from proof that the owner lost required process?
+
+**Holding:** Denial of a required opportunity capable of affecting entry supports nominal damages without proof the objection would have succeeded. Compensatory recovery requires harm caused by the denial, distinct from payment of the land’s value. An injunction requires a continuing deprivation or live threat its terms would redress.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** The District Court must hear the named owners’ claims, resolve genuinely disputed rights and defenses for each installation and award the relief each proved denial supports.
+
+**Treatment of earlier authority:** *Carey* distinguishes the denial itself from additional injury caused by it.
 
 ### Modified North Platte allocation and decree administration
 
@@ -2600,6 +2745,8 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 
 **Proposition-level authority:** Thomas's opinion of the Court, joined by O'Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer; seven Justices.
 
+**Current-force modification:** *Sensational Smiles* resolves the reservation about excluding competitors solely to enrich licensees. That aim cannot justify the restriction under either clause. The independent grounds of competence and accountability remain sufficient here.
+
 **Material application:** The curriculum actually includes merchandise instruction, 37 of 250 examination questions concern merchandising, and the common disciplinary system can serve competence and accountability. The retailers perform no bodily care, funeral or burial arrangements, embalming or advance-need sales, but substantial unrelated training does not negate that rational public connection.
 
 **Limits and questions not reached:** No empirical improvement in casket quality, proportional curriculum, optimal license or fundamental occupational right is required or established. The legitimacy of incumbent protection as the sole end is not decided because an independent rational public connection exists. The Privileges or Immunities claim lies outside the grant.
@@ -2607,6 +2754,8 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 **Operative remedy or transition:** Reverse and remand for dissolution of the injunction protecting these existing merchandise-only retail businesses against the qualification on the granted due-process and equal-protection grounds.
 
 **Treatment of earlier authority:** Beach Communications supplies the conceivable legitimate basis and challenger's burden; Lee Optical allows imperfect economic lines. Nordlinger permits disparities explained by legitimate differences. Heller and Romer retain actual rational connection without requiring the least burdensome alternative. Moreno and Cleburne continue to forbid illegitimate ends and irrational prejudice.
+
+**Later-authority backlinks:** *Sensational Smiles, LLC v. Mullen*, Second Circuit No. 14-1381, June 21, 2016, on [protection of incumbent licensees alone](../HOLDINGS.md#may-a-state-exclude-competitors-solely-to-benefit-incumbent-licensees).
 
 ### Present public purposes of funeral-business licensing and operating restrictions
 
@@ -2621,9 +2770,13 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 
 **Proposition-level authority:** Part I of Thomas’s opinion, unanimous on substantive due process. The eight Associate Justices also adopt the equal-protection application to these classifications.
 
+**Current-force modification:** *Sensational Smiles* resolves the reserved question. Insulating incumbents from competition solely for their financial benefit is an insufficient public purpose. Reliance and continuity of service remain legitimate grounds subject to the same inquiry into current factual support.
+
 **Limits and questions not reached:** A material dispute over present operations may require trial. Evidence that a different system would cost less or work better does not suffice while a rational public connection survives. Whether favoring incumbents alone could justify enforcement remains open.
 
 **Treatment of earlier authority:** Carolene Products permits a challenge to facts on which continued enforcement depends. Beach Communications leaves the burden with the challenger and allows reasonable hypotheses without legislative findings. Heller v. Doe permits an imperfect fit. Moreno and Cleburne require a legitimate public purpose. Craigmiles sustained licensing with an independent public justification and reserved bare incumbent protection.
+
+**Later-authority backlinks:** *Sensational Smiles, LLC v. Mullen*, Second Circuit No. 14-1381, June 21, 2016, on [protection of incumbent licensees alone](../HOLDINGS.md#may-a-state-exclude-competitors-solely-to-benefit-incumbent-licensees).
 
 ##### May Pennsylvania limit a funeral director’s locations and require a full-time licensed supervisor at each establishment?
 
@@ -2662,6 +2815,37 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 **Material application:** The Future Interment Act requires a 70-percent trust for qualifying prepaid merchandise. Pennsylvania courts held that it coexists with the full service-payment trust. Under the Board’s interpretation, an unlicensed merchandise company partly owned by a director may use the merchandise percentage if it operates separately and does not evade the service trust.
 
 **Operative remedy or transition:** The Court affirmed the facial judgments, 9–0. The Board may enforce the sustained provisions. The district court must conform its order to the Third Circuit’s mandate, including the surviving injunction against the trade-name ban. The panel’s separate dispositions on warrantless inspections, interstate commerce, commissions for unlicensed salespeople and impairment of contracts stand.
+
+### Economic favoritism and commercial placement of teeth-whitening lights
+
+#### Sensational Smiles, LLC v. Mullen
+
+**Docket or dockets:** Second Circuit No. 14-1381, 793 F.3d 281 (2d Cir. 2015).
+**Decided:** June 21, 2016.
+
+##### How must a court assess the public basis of an occupational license on summary judgment?
+
+**Holding:** Under substantive due process and equal protection, when neither a fundamental right nor a suspect class is involved, the challenger must negate every reasonably conceivable basis for connecting the restriction rationally to a legitimate public purpose. The court must consider evidence that a premise for enforcement has disappeared and credit the opponent’s supported facts and reasonable inferences. A dispute essential to the connection may require trial, but summary judgment for officials is proper if a rational public basis survives even on that account.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion under both Fourteenth Amendment clauses.
+
+**Treatment of earlier authority:** *Beach Communications* and *Fitzgerald* permit reasonable predictions without formal findings, empirical certainty or proof of actual motive. *Kentner* applies rational review to arbitrariness. *Heffner* requires a current basis. *Craigmiles* tests the relationship of professional qualifications to the work even when a less burdensome approach is possible.
+
+##### May a State exclude competitors solely to benefit incumbent licensees?
+
+**Holding:** Reserving business to an established profession solely for its members’ financial benefit supplies no legitimate public purpose under either clause. A financial benefit to licensees is compatible with a restriction independently serving a rational public purpose. The challenger need not prove hostility, and the State need not disprove private gain.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion rejecting the Second Circuit’s alternative ground under both clauses.
+
+**Treatment of earlier authority:** The Court answers the question reserved in *Craigmiles* and *Heffner*. *Heller* and *Brewer* require a reason for the particular disadvantage. *Fitzgerald* sustained industry and fiscal aims, *Heffner* protected reliance and continuity, and *Armour* permitted administrative simplification during a transition.
+
+##### May Connecticut reserve commercial placement of a bleaching light at a customer’s mouth to dentists?
+
+**Holding:** Connecticut may require a licensed dentist to place the light commercially while leaving customers free to treat themselves. A dentist’s ability to screen for vulnerability, control placement and respond to injury rationally protects customers receiving the service from another person.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion sustaining the restriction under both clauses on customer-health grounds.
+
+**Material application:** Even accepting simple placement, uncertain evidence of risk from this LED and disputed benefits of supervision, Connecticut could reasonably anticipate dental or soft-tissue harm. No finding of actual injury from this device was necessary. Summary judgment for the officials and denial of an injunction stand.
 
 ### Retained rights in remains and process before irreversible removal
 
@@ -3004,6 +3188,25 @@ Neither explanatory rationale controls other mineral reservations.
 **Limits and questions not reached:** The limited grant left the ultimate burden of proof on title open. The decision concerns statehood title, without determining competing nonstate ownership, regulatory authority, public-trust rights or independent objections to rent.
 
 **Operative remedy or transition:** Reverse and set aside the rent award. Exclude the Great Falls cataracts, determine the historical capacity of the other disputed Missouri, Madison and Clark Fork reaches, and recompute rent only for beds that passed to Montana.
+
+### Reserved water and navigation on the Nation River
+
+#### Sturgeon v. Frost — extent of the federal water interest
+
+**Docket or dockets:** No. 14-1209.
+**Decided:** March 22, 2016.
+
+See also [the statutory reach of park rules and relief from the boating prohibition](../HOLDINGS.md#reach-of-national-park-regulations-within-mapped-alaska-units) under Administrative Law, *Sturgeon v. Frost*, No. 14-1209, March 22, 2016.
+
+##### Could a reserved federal water right bring the entire navigable reach within the park prohibition?
+
+**Holding:** A reserved right supports protection of the water needed for the reservation’s primary purposes. It does not by itself make the whole river federal public land.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** Even assuming a qualifying federal interest, the right supplied no authority to bar passage that caused no identified withdrawal, flow reduction or interference with a reserved use. Navigability and Alaska’s ownership of the bed were undisputed. No quantification of the supply required by Yukon-Charley Rivers National Preserve could alter the result.
+
+**Treatment of earlier authority:** *PPL Montana* distinguishes the usual passage of bed title at statehood from regulatory authority. *Winters* recognizes an implied reservation of water, limited by *Cappaert* to necessary supply and by *United States v. New Mexico* to primary purposes.
 
 ### Historic coastal title, juridical bays and federal reservation at statehood
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Election Law
 
@@ -721,6 +721,36 @@ See also [pleading and amending the voting claim](../HOLDINGS.md#what-allegation
 **Proposition-level authority:** Kagan’s opinion for eight Justices, including Kennedy. Thomas dissented.
 
 **Limits and questions not reached:** The Court decides no future request for changed instructions or challenge to the Commission’s decision.
+
+### Required state instructions on the Federal Form for voter registration
+
+#### Kobach v. U.S. Election Assistance Commission — authority over registration and proof of necessity
+
+**Docket or dockets:** Tenth Circuit Nos. 14-3062 and 14-3072.
+**Decided:** December 10, 2015.
+**Companion or consolidated matters:** The requests of Kansas and Arizona were decided together. The same rules and judgment govern both appeals.
+
+See also [delegation, judicial review and relief on the two requests](../HOLDINGS.md#delegated-authority-and-review-of-federal-voter-registration-instructions) under Administrative Law, *Kobach v. U.S. Election Assistance Commission*, Tenth Circuit Nos. 14-3062 and 14-3072, December 10, 2015.
+
+##### Who determines whether federal registration requires additional proof of a state voter qualification?
+
+**Holding:** Article I, §2 and the Seventeenth Amendment retain the lawful voter qualifications for the most numerous branch of the state legislature. Article I, §4 empowers Congress to govern the process of registering for congressional elections. After consulting chief state election officers, the Election Assistance Commission decides what information 52 U.S.C. §§20505(a)(1) and 20508(a)–(b) permit and require on the Federal Form.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, all except Thomas, in both appeals.
+
+**Limits and questions not reached:** A completed form stating the qualifications, including citizenship, and signed under penalty of perjury suffices to apply. States may use separate forms, investigate independent evidence and lawfully reject applicants shown ineligible. Section 20508(b) permits additional information only as necessary for eligibility or administration and bars notarization or other formal authentication of the application. Evidence of citizenship concerns eligibility and remains subject to necessity.
+
+**Treatment of earlier authority:** *Voting Rights Coalition* places registration procedures within federal authority. *Arizona v. Inter Tribal Council* bars unilateral additions to the Federal Form and preserves an application to the Commission.
+
+##### When must the Commission adopt the State’s requested proof requirement?
+
+**Holding:** The Commission must provide a lawful state-specific instruction if the State demonstrates that the existing form and reasonably available lawful checks otherwise leave officials practically unable to enforce a lawful qualification. It may choose among effective alternatives but must adopt the requested method to the extent it alone will work.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, all except Thomas, in both appeals.
+
+**Limits and questions not reached:** Errors despite attestation do not alone show inability to detect and correct improper registrations. No State must refute imaginary alternatives. An available method need not be perfect but must be usable.
+
+**Treatment of earlier authority:** *Inter Tribal Council* preserved the route to an instruction and review. The present decision specifies what demonstrated necessity requires.
 
 ### Volunteer registration drives and Texas deputy qualifications and custody rules
 
@@ -1936,6 +1966,107 @@ For the pre-enforcement challenge, see [the justiciability holding](../HOLDINGS.
 
 **Treatment of earlier authority:** *Randall v. Sorrell* calls for attention to practical burdens and limits relief to the defect proved. *FEC v. Beaumont* sustained a restriction on a corporate donor with a voluntary fund. *McConnell v. FEC* required evidence to justify barring genuine personal gifts by minors even where evasion through nominal donors was a legitimate concern.
 
+### Commercial campaign financing and contributions by current contractors
+
+#### A-1 A-Lectrician, Inc. v. Snipes — committee reports, advertising and the contractor restriction
+
+**Docket or dockets:** Ninth Circuit Nos. 12-15913 and 12-17845.
+**Decided:** January 15, 2016.
+**Companion or consolidated matters:** One opinion resolves A-1’s claims in both appeals from *Yamada v. Snipes*.
+
+See also [continuing compliance and planned campaign activity](../HOLDINGS.md#prospective-relief-from-electoral-duties-and-restrictions-on-contractor-gifts) under Federal Courts: Justiciability, *A-1 A-Lectrician, Inc. v. Snipes*, Ninth Circuit Nos. 12-15913 and 12-17845, January 15, 2016.
+
+##### May Hawaii impose continuing noncandidate committee duties on a commercial business financing candidate campaigns?
+
+**Holding:** Under exacting scrutiny Hawaii must show a substantial relationship between each disclosure and a sufficiently important interest in informing voters. Hawaii may require registration, records and recurring reports under §§11-302 and 11-321 for A-1’s substantial campaign financing. Reporting extends only to covered electoral transactions and those financing them for that purpose.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part II, unanimous.
+
+**Material application:** Contributions of more than $50,000 in 2010 alone cleared the $1,000 election-cycle threshold. Neither coverage at the bare threshold nor classification of each newspaper text was necessary to the decision. A-1 planned more spending. Registration identifies the financier, records permit verification and periodic reports reveal cumulative sources and recipients beyond what single advertisements show.
+
+**Limits and questions not reached:** Ordinary receipts and unrelated funds remain outside. Sections 11-326 and 11-339 substitute one electronic final election-period report for preliminary and final primary, general and special-election reports when aggregate contributions and expenditures for the period total $1,000 or less. Supplemental and other required reports continue until termination. Termination requires a request form, disclosure of unreported contributions and expenditures, neither surplus nor deficit, a closing bank statement copy and commission approval.
+
+**Treatment of earlier authority:** *Akins* and *McKee* allow duties fitted to actual financing despite another principal business. Under *Bartlett* and *Real Truth*, context may clarify an express or unmistakable electoral appeal about an identified candidate. A reasonable issue appeal remains protected despite incidental electoral effects. The federal major-purpose inquiry for independent advocacy supplies no exemption here.
+
+##### May Hawaii require the sponsor’s identity and a statement of candidate approval on paid electoral advertising?
+
+**Holding:** Independently of committee status, §11-391 may require A-1 to identify the payer and state whether the candidate approved the message on paid candidate appeals. Exacting scrutiny requires separate justification for each fact and its display on the message. Readers need both facts at publication and a separate filing cannot serve that need.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part III, unanimous.
+
+**Limits and questions not reached:** The statement entails no prior permission, ideological endorsement or admission of coordination. For either advertising or committee disclosures, a reasonable probability of threats, harassment or reprisals, or other concrete disproportionate burden, requires tailored protection and justification of remaining exposure. A-1 showed none.
+
+**Treatment of earlier authority:** *Stengel* supports payer identification. *Heller* requires justification of the precise exposure. *Citizens United* distinguishes notice to the audience from reporting and protects against demonstrated burdens. *McIntyre* continues to protect anonymous individual issue leaflets.
+
+##### What must Hawaii establish to exclude a source from contributing at any amount?
+
+**Holding:** Complete exclusion must closely fit a sufficiently important interest supported by objective evidence of the danger or appearance of exchanging money for official action and must preserve meaningful association. Access, common views and equalizing influence alone do not suffice. The State need show neither a completed exchange nor adoption of the least restrictive imaginable alternative.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part IV, unanimous.
+
+**Treatment of earlier authority:** *Buckley* distinguishes contributions from independent speech. *Russell* measures actual burdens, *Beaumont* examines the particular treasury and recipient, and *McCutcheon* requires justification beyond existing safeguards. Unlike the independent funds in *Barland* or shared expenses in *Vermont Right to Life*, the proposed gifts would themselves enter candidates’ control.
+
+##### May Hawaii bar the contracting company’s direct treasury gifts to legislative candidates without individual contract-award authority?
+
+**Holding:** Section 11-355 may exclude A-1’s treasury contributions during its contracts because legislators collectively control appropriations and the evidence connects campaign support to influence over procurement. Personal power to award a contract is unnecessary.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, Part V, joined by Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Procurement scandals and committee consideration of measures affecting contractors demonstrated the risk without proving an exchange. Even a modest gift can signal continuing support. Disclosure and enforcement against bribery or disguised payments leave the appearance created by the direct financial tie.
+
+**Limits and questions not reached:** A-1 remains free to speak independently and participate in legislative proceedings. Principals may give personally in their own names within ordinary limits without reimbursement.
+
+**Operative remedy or transition:** Affirmed as to A-1 on both dockets. Injunctions against all three applications denied. Other plaintiffs’ dispositions, fees and the abandoned cross-appeal remain undisturbed.
+
+**Treatment of earlier authority:** *Preston* protected a lobbyist’s personal gifts up to $25 on the evidence there. This restriction follows the commercial source during the contract and reaches offices connected to its business.
+
+### Personal contributions by an individual federal contractor
+
+#### Miller v. Federal Election Commission — candidate and party gifts and equal treatment
+
+**Docket or dockets:** D.C. Circuit No. 13-5162 (*Wagner v. Federal Election Commission*, 793 F.3d 1 (en banc)).
+**Decided:** June 27, 2016.
+
+See also [proposed gifts and expired contracts](../HOLDINGS.md#standing-and-mootness-for-proposed-gifts-by-federal-contractors) under Federal Courts: Justiciability, *Miller v. Federal Election Commission*, D.C. Circuit No. 13-5162, June 27, 2016.
+
+##### What scrutiny governs complete exclusion from a contribution channel?
+
+**Holding:** The First Amendment requires the Government to show that each restriction closely fits a sufficiently important interest supported by objective evidence. Qualifying aims include preventing exchanges for official action, the appearance of such exchanges and evasion of lawful limits. The Government must justify each channel separately and account for the donor’s actual opportunity to associate with the chosen recipients, including the full loss of personal giving during coverage.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part II, unanimous.
+
+**Treatment of earlier authority:** *Buckley* separates contributions from independent spending. *Preston* applies contribution scrutiny at zero. Under *McCutcheon*, demonstrated dangers may be addressed without proof of a completed bargain or use of the least restrictive imaginable means. Mere access, shared views, equalization of influence or invoking merit without showing a risk to it cannot justify exclusion.
+
+##### May Congress prohibit even small gifts from an individual services contractor to federal candidates with no formal procurement role?
+
+**Holding:** On this procurement record 52 U.S.C. §30119(a)(1) may bar the contracting individual’s own federal candidate gifts, including direct or indirect contributions and express or implied promises, for personal services payable at least partly from congressional appropriations. The bar begins with negotiations and ends at the later of completion of performance or termination of negotiations.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part III, joined by Stone-Zsela, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The history of assessments showed how even a small identifiable payment could buy favorable treatment or signal compliance with a demand to retain work. A person influencing the award can designate a recipient with no hiring power. Ordinary procurement safeguards, a low ceiling, disclosure and sanctions for proved bargains or disguised payments leave that danger.
+
+**Treatment of earlier authority:** *Preston* protected gifts of $25 or less on a different showing. *McCutcheon* protects unrelated gifts from an unsupported aggregate ceiling. The donor’s own award supplies the connection here.
+
+##### May the prohibition also cover gifts to the political parties of federal candidates?
+
+**Holding:** Section 30119(a)(1) may also bar Miller’s contributions to political parties during the contract period, from negotiations through the later of their termination or completion of performance. Payment to a designated party can itself satisfy an assessment or earn credit for the contractor without earmarking or transfer to a candidate.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part IV, joined by Stone-Zsela, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The combined restrictions can foreclose gifts for an entire election. Speech, volunteer work and independent spending remain available but cannot replace a personal contribution. Those opportunities, restoration of giving when coverage ends and the demonstrated pressure on the contractor sustain both restrictions.
+
+**Treatment of earlier authority:** *Colorado Republican* permits attention to actual solicitation, credit and allocation. Transfer power alone cannot satisfy *McCutcheon*. The corporate treasury and voluntary fund in *Beaumont* and institutional financing in *Citizens United* supply no categorical rule for individual gifts.
+
+##### Does the Fifth Amendment require the same restriction on federal employees and on officers or employees of corporate contractors?
+
+**Holding:** Applying the same closely drawn standard to both channels, the Fifth Amendment’s equal-protection guarantee permits Congress to distinguish a person who personally holds the award from civil servants with separate protections against pressure and from corporate personnel making independent personal gifts. Even a strong ownership interest need not make the individual the contracting principal.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part V, joined by Stone-Zsela, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Miller’s separate federal employment neither triggers nor removes coverage. Reimbursement, conduits and disguised payments remain attributable to the true source. Sections 30119(b) and 30118(b) allow a corporate contractor to establish, administer and solicit for a separate voluntary fund within its rules. That permission does not authorize treasury contributions or furnish Miller a substitute.
+
+**Operative remedy or transition:** Both applications to Miller affirmed. No injunction. The contract imposes no disability after the statutory period.
+
 ### Contribution limits require actual anticorruption fit; two candidate categories fail here
 
 #### Russell v. Burris
@@ -2365,6 +2496,55 @@ For standing to challenge the requirements before enforcement, see [the justicia
 
 **Treatment of earlier authority:** *Doe v. Reed* extends protection against demonstrated reprisals or a concrete disproportionate burden to these financial reports without requiring a personal threat to every donor.
 
+### Accounting for pooled funds in a Mississippi ballot campaign
+
+#### Justice v. Hosemann — committee registration and reports
+
+**Docket or dockets:** Fifth Circuit No. 13-60754.
+**Decided:** June 27, 2016.
+
+See also [planned collective spending](../HOLDINGS.md#pre-enforcement-review-of-a-planned-ballot-campaign) under Federal Courts: Justiciability, *Justice v. Hosemann*, Fifth Circuit No. 13-60754, June 27, 2016.
+
+##### What must the State show for each duty imposed on a small group financing ballot advocacy?
+
+**Holding:** Exacting scrutiny under the First Amendment requires a substantial relationship between each duty and a sufficiently important interest, with justification proportionate to its burden on speech, association and privacy. Informing voters who financed and controlled a campaign on a measure is sufficiently important even absent a risk of candidate corruption. Separate reporting of campaign financing requires its own justification, as does the work of maintaining a committee.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
+
+**Treatment of earlier authority:** *Doe v. Reed* supplies the standard. *Citizens United* and the referendum decision in *McKee* support tracing campaign funds. *McIntyre* requires narrow tailoring to an overriding interest for compulsory identification on an ordinary individual issue leaflet. *ACLU of Nevada v. Heller* protects anonymity even in modest cooperation. These filings require no byline, membership list or attribution of views to contributors.
+
+##### When may Mississippi require the residents to register, identify officers and keep accounts?
+
+**Holding:** Under §§23-17-47 and 23-17-49 the State may require this group to register with the Secretary of State within ten days after covered receipts or expenditures, separately totaled, exceed $200. It may require contemporaneous accounts and notification of changes within ten days.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
+
+**Material application:** The one-page filing identifies the measure and position, gives the names and addresses of the committee and all officers, and designates a director and a treasurer responsible for the books. Separate triggers reveal both organization before a purchase and spending from existing resources. Current records let voters trace responsibility and verify the returns.
+
+**Limits and questions not reached:** Committee coverage extends to persons other than individuals, including families, firms, corporations, partnerships, associations and other legal entities. Financing includes efforts for or against passage or ballot placement, including signature gathering. Receipts include gifts, subscriptions, loans, advances and other value, excluding unpaid, unreimbursed personal volunteer services. Spending includes purchases, payments, distributions, loans, advances, deposits and gifts of money or other value.
+
+**Treatment of earlier authority:** *Keating* and the referendum decision in *McKee* support duties beyond reporting individual purchases. Their higher registration thresholds set no constitutional floor.
+
+##### Which reports and contributor details may the State demand of this committee?
+
+**Holding:** After either trigger, §§23-17-51 and 23-17-53 may require reports to the Secretary of State by the tenth day of the following month until both receipts and spending cease, plus a return thirty days after the election in all cases. Only a source giving more than $200 during the reporting period must be individually identified. This threshold operates independently of registration.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
+
+**Material application:** Reports give the filer’s name, address and telephone number, period receipts and spending, cumulative totals by measure and opening and closing cash and equivalents. Period and cumulative totals by measure cover gifts from sources giving $200 or less and $200 or more. Exactly $200 enters both aggregates without individual identification. Itemization gives name, street address, amount, date received and cumulative giving by measure. Committees supply spending totals without parallel payee lists. As administered, a termination filing may double as the last expenditure report. Timely source and balance information and the post-election check justify these duties for the planned advertising.
+
+##### When does a burden on smaller efforts support facial or tailored relief?
+
+**Holding:** Facial relief requires unjustified applications substantial in relation to lawful coverage. Tailored protection is due on proof of a reasonable probability of threats, harassment or reprisals, including evidence from similarly situated speakers, or another concrete burden disproportionate to the information gained. The State must justify exposure left in place.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** Ordinary criticism alone is insufficient. Receipts, purchases, frequency, duration and cost may establish disproportion without threats. Redaction may suffice. Neither this group’s plans nor the evidence of effects on other campaigns justified relief. A venture limited to barely over $200 and the different reporting duties for individual spending remain undecided.
+
+**Operative remedy or transition:** Judgment for Mississippi affirmed on both challenges. The limited injunction remains reversed, with no exemption for this campaign.
+
+**Treatment of earlier authority:** *Heller* requires comparison with lawful applications. *Doe* and the referendum decision in *McKee* preserve relief against probable reprisals or demonstrated disproportion.
+
 ### Political-committee duties of a continuing independent-expenditure association
 
 #### Keating v. Federal Election Commission — registration and disclosure
@@ -2493,6 +2673,35 @@ The distinct defendant-immunity question is stated in the primary Federal Courts
 **Operative remedy or transition:** The challengers failed to show likely success on the ground advanced for preliminary relief. The Court reversed and remanded for dissolution of the order replacing conventions with direct primaries.
 
 **Treatment of earlier authority:** *Anderson* and *Burdick* require examination of the electoral scheme in operation. *Cartwright* and *Blackwell* recognize that a substantial burden short of severe exclusion warrants meaningful review. *California Democratic Party v. Jones* protects a party’s choice against compulsory outsider participation. *Timmons* and *Clingman* protect consensual association against state interference. *Bullock* preserves review of barriers within a party despite an independent route to the general election.
+
+### Access to the decisive vote in a common primary
+
+#### Rubin v. Padilla
+
+**Docket or dockets:** California Court of Appeal No. A140387.
+**Decided:** April 8, 2016.
+
+##### May California limit the November ballot to two finalists when minor parties rarely advance?
+
+**Holding:** The First and Fourteenth Amendments permit selection of two finalists by vote totals alone at an equally accessible first election if voters have a real opportunity to advance their candidates, parties control their own choices and advancement confers no nomination. Repeated losses there do not by themselves establish exclusion.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** For voter-nominated offices, the candidate states a preference. Each party can endorse, publicize its choice and secure county sample-ballot publication of a timely endorsement. Every eligible voter could vote effectively for any of the three parties’ candidates in June, when voters determined who would advance.
+
+**Treatment of earlier authority:** *Washington State Grange* distinguishes advancement from party nomination. *Timmons* protects a consensual nomination when it confers ballot rights. *Green Party of New York* protects party organization against suppression of affiliation records. *Lopez Torres* requires a practical opportunity to participate without promising electoral success.
+
+##### Did the alleged losses after the June vote warrant further proceedings?
+
+**Holding:** The combined burdens alleged were ordinary and nondiscriminatory. California’s interests in an open first vote and a decisive choice between the electorate’s two leaders justified them even accepting the allegations in full.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** Only three minor-party candidates advanced in over 150 races. Even 18.6 percent fell short. Defeat cost five months of publicity, debates and access to official materials as turnout rose from 5.3 million to 13.2 million. Those losses revealed no impediment to entry, endorsement or effective voting in June. Reserving another place by affiliation would alter the voters’ selection.
+
+**Operative remedy or transition:** Dismissal on demurrer affirmed. After two amendments the plaintiffs offered no further facts to cure the defect. California may continue to certify the two leaders.
+
+**Treatment of earlier authority:** *Anderson* and *Burdick* weigh the whole electoral route against the State’s precise needs. Important regulatory interests ordinarily suffice for reasonable, neutral burdens. Severe burdens require narrow tailoring to a compelling interest. *Cartwright* requires the State to demonstrate that a substantial restriction is substantially related in its actual scope to an important objective. The complaint identified no practical entry obstacle calling for development under that rule.
 
 ### Party nominations and candidate preferences in a top-two primary
 
@@ -2821,6 +3030,39 @@ For the Article II holding, see this case, No. 00-949, December 12, 2000, under 
 
 **Treatment of earlier authority:** Shaw v. Reno, Johnson v. Miller and Bush v. Vera retain the territorial-design boundary and independent-injury protections. Hunt v. Cromartie's prior mandate is enforced; a predominance-only trial does not satisfy it. Adarand governs justification for an actual covered racial allocation, not creation of a missing cause of action. Ordinary factual deference cannot transform legally insufficient predominance into injury.
 
+### Resident population and eligible voters in state legislative districts
+
+#### Evenwel v. Abbott — population base and deviations
+
+**Docket or dockets:** No. 14-940.
+**Decided:** April 4, 2016.
+
+See also [the voters’ own injury](../HOLDINGS.md#voter-injury-from-the-population-measure-used-for-a-state-senate-map) under Federal Courts: Justiciability and [the required panel and direct appeal](../HOLDINGS.md#direct-review-of-a-challenge-to-the-apportionment-base) under Federal Courts, *Evenwel v. Abbott*, No. 14-940, April 4, 2016.
+
+##### Must a State equalize eligible voters as well as the residents of its legislative districts?
+
+**Holding:** Equal protection permits substantially equal resident populations in state legislative districts without requiring simultaneous equality of eligible electorates, even if voter disparities are substantial and equalizing both measures is feasible. Legislators represent all residents, including children and noncitizens.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Fourteenth Amendment §2 addresses allocation among States and prescribes no internal measure. The Court did not decide the validity of exclusive reliance on eligible voters.
+
+**Treatment of earlier authority:** *Reynolds v. Sims* requires substantial equality in both houses. *Chen*’s approval of a resident measure extends to state legislatures. *Gaffney* recognizes different populations of residents and voters. *Burns* approves the registration measure considered there by reference to a permissible population distribution.
+
+##### Do the voting disparities shift the burden of justifying deviations in Plan S172?
+
+**Holding:** For a population spread above ten percent the State must show that a rational policy actually and consistently accounts for the differences and that they stay within constitutional bounds. Below ten percent the spread alone establishes no violation, but arbitrary or discriminatory weighting remains open to proof.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court.
+
+**Material application:** The relevant spread is the difference between the largest positive and negative percentage deviations from the ideal within the lawfully chosen base. Texas’s resident spread was 8.04 percent. Voter disparities could not replace that measure to shift the burden. The challenge concerned the choice of base alone.
+
+**Limits and questions not reached:** Where the claim turns on improper purpose, proof that this purpose was a substantial or motivating factor requires the State to prove by a preponderance that it would have taken materially the same action without it.
+
+**Operative remedy or transition:** Merits dismissal affirmed and injunction denied. Texas may retain S172.
+
+**Treatment of earlier authority:** *Voinovich* supplies the justification requirement above ten percent. *Montiel* governs smaller deviations and the separate purpose inquiry.
+
 ### Population bases for representative districts
 
 #### Chen v. City of Houston
@@ -2834,6 +3076,8 @@ For the Article II holding, see this case, No. 00-949, December 12, 2000, under 
 
 **Proposition-level authority:** Stevens's unanimous opinion of the Court.
 
+**Current-force modification:** *Evenwel* extends the resident-population rule to state legislative districts. A State may equalize representation of residents without also equalizing eligible voters even if both are feasible. Exclusive use of eligible voters remains open.
+
 **Material application:** Houston's 8.63-percent maximum total-population deviation supplies neither a requirement to substitute citizen voting-age population nor immunity from every constitutional claim. Deviation is measured after choosing the legally permissible population base; preclearance does not decide the constitutional question.
 
 **Limits and questions not reached:** The ruling does not require total population universally, approve another proposed denominator, or decide the separate racial-gerrymandering claim. Intentional exclusion and independently established dilution remain distinct; no demographic or alternative-map finding is made.
@@ -2841,6 +3085,57 @@ For the Article II holding, see this case, No. 00-949, December 12, 2000, under 
 **Operative remedy or transition:** The Fifth Circuit is affirmed on the accepted population-base claim; no redistricting, demographic hearing or election relief is ordered.
 
 **Treatment of earlier authority:** Reynolds v. Sims and Avery v. Midland County supply districting equality without compelling an eligible-voter denominator. Burns v. Richardson preserves permissible population choices. Voinovich v. Quilter governs deviations within the legally relevant measure, without categorical protection below ten percent. United States Department of Commerce v. Montana preserves review despite legislative choice, without transferring its interstate-allocation holding to intrastate districts. Easley v. Cromartie and Smallwood v. Cromartie remain distinct racial-districting authority.
+
+**Later-authority backlinks:** *Evenwel v. Abbott*, No. 14-940, April 4, 2016, on [the population base for a state legislature](../HOLDINGS.md#resident-population-and-eligible-voters-in-state-legislative-districts).
+
+### Partisan use of unequal district populations and independent justification
+
+#### Harris v. Arizona Independent Redistricting Commission — planwide proof and the disputed transfer
+
+**Docket or dockets:** No. 14-232.
+**Decided:** April 20, 2016.
+
+See also [the voters’ standing to contest the transfer](../HOLDINGS.md#personal-loss-of-representation-from-a-population-transfer) under Federal Courts: Justiciability and [the panel requirement and route of appeal](../HOLDINGS.md#direct-appeal-after-trial-of-unequal-legislative-representation) under Federal Courts, *Harris v. Arizona Independent Redistricting Commission*, No. 14-232, April 20, 2016.
+
+##### What must voters prove when they claim that partisan ends explain unequal district populations?
+
+**Holding:** The Fourteenth Amendment forbids deliberate dilution of representation through unequal populations to advantage a party. If voters prove by a preponderance that such weighting substantially motivated the allocation, the State must prove by a preponderance that lawful reasons independently would have produced materially the same allocation.
+
+**Proposition-level authority:** Justice Thomas’s unanimous Part II.
+
+**Material application:** Add the largest percentage above ideal population to the magnitude of the largest percentage below. A spread exceeding ten percent requires justification. Below ten percent the spread alone is insufficient, but arbitrary or discriminatory weighting remains open to proof. Arizona’s spread was 8.8 percent using a common resident population.
+
+**Limits and questions not reached:** Political awareness and a preference for particular candidates alone do not establish use of unequal numbers. Improper weighting need neither predominate nor motivate every commissioner. Predominant lawful reasons or reasons supporting some adjustment do not establish independent causation. Historical findings receive clear-error review. Allocation of proof receives independent review.
+
+**Treatment of earlier authority:** *Reynolds* and *Voinovich* require population comparison distinct from voting-rights compliance. *Evenwel* permits the resident measure. *Montiel* governs size and proof, incorporating substantial motivation under *Arlington Heights* and independent causation under *Mt. Healthy*. Voters need not also show the practical impairment of political organization or electoral opportunity at issue in *Vieth* and *League of United Latin American Citizens*.
+
+##### Did the ten benchmark adjustments and the plan generally withstand review?
+
+**Holding:** Good-faith efforts to meet a binding preclearance duty may justify reasonable population differences. The evidence supported that explanation for adjustments in the ten districts.
+
+**Proposition-level authority:** Justice Thomas’s unanimous Part III.
+
+**Independent alternative holding:** Failure to connect deliberate partisan weighting to the benchmark changes independently defeats the broader challenge despite the trial court’s erroneous focus on predominant motive.
+
+**Proposition-level authority for alternative holding:** Justice Thomas’s unanimous Part III.
+
+**Material application:** Bipartisan support, professional advice about threatened minority electoral ability and the adjustments themselves supported the compliance findings. The aggregate partisan pattern did not establish the prohibited means.
+
+**Operative remedy or transition:** Affirmed as to the general challenge and all ten benchmark adjustments.
+
+**Treatment of earlier authority:** *Shelby County* upheld the §4(b) coverage formula. Section 5 required Arizona to establish absence of discriminatory purpose and preserve practical minority ability to elect against the lawful benchmark. Reliable crossover and coalition support count. Influence alone cannot replace lost electoral ability. No fixed percentages or identical lines are mandatory. *Montiel* leaves the constitutional burden distinct.
+
+##### What findings are required for the McNulty transfer involving Districts 8, 11, 12 and 16?
+
+**Holding:** The panel must determine whether partisan use of unequal population substantially motivated this transfer and, if so, whether Arizona independently would have made materially the same allocation. The plan’s principal purpose cannot resolve either inquiry.
+
+**Proposition-level authority:** Justice Thomas’s Part IV, joined in full by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. All nine agree on the evidence, vacatur, the State’s burden once triggered and the conditional remedy. The eight Associates require a finding on the voters’ initial showing.
+
+**Material application:** McNulty and Herrera favored improving Democratic prospects in District 8 before the compliance explanation emerged. The decisive third vote followed counsel’s concern about District 26. District 8 appeared in the federal submission but ultimately lacked designation as an ability-to-elect district. Altering which people vote together differs from diminishing anyone’s voting weight. The chair’s genuine concern alone cannot explain the two other necessary votes or the particular lines.
+
+**Operative remedy or transition:** Vacated only as to this order. Keep the plan in operation during remand. Preserve supported findings and use the existing maps, testimony and order history. Enter judgment for Arizona if the voters fail their initial burden or Arizona establishes its defense. Otherwise, including an even balance of proof on the defense, grant timely prospective relief limited to the inequality and necessary adjoining changes. Allow the Commission the first practical opportunity to propose lawful lines subject to population requirements and preclearance of covered changes.
+
+**Treatment of earlier authority:** Under Rule 52 and *Pullman-Standard*, the trial court must choose among permissible factual inferences.
 
 ### Population equality and combined districting objectives in congressional maps
 
@@ -3045,6 +3340,84 @@ For Schrader v. Blackwell, December 10, 2001, concerning the continuing controve
 - Timmons v. Twin Cities Area New Party, No. 95-1608: its rule requiring meaningful official recognition of a qualified party's genuine nomination is distinguished because the party here lacked recognition; its treatment of a genuine nomination as central association informs the burden.
 - Norman v. Reed, 502 U.S. 279: its protection of authorized party identity and independently established support supports the weight given to the verified nomination; party-recognition thresholds remain.
 - Tashjian v. Republican Party of Connecticut, 479 U.S. 208, and Eu v. San Francisco County Democratic Central Committee, 489 U.S. 214: associational protection supports a truthful designation, without compelling every requested ballot format.
+
+### Time allowed to demonstrate continuing party support
+
+#### Green Party of Tennessee v. Hargett — duration of recognition
+
+**Docket or dockets:** Sixth Circuit No. 14-5435.
+**Decided:** April 13, 2016.
+
+See also [review of the expiration rule and the present oath requirement](../HOLDINGS.md#review-of-recurring-expiration-of-party-status-and-a-compulsory-oath) under Federal Courts: Justiciability and [the sworn disclaimer of advocacy and affiliation](../HOLDINGS.md#party-nomination-conditioned-on-disavowal-of-advocacy-and-affiliation) under First Amendment, *Green Party of Tennessee v. Hargett*, Sixth Circuit No. 14-5435, April 13, 2016.
+
+##### May Tennessee give newly recognized parties only the rest of the calendar year to meet the continuing vote requirement?
+
+**Holding:** Equal protection bars Tennessee from giving new parties substantially less time than established parties to meet the same vote threshold without adequate justification. Tennessee failed to show a substantial relationship between the disparity and its important interests in orderly ballots and continued electoral support.
+
+**Proposition-level authority:** Part II of Justice Breyer’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** The opportunity to petition again did not cure the substantial loss of chances to nominate, organize and qualify over a full cycle. Under Tenn. Code Ann. §§2-1-104(a)(23) and 2-13-107(f), registered voters’ signatures equal to at least 2.5 percent of the last gubernatorial vote secure the remaining primaries and general elections that calendar year. Section 2-1-104(a)(30) credits a statewide party if any statewide candidate in the preceding four calendar years drew at least five percent of the votes cast for governor in the latest gubernatorial election. That election supplies the denominator. Neither differences between signatures and votes nor administrative needs explained the disparity in time.
+
+**Operative remedy or transition:** Injunction affirmed. Give the Green and Constitution Parties, when otherwise qualified, equal opportunity under the four-year measure unless lawfully replaced. The separate vacatur for further proceedings on First Amendment access and retention and the fee ruling stand.
+
+**Treatment of earlier authority:** *Anderson*, *Burdick* and *Cartwright* require justification proportionate to the practical burden throughout the electoral system. *Timmons* and *Green Party of New York* recognize the value of official nomination and organization. *Jenness* and *Stein* permit distinct routes to initial qualification. *Blackwell* addressed a severe entry deadline and *Rubin* equal opportunity under a common ranking rule.
+
+### Presidential party qualification and identification of petition nominees
+
+#### Stein v. Alabama Secretary of State — statewide recognition and accurate nominee identification
+
+**Docket or dockets:** Eleventh Circuit No. 13-15556.
+**Decided:** October 27, 2015.
+
+See also [review after the presidential election](../HOLDINGS.md#recurrence-of-party-qualification-and-nominee-identification-burdens) under Federal Courts: Justiciability, *Stein v. Alabama Secretary of State*, Eleventh Circuit No. 13-15556, October 27, 2015.
+
+##### Does the difference between party and independent routes invalidate Alabama’s system on its face?
+
+**Holding:** The First and Fourteenth Amendments permit distinct routes for statewide recognition and individual ballot access when each is justified in the system as a whole. An easier independent route alone cannot invalidate the party rules. A defect confined to identification of a genuine nominee calls for relief confined to that application.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, unanimous.
+
+**Operative remedy or transition:** The Court independently reviewed the cross-motions for summary judgment and affirmed rejection of facial relief.
+
+**Treatment of earlier authority:** *Anderson* and *Burdick* weigh actual burdens across the system against precise state needs, including the national character of presidential choice. Under *Cartwright*, severe burdens require narrow tailoring to a compelling interest, substantial burdens require a demonstrated substantial relation to an important objective, and important regulatory interests ordinarily justify reasonable nondiscriminatory burdens without proof of past disorder. *Rednour* permits distinct showings of organizational and individual support.
+
+##### Did the combined March deadline and signature requirement unduly burden statewide recognition on this record?
+
+**Holding:** For parties lacking 20% of the vote for any statewide office at the preceding general election, Alabama could require signatures of registered voters equal to 3% of the last gubernatorial vote by the March primary on this proof. The ordinary burden shown was justified by demonstrating statewide support and allowing advance verification of large petitions.
+
+**Proposition-level authority:** Part III of Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Kagan and Kruger.
+
+**Material application:** Moving the deadline from June to March 13 in 2012 required 44,828 signatures earlier in the national campaign. Collection could start the preceding year without a nominee. One early organizer qualified. The challengers offered little evidence about volunteer collection or the difference a later date would make. Officials used March through June for party verification and June through September for independents.
+
+**Limits and questions not reached:** An independent candidacy does not replace collective nomination. The challengers could show substantial impairment without proving impossibility or undertaking a failed drive. One early success did not settle the burden on later organizers. Alabama need not prove March the latest workable date.
+
+**Operative remedy or transition:** Summary judgment for Alabama on statewide qualification affirmed, 7–2.
+
+**Treatment of earlier authority:** *Cartwright* accepted cumulative allegations at dismissal. Here evidence was required. *Blackwell* involved closure the preceding November with a mandatory primary, and *Wood* a June Senate deadline on a fuller record. Neither fixes a preferred date or percentage.
+
+##### May the ballot describe genuine party nominees who qualified individually only as independent?
+
+**Holding:** On a ballot that prints party labels, compulsory independent identification of a genuine petition-qualified nominee imposes a real but less than severe burden requiring substantial justification tied to that restriction. Lack of statewide recognition and the timetable for checking signatures do not explain withholding accurate information about the nomination.
+
+**Proposition-level authority:** Part IV of Roberts’s opinion, joined by all except Thomas, including Stone-Zsela.
+
+**Material application:** Jill Stein and Gary Johnson each met the September requirement of 5,000 signatures and obtained a party nomination. Campaigning and ballot access left the official description of both as independent uncorrected.
+
+**Limits and questions not reached:** Alabama may verify the nomination, explain the qualification route, distinguish a nominating association from a recognized party and reject misleading wording. Identification carries no further statewide party privileges.
+
+**Treatment of earlier authority:** *Timmons* explains the importance of a qualified party’s choice. *Schrader* governs truthful identification where the candidate alone has qualified.
+
+##### What further determination is required before prospective relief on designation?
+
+**Holding:** Proof of the two misdescriptions and failure of the two asserted justifications require further consideration of the declaration’s scope. The court must resolve genuine issues of verification and wording and whether any demonstrated administrative or effective-governance need substantially justifies the restriction as applied.
+
+**Proposition-level authority:** Part V of Roberts’s opinion, joined by Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** Vacated and remanded on designation alone. The District Court must confine any prospective declaration to the recurring injury proved, leaving truthful wording to Alabama. The 2012 election remains closed.
+
+**Material judgment:** Seven joined vacatur. Stone-Zsela voted for reversal and an immediate declaration and Thomas for affirmance.
+
+**Treatment of earlier authority:** *Schrader* leaves implementation to the remedy stage. *Blackwell* limits prospective relief to the recurring injury.
 
 ### Advance casting and the federal final-selection date
 
@@ -4485,6 +4858,79 @@ See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether
 
 **Treatment of earlier authority:** *McIntyre* protects anonymous individual political leaflets. *McConnell* permits source identification on paid, candidate-specific broadcasts.
 
+### Financing electioneering communications from pooled and segregated funds
+
+#### Van Hollen v. FEC — coverage, contributor identification and protection against exposure
+
+**Docket or dockets:** D.C. Circuit Nos. 15-5016 and 15-5017.
+**Decided:** March 22, 2016.
+**Companion or consolidated matters:** Both appeals concern the Commission’s 2007 rule on contributor identification.
+
+See also [informational standing and independent appellate interests](../HOLDINGS.md#denial-of-electoral-financing-information-by-a-final-commission-rule) under Federal Courts: Justiciability and [statutory authority, the independent defect in explanation and vacatur](../HOLDINGS.md#authority-and-reasons-for-narrowing-electioneering-disclosure) under Administrative Law, *Van Hollen v. FEC*, D.C. Circuit Nos. 15-5016 and 15-5017, March 22, 2016.
+
+##### What communications and disbursements trigger reporting under 52 U.S.C. §30104(f)?
+
+**Holding:** Section 30104(f)(3) reaches broadcast, cable and satellite messages identifying a federal candidate during the 60 days preceding a general, special or runoff election. The period is 30 days for a primary, preference election, nominating convention or caucus. House and Senate messages must be receivable by at least 50,000 people in the relevant district or State. Public distribution after aggregate direct production or airing costs exceed $10,000 in a calendar year triggers reporting within 24 hours of the disclosure date. Each further aggregate exceeding $10,000 triggers another report. An executed purchase commitment may count before payment.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part II.
+
+**Limits and questions not reached:** Exclude news, commentary and editorials carried by facilities outside candidate, political committee or party ownership or control, communications already classified as expenditures or independent expenditures, qualifying forums or debates and promotions devoted solely to those events by or for their sponsors.
+
+**Treatment of earlier authority:** *McConnell* supplies the coverage and reporting triggers. *Wisconsin Right to Life* leaves reporting and sponsor identification in force when treasury funds may pay for legislative appeals.
+
+##### Which contributors and transactions must a corporation or labor organization report?
+
+**Holding:** Identify each source of qualifying contributions totaling at least $1,000 from January 1 of the preceding year through the disclosure date. Under §30104(f)(2)(E), count only contributors to the paying account if all deposits come directly from individual citizens, nationals or lawful permanent residents for electioneering communications, even if the account pays other expenses. Under (F), other financing requires identification of qualifying contributors to the spender, including unrestricted or pooled support without designation for an advertisement or for electioneering communications generally.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Parts II–III.
+
+**Material application:** Reports identify the spender, directors or controllers of the activity, records custodian, principal place of business, payments over $200, recipients, candidates and elections. Speakers must keep records and meet deadlines. In contested enforcement the enforcing authority bears the ordinary burden of proving statutory coverage.
+
+**Limits and questions not reached:** Apply §30101(8), including applicable electoral purpose, restrictions on gifts and statutory exclusions. A gift to influence a federal election need not specify the means. Ordinary commercial receipts and other noncontributions are excluded. Political activity of the recipient or customer, shareholder, employee or member status alone proves no contribution. Section 30104(c)(2)(C) separately addresses independent expenditures.
+
+**Treatment of earlier authority:** *McConnell* distinguishes account and spender financing. *Citizens United* applies that distinction without an advertisement earmark. The same statutory division forecloses requiring a purpose to fund the category under (F).
+
+##### Does freedom of association require an exemption for contributors who lacked a purpose to fund electioneering communications?
+
+**Holding:** Lack of an electioneering purpose supplies no categorical exemption. Under exacting scrutiny the government must show a substantial relationship between each disclosure and a sufficiently important interest. Its justification must match the actual speech, privacy and association burdens. Identifying sources of pooled electoral financing can independently inform voters without implying endorsement, bribery or coordination. Apply transaction requirements and exclusions objectively and impartially. Status or participation in debate alone cannot trigger disclosure.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part V.
+
+**Limits and questions not reached:** A challenge to justification requires no threat. Objection or lack of consent alone creates no exemption. For individual relief the claimant must establish that threats, harassment or reprisals are reasonably probable or show another concrete burden on association disproportionate to the informational benefit. Evidence concerning similarly situated people may suffice. Give effective protection, including lawful redaction or exemption, confined to affected people and information. Government still must justify disputed remaining exposure. Routine uncontested reports need no individual findings.
+
+**Treatment of earlier authority:** *Buckley*, *McConnell* and *Citizens United* preserve voter information and relief for demonstrated injury. *Real Truth* requires impartial application. *Harris* separates justification from reprisals. *Brown* and *Doe v. Reed* support relief for probable retaliation or comparable concrete burdens. *Keating* permits tracing pooled support of a dedicated electoral association. The candidate and referendum decisions in *McKee* and Hawaii’s *A-1 A-Lectrician* retain their distinct transaction limits protecting unrelated support. Where purpose matters, designation, solicitation, circumstances or use may establish it without written earmarking. *McIntyre* concerns anonymous individual leaflets and *Sorrell* a selective commercial restriction on prescribing data.
+
+### Disclosure of unrestricted gifts financing public voter guides
+
+#### Delaware Strong Families v. Attorney General of Delaware — identifying contributors and preliminary relief
+
+**Docket or dockets:** Third Circuit No. 14-1887.
+**Decided:** May 10, 2016.
+
+See also [pre-enforcement review and recurrence](../HOLDINGS.md#recurring-disclosure-duties-for-a-planned-online-voter-guide) under Federal Courts: Justiciability, *Delaware Strong Families v. Attorney General of Delaware*, Third Circuit No. 14-1887, May 10, 2016.
+
+##### May Delaware require identification of donors who gave unrestricted funds to this publisher?
+
+**Holding:** On the preliminary record, Delaware satisfied the First Amendment by showing a substantial relationship between identifying contributors who gave more than $100 during the election period, including unrestricted gifts, and the sufficiently important interest in informing voters who finances electoral communications. Sections 8002 and 8031 of the Delaware Elections Disclosure Act may require this publisher to report within 24 hours when covered expenditures exceed $500 in that period.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, joined by Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** The publisher, neither a party nor a candidate committee, planned to identify candidates to their electorate online within 60 days before the general election. Its public comparison fell outside the exceptions for internal membership communications, qualifying press or commentary and candidate forums or their promotion. Modest sums could reach Delaware voters. Unrestricted support could pay for recurring guides or free other funds, even if those other funds paid the bill. Full names, mailing addresses and aggregate gifts identify sources. Contribution dates and amounts relate to the reporting period.
+
+**Limits and questions not reached:** Fit may be contested without proof of retaliation. A reasonable probability of threats, harassment or reprisals, including proof concerning similarly situated people, or another concrete disproportionate burden calls for protection fitted to the risk and remaining public benefit. No such showing was made.
+
+**Treatment of earlier authority:** *Clifton* distinguishes protected questioning of candidates from expenditures to circulate their answers. Under *Citizens United*, a spending report can reach communications without express advocacy. The report here requires no predominant electoral purpose. The narrower gift categories in the candidate and referendum decisions in *McKee* remain specific to Maine. *Van Hollen* rejects a universal earmarking requirement and *Real Truth About Abortion* preserves individualized protection.
+
+##### Was the publisher entitled to interim protection for unrestricted contributors?
+
+**Holding:** The failure to show likely success defeats preliminary relief. Even crediting a likely irreversible loss of privacy, withholding material financing information when voters could use it weighed against relief in the balance of harms and the public interest.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, joined by Breyer, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** Third Circuit affirmed. Reporting remains enforceable pending final adjudication in the District Court.
+
+**Treatment of earlier authority:** *Winter* requires likely success, likely irreparable injury before judgment, favorable equities and consistency with the public interest.
+
 ### Separate political funds for independent candidate expenditures in Montana
 
 #### American Tradition Partnership, Inc. v. Bullock, 567 U.S. 516 (2012)
@@ -4536,6 +4982,39 @@ See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether
 **Limits and questions not reached:** The protected gifts must come from the individuals’ own resources and be accounted for and used independently. The holding leaves intact lawful attribution, disclosure, segregation, earmarking and coordination rules. Institutional treasury transfers, reimbursements, compelled gifts, candidate earmarks and coordinated payments fall outside the ruling.
 
 **Treatment of earlier authority:** *Buckley v. Valeo* and *Day v. Holahan* require a closely fitted justification for limiting contributions for collective advocacy. *Colorado Republican* distinguishes independent expression from candidate-directed activity. *Citizens United* and *American Tradition Partnership* preserve justified separation of commercial funds when voluntary political channels remain available. *Preston v. Leake* concerns direct candidate contributions. For the plaintiff-specific permanent injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whom-must-the-injunction-protect-when-wisconsins-aggregate-contribution-ceiling-injures-the-recipient-pac).
+
+### Contribution limits on commonly managed political funds
+
+#### Vermont Right to Life Committee, Inc. v. Sorrell — evasion through shared expenses and the receipts limit
+
+**Docket or dockets:** Second Circuit No. 12-2904.
+**Decided:** November 23, 2015.
+
+See also [continuing injury under Act 90](../HOLDINGS.md#continuing-limits-on-committee-receipts-under-a-replacement-statute) under Federal Courts: Justiciability, *Vermont Right to Life Committee, Inc. v. Sorrell*, Second Circuit No. 12-2904, November 23, 2015.
+
+##### When may a State limit receipts of a commonly controlled fund designated for independent spending?
+
+**Holding:** To regulate a commonly controlled operation on this ground, the State must identify an actual financing arrangement through which unrestricted gifts can evade a valid candidate contribution limit. A receipts ceiling must closely fit that sufficiently important interest and leave donors meaningful room to act together through their chosen recipient.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion, unanimous.
+
+**Limits and questions not reached:** Policy agreement, shared sponsorship or access to candidates alone is insufficient. The State may act before a completed exchange and need not use the least restrictive imaginable measure.
+
+**Treatment of earlier authority:** *Buckley* distinguishes donations from a speaker’s expenditures. *Day* protects effective pooling and *McCutcheon* requires a demonstrated route for concentrating candidate support and a close fit. *Barland* protects separately accounted voluntary gifts confined to independent advocacy absent a demonstrated route to candidate funds.
+
+##### Could Vermont treat the two committees as one recipient despite separate accounts?
+
+**Holding:** Vermont may apply its $4,000 per-source, per-election-cycle ceiling while common decision-makers with full campaign information can allocate shared costs to the spending fund and thereby free restricted money for candidate contributions. The actual movement of expense money supported that finding even without a direct candidate payment from the spending account.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion, joined by Stone-Zsela, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Separate books, a binding charter and even exact reimbursement of one expense left control over future allocations intact. Donor numbers and independent expenditures remained unlimited, allowing meaningful pooling.
+
+**Limits and questions not reached:** Under 17 Vt. Stat. Ann. §§2901(10) and 2941(a)(4), the exemption requires a nonparty organization wholly independent of candidates, making no contributions to candidates, committees or parties and no related expenditures, without a close relationship to a party or to a committee making candidate contributions or related expenditures. The challenge concerned coverage.
+
+**Operative remedy or transition:** Denial of prospective relief affirmed, 7–2. Act 90 governs receipts while this common operation continues.
+
+**Treatment of earlier authority:** *Russell v. Burris* permits a fitted limit addressing a proven means of financing candidate support. Unlike *Barland*, financial control reached common expenses. Under *Randall*, the cumulative restrictions here leave substantial room for advocacy.
 
 ### Aggregate federal contribution limits for candidates and committees
 
@@ -4801,6 +5280,35 @@ For this decision’s other questions, see [Prospective relief follows the commo
 **Treatment of earlier authority:** Burdick supplies the actual-burden inquiry; Cartwright gives substantial burden an independent important-objective and substantial-fit requirement. Norman connects support requirements to the specific function, and Timmons requires an actual link to claimed electoral stability. Belitskus retains its distinct inability-to-pay application.
 
 For the interim-protection and common-policy remedy holdings in Green Party, Second Circuit No. 03-7679, decided June 23, 2005, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#interim-political-enrollment-protection-and-the-common-policy-cure).
+
+### Preferential display of parties on a voter registration form
+
+#### Arizona Libertarian Party v. Reagan — affiliation and preprinted boxes
+
+**Docket or dockets:** Ninth Circuit No. 13-16254.
+**Decided:** June 24, 2016.
+
+See also [standing to challenge the form](../HOLDINGS.md#prospective-challenges-to-unequal-party-display-on-a-registration-form) under Federal Courts: Justiciability, *Arizona Libertarian Party v. Reagan*, Ninth Circuit No. 13-16254, June 24, 2016.
+
+##### How must a State justify giving some parties greater visibility on its registration form?
+
+**Holding:** Under the First and Fourteenth Amendments the parties must show the practical burden on affiliation in the full registration system. The State must explain the interests actually served by the distinction and why they justify that burden. Challengers need not negate all conceivable grounds for preferring the two leading parties. Protecting the leading parties’ competitive position cannot justify it.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion of the Court, unanimous.
+
+**Treatment of earlier authority:** *Anderson* and *Burdick* require examination of the asserted interests and how far they require the restriction. Under *Cartwright*, a severe restriction must be narrowly tailored to a compelling interest. A substantial burden, even where association remains possible, requires a demonstrated substantial relationship to an important objective. Important administrative interests ordinarily justify reasonable, nondiscriminatory rules imposing ordinary burdens without proof of past disorder.
+
+##### May Arizona print boxes for the two largest parties and require other affiliations to be written in?
+
+**Holding:** Arizona may use box 14 under §16-152(A)(5). The written option produces the same recorded affiliation usable for party organizing. More legible choices and fewer transcription errors justify the modest extra effort and reduced visibility here.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** Even drawing reasonable inferences for the challengers on independent review of summary judgment, the two printed options covered about two thirds of existing registrations. The short line and suggestion of official preference mattered even without a count of lost voters. The record showed no failure to record a valid choice, practical loss of access to the rolls or material impairment of enrollment. Other channels cannot excuse disregard of a valid entry.
+
+**Operative remedy or transition:** Summary judgment for Arizona affirmed. Equal presentation was denied and existing registrations stand.
+
+**Treatment of earlier authority:** *Green Party of New York State* protected organizing records against deletion or refusal. Unlike the ineffective alternative in *Lubin*, writing in a name here accomplishes the voter’s objective.
 
 ### Registration, polling requirements and preclearance of a new voting practice
 

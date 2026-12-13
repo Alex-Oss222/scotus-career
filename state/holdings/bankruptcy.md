@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Bankruptcy
 
@@ -364,6 +364,34 @@
 - In re Bundles, 856 F.2d 815 (7th Cir. 1988): supports attention to the transaction's circumstances; no wholesale adoption of a formal presumption or every part of its method.
 - Durrett v. Washington National Insurance Co., 621 F.2d 201 (5th Cir. 1980): does not supply a controlling minimum percentage.
 - In re Madrid, 21 B.R. 424 (BAP9 1982), and In re Winshall Settler's Trust, 758 F.2d 1136 (6th Cir. 1985): their conclusive regular-foreclosure approach cannot govern the federal value issue after this decision.
+
+### Municipal debt adjustment in Puerto Rico
+
+#### Puerto Rico v. Franklin California Tax-Free Trust / Acosta-Febo v. Franklin California Tax-Free Trust
+
+**Docket or dockets:** Nos. 15-233 and 15-255.
+**Decided:** June 13, 2016.
+**Companion or consolidated matters:** The two petitions concern the same compulsory adjustment scheme under Puerto Rico’s Recovery Act.
+
+See also [the bondholders’ present injury before default](../HOLDINGS.md#present-impairment-of-a-contingent-remedy-for-bondholders) under Federal Courts: Justiciability, *Puerto Rico v. Franklin California Tax-Free Trust / Acosta-Febo v. Franklin California Tax-Free Trust*, Nos. 15-233 and 15-255, June 13, 2016.
+
+##### Can Puerto Rico authorize a chapter 9 case or bind dissenting creditors to a local composition?
+
+**Holding:** Under 11 U.S.C. §§101(52) and 109(c)(2), Puerto Rico cannot supply the specific state authorization that a municipality needs to become a chapter 9 debtor, directly by law or through an empowered officer or organization. Puerto Rico remains a State under §903(1), which denies a local adjustment of municipal debt binding force against any creditor who has not consented.
+
+**Proposition-level authority:** Justice Kagan’s Part II, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts and Kruger in both cases.
+
+**Limits and questions not reached:** Puerto Rico retains control over its instrumentalities and their expenditures. Agreements may bind creditors by actual assent under applicable law. Fiscal necessity cannot confer eligibility or substitute for assent. Independent constitutional objections fell outside the grant.
+
+**Operative remedy or transition:** Both judgments affirmed. The permanent injunction bars confirmation or enforcement of the Recovery Act’s compulsory adjustments against dissenters.
+
+##### Does the bar on compulsory local adjustment operate outside a federal case?
+
+**Holding:** Section 103(f) confines administration of chapter 9 to cases under that chapter. Section 903(1) governs what a local proceeding can accomplish even when no federal case is pending or possible.
+
+**Proposition-level authority:** Justice Kagan’s Part III, joined by Kennedy, Thomas, Breyer, Roberts and Kruger.
+
+**Treatment of earlier authority:** The federal restriction supersedes *Faitoute*’s acceptance of local compositions binding dissenters under prior law. *Puerto Rico v. Sánchez Valle* concerns the source of prosecutorial power for double jeopardy. The Code supplies its own definition of State.
 
 ### Bond execution and bankruptcy restraints
 
@@ -1505,6 +1533,53 @@ For Hood, No. 02-1606, decided May 17, 2004, the discharge-jurisdiction and inde
 **Proposition-level authority:** The same five-Justice opinion of the Court.
 
 **Treatment of earlier authority:** Lamie preserves the distinct work of the enacted provisions. Rash's valuation requirement and Nobelman's particular mortgage protection retain their separate operation.
+
+### Actual fraud by transfer and the source of a personal debt
+
+#### Husky International Electronics, Inc. v. Ritz
+
+**Docket or dockets:** No. 15-145.
+**Decided:** May 16, 2016.
+
+##### Can actual fraud under 11 U.S.C. §523(a)(2)(A) occur without a misrepresentation?
+
+**Holding:** A transfer made with actual intent to hinder, delay or defraud creditors can constitute actual fraud without a false statement or creditor reliance. Insolvency and inadequate consideration alone may show constructive fraud but cannot substitute for fraudulent intent.
+
+**Proposition-level authority:** Part I of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Those eight reversed the Fifth Circuit’s representation requirement.
+
+**Limits and questions not reached:** Subparagraph (A) excludes statements concerning the financial condition of the debtor or an insider. Subparagraph (B) requires a materially false writing on that subject, reasonable reliance by the creditor and proof that the debtor caused its making or publication with intent to deceive.
+
+**Treatment of earlier authority:** *Field* still requires actual, individually justifiable reliance for fraudulent inducement. Known or personally obvious falsity defeats justification, and a warning encountered can require inquiry despite the absence of a general investigative duty. *Rembert* governs deceit about a cardholder’s intent to repay.
+
+##### What connection between the transfer and the debt must the creditor establish?
+
+**Holding:** The creditor must prove by a preponderance that the fraud procured money, property, services or an extension, renewal or refinancing of credit and that the debtor owes an enforceable obligation arising from that acquisition. The exception reaches all such liability, even above the value obtained.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Later dissipation alone cannot transform an existing sales debt. Receipt of diverted corporate funds can itself supply the acquisition, and the unpaid sales price can measure a new personal debt arising from it.
+
+**Treatment of earlier authority:** *Grogan* supplies the burden of proof. *In re Cohen* governs the extent of connected liability. *Archer* requires tracing the enforceable debt to its origin despite a change of form. Both decisions retain the reliance requirement for inducement.
+
+##### When does another entity’s receipt of the assets support an exception to an individual debtor’s discharge?
+
+**Holding:** A participant receiving diverted property with fraudulent intent can incur a debt for that acquisition. If a third party receives it, the creditor must establish an actual acquisition for which applicable law holds the debtor responsible through participation in the fraud or legal attribution. Directing the transfer or controlling the recipient alone cannot establish personal receipt.
+
+**Proposition-level authority:** Part III of Justice Kruger’s opinion of the Court, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Texas law controls personal liability to Husky. Federal law separately requires a connection between that debt and the fraudulent acquisition.
+
+##### Did the findings compel judgment against Ritz?
+
+**Holding:** The findings permitted competing inferences about fraudulent intent, attribution and personal benefit. Disbelief of Ritz’s account could not itself establish attribution. Loss and a transfer to an affiliated company did not establish the principal beneficiary.
+
+**Proposition-level authority:** Part IV of Justice Kruger’s opinion of the Court, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Those seven directed further adjudication.
+
+**Material application:** While Chrysalis was insolvent, Ritz directed transfers exceeding $1.1 million to entities he controlled without reasonably equivalent value. Husky’s loss was $163,999.38. Under the disputed Texas Business Organizations Code §21.223(b) theory, Husky must show that Ritz used the corporation to commit actual fraud against Husky chiefly to benefit himself directly.
+
+**Operative remedy or transition:** Remanded, 7–2. The Fifth Circuit must address preserved Texas grounds and defenses, intent, acquisition, attribution and the origin and amount of any personal debt, returning necessary factfinding to the bankruptcy court.
+
+**Treatment of earlier authority:** As in *Field*, findings bearing on the proper inquiry do not dispense with application of the correct standard.
 
 ### Education-loan discharge for undue hardship
 

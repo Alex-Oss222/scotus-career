@@ -1,10 +1,29 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Constitutional Structure
+
+### Legislation changing execution law for one pending dispute
+
+#### Bank Markazi v. Peterson — legislative and judicial power
+
+**Docket or dockets:** No. 14-770.
+**Decided:** April 20, 2016.
+
+See also [the property, judgments and competing interests covered by §8772](../HOLDINGS.md#execution-on-restrained-new-york-assets-beneficially-owned-by-iran) under Federal Courts: Immunities and Remedies, *Bank Markazi v. Peterson*, No. 14-770, April 20, 2016.
+
+##### May Congress change execution law for a designated pool of assets in a single pending case?
+
+**Holding:** Article III permits Congress to alter substantive execution rights in one identified pending proceeding while leaving interpretation, determination of interests and independent application of the new rule to the courts. Specificity and a predictable result bear on whether Congress itself adjudicated the dispute, but naming the litigation creates no distinct standard of scrutiny.
+
+**Proposition-level authority:** Justice Ginsburg’s Parts I and II, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Kagan and Kruger. In Part III Kennedy, Ginsburg, Breyer, Kagan and Kruger also rely on Congress’s authority over attachment of foreign sovereign property. That consideration supplies no exception to Article III.
+
+**Material application:** Section 8772 changed which assets held through intermediaries could satisfy judgments. The court retained power to withhold some or all of the fund on the evidence of ownership and competing interests. Congress could not direct a finding of ownership through a merely nominal inquiry. The underlying liability and damages judgments remained final.
+
+**Treatment of earlier authority:** *Klein* prohibits dictating results under unchanged law. *Robertson* permits a genuine substitution of law, here confined to specified assets in one proceeding. *Plaut* protects final judgments and *Miller v. French* distinguishes regulation of continuing enforcement.
 
 ### Congressional amendment of law governing pending litigation
 
@@ -18,6 +37,8 @@
 **Holding:** Section 318(b)(6)(A) substitutes compliance with §318(b)(3) and (b)(5) for satisfaction of the requirements under MBTA, NEPA, NFMA, FLPMA and OCLA identified in the pending timber disputes, while leaving actual compliance for courts to decide. That express substantive amendment is effective although enacted in an appropriations statute and does not violate Article III on the ground decided below.
 
 **Proposition-level authority:** Thomas's unanimous opinion of the Court, supported by all nine Justices; all nine Justices adopt the changed-law holding.
+
+**Current-force modification:** *Bank Markazi* resolves the targeting question for legislation changing execution rights in a single pending proceeding over identified assets. Even a predictable result is permissible if the new rule leaves interpretation, ownership and application for independent judicial decision. The protection of final judgments remains intact.
 
 **Limits and questions not reached:** The holding concerns the Northwest Timber Compromise’s covered sales and fiscal-year 1990 framework, with continued application to covered sales contracts; it does not find any sale compliant. The sixteen enjoined Forest Service sales sustain the controversy; the apparently moot BLM branch supplies no separate merits disposition. Klein’s full reach, the unraised challenge to narrowly targeted legislation, and final-judgment reopening remain undecided.
 
@@ -34,7 +55,7 @@
 
 <a id="morgan-stanley--co-v-pacific-mutual-life-insurance-co"></a>
 
-**Later-authority backlinks:** Morgan Stanley & Co. v. Pacific Mutual Life Insurance Co., decided May 23, 1994, and affirmed by an equally divided Court without opinion, establishes no precedent and leaves open the final-judgment question expressly reserved in Robertson. Plaut v. Spendthrift Farm, Inc., decided April 18, 1995, answers that question for completed private judgments: Article III protects the conclusive disposition of a private case once its judgment has become final through the ordinary judicial process, and Congress may not, solely by changing the law previously applicable to a completed private action, require an Article III court to vacate that final judgment and reinstate the same litigation. Robertson's original pending-litigation holding remains unchanged.
+**Later-authority backlinks:** Morgan Stanley & Co. v. Pacific Mutual Life Insurance Co., decided May 23, 1994, and affirmed by an equally divided Court without opinion, establishes no precedent and leaves open the final-judgment question expressly reserved in Robertson. Plaut v. Spendthrift Farm, Inc., decided April 18, 1995, answers that question for completed private judgments: Article III protects the conclusive disposition of a private case once its judgment has become final through the ordinary judicial process, and Congress may not, solely by changing the law previously applicable to a completed private action, require an Article III court to vacate that final judgment and reinstate the same litigation. Robertson's original pending-litigation holding remains unchanged. *Bank Markazi v. Peterson*, No. 14-770, April 20, 2016, on [the change in execution law for an identified fund](../HOLDINGS.md#legislation-changing-execution-law-for-one-pending-dispute).
 
 ### Federal and state submerged-land boundaries
 
@@ -2922,9 +2943,13 @@ For the state-order and domestic-relations boundary in Parker, Third Circuit No.
 
 **Proposition-level authority:** Part I of Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; all nine directly adopt the rule, application to the Hobbs Act components and limits.
 
+**Current-force modification:** *Taylor* extends the commercial connection to local marijuana held for sale and its receipts because local supplies participate in the market for the same commodity traded across state lines. The Government need not trace a shipment. The jury must still find actual or intended interference with the assets’ commercial function.
+
 **Material application:** The robberies removed working capital from businesses with interstate inventory and check-cashing operations, impairing restocking and check cashing; taking that capital at a bank lane or parking lot did not alter its business function. The defined business-robbery class and conspiracy directed to those robberies require no substantial individual effect.
 
 **Limits and questions not reached:** The enacted commerce element must actually be established and is not subject-matter jurisdiction or a constitutional safe harbor. Purely personal robbery, generic consumer-spending chains, every depletion theory, a universal dollar floor, and unrelated conspiracy questions remain open. The facial holding does not validate every possible application.
+
+**Later-authority backlinks:** *Taylor v. United States*, No. 14-6166, June 20, 2016, on [depletion of commercial marijuana stocks or receipts](../HOLDINGS.md#commercial-marijuana-and-the-hobbs-act).
 
 ##### The wholly derivative firearm objection fails with the predicate commerce challenge
 
@@ -2942,6 +2967,25 @@ For the state-order and domestic-relations boundary in Parker, Third Circuit No.
 - Hale, Rybar and Kirk retain their distinct anti-evasion/material-impairment ground for the machinegun regime. That ground is not transferred to robbery.
 - Parker and Mussari/Schroeder retain the distinct cross-border-payment mechanism, and Pic-A-State retains its actual interstate-transmission ground; none supplies an all-money rule.
 - Salinas's agreement analysis remains statute-specific and supplies no universal conspiracy code. Robertson's direct-enterprise alternative is not reached. No precedent is overruled.
+
+### Commercial marijuana and the Hobbs Act
+
+#### Taylor v. United States — the commerce power
+
+**Docket or dockets:** No. 14-6166.
+**Decided:** June 20, 2016.
+
+See also [the jury’s task, sufficiency on each count and local cultivation evidence](../HOLDINGS.md#what-must-the-jury-find-on-each-hobbs-act-count) under Criminal Procedure, *Taylor v. United States*, No. 14-6166, June 20, 2016.
+
+##### Does robbery of a local marijuana seller directly affect commerce within federal power?
+
+**Holding:** Under 18 U.S.C. §1951(a) and (b)(3), taking marijuana held for sale or the receipts of that trade by robbery directly depletes operating assets in a market Congress may protect. An attempt requires intent to commit robbery directed at those assets and a substantial step toward it, even if the assets are absent.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for all except Thomas on the commercial market and its application.
+
+**Limits and questions not reached:** Local supply enters or replaces supply of the same commodity traded across state lines. Direct interference with that market provides the connection independently of any need to enforce drug laws. The Government need not trace a shipment, establish knowledge of interstate movement or prove a lost sale or a particular amount of loss.
+
+**Treatment of earlier authority:** *Lopez* requires an actual connection before aggregating the effects of a class of conduct. *Raich* supplies the relationship between local production and the interstate marijuana market. *Robinson* and *McFarland* extend to depletion of commercial stocks or receipts in that market even at a residence.
 
 ### Commerce authority over service-directed force
 
@@ -4822,6 +4866,30 @@ The Medicaid and prospective-officer questions are under Administrative Law and 
 
 The separate arms holding is under Civil Rights, Haney, May 19, 2003, judgment below 264 F.3d 1161.
 
+### State guarantees tied to the proceeds of a wholesale capacity sale
+
+#### Hughes v. Talen Energy Marketing, LLC / CPV Maryland, LLC v. Talen Energy Marketing, LLC — preemption of the Maryland settlement
+
+**Docket or dockets:** Nos. 14-614 (Hughes) and 14-623 (CPV Maryland).
+**Decided:** April 19, 2016.
+**Companion or consolidated matters:** Maryland officials and CPV sought review of the same judgment. One opinion resolves both petitions.
+
+See also [federal control of compensation for the wholesale sale](../HOLDINGS.md#federal-regulation-of-the-price-of-an-auctioned-capacity-commitment) under Administrative Law, *Hughes* and *CPV Maryland v. Talen Energy Marketing, LLC*, Nos. 14-614 and 14-623, April 19, 2016.
+
+##### May Maryland require a settlement replacing what a generator keeps from its own cleared sale?
+
+**Holding:** Under Article VI and the Federal Power Act’s exclusive assignment of wholesale pricing, a State cannot compel an agreement contingent on the generator’s own cleared capacity sale that adjusts the proceeds dollar for dollar to a guaranteed price, even when the auction invoice is paid in full. No proof of depressed prices on other sales is necessary.
+
+**Proposition-level authority:** Justice Kagan’s unanimous opinion of the Court in both cases.
+
+**Material application:** Maryland required utilities to pay CPV the shortfall below the guarantee and CPV to return any excess. Utilities received no distinct capacity. The adjustment fixed the return on the very sale required for settlement.
+
+**Limits and questions not reached:** Duration does not control. States may determine generation needs and support construction independently of auction clearance. Reference to an index alone need not replace a sale price. A genuine bilateral purchase rests on its own exchange.
+
+**Operative remedy or transition:** Fourth Circuit affirmed in both cases. The bar covers the settlement and the utility obligations needed to implement it. Ordinary severability rules govern independent duties.
+
+**Treatment of earlier authority:** *Nantahala* and *Entergy Louisiana* protect binding federal allocations against state accounting adjustments. *Oneok* distinguishes an independent duty from control of the wholesale transaction.
+
 ### Federal power allocations and state prudence disallowances
 
 #### Entergy Louisiana, Inc. v. Louisiana Public Service Commission, 539 U.S. 39
@@ -5612,6 +5680,8 @@ For the other questions in this decision, see Criminal Procedure — whether the
 
 **Proposition-level authority:** Kennedy's unanimous opinion of the Court.
 
+**Current-force modification:** *Taylor* extends this rule to robbery or attempted robbery targeting the inventory or receipts of a local marijuana seller. The connection may rest on the commercial supply of that commodity without proof that the seller obtained stock from another State. The Government retains the burden of proving the commercial connection on each count.
+
 **Material application:** The four robberies removed register receipts serving as operating capital for retailers stocking goods from outside Texas. The Government need not prove a particular cancelled inventory purchase; replacement funds do not undo removal of the working capital.
 
 **Limits and questions not reached:** A business label, the Act's jurisdictional wording or aggregation cannot create an absent commercial relationship. Possible later spending by a private robbery victim remains different from taking assets with a proved operating function.
@@ -5619,6 +5689,8 @@ For the other questions in this decision, see Criminal Procedure — whether the
 **Operative remedy or transition:** The four Hobbs Act convictions stand against the reviewed commerce objection.
 
 **Treatment of earlier authority:** United States v. Robinson is reaffirmed and applied to direct commercial-capital depletion without a substantial-individual-effect condition. United States v. Lopez requires the actual commercial connection before aggregate magnitude becomes relevant.
+
+**Later-authority backlinks:** *Taylor v. United States*, No. 14-6166, June 20, 2016, on [depletion of commercial marijuana stocks or receipts](../HOLDINGS.md#commercial-marijuana-and-the-hobbs-act).
 
 #### Lipscomb v. Federal Labor Relations Authority, 333 F.3d 611 (judgment below) — Constitutional Structure, OT2003
 

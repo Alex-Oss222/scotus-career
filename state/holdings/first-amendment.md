@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## First Amendment
 
@@ -174,6 +174,8 @@ For the distinct limited collection judgment, see International Society for Kris
 
 **Proposition-level authority:** Stone's opinion joined by White, Blackmun, Stevens, O'Connor, Kennedy, Souter, and Thomas; eight of nine participants.
 
+**Current-force modification:** *Friedrichs* extends the protection for continuing objections to ordinary annual collections from public employees. The union must honor an objection to nonchargeable speech according to its terms across annual cycles unless withdrawn or replaced. Silence at a renewal deadline cannot end it.
+
 **Material application:** Annual collection preceded twice-monthly lobbying announcements, and protection began only after position-specific objections. Budget estimates and protection of a reasonably sufficient amount can address uncertainty without exact advance prediction; repeated 45-day waivers cannot shift the monitoring burden back to a known dissenter.
 
 **Limits and questions not reached:** Compulsory support for activities germane to professional regulation and improvement of legal services remains permissible. No universal opt-in requirement is adopted. Accounting details and injunction terms are left for remand; an unpreserved retroactive-refund request is outside review.
@@ -181,6 +183,8 @@ For the distinct limited collection judgment, see International Society for Kris
 **Operative remedy or transition:** The timing and repeated-objection components are reversed and remanded for prospective reduction or escrow protection. The correction requiring interest from dues collection remains intact; no retroactive damages are awarded.
 
 **Treatment of earlier authority:** Keller applies compelled-dues safeguards to integrated bars. Hudson requires explanation, prompt review, and protection of disputed funds. Ellis rejects later repayment with interest as a cure for temporary ideological use. Abood permits requiring an objection, but after opposition is known places the chargeability burden on the organization.
+
+**Later-authority backlinks:** *Friedrichs v. California Teachers Association*, No. 14-915, March 29, 2016, on [continuing objections to payroll deductions](../HOLDINGS.md#representation-costs-and-objections-to-annual-union-deductions).
 
 ##### Whether Bar membership alone makes the prescribed balanced arbitration panel constitutionally biased
 
@@ -261,6 +265,57 @@ For the continuing dispute over past deductions, see [Federal Courts: Justiciabi
 **Operative remedy or transition:** On remand the district court must notify the class, identify each deduction and refund, determine disputed entitlements and order repayment of the special political assessments collected without assent, less actual refunds. A prospective injunction requires a continuing threat.
 
 **Treatment of earlier authority:** *Street* requires expression of dissent under the Railway Labor Act. That rule supplies no assent to a new political levy. *Davenport* upheld a State’s authority to demand authorization. For this special electoral assessment the First Amendment itself requires it.
+
+### Representation costs and objections to annual union deductions
+
+#### Friedrichs v. California Teachers Association — representation fees and nonchargeable speech
+
+**Docket or dockets:** No. 14-915.
+**Decided:** March 29, 2016.
+
+See also [ripeness and preservation of the two challenges](../HOLDINGS.md#review-of-impending-payroll-deductions-and-recurring-objection-deadlines) under Federal Courts: Justiciability, *Friedrichs v. California Teachers Association*, No. 14-915, March 29, 2016.
+
+##### Which expenses may a State require nonmembers in ordinary public employment to share?
+
+**Holding:** When the representative selected by the majority owes fair representation to the entire unit, the State may compel each nonmember to pay a documented proportionate share of the cost of bargaining over and administering terms the employer has power to bind itself to provide. The union must show for each charge that it serves bargaining or contract administration, that orderly representation and fair cost sharing justify it and that it imposes no significant additional expressive burden.
+
+**Proposition-level authority:** Parts I.A and I.B of Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** The Court affirmed the validity of the compulsory share. Negotiating binding salary terms serves the whole unit even when the budget is controversial. Political and unrelated advocacy falls outside that share, including a public campaign for appropriations justified only by possible wage gains. The union must document allocation of mixed and affiliate costs.
+
+**Limits and questions not reached:** Pooled litigation requires a subject chargeable locally and a reasonable prospect of comparable assistance to the unit. On challenge the union must substantiate access and the assigned share. Affiliation or potential precedent alone does not suffice. Neither local litigation that year, an exact return nor a guarantee of payment on demand is necessary. The pleadings present no particular expense for adjudication.
+
+**Treatment of earlier authority:** *Abood* remains controlling. *Harris v. Quinn* identifies the employment powers and duty that justify sharing. Fair representation supplies the independent collective function absent in *United Foods*. *Lehnert* sets the three requirements for each charge and *Locke* governs reciprocal litigation expenses.
+
+##### What safeguards precede collection and protect disputed amounts?
+
+**Holding:** Before collection the union must explain and verify the allocation sufficiently for evaluation and deduct known nonchargeable expenses from the required share. It must offer prompt impartial review and keep reasonably disputed sums in interest-bearing escrow pending decision.
+
+**Proposition-level authority:** Part I.B of Sotomayor’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** A later refund with interest cannot cure temporary use.
+
+**Treatment of earlier authority:** *Hudson* supplies these protections. Under *Air Line Pilots Association v. Miller*, an employee who never agreed to private arbitration may sue without exhausting it.
+
+##### Can annual notice cancel an existing general objection to subsidizing other expression?
+
+**Holding:** A general objection covers all nonchargeable speech and continues across collection years unless it expires by its own terms, is withdrawn or is superseded. A new annual estimate requires fresh explanation, but missing the response deadline cannot cancel a continuing objection.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion of the Court, unanimous.
+
+**Operative remedy or transition:** Reversed on automatic expiration. On return through the Ninth Circuit the district court must declare the right, apply the teachers’ actual instructions before further deductions, tailor an injunction against those administering collections to the plaintiffs and properly represented members, and decide fees and costs.
+
+**Treatment of earlier authority:** The protection in *Gibson v. Florida Bar* against repeated demands for objections extends to annual renewal in public employment. *Knox* preserved existing objections even upon a new assessment.
+
+##### When may the union collect a nonchargeable amount without advance affirmative permission?
+
+**Holding:** For an ordinary annual allocation the union may collect the disclosed nonchargeable portion from a nonmember with no effective objection if it provides advance verification, impartial review and protection of disputed funds and gives a timely informed opportunity to object before collection. A single general objection suffices, and the union bears the burden of classification and justification.
+
+**Proposition-level authority:** Part III of Sotomayor’s opinion of the Court, joined by Ginsburg, Breyer, Kagan and Kruger. These five affirmed the first-objection requirement.
+
+**Limits and questions not reached:** Under *Knox* a separate electoral levy through public payroll requires new notice of amount and political purpose and each nonmember’s prior affirmative authorization, even after silence on the annual notice. Another opportunity to object cannot supply assent. All nine join this distinction in Part II.
+
+**Treatment of earlier authority:** *Abood* allows the union to require an initial objection. *Street* supplies the analogous Railway Labor Act distinction. *Davenport* leaves States free to require affirmative permission for electoral spending from compulsory fees.
 
 ### Representation and union charges for home-care assistants
 
@@ -2429,9 +2484,13 @@ No earlier decision is overruled. The separate opinions' broader grounds do not 
 
 **Proposition-level authority:** Stevens’s opinion, joined by Stone-Zsela, O’Connor, Kennedy, Souter, Ginsburg and Breyer; seven Justices.
 
+**Current-force modification:** *Heffernan* extends protection against political loyalty conditions to a material public employment penalty based on mistakenly attributed allegiance. The employer retains the defense that affiliation is appropriate for effective performance of the actual duties. The extension concerns employees and leaves the separate speech inquiry intact.
+
 **Material application:** Branti’s exception turns on demonstrated function, not contractor, policymaker or confidential-worker labels. Rewarding allies and generalized patronage benefits are insufficient. The pleaded towing function makes no policy, holds no confidential political role and speaks for no administration. Customers’ payment and other business do not eliminate the benefit of controlled referrals.
 
 **Limits and questions not reached:** The Rule 12(b)(6) allegations are accepted only for the motion. No initial-bidder, every-allocation, lesser-referral-reduction, property-entitlement, general employee-status or criminal bribery rule.
+
+**Later-authority backlinks:** *Heffernan v. City of Paterson*, No. 14-1280, April 26, 2016, on [perceived political allegiance in public employment](../HOLDINGS.md#demotion-for-political-support-mistakenly-attributed-to-an-employee).
 
 ##### How affiliation and speech or materially mixed claims remain distinct
 
@@ -2465,6 +2524,35 @@ No earlier decision is overruled. The separate opinions' broader grounds do not 
 - **Waters and Settle:** Their genuine-ground and actual-cause distinctions remain in force; no new complete factual-error or investigation framework is adopted.
 - **National Treasury Employees Union:** Its advance-restraint rule remains distinct from this individual referral removal.
 - **Monell:** Its independent governmental-attribution requirements remain necessary; reversal does not establish municipal liability.
+
+### Demotion for political support mistakenly attributed to an employee
+
+#### Heffernan v. City of Paterson
+
+**Docket or dockets:** No. 14-1280.
+**Decided:** April 26, 2016.
+
+##### Does mistaken attribution of political loyalty defeat a public employee’s retaliation claim?
+
+**Holding:** A material employment penalty imposed for perceived political allegiance personally infringes the employee’s First Amendment rights even if the perception is mistaken, unless the government shows affiliation is appropriate for effective performance of the actual duties. The employee must show the perceived support was a substantial or motivating factor in the action, but the employer may defeat liability by proving by a preponderance that it would independently have imposed the same penalty.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Taking a sign to his mother need express no choice of Heffernan’s. The report of campaigning, confrontation and next-day demotion permitted a finding that he lost his position for appearing to support the incumbent’s opponent. That pressure supplies the personal deprivation under §1983. Bad intent alone would not suffice. Testimony about trust and office policy permitted competing inferences and precluded summary judgment for the defendants.
+
+**Limits and questions not reached:** Determine whether an asserted campaigning rule existed, lawfully reached the conduct, applied evenhandedly and actually caused the decision. A possible lawful reason is insufficient. Neither a trust label nor placement in the chief’s office establishes a need for political confidence.
+
+**Treatment of earlier authority:** *Elrod* and *O’Hare* reach a political test based on attributed allegiance. *Rutan* covers a change in rank. *Branti* and *Greenwell* require proof tied to actual duties. *Letter Carriers* and *Broadrick* permit tailored limits on active campaigning. *Waters* protects genuine reliance on an objectively reasonable account of lawfully disciplinable conduct. Even an accurate perception of allegiance could not justify a forbidden loyalty test. *Mt. Healthy* supplies the burdens on motive and independent cause.
+
+##### How must the court assess an objection to the attributed message or materially mixed speech and affiliation grounds?
+
+**Holding:** If the employer objected to the message or acted on materially mixed grounds, determine in context whether the attributed citizen speech involved public concern. If so, weigh the employee’s and public’s interests in expression against the employer’s demonstrated operational needs.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion of the Court, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** Third Circuit reversed, 8–1, and claim reinstated for adjudication. The prior verdict stays vacated. Resolve disputed grounds on admissible evidence. Determine each defendant’s participation, immunity under the law at demotion, the basis for municipal responsibility, injury and relief on proof.
+
+**Treatment of earlier authority:** *O’Hare* preserves separate treatment of expressive objections. *Connick* supplies the public-concern inquiry and *Pickering* the balance. Under *Monell*, municipal liability requires a city policy or decision of a final policymaker.
 
 ### Political-party campaign expenditures
 
@@ -4050,6 +4138,39 @@ The statute's distinct restrictions remain distinct. Paragraph (3) addresses cur
 
 For the maintained-own-injury and alternative-ground holdings in United Reporting, December 7, 1999, No. 98-678, see Federal Courts — Own-injury claims and appellate scope.
 
+### Newsgathering and access to a compulsory driver registry
+
+#### Sun-Times Media, LLC v. Dahlstrom — obtaining personal information for a news story
+
+**Docket or dockets:** Seventh Circuit No. 14-2295.
+**Decided:** April 27, 2016.
+
+See also [the scope of interlocutory review](../HOLDINGS.md#coverage-questions-on-an-appeal-from-a-certified-privacy-order) under Federal Courts and [the protected information and permitted uses](../HOLDINGS.md#acquiring-driver-information-to-report-on-a-police-lineup) under Civil Rights, *Sun-Times Media, LLC v. Dahlstrom*, Seventh Circuit No. 14-2295, April 27, 2016.
+
+##### What scrutiny governs restrictions on acquiring these records for a public-interest report?
+
+**Holding:** The Act conditions access on the restricted source and the task for which data are sought, independently of a report’s subject, viewpoint or news value. Intermediate scrutiny requires the acquisition restriction to materially advance a significant interest independent of suppressing expression, avoid substantially more burden than that interest requires and leave adequate alternative channels.
+
+**Proposition-level authority:** Thomas, Ginsburg, Breyer, Roberts and Kagan join Parts II.A and II.B of Kruger’s opinion of the Court. Stone-Zsela joins the classification in II.A and the application in II.C. Six prescribe intermediate scrutiny in II.B.
+
+**Material application:** The restriction reaches private curiosity even without publication. Confidentiality in research applies whatever the conclusion. The permitted uses define tasks involving the files without selecting who may defend or criticize the police.
+
+**Treatment of earlier authority:** *Houchins* supplies no general entitlement to government files. *United Reporting* and *Sorrell* require examination of access distinctions affecting preparation of speech, including noncommercial reporting. *Reed* addresses display rights that turn on the message’s subject or communicative function.
+
+##### May liability attach at acquisition when officials furnished data relevant to an issue of public concern?
+
+**Holding:** The First Amendment permits liability here for knowingly obtaining protected information from this registry for an unauthorized purpose to investigate lineup fairness. The acquisition restriction satisfies intermediate scrutiny even where the State itself released the information.
+
+**Proposition-level authority:** Part II.C of Kruger’s opinion of the Court, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** Once identifying copies leave the registry, drivers face tracing and misuse that custodian controls, redaction and sanctions for later abuse cannot adequately prevent. Reporting remains possible through independent records, photographs, observation and interviews. Defined government, litigation, safety, verification, insurance and research uses offer no comparable opening for general dissemination without consent. Section 2721(c) limits further disclosure by ordinary recipients to permissible uses outside (b)(11) and (12). A recipient under (11) can disclose for any purpose. One under (12) must comply with that paragraph.
+
+**Limits and questions not reached:** Acquisition alone cannot support publication damages or an injunction against publication. Independent use or publication liability fell outside the grant.
+
+**Operative remedy or transition:** Affirmed denial of dismissal as to acquisition, 7–2. Determine each defendant’s connection to individual records, responsibility, defenses and relief attributable to acquisition.
+
+**Treatment of earlier authority:** *Obsidian* protects public discussion by press and other speakers alike. *Florida Star* concerns publication following official release. *Bartnicki* protects qualifying disclosure by a lawful recipient uninvolved in illegal interception. The officers challenge the defendants’ own procurement.
+
 ### Confidential telecommunications information and marketing
 
 #### U.S. West, Inc. v. Federal Communications Commission
@@ -4984,6 +5105,37 @@ Incorporated section 18.2-390 definitions:
 
 **Treatment of earlier authority:** Daily Mail, Florida Star and Landmark extend to this bounded unlawful-source application without erasing privacy law. Both Turner decisions retain their actual fit and predictive-judgment limits. Rice's purposeful, materially effective assistance remains distinct from awareness of completed wrongdoing and is not the exclusive measure of all valid publication restrictions. Sheets, Denius and Sterling preserve confined official-conduct protections without supplying private-publication damages liability. New York Times v. United States's prior-restraint rule is not mechanically transferred to later civil damages.
 
+### Invasive electronic stalking and disclosure of intimate images
+
+#### United States v. Osinger — the speech and sexual privacy issues
+
+**Docket or dockets:** Ninth Circuit No. 11-50338.
+**Decided:** December 1, 2015.
+
+See also [the prohibited course and fault as to its consequences](../HOLDINGS.md#federal-stalking-and-culpability-for-resulting-distress) under Criminal Procedure, *United States v. Osinger*, Ninth Circuit No. 11-50338, December 1, 2015.
+
+##### When may the Government punish stalking accomplished through communications?
+
+**Holding:** The Government must show that the acts implement a legally regulable invasion of personal security, privacy or freedom from unwanted pursuit. The course may be entirely electronic and its individual acts lawful in isolation. Merely making a communication criminal cannot establish the necessary connection. Recurring criticism or reporting and the distress its message causes cannot alone establish the wrong.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court, Part I.
+
+**Material application:** Sustained wrongful purpose and actual injury or fear confined the offense. Realistic protected applications were not shown substantial compared with the law’s reach to invasive surveillance, pursuit and coercion. Osinger’s physical pursuit continued through unwanted contact, impersonation and disclosures to the victim’s acquaintances.
+
+**Treatment of earlier authority:** *Giboney*, *Rice* and *Williams* require a connection to actual wrongdoing, illustrated by effective intentional assistance and unlawful offers. *Stevens* distinguishes depiction from participation. *Snyder* and *Phelps-Roper* distinguish intrusion from distress at a message. *Marquan M.* rejects hostile intent alone and applies the *Hicks* and *Stevens* comparison of protected with lawful reach.
+
+##### Does unauthorized publication of intimate images escape First Amendment review?
+
+**Holding:** Consent to creation, receipt or private sharing does not authorize public distribution. Unauthorized disclosure remains within First Amendment scrutiny. This application survives even strict scrutiny because liability is confined to deliberate stalking with proved consequences and serves compelling interests in preventing serious pursuit and loss of sexual privacy.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court, Part III.
+
+**Material application:** A physical separation order could not stop exposure by impersonation and directed emails. Later correction could not restore privacy.
+
+**Limits and questions not reached:** The decision concerns disclosure in the course of stalking. No independent publication offense was before the Court.
+
+**Treatment of earlier authority:** *Stevens* precludes creating an exclusion by weighing harms. Explicitness alone satisfies neither *Miller* on obscenity nor *Ferber* on exploitation in production. *Bartnicki* protected a lawful recipient uninvolved in interception who disclosed a public matter and reserved intimate information. *Alvarez* supplies strict scrutiny for direct suppression by content.
+
 ### Compelled advertising in an independent market
 
 #### United States v. United Foods, Inc.
@@ -5209,6 +5361,48 @@ For the taxpayers' standing, see [Federal Courts: Justiciability](../HOLDINGS.md
 - Bartnicki v. Vopper (May 21, 2001): its accuracy-dependent protection at its stated factual scope supplies no article-wide immunity for distinct false accusations.
 - The Second Circuit's Herbert subsidiary-meaning rule: displaced to the extent it insulates a materially distinct accusation from the required fault inquiry solely because other accusations are protected.
 
+### Individual publishers and public concern in defamation actions
+
+#### Obsidian Finance Group v. Cox — speaker protection, proof of injury and the meaning of each accusation
+
+**Docket or dockets:** Ninth Circuit Nos. 12-35238 and 12-35319.
+**Decided:** December 8, 2015.
+**Companion or consolidated matters:** No. 12-35238 concerns a new trial on the tax accusation. No. 12-35319 concerns the remaining posts on cross-appeal.
+
+See also [preservation and the two independent grounds for a new trial](../HOLDINGS.md#preserving-objections-and-showing-prejudice-in-a-civil-defamation-trial) under Federal Courts, *Obsidian Finance Group v. Cox*, Ninth Circuit Nos. 12-35238 and 12-35319, December 8, 2015.
+
+##### Do individual bloggers receive the same defamation safeguards as institutional publishers?
+
+**Holding:** For speech on a public concern, the constitutional protections for falsity, fault and damages apply regardless of medium or professional credentials. Each plaintiff bears the burden of proving material falsity when disputed. Editorial practices may bear on care.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part I.
+
+**Treatment of earlier authority:** The Court extends *Gertz* on fault and damages and *Hepps* on falsity to individual publishers. *Bartnicki* protects publication and *Snyder* public discussion across speaker categories. *Alvarez* preserves the requirements of defamation beyond bare falsity.
+
+##### How do the subject and the plaintiffs’ status affect liability and damages?
+
+**Holding:** Courts independently assess public concern by considering content, form and context together and determine each plaintiff’s status separately. For defamatory assertions of fact on a public matter, each private plaintiff must prove material falsity, at least negligence and, absent actual malice, actual injury caused to that plaintiff. Ordinary civil proof suffices subject to greater state protection. Presumed or punitive damages require state authorization and clear and convincing proof of actual malice, meaning knowledge of falsity or subjective reckless disregard of truth, subject to independent review.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part II.
+
+**Material application:** The $174,000 tax accusation concerned management of a bankrupt estate affecting investors after misappropriation. Online accessibility alone would not establish public concern. Padrick’s appointment and compensation as Chapter 11 trustee and his firm’s retention conferred no substantial governmental responsibility. Both plaintiffs were private parties.
+
+**Limits and questions not reached:** Proved reputational harm, financial loss or legally compensable humiliation or suffering may establish actual injury without exact valuation. Hostility or poor practice alone cannot establish actual doubt about the charge. No separate public-figure argument was pursued on appeal.
+
+**Treatment of earlier authority:** *Snyder* governs review of public concern and *Rosenblatt* the governmental responsibility inquiry. *Sullivan* and *Gertz* preserve actual malice for liability under their public-official and public-figure rules. *Dun & Bradstreet* concerned private speech. *Behar* requires testing actual doubt accusation by accusation.
+
+##### When can heated online accusations support a factual reading?
+
+**Holding:** Each materially different statement or depiction must reasonably convey, expressly or implicitly, a verifiable defamatory fact about the plaintiff. Examine its particular terms, overall tone, circumstances and suggested factual basis. Resolve the issue as a matter of law when no reasonable factual reading exists. Neither a label of opinion nor the forum settles meaning.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part IV.
+
+**Material application:** The December 25 tax charge identified a testable obligation. Even with favorable inferences for the plaintiffs under Rule 56, the other posts as described conveyed only generalized invective about corruption and wrongdoing.
+
+**Operative remedy or transition:** Affirmed summary judgment for Cox on the other posts in No. 12-35319.
+
+**Treatment of earlier authority:** *Milkovich* reaches factual implications across media. *Greenbelt* protects exaggeration and *Hustler* nonfactual parody. *Behar* requires separate consideration of distinct accusations.
+
 ### Neutral park permits and constrained administrative discretion
 
 #### Thomas v. Chicago Park District, 534 U.S. 316
@@ -5404,6 +5598,27 @@ For these consolidated *Rucker* matters, March 26, 2002, Nos. 00-1770 and 00-178
 **Operative remedy or transition:** The Court reversed the Eleventh Circuit and restored Williams’s pandering conviction against the facial objections reserved by his plea. His separate possession conviction stands. For fair notice and enforcement, see [Civil Rights](../HOLDINGS.md#does-the-federal-pandering-statute-give-fair-notice-and-constrain-enforcement).
 
 **Treatment of earlier authority:** *Virginia v. Hicks* requires substantial protected applications relative to the provision’s lawful reach. *Pittsburgh Press* permits regulation of an offer to transact in contraband, here including a gift. *Ashcroft v. Free Speech Coalition* continues to protect nonobscene virtual works accurately described and their possession. Another speaker’s false marketing cannot make the work itself contraband.
+
+### Party nomination conditioned on disavowal of advocacy and affiliation
+
+#### Green Party of Tennessee v. Hargett — the loyalty affidavit
+
+**Docket or dockets:** Sixth Circuit No. 14-5435.
+**Decided:** April 13, 2016.
+
+See also [review of the expiration rule and the present oath requirement](../HOLDINGS.md#review-of-recurring-expiration-of-party-status-and-a-compulsory-oath) under Federal Courts: Justiciability and [equal time to retain party status](../HOLDINGS.md#time-allowed-to-demonstrate-continuing-party-support) under Election Law, *Green Party of Tennessee v. Hargett*, Sixth Circuit No. 14-5435, April 13, 2016.
+
+##### May Tennessee require a political party to swear that it neither advocates forcible overthrow nor affiliates with advocates of that position?
+
+**Holding:** The First Amendment bars conditioning nomination or other party rights on the sworn disclaimers required by Tenn. Code Ann. §2-1-114(1). Despite the compelling interest in preventing violence, the oath substantially exceeds its lawful reach by covering abstract advocacy and affiliation without incitement or intentional participation in an unlawful undertaking.
+
+**Proposition-level authority:** Justice Breyer’s Part III for a unanimous Court.
+
+**Limits and questions not reached:** No authoritative construction confines advocacy to speech directed to producing imminent lawless action and likely to produce it, or affiliation to participation in unlawful action. Paragraph (2) independently requires filing operating rules and survives.
+
+**Operative remedy or transition:** Injunction affirmed. Tennessee must accept filings by the Green and Constitution Parties without the affidavit.
+
+**Treatment of earlier authority:** *Brandenburg* sets the intent, imminence and likelihood requirements. *Whitcomb* applies them to electoral disclaimers. *Marquan M.* precludes supplying missing limits by selective enforcement.
 
 ### Coordinated instruction and independent political advocacy
 
@@ -5742,6 +5957,44 @@ The confined-relief and Ohio-severability holdings in these consolidated cases, 
 **Treatment of earlier authority:** Suster’s rejection of a judicial-office exemption extends to direct content restrictions without enlarging its own preliminary remedy. Kruse rejects remaining available speech as sufficient justification. Eu supplies demanding political-expression scrutiny. Laird distinguishes prior views from disqualifying bias. Liteky’s informed-observer federal recusal rule remains independent; it creates no categorical campaign-view prohibition.
 
 The prospective-controversy holding in Republican Party of Minnesota v. White, No. 01-521, decided June 27, 2002, appears under Federal Courts: Justiciability.
+
+### Compulsory police identification of pseudonymous online speakers
+
+#### Harris v. Doe — justification for collection, updates and further use
+
+**Docket or dockets:** Ninth Circuit Nos. 13-15263 and 13-15267.
+**Decided:** January 20, 2016.
+**Companion or consolidated matters:** Both appeals challenge the same preliminary injunction.
+
+See also [the injury before enforcement](../HOLDINGS.md#preenforcement-review-of-compulsory-identification-of-online-speakers) under Federal Courts: Justiciability and [the scope and continuation of preliminary relief](../HOLDINGS.md#interim-protection-against-compulsory-internet-identification) under Federal Courts: Immunities and Remedies, *Harris v. Doe*, Ninth Circuit Nos. 13-15263 and 13-15267, January 20, 2016.
+
+##### What must California show to require reporting of online identifiers and service providers?
+
+**Holding:** Even assuming content neutrality, each disclosure must bear a substantial relationship to a sufficiently important interest, with justification commensurate with its practical burden. Challenging the collection and continuing duty on that basis requires no particular threat of reprisals or showing that a leak is probable.
+
+**Proposition-level authority:** Justice Kennedy’s opinion of the Court, Part II, joined by Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** This minimum suffices to resolve the preliminary question. The Court did not decide the classification or whether stricter review applies.
+
+**Treatment of earlier authority:** *Doe v. Reed* supplies the relationship inquiry and retains its separate rule for particular reprisals. *A-1 A-Lectrician* requires examining each demand. The electoral functions of verifying ballot signatures and tracing campaign spending are absent from ordinary debate.
+
+##### How do the two lists and one-day updates burden speech after supervision?
+
+**Holding:** Anonymous political and ordinary online speech remains protected after supervision. California Penal Code §§290.014 and 290.015 likely burden substantially more expression than investigative needs justify by requiring registered sex offenders to identify all Internet names and services and report each change in writing within 24 hours.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part III.
+
+**Material application:** Police have a substantial interest in tracing aliases and locating providers promptly. Both lists aid tracing, even though a provider alone reveals less. Neither comprehensive coverage of lawful activity nor immediate reporting of each change was justified. Uncertain coverage backed by criminal sanctions can deter first use of a new name or service.
+
+**Treatment of earlier authority:** *McIntyre* protects anonymous authorship and retains narrow tailoring for identification on content-defined leaflets. *Watchtower* informs loss of spontaneity and *Reno* deterrence by uncertain criminal coverage. *Litmon* concerned movement and equality objections to scheduled verification. *Smith v. Doe* concerns retrospective punishment.
+
+##### When must restrictions on further use be enforceable?
+
+**Holding:** If limited police use helps justify collection, enforceable protections must adequately limit access, purposes, reuse and redistribution when identification is compelled. Practice alone cannot supply those limits. Even complete protection against public disclosure leaves the State to justify initial collection and updates.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court, Part IV.
+
+**Limits and questions not reached:** The disputed protections did not establish adequate safeguards on the preliminary record. Precise coverage and sharing rights remained contested. No single form of protection was required.
 
 ### Personal solicitation of campaign funds by a judicial candidate
 
@@ -6331,6 +6584,49 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 
 **Treatment of earlier authority:** Broadrick v. Oklahoma and Virginia v. Hicks require a realistic comparison of protected and legitimate applications across the statute. New York v. Ferber and Ashcroft v. Free Speech Coalition tie the child-exploitation rationale to abuse in making the depiction. American Amusement Machine Association v. Kendrick rejects a violence-by-analogy exception to speech protection. United States v. Williams concerned an offer of an unlawful transaction, and Rice v. Paladin Enterprises concerned intentional criminal assistance. Neither ground was an element here. Milavetz permits a narrowing interpretation grounded in the statutory text.
 
+### Criminal punishment of electronic ridicule and abuse of children
+
+#### People v. Marquan M., 24 N.Y.3d 1 (judgment below)
+
+**Docket or dockets:** New York Court of Appeals No. 139.
+**Decided:** November 9, 2015.
+
+##### Can a court narrow the Albany County offense to sexual communications about minors intended to cause emotional injury?
+
+**Holding:** Before testing the breadth of a speech restriction a court must apply authoritative constructions the text permits. It may sever provisions only as local law allows and only if a lawful prohibition can stand independently.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part I.
+
+**Material application:** Under New York’s binding construction of Local Law No. 11 of 2010, §§2–4, annoyance, humiliation and serious injury were alternative aims. Section 7 supplied no power to combine a new injury requirement with new limits on subject and victim. Removing adult and business coverage alone would leave the offense invalid.
+
+**Treatment of earlier authority:** *Williams* requires construction first. *Reno* permits preserving independent prohibitions. Under *Stevens*, promises about enforcement cannot narrow the law.
+
+##### May the County punish an electronic message because the speaker means to harass or humiliate a child?
+
+**Holding:** An intent to annoy, ridicule, harass or humiliate does not strip speech of First Amendment protection even when the speaker knowingly communicates without legitimate purpose. Criminal punishment of protected speech for the hurt its content is meant to cause requires a compelling interest, narrow tailoring and a showing that materially less restrictive measures would fail.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part II.
+
+**Material application:** Disclosure of intimate details could itself seriously injure a child. The offense required no such invasion, and the threats in response came from other people.
+
+**Limits and questions not reached:** Threats, incitement, obscenity, exploitation, defamation, coercion, privacy invasions and words implementing unlawful conduct remain subject to their distinct requirements. The prosecution must prove the elements charged beyond a reasonable doubt.
+
+**Treatment of earlier authority:** *Reed* reaches classifications based on communicative function. *Alvarez* distinguishes independently defined injuries and supplies strict scrutiny. *Stevens* bars new exclusions based on relative social value. *Snyder* protects public debate from liability for distress at the message. *Phelps-Roper* permits regulation of actual or deliberately attempted disruption. *Black* and *Elonis* retain their respective rules for intimidation and threatening communications.
+
+##### Does protecting children change the showing of substantial overbreadth?
+
+**Holding:** The challenger must still show substantial realistic coverage of protected expression relative to the law’s legitimate applications. Child protection informs that lawful reach and the government’s justification. Reliable evidence and responsible predictions tied to the children, risk and conduct covered may justify prevention of serious targeted psychological harm without completed injury, violence or scientific certainty.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part III.
+
+**Material application:** Even allowing for threats, coercion and serious abuse, ordinary quarrels, isolated ridicule and truthful criticism intended to embarrass constitute substantial protected coverage. The County failed to explain why narrower laws against threats, stalking, exploitation or defined privacy invasions would be inadequate.
+
+**Limits and questions not reached:** The guilty plea preserved the facial challenge regardless of the protection due individual posts. New York’s construction settled the offense’s reach without providing an independent state ground for dismissal. Vagueness lay outside review.
+
+**Operative remedy or transition:** Affirmed facial invalidation and dismissal of the charge. The County cannot enforce the offense.
+
+**Treatment of earlier authority:** *Hicks* and *Stevens* supply the relative comparison. *Brown* governs preventive justification, *Reno* requires fit online and *Ginsberg* remains limited to obscenity for minors.
+
 ### Criminal punishment for false claims of military honors
 
 #### United States v. Alvarez, 567 U.S. 709 (2012)
@@ -6536,6 +6832,28 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 **Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Scalia, Kennedy, Thomas and Roberts would resolve the case on RFRA and do not reach the constitutional claim.
 
 **Material judgment:** The Court reversed the Tenth Circuit and remanded No. 13-354 and affirmed the Third Circuit in No. 13-356, each 5–4. Preliminary relief is denied, and any interim restraint resting solely upon the rejected determinations must be dissolved promptly.
+
+### Religious exercise and reconsideration of contraceptive coverage accommodations
+
+#### Zubik v. Burwell — religious burdens and equally effective access
+
+**Docket or dockets:** Nos. 14-1418, 14-1453, 14-1505, 15-35, 15-105, 15-119 and 15-191.
+**Decided:** May 16, 2016.
+**Companion or consolidated matters:** One opinion resolves *Zubik* (No. 14-1418), *Priests for Life v. Department of Health and Human Services* (No. 14-1453), *Roman Catholic Archbishop of Washington v. Burwell* (No. 14-1505), *East Texas Baptist University v. Burwell* (No. 15-35), *Little Sisters of the Poor Home for the Aged, Denver, Colorado v. Burwell* (No. 15-105), *Southern Nazarene University v. Burwell* (No. 15-119) and *Geneva College v. Burwell* (No. 15-191).
+
+See also [notice, interim protection and further proceedings](../HOLDINGS.md#litigation-notice-and-protection-on-remand-for-religious-nonprofits) under Federal Courts: Immunities and Remedies, *Zubik v. Burwell*, Nos. 14-1418, 14-1453, 14-1505, 15-35, 15-105, 15-119 and 15-191, May 16, 2016.
+
+##### What must be determined under the Religious Freedom Restoration Act after crediting the objections?
+
+**Holding:** The claimant must establish substantial interference with its own exercise of religion. A court accepts sincere beliefs about complicity and determines the legal and practical effect of the precise act still required. An employee’s independent choice and the pressure of sanctions alone do not establish that interference. If the claimant meets its burden, the Government must produce evidence and persuade the court that imposing the burden on this claimant advances a compelling interest by the least restrictive means.
+
+**Proposition-level authority:** The Court’s per curiam opinion in each case, joined by Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Evaluate continuous, cost-free preventive care for employees and dependents who would lose it. A substitute must deliver equally effective access under actual legal authority, including authority for any new public expenditure or required third-party action. Personal payment, charity or seeking separate insurance falls short.
+
+**Limits and questions not reached:** The submissions established neither the acts still required of each employer nor the availability and operation of a lawful substitute for each plan. Substantial burden, compelling interest and least restrictive means remain undecided as applied. Organizational classification lay outside the grant.
+
+**Treatment of earlier authority:** *Holt* directs attention to the precise conduct required. *Hobby Lobby* preserves both the inquiry into the claimant’s own exercise and effective access for actual beneficiaries. Its preliminary justification ruling concerning other employers did not decide these nonprofits’ obligations. *Gonzales v. O Centro* requires individualized proof.
 
 ### Intentional intimidating cross burning and contextual proof
 

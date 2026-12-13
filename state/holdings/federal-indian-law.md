@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Federal Indian Law
 
@@ -215,6 +215,35 @@ For the concrete continuing declaration-and-permit controversy, see South Dakota
 - Rosebud preserves the absence of a mandatory verbal formula. Seymour and Mattz continue to distinguish sale, settlement and fee ownership from congressional diminishment.
 - Bourland's separate inquiry into exclusion-derived regulation and residual authority is not converted into a boundary rule. Sac and Fox's distinct Indian-country categories remain intact; Negonsott's Kansas-specific authorization supplies no general territorial rule here.
 - Lee is applied to the actual continuing permit/declaration controversy, without treating corrective jurisdiction alone as power to decide merits.
+
+### Omaha Reservation boundary after the opening of western lands
+
+#### Nebraska v. Parker
+
+**Docket or dockets:** No. 14-1406.
+**Decided:** March 22, 2016.
+
+##### Did the 1882 opening remove Pender and the lands west of the railroad from the Omaha Reservation?
+
+**Holding:** Diminishment requires a clear congressional decision, which the 1882 Act opening the western Omaha lands for sale did not supply. The disputed territory, including Pender, remains Indian country under 18 U.S.C. §1151(a) despite private patents.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion of the Court.
+
+**Material application:** The sales authorized for the Tribe’s benefit by the Act of August 7, 1882, ch. 434, 22 Stat. 341, left the boundary intact. The railroad marked the land to be surveyed and sold. The Act provided for the Tribe to receive proceeds as buyers paid. Contemporary expectations of settlement were consistent with transfers of title inside the reservation.
+
+**Treatment of earlier authority:** *Solem* gives priority to Congress’s operative directions without requiring a particular formula. The public-domain restoration in *Hagen* and the comprehensive cession for unconditional payment in *Yankton Sioux* have no counterparts here.
+
+##### Can later settlement and state or local administration establish diminishment?
+
+**Holding:** Later practice may illuminate uncertain congressional intent but carries less weight than the enactment and contemporary circumstances. Neither demographic change nor prolonged local administration supplies a missing congressional decision, and doubt preserves the boundary.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The Court decided neither authority over individual liquor licensees nor equitable defenses to enforcement.
+
+**Operative remedy or transition:** Affirmed. The declaration including the disputed territory within the reservation stands.
+
+**Treatment of earlier authority:** *City of Sherrill* concerns equitable limits on relief, distinct from the existence of the territorial right.
 
 ### Reservation cigarette-tax collection
 
@@ -857,6 +886,39 @@ For [the effect of consolidation and the procedure for further relief](../HOLDIN
 
 **Operative remedy or transition:** Reversed as to the supplemental 960-acre option. On remand the federal court must withhold enforcement of that option while recognizing the personal judgment. For the Bank’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#may-the-bank-challenge-tribal-power-over-one-ground-of-an-unallocated-award-and-over-an-option-on-land-it-promised-to-sell).
 
+### Tribal tort jurisdiction over a voluntary training placement
+
+#### Dollar General Corp. v. Mississippi Band of Choctaw Indians — the company’s duties to a tribal trainee
+
+**Docket or dockets:** No. 13-1496.
+**Decided:** June 23, 2016.
+
+See also [federal review after tribal exhaustion](../HOLDINGS.md#federal-review-of-the-obligation-to-defend-in-tribal-court) under Federal Courts, *Dollar General Corp. v. Mississippi Band of Choctaw Indians*, No. 13-1496, June 23, 2016.
+
+##### Which duties arise from accepting a tribal member for supervised training on trust land?
+
+**Holding:** Even assuming *Montana* governs, its first exception permits the Tribe to regulate the participating nonmember business’s care in selecting, training and supervising those entrusted with the trainee and its responsibility for their treatment of that member in the placement. The proponents of tribal power must connect each duty to the voluntary undertaking.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** Dolgencorp accepted the child through the Tribe’s youth program and put the manager in charge. The company’s own negligence and its asserted responsibility for the manager’s alleged assault both concerned performance of that undertaking, even if general tort law also imposes duties.
+
+**Limits and questions not reached:** Business presence or location alone and an unrelated off-reservation transaction supply no such connection. The court did not decide whether off-reservation hiring or training would alter that connection.
+
+**Treatment of earlier authority:** *Montana* permits regulation within the consensual relationship. *Atkinson Trading* requires a link to each duty. The highway accident in *Strate* involved a motorist outside the undertaking.
+
+##### Must the company separately agree to a tribal forum for the two tort theories?
+
+**Holding:** The tribal court may decide both claims for personal damages against the participating company within the Tribe’s substantive authority without express consent to litigate those torts there.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Limits and questions not reached:** The lease’s choice of law and tribal forum terms made adjudication foreseeable. The placement suffices without deciding independent coverage under the lease or jurisdiction over the manager.
+
+**Operative remedy or transition:** Affirm the Fifth Circuit and deny federal restraint. The tribal court may decide conduct, fault, attribution, causation, injury and damages against the company.
+
+**Treatment of earlier authority:** *Strate* limits adjudication to substantive power. *Plains Commerce Bank* allows personal relief within voluntary dealings while protecting the separate property interests of nonconsenting buyers.
+
 ### Prestatehood retention of reservation submerged lands
 
 #### Idaho v. United States, 533 U.S. 262
@@ -1078,6 +1140,42 @@ For compensation, waiver and the proof-dependent remand in this case, March 4, 2
 - **United States v. Wheeler:** Applied for the ultimate-source inquiry and the distinction between federal supervision and inherent tribal prosecution. Its previously open restoration question is resolved at the stated scope.
 - **Duro v. Reina:** Its former nonmember-Indian restriction is recognized as altered by Congress within Congress's constitutional authority. Its reasoning does not establish an immutable bar to this restoration.
 - **Strate v. A-1 Contractors; Atkinson Trading Co. v. Shirley; Nevada v. Hicks:** Their source-specific civil-jurisdiction holdings remain intact. They do not constitutionalize the criminal restriction that the express statute changes here.
+
+### Recognition of retained criminal authority and creation of territorial power
+
+#### Puerto Rico v. Sánchez Valle — comparison with tribal prosecutions
+
+**Docket or dockets:** No. 15-108.
+**Decided:** June 9, 2016.
+
+See also [the source of Puerto Rico’s power and the effect of each federal plea](../HOLDINGS.md#successive-prosecutions-by-puerto-rico-and-the-united-states) under Criminal Procedure, *Puerto Rico v. Sánchez Valle*, No. 15-108, June 9, 2016.
+
+##### Why does congressional recognition of tribal authority differ from the 1952 arrangement for Puerto Rico?
+
+**Holding:** A tribe’s prosecution under retained criminal power remains tribal in origin when Congress merely removes a federal restraint on its exercise. Congress supplied the enabling authority for Puerto Rico’s present government. There was no corresponding independent power for Congress to recognize.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion of the Court on this comparison, joined by Kennedy, Ginsburg, Roberts, Kagan and Kruger. Thomas joined the judgments and the rest of the opinion.
+
+**Treatment of earlier authority:** *Wheeler* identifies retained tribal power. *Lara* sustains restoration of an existing tribe’s authority over nonmember Indians in the reservation setting.
+
+### Counsel in tribal misdemeanor proceedings supporting a federal assault charge
+
+#### United States v. Bryant — governing law of the tribal convictions
+
+**Docket or dockets:** No. 15-420.
+**Decided:** June 13, 2016.
+
+See also [proof and constitutional use of each count’s predicate convictions](../HOLDINGS.md#prior-convictions-as-elements-of-habitual-domestic-assault) under Criminal Procedure, *United States v. Bryant*, No. 15-420, June 13, 2016.
+
+##### Which counsel guarantee governed the tribal misdemeanor sentences?
+
+**Holding:** The Northern Cheyenne Tribe exercised its own criminal power. The Sixth Amendment did not govern its prosecutions. Under the Indian Civil Rights Act as then applicable, the Tribe could impose these misdemeanor sentences while protecting Bryant’s right to hire counsel at his own expense.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, joined by Kennedy, Thomas, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Tribal jurisdiction, finality and compliance with the governing protections are accepted. Later conditions on enhanced sentences do not apply to these judgments.
+
+**Treatment of earlier authority:** *Wheeler* distinguishes retained power from delegated federal power, *Lara* recognizes restoration of its exercise, and *Sánchez Valle* distinguishes such recognition from the creation of new governmental authority.
 
 ### Federal legal advice concerning the administration of tribal trust funds
 

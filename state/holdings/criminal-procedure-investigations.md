@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -619,6 +619,31 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 
 **Treatment of earlier authority:** *Murray* governs independent source, *Nix* inevitable discovery and *Wong Sun* attenuation. *Pennsylvania Board of Probation & Parole v. Scott* directs attention to the incentive of the institution that gains from the search. *Evans* and *Leon* concern reasonable reliance on an erroneous court record or a defective warrant, respectively. They do not excuse the executing officers’ own unjustified entry.
 
+### Discovery of an arrest warrant through an unlawful stop
+
+#### Utah v. Strieff
+
+**Docket or dockets:** No. 14-1373.
+**Decided:** June 20, 2016.
+
+##### How does a warrant discovered through an unlawful detention bear on suppression?
+
+**Holding:** Once an unlawful stop and its connection to the evidence appear, the State must show that the connection became sufficiently remote or was broken. The court weighs elapsed time, intervening events, and the purpose and flagrancy of the misconduct together. It must consider both the independent source and command of a valid arrest warrant and how the police identified the detainee as its subject.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous.
+
+**Treatment of earlier authority:** *Wong Sun* asks whether the police exploited the illegality. *Brown v. Illinois* supplies the combined inquiry and *Kaupp* identifies the State’s burden and the importance of continuous custody. *Hiibel* permits a limited demand for a name during an independently justified stop. *Hudson* separates warrant authority from the means of access. As in *Tolentino*, police must account for how they matched the person to an existing record. Here the record also commanded arrest.
+
+##### Did the traffic warrant break the connection between the stop and the search of Strieff?
+
+**Holding:** The duty to arrest on an unrelated warrant discovered by immediately using identification obtained in this unjustified detention did not break the connection to the evidence seized incident to arrest. Purposeful exploitation on these facts warrants exclusion without proof of a systematic practice or flagrant abuse.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Kagan and Kruger.
+
+**Material application:** The officer deliberately detained Strieff to investigate his visit to a suspected drug house. The immediate check, arrest and search occurred in continuous custody without an independent identification or voluntary return. The substantial intervening duty to arrest did not outweigh that use of the detention.
+
+**Operative remedy or transition:** Affirmed. Utah must exclude the methamphetamine and paraphernalia in this prosecution and honor the successful challenge reserved in the conditional plea. Utah may proceed on available lawful evidence. The warrant and authority to arrest and search incident to arrest remain valid.
+
 ### Suppression of motor-vehicle records retrieved through a challenged stop
 
 #### Tolentino v. New York, 563 U.S. 123 (2011)
@@ -900,6 +925,74 @@ No prior decision is overruled. The Court applies the inherited automobile excep
 **Operative remedy or transition:** Suppression of the hospital test was affirmed, 6–3. The prosecution could proceed on other admissible evidence.
 
 **Treatment of earlier authority:** Schmerber upheld a medically reasonable draw after collision investigation and treatment had already taken time. Kentucky v. King requires objective facts showing that delay to obtain a warrant threatens the evidence.
+
+### Blood and breath testing after arrest for impaired driving
+
+#### Birchfield v. North Dakota / Bernard v. Minnesota / Beylund v. Levi
+
+**Docket or dockets:** Nos. 14-1468, 14-1470 and 14-1507.
+**Decided:** June 23, 2016.
+**Companion or consolidated matters:** One opinion governs Birchfield’s North Dakota blood-refusal conviction, Bernard’s Minnesota breath-refusal prosecution and Beylund’s North Dakota license suspension, respectively.
+
+##### When may a State punish refusal of a chemical test, and does arrest authorize a blood draw?
+
+**Holding:** Both breath and blood testing are Fourth Amendment searches. A State may criminally punish refusal only when it has lawful authority to compel that test. Neither consent imputed to all drivers on pain of prosecution nor custodial arrest for impaired driving authorizes a blood draw. Blood requires a warrant, voluntary consent or an independent exception.
+
+**Proposition-level authority:** Justice Breyer’s Part I, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** For an emergency draw the State must show probable cause of intoxicated driving, a medically reasonable draw and facts then known supporting a reasonable conclusion that the added warrant delay would significantly impair reliable collection. Account for transport, treatment, personnel, competing duties, magistrate access and processing time. Neither a fixed wait nor a futile application is required. Neither North Dakota record showed that emergency.
+
+**Limits and questions not reached:** Ordinary civil licensing consequences and evidentiary use of refusal have distinct grounds. Even if breath testing is impracticable a compulsory blood test requires its own justification.
+
+**Operative remedy or transition:** Reverse and remand in No. 14-1468, 8–1 by the Part I coalition. Set aside the conviction and give effect to Birchfield’s conditional plea.
+
+**Treatment of earlier authority:** *Chimel*, *United States v. Robinson* (search incident to arrest) and *Riley* require attention to arrest purposes and the additional bodily intrusion and information available from a retained sample. *Ferguson* forecloses treating ordinary evidence collection as a special need on the strength of a protective purpose alone. *Schmerber* and *McNeely* require an actual emergency beyond ordinary dissipation.
+
+##### May officers require a breath alcohol reading even when a timely warrant is available?
+
+**Holding:** During processing after lawful custodial arrest for drunk driving, officers may compel a prompt conventional test of exhaled breath limited to measuring alcohol, incident to arrest. The State may prosecute refusal regardless of local warrant speed.
+
+**Proposition-level authority:** Justice Breyer’s Part II, joined by Kennedy, Roberts, Kagan and Kruger. Thomas joins only the judgment in Bernard.
+
+**Material application:** The station test offered after an opportunity to consult counsel demanded little effort, preserved changing evidence of the arrest offense and left no biological sample for further examination.
+
+**Operative remedy or transition:** Affirm in No. 14-1470, 6–3. The refusal prosecution returns to the pretrial stage.
+
+**Treatment of earlier authority:** *Robinson* allows categorical treatment of this defined examination. *Chimel* and *Riley* connect its scope to evidence preservation. *Maryland v. King* still requires separate authority for collecting DNA to investigate unrelated offenses.
+
+##### What effect does an erroneous threat of prosecution have on consent to take blood?
+
+**Holding:** The State must establish free permission in the circumstances of the whole encounter. Submission to asserted legal compulsion is insufficient. An erroneous threat of criminal punishment weighs directly on voluntariness without deciding it by itself.
+
+**Proposition-level authority:** Justice Breyer’s Part III A, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger. Part III B, joined by Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger, controls the burden and redetermination.
+
+**Material application:** Beylund’s refusal of field exercises, attempt at roadside breath screening and immediate agreement to a hospital draw after the warning all bear on consent. Cooperation with a different test cannot establish blood consent by itself. He preserved the blood issue on reconsideration and appeal but failed to preserve his challenge to the stop.
+
+**Operative remedy or transition:** North Dakota must prove voluntariness by a preponderance on the existing administrative record with the criminal warning treated as erroneous.
+
+**Treatment of earlier authority:** *Bumper* distinguishes submission to claimed authority from permission. *Robinette* requires evaluation of the entire encounter.
+
+##### May the licensing program directly use the result of an unauthorized draw?
+
+**Holding:** Where the program’s own procedure produced the unlawful evidence for direct use in that program, the licensing authority must exclude it from the suspension proceeding unless the State establishes an applicable exception. The driver need not show a separate plan to evade criminal suppression.
+
+**Proposition-level authority:** Justice Breyer’s Part IV A, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** The police officer administered the program warning, obtained the sample and supplied the result used to suspend the license. Later receipt of evidence independently obtained in another investigation presents a different question.
+
+**Treatment of earlier authority:** *Pennsylvania Board of Probation and Parole v. Scott* extends to this direct institutional use even though a police officer conducted the test.
+
+##### What statutory reliance can support admission if consent fails?
+
+**Holding:** Objectively reasonable reliance at the time on legislation actually authorizing the conduct can permit admission unless the legislature wholly abandoned its constitutional responsibility or the defect should have been apparent to a reasonable officer. Reliance bears on exclusion alone.
+
+**Proposition-level authority:** Justice Breyer’s Part IV B, joined by Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The State must identify the enactment and connect its authority to the conduct producing the evidence. A duty to give a warning supplies no authority by itself for a compulsory draw. Personal good intentions and a possible lawful alternative are insufficient.
+
+**Operative remedy or transition:** In No. 14-1507 the Part IV B majority vacated the judgment sustaining the two-year suspension and remanded, 7–2. Vacatur alone does not restore the license. If consent fails, decide any properly preserved exclusion exception on the existing record. Without admissible test evidence the suspension falls. State law still governs use of an admissible result.
+
+**Treatment of earlier authority:** *Illinois v. Krull* governs the separate remedial inquiry into statutory reliance.
 
 ### Traffic stops and objective justification
 
@@ -1291,6 +1384,84 @@ For Hurtado's distinct sentence and guideline holding, see Criminal Procedure �
 **Material application:** Flores-Lopez could challenge entry into his truck. For the first phone, the record did not establish its exact position or a separate objection showing reversible error in its recovery. He disclaimed ownership and use and showed no privacy interest in its data. The second phone’s exact position was likewise unproved and no separate objection showed reversible physical intrusion, and his separate disclaimer left him without a personal claim against that lookup. Each carrier return was admissible against him on that basis.
 
 **Treatment of earlier authority:** *Arizona v. Gant* permits a passenger-compartment search when the arrestee can reach the compartment or officers reasonably believe it contains evidence of the arrest offense. The Court relied on the evidence ground for physical recovery alone.
+
+### Officer-directed retrieval of files after a private laptop search
+
+#### United States v. Lichtenberger
+
+**Docket or dockets:** Sixth Circuit No. 14-3540, 786 F.3d 478 (6th Cir. 2015).
+**Decided:** June 20, 2016.
+
+##### When may an officer have a private viewer retrieve concealed computer files without separate authority?
+
+**Holding:** An official’s direction to a private person to retrieve concealed files for the official’s inspection makes that examination governmental. To justify it as repetition of a private search, the Government must establish an objective basis before viewing for virtual certainty that the display will expose nothing significant beyond what the private search revealed. Courts review historical findings for clear error and decide permissible scope independently.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion.
+
+**Material application:** Holmes could not identify the images she displayed on request as ones she had seen earlier. A common device, folder or subject did not establish identity. Lichtenberger did not have to prove that a new image actually appeared. The officer needed a prior particular warrant supported by probable cause or an independent exception.
+
+**Limits and questions not reached:** A witness can identify a particular item without any prescribed technical method. A verified identical copy within the original exposure may qualify. Even probable cause to obtain a warrant does not establish what the private viewer actually saw.
+
+**Treatment of earlier authority:** *Jacobsen* requires virtual certainty about the scope of repetition. *Walter* distinguishes indications of content from actual exposure. *Riley*, *Wurie* and *Camou* distinguish access to a device or exposed screen from retrieval of concealed information.
+
+##### Could a later warrant preserve the evidence from this search?
+
+**Holding:** Suppression extends to the directed display and the challenged fruits of the dependent warrant. The Government must establish actual independent acquisition, including that the unlawful inspection neither prompted the application nor supplied information material to issuance. A possible application on the witness’s original account alone cannot suffice.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion.
+
+**Material application:** The display led directly to the warrant application and the officer relied on it. The Government preserved no independent-source justification. Suppression stands on this record. The prosecution may use independently admissible evidence, including Holmes’s original observations subject to ordinary evidentiary rules.
+
+**Treatment of earlier authority:** *Murray* requires independence in seeking and obtaining the warrant. *Ganias* and *Camou* require a genuine lawful source. Nothing severed the connection under *Wong Sun*, and the possibility of an earlier application failed *Nix*’s requirement of proof by a preponderance that lawful discovery was inevitable.
+
+### Digital files on a phone taken from a vehicle
+
+#### United States v. Camou
+
+**Docket or dockets:** Ninth Circuit No. 12-50598.
+**Decided:** March 31, 2016.
+
+##### Does probable cause to search a vehicle permit officers to operate a phone found inside?
+
+**Holding:** The automobile exception permits searching those places and physical containers within a readily mobile vehicle that could hide the object sought and may permit securing a phone as evidence. Retrieving concealed digital information by operating the device is a distinct Fourth Amendment search requiring an independent exception or a prior particular warrant from a neutral judge on probable cause supported by oath or affirmation.
+
+**Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
+
+**Material application:** Even assuming mobility and probable cause, the agent exceeded that authority by opening stored calls, videos and photographs. Physical inspection for safety and lawful observation of an already exposed screen remain distinct from retrieval on either a basic phone or a smartphone.
+
+**Treatment of earlier authority:** *Dyson* dispenses with extra urgency for the physical search. *Ross* limits its scope by the object sought. *Acevedo* applies where probable cause centers on a container and *Houghton* reaches capable detached containers despite passenger ownership. *Riley* and *Wurie* require separate justification for retrieval even when the phone comes from a vehicle.
+
+##### Did the arrest or a risk of remote erasure justify opening the files?
+
+**Holding:** A compartment search incident to a recent occupant’s lawful custodial arrest must be contemporaneous and supported by the arrestee’s ability to reach the compartment at the time of the search or objectively reasonable belief that the compartment contains evidence of the arrest offense. Emergency access to digital records requires a specific imminent risk of serious harm or evidence loss before a warrant can reasonably issue and must stay within that need.
+
+**Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
+
+**Material application:** The occupants were secure and roughly eighty minutes elapsed. Even timely investigation of offense evidence in the cab could justify securing the phone without opening files. General risks of erasure or encryption showed no emergency. Police could retain the device and isolate it from the network when practicable.
+
+**Treatment of earlier authority:** *Gant* supplies the two grounds for compartment searches and *Riley* limits emergency access. *Ortiz* and *Hurtado* concern contemporaneous numerical messages on a numerical pager carried at arrest. *Flores-Lopez* permits displaying a carried phone’s own number at the scene. Neither rule reaches this later search of a phone taken from the cab.
+
+##### Did reliance on precedent excuse the August 1, 2009 retrieval?
+
+**Holding:** Current law governs legality on direct review. Admission based on reliance requires the Government to trace the evidence to conduct specifically authorized by precedent then binding in the jurisdiction and show objectively reasonable reliance.
+
+**Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
+
+**Material application:** Unsettled law, analogy to physical containers and personal belief supply no such permission. *Riley* and *Wurie* governed review. No binding authority permitted this delayed access in 2009. The agent deliberately opened the files before seeking judicial authority. Suppression bears directly on that choice.
+
+**Treatment of earlier authority:** *Pineda-Moreno* separates the two dates. *Katzin* requires specific authorization and *McCane* requires precedent still effective under this Court’s law. *Herring* required exclusion even for reliance on another police employee’s warrant error. *United States v. Davis* involved reasonable compliance with an actual prior order.
+
+##### Did the August 5 warrant or inevitable discovery save the images?
+
+**Holding:** The Government must establish that unlawful retrieval neither prompted the application nor supplied information material to issuance. No independent event broke the connection in four days, and the Government failed to prove by a preponderance that lawful discovery was inevitable.
+
+**Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
+
+**Material application:** The Government failed both parts of the independent-source inquiry. Finding the images prompted the application and the untainted showing established no independent probable cause for them. A possible earlier application did not establish inevitable discovery. Inventory required proof of lawful impoundment and discovery through the standardized procedure actually to be used. Recording the handset’s presence would reveal no images.
+
+**Operative remedy or transition:** Affirmed the Ninth Circuit’s reversal of the suppression denial. Exclude the August 1 evidence and the images obtained under the August 5 warrant. Camou may withdraw his conditional plea under Criminal Rule 11(a)(2). Prosecution may continue on lawful evidence.
+
+**Treatment of earlier authority:** *Murray* requires independence of both the decision to apply and the warrant’s basis. *Wong Sun* governs intervening events. *Nix* requires inevitable lawful discovery and *McCane* requires proof of actual inventory practices.
 
 ### Arrest searches of mobile phones and evidence derived from stored data
 
@@ -1773,6 +1944,8 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 
 **Proposition-level authority:** Opinion of the Court (Souter), joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
 
+**Current-force modification:** *Birchfield* extends the direct-use rule to a license suspension based on a police officer’s unlawful collection of blood through the licensing program’s own procedures. A proven exception to exclusion permits admission subject to state law. This leaves separate acquisition in an independent police investigation outside that extension.
+
 **Material application:** Exclusion directly deters the parole institution's use of its own officers' unconstitutional acquisition against a known supervisee. The Court assumes the violation without deciding consent or invalidating lawful parole-search conditions; it adopts no constitutional-remedy ground from the separate concurrence.
 
 **Limits and questions not reached:** Evidence independently obtained by police, unknown-status searches and other collateral uses remain outside this holding. Good-faith reliance, attenuation, independent source and inevitable discovery retain their own supported predicates; none is established merely by naming it. The Court finds no special evasion scheme, harassment, effective alternative discipline or adequate civil remedy. It decides no independent state-law exclusion rule and enters no new revocation or release order.
@@ -1786,6 +1959,8 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 - **Arizona v. Evans:** Its court-employee and objective-reliance exception is distinguished; it does not cover the parole officers’ own unlawful search on these facts.
 - **In re Askin and Fields / Crawley:** Their separation of right, justification and remedy is preserved; their distinct facts and reservations establish no suppression exception here.
 - **United States v. Leon:** Its actual objective-reliance limits remain; no automatic good-faith finding follows from the officers’ supervisory role.
+
+**Later-authority backlinks:** *Birchfield v. North Dakota* and companions, June 23, 2016, [direct use and exceptions in the license proceeding](../HOLDINGS.md#may-the-licensing-program-directly-use-the-result-of-an-unauthorized-draw) in *Beylund v. Levi*, No. 14-1507.
 
 ### Insurance-document stops and civil regulatory questioning
 
@@ -2605,6 +2780,45 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Treatment of earlier authority:** *Pineda-Moreno* requires specific contemporaneous authority for precedent-based reliance. *Chapman* requires proof beyond a reasonable doubt that constitutional trial error did not contribute to the actual verdict.
 
+### Intermittent cell site histories obtained by judicial order
+
+#### United States v. Davis
+
+**Docket or dockets:** Eleventh Circuit No. 12-12928.
+**Decided:** March 14, 2016.
+
+##### When does compelled production of historical location data search the user’s movements?
+
+**Holding:** The challenger must show that the records actually produced, considered together, materially reconstruct an otherwise private history of that person’s movements. The Fourth Amendment then requires advance authority from a neutral judge under a particularized warrant founded on probable cause supported by oath or affirmation, absent a recognized exception.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion of the Court, unanimous on the rule and identification of the user.
+
+**Material application:** A participant’s identification and a nickname linked to the number on another phone established that Davis used it.
+
+**Treatment of earlier authority:** *Guerrero* requires attention to duration, frequency, precision, continuity, gaps and the places and patterns revealed. *United States v. Jones* protects the combined history without making four weeks or continuous observation a minimum.
+
+##### Did the carrier’s return reveal such a history and did the production order authorize the search?
+
+**Holding:** The timed tower and sector records for 5,803 calls over 67 days exposed recurring locations sufficiently to require a warrant. An order under 18 U.S.C. §2703(c) and (d) can suffice if the judge actually grants the necessary authority on the constitutional showing.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Kagan and Kruger.
+
+**Material application:** This order rested only on the lesser statutory showing. Variable sector size and gaps prevented precise address and route tracing but left a pattern linking the user’s movements to the robberies. Specific and articulable facts gave reasonable grounds for believing the records would be relevant and material to the ongoing criminal investigation. Evidence in the application cannot substitute for the judge’s own determination of probable cause. No exception applied.
+
+**Treatment of earlier authority:** *Guerrero* governs the stored series. *United States v. Skinner* concerned live reports. *Smith v. Maryland* on dialed numbers and *United States v. Miller* on bank records retain their ordinary transaction rules. Connecting calls does not voluntarily disclose a private movement history.
+
+##### Why may the Government use the records despite the defect in authority?
+
+**Holding:** The Government established objectively reasonable reliance by identifying the actual judicial direction, tracing the evidence to execution within its terms and showing that the application and order justified reliance when officers acted. Knowing or reckless deception, loss of judicial neutrality, a plainly unsupported submission or an order defective on its face defeats reliance.
+
+**Proposition-level authority:** Part III of Justice Sotomayor’s opinion of the Court, unanimous.
+
+**Material application:** In February 2011 accomplice statements and DNA evidence supported a specific request. The carrier, number, data and dates all matched the order and no defect defeating reliance appeared.
+
+**Operative remedy or transition:** Affirmed. The records remain admissible and Davis’s convictions stand.
+
+**Treatment of earlier authority:** *Leon* and *Skinner* distinguish reasonable reliance from the validity of the authorization. *Guerrero* involved a subpoena without the necessary judicial direction. The possibility of obtaining other process cannot supply that direction.
+
 ### Vehicle trackers, reliance on precedent and defendant-specific suppression
 
 #### Katzin v. United States
@@ -3306,6 +3520,28 @@ For reviewability and the state court's federal-law duty, see Federal Courts - R
 
 **Operative remedy or transition:** The unlawful-stop ground is reversed. Applicable appellate review must address the preserved voluntariness and scope objections before the entire suppression denial or conviction is finally restored.
 
+### Suspicion, arrest and fair warning on two interior patrols
+
+#### De La Paz v. Coy and Frias v. Torrez — the two immunity records
+
+**Docket or dockets:** Fifth Circuit Nos. 13-50768 (De La Paz) and 14-10018 (Frias).
+**Decided:** February 5, 2016.
+**Companion or consolidated matters:** The Court reviewed the two stops together but returned each defense on its own record.
+
+See also [immediate review and the Fourth Amendment action](../HOLDINGS.md#personal-damages-for-domestic-seizures-by-federal-immigration-patrols) under Federal Courts: Immunities and Remedies, *De La Paz v. Coy* and *Frias v. Torrez*, Fifth Circuit Nos. 13-50768 and 14-10018, February 5, 2016.
+
+##### What must the Fifth Circuit examine separately for each stop, arrest and claim of immunity?
+
+**Holding:** A roving patrol stop requires particularized, articulable grounds for reasonable suspicion on the circumstances together when the officer acts. Apparent ancestry alone cannot suffice. Assess probable cause and authority for a later arrest on the facts then known. Distinguish reasonable factual mistake from the separate immunity inquiry into whether the law clearly warned each officer at the time on the assumed facts.
+
+**Proposition-level authority:** Part III of Justice Sotomayor’s opinion of the Court in both cases, joined by Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** In De La Paz, the location about 100 miles from the border, trip from work and eastward turn alone supplied no link to smuggling. The court must test Garcia’s allegations against Coy and Vega separately. His complaint omits his answer to a citizenship question. The court cannot assume what he said to resolve the arrest claim. In Frias, the testimony about the freshly cleaned, empty cab bears on whether Torrez could reasonably have perceived bodies in the truck. Frias’s later admission of unlawful presence may affect arrest and causation but cannot justify the earlier stop.
+
+**Operative remedy or transition:** By 7–2 in each case, the Fifth Circuit must resume the appeals and resolve the legal defenses within its jurisdiction, leaving disputed facts and surviving claims to the respective district courts. The Court leaves each officer’s liability and immunity unresolved.
+
+**Treatment of earlier authority:** *Brignoni-Ponce* requires grounds particular to the stop and *Arvizu* requires considering the circumstances together.
+
 ### Known probation conditions and suspicion-based residential searches
 
 #### United States v. Knights, 534 U.S. 112
@@ -3503,6 +3739,49 @@ Zurcher v. Stanford Daily is applied to preserve lawful evidence searches withou
 **Proposition-level authority:** Part II of the same unanimous opinion controls the confined remedy and the federal-state distinction.
 
 **Limits and questions not reached:** Section 853(g) protects property actually ordered forfeited; it cannot substitute for the missing IRA forfeiture order. Any §853(p) order must independently satisfy its predicates. Georgia exemptions cannot defeat authorized federal forfeiture, while supremacy creates no absent federal grant. The unpreserved §982(b)(2) intermediary restriction concerns handled but unretained laundered property, except offense conduct involving three or more transactions totaling at least $100,000 in twelve months; its factual predicates and any lawful later consideration remain undecided, without an entitlement to reopen. The Court reaches no broader appellate-counsel right or precise $80,000 counsel payment; other convictions and judgment components stand. Georgia protects the IRA before payment and ordinarily shields paid benefits except the garnishable quarter, subject to any greater exemption.
+
+### Restraint of equivalent assets needed to retain trial counsel
+
+#### Luis v. United States
+
+**Docket or dockets:** No. 14-419.
+**Decided:** March 30, 2016.
+
+##### When does §1345 authorize restraint of property unrelated to a health-care offense?
+
+**Holding:** Under 18 U.S.C. §1345(a)(2), the Attorney General may seek to enjoin disposal or alienation of proceeds of a covered federal health-care offense or property traceable to it, or to restrain assets of equivalent value. The Government must substantiate its statutory basis, actual or intended disposal or alienation and the amount sought.
+
+**Proposition-level authority:** Part I of Roberts’s opinion of the Court, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** The substitute assets need no link to the crime. The evidence of fraud and dissipation supported preservation. The judge has discretion within statutory bounds. The statute neither conveys title nor requires a complete freeze.
+
+**Treatment of earlier authority:** Under *Bollin*, possible substitution at forfeiture under 21 U.S.C. §853(p) cannot enlarge §853(e)’s pretrial power to cover substitute assets. Section 1345 expressly authorizes pretrial restraint of equivalent assets.
+
+##### May that restraint prevent the accused from hiring her chosen trial lawyer with legitimate funds?
+
+**Holding:** The Sixth Amendment bars preservation for equivalent recovery before trial to the extent the accused reasonably needs her own untainted assets to retain an available, willing and qualified lawyer of her choice. Appointment of competent substitute counsel cannot restore the choice.
+
+**Proposition-level authority:** Part II of Roberts’s opinion of the Court, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** Spending proceeds first does not taint remaining lawful assets. Expected victim recovery confers no superior present entitlement to those assets. The Court reversed and remanded to the extent the Eleventh Circuit had allowed restraint without regard to legitimate source and reasonable necessity.
+
+**Limits and questions not reached:** Ordinary admission requirements, disqualification for actual conflicts or serious potential conflicts and reasonable trial management remain available. The distinction between forfeitable and equivalent property requires no final pretrial determination of title.
+
+**Treatment of earlier authority:** *Gonzalez-Lopez* protects the choice itself, subject to *Wheat*’s limits. *Monsanto* permits pretrial preservation of forfeitable assets linked to the crime and *Caplin & Drysdale* denies a counsel exemption for such assets.
+
+##### What showing entitles the accused to prompt review, and what must each party prove for release or continued restraint?
+
+**Holding:** A substantial, specific showing that identified assets under continuing civil restraint may be legitimate and are needed for retained counsel requires a prompt adversary hearing on source and actual need. To obtain release for counsel the accused must prove by a preponderance ownership, lawful source, lack of probable cause for continued custody as proceeds or traceable property, and actual need, including a real opportunity to retain counsel, a reasonable fee and a shortfall after other available resources.
+
+**Proposition-level authority:** Part III of Roberts’s opinion of the Court, joined by Thomas, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** The parties agreed that some legitimate revenue entered mixed holdings. Past receipts did not establish the remaining amount and no proposed fee substantiated need. The earlier hearing addressed fraud and dissipation. The district court must promptly allow supplementation and hold the focused hearing if the threshold is met.
+
+**Limits and questions not reached:** The Government may contest each element and evenly balanced evidence defeats the accused on that element. The Government must separately justify restraint and establish probable cause for each asserted asset connection. The accused need not disprove the offense, dissipation or equivalent value. Failure to prove need cannot cure an unsupported restraint. Ultimate forfeiture burdens remain unchanged.
+
+**Operative remedy or transition:** Determine present source and amount. If Luis meets the release burden, promptly free the lesser of the reasonable fee shortfall and the available eligible assets, subject to independent lawful restraints. Otherwise the counsel claim yields no release. Preserve only the supported balance within the lawful value limit.
+
+**Treatment of earlier authority:** *Farmer* supplies the threshold, timing and civil release burden for equivalent assets here. *Mathews* supports focused inquiry while the choice remains open. Under *Kaley* the indictment establishes probable cause for the charged conduct alone. Each claimed property connection requires its own showing.
 
 ### Adversary review of seized assets needed for trial counsel
 
@@ -3979,6 +4258,25 @@ For Shain’s conduct-date immunity holdings and reviewed relief, decided March 
 **Limits and questions not reached:** The certified question concerned visual intake searches in connection with admission to general population. Florence’s separate visual body-cavity claim, the arrest-warrant verification claim and the officers’ personal immunity were outside it. The separate denial of preliminary relief stands because the showing did not establish a real likelihood of another search.
 
 For proof of a county practice under the successor Essex directive and Burlington’s rule, see [Civil Rights](../HOLDINGS.md#how-must-the-class-establish-a-county-intake-practice-contrary-to-a-written-safeguard).
+
+### Repetition of invasive searches in secure civil custody
+
+#### Turkmen v. Hasty — repeated searches of detainees
+
+**Docket or dockets:** Second Circuit Nos. 13-981, 13-999, 13-1002, 13-1003 and 13-1662.
+**Decided:** June 22, 2016.
+
+See also [personal liability, the divided judgment on Ashcroft and fair warning](../HOLDINGS.md#damages-for-punitive-immigration-detention-and-abuse-by-federal-jail-officials) under Federal Courts: Immunities and Remedies and [the discrimination and punishment claims](../HOLDINGS.md#punitive-conditions-and-discriminatory-selection-in-civil-immigration-detention) under Civil Rights, *Turkmen v. Hasty*, Second Circuit Nos. 13-981, 13-999, 13-1002, 13-1003 and 13-1662, June 22, 2016.
+
+##### May jail officials routinely require repeated strip searches without an intervening opportunity to conceal contraband?
+
+**Holding:** Courts must assess the scope, manner, location and actual justification of the inspection. Repeated degrading inspections without a renewed opportunity to conceal anything or another genuine security reason violate the Fourth Amendment. A noncontact visit alone does not settle what opportunity existed.
+
+**Proposition-level authority:** Justice Kagan’s Part VII, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kruger.
+
+**Material application:** Alleged repetitions without intervening opportunity after noncontact visits and even on days in the cell, together with Hasty’s direction to develop the practice, both wardens’ approval and implementation and supporting logs, sufficiently tied each to the needless inspections. Frequency alone would prove neither lack of justification nor responsibility.
+
+**Treatment of earlier authority:** *Bell v. Wolfish* sustained inspections justified by contact visits. *Hodges v. Stanley* illustrates how an earlier inspection and the absence of a new opportunity can remove the justification.
 
 ### Subscriber records and exclusion after defective compulsory process
 

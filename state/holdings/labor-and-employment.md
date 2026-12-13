@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Labor and Employment
 
@@ -81,6 +81,48 @@
 - *Sears, Roebuck & Co. v. Carpenters*, 436 U.S. 180 — applied for the heavy burden concerning alternative access and the separate discrimination route.
 - *Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc.*, 467 U.S. 837, and *Maislin Industries, U.S., Inc. v. Primary Steel, Inc.*, 497 U.S. 116 — general deference remains; a later agency approach must respect a governing judicial statutory construction.
 - *Jean Country*, 291 N.L.R.B. 11 — rejected insofar as its universal balancing replaces the antecedent inaccessibility inquiry for nondiscriminatory exclusion of nonemployee organizers; other contexts are not adjudicated.
+
+### Customer trust and restrictions on union protest clothing
+
+#### Southern New England Telephone Co. v. NLRB
+
+**Docket or dockets:** D.C. Circuit Nos. 11-1099 and 11-1143.
+**Decided:** February 9, 2016.
+**Companion or consolidated matters:** The company’s review petition and the Board’s enforcement proceeding concern the same restriction.
+
+##### What must an employer show to restrict union insignia on customer assignments?
+
+**Holding:** Under National Labor Relations Act §§7 and 8(a)(1), discipline for a concerted display interferes with protected activity unless the employer proves special circumstances justifying the restriction to its actual extent. The message and setting may themselves establish a reasonable prediction of material risk to safety or customer relations on particular assignments without prior complaints or losses.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court, Part I.
+
+**Material application:** The technicians’ joint protest during bargaining was protected despite omission of the union’s name and the issue under negotiation.
+
+**Treatment of earlier authority:** *Republic Aviation* protects employee expression subject to special circumstances. *Lechmere* concerns outside organizers’ access. Under *Kentucky River*, the employer’s burden on justification leaves the General Counsel’s ordinary burden to establish an unfair practice intact.
+
+##### How must the Board and the reviewing court evaluate the predicted harm?
+
+**Holding:** The Board decides by a preponderance under §10(c). Under §§10(e) and (f), courts decide the legal rule independently and review the Board’s application for substantial evidence on the whole record, including contrary proof. Courts must distinguish permissible discounting of a prediction from an unannounced requirement of actual harm.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court, Part I.
+
+**Treatment of earlier authority:** *Universal Camera* requires whole-record review. *Allentown Mack* requires the Board to use the standard it announces.
+
+##### Could the Board reject the restriction when customers had to admit technicians into their homes?
+
+**Holding:** The particular importance of trust at the door and the chance a customer would see the inmate designation on the front of the shirt first gave the company’s prediction weight without making it conclusive. Substantial evidence supported the finding of insufficient risk to access or trust.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, Part II, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger (6–3).
+
+**Material application:** The recent local home invasion made the prospect of alarm a serious concern. Marked vehicles, identification, frequent appointments, the words on the back identifying the employer as the supposed jailer and prior tolerance of provocative displays supported the Board’s finding. Earlier displays need not have been identical.
+
+##### Could the Board reject the restriction for other public work?
+
+**Holding:** Substantial evidence also supported rejection where no customer had to admit the technician. Visibility, possible distaste and an inference that the company used prison labor did not compel a finding of material harm given the full display, service context and prior tolerance.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, Part III, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger (8–1).
+
+**Operative remedy or transition:** Reversed on the shirts in both proceedings and remanded for enforcement in both settings. The company must end the prohibition, undo all 183 one-day suspensions and meet the Board’s posting and proof requirements on schedule. Independent portions of the judgment stand.
 
 ### Union-constitution enforcement
 
@@ -789,6 +831,100 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Operative remedy or transition:** In Tum, the First Circuit is affirmed on the initial queue and reversed on the final queue and intervening walks. The lower court must measure those intervals and the complete compensable period for the rotating, setup, meatroom, and shipping and receiving employees, resolve preserved negligible-time objections and determine compensation. The maintenance and sanitation workers withdrew their separate claims from the appeal.
 
+### Proof of overtime from protective gear changes and walking time
+
+#### Tyson Foods, Inc. v. Bouaphakeo — work, representative evidence and collective participation
+
+**Docket or dockets:** No. 14-1146.
+**Decided:** March 22, 2016.
+
+See also [certification of the Iowa class and allocation of the verdict](../HOLDINGS.md#class-certification-and-distribution-of-a-common-overtime-award) under Federal Courts, *Tyson Foods, Inc. v. Bouaphakeo*, No. 14-1146, March 22, 2016.
+
+##### Which work and which shortfall must the employees prove?
+
+**Holding:** Under 29 U.S.C. §207 a covered employee must establish compensable hours over forty in a particular workweek and a shortfall after crediting pay, with overtime due at least at one and a half times the regular rate. Changing gear is principal work when intrinsic and indispensable to production, and walking between the first and last principal activities counts as work.
+
+**Proposition-level authority:** Part I of Justice Ginsburg’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** Section 254(a) ordinarily excludes commuting and preliminary or concluding activities outside the workday. Section 254(b) preserves compensation to the extent an applicable express agreement, written or unwritten, or a consistent practice or custom at the establishment provides it. The Iowa claim also requires wages due.
+
+**Treatment of earlier authority:** *IBP v. Alvarez* fixes the bounds of the continuous workday. Under *Busk*, an employer’s requirement alone cannot make a task integral and indispensable.
+
+##### May workers rely on a departmental average to establish their own overtime?
+
+**Holding:** Representative observations may be used to the extent an individual worker could reasonably rely on them in a separate suit. With inadequate records the worker must show uncompensated work and a just and reasonable basis to infer its extent, subject to the employer’s right to establish the precise figures or rebut the inference.
+
+**Proposition-level authority:** Part II of Justice Ginsburg’s opinion of the Court, joined by all except Thomas.
+
+**Material application:** The 744 observations measured the omitted work. Estimates of 18 minutes in fabrication and 21 in the kill department could be combined with each worker’s time and pay records. Materially different tasks could defeat the comparison. Tyson retained its challenges to the study, each match, hours and credits.
+
+**Treatment of earlier authority:** *Anderson v. Mt. Clemens Pottery* permits approximation of missing time while leaving the worker responsible for proving a violation. Ordinary proof of comparable work can establish even the crossing of forty hours without timing each individual.
+
+##### Could the federal overtime claims proceed collectively?
+
+**Holding:** The federal collective action independently satisfied 29 U.S.C. §216(b). The workers were similarly situated because they performed comparable tasks under a common pay practice and could use the same departmental proof. Additional workers become parties by filing written consent.
+
+**Proposition-level authority:** Part III of Justice Ginsburg’s opinion of the Court, joined by all except Thomas.
+
+**Treatment of earlier authority:** *Genesis HealthCare* governs consent to party status.
+
+### Required clinical education and separable staffing work
+
+#### Schumann v. Collier Anesthesia, P.A.
+
+**Docket or dockets:** Eleventh Circuit No. 14-13169.
+**Decided:** May 20, 2016.
+
+##### When does a compulsory clinical placement constitute employment under the Fair Labor Standards Act?
+
+**Holding:** Under 29 U.S.C. §203(e) and (g), supervised practice that principally educates the student remains training even when the provider immediately benefits from patient care. A provider that suffers or permits a student to work principally to meet its operational needs employs the student for that work.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Examine actual instruction, supervision, evaluation, scheduling and staffing, including work the provider otherwise would supply. Accreditation, academic credit, the value of services relative to tuition and a count or rigid application of the Labor Department’s six trainee criteria cannot decide the issue.
+
+**Treatment of earlier authority:** *Portland Terminal* supplies the primary-benefit inquiry for clinical training. *Darden* distinguishes the wage statute’s express definition from the common-law rule under ERISA.
+
+##### Can particular assignments support wages within a genuine course?
+
+**Holding:** Evaluate any identifiable task, period or shift principally supplying staff, or the entire placement if staffing predominated throughout. A student need not identify an open position or name a displaced employee. Course hours and numerical requirements set no automatic boundary.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Material application:** Early preparation could teach clinical skills. Longer shifts, holiday and break work and substitution of students for licensed personnel on preliminary schedules also supported an inference of staffing. Actual assignments, supervision and labor savings were disputed. Neither the handbook nor an opportunity to bill concurrent cases under one supervisor resolved those disputes.
+
+**Treatment of earlier authority:** *Portland Terminal* applies to separable work as well as to a placement as a whole.
+
+##### What time counts once employment is shown?
+
+**Holding:** Count an assigned employment duty and any task intrinsic and indispensable to it as principal work. Include movement between principal activities and waiting for a final integral task. A direction to be present alone is insufficient.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Section 254 generally excludes commuting and preliminary activities before the first principal activity or concluding activities after the last. Waiting before the first task may itself count if a worker must report ready for principal work at a specified place and time and wait for reasons beyond the worker’s control. An express term in an applicable written or unwritten contract or a consistent establishment practice or custom preserves compensation to the extent it covers otherwise excluded time.
+
+**Treatment of earlier authority:** *Busk* governs principal duties and indispensable tasks. *Alvarez* governs the workday and travel and waiting within it.
+
+##### How can a student prove uncompensated work and a personal shortfall?
+
+**Holding:** With inadequate records required by §211(c), a student must establish unpaid work and a just and reasonable basis for inferring its extent. Unless the employer proves the precise time or defeats the inference, reasonable approximation of amount suffices.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Evidence of genuinely comparable work may support an individual claim, including the qualifying week. Each claimant must prove a violation and a personal loss. Average time beyond scheduled hours alone cannot identify compensable work by a particular student.
+
+**Treatment of earlier authority:** *Mt. Clemens* permits reconstruction after proof of unpaid work. *Tyson Foods* preserves the individual showing when evidence is shared.
+
+##### How must the court determine wages and additional relief?
+
+**Holding:** For covered, nonexempt work aggregate each student’s compensable hours for the same employer in each actual workweek and credit actual pay once. Apply the §206 minimum and at least one and a half times the regular rate for hours over 40 under §207. Section 216(b) requires the unpaid balance, equal liquidated damages, reasonable attorney’s fees and costs.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Under §260 the court may reduce or omit liquidated damages only if the employer proves good faith and reasonable grounds for believing its conduct lawful.
+
+**Operative remedy or transition:** Eleventh Circuit affirmed, leaving summary judgment for the providers vacated. Try the disputed assignments of each of the 25 students using the dates, instruction, supervision and substitutions actually shown. Identify each defendant that suffered or permitted work, determine coverage and require proof of preserved exemptions by the employer. Award relief for proven weekly shortfalls subject to any preserved §260 defense to liquidated damages.
+
 ### Compensability of postshift theft screenings and queues
 
 #### Integrity Staffing Solutions, Inc. v. Busk, 574 U.S. 27 (2014)
@@ -1154,6 +1290,33 @@ The diagnostic-center administrative instructions separately exclude investment 
 **Limits and questions not reached:** The unadjudicated Eleventh Amendment refund defense and other repayment thresholds remain. State participation establishes no waiver, and the Court determines no refund, tax balance, penalty, collection command or new deadline.
 
 **Treatment of earlier authority:** Dillingham preserves independent questions after the appellate ERISA ground fails.
+
+### State reporting of claims and eligibility under self-funded plans
+
+#### Gobeille v. Liberty Mutual Insurance Co.
+
+**Docket or dockets:** No. 14-181.
+**Decided:** March 1, 2016.
+
+##### Can a State compel a parallel report of plan operations through an independently covered administrator?
+
+**Holding:** ERISA §514(a) displaces a state requirement that a self-funded plan or its administrator assemble and submit plan records under a parallel reporting system. Direct control of reporting under §§101–104 suffices even absent conflicting requirements, measurable costs or altered benefit decisions.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, joined by Justices Kennedy, Thomas, Breyer, Roberts and Kruger.
+
+**Material application:** Liberty Mutual had a concrete stake in preventing disclosure and an obligation to indemnify Blue Cross. Its self-funded plan covered 137 Vermont residents, below the 200-person threshold. Blue Cross met it independently. Vermont required recurring submissions in state formats on a state timetable with state liability for noncompliance. The demand required an accounting of the plan’s operations despite the health research purpose and completion of the transactions.
+
+**Treatment of earlier authority:** *Dillingham* separates a reference to ERISA plans from a connection with their administration. Vermont’s database can function without ERISA plans, yet *Ward* reaches duties assigned in administering one. *Egelhoff*’s beneficiary substitution is another form of control. *Travelers* and *Dillingham* involved indirect incentives. *De Buono* preserves regulation of independent provider activity.
+
+##### Does ERISA’s insurance exception save the demand for these files?
+
+**Holding:** Section 514(b)(2)(A) does not save this reporting obligation. Even where the administrator also conducts insurance business, collecting the files leaves the coverage bargain and pooling of risk unchanged.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, joined by Justices Kennedy, Thomas, Breyer, Roberts and Kruger.
+
+**Operative remedy or transition:** Affirmed, 6–3. The injunction bars enforcement of Vermont’s August 2011 subpoena against Blue Cross Blue Shield of Massachusetts for this plan’s eligibility, medical-claims and pharmacy-claims files.
+
+**Treatment of earlier authority:** *Miller* requires both specific direction at entities acting as insurers and a substantial effect on pooling of risk between insurer and insured.
 
 ### Pension withdrawal-liability installments
 
@@ -1712,6 +1875,27 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-can-recover-a-l
 
 **Operative remedy or transition:** The Court unanimously vacated the Sixth Circuit’s judgment on the prudence claim. On remand the court must assess the public information and the proposed alternatives on inside information under their respective standards, with ordinary rules for amendment. Under *LaRue v. DeWolff, Boberg & Associates*, §§409 and 502(a)(2) permit recovery for the plan of losses a proven breach caused to assets held in individual accounts.
 
+### Pleading a duty to suspend purchases of employer stock
+
+#### Amgen Inc. v. Harris
+
+**Docket or dockets:** No. 15-278.
+**Decided:** January 25, 2016.
+
+##### Did allegations of continued overpayment support an inside-information claim for failing to halt purchases or disclose adverse news?
+
+**Holding:** For an ERISA prudence claim based on inside information, the complaint must plausibly identify a lawful action within the defendant’s fiduciary powers that a prudent fiduciary in that position could not have considered more harmful than helpful to the fund. The facts known then must support that inference for the fund as a whole, including existing shares even when the proposed halt requires no sale.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court on the merits.
+
+**Material application:** Assuming lawful suspension, the halted and terminated drug trial, marketing allegations and assurances supported possible savings on new purchases. They gave no reason to expect a muted market reaction or an equivalent correction at the same time anyway. Suspension or earlier disclosure could depress existing holdings. Later losses did not fill that gap. Imminent unavoidable disclosure and mounting preventable losses could affect the comparison.
+
+**Limits and questions not reached:** Section 514(d) preserves securities trading and disclosure rules. No unlawful insider sale is required. An officer’s speaking power for the issuer does not confer plan authority, nor does an issuer’s correction duty authorize a plan fiduciary to speak for it. Presumed reliance on filings incorporated into plan descriptions was outside this investment claim.
+
+**Operative remedy or transition:** Reversed and remanded for dismissal of this theory as pleaded. The district court may consider a properly tendered Rule 15 amendment. Independently based claims remain subject to the existing mandate.
+
+**Treatment of earlier authority:** *Fifth Third* requires ordinary investment prudence under §404(a)(1)(B) for participants’ financial interests and reasonable plan expenses, without an employer-stock presumption or impending-collapse requirement. For qualifying employer securities in eligible individual account plans §404(a)(2) excuses diversification and prudence only insofar as it requires diversification. *Twombly* and *Iqbal* require a plausible inference from the allegations together tied to each defendant under Rules 8 and 12(b)(6), without proof of market response or exclusion of every innocent explanation. *Hecker* requires a link between the discretionary choice and avoidable loss.
+
 ### Age discrimination
 
 #### O'Connor v. Consolidated Coin Caterers Corp., 517 U.S. 308
@@ -2032,6 +2216,35 @@ For the weight of the Secretary’s interpretation, see [Administrative Law](../
 **Material application:** The physician placed no order and retained discretion over every prescription. Field work, independence and incentive pay did not turn the pharmacy’s later sale into the representative’s transaction. Another person may pass title or fill an order the employee actually obtains.
 
 **Operative remedy or transition:** The Ninth Circuit’s judgment was reversed, 5–4. On remand the district court must decide the separate administrative exemption under §§541.200–.202, including compensation, the relation of the primary duty to management or general business operations, and discretion on significant matters. If that defense fails, the court determines collective treatment under §216(b) and each claimant’s hours and wages. Extending the two-year period to three requires the employees to prove willfulness. Reducing additional liquidated damages requires the employer to establish both good faith and reasonable grounds.
+
+### Dealership service advisers paid by commission
+
+#### Encino Motorcars, LLC v. Navarro — overtime coverage
+
+**Docket or dockets:** No. 15-415.
+**Decided:** June 20, 2016.
+
+See also [the independent grounds for denying controlling force to Labor’s interpretation](../HOLDINGS.md#labor-department-interpretations-of-the-dealership-exemption) under Administrative Law, *Encino Motorcars, LLC v. Navarro*, No. 15-415, June 20, 2016.
+
+##### Does selling repairs performed by others exempt an automobile service adviser from overtime?
+
+**Holding:** The employer must establish that the employee is a salesman, partsman or mechanic primarily selling or servicing automobiles, trucks or farm implements at a nonmanufacturing establishment principally selling those goods to ultimate purchasers. Under 29 U.S.C. §213(b)(10)(A), advising customers and selling or scheduling repairs performed by others does not by itself constitute selling or servicing the vehicles.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** The pleaded duties involved selling a promise of repair and coordinating mechanics’ work. Congress expressly included partsmen who supply parts used in service. That inclusion does not cover all service coordination. When an employee also sells or repairs vehicles, time and responsibility devoted to those tasks bear on whether qualifying duties are primary.
+
+**Treatment of earlier authority:** *Christopher* looks to the work actually performed. The requirement of working away from the employer’s premises belongs to the distinct outside-sales exemption. The occupational text resolves this case without a presumption against exemptions.
+
+##### Does the pleaded commission arrangement defeat reinstatement and what remains to be proved?
+
+**Holding:** Section 207(i) requires employment at a retail or service establishment, a regular rate in the overtime week exceeding one and one-half times the applicable minimum wage, and commissions on goods or services accounting for more than half of compensation over a representative period of at least one month. Commission pay alone establishes neither establishment status nor the weekly rate.
+
+**Proposition-level authority:** Justice Ginsburg’s Part IV and mandate, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** Affirm reinstatement of claim 1 and the state claims dismissed solely on supplemental-jurisdiction grounds. Dismissals of claims 3, 5 and 7 stand. Each adviser must establish covered compensable work beyond forty hours in a particular week and a shortfall against time and a half at the regular rate after crediting pay. Determine hours, rates, any properly supported §207(i) defense and relief for qualifying weeks.
+
+**Limits and questions not reached:** Under §259 Encino may defeat liability for covered conduct by pleading and proving that it acted in good faith, in actual conformity with and in reliance on qualifying agency guidance. This may consist of the Wage and Hour Administrator’s written regulation, order, ruling, approval or interpretation or an administrative practice or enforcement policy of that agency applicable to Encino’s class of employers. Protection survives later change, withdrawal or invalidation. Industry reliance alone cannot establish this individual defense.
 
 ### Employer reliance on administrative wage guidance
 
@@ -3309,6 +3522,25 @@ The Ninth Circuit's revival of the six original claims is reversed. On remand th
 - *Curtiss-Wright Corp. v. Schoonejongen* retains its distinction between a sufficient amendment procedure and actual authorized adoption; no separate adoption defect is decided here.
 - *Mertens v. Hewitt Associates* retains its §502(a)(3) equitable-category limitation. It is distinguished from the §502(a)(1)(B) claim, which fails for lack of a promised due benefit rather than a categorical bar on benefits enforcement.
 
+### Private employment conditioned on payment for representation
+
+#### Sweeney v. Pence — state power over union security agreements
+
+**Docket or dockets:** Seventh Circuit No. 13-1264.
+**Decided:** March 29, 2016.
+
+See also [forum and finality](../HOLDINGS.md#judicial-review-of-a-state-ban-on-compulsory-representation-payments) under Federal Courts and [the alleged taking of fees or services](../HOLDINGS.md#state-prohibition-of-a-method-of-financing-union-services) under Property and Economic Rights, *Sweeney v. Pence*, Seventh Circuit No. 13-1264, March 29, 2016.
+
+##### May Indiana prohibit a fee limited to representation costs as a condition of private employment?
+
+**Holding:** Section 14(b) of the National Labor Relations Act permits a State to prohibit making or enforcing an agreement requiring union payment to obtain or retain employment. Even the exact fair share of bargaining, administration and grievance costs constitutes the financial equivalent of compulsory membership under §8(a)(3). The reserved power does not extend to voluntary payments independent of employment security.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** Dismissal affirmed. The request to enjoin Indiana’s enforcement fails. The exclusive representative must continue to serve members and nonmembers fairly.
+
+**Treatment of earlier authority:** *General Motors* confines enforceable membership to a financial obligation. *Marquez* preserves restrictions on misleading notice and unauthorized collections despite lawful contract language. *Beck* limits an objector’s obligation to representation costs. *Retail Clerks v. Schermerhorn* reaches the equivalent financial condition even at that reduced amount.
+
 ### Statutory membership wording does not alone breach fair representation
 
 #### Marquez v. Screen Actors Guild, Inc.
@@ -3939,6 +4171,37 @@ For the exclusion of retail and other employment contracts from FAA coverage, se
 
 **Treatment of earlier authority:** *Burlington Northern & Santa Fe Railway Co. v. White* governs material adversity and causation. *Clark County School District v. Breeden* concerned an isolated exchange that could not reasonably be understood as unlawful. It imposes no requirement that an employee initiate a complaint.
 
+### Opposing discrimination while carrying out assigned duties
+
+#### DeMasters v. Carilion Clinic
+
+**Docket or dockets:** Fourth Circuit No. 13-2278.
+**Decided:** April 22, 2016.
+
+##### Can an employee oppose discrimination under §704(a) of Title VII through assigned assistance to a coworker?
+
+**Holding:** An employee who communicates objection to a practice reasonably understood to be unlawful employment discrimination may do so in the course of the employee’s regular work. Read related communications together in their workplace setting, taking the employee’s duties into account.
+
+**Proposition-level authority:** Roberts’s unanimous opinion of the Court.
+
+**Material application:** The counselor helped report sexual harassment, spoke to human resources and criticized management’s response to subsequent retaliation. That criticism gave meaning to his earlier assistance. The allegations plausibly conveyed his own opposition without requiring a departure from his role or proof of a second completed violation.
+
+**Limits and questions not reached:** A private belief or routine forwarding of another’s complaint that communicates no resistance falls short. The Court did not decide whether the participation clause covers an internal investigation before a formal charge.
+
+**Treatment of earlier authority:** *Crawford* permits opposition without initiating a complaint, confronting the offender or using prescribed language. Continuing harassment and retaliation support reasonable belief where the isolated exchange in *Breeden* did not. *Swierkiewicz* and *Iqbal* require plausible facts under Rule 8 without a complete evidentiary showing.
+
+##### Did the alleged reason for discharge sufficiently connect the loss of employment to that opposition?
+
+**Holding:** Discharge for alleged disloyalty in handling this complaint plausibly showed both that management understood the objection and that the objection made the difference. The employee must ultimately prove by a preponderance that he would have kept the job absent the opposition, even if other reasons contributed.
+
+**Proposition-level authority:** Roberts’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** A performance defense leaves the burden on the employee. Section 703(m)’s motivating-factor rule and related limits on relief concern discrimination based on race, color, religion, sex or national origin. They do not govern §704(a) retaliation.
+
+**Operative remedy or transition:** Fourth Circuit affirmed. Proceed on the reinstated claim, allowing summary judgment on a developed record where appropriate and trial of material disputes, including the actual reason for discharge. If liability is established, determine wage loss, mitigation and equitable relief from the proof.
+
+**Treatment of earlier authority:** Under *Burlington Northern*, discharge might well deter a reasonable worker in these circumstances. *Nassar* requires proof of but-for causation.
+
 ### Labor arbitral factfinding and the limits of judicial remedies
 
 #### Major League Baseball Players Association v. Garvey, 532 U.S. 504
@@ -4270,6 +4533,45 @@ For the opportunity to cure an omitted effort in Mach Mining, No. 13-1019, April
 - **Sutton v. United Air Lines, Inc. and Murphy v. United Parcel Service, Inc., June 22, 1999; Toyota Motor Manufacturing, Kentucky, Inc. v. Williams, January 8, 2002:** Their actual-disability rules remain separate from qualification and accommodation; the seniority decision neither changes those rules nor adjudicates the disputed coverage-preservation matter.
 - **EEOC v. Waffle House, Inc., January 15, 2002:** Its independent public-enforcement and remedy rules remain intact; permission to pursue statutory relief is distinct from establishing actual entitlement.
 - **Olmstead v. L.C., June 22, 1999, and PGA TOUR, Inc. v. Martin, May 29, 2001:** Their respective Title II resource and Title III fundamental-alteration rules retain their own predicates. Neither replaces Title I's reasonable-accommodation and undue-hardship inquiries.
+
+### Essential job functions and physical presence during disability flare-ups
+
+#### Equal Employment Opportunity Commission v. Ford Motor Co.
+
+**Docket or dockets:** Sixth Circuit No. 12-2484.
+**Decided:** May 20, 2016.
+
+##### How does a court determine whether physical attendance is essential under the Americans with Disabilities Act?
+
+**Holding:** Under 42 U.S.C. §12111(8), decide from the evidence whether performing the essential duties when needed requires regular physical presence or permits work elsewhere with reasonable accommodation. Give weight to the employer’s informed judgment and consider any job description prepared before advertising or interviewing, without treating the employer’s view as conclusive on a disputed record.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** Under 29 C.F.R. §1630.2(n), consider time spent, consequences of omission, applicable collective agreements and experience in the same or similar jobs. Frequent contact may require immediate responses. Whether those responses require physical intervention depends on the tasks and available means. A demonstrated need to intervene in person promptly or an inability to work required hours can defeat a proposed schedule.
+
+##### Who bears the burdens of showing qualification, reasonable accommodation and undue hardship?
+
+**Holding:** The claimant must show ability to perform every essential function with or without accommodation. Section 12112(b)(5)(A) requires reasonable accommodation of a qualified employee’s known disability-related limitations unless the employer proves undue hardship. The proposal must work for the employee and ordinarily the claimant must show reasonableness on its face or in the ordinary run of cases.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** Section 12111(9) permits consideration of a modified schedule. Failure to discuss a change does not establish effectiveness. For significant difficulty or expense under §12111(10), consider the change’s nature and cost, local resources, staffing and operations, the employer’s size, resources and facilities, workforce organization and duties, and the geographic, administrative and financial relationships of the facilities to the business.
+
+**Treatment of earlier authority:** *US Airways v. Barnett* distinguishes ordinary reasonableness from the employer’s separate burden of showing hardship in its own operations.
+
+##### Could the Commission obtain a trial on Harris’s request for remote work?
+
+**Holding:** A jury could find that Harris could coordinate resale purchasing reliably during core hours on a limited remote schedule. Ford’s assessment that the work required regular physical presence could not resolve that dispute on summary judgment.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s opinion of the Court, joined by Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Harris was willing to consider fewer than four days away. Telephone meetings, electronic supplier contacts and other buyers’ planned remote work supported timely responses even on short notice. Earlier difficulties could reflect off-hours work. A desk near a restroom might leave the travel problem intact. Reassignment likewise must address the limitation.
+
+**Limits and questions not reached:** The evidence established no right to four unpredictable remote days per week. Retaliation lay outside the grant.
+
+**Operative remedy or transition:** Sixth Circuit reversed on accommodation alone. On remand try the available arrangements, their reasonableness and effectiveness and any hardship Ford proves. Employment relief depends on the findings. The retaliation judgment stands.
+
+**Treatment of earlier authority:** *Tolan v. Cotton* requires independent review under Rule 56 crediting competent evidence and drawing reasonable inferences for the opponent of summary judgment.
 
 ### Disability claims arising from ordinary public employment
 
@@ -5212,6 +5514,31 @@ For the effect of an unused remedy on liability and recoverable loss in Ames v. 
 **Material application:** Control of assignments, deadlines and discipline, and use of departmental authority to procure the resignation after arranging Ames’s return, could establish the required connection between delegated power and the acts alleged.
 
 **Treatment of earlier authority:** Suders, Vance, Burlington Industries v. Ellerth and Faragher distinguish an employer’s grant of authority that aided discrimination from mere job title or access to the employee.
+
+### Federal counseling deadlines after a compelled resignation
+
+#### Green v. Brennan
+
+**Docket or dockets:** No. 14-613.
+**Decided:** May 23, 2016.
+
+##### When does the 45-day federal counseling period begin for a constructive discharge?
+
+**Holding:** Under 29 C.F.R. §1614.105(a)(1), a federal employee alleging constructive discharge must initiate counseling within 45 days after first unequivocally communicating resignation in response to the allegedly intolerable conditions. A binding resignation in an agreement starts time at that point. If the agreement leaves a choice to remain employed, the employee must later communicate a definite election to leave.
+
+**Proposition-level authority:** Part I of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The period ordinarily runs from the discriminatory matter alleged or the effective date of a personnel action. No separately challenged personnel action supplied the date here. Neither the employer’s last act nor a later final workday fixes the deadline. Continued work may bear on compulsion. Counseling may begin earlier about unlawful conduct, and resignation cannot revive a stale claim for a separate act.
+
+**Treatment of earlier authority:** *Suders* requires actual resignation caused by employer-attributable conditions intolerable to a reasonable employee. *Ames* requires proof of the underlying wrong without additional intent to force resignation. *Ricks* and *Chardon* distinguish notice from implementation. *Morgan* preserves separate deadlines for completed acts.
+
+##### What must the court determine about Green’s December 16 agreement?
+
+**Holding:** Timeliness turns on whether signing the agreement itself communicated a binding choice of retirement over relocation. The difficulty of the alternatives bears on compulsion but cannot establish when Green communicated that choice.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion of the Court, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Eight rejected the last-act ruling. These seven ordered vacatur and remand.
+
+**Operative remedy or transition:** Tenth Circuit judgment vacated only on constructive discharge. If the later retirement notice first communicated the choice, contact 41 days later was timely and the claim may proceed on its merits. If the agreement bound Green to retire, sustain the bar if more than 45 days elapsed from that notice to contact. The earlier discrete claims’ dispositions stand.
 
 ### Age-discrimination effects and reasonable nonage factors
 

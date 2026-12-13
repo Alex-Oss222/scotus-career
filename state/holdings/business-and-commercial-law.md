@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Business and Commercial Law
 
@@ -342,11 +342,15 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Ginsburg; eight Justices adopt this rule and its copyright-purpose explanation. Thomas independently agrees with equal discretionary eligibility from the statutory text, but concurs in the judgment without joining that explanation. The Court's eight-vote rationale controls directly.
 
+**Current-force modification:** In private copyright cases *Kirtsaeng* specifies that the court should give substantial attention to the objective support for the losing position. The court still determines the weight of that consideration in the particular case, with equal eligibility and no presumption.
+
 **Treatment of earlier authority:**
 
 - Christiansburg Garment Co. v. EEOC, 434 U.S. 412: distinguished by Title VII's enforcement context; its defendant standard for a frivolous, unreasonable, or groundless action, including one continued after becoming so, remains operative without requiring subjective bad faith. Mere loss remains insufficient under that rule.
 - Sony Corp. v. Universal City Studios, Inc., 464 U.S. 417: relied on for copyright's public purpose, not for a fee entitlement.
 - Feist Publications, Inc. v. Rural Telephone Service Co., 499 U.S. 340: relied on for protection's statutory boundaries, without changing originality doctrine.
+
+**Later-authority backlinks:** *Kirtsaeng v. John Wiley & Sons, Inc.*, No. 15-375, June 16, 2016, on [consideration of objective reasonableness](../HOLDINGS.md#objective-reasonableness-and-discretion-in-copyright-fee-awards).
 
 ##### Prevailing status permits a fee decision but does not command payment
 
@@ -365,6 +369,39 @@ For the other question-level holdings in United States National Bank of Oregon v
 - City of Burlington v. Dague, decided June 24, 1992: the contingency-enhancement prohibition under its two environmental statutes remains bounded to those provisions; this decision adds no §505 enhancement holding.
 - Farrar v. Hobby, decided December 14, 1992: the distinction between §1988 eligibility and an explained amount determination remains intact; its nominal-relief rule does not decide copyright parity or command a fee here.
 
+### Objective reasonableness and discretion in copyright fee awards
+
+#### Kirtsaeng v. John Wiley & Sons, Inc. — attorney’s fees
+
+**Docket or dockets:** No. 15-375.
+**Decided:** June 16, 2016.
+
+##### Can a court give the losing position a prescribed advantage in deciding copyright fees?
+
+**Holding:** Under 17 U.S.C. §505, eligible prevailing plaintiffs and defendants in private litigation receive the same discretionary assessment of reasonable fees. A judge must weigh each material consideration presented according to the particular case and copyright’s purposes. There is no presumption, predetermined priority or automatic entitlement. A defendant need not show bad faith or frivolousness.
+
+**Proposition-level authority:** Justice Kennedy’s Part I, unanimous.
+
+**Treatment of earlier authority:** *Fogerty* permits consideration of motivation, frivolousness, objective support in law and fact, compensation and deterrence. These are illustrative. The Second Circuit’s prescribed priority for reasonableness is rejected.
+
+##### What consideration does the objective strength of the losing position deserve?
+
+**Holding:** The judge should give objective support substantial attention while independently deciding its influence. Assess the position as the law and litigation developed. Eventual defeat does not establish earlier unreasonableness. A tenable position may coexist with grounds to award fees and an unreasonable one does not compel payment.
+
+**Proposition-level authority:** Justice Kennedy’s Part II, joined by Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Quality King* linked importation to distribution for domestic copies sold abroad. *Costco* protected authorized foreign manufacture and first transfer into ownership abroad by the same proprietor. The prior *Kirtsaeng* judgment applied that rule to Wiley’s Thai editions. The analysis must account for those developments and actual judicial division.
+
+**Limits and questions not reached:** *Octane Fitness* illustrates consideration of the whole litigation under the separate exceptional-case patent statute. *Christiansburg*’s requirement of a frivolous, unreasonable or groundless claim when brought or clearly so when pursued governs defense fees under §1988 in *James* and Title VII in *CRST*.
+
+##### Who must reconsider a fee decision affected by a prescribed weighting?
+
+**Holding:** The appellate court corrects the legal standard independently and reviews the discretionary choice for abuse. Under *Highmark*’s allocation of responsibility, a material risk that a prescribed weight controlled the decision requires renewed weighing by the trial judge.
+
+**Proposition-level authority:** Justice Kennedy’s Part III, unanimous.
+
+**Operative remedy or transition:** Fee judgment vacated because the judge required compensation to overcome a fixed advantage for Wiley’s position. On the existing record the District Court must assess that position over time, benefits to other importers, incentives, conduct, compensation and deterrence. Free work and the $26,285.14 still owed bear on the choice without disqualifying the applicant or capping an award. The judge may deny fees again with reasons or determine a reasonable amount after finding an award warranted. The first-sale judgment stands.
+
 ### Exceptional patent cases and the burden for fee eligibility
 
 #### Octane Fitness, LLC v. ICON Health & Fitness, Inc., 572 U.S. 545 (2014) — fee remedy
@@ -373,6 +410,42 @@ For the other question-level holdings in United States National Bank of Oregon v
 **Decided:** April 29, 2014.
 
 For the circumstances that permit a patent fee award and the prevailing party’s burden of proof, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-is-a-patent-case-exceptional-enough-to-permit-a-fee-award-under-35-usc-285).
+
+### Enhanced damages for aggravated patent infringement
+
+#### Halo Electronics, Inc. v. Pulse Electronics, Inc. / Stryker Corp. v. Zimmer, Inc.
+
+**Docket or dockets:** Nos. 14-1513 and 14-1520.
+**Decided:** June 13, 2016.
+**Companion or consolidated matters:** The consolidated cases involve denial of an increase in *Halo* and appellate displacement of treble damages in *Stryker*.
+
+##### Who decides whether to increase patent damages, on what proof and subject to what review?
+
+**Holding:** If the patentee establishes aggravated infringement by a preponderance, 35 U.S.C. §284 permits the judge to increase compensation up to a total of three times the compensatory amount. The judge considers all the circumstances and culpability when the infringer acted, respects the jury’s historical findings and decides separately whether to enhance and by how much. Neither determination requires a threshold finding of objective recklessness. Appellate review is independent on law, for clear error on the judge’s historical findings and for abuse of discretion on the choice and size of the increase.
+
+**Proposition-level authority:** Justice Thomas’s Part I for a unanimous Court.
+
+**Limits and questions not reached:** Knowledge, infringement and even a finding about state of mind do not dictate an enhancement or its amount. A defense first devised in litigation may bear on technical difficulty but cannot erase deliberate misconduct. An investigation or advice actually relied upon may support good faith. For patents issued from September 16, 2012, and in all civil actions begun from January 14, 2013, §298 precludes using a failure to obtain or present advice of counsel to prove willfulness.
+
+**Treatment of earlier authority:** The mandatory sequence, heightened proof and independent review of objective risk under *Seagate* fall away. *Octane Fitness* supports ordinary proof and a contextual assessment, and *Highmark* supports deference to the trial judge’s weighing. Section 285 retains its separate exceptional-case inquiry for fees.
+
+##### What conduct can justify punishment on the existing findings?
+
+**Holding:** Deliberate infringement can suffice by itself and reckless disregard may establish aggravation. Ordinary infringement, negligence, mere notice or an accusation falls short. Adequate existing findings permit enhancement without a new jury determination of willfulness. The jury’s findings remain subject to ordinary sufficiency review.
+
+**Proposition-level authority:** Justice Thomas’s Part II, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Seymour* distinguishes aggravated violations and *Dean* leaves the amount to judicial discretion. *Safeco* addresses credit-reporting liability and *Microsoft v. i4i* ties heightened proof of invalidity to §282. *Global-Tech* and *Commil* retain their inducement rules. Where §298 applies, the same bar on using absent or undisclosed advice also protects against an inference of intent to induce.
+
+##### Which court must act when an objective defense alone displaced an enhancement request or an award?
+
+**Holding:** If the objective bar prevented any exercise of discretion, the trial judge must decide the request. If the judge already selected an increase, the appellate court must assess the actual reasons and amount on the whole record before disturbing or restoring the award.
+
+**Proposition-level authority:** Justice Thomas’s Part III on *Halo*, unanimous. Part IV on *Stryker* is joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** Both Federal Circuit rulings on enhancement vacated. In *Halo* the District Court must decide on the existing record, giving Pulse’s investigation weight consistent with the jury’s risk finding. The grant excluded territorial liability for sales. In *Stryker* the Federal Circuit must review the trebling and restore it if it survives review. Any fresh weighing belongs to the District Court. Liability and compensation in both cases and the separate *Stryker* fee disposition stand.
+
+**Treatment of earlier authority:** *Read* supplies optional considerations including copying, duration and corrective steps. *Highmark* supports initial appellate review of the existing exercise of discretion.
 
 ### Appellate review of a patent fee award
 
@@ -635,6 +708,37 @@ The communication and defense provisions invoked in the objection retain their e
 **Operative remedy or transition:** The judgment upholding the defense is reversed. The notice claim and any relief available under § 1692k return for further proceedings.
 
 **Treatment of earlier authority:** Heintz v. Jenkins subjects lawyers who regularly collect consumer debts through litigation to the Act and left legal error unresolved. Bank One Chicago v. Midwest Bank & Trust concerned a differently worded exclusion of legal errors. Safeco Insurance Co. v. Burr addressed willfulness for enhanced liability under the Fair Credit Reporting Act. Neither changes this defense.
+
+### Debt collection by outside counsel on official stationery
+
+#### Sheriff v. Gillie
+
+**Docket or dockets:** No. 15-338.
+**Decided:** May 16, 2016.
+
+##### Did the two letters misrepresent their source or authorization?
+
+**Holding:** Under 15 U.S.C. §1692e(9), a collector may not use a document that imitates an official writing, falsely claims the authority, issuance or approval of a government official, court or agency, or misleads about its source, authorization or approval. Read as a whole, both letters truthfully identified private counsel collecting under the Ohio Attorney General’s authority.
+
+**Proposition-level authority:** Justice Kagan’s unanimous opinion of the Court.
+
+**Material application:** The Attorney General assigned the debts and directed use of the stationery. Gillie’s letter identified Jones’s private firm, directed payment there, identified outside counsel and disclosed the collection purpose despite omitting the medical creditor’s name. Meadows’s letter identified the university loan, its placement with the Attorney General, Sheriff’s firm and her special appointment.
+
+**Limits and questions not reached:** The Court assumed coverage. It did not decide whether the lawyers qualified under §1692a(6)(C), which excludes federal or state officers or employees to the extent they collect as part of their official duties, or whether Ohio law independently required the stationery.
+
+**Treatment of earlier authority:** *Heintz* covers lawyers regularly collecting or attempting to collect consumer debts owed or asserted to be owed another, even in litigation, subject to statutory exclusions. The challenged conduct must independently violate the Act.
+
+##### Did authentic letterhead nevertheless imply special governmental coercion?
+
+**Holding:** Section 1692e prohibits false, deceptive or misleading means in collecting a debt. Paragraph (10) forbids false representations or deceptive means to collect or attempt collection or obtain consumer information. Genuine authorization does not excuse deception, but neither letter reasonably implied special enforcement power even for the least sophisticated consumer.
+
+**Proposition-level authority:** Justice Kagan’s unanimous opinion of the Court.
+
+**Material application:** Despite both recipients’ confusion, the urgency conveyed by the stationery reflected the State’s role. Neither letter suggested that a prosecutor had filed suit, litigation was imminent or special sanctions would follow.
+
+**Limits and questions not reached:** The Court had no need to select a general standard of sophistication or decide on a separate requirement of materiality.
+
+**Operative remedy or transition:** Sixth Circuit reversed and case remanded. Reinstate summary judgment for the collectors on both letterhead claims alone, defeating the related damages and class relief.
 
 ### Color trademarks and functionality
 
@@ -916,6 +1020,31 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 
 **Treatment of earlier authority:** Town & Country's distinction between legal coverage and individual relief is applied by analogy; Zicherman's respect for a governing remedial scheme is applied without importing its maritime damages rule.
 
+### Veterans Affairs procurement through schedule orders
+
+#### Kingdomware Technologies, Inc. v. United States — covered purchases and restricted competition
+
+**Docket or dockets:** No. 14-916.
+**Decided:** June 16, 2016.
+
+See also [competitive injury and recurrence after performance](../HOLDINGS.md#bid-protests-after-completion-of-short-federal-service-orders) under Federal Courts: Justiciability, *Kingdomware Technologies, Inc. v. United States*, No. 14-916, June 16, 2016.
+
+##### Is an order for specific services under a Federal Supply Schedule a contract award?
+
+**Holding:** An order binding the supplier to provide particular services and the Department of Veterans Affairs to pay for them awards a contract under 38 U.S.C. §8127(d). Prior agreement on schedule terms does not displace the duty triggered by those new reciprocal obligations.
+
+**Proposition-level authority:** Opinion of the Court by Chief Justice Stone-Zsela, unanimous.
+
+##### When must Veterans Affairs restrict competition to veteran-owned small businesses?
+
+**Holding:** Except for awards authorized by §8127(b) or (c), the officer must assess each covered purchase and restrict competition to eligible veteran-owned small businesses when the officer reasonably expects at least two eligible firms to make offers and anticipates an award offering the United States best value at a fair and reasonable price. Meeting the annual goals leaves that duty intact.
+
+**Proposition-level authority:** Opinion of the Court by Chief Justice Stone-Zsela, unanimous.
+
+**Limits and questions not reached:** Subsection (b) permits a noncompetitive award to an eligible firm below the simplified acquisition threshold. Subsection (c) permits a sole-source award to a responsible eligible firm when the anticipated price including options exceeds that threshold, does not exceed $5 million and is fair and reasonable while offering best value to the United States. The officer chooses how to investigate the market. A supported expectation of only one eligible offer leaves the two-offer condition unmet.
+
+**Operative remedy or transition:** Reversed and remanded for a declaration that bypassing the inquiry for the emergency notification orders violated §8127(d). The declaration governs future competitions. Completed orders remain intact.
+
 ### Government procurement undertakings
 
 #### Hercules, Inc. v. United States, 516 U.S. 417
@@ -1125,6 +1254,55 @@ The district court's invocation of §3 does not incorporate §§3–4 wholesale 
 **Operative remedy or transition:** The Ninth Circuit’s refusal to compel individual arbitration stands. The consumers may seek class certification under Rule 23 in the district court.
 
 **Treatment of earlier authority:** *Stolt-Nielsen v. AnimalFeeds* requires a basis in the parties’ agreement for class arbitration. Here the contract expressly withheld that authority.
+
+### State law conditions on class waivers in consumer arbitration agreements
+
+#### DIRECTV, Inc. v. Imburgia — construction of the waiver, its validity and the remand
+
+**Docket or dockets:** No. 14-462.
+**Decided:** December 14, 2015.
+
+See also [reviewability of the refusal to compel arbitration](../HOLDINGS.md#review-of-a-conclusive-arbitration-refusal-before-judgment-on-consumer-claims) under Federal Courts, *DIRECTV, Inc. v. Imburgia*, No. 14-462, December 14, 2015.
+
+##### Could California give the specific reference to state law effect alongside a general choice of federal arbitration law?
+
+**Holding:** Section 2 of the Federal Arbitration Act requires equal treatment in interpreting and enforcing written arbitration provisions in transactions involving interstate commerce, in state and federal courts. California could read the specific state-law condition in §9 of the customer agreement to qualify the general choice in §10 so long as it gave the reference no special meaning adverse to arbitration.
+
+**Proposition-level authority:** Part II of Breyer’s opinion, joined by all except Thomas.
+
+**Material application:** Section 9 barred class proceedings and conditioned arbitration on the validity of that waiver under the law of the customer’s State. Section 10 selected the Act. Even a reference limited to operative law reaches the generally applicable California defense that survived *Concepcion*.
+
+**Treatment of earlier authority:** *Southland* and *Allied-Bruce* establish state-court application of the substantive rule. *Casarotto* bars special disabilities. *Volt* respects the terms selected and *Mastrobuono* reads a general choice with specific terms.
+
+##### What must customers show for California’s defense to defeat the waiver?
+
+**Holding:** Under §2’s saving clause California may invalidate a waiver that practically shields a business from liability for systematic small losses if it would invalidate an equivalent waiver in litigation. Customers must show the practical effect in an imposed consumer bargain involving predictably small disputes and an alleged deliberate scheme to take small amounts from many customers. They need not prove liability to obtain a forum ruling.
+
+**Proposition-level authority:** Part III of Breyer’s opinion, joined by all except Thomas.
+
+**Limits and questions not reached:** Neither use of a form contract nor individual proceedings alone suffices. Consider customers unlikely to discover or pursue the charge even if those who pursue it could recover substantial sums.
+
+**Treatment of earlier authority:** *Discover Bank* supplies the California defense. *Ticknor* requires attention to actual operation and *Concepcion* preserves this defense on evenhanded application.
+
+##### Who decides the objection and what follows if the waiver fails?
+
+**Holding:** Absent valid delegation the court decides this objection to the arbitration provision itself. If the waiver fails under the evenhanded defense, §9 makes the entire arbitration provision unenforceable and the action stays in court. If it stands, covered claims go to individual arbitration unless another available ground defeats enforcement.
+
+**Proposition-level authority:** Part IV of Breyer’s opinion, joined by all except Thomas.
+
+**Limits and questions not reached:** Section 4 permits enforcement on the agreed terms. The court cannot sever a failed waiver to compel individual arbitration or order class arbitration against the express prohibition.
+
+**Treatment of earlier authority:** *Buckeye Check Cashing* separates an objection to the arbitration promise from an attack on the whole contract. *Concepcion* respects nonseverability and *Stolt-Nielsen* requires consent to class arbitration.
+
+##### Did the permissible construction establish grounds to deny this motion to compel?
+
+**Holding:** The federal objection reaches unequal application as well as unequal interpretation. The partial certification order, standard terms, recurring termination charge and earlier treatment of the company’s waiver did not resolve whether individual redress is practicable here or an equivalent litigation waiver would fail. California must make that assessment first.
+
+**Proposition-level authority:** Part V of Breyer’s opinion, joined by Kennedy, Roberts, Kagan and Kruger.
+
+**Operative remedy or transition:** Vacated and remanded, 5–4. Immediate compulsion denied. The California Court of Appeal must reconsider under Parts II–V, respecting preserved issues and existing determinations. It must assess Civil Code §1751’s protection against waiver and §1781(a)’s class remedy in practice. California procedures govern further proceedings. The partial certification ruling is outside review.
+
+**Treatment of earlier authority:** *Cohen v. DIRECTV* requires comparison with these claims and avenues of recovery. It does not itself establish the waiver’s practical effect here.
 
 ### Arbitration and mandatory first adjudication by a state agency
 
@@ -1344,6 +1522,35 @@ The regulation retains material home-state loan-class restrictions, including lo
 Independent procedural challenges and section 43's distinct notice, comment, publication and exception provisions are preserved as stated under Administrative Law, Agency interpretation, policy change and antecedent transactions.
 
 **Operative remedy or transition:** The California Supreme Court's judgment sustaining judgment on the pleadings for Citibank is affirmed, 9-0. The Court orders no evidence-taking, agency action, damages, restitution, injunction, class certification or special transition, and resolves no separate compatible-contract defense or related petition.
+
+### Claim construction and amendments in inter partes review
+
+#### Cuozzo Speed Technologies, LLC v. Lee — claim construction and amendment
+
+**Docket or dockets:** No. 15-446.
+**Decided:** June 20, 2016.
+
+See also [appeals from cancellation and the bar to review of the preliminary showing](../HOLDINGS.md#judicial-review-of-institution-and-cancellation-in-inter-partes-review) under Administrative Law, *Cuozzo Speed Technologies, LLC v. Lee*, No. 15-446, June 20, 2016.
+
+##### How may the Patent Office construe an unexpired claim in inter partes review?
+
+**Holding:** Under 35 U.S.C. §316(a)(4) the Office may require for an unexpired claim the broadest reasonable construction consistent with the claim language and the patent’s specification. The Office validly chose that method by notice and comment in 37 C.F.R. §42.100(b). The statute does not compel that method.
+
+**Proposition-level authority:** Justice Kagan’s Part III, unanimous.
+
+**Limits and questions not reached:** Construction of an expired patent incapable of amendment remains open.
+
+**Treatment of earlier authority:** *Mead*, *Brand X* and *City of Arlington* require independent judicial examination of the specific delegation, its exercise by authorized means and compliance with statutory limits and reasoned decisionmaking. As in *American Farm Bureau*, selection of a method integral to the assigned task falls within that authority here. *Markman* leaves judicial construction and disputed infringement facts to judge and jury respectively. *Teva* preserves independent appellate construction and clear-error review of subsidiary trial findings on outside evidence. *Nautilus* still requires reasonable certainty, and *i4i* still requires clear and convincing proof of disputed facts necessary for civil invalidity.
+
+##### What limits on amendment apply to Cuozzo’s proposed single display?
+
+**Holding:** Under §316(d) an owner normally has one motion to cancel challenged claims or to propose a reasonable number of replacements for each claim. Additional motions may be permitted on a joint request by petitioner and owner to advance settlement materially under §317 or as the Director’s regulations allow. Amendments may neither broaden scope nor introduce new matter.
+
+**Proposition-level authority:** Justice Kagan’s Parts III and IV, unanimous on construction, application and denial of amendment.
+
+**Material application:** Reading an indicator integrally attached to the speedometer to require two identifiable components joined together was reasonable. Substitution of a single display performing both functions would impermissibly broaden the claim. The Board’s obviousness findings stand under that reading.
+
+**Operative remedy or transition:** The Federal Circuit’s judgment is affirmed. All nine sustained cancellation of claim 17 of the ’074 patent. All except Sotomayor sustained cancellation of claims 10 and 14 because Part II also foreclosed the petition objection. The Office may implement cancellation after the mandate. The substitutes remain denied.
 
 ### Patents and claim construction
 
@@ -2458,6 +2665,103 @@ No fraud, damages, discovery entitlement, or final pleading sufficiency is adjud
 - Securities and Exchange Commission v. First Jersey Securities, September 28, 1998: applied for the distinction between proved direct deceptive conduct and office, ownership, or assistance alone; its preservation of Central Bank remains effective, and its enforcement remedy is not transferred to this private pleading.
 - United States v. O'Hagan, June 25, 1997: preserved in its separate source-deception setting; its duty, deception, and transaction requirements supply no shortcut from professional status to liability here.
 
+### Territorial reach of racketeering offenses and private RICO damages
+
+#### RJR Nabisco, Inc. v. European Community
+
+**Docket or dockets:** No. 15-138.
+**Decided:** June 20, 2016.
+
+##### Which acts and enterprises qualify when a racketeering scheme crosses national borders?
+
+**Holding:** Territorial reach is a merits question. For each provision, apply any clear extension abroad, including by incorporation, within its terms. Otherwise locate the conduct at the provision’s focus. Under 18 U.S.C. §1961, each underlying offense carries its own territorial limits under the law at the time of the act. One covered act cannot make other acts count.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants. Sotomayor took no part.
+
+**Limits and questions not reached:** A pattern requires related qualifying acts showing continuity or its threat, at least two acts, one after the statute took effect, and the last within ten years of an earlier act excluding periods of imprisonment. A foreign enterprise may qualify if it engages in or affects U.S. interstate or foreign commerce. That connection, like American planning, financing, ownership, intent or effects, cannot substitute for required domestic conduct.
+
+**Treatment of earlier authority:** *Morrison* supplies the provision-specific inquiry on the merits. *Parkcentral* requires locating the particular act regulated.
+
+##### When do mail and wire fraud supply domestic predicates?
+
+**Holding:** Under §§1341 and 1343, the defendant must use or cause the use of the mails or a carrier here, or make or cause an interstate or foreign wire transmission here, to execute an intentional scheme to obtain money or property by material deception. Property may be abroad. The communication need not contain the deception and the scheme need not succeed.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants.
+
+**Material application:** The alleged American billing and concealment communications advanced the scheme here. Wholly foreign uses fall outside this ground.
+
+**Treatment of earlier authority:** *Pasquantino* permits domestic wire-fraud prosecution concerning foreign property.
+
+##### What additional proof does the Travel Act require beyond a domestic connection?
+
+**Holding:** Section 1952 requires interstate or foreign travel, use of the mail or use of a facility of interstate or foreign commerce with intent to distribute unlawful proceeds, commit a crime of violence to advance unlawful activity, or promote, manage, establish, carry on or facilitate such activity. The actor must then perform or attempt the intended act.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants.
+
+**Material application:** Alleged travel to or from the United States supplies a domestic connection. The unlawful activity and ensuing act or attempt still require proof.
+
+##### When do laundering transactions here or abroad qualify under §1956?
+
+**Holding:** A prohibited laundering transaction in the United States is domestic. Under §1956(f), conduct abroad is covered if the offender is a U.S. citizen or a noncitizen acting partly here and, in either case, the transaction or related series involves more than $10,000 in funds or monetary instruments.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants.
+
+**Material application:** Transactions through American accounts count on the domestic ground to the extent the prohibited transactions occurred here. Account ownership alone is insufficient.
+
+##### What territorial connection suffices for providing material support abroad?
+
+**Holding:** Section 2339B requires knowing provision of material support or resources to a designated foreign terrorist organization. The defendant must know of the designation or know that the organization engages or has engaged in terrorist activity or terrorism. Under subsection (d), the connection exists for a U.S. national or lawful permanent resident, a stateless person habitually resident here, or a person later brought into or found here. The connection also exists when all or part of the offense takes place here, when it occurs in or affects interstate or foreign commerce, or when the offender aids or abets or conspires with someone covered by any of these provisions.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants.
+
+**Material application:** The alleged involvement of U.S. persons and shipments benefiting identified organizations defeated a general territorial objection. Benefit alone proves neither the required connection nor knowing provision of support.
+
+##### Where must a participant use or invest racketeering income under §1962(a)?
+
+**Holding:** Section 1962(a) reaches a principal participant who directly or indirectly receives income from a qualifying pattern, even one abroad, and directly or indirectly uses or invests the income or its proceeds here to acquire an interest in, establish or operate a qualifying enterprise. The use or investment itself must be domestic. General financing here cannot by itself locate an investment.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants on the domestic route and its application. Kennedy, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger also hold that use or investment abroad falls outside subsection (a).
+
+**Material application:** The alleged U.S. investment in and acquisition of Brown & Williamson satisfies the territorial requirement.
+
+##### How far do the enterprise prohibitions in §1962(b) and (c) extend?
+
+**Holding:** The prohibitions reach as far as the qualifying acts that accomplish the forbidden conduct, even if the enterprise operates abroad. Subsection (b) requires direct or indirect acquisition or maintenance of an interest in or control of a qualifying enterprise through the pattern. Subsection (c) requires an employee or associate to conduct or participate in conducting the affairs of a distinct enterprise, directly or indirectly, through the pattern, with a role in directing those affairs.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants.
+
+**Treatment of earlier authority:** *Reves* requires direction under subsection (c). *Mohawk* preserves distinctness when a corporation participates in a larger enterprise. *Boyle* requires a group to share a purpose, relationships enabling joint pursuit and duration sufficient for that pursuit. Evidence proving the pattern may also prove the enterprise, but repetition of crimes alone cannot supply those features.
+
+##### Does the place of agreement or the object determine the reach of §1962(d)?
+
+**Holding:** Conspiracy requires a knowing agreement to advance an undertaking that would meet all elements of the substantive offense, including direction of enterprise affairs for a subsection (c) object. The object controls territorial reach. An agreement abroad to further a covered violation qualifies, while an agreement here to commit an uncovered offense does not.
+
+**Proposition-level authority:** Justice Kruger’s opinion for all eight participants on the required undertaking and the territorial sufficiency of the allegations. Kennedy, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger join the further rule governing the place of agreement.
+
+**Material application:** The alleged undertaking involved domestic acts and offenses with express foreign reach. Its international character supplies no categorical defense.
+
+**Treatment of earlier authority:** *Salinas* requires more than awareness of others’ conduct but does not require every conspirator personally to direct the enterprise or undertake two predicates.
+
+##### May a private plaintiff recover for direct business or property injury abroad?
+
+**Holding:** Section 1964(c) permits treble damages for injury abroad to the plaintiff’s own business or property factually and proximately caused by a covered §1962 violation. The private action incorporates both domestic violations and those Congress affirmatively reached abroad without a separate domestic-injury requirement.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined on this question by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Treatment of earlier authority:** *Kiobel* requires separate attention to authority for the remedy. The express reference to covered violations supplies it here. *Empagran* and *Motorola Mobility* require a qualifying domestic effect giving rise to the claimant’s own antitrust claim. RICO instead requires a direct link to the covered violation.
+
+##### What losses may each plaintiff pursue after the territorial objection fails?
+
+**Holding:** Each plaintiff must establish its own proprietary loss resulting directly from the particular violation. A subsection (a) loss must flow from use or investment itself, distinct from generating the proceeds. Conspiracy recovery requires injury from racketeering or another independently wrongful act under RICO, even if another conspirator committed it.
+
+**Proposition-level authority:** All eight participants agree on direct causation and the injury required for investment and conspiracy. Justice Kruger, joined by Stone-Zsela, Ginsburg, Breyer and Kagan, applies those rules and directs the remand.
+
+**Material application:** A government may recover lost sales or profits directly caused by displacement of its own tobacco trade. Ownership of shares does not transfer a separate corporation’s losses. General economic harm and ordinary public enforcement costs as pleaded do not qualify.
+
+**Operative remedy or transition:** Affirmed and remanded on the surviving private claims. Enforce the stipulation abandoning domestic damages and the prior judgment barring foreign taxes and related collection costs. Examine each count’s acts, dates, applicable statutory versions, territorial connections, monetary thresholds and independent pleading objections. Determine ownership, displacement, causation and amount separately for the Community and each member state. The disposition of independent state claims stands.
+
+**Treatment of earlier authority:** *Holmes* requires a direct link. Attribution, duplicate recovery and the better-placed claimant inform directness without becoming additional elements. *Anza* requires investment injury and bars reliance on competitive intent to bridge independent pricing and purchasing decisions. *Bridge* permits direct displacement through mail fraud on another without personal reliance. *Beck* excludes agreement alone and acts wrongful only under other law. Neither *Pasquantino*’s criminal holding nor *Hemi Group*’s analysis of an impaired collection mechanism reopens the revenue judgment.
+
 ### Civil RICO directness and property injury
 
 #### Steamfitters Local Union No. 420 Welfare Fund v. Philip Morris, Inc.
@@ -2920,6 +3224,55 @@ For the §1 exclusion of a separately signed arbitration and delegation form req
 - Holmes v. Securities Investor Protection Corp. retains factual and proximate causation for civil recovery.
 - United States v. Bestfoods supports separate corporate personality without supplying a RICO operator or vicarious-liability test.
 - Copperweld Corp. v. Independence Tube Corp. concerns the different antitrust conspiracy requirement and does not merge a natural person and corporate enterprise under §1962(c).
+
+### Spousal signatures on business loans and defenses to collection
+
+#### Hawkins v. Community Bank of Raymore — lender duties and private enforcement
+
+**Docket or dockets:** No. 14-520.
+**Decided:** March 22, 2016.
+
+See also [injury from the demand for payment](../HOLDINGS.md#personal-exposure-on-spousal-guaranties-after-demand-for-payment) under Federal Courts: Justiciability and [the Board’s authority to protect guarantors](../HOLDINGS.md#authority-to-extend-the-credit-signature-rule-to-guarantors) under Administrative Law, *Hawkins v. Community Bank of Raymore*, No. 14-520, March 22, 2016.
+
+##### When may the lender demand another person’s signature under Regulation B?
+
+**Holding:** If an applicant qualifies under the creditor’s standards for the requested amount and terms, 12 C.F.R. §202.7(d)(1), (5) and (6) bar demanding another signature except from a genuine joint applicant or for a permitted property purpose. When those standards require additional liability, the lender may demand an acceptable obligor but may neither insist on the spouse nor impose on a supporting obligor a condition forbidden for the applicant.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** A spouse may volunteer. Joint assets or a joint financial statement alone do not show joint application.
+
+##### Which property interests can justify requiring a signature?
+
+**Holding:** Section 202.7(d)(2)–(4) permits only an instrument necessary or reasonably believed necessary under applicable state law for the authorized purpose. A need to reach collateral alone cannot justify a general personal guaranty.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** For unsecured credit relying in part on joint property, a co-owner’s signature may secure access to that property on death or default under the law of its location. For unsecured credit where the married applicant resides in a community-property State or relies on property there, the spouse’s signature may make community assets available at default only if state law leaves the applicant control of insufficient community property to qualify and separate assets are insufficient too. For secured credit, the instrument may make the offered security available at default.
+
+**Material application:** Under 15 U.S.C. §1691d the lender may request a valid lien, clear title, waiver of inchoate rights or assignment of earnings. It may consider state property law in evaluating credit and inquire about marriage to determine rights and remedies under §1691(b)(1). Sex and marital status cannot determine creditworthiness. Patterson’s deed requires separate evaluation by function.
+
+##### Does signing a guaranty alone support damages or affirmative equitable or declaratory relief?
+
+**Holding:** Under 15 U.S.C. §1691e(a)–(c) only an aggrieved applicant can obtain damages or necessary equitable or declaratory relief, including cancellation. Guaranteeing the borrower’s obligation alone does not constitute application.
+
+**Proposition-level authority:** Part III of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts.
+
+**Material application:** Section 1691a(g) includes valid regulatory duties without enlarging that claimant class. Under §1691a(b) and (d) a direct request may seek extension, renewal or continuation of credit, the right to incur debt or make purchases on deferred terms, or deferral of existing debt. A person may apply on another’s behalf without receiving the proceeds. Genuine co-applicants qualify regardless of label. Indirect application requires use of an existing plan above a previously set limit. Neither wife alleged either route apart from promising to answer for PHC.
+
+**Operative remedy or transition:** Summary judgment denying affirmative relief affirmed. The bank’s state counterclaims remain dismissed without prejudice under 28 U.S.C. §1367(c)(3).
+
+**Treatment of earlier authority:** *Alexander v. Sandoval* recognized an equitable action bounded by its particular Title VI provisions. It does not displace the applicant requirement here.
+
+##### Can a guarantor resist enforcement of a promise the creditor unlawfully compelled?
+
+**Holding:** A signer may defeat collection to the extent she proves the creditor unlawfully required the very undertaking it seeks to enforce. A separate violation does not invalidate a lawful obligation, and the defense yields no affirmative recovery.
+
+**Proposition-level authority:** Part IV of Justice Kruger’s opinion of the Court, joined by all except Thomas.
+
+**Operative remedy or transition:** Vacated insofar as the judgment foreclosed that defense. If the bank sues again, assess compulsion for each promise and modification against underwriting requirements, voluntariness and authority for property signatures. Signing alone proves no compulsion. Neither wife is automatically discharged. PHC’s debt and independently valid security stand.
+
+**Treatment of earlier authority:** *Kaiser Steel v. Mullins* bars judicial enforcement of the prohibited promise itself.
 
 ### Fair Credit Reporting Act limitations and discovery
 

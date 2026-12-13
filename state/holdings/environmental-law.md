@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Environmental Law
 
@@ -374,6 +374,45 @@ For review of EPA’s contemporaneous reasons, see [Administrative Law](../HOLDI
 
 **Treatment of earlier authority:** *Department of Transportation v. Public Citizen* connects environmental responsibility to the agency’s preventive authority. The court must first determine from the governing statutes whether the agency has that authority.
 
+### Renewed consultation on binding forest plans and restraint of projects
+
+#### Cottonwood Environmental Law Center v. U.S. Forest Service — regional review and project injunctions
+
+**Docket or dockets:** Ninth Circuit No. 13-35624.
+**Decided:** February 19, 2016.
+
+See also [standing to challenge the omitted consultation now](../HOLDINGS.md#present-injury-from-omitted-forest-plan-consultation) under Federal Courts: Justiciability, *Cottonwood Environmental Law Center v. U.S. Forest Service*, Ninth Circuit No. 13-35624, February 19, 2016.
+
+##### When does newly designated critical habitat require consultation again on an approved plan?
+
+**Holding:** Under Endangered Species Act §7(a)(2) and 50 C.F.R. §402.16(d) (2015), an agency must reopen consultation if a previously reviewed action may affect newly designated critical habitat and the agency retains or has legal authority to exercise discretionary control or involvement capable of protecting that habitat. The agencies must use the best available scientific and commercial information to assess jeopardy and destruction or adverse modification of critical habitat.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The 2007 review of the Canada lynx amendments assumed no designated habitat on federal land. The 2009 lynx designation reached eleven of the eighteen forests. The Service could revise continuing constraints on thinning, fire management and recreation. Local project opinions did not assess how the regional standards operate across that habitat.
+
+**Operative remedy or transition:** Affirmed, 7–2. On mandate the Forest Service must reopen consultation with the Fish and Wildlife Service on the operative regional direction.
+
+**Treatment of earlier authority:** *Home Builders* concerned a mandatory transfer beyond protective discretion. *Norton v. Southern Utah Wilderness Alliance* addresses continuing major federal action for environmental supplementation. Approval alone does not resolve the express duty to consult again.
+
+##### Does the consultation violation require a project halt?
+
+**Holding:** The omission requires correction but creates no presumption of irreparable harm. A plaintiff seeking interim restraint must show likely success and likely irreparable injury before judgment. Permanent relief requires actual success, irreparable injury or a real likelihood of it and inadequate legal remedies. Either remedy requires favorable equities, consistency with the public interest and proof of the protection the particular restraint would add.
+
+**Proposition-level authority:** Part III of Justice Kruger’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. Thomas and Roberts also agree with the equitable standard in the alternative.
+
+**Limits and questions not reached:** Once consultation begins, §7(d) independently forbids irreversible or irretrievable commitments of resources that would foreclose formulation or implementation of reasonable and prudent alternatives consistent with §7(a)(2). No such commitment was established.
+
+**Treatment of earlier authority:** *Winter* governs interim relief and *eBay* and *Monsanto* govern permanent restraint. *TVA v. Hill* involved demonstrated substantive danger.
+
+##### Could the court of appeals permit more proof after the district court found no likely irreparable injury?
+
+**Holding:** After displacing the former presumption of harm, the court of appeals could allow Cottonwood a focused opportunity to prove the added protection restraint would provide. Cottonwood retains the burden. The 2013 findings of no likely irreparable harm from either project or other identified work stand on the existing evidence. That evidence supports no general halt.
+
+**Proposition-level authority:** Part IV of Justice Kruger’s opinion of the Court, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Operative remedy or transition:** Remand affirmed, 6–3. The district court may consider additional evidence of operational timing, safeguards and the interval before consultation can protect the habitat. Any restraint must be confined to the threat proved and the extra protection it would afford.
+
 ### Delta smelt consultation and alternatives for operating water projects
 
 #### State Water Contractors v. Jewell and Stewart & Jasper Orchards v. Jewell — consultation and operating measures
@@ -734,6 +773,37 @@ For the other questions in EME Homer City (April 29, 2014, Nos. 12-1182 and 12-1
 
 **Proposition-level authority:** Part VI-B of Ginsburg’s opinion of the Court, joined by Kennedy, Breyer, Roberts, Sotomayor and Kagan (six Justices).
 
+### Control measures before redesignation of a nonattainment area
+
+#### Ohio v. Sierra Club — attainment and state plan approval
+
+**Docket or dockets:** Sixth Circuit Nos. 12-3169, 12-3182 and 12-3420.
+**Decided:** June 10, 2016.
+
+See also [Ohio’s standing and the scope of review](../HOLDINGS.md#state-standing-to-recover-an-air-quality-designation) under Federal Courts: Justiciability, *Ohio v. Sierra Club*, Sixth Circuit Nos. 12-3169, 12-3182 and 12-3420, June 10, 2016.
+
+##### Does measured attainment dispense with approval of reasonably available controls?
+
+**Holding:** Before redesignating an area still classified as nonattainment, EPA must fully approve provisions meeting Clean Air Act §172(c)(1) for the standard at issue even if monitors already show attainment. The plan must provide for attainment and for implementing all reasonably available measures as soon as practicable, including at least the reductions achievable through reasonably available control technology at existing sources.
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Section 107(d)(3)(E) requires a finding of attainment, full §110(k) approval of the applicable implementation plan, attribution of improvement to permanent and enforceable reductions under that plan, applicable federal controls and other permanent and enforceable reductions, full approval of a §175A maintenance plan, and state compliance with every applicable §110 and Part D requirement. Monitoring answers the first question. Neither future maintenance nor a pause in submissions supplies the missing approval. The validity of interim deferral by itself remains open.
+
+**Treatment of earlier authority:** *Whitman* preserves specific statutory obligations when EPA coordinates implementation duties.
+
+##### Can the reviewing court find that existing approved controls already suffice?
+
+**Holding:** EPA must determine on a supported technical record whether approved state measures satisfy §172(c)(1) for the particular standard. Existing measures may suffice, including where EPA finds no further measures reasonably available. A court cannot make the missing determination on intervenors’ submissions.
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** EPA relied on suspended submissions under 40 C.F.R. §§51.1004(c) and 51.1010 without finding that Ohio’s prior particulate plans met the 1997 annual fine-particulate standard’s control requirements. The 2005 inventory recorded emissions without committing sources to reductions.
+
+**Operative remedy or transition:** Sixth Circuit affirmed as to Ohio. The 2005 inventory approval stands. The Ohio portion of Cincinnati-Hamilton remains in nonattainment status pending a new lawful designation. Ohio chooses the lawful measures and EPA must fully approve any necessary supplement before redesignation.
+
+**Treatment of earlier authority:** *Mead* and *Brand X* require a delegated choice exercised by authorized means. *City of Arlington* and *Van Hollen* leave courts to enforce statutory limits even on a binding rule. *EME Homer City* separates state choice, EPA approval and federal implementation. *Chenery* forecloses affirmance on a technical basis EPA never adopted.
+
 ### Mechanized wetland redeposit, farming recapture and discharge penalties
 
 #### Borden Ranch Partnership v. Army Corps of Engineers, 537 U.S. 99
@@ -807,6 +877,90 @@ For the weight given to EPA’s project memorandum, see [Administrative Law](../
 **Operative remedy or transition:** Reversed and remanded in both cases to give effect to the district court’s judgment sustaining the tailings permit, the dependent Cascade Point terminal permit and the Forest Service’s mining-plan decision against this challenge. The outlet remains governed by its separate EPA permit.
 
 **Treatment of earlier authority:** *Arkansas v. Oklahoma* requires compliance with standards applicable to a permitted discharge. There a §402 discharge was subject to downstream water-quality requirements.
+
+### General discharge permits and the Clean Water Act permit shield
+
+#### Sierra Club v. ICG Hazard, LLC
+
+**Docket or dockets:** Sixth Circuit No. 13-5086.
+**Decided:** December 11, 2015.
+
+##### What may a citizen enforce when the permit sets no numerical limit for a pollutant?
+
+**Holding:** A citizen suing under §505 must allege an ongoing or intermittent violation when filing and establish breach of an existing requirement. Under §301(a) an unauthorized addition of a pollutant from a point source can violate the Act even without a pollutant-specific numerical limit.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Treatment of earlier authority:** *Decker* permits construction of an existing obligation in enforcement. An argument that the authority should have written a stricter permit does not itself establish a violation by the operator.
+
+##### When does §402(k) cover a pollutant without a numerical ceiling under a general permit?
+
+**Holding:** The operator must prove coverage of the operation, source and discharge, compliance with applicable conditions and disclosure duties, and reasonable anticipation of this discharge for the covered activity as shown by the record at the time of authorization. For enforcement under §§309 and 505, compliance with a §402 permit then counts as compliance with §§301, 302, 306, 307 and 403, except for a §307 standard for a toxic pollutant injurious to human health.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Under §402 and 40 CFR §122.28, evidence about the permitted category can show contemplation if tied to this discharge. Silence alone proves no coverage. Express exclusion, concealment or violation of a relevant sampling requirement defeats reliance on the shield. The toxic character of a pollutant alone does not bring a discharge within the §307 exception.
+
+**Treatment of earlier authority:** The Court found *Piney Run* persuasive on disclosure and reasonable anticipation in applying the shield to general permits. *Coeur Alaska* preserves independently binding standards despite agency preference.
+
+##### Did selenium measurements above Kentucky’s water-quality benchmarks establish a discharge violation?
+
+**Holding:** Kentucky covered this selenium discharge by deliberately requiring monitoring without a numerical ceiling. ICG satisfied the one-sample requirement for the five-year term. The ambient benchmarks were neither outfall limits in this permit nor an applicable §307 toxic standard.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Material application:** Disclosure compliance and reasonable anticipation were given. The 2009 sample at an existing outfall exceeded the acute criterion of 20 micrograms per liter. Later testing at six locations found none above that level and two above the chronic criterion of five micrograms per liter. Neither later testing directions nor acceptance of the response by a federal mining regulator enlarged the authorization.
+
+**Limits and questions not reached:** The distinct mining-law claim was outside review. The second-quarter 2011 testing direction retains its own effect. Kentucky may require testing, modify coverage or require an individual permit.
+
+**Operative remedy or transition:** Judgment for ICG affirmed on the Clean Water Act discharge claim.
+
+**Treatment of earlier authority:** *Arkansas v. Oklahoma* allows protection through permit conditions and *PUD No. 1* through §401 certification. Neither converted the benchmarks into limits here.
+
+### Allocation of pollution loads in connected waters
+
+#### American Farm Bureau Federation v. Environmental Protection Agency — source shares, timing and support for reductions
+
+**Docket or dockets:** Third Circuit No. 13-4079.
+**Decided:** June 7, 2016.
+
+See also [reviewability and the scope of delegated authority](../HOLDINGS.md#review-of-completed-pollution-allocations-for-a-watershed) under Administrative Law, *American Farm Bureau Federation v. Environmental Protection Agency*, Third Circuit No. 13-4079, June 7, 2016.
+
+##### When must EPA establish a total maximum daily load and what must it account for?
+
+**Holding:** Under Clean Water Act §303(d)(1)(C) and §303(d)(2), States first identify impaired waters and set pollutant loads. EPA must review their determinations and on disapproval must itself establish loads that meet the applicable water-quality standards across seasonal variations, with a safety margin for uncertainty.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part I, unanimous.
+
+**Material application:** The calculation under 40 C.F.R. §§130.2(g)–(i) and 130.7(c)(1) combines wasteload allocations for identifiable outlets with load allocations for diffuse sources and natural background.
+
+##### May EPA assign definite shares to individual point sources and categories of nonpoint sources?
+
+**Holding:** EPA may allocate capacity to individual point sources and to categories of diffuse pollution when determining the load that will meet water-quality standards. The shares can constrain planning and later permits. Compulsory discharge limits, land-use requirements and penalties each require separate authority.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part II, joined by Stone-Zsela, Kennedy, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Where pollution enters the Chesapeake Bay system determines which of its 92 segments bear the load. Dividing nitrogen, phosphorus and sediment among sources and jurisdictions protects individual segments and prevents jurisdictions from counting the same capacity twice.
+
+**Limits and questions not reached:** Sections 101(b) and 319 leave States free to choose lawful runoff controls. The plan compels no particular farming practice or local land-use rule.
+
+**Treatment of earlier authority:** *Arkansas v. Oklahoma* concerns downstream standards in permitting, *PUD No. 1* concerns conditions authorized by water-quality certification law and *ICG Hazard* concerns the effect and enforcement of a permit. Each requires attention to its own statutory authority. *EME Homer City* illustrates interdependent calculations under the Clean Air Act, whose cost and timing rules do not carry over.
+
+##### May EPA use target dates to assess whether the proposed reductions are feasible?
+
+**Holding:** EPA may use progress and implementation dates to test when reductions can free capacity. The dates themselves impose no federal deadline to install controls or meet a standard.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part III, unanimous.
+
+**Material application:** The 2017 progress check and the 2025 goal for putting controls in place serve that planning function.
+
+##### What assurances may EPA require before counting projected nonpoint reductions?
+
+**Holding:** EPA may demand credible evidence that anticipated reductions in runoff can occur on schedule and adjust provisional credit for unsupported reductions. It cannot demand a guarantee, a particular state law or a prescribed enforcement program under this authority.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part IV, unanimous.
+
+**Operative remedy or transition:** Third Circuit affirmed. All nine Justices sustained the planning dates and assurances for lawful calculations. The eight joining Part II upheld both sets of allocations and left the Chesapeake Bay plan and its dependent calculations intact without recalculation.
 
 ### Withdrawal of Clean Water Act disposal-site specifications after permit issuance
 
@@ -1212,6 +1366,45 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 **Material application:** The conformity regulation permits a but-for causal connection, unlike NEPA’s separate close-causation requirement. Even assuming that connection, truck emissions do not occur at the same time and place as rule promulgation; safety regulation supplies no continuing environmental control over the President’s independently authorized traffic increase.
 
 **Operative remedy or transition:** The judgment is reversed unanimously and remanded to remove the EIS and full-conformity requirements predicated on that independent increase.
+
+### Environmental review of easements and water crossings on a private pipeline
+
+#### Sierra Club v. U.S. Army Corps of Engineers — reach of the federal decisions
+
+**Docket or dockets:** D.C. Circuit No. 14-5205.
+**Decided:** June 8, 2016.
+
+See also [effective relief after construction](../HOLDINGS.md#effective-relief-after-completion-of-a-private-pipeline) under Federal Courts: Justiciability, *Sierra Club v. U.S. Army Corps of Engineers*, D.C. Circuit No. 14-5205, June 8, 2016.
+
+##### When must review of crossing approvals extend to the entire route?
+
+**Holding:** Under §102(2)(C) of the National Environmental Policy Act an agency must assess reasonably foreseeable direct and indirect effects with a reasonably close causal connection to its lawful choices to approve, deny or condition an action. Review extends beyond the site, to the whole route if federal control or attributable effects reach that far. Major federal action significantly affecting the human environment requires an impact statement.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion of the Court.
+
+**Material application:** The Corps controlled easements on 1.3 miles of federal land and the Bureau of Indian Affairs on 12.3 miles of trust land. A crossing choice could alter water flow or carry spill effects downstream. Neither the mileage covered nor the need for federal crossings gave either agency control over the general alignment of the 593-mile Flanagan South pipeline on private land.
+
+**Treatment of earlier authority:** *Robertson* ties informed review to existing powers. *Metropolitan Edison* requires close causation and *Public Citizen* explains why the project’s dependence on an approval alone cannot satisfy it.
+
+##### Which actions must be considered together and which effects must be added?
+
+**Holding:** Under 40 C.F.R. §1508.25 actions require joint consideration if one automatically sets off another that may need an impact statement, one cannot or will not proceed without another’s prior or concurrent action, or interdependent parts rely on a larger action for justification. Section 1508.7 requires adding the federal decision’s incremental effect to effects of past, present and reasonably foreseeable future actions by any actor.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion of the Court.
+
+**Material application:** The agencies had to consider interactions among crossings and the harm the crossings added to private activity. The preserved objection based on the continuity of the line, the number of crossings and general spill risk identified neither an omitted attributable effect nor connected decisions requiring corridor-wide review.
+
+**Treatment of earlier authority:** Under *Public Citizen* an independent activity can contribute to cumulative harm without becoming an effect of the federal approval.
+
+##### What environmental review accompanies verification under Nationwide Permit 12?
+
+**Holding:** Clean Water Act §404(e) permits a general authorization only on findings of minimal adverse effects both separately and cumulatively. Verification of eligibility under the existing permit implements that authorization. Further review follows the discretionary choices still open at the site and their effects.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The verifications issued no individual permit for the route. A crossing beyond the permit’s terms needs other lawful authorization. Promulgation of the nationwide permit lay outside the grant of review.
+
+**Operative remedy or transition:** D.C. Circuit affirmed as to both sets of easements and the water crossings. The authorizations and conditions remain in force. The Court denied route-wide reassessment and an injunction.
 
 ### Relief following vacatur of a crop deregulation
 

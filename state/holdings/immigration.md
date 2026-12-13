@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Immigration
 
@@ -1260,6 +1260,37 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 **Operative remedy or transition:** The Fifth Circuit was reversed. Controlled-substance removability remained conceded. The agency must consider the other statutory requirements for cancellation and, if they are met, exercise its discretion.
 
 **Treatment of earlier authority:** *Lopez v. Gonzales* requires a federal felony counterpart to the conviction and preserves possession offenses that qualify as federal felonies independently of state grading. *Nijhawan v. Holder* permitted a separate inquiry into the loss from an established fraud because its statute calls for that circumstance. *United States v. Rodriquez* concerned a maximum legally applicable to the criminal judgment under the Armed Career Criminal Act.
+
+### Property use in state arson convictions and cancellation of removal
+
+#### Luna Torres v. Lynch — aggravated felony classification and eligibility
+
+**Docket or dockets:** No. 14-1096.
+**Decided:** May 19, 2016.
+
+See also [review of the legal classification despite conceded inadmissibility](../HOLDINGS.md#judicial-review-of-the-aggravated-felony-bar-to-cancellation) under Federal Courts, *Luna Torres v. Lynch*, No. 14-1096, May 19, 2016.
+
+##### Must a state arson offense include the federal limitation on the use of the property?
+
+**Holding:** Under 8 U.S.C. §1101(a)(43)(E)(i), a state conviction must necessarily establish the property use required by 18 U.S.C. §844(i), even if the State expresses that requirement differently. The property must serve interstate or foreign commerce or an activity affecting such commerce.
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, joined by Stone-Zsela, Thomas, Sotomayor and Kruger.
+
+**Limits and questions not reached:** The inclusion of state and federal offenses and corresponding foreign offenses for which imprisonment ended within the preceding 15 years identifies eligible sources of convictions. It preserves the federal description. Religious, nonprofit and mixed uses can qualify without profit or exclusive business use.
+
+**Treatment of earlier authority:** *Hinds* directs attention to the property’s function. *Jones v. United States* excludes an ordinary home connected to interstate commerce only through financing, insurance and gas purchases.
+
+##### Can New York attempted third-degree arson disqualify Torres under either attempt provision?
+
+**Holding:** Both §844(i)’s attempt language and 8 U.S.C. §1101(a)(43)(U) require an attempt directed at property of qualifying use. The Board of Immigration Appeals lacks authority to remove that condition. The indivisible offense under New York Penal Law §§110.00 and 150.10 therefore cannot trigger the aggravated felony bar in §1229b(a)(3).
+
+**Proposition-level authority:** Justice Breyer’s opinion of the Court, joined by Stone-Zsela, Thomas, Sotomayor and Kruger.
+
+**Material application:** The text of the state statutes covers attempts to burn a building intentionally even if it serves only as a private residence. No examples of prosecutions were necessary. The applicant’s eligibility burden permits no inquiry into the actual building to cure the mismatch.
+
+**Operative remedy or transition:** Second Circuit reversed. Return the case to the agency without this bar. The conviction and conceded inadmissibility stand. Torres must establish at least five years of lawful permanent residence, seven continuous years living in the United States following admission in any status and the absence of a disqualifying aggravated felony. If he qualifies, the immigration judge must decide whether to grant cancellation as a matter of discretion.
+
+**Treatment of earlier authority:** *Moncrieffe* requires comparison of what the conviction necessarily proves and separates eligibility from discretion. *Mellouli* rejects substantial overlap as a substitute for a federal condition. Under *City of Arlington* courts determine the scope of delegation independently. A reasonable agency choice made by authorized means controls only within that scope. *Matter of Bautista* is rejected to the extent it dispensed with the property-use condition.
 
 ### A child’s own admission, permanent residence and eligibility for cancellation
 

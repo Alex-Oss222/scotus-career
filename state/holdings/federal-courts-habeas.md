@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Federal Courts: Habeas and Collateral Review
 
@@ -3347,6 +3347,43 @@ The combined circumstances control; neither an unexpected absence, a scheduling 
 
 **Treatment of earlier authority:** *Stewart v. Smith* directs inquiry to the actual basis of the state ruling. *Lee v. Kemna* preserves review of an exorbitant application of an otherwise adequate rule.
 
+### California’s direct-appeal bar for claims apparent from the trial record
+
+#### Johnson v. Lee
+
+**Docket or dockets:** No. 15-789.
+**Decided:** May 31, 2016.
+
+##### Did California rely on a state ground independent of the federal merits?
+
+**Holding:** California’s express reliance on *In re Dixon* rested on Lee’s omission from direct appeal of eleven claims available on the trial record. The omission could be determined independently of any federal error. California pleaded this default as a defense to federal habeas relief.
+
+**Proposition-level authority:** Per curiam opinion of the Court, all eight Associate Justices.
+
+**Treatment of earlier authority:** Under *Trest v. Cain* procedural default is a defense to relief, distinct from subject-matter jurisdiction. *Stewart v. Smith* directs attention to the ground actually used. *Kernan v. Hinojosa* concerns the interpretation of a silent denial following a procedural ruling.
+
+##### Was the Dixon rule firmly established and regularly followed in June 1999?
+
+**Holding:** The direct-appeal bar was adequate as a matter of federal law when Lee defaulted. Courts must assess notice and enforcement in comparable cases at the time of default. Exceptions and occasional decisions on simpler grounds are consistent with regular enforcement.
+
+**Proposition-level authority:** Per curiam opinion of the Court, all eight Associate Justices.
+
+**Material application:** The published rule gave longstanding notice. More than 500 citations in over 4,700 denials from August 1998 through June 2000 corroborated regular use. All denials together could not measure enforcement among eligible claims. The presence of a separate ineffective-assistance claim or a guilty plea did not dispose of Lee’s comparisons. Even treating all nine apparent omissions on one day as bypasses, they failed to show a materially unequal practice.
+
+**Limits and questions not reached:** No fixed citation rate or explanation for each silent order was required. California prevailed even assuming under the Ninth Circuit’s *Bennett v. Mueller* approach that Lee put regularity in issue and the State bore the ultimate burden. The Court did not adopt that allocation.
+
+**Treatment of earlier authority:** *Beard v. Kindler* permits discretion within a settled practice. *Walker v. Martin* supplies the inquiry into notice and administration at the relevant time.
+
+##### Does that procedural ground bar federal review of Lee’s eleven claims?
+
+**Holding:** California gave Lee a fair chance to present the record claims on appeal. Its independent and adequate defense bars federal merits review absent cause and actual prejudice or a qualifying fundamental miscarriage of justice. Lee invoked neither excuse.
+
+**Proposition-level authority:** Per curiam opinion of the Court, all eight Associate Justices.
+
+**Operative remedy or transition:** Ninth Circuit summarily reversed and remanded to enforce the bar and leave the district court’s disposition of the eleven claims intact.
+
+**Treatment of earlier authority:** *Lee v. Kemna* preserves scrutiny of exceptional applications disproportionate to the rule’s purpose. Timely presentation here would have allowed review of errors apparent from the record. *Coleman v. Thompson* governs the effect of default and the grounds for excuse.
+
 ### Pre-AEDPA review and a dictated proportionality application
 
 #### Henderson v. Norris
@@ -6211,6 +6248,70 @@ See also [a capital jury’s use of evidence of future adjustment to prison (Cri
 
 **Treatment of earlier authority:** *Teague* limits federal habeas relief on final convictions. *Whorton* holds that *Crawford* announced a new procedural rule outside the watershed exception to *Teague* and thus unavailable on federal habeas for a conviction final before its announcement. *Crawford* continues to supply the Sixth Amendment standard for testimonial evidence, and *Griffith* requires application of new rules on direct review.
 
+### Collateral effect of invalidating the Armed Career Criminal Act residual clause
+
+#### Welch v. United States — presentation, retroactivity and certificate
+
+**Docket or dockets:** No. 15-6418.
+**Decided:** April 18, 2016.
+
+See also [the required force and permissible proof for the surviving robbery predicate](../HOLDINGS.md#proof-of-a-surviving-force-predicate-on-review-of-a-final-enhancement) under Criminal Procedure: Sentencing and Capital Punishment, *Welch v. United States*, No. 15-6418, April 18, 2016.
+
+##### Could the Court review the certificate refusal and consider the intervening Fifth Amendment decision?
+
+**Holding:** The Court may review denial of a certificate under 28 U.S.C. §1254(1) even though §2253(c)(1)(B) requires issuance before the court of appeals can decide the merits. A prisoner may invoke intervening constitutional law eliminating the ground that sustained the very sentencing classification challenged in the motion.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion of the Court, joined by Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Welch’s uncounseled §2255 motion disputed the elements of Florida robbery and its use to enhance his sentence. Direct review had sustained that predicate solely under the residual clause. His certificate papers invoked notice and the pending *Johnson* case before the circuit judge’s refusal. Applying the subsequent decision required no new factual grievance or different claim about counsel, despite the absence of an express federal vagueness objection in the motion.
+
+**Limits and questions not reached:** The Government’s express waiver of procedural default removed a defense. It could supply neither a claim nor jurisdiction.
+
+**Treatment of earlier authority:** *Hohn* permits review of the refusal itself.
+
+##### May the residual clause sustain a sentence already final when Johnson invalidated it?
+
+**Holding:** The Fifth Amendment rule of *Johnson v. United States* (2015) is substantive. In an available collateral proceeding it forecloses every use of the residual clause of 18 U.S.C. §924(e)(2)(B)(ii) to authorize greater punishment, including for sentences already final.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion of the Court, joined by all except Thomas.
+
+**Material application:** No factfinder could restore the invalid criterion for classifying an imagined ordinary offense by risk. Without three qualifying convictions on different occasions under the force, enumerated-offense or serious-drug provisions, Welch’s fifteen-year minimum exceeds the ten-year maximum under §924(a)(2).
+
+**Limits and questions not reached:** Filing and certificate rules survive. The decision concerns direct invalidation of a ground of punishment, leaving aside loss of an inseparable penalty through a procedural defect.
+
+**Treatment of earlier authority:** *Teague* and *Montgomery* govern the collateral effect of substantive limits. *Bousley* looks to the authority the governing enactment actually supplies. *Summerlin* classified reassignment of factfinding as procedural and gave it retroactive effect on a separate watershed ground. Both rulings stand.
+
+##### Did the possible force ground defeat a certificate on Welch’s initial motion?
+
+**Holding:** Section 2253(c)(2) requires a substantial showing of denial of a constitutional right. An independent set of three lawful predicates would defeat relief, but reasonable debate about the necessary third conviction sufficed for a certificate.
+
+**Proposition-level authority:** Part III of Justice Sotomayor’s opinion of the Court, joined by all except Thomas.
+
+**Material application:** A procedural dismissal would also require debate about the procedural ruling. Neither court relied on one here. Two predicates were undisputed. The sentencing judge had invoked both clauses for the third. Reasonable jurists could disagree whether *Robinson v. State* (1997) clarified the need for force overcoming resistance in 1996 given earlier disagreement over snatching, and whether the minimum force met the federal requirement.
+
+**Operative remedy or transition:** Denial reversed. The Eleventh Circuit must immediately issue a certificate covering the Fifth Amendment challenge and the robbery predicate and hear the surviving elements question.
+
+**Treatment of earlier authority:** *Slack* supplies both certificate inquiries. *Miller-El* precludes deciding the appeal as a condition of authorizing it.
+
+### Retroactive effect of the ban on mandatory juvenile life without parole
+
+#### Montgomery v. Louisiana — application to final sentences
+
+**Docket or dockets:** No. 14-280.
+**Decided:** January 25, 2016.
+
+See also [review of the federal ground](../HOLDINGS.md#review-of-a-state-ruling-denying-retroactive-sentence-relief) under Federal Courts and [the sentencing and parole remedies](../HOLDINGS.md#correction-of-a-compulsory-juvenile-homicide-sentence) under Criminal Procedure: Sentencing and Capital Punishment, *Montgomery v. Louisiana*, No. 14-280, January 25, 2016.
+
+##### Does the prohibition on mandatory life without parole for juvenile homicide apply to terms already final when Miller was decided?
+
+**Holding:** In a lawful corrective proceeding the Eighth and Fourteenth Amendments forbid continued enforcement of an automatic life term without parole for a homicide committed before eighteen, even after finality. The rule is substantive because the conviction alone may no longer compel that term and a lesser sentence must be legally available.
+
+**Proposition-level authority:** Justice Kagan’s Part II, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** Montgomery was seventeen at the homicide. A prediction that a sentencer with discretion would choose the same term cannot cure the absence of that discretion.
+
+**Treatment of earlier authority:** *Teague*’s substantive exception gives *Miller* and *Jackson* retroactive effect. Jackson’s own collateral relief had left that disputed question open. *Ring* reallocated an existing eligibility finding. *Summerlin* retains both its procedural classification of that change and its confined watershed exception for the indispensable capital finding in a jury-tried case.
+
 ### Successive challenges to the conviction and sentence in one judgment
 
 #### Burton v. Stewart, 549 U.S. 147 (2007)
@@ -6360,6 +6461,51 @@ For the capital-sentencing rule concerning Cole’s impairment and abandonment i
 
 For capital-juror qualification and the penalty consequence in *Uttecht*, No. 06-413, June 4, 2007, see [Criminal Procedure: Sentencing and Capital Punishment](../HOLDINGS.md#excusing-a-capital-juror-for-a-preference-for-life-imprisonment).
 
+### Federal habeas review of a misremembered answer in capital jury selection
+
+#### White v. Wheeler — the two grounds for satisfying §2254(d) and the conditional writ
+
+**Docket or dockets:** No. 14-1372.
+**Decided:** December 14, 2015.
+
+See also [juror qualification and the constitutional violation](../HOLDINGS.md#a-capital-jurors-uncertainty-about-predicting-his-performance) under Criminal Procedure: Sentencing and Capital Punishment, *White v. Wheeler*, No. 14-1372, December 14, 2015.
+
+##### What record and legal standard govern review of Kentucky’s cause ruling?
+
+**Holding:** Under 28 U.S.C. §2254(d)(1), review is confined to the state record and this Court’s holdings at Kentucky’s 2003 merits decision. Kentucky neither contradicted the governing rule nor reached an opposite result on materially indistinguishable facts. Relief under this paragraph therefore requires an objectively unreasonable application beyond fair disagreement. Section 2254(d)(2) separately examines whether the decision rested on a determination of fact unreasonable in light of the state evidence.
+
+**Proposition-level authority:** Part I of the per curiam opinion, unanimous.
+
+**Material application:** Even assuming §2254(e)(1) applies, the transcript rebuts by clear and convincing evidence the judge’s recollection of an admission of inability. Kovatch acknowledged a lack of absolute certainty. The legal significance of his actual answers remains a separate inquiry.
+
+**Limits and questions not reached:** No decision on the general relation between §2254(e)(1) and review confined to the state record.
+
+**Treatment of earlier authority:** *Greene* fixes the legal cutoff and *Pinholster* the record. *Williams v. Taylor* and *Early* distinguish contradiction from unreasonable application. *Richter* protects reasonable disagreement.
+
+##### Why did the decision sustaining Kovatch’s exclusion fail §2254(d)?
+
+**Holding:** Under §2254(d)(1), Kentucky unreasonably applied *Witt* by treating uncertainty about predicting one’s performance as substantial impairment on this consistent examination. In changing her initial assessment the judge relied on an answer never given and identified no independent observation supporting the change.
+
+**Proposition-level authority:** Part II of the per curiam opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Independent alternative holding:** Section 2254(d)(2) independently permits adjudication of the constitutional claim. The transcript made the attributed admission an unreasonable factual finding. The judge’s stated reason for changing her ruling showed the decision rested on that error, with no separate conflict in the remaining answers to support it.
+
+**Proposition-level authority for alternative holding:** Part III of the per curiam opinion, joined by Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Each ground independently clears the statutory restriction. Relief still requires a constitutional violation under §2254(a).
+
+**Treatment of earlier authority:** *Uttecht* illustrates why demeanor cannot supply a conflict absent from the examination. It postdates the state decision and supplies no earlier constitutional rule. *Wood v. Allen* protects reasonable competing factual inferences. *Lopez v. Smith* distinguishes what was said from disagreement about its legal effect.
+
+##### What is the scope of the conditional writ?
+
+**Holding:** A qualified juror’s erroneous exclusion for views on capital punishment invalidates the death sentence without a prediction about another jury’s verdict. Wheeler’s conviction remains intact.
+
+**Proposition-level authority:** Part IV of the per curiam opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** Conditional writ affirmed, 6–3. The District Court must set a reasonable deadline and retains authority to enforce the writ. By that deadline Kentucky must either start new penalty proceedings with a properly selected jury or impose a lawful sentence other than death. If it does neither, the death judgment can no longer be enforced or serve as authority to hold Wheeler.
+
+**Treatment of earlier authority:** *Gray v. Mississippi* requires penalty relief for this selection error.
+
 ### Restoration of Brewer’s conditional punishment writ
 
 #### Brewer v. Quarterman, 550 U.S. 286 (2007) — federal habeas relief
@@ -6439,6 +6585,41 @@ For the application of the preserved-error standard to Smith’s death sentence 
 
 **Treatment of earlier authority:** *Corcoran v. Levenhagen* supplied the mandate governing these same four reserved claims.
 
+### Appellate omissions concerning repeated use of an anonymous accusation
+
+#### Woods v. Etherton
+
+**Docket or dockets:** No. 15-723.
+**Decided:** April 4, 2016.
+
+##### Which state decision and record govern review of the appellate-assistance claim?
+
+**Holding:** Under 28 U.S.C. §2254(d), relief requires a decision contrary to or unreasonably applying clearly established law as determined by this Court at the time of the state merits ruling or based on an unreasonable finding of fact on the state evidence. A reasonable rejection of either element defeats the claim.
+
+**Proposition-level authority:** Part I of the per curiam opinion, unanimous.
+
+**Material application:** Michigan’s November 30, 2009 ruling decided both elements of ineffective appellate assistance on their merits, separately from the underlying omitted claims. Later denials of leave left it in place. Michigan applied the governing rule and reached no contrary result on materially indistinguishable facts. Even accepting the asserted uses of the tip leaves a supportable factual assessment. Fair-minded disagreement about applying the rule defeats relief.
+
+**Treatment of earlier authority:** *Greene* fixes the legal cutoff and *Pinholster* confines §2254(d)(1) review to the deciding court’s record. *Williams v. Taylor* distinguishes contradiction from unreasonable application. *Richter* explains federal review without changing the 2009 constitutional benchmark.
+
+##### Could Michigan reasonably reject the claim based on omission of both a confrontation challenge and a claim of ineffective trial assistance?
+
+**Holding:** Even assuming a confrontation violation and deficient performance at trial and on appeal, Michigan could reasonably find no prejudice from the two omissions together. *Strickland* requires a reasonable probability of a different appellate result under the review actually available, sufficient to undermine confidence even if below fifty percent.
+
+**Proposition-level authority:** Part II of the per curiam opinion, unanimous and independently sufficient for reversal.
+
+**Material application:** The unpreserved claim required clear or obvious error affecting substantial rights, ordinarily the outcome, followed by discretionary correction for actual innocence or serious harm to fairness, integrity or public reputation. The trial-counsel claim required a reasonable probability of a different verdict had counsel excluded the accusation. Three witnesses conveyed a single accusation. Repetition and rebuttal could bolster Pollie despite the qualified instruction. But the tip did not identify who knew of the cocaine. Pollie’s firsthand account and the package in the driver’s door independently supported knowledge. The jury knew of his opportunity to handle the package and the favorable plea giving him an incentive to shift blame.
+
+**Independent alternative holding:** Michigan could also reasonably find no deficient appellate performance. Counsel could doubt that a report of travel in progress clearly substituted for testimony and could reasonably assess as weak the prospect of proving prejudice from trial counsel’s omission, even though that claim avoided the obvious-error requirement.
+
+**Proposition-level authority for alternative holding:** Part III of the per curiam opinion, joined by Kennedy, Thomas, Breyer, Roberts and Kagan.
+
+**Limits and questions not reached:** The Court did not decide admissibility on direct review or impute a particular strategy to either lawyer.
+
+**Operative remedy or transition:** Summarily reversed. The Sixth Circuit must reinstate the district court’s denial of the writ on this claim. The conviction stands against this challenge.
+
+**Treatment of earlier authority:** *Richter* requires evaluation of the whole record. *Jones v. Barnes* and *Strickland* protect reasonable selection among plausible points when made, subject to the presumption of competence. *Davis* and *Hammon* distinguish immediate assistance from evidence of completed crime by objective primary purpose. Under *Crawford*, explanation of police action cannot justify substantive use of a testimonial accusation. The speaker must appear for adequate cross-examination unless the prosecution proves a founding-era exception or establishes both unavailability and an adequate prior opportunity to cross-examine. Corroboration cannot replace confrontation.
+
 ### Unexplained state merits decisions and ineffective trial assistance
 
 #### Harrington v. Richter, 562 U.S. 86 (2011)
@@ -6471,6 +6652,35 @@ For the application of the preserved-error standard to Smith’s death sentence 
 **Operative remedy or transition:** The Ninth Circuit’s order for relief is reversed. The writ must be denied on this forensic-assistance claim.
 
 **Treatment of earlier authority:** *Strickland v. Washington* permits separate adjudication of performance and prejudice. *Wiggins v. Smith* requires reasonable investigation or a professionally reasonable basis for limiting it given the leads then known. *Wood v. Allen* distinguishes a historical finding about counsel’s choice from the legal assessment of a professionally available course.
+
+### Unexplained state writ denial after a local venue objection
+
+#### Kernan v. Hinojosa
+
+**Docket or dockets:** No. 15-833.
+**Decided:** May 16, 2016.
+
+##### Does a county’s venue ruling explain the state high court’s silent denial of an original petition?
+
+**Holding:** An unexplained denial of a properly presented federal claim presumptively decides its merits. An earlier procedural ruling can rebut that inference if its ground remains applicable and makes a procedural explanation more likely. A territorial objection confined to the first court did not follow this application into a court with statewide authority.
+
+**Proposition-level authority:** Part I of the Court’s per curiam opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Orange County directed Hinojosa to his county of confinement. The California Supreme Court received an original petition within its own authority. Neither a citation nor evidence of a statewide rule or practice showed that a preference for prior filing in the proper county likely explained its denial.
+
+**Treatment of earlier authority:** *Ylst* gives weight to the last stated reason to the extent it explains the later order. *Richter* and *Johnson v. Williams* preserve the merits presumption subject to rebuttal by reliable evidence.
+
+##### Could the federal court order restoration of prison credits on independent constitutional review alone?
+
+**Holding:** Hinojosa must first meet 28 U.S.C. §2254(d) and then prove that a federal violation makes his custody unlawful under §2254(a). Under §2254(d)(1), a state court acts contrary to clearly established law by applying a conflicting rule or reaching the opposite result on materially indistinguishable facts. An unreasonable application must be objectively unreasonable.
+
+**Proposition-level authority:** Part II of the Court’s per curiam opinion, joined by Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger. Those six voted for reversal and remand.
+
+**Limits and questions not reached:** Section 2254(d)(2) separately asks whether the decision rested on an unreasonable factual determination in light of the state evidence. Under §2254(e)(1), the prisoner must rebut the presumed correctness of historical findings by clear and convincing evidence. The grant covered the standard of review. Neither its ultimate application nor the ex post facto effect of the one-year delay in the minimum release date was decided.
+
+**Operative remedy or transition:** Ninth Circuit reversed, 6–3. The direction to grant relief is set aside. Apply §2254(d) on the record before the California Supreme Court, then §2254(a) if the threshold is met.
+
+**Treatment of earlier authority:** *Greene* fixes controlling Supreme Court holdings at the state merits decision and *Pinholster* confines §2254(d)(1) to that court’s record. *Williams v. Taylor* distinguishes conflict with governing law from unreasonable application. Under *Richter*, a lawful ground on that record defensible by a fair-minded judge defeats the latter challenge.
 
 ### Federal collateral review of excluded extrinsic impeachment evidence
 

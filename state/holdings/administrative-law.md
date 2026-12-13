@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Administrative Law
 
@@ -236,6 +236,23 @@ For the two settlements and their antitrust review, see [Antitrust](../HOLDINGS.
 **Limits and questions not reached:** The court must test the finding the Commission made under the standard it professes to apply. It may neither displace a supported inference with its preferred explanation nor sustain the agency by assuming an earlier cost-free settlement was available.
 
 **Treatment of earlier authority:** *Universal Camera* requires consideration of evidence detracting from the agency’s finding, including the hearing judge’s assessment. *Allentown Mack* directs review to the agency’s actual finding. *Ticor* distinguishes correction of a legal error from acceptance of disputed agency findings.
+
+### Judicial review of findings on distribution foreclosure
+
+#### McWane, Inc. v. Federal Trade Commission — standard of review
+
+**Docket or dockets:** Eleventh Circuit No. 14-11363.
+**Decided:** June 17, 2016.
+
+See also [monopoly power and exclusion by conditional supply](../HOLDINGS.md#monopoly-maintenance-through-conditions-on-distribution) under Antitrust, *McWane, Inc. v. Federal Trade Commission*, Eleventh Circuit No. 14-11363, June 17, 2016.
+
+##### How must a court review the Commission’s inference of competitive harm?
+
+**Holding:** Under 15 U.S.C. §45(c) the reviewing court determines the legal standard independently and accepts factual findings supported by substantial evidence across the record. It must consider contrary evidence in assessing support for the Commission’s actual inference while respecting a choice between fairly conflicting inferences.
+
+**Proposition-level authority:** Opinion of the Court by Justice Breyer, unanimous on review.
+
+**Treatment of earlier authority:** *Schering-Plough* supplies that division of responsibility. *Allentown Mack* requires support for the inference the agency actually drew under its announced standard, here considering growth as well as lost orders and dependence on the supplier.
 
 ### Federal permit interpretation and review
 
@@ -1544,6 +1561,29 @@ For geographic coverage, civil enforcement and review of the permit denial, see 
 
 For the other questions in this decision, see [citizen-suit jurisdiction](../HOLDINGS.md#may-a-district-court-decide-a-citizen-suit-that-turns-on-the-meaning-of-an-existing-discharge-requirement), [continuing controversy](../HOLDINGS.md#does-a-prospective-amendment-moot-a-citizen-suit-seeking-repair-of-injuries-from-past-discharges), and [former industrial-stormwater rule](../HOLDINGS.md#did-runoff-channeled-from-two-ordinary-forest-haul-roads-require-industrial-stormwater-permits-under-the-former-rule).
 
+### Labor Department interpretations of the dealership exemption
+
+#### Encino Motorcars, LLC v. Navarro — authority and explanation
+
+**Docket or dockets:** No. 15-415.
+**Decided:** June 20, 2016.
+
+See also [the service advisers’ own duties and the defenses to payment](../HOLDINGS.md#does-selling-repairs-performed-by-others-exempt-an-automobile-service-adviser-from-overtime) under Labor and Employment, *Encino Motorcars, LLC v. Navarro*, No. 15-415, June 20, 2016.
+
+##### May Labor’s 2011 position on service advisers control a private overtime action?
+
+**Holding:** Congress specified the occupations, activities, goods and establishments covered by 29 U.S.C. §213(b)(10)(A) without giving Labor authority to bind courts on this classification. Courts decide the question independently, giving the agency’s reasons persuasive weight as warranted. The Court may resolve the pleaded duties without first returning the question to Labor.
+
+**Proposition-level authority:** Justice Ginsburg’s Part I, joined by Kennedy, Thomas, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Mead*, *Brand X*, *City of Arlington* and *American Farm Bureau* require the court to identify the precise choice assigned, its limits and authorized means of exercise. Rulemaking cannot supply a missing delegation. *Long Island Care* involved authority to define and delimit the companionship exemption. *Skidmore* and *Christopher* allow persuasive reasons to inform independent interpretation. *Ventura* and *Negusie* concern initial decisions entrusted to an agency. *Mead*’s classification remand does not require remand where the Court can resolve the question.
+
+**Independent alternative holding:** Even assuming binding authority, Labor’s inadequate explanation independently defeats controlling force. Under 5 U.S.C. §706(2)(A), the agency must acknowledge a change of policy and explain how its reasons bear on the statutory task. It must address conflicting material factual premises, serious reliance interests and practical objections bearing on that choice.
+
+**Proposition-level authority for alternative holding:** Justice Ginsburg’s Part II, unanimous.
+
+**Limits, remedy, transition, or precedent treatment:** Labor retained 29 C.F.R. §779.372(c) and defended matching particular occupations with activities. Yet it departed from 1978 guidance treating some adviser sales as qualifying except warranty work already sold by the vehicle salesperson. Despite acknowledging decades of reliance, Labor failed to address compensation arrangements and the costs of changing them. Commenters could not supply that assessment. The 2008 proposal conferred no entitlement. *Fox* requires an explanation without proof of a superior policy. *Perez* preserves that duty even absent a notice-and-comment requirement. Reliance creates no additional procedure.
+
 ### Agency interpretations first advanced in overtime litigation
 
 #### Christopher v. SmithKline Beecham Corp., 567 U.S. 142 (2012) — interpretive weight
@@ -1666,6 +1706,68 @@ For the outside-sales exemption itself, see [Labor and Employment](../HOLDINGS.m
 
 **Treatment of earlier authority:** *Sackett v. EPA* permits pre-enforcement review of final action with operative legal consequences. Its restoration order differs from this classification, but the Act does not require either party here to risk enforcement to test federal coverage.
 
+### Immediate review of a revised Corps determination of covered waters
+
+#### United States Army Corps of Engineers v. Hawkes Co.
+
+**Docket or dockets:** No. 15-290.
+**Decided:** May 31, 2016.
+
+##### Did the revised determination complete the Corps’ decision on coverage?
+
+**Holding:** For purposes of 5 U.S.C. §704 the Corps completes its coverage decision when it definitively classifies the parcel in an approved determination at the end of the administrative process. The possibility of revision on new information and a later Clean Water Act §404 proceeding on permission to perform the work leave that decision complete.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court.
+
+**Material application:** The Corps issued its December 31, 2012 determination after an administrative appeal returned the first assessment for inadequate support. Its decision to reaffirm coverage without new information bears on the adequacy of the explanation, separate from completion.
+
+**Treatment of earlier authority:** *Bennett v. Spear* requires a completed decision on the challenged matter. Under *Franklin* further governmental action can follow. *Kent Recycling* distinguishes classification from permitting.
+
+##### What legal consequences make the affirmative determination final?
+
+**Holding:** A completed classification binding the Corps’ treatment of the parcel is final agency action. An affirmative decision commits the Corps to coverage and deprives the owner of the protection that a negative determination gives against contrary enforcement on the stated facts during its term.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court.
+
+**Material application:** Both the Corps and EPA honor approved determinations. The Corps’ own commitment suffices. The Act itself imposes the prohibition on unauthorized discharges and the penalties.
+
+**Limits and questions not reached:** Reliance ordinarily lasts five years from the letter. New information may justify earlier revision. In designated areas where environmental conditions change rapidly, the district engineer may shorten verification intervals after public notice and comment. Preliminary or advisory delineations lack binding effect.
+
+**Treatment of earlier authority:** *Kent Recycling* applies the legal consequences requirement of *Bennett* to a binding classification. A restoration command like that in *Sackett* is unnecessary. *National Park Hospitality Association* concerned nonbinding guidance.
+
+##### Must the owner seek a permit or risk enforcement before obtaining judicial review?
+
+**Holding:** The Clean Water Act permits immediate review under 5 U.S.C. §§702 and 704 of the binding classification here. Neither a permit proceeding nor the chance to defend against enforcement affords another adequate judicial remedy.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion of the Court.
+
+**Material application:** Permitting is costly and even a grant could leave the coverage objection unresolved. Applying would submit the owners to the authority they contest. The owners cannot force prompt enforcement and would risk civil and criminal liability. These burdens concern the adequacy of other remedies, separate from finality.
+
+**Limits and questions not reached:** Coverage of the Minnesota peat tract remains undecided. The determination operates until lawfully revised or set aside. A stay requires a separate showing. Review gives no permission to discharge.
+
+**Operative remedy or transition:** Eighth Circuit affirmed. In the reinstated action the district court must construe the regulation independently and review the administrative record on the Corps’ stated grounds under §706(2)(A) for arbitrary or capricious action or abuse of discretion. It must assess the appeals officer’s objection, the Corps’ response and evidence of an actual tributary route through culverts, unnamed streams and the Middle River to the Red River of the North. The route must reach traditionally navigable water.
+
+**Treatment of earlier authority:** *Kent Recycling* and *Sackett* preserve pre-enforcement review without submitting to disputed authority. Under *Rapanos* and *Carabell*, the court must find support for an actual wetland bordering, contiguous to or neighboring covered water other than another wetland. Dikes, artificial barriers, natural river berms, beach dunes or comparable separations can preserve adjacency. Seasonal or artificial channels may form part of a proved tributary route. With that route and adjacency established, no further site-specific proof of ecological significance is necessary. A significant-nexus description cannot substitute for either showing.
+
+### Review of completed pollution allocations for a watershed
+
+#### American Farm Bureau Federation v. Environmental Protection Agency — judicial review of the load determination
+
+**Docket or dockets:** Third Circuit No. 13-4079.
+**Decided:** June 7, 2016.
+
+See also [division of capacity, dates and assurances](../HOLDINGS.md#allocation-of-pollution-loads-in-connected-waters) under Environmental Law, *American Farm Bureau Federation v. Environmental Protection Agency*, Third Circuit No. 13-4079, June 7, 2016.
+
+##### May a court review completed source allocations before any enforcement action, and who decides the extent of EPA’s authority?
+
+**Holding:** EPA’s completed allocations are reviewable because they settle how much capacity the plan assigns each source and bear on subsequent permits. The court independently determines which choices Congress delegated, their limits and the means authorized to make them binding. A reasonable choice within that delegation made by those means governs.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part I, unanimous.
+
+**Limits and questions not reached:** Under 5 U.S.C. §706 the court checks compliance with law and procedure and whether the record supports the explanation EPA gave for its choices. A position taken in litigation carries only its persuasive weight.
+
+**Treatment of earlier authority:** *Mead* requires use of the authorized means. *Brand X* and *City of Arlington* preserve judicial determination of the scope of the delegation. *Van Hollen* applies those limits while requiring reasoned action. *Chenery* confines review to the agency’s grounds and *State Farm* requires the agency to connect the evidence to its decision.
+
 ### Review of completed biological consultation
 
 #### Bennett v. Spear
@@ -1700,6 +1802,47 @@ For the outside-sales exemption itself, see [Labor and Employment](../HOLDINGS.m
 **Treatment of earlier authority:** Franklin permits review of a completed subordinate-agency determination despite a later governmental step; its reserved presidential-status question is not decided.
 
 For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Federal Courts, “Standing to challenge a biological consultation constraint,” and Environmental Law, “Endangered Species Act citizen-suit channels,” for the separate constitutional and citizen-suit holdings.
+
+### Administrative review of the deferred action memorandum
+
+#### United States v. Texas — review of the November 2014 framework
+
+**Docket or dockets:** No. 15-674.
+**Decided:** June 23, 2016.
+
+See also [standing for each change in coverage or duration](../HOLDINGS.md#state-licensing-costs-from-expanded-deferred-action) under Federal Courts: Justiciability and [the standard for each restraint and grounds for dissolving the injunction](../HOLDINGS.md#preliminary-restraints-on-expanded-deferred-action) under Federal Courts: Immunities and Remedies, *United States v. Texas*, No. 15-674, June 23, 2016.
+
+##### Which parts of an immigration policy challenge are open to statutory review?
+
+**Holding:** A challenge under 5 U.S.C. §706(2) to allegedly binding affirmative eligibility criteria and required procedures lies outside 8 U.S.C. §1252(g) and the ordinary protection for nonenforcement decisions in §701(a)(2). Courts may test the asserted agency power against statutory standards subject to the other conditions of review. They cannot dictate whom to pursue.
+
+**Proposition-level authority:** Justice Kruger’s Part III A, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** The States challenged the November 20, 2014 framework for affirmative treatment and documentation. The original 2012 childhood coverage and ordinary individual enforcement choices lay outside the injunction.
+
+**Treatment of earlier authority:** *Reno v. American-Arab Anti-Discrimination Committee* confines §1252(g) to commencing proceedings, adjudicating cases and executing removal orders. *Heckler v. Chaney* protects ordinary nonenforcement within statutory bounds. *Arizona v. United States* preserves federal control of removal initiation.
+
+##### May Texas seek nonmonetary relief, and did the Secretary complete the program decision?
+
+**Holding:** Administration of a licensing system using federal eligibility classifications falls at least arguably within the interests of the state-benefit provisions including 8 U.S.C. §1621. Texas may seek nonmonetary relief under §702 subject to §704. No adequate alternative judicial remedy exists. The Secretary completed the framework for both enlargements, meeting the first finality requirement.
+
+**Proposition-level authority:** Justice Kruger’s Parts III B and III C, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** General immigration expenses alone would not establish the statutory connection. Neither another person’s removal case nor subsequent adjudication of an individual request supplies equivalent review. Eligibility for consideration and processing directions were settled even before the parent program opened.
+
+**Limits and questions not reached:** Completion, likely licensing costs and absence of another remedy do not themselves establish rights, obligations or legal consequences. Four Justices found such consequences, four did not and Sotomayor did not reach them. The second finality requirement remains unresolved here.
+
+**Treatment of earlier authority:** *Bennett* ties the claimant’s interest to the relevant provisions. *Bennett* and *Hawkes* separate completion, legal consequences and the adequacy of other relief.
+
+##### Did the States establish that officers must grant deferred action to otherwise eligible applicants?
+
+**Holding:** On the preliminary record the parent and expanded childhood criteria standardize consideration while preserving individual judgment. Neither a normal grant period nor the legal consequences of a favorable decision establish a duty to approve.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Material application:** Deferred Action for Parents of Americans and Lawful Permanent Residents (DAPA) permits consideration of a parent who lacked lawful status and had a citizen or lawful permanent resident child on November 20, 2014. The parent must have resided continuously here since before January 1, 2010, have been present on November 20 and be present at application, fall outside enforcement priorities and present no other discretionary reason for denial. DAPA had no processing history. For arrivals before age sixteen, the expansion of Deferred Action for Childhood Arrivals (DACA) drops the current-age limit and moves the residence cutoff to January 1, 2010. From November 24, 2014 the ordinary term for initial grants, renewals and accompanying work authorization changed from two years to three. Central controls and high approval rates under earlier procedures did not establish compulsory grants. Intake rejections differed from denials, and the data did not distinguish ineligibility from discretionary refusal.
+
+**Limits and questions not reached:** Deferred action postpones enforcement, is revocable and confers no lawful immigration status. Work authorization requires separate application and economic necessity under 8 C.F.R. §274a.12(c)(14) and remains terminable under §274a.14. The finding on discretion does not settle finality or statutory validity.
 
 ### An agency’s explanation for changing policy on isolated broadcast expletives
 
@@ -1987,6 +2130,33 @@ The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distin
 
 **Treatment of earlier authority:** *Irwin*’s rebuttable tolling presumption for civil suits against the Government supplies no additional extension in these administrative provider appeals.
 
+### Reach of national park regulations within mapped Alaska units
+
+#### Sturgeon v. Frost — inclusion in the park system and the boating regulation
+
+**Docket or dockets:** No. 14-1209.
+**Decided:** March 22, 2016.
+
+See also [the scope of the reserved water interest](../HOLDINGS.md#reserved-water-and-navigation-on-the-nation-river) under Property and Economic Rights, *Sturgeon v. Frost*, No. 14-1209, March 22, 2016.
+
+##### Does nationwide application let a park regulation reach every interest inside an Alaska unit’s exterior line?
+
+**Holding:** Under §§102(1)–(3) and 103(c) of the Alaska National Interest Lands Conservation Act, 16 U.S.C. §§3102 and 3103(c), only public lands within the boundary belong to the unit. A rule resting on park status reaches only included land, water or interests, even if national in scope or drafted to name other property too.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The United States must hold title to the particular interest after December 2, 1980. Exclusions cover Statehood Act selections tentatively approved or validly made, as well as other federal confirmations, grants or valid selections for the Territory or State. The Alaska Native Claims Settlement Act lands described in §19(b) are excluded, as are unconveyed selections by Native Corporations under that Act unless relinquished or invalidated. Property conveyed at any time to Alaska, a Native Corporation or a private person is protected against regulations applicable solely to public lands in these units. The Secretary may acquire from a willing owner according to law, bringing the property into the unit for administration.
+
+##### Does federal jurisdiction over navigation independently permit the Park Service to prohibit this passage?
+
+**Holding:** The boating power in 54 U.S.C. §100751(b), formerly 16 U.S.C. §1a–2(h), requires a connection to waters within the National Park System as defined in Alaska by §103(c). Inclusion of waters under federal jurisdiction leaves that condition intact. Rules must complement and remain consistent with Coast Guard authority.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** Reversed and remanded for a declaration that 36 C.F.R. §2.17(e) does not apply to Sturgeon’s hovercraft travel on this reach of the Nation River and an injunction against Service enforcement for that use. Independently applicable navigation laws remain effective.
+
+**Treatment of earlier authority:** *City of Arlington* requires independent determination of statutory power. *FERC v. Electric Power Supply Association* directs the inquiry to the activity actually regulated.
+
 ### APA review of Forest Service sale authorizations under the MBTA
 
 #### Newton County Wildlife Association v. Rogers
@@ -2150,6 +2320,33 @@ For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-2
 - Haggar preserves its distinction between lawful delegated legal interpretation and factual adjudication; it does not select the standard for direct PTO factual review.
 
 **Later-authority backlinks:** [Kappos v. Hyatt, April 18, 2012](../HOLDINGS.md#how-does-the-district-judge-decide-facts-when-new-evidence-supplements-the-patent-record) — review of supplemented and unchanged findings.
+
+### Judicial review of institution and cancellation in inter partes review
+
+#### Cuozzo Speed Technologies, LLC v. Lee — judicial review of the Patent Office
+
+**Docket or dockets:** No. 15-446.
+**Decided:** June 20, 2016.
+
+See also [the method for construing unexpired claims and the limits on amendments](../HOLDINGS.md#how-may-the-patent-office-construe-an-unexpired-claim-in-inter-partes-review) under Business and Commercial Law, *Cuozzo Speed Technologies, LLC v. Lee*, No. 15-446, June 20, 2016.
+
+##### Which objections to a final written patent decision may a dissatisfied party appeal?
+
+**Holding:** Under 35 U.S.C. §§318 and 319, a party dissatisfied with the Board’s final written decision may appeal the legal and evidentiary grounds of cancellation, including the validity and application of the claim construction rule and whether the Board canceled a claim on a prohibited ground.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Treatment of earlier authority:** *Zurko* requires review of Office findings on the whole record under the Administrative Procedure Act without fresh factfinding.
+
+##### May that appeal reopen the particularity of the petition that started review?
+
+**Holding:** Section 314(d) bars judicial reconsideration of ordinary objections to the showing required to institute review, even on appeal from cancellation. The bar covers compliance with §312(a)(3), which requires the written petition to identify each challenged claim, ground and supporting evidence with particularity. Identifying the challenge is integral to deciding whether the petition and any preliminary response show a reasonable likelihood of success on at least one claim under §314(a).
+
+**Proposition-level authority:** Justice Kagan’s Part II, joined by all except Sotomayor.
+
+**Material application:** Garmin specified a combination of prior art against claim 17. Whether that showing sufficed to begin review of claims 10 and 14 could not be examined for compliance or prejudice.
+
+**Limits and questions not reached:** Independent constitutional injury, inadequate notice in the final adjudication and action beyond the power to conduct this kind of review present distinct questions left open.
 
 ### New evidence and judicial findings in patent application actions
 
@@ -2813,6 +3010,60 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 **Operative remedy or transition:** The denial of both petitions for review was affirmed. The regional operator may continue to apply the approved Installed Capacity Requirement.
 
 **Treatment of earlier authority:** *Edison Electric Institute v. Piedmont Environmental Council* governs the statutory conditions for compulsory federal siting. Approval of the auction quantity did not exercise that power.
+
+### Federal regulation of the price of an auctioned capacity commitment
+
+#### Hughes v. Talen Energy Marketing, LLC / CPV Maryland, LLC v. Talen Energy Marketing, LLC — the allocation of rate authority
+
+**Docket or dockets:** Nos. 14-614 (Hughes) and 14-623 (CPV Maryland).
+**Decided:** April 19, 2016.
+**Companion or consolidated matters:** Maryland officials and CPV sought review of the same judgment. One opinion resolves both petitions.
+
+See also [the bar on compulsory replacement of the auction price](../HOLDINGS.md#state-guarantees-tied-to-the-proceeds-of-a-wholesale-capacity-sale) under Constitutional Structure, *Hughes* and *CPV Maryland v. Talen Energy Marketing, LLC*, Nos. 14-614 and 14-623, April 19, 2016.
+
+##### Who regulates compensation for the wholesale obligation accepted at the PJM capacity auction?
+
+**Holding:** The Federal Power Act gives the Federal Energy Regulatory Commission exclusive control over the price of a capacity commitment sold for resale in interstate commerce by clearing the auction. The accepted commitment and the price it earns are the wholesale transaction regulated under §§201(b)(1), 201(d), 205 and 206.
+
+**Proposition-level authority:** Justice Kagan’s unanimous opinion of the Court in both cases.
+
+**Limits and questions not reached:** Section 201(a)’s statement of policy leaves that allocation intact. Federal authority covers terms and practices directly affecting wholesale rates. Public utilities must file both the rates and the agreements governing them. Rates must be just and reasonable and utilities must avoid undue preferences. The Commission must set a lawful prospective correction if, after a hearing, it or the complainant shows that the regulated rate, practice or contract is unreasonable, unjust, unduly preferential or unduly discriminatory. Federal authority over generation or local distribution facilities requires a specific grant in Part II or III. States retain authority over siting and construction.
+
+**Treatment of earlier authority:** *New York v. FERC* identifies the service Congress assigned. *Connecticut Department of Public Utility Control* covers an input directly setting auction compensation. *Electric Power Supply Association* identifies the accepted wholesale obligation and the payment for performance.
+
+### Wholesale electricity payments for accepted demand reductions
+
+#### Federal Energy Regulatory Commission v. Electric Power Supply Association / EnerNOC, Inc. v. Electric Power Supply Association
+
+**Docket or dockets:** Nos. 14-840 and 14-841.
+**Decided:** January 25, 2016.
+**Companion or consolidated matters:** Consolidated challenges to the vacatur of Order No. 745. Both rulings and the remand apply to each docket.
+
+##### Does the Federal Power Act authorize regulation of the operator’s acceptance and payment of bids to reduce consumption?
+
+**Holding:** Sections 205 and 206 authorize regulation of these wholesale auction practices where accepted reductions directly determine interstate wholesale rates and the rule leaves retail sales and charges to the States. Section 201(b)(1) requires identification of the service and obligation regulated. A reduction need not itself be a sale for resale.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, Part I, joined by all except Justice Thomas.
+
+**Material application:** Paying for a reduction in place of calling on the next generator can change which offers clear and what every accepted purchase costs. The order binds the wholesale operator. An ordinary retail change affecting demand alone would not establish federal authority.
+
+**Limits and questions not reached:** No retail purchase or curtailment is compelled. States retain retail service, pricing and reserved facilities authority and may bar participation.
+
+**Treatment of earlier authority:** *City of Arlington* and *Kobach* require independent determination of delegated power and means. Agency reasoning carries persuasive weight, but expertise and ambiguity cannot confer power. *New York v. FERC* identifies the regulated service. *Oneok* illustrates effects across markets under the gas statute. *Connecticut Department of Public Utility Control* extends from auction capacity quantities to bids for reductions directly determining price.
+
+##### Could the Commission require the full local wholesale price without deducting retail savings?
+
+**Holding:** On this record the Commission reasonably valued a verified reduction capable of replacing generation at the locational marginal price, the cost of the next unit at that location, when the market’s net-benefits test is met. It explained the substitution value, competing incentives and protection of purchasers collectively.
+
+**Proposition-level authority:** Justice Kagan’s opinion of the Court, Part II, joined by all except Justice Thomas.
+
+**Material application:** The Commission found inadequate incentives left costlier generation setting prices. Retail savings plus payment can overreward a bidder, but a deduction could deter beneficial offers already facing barriers. Measurement against a baseline verifies performance. The price decline must offset the higher burden on remaining purchases from reduced sales volume. That condition assures neither optimal incentives nor gains to each purchaser.
+
+**Limits and questions not reached:** The order governs subject to participation, measurement, verification and net-benefits requirements. A materially different design needs its own justification.
+
+**Operative remedy or transition:** Reversed in both cases, 8–1. The D.C. Circuit must decide only the California Independent System Operator’s and California Public Utilities Commission’s separate preserved challenges to which wholesale purchasers bear the payments. The order remains subject to relief on those challenges.
+
+**Treatment of earlier authority:** Under *New York v. FERC*, the Commission or complainant must establish the existing defect under §206. If the hearing establishes an unjust or unreasonable practice, undue discrimination or an undue preference, the Commission must choose a lawful prospective remedy and explain it. Under APA §706(2)(A), *State Farm* requires the agency’s own reasons to connect evidence and choice and answer material objections. *Fox Television* requires acknowledgment and explanation of change with attention to material contrary evidence, prior factual premises and serious reliance interests, without proof that the choice is best.
 
 ### Wholesale electricity tariffs and refunds for misbilling
 
@@ -3572,6 +3823,27 @@ Section (b)(2) separately deems treatment compliance when the hospital offers th
 
 The hospital civil-action and causal-harm requirements are under Federal Courts: Immunities and Remedies, and the supplemental-jurisdiction disposition is under Federal Courts, Bryant, June 9, 2003, Ninth Circuit No. 00-16399.
 
+### Authority to extend the credit signature rule to guarantors
+
+#### Hawkins v. Community Bank of Raymore — scope of Regulation B
+
+**Docket or dockets:** No. 14-520.
+**Decided:** March 22, 2016.
+
+See also [the guarantors’ concrete stake](../HOLDINGS.md#personal-exposure-on-spousal-guaranties-after-demand-for-payment) under Federal Courts: Justiciability and [permissible signatures, affirmative claims and defensive relief](../HOLDINGS.md#spousal-signatures-on-business-loans-and-defenses-to-collection) under Business and Commercial Law, *Hawkins v. Community Bank of Raymore*, No. 14-520, March 22, 2016.
+
+##### Could the Board protect guarantors of corporate loans against unnecessary spousal signature requirements?
+
+**Holding:** Under 15 U.S.C. §§1691(a) and 1691b(a)(1) the Board validly included guarantors, sureties, endorsers and similar parties in 12 C.F.R. §202.2(e) for the signature rule. The statute bars marital discrimination throughout a credit transaction and permits classifications, adjustments and exceptions necessary or proper to advance its purposes, prevent evasion or facilitate or substantiate compliance.
+
+**Proposition-level authority:** Part I of Justice Kruger’s opinion of the Court, unanimous.
+
+**Material application:** The rule prevents a lender from imposing a forbidden condition indirectly by requiring a supporter and then that supporter’s spouse.
+
+**Limits and questions not reached:** Under §1691b(a)(2)–(3) regulations may exempt classes of credit outside primarily personal, family or household use or financial institutions’ business or commercial loans. Exempting a type within a class requires an express finding that applying the Act would not substantially contribute to its purposes. An exemption lasts no more than five years and extension requires renewed determination. Corporate purpose alone did not exempt PHC’s loans and no regulatory exemption applied.
+
+**Treatment of earlier authority:** *City of Arlington* requires independent review of statutory boundaries and the choice delegated. Under *Brand X* a lawful choice within those limits controls once the court verifies authorized binding means, required procedure and reasoned support.
+
 ### Official HUD interpretations of mortgage-broker compensation
 
 #### Heimmermann v. First Union Mortgage Corp. — official HUD interpretations of mortgage-broker compensation
@@ -4208,6 +4480,80 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** The federal timing rule leaves the siting decision with local authorities. The grant did not place the lengths of the periods independently in issue or encompass any particular permit. The judicial remedy for delay and the specific FCC remedy for radio-frequency-emissions disputes allocate enforcement without withdrawing the FCC’s authority over the federal timing standard.
 
 **Treatment of earlier authority:** *AT&T v. Iowa Utilities Board* recognizes the reach of §201(b) over federal statutory duties while preserving decisions assigned elsewhere. *City of Rancho Palos Verdes v. Abrams* identifies the expedited judicial remedy for an aggrieved applicant.
+
+### Delegated authority and review of federal voter registration instructions
+
+#### Kobach v. U.S. Election Assistance Commission — delegation, judicial review and relief on the two requests
+
+**Docket or dockets:** Tenth Circuit Nos. 14-3062 and 14-3072.
+**Decided:** December 10, 2015.
+**Companion or consolidated matters:** The requests of Kansas and Arizona were decided together. The same rules and judgment govern both appeals.
+
+See also [authority over registration and proof of necessity](../HOLDINGS.md#required-state-instructions-on-the-federal-form-for-voter-registration) under Election Law, *Kobach v. U.S. Election Assistance Commission*, Tenth Circuit Nos. 14-3062 and 14-3072, December 10, 2015.
+
+##### Could the acting Executive Director finally decide these requests without a Commission quorum?
+
+**Holding:** The court independently determines the statutory limits and scope of delegated authority. The Commission’s delegation before loss of its quorum authorized implementation of existing policy. Applying the established necessity standard after notice was implementation, and the resulting refusal was final and subject to judicial review at the request of the States administering registration.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, all except Thomas, in both appeals.
+
+**Limits and questions not reached:** No general authority to set new policy without a quorum was decided.
+
+**Treatment of earlier authority:** *Mead* requires delegation and use of an authorized means for an interpretation to bind. *City of Arlington* leaves the boundary to the court and gives the agency’s view the weight of its reasoning.
+
+##### Was the refusal to require universal citizenship documentation arbitrary or capricious?
+
+**Holding:** Under 5 U.S.C. §706(2)(A) the court reviews practical necessity on the administrative record for reasoned consideration of important evidence and a rational connection between the evidence and the result. The Commission reasonably concluded that neither Kansas nor Arizona connected the errors on its rolls to a practical inability to detect and correct them by available means.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, all except Thomas, in both appeals.
+
+**Material application:** The Director addressed instances of noncitizen registration and at least five other means of checking or enforcing citizenship. Their number alone was insufficient. Neither State explained why the available methods were impracticable.
+
+**Treatment of earlier authority:** *State Farm* requires the agency to address important contrary evidence and explain its conclusion.
+
+##### When may a reviewing court compel a particular addition to the form?
+
+**Holding:** Section 706(1) reaches a discrete mandatory act unlawfully withheld or unreasonably delayed. When the agency has acted, an unlawful refusal, including unexplained disregard of evidence that alternatives cannot work, ordinarily calls for setting the refusal aside and returning the request. A court may direct a particular instruction only when no lawful choice remains.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, all except Thomas, in both appeals.
+
+**Operative remedy or transition:** Affirmed in each appeal. The compulsory order remains reversed and the January 17, 2014 denial stands. Kansas and Arizona must process completed Federal Forms without the requested attachment. Its absence alone cannot establish ineligibility. Individual investigation remains available.
+
+**Treatment of earlier authority:** *Norton v. Southern Utah Wilderness Alliance* limits compulsion to a specific legal duty. The agency fulfilled its duty to consider the requests.
+
+### Authority and reasons for narrowing electioneering disclosure
+
+#### Van Hollen v. FEC — statutory authority, the independent defect in explanation and vacatur
+
+**Docket or dockets:** D.C. Circuit Nos. 15-5016 and 15-5017.
+**Decided:** March 22, 2016.
+**Companion or consolidated matters:** Both appeals concern the Commission’s 2007 rule on contributor identification.
+
+See also [informational standing and independent appellate interests](../HOLDINGS.md#denial-of-electoral-financing-information-by-a-final-commission-rule) under Federal Courts: Justiciability and [coverage, contributor identification and protection against exposure](../HOLDINGS.md#financing-electioneering-communications-from-pooled-and-segregated-funds) under Election Law, *Van Hollen v. FEC*, D.C. Circuit Nos. 15-5016 and 15-5017, March 22, 2016.
+
+##### What explanation must accompany a change narrowing disclosure obligations?
+
+**Holding:** The agency must acknowledge the change, connect it to the statutory task and address material objections, practical alternatives, contrary evidence, earlier factual premises and serious reliance interests. Reasonable inferences may suffice without a formal cost analysis, proof of superiority or discussion of every possible option.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part IV on the standard of review, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *State Farm* requires reasoned attention to important consequences and alternatives. *Fox Television* governs changes under ordinary review. *Chenery* limits review to reasons the agency adopted.
+
+##### May the Commission impose the donor-purpose exclusion in 11 C.F.R. §104.20(c)(9)?
+
+**Holding:** Requiring otherwise qualifying contributors to have intended to fund electioneering communications imports into 52 U.S.C. §30104(f)(2)(F) a condition Congress attached only to the account route in (E). The exclusion is contrary to law under 5 U.S.C. §706(2)(A) and exceeds delegated authority under §706(2)(C). This statutory conflict requires setting the provision aside regardless of further explanation.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion of the Court, Part III.
+
+**Limits and questions not reached:** Sections 30107(a)(8) and 30111(a)(8) permit binding implementation on genuine receipt and account classifications and procedures. Power to exempt communications does not extend to covered messages promoting, supporting, attacking or opposing a federal candidate and cannot remove qualifying contributors.
+
+**Treatment of earlier authority:** *Chevron* and *Mead* respect reasonable choices within actual delegation exercised by authorized means. *Brand X* preserves settled judicial constructions. *City of Arlington* requires independent judgment on statutory limits, giving agency reasons persuasive weight. Under *King*, general rulemaking power cannot reverse a congressional decision. The ambiguity ruling in *Center for Individual Freedom v. Van Hollen* governed the remand below without establishing authority for this exclusion.
+
+**Independent alternative holding:** Assuming discretion, the 2007 explanation was arbitrary and capricious under §706(2)(A). The Commission acknowledged its change but failed to weigh the lost information about pooled support against any savings from requiring proof of purpose. It left the costs of that inquiry, existing records, separate classification of commercial receipts, simpler reports and the segregated account option inadequately considered. It did not explain why separating support from endorsement or protecting donors against demonstrated injury would be inadequate.
+
+**Proposition-level authority for alternative holding:** Justice Ginsburg’s opinion of the Court, Part IV, joined on this independent ground by Breyer, Sotomayor, Kagan and Kruger. Stone-Zsela joined the standard of review only.
+
+**Operative remedy or transition:** Unanimous reversal in both appeals and remand to restore the November 25, 2014 judgment setting aside §104.20(c)(9) for all covered corporations and labor organizations. Independent provisions and statutory deadlines remain operative. The Commission must give accurate guidance without the exclusion and follow authorized procedures for replacement or protection. The District Court may supervise compliance and decide concrete transition or protective disputes within its authority.
 
 ### Written reasons and judicial review of wireless siting denials
 

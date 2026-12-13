@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2014
-**Processed through:** June 29, 2015, after all 117 completed OT2014 Court events.
-**Edition:** December 11, 2026
+**Last completed October Term:** 2015
+**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
+**Edition:** December 12, 2026
 
 ## Antitrust
 
@@ -78,6 +78,57 @@ For field preemption of state antitrust claims based on a shared wholesale and r
 **Operative remedy or transition:** The Court reversed the immunity dismissal and directed reinstatement of the FTC’s §13(b) action to assess the antitrust showing and any available relief after closing. The Court determined neither ultimate liability nor divestiture. The continued availability of effective relief appears under [Federal Courts: Justiciability](../HOLDINGS.md#did-closing-the-hospital-acquisition-moot-the-ftcs-pending-13b-action).
 
 **Treatment of earlier authority:** *Parker* protects state sovereign choices, and *Boulder* requires affirmative policy beyond neutrality. In *Hallie* and *Omni* the restraint ordinarily followed from the state’s service or zoning policy. *Goldfarb* and *Cantor* distinguish industry regulation from authorization of a particular restraint. *Midcal* and *Ticor* retain actual state supervision as a distinct requirement for private implementation of qualifying state policy. *Hallie* generally dispenses with that requirement for a public subdivision implementing its own qualifying policy.
+
+### Primary care acquisitions and proof of competitive efficiencies
+
+#### Saint Alphonsus Medical Center-Nampa, Inc. v. St. Luke’s Health System, Ltd. — competitive harm, efficiencies and divestiture
+
+**Docket or dockets:** Ninth Circuit No. 14-35173.
+**Decided:** October 20, 2015.
+
+See also [the continuing controversy after closing](../HOLDINGS.md#effective-relief-after-a-primary-care-acquisition) under Federal Courts: Justiciability, *Saint Alphonsus Medical Center-Nampa, Inc. v. St. Luke’s Health System, Ltd.*, Ninth Circuit No. 14-35173, October 20, 2015.
+
+##### What supported the finding of probable substantial competitive loss in Nampa?
+
+**Holding:** Under Clayton Act §7, 15 U.S.C. §18, a marked increase in concentration supports a rebuttable inference of probable substantial lessening of competition where buyers lose a close alternative essential to competing and timely entry will not replace it. The statutory question receives independent review. Findings about the market and likely effects stand absent clear error.
+
+**Proposition-level authority:** Sotomayor’s unanimous opinion of the Court.
+
+**Material application:** Insurers needed local adult primary care despite some travel to Boise. The 2012 asset purchase and five-year services agreement put nearly four-fifths of commercially insured adult primary care in Nampa under common bargaining control. The Herfindahl-Hirschman Index of concentration rose by 1,607 points to 6,219. Insurer testimony and negotiating records confirmed increased leverage. Entry would come too late. The unsupported forecast of higher ancillary prices contributed nothing.
+
+**Treatment of earlier authority:** *Brown Shoe* requires a forecast before harm matures. *Philadelphia National Bank* allows a rebuttable inference from market structure.
+
+##### When can improvements in care rebut a showing of likely competitive harm?
+
+**Holding:** Proponents must produce verifiable evidence of the likelihood and scale of gains beyond those available through practical, less restrictive arrangements and of how the difference would protect price, quality or output enough to meet the threatened loss in that market. Plaintiffs retain ultimate persuasion on the whole record. Benefits unrelated to competition cannot offset established competitive harm, even for the same patients.
+
+**Proposition-level authority:** Sotomayor’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Stronger evidence of harm calls for a more persuasive response. A practical estimate can establish quality competition without a numerical valuation or immediate price cut.
+
+**Treatment of earlier authority:** *General Dynamics* allows evidence that changes the forecast drawn from concentration. *Procter & Gamble* bars an efficiency excuse once the statutory injury is shown. *Philadelphia National Bank* also forecloses trading one market’s competition for gains elsewhere.
+
+##### Why did the integration evidence fail to rebut the loss of independent bargaining?
+
+**Holding:** St. Luke’s failed to show that the improvements depended on the acquisition. Earlier informal efforts had failed, but risk sharing, analytical tools and shared records remained practicable without common ownership.
+
+**Proposition-level authority:** Sotomayor’s unanimous opinion of the Court.
+
+**Independent alternative holding:** Even assuming gains unique to this combination, the proponents failed to show how better coordination would counter the loss of a bargaining alternative for insurers in Nampa primary care. That failure alone defeated rebuttal.
+
+**Proposition-level authority for alternative holding:** Sotomayor’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Parallel state law, private damages and immunity were outside the grant.
+
+**Operative remedy or transition:** Federal liability affirmed in the consolidated actions brought by the Federal Trade Commission, Idaho and private plaintiffs.
+
+##### Could the District Court require separation instead of separate negotiations under common ownership?
+
+**Holding:** Divestiture lies within equitable discretion where separation can restore effective rivalry and separate teams under one owner offer less assurance of independent bargaining. The agreement contemplated reversal, Saltzer could operate independently and the alternative would require continuing supervision of negotiations.
+
+**Proposition-level authority:** Sotomayor’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** Divestiture affirmed. The parties must restore Saltzer’s ability to contract independently for primary care in Nampa on the decree’s schedule. The District Court must check compliance reports for actual separation and require correction of any continuing control.
 
 ### State-action immunity for regulation by active market participants
 
@@ -483,6 +534,41 @@ Equipment competition remains relevant evidence.
 
 **Treatment of earlier authority:** *Business Electronics Corp. v. Sharp Electronics Corp.* distinguishes termination of a dealer from an agreement fixing what dealers will charge.
 
+### Distributor participation in a horizontal agreement on retail prices
+
+#### Apple Inc. v. United States
+
+**Docket or dockets:** Second Circuit Nos. 13-3741, 13-3748, 13-3783, 13-3857, 13-3864 and 13-3867.
+**Decided:** June 14, 2016.
+
+##### How can separate distribution contracts prove a common agreement under Sherman Act §1?
+
+**Holding:** A civil plaintiff may establish a common plan by proving by a preponderance that the competing suppliers undertook collective action and the distributor knowingly joined them. Parallel choices, parity terms or awareness of possible coordination alone are insufficient. On appeal the trial judge’s factual findings and inferences receive clear-error review. Classification of the restraint is a question of law reviewed independently.
+
+**Proposition-level authority:** Opinion of the Court by Justice Sotomayor, unanimous.
+
+**Material application:** Apple relayed assurances of participation by other publishers and coordinated a deadline. Parity terms made receipts at Apple sensitive to discounting elsewhere. Direct publisher communications and joint pressure on Amazon supported a finding that Apple organized and joined the agreement to end discounting.
+
+**Treatment of earlier authority:** *American Needle* asks which independent choices collective action displaced. *Interstate Circuit* permits inferences of mutual commitment through an intermediary. *Twombly* governs pleading.
+
+##### Does a distributor’s entry into the market justify weighing the benefits of a separate price agreement it joined?
+
+**Holding:** A distributor that knowingly organizes and joins competitors’ agreement to raise retail prices apart from productive cooperation shares their liability for horizontal price fixing without a balance of competitive effects. Independent agency and parity provisions remain subject to their own competitive assessment.
+
+**Proposition-level authority:** Opinion of the Court by Justice Sotomayor, unanimous.
+
+**Material application:** The five publishers retained separate titles and risks. Ending discounts at Amazon served no joint production function. Any competitive gain from opening the iBookstore could not justify that agreement. The judgment rests on price fixing alone.
+
+**Treatment of earlier authority:** *Socony-Vacuum* bars horizontal price manipulation and *Leegin* preserves that rule through distribution contracts. *Khan* and *Leegin* retain the rule of reason for genuinely vertical maximum and minimum resale prices respectively. *Broadcast Music* looks to the product of cooperation, *Dagher* to pricing integrated output and *O’Bannon* to rules contributing to production of college sports.
+
+##### What relief survives expiration of the external monitor’s appointment?
+
+**Holding:** An injunction may address the means of coordination when its terms reasonably guard against repetition. Continuing conduct and compliance obligations preserve a live controversy.
+
+**Proposition-level authority:** Opinion of the Court by Justice Sotomayor, unanimous.
+
+**Operative remedy or transition:** Liability and the remaining decree affirmed. Pricing, nondiscrimination, internal compliance and reporting obligations continue for their prescribed periods. The monitor’s term ended in October 2015.
+
 ### Common pricing by an integrated joint venture
 
 #### Texaco Inc. v. Dagher, 547 U.S. 1
@@ -546,6 +632,68 @@ Equipment competition remains relevant evidence.
 **Operative remedy or transition:** The Seventh Circuit’s single-enterprise judgment is reversed. American Needle’s loss of its license identifies a change of supplier. The competitive effects of the agreement remain for decision on remand.
 
 **Treatment of earlier authority:** *NCAA v. Board of Regents* places the need for team cooperation in the reasonableness inquiry. *California Dental Association* makes the depth of that inquiry depend on how readily the effects and justifications can be assessed.
+
+### Recruiting competition over college athletes’ licensing compensation
+
+#### O'Bannon v. NCAA
+
+**Docket or dockets:** Ninth Circuit Nos. 14-16601 and 14-17068.
+**Decided:** May 26, 2016.
+**Companion or consolidated matters:** The NCAA contested liability and protection for full attendance grants. The athletes sought reinstatement of the deferred-payment provision of the same decree.
+
+##### Do common NCAA limits on recruiting offers constitute concerted commercial action?
+
+**Holding:** Schools compete commercially when they offer educational and playing opportunities in exchange for athletic participation and rights to use players’ names, images and likenesses. Agreeing to fix the licensing component of those offers at zero displaces independent decisions under Sherman Act §1. The cooperation necessary to produce college sports calls for review of the restraint’s competitive effects under the rule of reason.
+
+**Proposition-level authority:** Justice Kennedy’s opinion of the Court, Part I.A, unanimous.
+
+**Treatment of earlier authority:** *American Needle* asks whose independent choices the agreement removes. The schools retained control of recruiting, unlike the integrated venture pricing its own output in *Dagher*. Under *NCAA v. Board of Regents*, the need for common rules bears on reasonableness. Neither a price term nor an appeal to amateurism decides legality by itself.
+
+##### What competitive injury supports prospective relief for the athletes?
+
+**Holding:** A significant personal threat of losing a real bargaining opportunity through the restraint supports a claim for an injunction under Clayton Act §16. The athletes must establish a violation and show that the proposed relief is necessary, effective and tailored to the competitive loss.
+
+**Proposition-level authority:** Justice Kennedy’s opinion of the Court, Part I.B, unanimous.
+
+**Material application:** The schools compete for recruits in the college education market. Group licensing in games was a genuine prospect. Lifting the restriction restores the chance to bargain even without assurance of a particular offer. Both the NCAA, bound by the injunction, and the athletes, still subject to the remaining restraint, could obtain effective relief.
+
+**Limits and questions not reached:** Independent rights to royalties and the measure of damages were outside the injunction dispute.
+
+**Treatment of earlier authority:** *Trinko* governs personal antitrust injury and the fit of prospective relief. *Wittman v. Personhuballah* requires a continuing stake in changing the judgment.
+
+##### What must athletes establish about less restrictive recruiting rules?
+
+**Holding:** The athletes bear ultimate persuasion that the substantial restraint on recruiting is unreasonable. For each alternative advanced here they must show a practical way to allow substantially more competition while preserving the demonstrated benefits about as effectively and without significantly greater expense. They need not identify the least restrictive conceivable rule.
+
+**Proposition-level authority:** Justice Kennedy’s opinion of the Court, Part II.A, unanimous except for the comparative expense requirement. Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger adopt that requirement.
+
+**Material application:** The rules substantially suppressed competition over recruiting terms. The trial findings supported preserving consumer demand for distinctive college sports and integrating athletics with education. They supplied no justification based on competitive balance or the number of games.
+
+**Limits and questions not reached:** The court reviews the legal standard independently, trial findings for clear error and the choice of equitable remedy for abuse of discretion.
+
+**Treatment of earlier authority:** *California Dental* requires enough examination to assess both the competitive harm and the explanations for the restraint.
+
+##### May the NCAA prevent schools from including licensing compensation in a full attendance grant?
+
+**Holding:** Sherman Act §1 forbids the common limit insofar as it prevents a school from offering licensing compensation within the full cost of attendance. Clayton Act §16 permits an injunction protecting the school’s choice to offer up to that amount, less or nothing.
+
+**Proposition-level authority:** Justice Kennedy’s opinion of the Court, Part II.B, unanimous.
+
+**Material application:** The grant lets schools compete to cover the shortfall between an offer and actual attendance costs. The link to ordinary education expenses preserves integration and consumer demand about as effectively at comparable cost.
+
+**Operative remedy or transition:** Ninth Circuit affirmed unanimously on liability and grants. Under the August 8, 2014 decree the NCAA, its agents, member schools and conferences and those acting with them on notice must permit these grants without eligibility sanctions. It covers prospective, current and former players in Football Bowl Subdivision football and Division I men’s basketball, excluding prospects enrolling before July 1, 2016. Each school’s financial aid office calculates attendance costs under 20 U.S.C. §1087ll as it does for other students. Plaintiffs may seek sanctions or other enforcement relief on notice. The district court may modify the injunction on written motion for good cause, including changed circumstances.
+
+##### Must the NCAA also permit an offer of deferred licensing payments beyond attendance costs?
+
+**Holding:** The NCAA may forbid the additional trust arrangement tried here. The athletes failed to show that it would preserve educational integration about as well as the existing limit.
+
+**Proposition-level authority:** Justice Kennedy’s opinion of the Court, Part III, joined by Thomas, Roberts, Kagan and Kruger.
+
+**Material application:** Promising $5,000 annually could affect recruiting immediately even if payment awaited graduation or the end of eligibility. The amount need bear no relation to study costs. The trial finding that modest deferred payments would likely have little effect on demand left the distinct integration question unanswered.
+
+**Limits and questions not reached:** A court may select a workable amount without finding a precise threshold for loss of demand. Neither a different amount nor power to modify the decree fills the gap in proof. The ruling imposes no categorical exclusion of cash.
+
+**Operative remedy or transition:** Ninth Circuit affirmed 5–4 on removal of the deferred-payment provision.
 
 ### Coverage includes an association serving its members' commercial profit
 
@@ -759,6 +907,45 @@ For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third
 
 **Treatment of earlier authority:** *Brooke Group* and *linkLine* supply the below-cost and recoupment requirements for the separate pricing claim.
 
+### Monopoly maintenance through conditions on distribution
+
+#### McWane, Inc. v. Federal Trade Commission — market power and exclusion
+
+**Docket or dockets:** Eleventh Circuit No. 14-11363.
+**Decided:** June 17, 2016.
+
+See also [review of the Commission’s inferences on the whole record](../HOLDINGS.md#judicial-review-of-findings-on-distribution-foreclosure) under Administrative Law, *McWane, Inc. v. Federal Trade Commission*, Eleventh Circuit No. 14-11363, June 17, 2016.
+
+##### What supports a finding of monopoly power in domestic fittings?
+
+**Holding:** Monopoly maintenance requires proof that the firm can control prices or exclude competition in the relevant market and has willfully maintained that power by exclusion. Actual purchasing substitutes define the market. The significance of share depends on competitive constraints.
+
+**Proposition-level authority:** Opinion of the Court by Justice Breyer, unanimous on market and power.
+
+**Material application:** Domestic specifications excluded imports on the relevant projects. McWane’s 90 to 95 percent share in 2010 and 2011 and distributor dependence on its range supported monopoly power.
+
+**Treatment of earlier authority:** *Grinnell* distinguishes exclusion from retention by superior performance. *Eastman Kodak* directs attention to practical alternatives and access restrictions.
+
+##### When does restricting distribution maintain a monopoly independently of predatory pricing?
+
+**Holding:** A monopolist violates Sherman Act §2 when, without adequate business justification, it substantially closes practical access to distribution, thereby impairing a feasible competitive constraint and materially contributing to preservation of its power. Where threats to withdraw needed products and earned benefits operate independently of price, the Commission need not prove below-cost sales, probable recoupment or exclusion of a hypothetical equally efficient competitor.
+
+**Proposition-level authority:** Opinion of the Court by Justice Breyer, unanimous on the legal standard.
+
+**Limits and questions not reached:** Assess commercial alternatives, duration, volume available with and without the restraint, actual entry and growth, relative efficiency and asserted benefits. Lost rival sales alone are insufficient. Preventing attainment of efficient scale can itself explain lower efficiency. A freely avoidable discount requires analysis of how the price operates.
+
+**Treatment of earlier authority:** *Brooke Group* and *linkLine* keep the cost and recoupment requirements for predatory selling, and *Weyerhaeuser* governs predatory input bids. *Trinko* requires independent competitive harm. *MiniFrame* recognizes customer restraints apart from any duty to deal. *Tampa Electric* measures practical foreclosure and *Novell* requires a supported comparison with competition absent the restraint.
+
+##### Did entry and sales growth defeat the Commission’s showing?
+
+**Holding:** Substantial evidence supported the finding that the Full Support Program deprived Star of volume necessary for efficient domestic production and materially preserved McWane’s power despite growth through outsourced supply.
+
+**Proposition-level authority:** Justice Breyer’s application and judgment, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Restrictions on branch purchases, actual cancellations and continuing dependence linked the threatened loss of other fittings and accrued rebates to the restraint on domestic demand. Two distributors’ roughly 60 percent share of general waterworks distribution did not measure foreclosed fittings sales. Reliable service and lower prices failed to justify placing unrelated deliveries and earned rebates at risk.
+
+**Operative remedy or transition:** Denial of review affirmed. The Commission’s order in Docket No. 9351 bars conditioning access to domestic fittings, shipments and benefits on exclusivity in covered channels. Its compliance requirements stand.
+
 ### Platform and browser tying under the rule of reason
 
 #### United States v. Microsoft Corp.
@@ -911,6 +1098,37 @@ For jurisdiction, contractual waiver, amendment and the disposition of state cla
 **Operative remedy or transition:** The federal merits dismissal was affirmed on the second effects requirement.
 
 **Treatment of earlier authority:** *Empagran* requires the domestic effect to give rise to this claimant’s injury and reserved a foreign loss dependent on domestic prices. *Hartford Fire* concerned intended and actual substantial injury in the American insurance market and does not dispense with the causal link to a foreign claimant’s loss.
+
+### Imported finished goods and assigned claims for foreign component purchases
+
+#### Motorola Mobility LLC v. AU Optronics Corp.
+
+**Docket or dockets:** Seventh Circuit No. 14-8003.
+**Decided:** January 5, 2016.
+
+##### Does planned and completed importation of phones make their foreign panel purchases import commerce?
+
+**Holding:** The Foreign Trade Antitrust Improvements Act, 15 U.S.C. §6a, generally excludes nonimport foreign commerce from the Sherman Act. For a substantial federal claim that limit goes to the merits, leaving jurisdiction intact. Import coverage depends on the trade the defendants restrained. An overseas component sale does not qualify merely because the buyer plans and carries out importation of the finished product. Who ships it is not decisive.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion of the Court.
+
+**Material application:** Motorola’s foreign subsidiaries ordered, received and paid for both groups of panels abroad. The evidence supported an alleged restraint on panel sales alone, including for panels assembled into phones shipped here. The other group remained abroad.
+
+**Treatment of earlier authority:** *Lotes* governs the merits character of the inquiry and separates restraint of foreign activity from its effects on imports.
+
+##### What must an assignee show about the connection between American effects and overcharges abroad?
+
+**Holding:** For other foreign trade, §6a(1) requires a direct, substantial and reasonably foreseeable effect on domestic or import commerce or on the export business of a person engaged in that trade in the United States. Under §6a(2) the effect must cause or sustain the original purchaser’s injury. Reliance on the export provision alone reaches only injury to export business here. Assignment leaves those limits intact.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion of the Court.
+
+**Material application:** Negotiations in Illinois and a common pricing plan did not permit a reasonable inference that American market prices set or maintained either group’s foreign charges. Evidence of such dependence could suffice despite intermediate manufacturing. Any effect on domestic phone prices followed the overcharges. No American export injury was asserted.
+
+**Limits and questions not reached:** A qualifying effect was assumed under both immediate consequence and reasonable proximity, leaving directness unresolved. The abandoned pass-through claim supplies no ruling on indirect purchasers. Public enforcement is unaffected.
+
+**Operative remedy or transition:** Affirmed partial summary judgment excluding both groups of assigned claims. Proceedings continue on Motorola’s own domestic purchases, about 1 percent of the panels.
+
+**Treatment of earlier authority:** *Lotes* applies at summary judgment. *Empagran* excludes independent foreign loss even from a common cartel. In *Hartford Fire* the American effects gave rise to the claims themselves.
 
 ### Patent-based tying claims
 
