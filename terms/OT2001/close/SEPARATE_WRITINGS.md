@@ -576,6 +576,10 @@ The authorizing regulation, Lane and Whitson, and the other pre-1995 district de
 
 Thomas additionally preserves his view that conditions not imposed as part of a sentence are not punishment in the original sense. He applies the binding contrary conditions law here and remains open to reconsideration in an appropriate case. That reservation does not decide the granted immunity issue or change the Court's existing rule.
 
+## 2002-06-27 — In re Holly Marine Towing; judgment below, In re Holly Marine Towing, 270 F.3d 1086 (7th Cir. 2001), No. 01-1499; no Supreme Court docket supplied.
+
+**Stevens, joined by Breyer, dissenting.** They would vacate the Seventh Circuit's judgment and remand for findings. In their view the restraints on entry and enforcement of the claimants' judgments and the retained federal proceeding may already protect the owner, and the court of appeals itself recognized that some of the risks are speculative. They would require findings establishing a gap in the protection before state adjudication is withdrawn, and would confine appellate review to a demonstrated gap.
+
 ## 2002-06-27 — Missouri Republican Party v. Lamb; reviewed Eighth Circuit Nos. 00-1773 and 00-2686.
 
 **Kennedy, concurring, joined by Scalia and Thomas.** They join the complete opinion and vacatur/remand because the presented restrictions concern actual money, candidate-controlled financial substitutes and genuine conduits. Their Colorado II dissent accepted regulation of those transfers and the relevance of donor-understanding and fundraising-credit evidence. The absence of a completed bribe or express earmark is not conclusive against prevention.

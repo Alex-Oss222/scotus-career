@@ -1,6 +1,6 @@
 # OT_2001CHUNK8 Render Input
 
-**October Term:** 2001. **Completed events:** 15. **Chronological range:** 2002-06-20 through 2002-06-28.
+**October Term:** 2001. **Completed events:** 16. **Chronological range:** 2002-06-20 through 2002-06-28.
 
 <!-- source-record: united-states-v-angle_merits_2002-06-20.md -->
 ## Event
@@ -1015,6 +1015,112 @@ The appellate judgment is reversed. Ordinary proceedings address the actual supp
 ## Source Notes
 
 U.S. Const. amend. VIII; 42 U.S.C. §1983; Hope v. Pelzer, 240 F.3d 975 (11th Cir. 2001); No. 01-309; Gates, 501 F.2d 1291; Ort, 813 F.2d 318; Alabama Department of Corrections Administrative Regulation No. 429 (October 26, 1993). The grant concerns legal fair warning; the favorable summary-judgment account and incorporated institutional descriptions are not findings of each respondent's involvement. The 1994 federal report supplies context without proof of personal receipt. May 11 and June 7, 1995, are the respective notice cutoffs.
+
+---
+
+<!-- source-record: in-re-holly-marine-towing_merits_2002-06-27.md -->
+## Event
+
+In re Holly Marine Towing. Merits decision, June 27, 2002. On writ of certiorari to the Seventh Circuit, whose judgment of October 26, 2001 in Seventh Circuit No. 01-1499, 270 F.3d 1086, reversed, for abuse of discretion, the district court's partial dissolution of its injunction against state proceedings in a limitation proceeding under the Limitation of Liability Act. The injured claimants petitioned. The question is whether a district court may dissolve that injunction in part, so that the claimants' state actions against Holly proceed, when a co-defendant that has filed a contingent contribution claim against Holly in the limitation proceeding is not bound by the claimants' undertakings.
+
+A lift fell from the chartered barge HMT 7 during bridge work on the Chicago Sanitary and Ship Canal. Gindl died and Staal was injured. Gindl's estate and Staal sued Holly Marine Towing, the contractor and the manufacturer, JLG, in Illinois state court. Holly, asserting the statutory right of an owner to limit its liability, deposited $10,900 as its asserted interest in the federal district court and obtained an injunction against other proceedings. JLG filed a contingent contribution claim against Holly in the federal proceeding. The contractor filed no claim in the limitation proceeding.
+
+The injured claimants undertook to the federal court to leave limitation to it and to constrain collection against JLG insofar as collection would expose Holly through contribution. JLG did not join those undertakings. The district judge permitted the claimants' state actions to proceed while withholding entry and enforcement of any judgment pending the determination of limitation. Holly objected that JLG remained unbound. The Seventh Circuit considered that objection and reversed for abuse of discretion.
+
+## Participation
+
+All nine Justices participated at submission and decision: Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+## Public Action
+
+The judgment of the Court of Appeals is affirmed, 7–2, and the case is remanded for further proceedings in the District Court consistent with this opinion.
+
+## Judgment & Remedy
+
+**Affirmed and remanded, 7–2.**
+
+**Supporting:** Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg.
+
+**Opposing:** Stevens, Breyer.
+
+The district court's partial dissolution of the injunction is not reinstated. On remand the district court restores restraint of the claimants' proceedings against Holly only as necessary to protect the owner's limitation right, retains the $10,900 deposit, promptly examines the value of the fund and the competing demands on it, and entertains renewed applications to dissolve the restraint on a showing, by a measure of the kinds stated in Part II of the opinion, that the exposure JLG's claim creates is addressed; on that showing the claimants' state actions may proceed.
+
+## Opinion Topology
+
+SCALIA, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and O'CONNOR, KENNEDY, SOUTER, THOMAS and GINSBURG, JJ., joined. STEVENS, J., filed a dissenting opinion, in which BREYER, J., joined.
+
+## Holdings
+
+### I. Enforceable protection of the owner's limitation right permits state adjudication, without a categorical rule for multiple claimants or unsigned stipulations
+
+**Holding and operative rule:** A federal district court may permit state-court adjudication of maritime claims when enforceable arrangements adequately protect the vessel owner's statutory right to limitation; the claimants seeking that permission must show the protection, an objecting owner must identify a genuine threat to that right that remains unprotected, ordinary litigation expense is not such a threat, and a demand for exoneration adds nothing to the protection required. Multiple claimants do not automatically require exclusive federal adjudication, and an unsigned stipulation does not automatically defeat state adjudication where an equivalent enforceable protection exists.
+
+**Authority:** Part I of Scalia's opinion of the Court, joined in full by Stone-Zsela, O'Connor, Kennedy, Souter, Thomas and Ginsburg; seven direct votes.
+
+**Controlling explanation:** The Limitation Act lets a vessel owner confine liability for a casualty to the value of its interest, former 46 U.S.C. App. §183(a); on compliance with former §185 and Supplemental Rule F, the district court restrains other proceedings against the owner and concentrates the claims in the federal proceeding. The saving-to-suitors clause, 28 U.S.C. §1333(1), preserves personal remedies in competent state forums. Lewis reconciled the two. The court's duty is to protect the owner's limit, not to keep every question in federal court, and it may release the restraint when the actual relationship between claims and fund, binding undertakings and retained federal jurisdiction adequately protect that limit; these are enforceable arrangements through which protection is secured, not a closed list. Langnes and Lake Tankers rest on the same accommodation, and American Dredging separates administering a claim in a state forum from impairing a maritime safeguard; the owner's limitation right is such a safeguard.
+
+Because the test is protection, it turns on substance, not on counts or signatures. Lewis adopted no formula for multiple claimants. A missing signature does not defeat state adjudication where a binding order, adequate security or another legally effective measure supplies what the signature would. The claimants bear the burden because they ask the court to relax a restraint it imposed; an owner who objects must point to the exposure that remains, and expense alone is not one.
+
+The restraint rests on an Act of Congress. Former §185 provides that on compliance all claims and proceedings against the owner cease, and that provision expressly authorizes the injunction within 28 U.S.C. §2283. Mitchum v. Foster, 407 U.S. 225, 234 n.13. Prudential holds that retained jurisdiction and the All Writs Act supply no independent exception; the Limitation Act's own text does, to the extent needed to protect the limit.
+
+**Precedent treatment:** Lewis, Langnes and Lake Tankers are applied to the adequate-protection standard. American Dredging's separation of forum administration from impairment of a maritime safeguard is applied. Mitchum and Prudential are applied to §2283.
+
+### II. A legally viable contribution claim independently asserted by another party must be considered, and other claimants' undertakings cannot extinguish or restrict that party's rights without legal authority
+
+**Holding and operative rule:** A legally viable contribution claim independently asserted by another party must be considered, in deciding whether the owner's limitation right is adequately protected, whenever it can impair that protection or compete for an insufficient limitation fund. The undertakings of other claimants cannot, without legal authority, extinguish or restrict that party's rights, so the exposure the claim creates is not addressed by those undertakings alone; it is addressed by a measure that binds the party asserting the claim or otherwise secures the owner, such as an effective waiver by that party, enforceable priority and preclusion protections, an equivalent binding order, adequate security, extinguishment of the exposure, or another legally effective measure.
+
+**Authority:** Part II of Scalia's opinion of the Court, joined in full by Stone-Zsela, O'Connor, Kennedy, Souter, Thomas and Ginsburg; seven direct votes.
+
+**Controlling explanation:** The adequacy inquiry asks whether the exposure of every party who can reach the fund or press the federal determination of limitation is addressed by an enforceable arrangement. A claimant's undertaking binds the claimant. It does not bind a different party, and a party's rights do not shrink, without legal authority, because others have agreed to forgo theirs. Lewis said so of absent claimants: a stipulation cannot bind them without a legal basis. The same follows for a present party that did not join the undertaking.
+
+A contribution claim that only restates the claimants' own loss is not added a second time to the demands on the fund. Contribution ordinarily redistributes a single loss, and a retained federal proceeding and a stay of entry and enforcement may in a given case prevent conflict. But one loss can produce rival claims over who receives a limited dollar, and protection that depends on a claim never being pressed is not protection. Whether JLG could press limitation-related preclusion or priority against the fund must be answered by an enforceable arrangement, not assumed. Requiring present protection does not require proof that a state judgment would actually bind the federal court.
+
+The requirement is bounded. A contribution claim must be considered when it is legally viable, independently asserted, and able to impair the owner's protection or compete for an insufficient limitation fund; a claim foreclosed as a matter of law, or one that can do neither, adds nothing. McDermott and Boca Grande bar contribution against a settler for a settlement-price shortfall because maritime common-law proportionate-share credit gives the nonsettler compensating protection; nothing comparable gives the claimants' undertakings that effect on a claim by an unbound party against an owner that has not settled. Only a claim actually asserted is before the Court. Whether an unfiled or hypothetical claim must be considered lies outside the question presented, and the Court leaves it for a case that presents it.
+
+**Precedent treatment:** Lewis's statement that a stipulation cannot bind absent claimants without a legal basis is applied to a present party that did not join the undertaking. McDermott and Boca Grande are preserved and distinguished as voluntary-settlement rules.
+
+### III. Protection was not shown on this record; restraint is restored as necessary, and renewed applications may proceed
+
+**Holding and operative rule:** Partial dissolution that rested on the claimants' undertakings and the withholding of entry and enforcement, without an arrangement addressing JLG's filed contribution claim, was an abuse of discretion, and the judgment of the Seventh Circuit is affirmed. The district court restores restraint only as necessary to protect the owner against claims against it and may permit renewed dissolution on a measure of the kinds stated in Part II; federal restraint must be reconsidered when settlement, additional security or another legally effective measure eliminates the threat.
+
+**Authority:** Part III of Scalia's opinion of the Court, joined in full by Stone-Zsela, O'Connor, Kennedy, Souter, Thomas and Ginsburg; seven direct votes.
+
+**Controlling explanation:** The claimants had to show that the owner's limitation right was adequately protected. The district court addressed when the injured claimants could collect, not whether the whole limited fund and the federal determination of its extent were protected. No arrangement was shown to address JLG's priority against the fund or whether JLG could press limitation-related preclusion, and there was no finding of adequate aggregate security. JLG's claim, as filed, is not foreclosed as a matter of law and remains live whether or not the claimants honor their undertakings. With no finding that the fund adequately covers all demands on it, the claim could compete for an insufficient fund and impair the owner's protection, so it had to be considered; whether it succeeds is for the limitation proceeding. Legal conclusions are reviewed independently and the decision to dissolve for abuse of discretion; dissolution premised on the claimants' undertakings alone rested on an insufficient legal basis, and the Seventh Circuit correctly held it an abuse of discretion.
+
+A remand for findings on the existing restraints would not cure that defect. The retained federal proceeding and the stay of entry and enforcement may in a given case protect the owner, and the court of appeals recognized that some risks are speculative. But the stay acts only on the claimants' collection, and no arrangement was shown that reaches JLG's priority or its ability to press limitation-related preclusion, so findings about them could not close the gap. The gap is demonstrated: JLG has filed its claim, the owner identified it, and nothing the claimants offered bound JLG. That the claim may ultimately fail does not satisfy the claimants' burden to show protection now. The examination of the fund informs the renewed application; it does not substitute for an arrangement addressing JLG, and any arrangement, and any finding about it, belongs on that application.
+
+The remand is limited to what the owner's protection requires: the restraint reaches claims against the owner. Liability, the true limit and privity or knowledge are not decided; they depend on facts the record does not supply.
+
+**Precedent treatment:** Lewis's recognition that competing claims or ineffective stipulations may threaten limitation is applied to JLG's filed claim, and the Seventh Circuit's abuse-of-discretion judgment is affirmed.
+
+## Precedent Treatment
+
+- **Lewis v. Lewis & Clark Marine, Inc., 531 U.S. 438, February 21, 2001:** Applied; its adequate-protection standard governs, and its recognition that competing claims may threaten limitation is applied to a filed claim, without a universal formula for multiple claimants. Its own disposition is undisturbed.
+- **Langnes v. Green, 282 U.S. 531 (1931):** Applied; discretionary accommodation of a saved state remedy with retained federal jurisdiction over limitation.
+- **Lake Tankers Corp. v. Henn, 354 U.S. 147 (1957):** Applied; state adjudication is permitted where the owner's limit is adequately protected.
+- **American Dredging Co. v. Miller, 510 U.S. 443, February 23, 1994:** Applied; state-forum administration is distinguished from impairment of a maritime safeguard, and the owner's limitation right is such a safeguard.
+- **McDermott, Inc. v. AmClyde, 511 U.S. 202, April 20, 1994:** Preserved and distinguished; its proportionate-share credit and bar on contribution against a settler rest on maritime common-law authority that protects the nonsettler in exchange and address a voluntary settlement shortfall, and they supply no authority for the undertakings of other claimants to restrict an unbound party's contribution claim against an owner that has not settled.
+- **Boca Grande Club, Inc. v. Florida Power & Light Co., 511 U.S. 222, April 20, 1994:** Preserved and distinguished; its settlement-shortfall bar applies to contribution sought from a settler and is not extended to a claim against an owner that has not settled, and its reservation of limitation, exoneration and indemnity is unaffected.
+- **In re Prudential Insurance Co. of America Sales Practice Litigation, May 28, 2002:** Applied; retained jurisdiction and the All Writs Act supply no independent exception to §2283, and here the Limitation Act's own provision supplies the express authorization.
+- **Mitchum v. Foster, 407 U.S. 225 (1972):** Applied; former §185 is an express authorization within 28 U.S.C. §2283.
+
+No precedent is overruled.
+
+## Law After Decision
+
+Effective June 27, 2002, a court asked to permit or maintain state adjudication of claims in a limitation proceeding looks to the actual claims, fund and arrangements rather than a count of claimants or signatures. It considers every legally viable independently asserted claim that can impair the owner's protection or compete for an insufficient limitation fund, and it does not let the undertakings of other claimants, without legal authority, extinguish or restrict that party's rights. It restores restraint only as necessary and reconsiders it when settlement, additional security or another legally effective measure eliminates the threat. Lewis is applied to a filed adverse claim; McDermott and Boca Grande continue to govern voluntary settlements.
+
+## Separate Writings
+
+**Stevens, joined by Breyer, dissenting.** They would vacate the Seventh Circuit's judgment and remand for findings. In their view the restraints on entry and enforcement of the claimants' judgments and the retained federal proceeding may already protect the owner, and the court of appeals itself recognized that some of the risks are speculative. They would require findings establishing a gap in the protection before state adjudication is withdrawn, and would confine appellate review to a demonstrated gap.
+
+## Procedure After Action
+
+The judgment of the Seventh Circuit is affirmed and the case returns to the district court, which retains the limitation proceeding. Supreme Court review is complete, subject to ordinary mandate procedures; no further Court event is prescribed.
+
+## Source Notes
+
+In re Holly Marine Towing, 270 F.3d 1086 (7th Cir. 2001), Seventh Circuit No. 01-1499, judgment of October 26, 2001 (facts at 1087-91); former 46 U.S.C. App. §§183(a) and 185; Supplemental Rule F(1)-(5), (7) and (8); 28 U.S.C. §§1254(1), 1292(a)(1), 1333(1), 2101(c) and 2283; Mitchum v. Foster, 407 U.S. 225, 234 n.13 (1972). Review is on the injured claimants' petition from an order modifying the injunction that is appealable under §1292(a)(1); a timely petition under 28 U.S.C. §2101(c) is assumed. The facts are those the Seventh Circuit reports. The record shows no finding of adequate aggregate security and no arrangement addressing JLG's priority against the fund or whether JLG could press limitation-related preclusion.
 
 ---
 

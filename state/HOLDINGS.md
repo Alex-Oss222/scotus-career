@@ -101383,7 +101383,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority:** Stevens’s unanimous Opinion of the Court; all nine adopt this application and the bounded reversal and remand.
 
-**Limits and questions not reached:** The settlement price is not a fault finding, and it does not divide the combined 30 percent allocation to McDermott and the sling defendants. Reliable allocation and an opportunity to present evidence remain necessary where material. Ordinary settlement-validity challenges and nonsettlement shortfalls remain distinct.
+**Limits and questions not reached:** The settlement price is not a fault finding, and it does not divide the combined 30 percent allocation to McDermott and the sling defendants. Reliable allocation and an opportunity to present evidence remain necessary where material. Ordinary settlement-validity challenges and nonsettlement shortfalls remain distinct. In re Holly Marine Towing (June 27, 2002) confines the rule to voluntary settlements: other claimants' undertakings have no effect to restrict an unbound party's contribution claim against an owner that has not settled.
 
 **Operative remedy or transition:** The Fifth Circuit's dollar-credit ruling as to River Don is reversed and the case remanded. Its 38 percent of $2.1 million is $798,000 before any resolution of the unpassed evidentiary alternative; payment is not ordered unconditionally. AmClyde's contractual protection, the settlement and the limit on recovery requested remain intact.
 
@@ -101403,7 +101403,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority:** Stevens’s opinion for the Court, joined in full by Stone-Zsela, Blackmun, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; nine Justices adopt this application of McDermott.
 
-**Limits and questions not reached:** The rule supplies proportionate-share protection rather than freestanding immunity for every settler. Independent contractual indemnity, fraud or invalidity, unrelated joint-liability shortfalls, exoneration and limitation remain unadjudicated.
+**Limits and questions not reached:** The rule supplies proportionate-share protection rather than freestanding immunity for every settler. Independent contractual indemnity, fraud or invalidity, unrelated joint-liability shortfalls, exoneration and limitation remain unadjudicated. In re Holly Marine Towing (June 27, 2002) holds that the rule supplies no authority for other claimants' undertakings to restrict a contribution claim against an owner that has not settled.
 
 **Operative remedy or transition:** The Eleventh Circuit judgment is vacated and remanded for application of McDermott and reliable allocation. No percentage, damages award, exoneration or limitation judgment is entered; Boca Grande's unpassed alternative factual objection is not independently decided.
 
@@ -101861,7 +101861,7 @@ The public must receive adequate notice of the wreck's location. For the third c
 
 **Material application:** The district court found the fund adequate; Lewis limited his claim below it, relinquished limitation-related preclusion and preserved federal limitation adjudication. Those protections and retained jurisdiction support discretionary dissolution of the restraint.
 
-**Limits and questions not reached:** A stipulation is not automatically sufficient, cannot bind absent claimants without legal authority, and supplies no universal single-claimant or multiple-claimant formula. If competing claims, insufficient funds or ineffective stipulations genuinely threaten limitation, federal adjudication of liability and limitation remains available. Liability, damages, privity or knowledge and ultimate limitation are undecided.
+**Limits and questions not reached:** A stipulation is not automatically sufficient, cannot bind absent claimants without legal authority, and supplies no universal single-claimant or multiple-claimant formula. If competing claims, insufficient funds or ineffective stipulations genuinely threaten limitation, federal adjudication of liability and limitation remains available. Liability, damages, privity or knowledge and ultimate limitation are undecided. In re Holly Marine Towing (June 27, 2002) applies these limits to a filed contribution claim and states the burdens and the reconsideration rule.
 
 **Operative remedy or transition:** Reversal permits the state action to proceed under the binding protections while the federal limitation proceeding and security remain in place. The order neither grants exoneration nor terminates limitation jurisdiction.
 
@@ -101871,6 +101871,56 @@ The public must receive adequate notice of the wreck's location. For the third c
 - Lake Tankers Corp. v. Henn: applies the adequate-fund route; limitation jurisdiction does not invariably require exclusive federal liability adjudication.
 - American Dredging: applies the distinction between state-forum administration and impairment of an actual maritime safeguard; no new general uniformity theory is necessary.
 - Yamaha Motor Corp. v. Calhoun: preserves otherwise available state remedies within its nonseafarer field; it supplies no expansion of this seaman's substantive recovery.
+
+#### In re Holly Marine Towing, 270 F.3d 1086 (judgment below)
+
+**Docket or dockets:** Seventh Circuit No. 01-1499; no Supreme Court docket supplied.
+**Decided:** June 27, 2002.
+
+##### Enforceable protection of the owner's limitation right permits state adjudication, without a categorical rule for multiple claimants or unsigned stipulations
+
+**Holding:** A federal district court may permit state-court adjudication of maritime claims when enforceable arrangements adequately protect the vessel owner's statutory right to limitation. The claimants seeking that permission must show the protection; an objecting owner must identify a genuine threat to that right that remains unprotected, and ordinary litigation expense is not such a threat. Multiple claimants do not automatically require exclusive federal adjudication, and an unsigned stipulation does not automatically defeat state adjudication where an equivalent enforceable protection exists. A demand for exoneration adds nothing to the protection required.
+
+**Proposition-level authority:** Part I of Scalia's opinion of the Court, joined in full by Stone-Zsela, O'Connor, Kennedy, Souter, Thomas and Ginsburg; seven direct votes. Stevens, joined by Breyer, dissents.
+
+**Limits and questions not reached:** The inquiry turns on the actual claims, fund and arrangements, not on a count of claimants or signatures. The restraint rests on former §185's express authorization within 28 U.S.C. §2283; retained jurisdiction and the All Writs Act supply no independent exception.
+
+**Treatment of earlier authority:**
+
+- Lewis v. Lewis & Clark Marine, Inc., 531 U.S. 438: applied; its adequate-protection standard governs, without a universal formula for multiple claimants.
+- Langnes v. Green and Lake Tankers Corp. v. Henn: applied; discretionary accommodation of a saved state remedy where limitation is adequately protected.
+- American Dredging: applied; state-forum administration is distinguished from impairment of a maritime safeguard, and the owner's limitation right is such a safeguard.
+- In re Prudential Insurance Co. of America Sales Practice Litigation: applied; retained jurisdiction and the All Writs Act supply no independent exception to §2283, and the Limitation Act's own provision supplies the express authorization.
+- Mitchum v. Foster, 407 U.S. 225: applied; former §185 is an express authorization within §2283.
+
+##### A legally viable contribution claim independently asserted by another party must be considered, and other claimants' undertakings cannot restrict it without legal authority
+
+**Holding:** A legally viable contribution claim independently asserted by another party must be considered, in deciding whether the owner's limitation right is adequately protected, whenever it can impair that protection or compete for an insufficient limitation fund. The undertakings of other claimants cannot, without legal authority, extinguish or restrict that party's rights, so the exposure the claim creates is addressed by a measure that binds the party asserting the claim or otherwise secures the owner: an effective waiver by that party, enforceable priority and preclusion protections, an equivalent binding order, adequate security, extinguishment of the exposure, or another legally effective measure.
+
+**Proposition-level authority:** Part II of Scalia's opinion of the Court, joined in full by Stone-Zsela, O'Connor, Kennedy, Souter, Thomas and Ginsburg; seven direct votes. Stevens, joined by Breyer, dissents.
+
+**Limits and questions not reached:** A claim foreclosed as a matter of law, or one that can neither impair the protection nor compete for an insufficient fund, adds nothing, and a claim that only restates the claimants' own loss is not added a second time to the demands on the fund. The requirement does not demand proof that a state judgment would actually bind the federal court. Whether an unfiled or hypothetical contribution claim must be considered lies outside the question presented and is left open.
+
+**Treatment of earlier authority:**
+
+- Lewis v. Lewis & Clark Marine, Inc.: its statement that a stipulation cannot bind absent claimants without a legal basis is applied to a present party that did not join the undertaking.
+- McDermott, Inc. v. AmClyde and Boca Grande Club, Inc. v. Florida Power & Light Co.: preserved and distinguished as voluntary-settlement rules; their proportionate-share credit and bar on contribution against a settler rest on maritime common-law authority that protects the nonsettler, and they supply no authority for other claimants' undertakings to restrict an unbound party's contribution claim against an owner that has not settled.
+
+##### Protection was not shown; restraint is restored as necessary, and renewed applications may proceed
+
+**Holding:** Partial dissolution that rested on the claimants' undertakings and the withholding of entry and enforcement, without an arrangement addressing the filed contribution claim, is an abuse of discretion. The district court restores restraint only as necessary to protect the owner against claims against it and may permit renewed dissolution on a measure of the kinds stated in the preceding holding; federal restraint must be reconsidered when settlement, additional security or another legally effective measure eliminates the threat.
+
+**Proposition-level authority:** Part III of Scalia's opinion of the Court, joined in full by Stone-Zsela, O'Connor, Kennedy, Souter, Thomas and Ginsburg; seven direct votes. Stevens, joined by Breyer, dissents and would vacate and remand for findings.
+
+**Material application:** The district court's order addressed when the injured claimants could collect, but no arrangement was shown to address JLG's priority against the fund or whether JLG could press limitation-related preclusion, and there was no finding of adequate aggregate security. JLG's contingent contribution claim remained live whether or not the claimants honored their undertakings.
+
+**Limits and questions not reached:** Liability, the true limit and privity or knowledge are not decided; they depend on facts the record does not supply. A remand for findings on the existing restraints would not cure the defect, because no arrangement reaching JLG was shown.
+
+**Operative remedy or transition:** The Seventh Circuit's judgment is affirmed and the case remanded. The district court restores restraint of the claimants' proceedings against the owner only as necessary, retains the $10,900 deposit, promptly examines the value of the fund and the competing demands on it, and entertains renewed applications to dissolve; on a showing that the exposure JLG's claim creates is addressed by an enforceable measure, the claimants' state actions may proceed.
+
+**Treatment of earlier authority:**
+
+- Lewis v. Lewis & Clark Marine, Inc.: its recognition that competing claims or ineffective stipulations may threaten limitation is applied to JLG's filed claim.
 
 ### Negligence causing death under general maritime law
 
