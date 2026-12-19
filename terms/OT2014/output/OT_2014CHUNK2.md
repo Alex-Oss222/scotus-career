@@ -12,7 +12,7 @@
 | January 23, 2015 | *Novell, Inc. v. Microsoft Corp.* | Reversed and remanded | New jury trial on the surviving operating-system monopoly-maintenance claim |
 | January 26, 2015 | *M&G Polymers USA, LLC v. Tackett* | Vacated and remanded as to subclasses one through four | Sixth Circuit to reconsider the injunction. Judgment for M&G on subclass five stands. |
 | February 9, 2015 | *Kindred Nursing Centers East, LLC v. National Labor Relations Board* | Affirmed | Bargaining order for the Mobile nursing assistants remains in force |
-| February 9, 2015 | *MiniFrame, Ltd. v. Microsoft Corp.* | Vacated in relevant part and remanded | Customer-license claim and dependent state claims return. Pricing dismissal and independent state grounds stand. |
+| February 9, 2015 | *MiniFrame, Ltd. v. Microsoft Corp.* | Vacated in relevant part and remanded | Customer-license claim and dependent state claims return. Pricing dismissal is left undisturbed and undecided. Independent state grounds stand. |
 | February 24, 2015 | *Brumfield v. City of Chicago* | Both judgments affirmed | Federal dismissals stand. State judicial-review claim remains outside the federal disposition. |
 | February 24, 2015 | *Kansas v. Nebraska and Colorado* | Exceptions overruled and decree entered | Nebraska owes Kansas $5.5 million. Corrected accounting applies after 2006. The Court retains enforcement jurisdiction. |
 | February 24, 2015 | *Pierre v. Holder* | Vacated and remanded | Second Circuit to determine nationality or transfer a genuine issue of material fact for a new hearing |
@@ -359,42 +359,43 @@ STONE-ZSELA, C. J., delivered the opinion of the Court, in which KENNEDY, GINSBU
 
 The six Justices joining the Court’s opinion hold that a monopolist’s withdrawal of support for a disclosed interface can violate §2 of the Sherman Act when the manner and timing of its conduct independently impair a competitive constraint and materially contribute to maintaining monopoly power. A private plaintiff must prove injury attributable to that competitive harm. A platform owner ordinarily chooses its product design and whom to assist. An invitation that induces developers to commit resources, followed by a withdrawal timed to impair a feasible competitive entry or expansion, can present a different case.
 
-Grinnell requires willful monopoly maintenance. Trinko and CSU v. Xerox preserve genuine product and intellectual-property justifications and distinguish the duty to supply from independently exclusionary interference. Aspen Skiing identifies probative facts, including an abandoned profitable course of dealing and sacrificed immediate revenue. Neither an established sale nor a quantified short-term sacrifice is indispensable to an independent exclusion theory.
+Grinnell requires willful monopoly maintenance. Trinko and Eastman Kodak (1999) preserve genuine product and intellectual-property justifications and distinguish the duty to supply from independently exclusionary interference. Aspen Skiing identifies probative facts, including an abandoned profitable course of dealing and sacrificed immediate revenue. Neither an established sale nor a quantified short-term sacrifice is indispensable to an independent exclusion theory. A profit earned by impairing a distinct threat to the platform cannot itself justify the impairment, but genuine compatibility, reliability and innovation benefits count throughout.
 
-Intent to favor one’s applications, a rival’s missed deadline or proof of lost sales alone does not establish an operating-system violation. Under Rambus the factfinder must compare the challenged conduct with the supported course competition likely would have taken without it and address explanations under which the same power would have survived.
+Intent to favor one’s applications, a rival’s missed deadline or proof of lost sales alone does not establish an operating-system violation. Under Rambus the factfinder must compare the actual sequence with the supported commercial course competition likely would have taken absent the challenged inducement and timing, and must address plausible explanations under which the same power would have survived. That comparison may consider early notice or nondisclosure before engineering commitments and whether a viable fallback would have been ready sooner. Continued support is a permissible comparator only if the evidence shows that, absent the challenged exclusion, ordinary profitable cooperation probably would have continued. A feasible threat need not have been more likely than not to displace the operating system, but impairment of the competitive constraint and contribution to maintaining power must be shown by a preponderance. A false explanation given too late to affect any choice supplies no independent causal link.
 
 ##### Evidence for trial
 
-The same six hold that under Rule 50, taking supported inferences for Novell, a jury could find both competitive harm and a resulting injury to Novell.
+The same six hold that under Rule 50 and Reeves the court takes the supported inferences for Novell and may not choose among supportable accounts. The jury could not reach a verdict, so no verdict exists to reinstate and the renewed motion tests sufficiency. On that review a jury could find both competitive harm and a resulting injury to Novell.
 
 A timely cross-platform office suite could lower a user’s cost of changing operating systems. An application and middleware platform could also attract developers to interfaces usable beyond Windows, reducing the application barrier that protected it. Evidence of 1,555 PerfectFit interfaces, more than 1,000 developer partners, Microsoft’s own assessment of AppWare and a launch delay of about nine months gives those two theories a factual basis beyond lost application sales.
 
 The calls remained usable without support, and Microsoft points to alternative designs, prior sales decline, Novell’s engineering choices and the Windows suite’s failure to ship on a second platform. Those facts and product justifications could persuade a jury that prompt support would not have changed operating-system competition. They do not compel that inference.
 
-The contested exclusion is the timed impairment after developers invested. The Gates memorandum and a disputed technical explanation for withdrawal need not establish a fraudulent promise when the interfaces were first disclosed. Trial is confined to the surviving claim and injury flowing from it.
+The contested exclusion is the timed impairment after developers invested, and delay of the very product that threatened the constraint can be the instrument of exclusion. The Gates memorandum and a disputed technical explanation for withdrawal need not establish a fraudulent promise when the interfaces were first disclosed. Trial is confined to the surviving claim and injury flowing from it. Novell must prove incremental delay, its effect on operating-system competition and the loss attributable to it. Damages are measured against the supported comparator, not against the best support Microsoft could have given or the launch delay of about nine months, and losses from unrelated engineering choices are not charged to Microsoft.
 
 #### Precedent Treatment
 
 - *United States v. Grinnell* supplies the requirement of exclusionary monopoly maintenance.
-- *Eastman Kodak* requires attention to actual competitive constraints.
+- *Eastman Kodak* (1992) requires attention to actual competitive constraints.
 - *Aspen Skiing* makes prior profitable dealing and a sacrifice relevant evidence.
-- *CSU v. Xerox* preserves legitimate intellectual-property choices and permits proof of independent exclusion.
+- *Eastman Kodak* (1999) preserves legitimate intellectual-property choices, requires a jury to account for them in deciding which conduct is unlawful and which losses it caused, and permits proof of independent exclusion.
 - *Verizon v. Trinko* distinguishes demands for aid from affirmative impairment.
-- *United States v. Microsoft* recognizes an applications barrier to operating-system entry.
+- *United States v. Microsoft* decided software tying and the disqualification of the trial judge; for the role of applications in protecting an operating-system position it supplies background and an analogy, and each mechanism here rests on the trial record.
 - *Pacific Bell v. linkLine* protects neither a rival’s margin nor a right to wholesale assistance without an independent duty.
 - *FTC v. Rambus* requires a supported comparison with a world in which the challenged act did not defeat a competitive constraint.
+- *Reeves v. Sanderson Plumbing Products* requires Rule 50 review of the whole record, with the supported inferences drawn for the party opposing judgment and no choice among supportable accounts.
 
 #### Law After Decision
 
-A developer challenging a monopolist’s withdrawal of platform support may prove independent exclusion by showing induced commitment, lost competitive opportunity, a material contribution to monopoly maintenance and causally related injury. Trial courts must distinguish injury to applications competition from impairment of a constraint on the operating-system monopoly actually charged.
+A developer challenging a monopolist’s withdrawal of platform support may prove independent exclusion by showing induced commitment, lost competitive opportunity measured against a supported course absent the challenged inducement and timing, a material contribution to monopoly maintenance and causally related injury. Trial courts must distinguish injury to applications competition from impairment of a constraint on the operating-system monopoly actually charged.
 
 #### Separate Writings
 
-Justice Roberts, joined by Justices Scalia and Thomas, would affirm under Rule 50. CSU, Trinko and Rambus allow a claim of independent exclusion but require evidence of a constraint on the operating-system monopoly that would probably have developed. The applications could continue using the calls, and alternate designs remained available. A lost sales window and Microsoft’s adverse intent do not show that users would switch systems or that sufficient developers would adopt Novell’s middleware. In the dissent’s view the chain from delayed application sales to preserved Windows monopoly power remains speculative even with the evidence taken favorably to Novell.
+Justice Roberts, joined by Justices Scalia and Thomas, would affirm under Rule 50. Eastman Kodak (1999), Trinko and Rambus allow a claim of independent exclusion but require evidence of a constraint on the operating-system monopoly that would probably have developed. The applications could continue using the calls, and alternate designs remained available. A lost sales window and Microsoft’s adverse intent do not show that users would switch systems or that sufficient developers would adopt Novell’s middleware. In the dissent’s view the chain from delayed application sales to preserved Windows monopoly power remains speculative even with the evidence taken favorably to Novell.
 
 #### Mandate, Remedy, and Stage
 
-The case returns for a new jury trial on the surviving §2 operating-system claim. Novell must establish exclusionary conduct, its effect on monopoly maintenance and antitrust injury. The jury must consider the product-design and independent-cause evidence and determine any damages supported by liability and proof.
+The case returns for a new jury trial on the surviving §2 operating-system claim. Novell must establish exclusionary conduct, the incremental delay it caused, its effect on operating-system competition and monopoly maintenance, and antitrust injury attributable to the exclusion. The jury must consider the product-design and independent-cause evidence and determine any damages supported by liability and by proof of the loss attributable to the exclusion.
 
 **Source Notes**
 
@@ -550,7 +551,7 @@ Merits decision, February 9, 2015
 
 On plenary review of the Second Circuit, on the merits briefs. All nine Justices participated at submission and decision.
 
-MiniFrame’s SoftXpand software permitted several users to share one Windows computer. MiniFrame alleged that a new license barring simultaneous use, enforced against customers and distributors, diverted buyers to Microsoft’s products. The Second Circuit affirmed dismissal of its federal and related state claims. It treated the challenged licensing as a refusal to deal and separately rejected a price challenge. The question presented concerns Microsoft’s use of its customer license to restrict purchases of a competing product.
+MiniFrame’s SoftXpand software permitted several users to share one Windows computer. MiniFrame alleged that a new license barring simultaneous use, enforced against customers and distributors, diverted buyers to Microsoft’s products. The Second Circuit affirmed dismissal of its federal and related state claims. It treated the challenged licensing as a refusal to deal and separately rejected a price challenge. The district court had also relied on Microsoft’s intellectual property, a ground the Second Circuit did not adopt. The question presented concerns Microsoft’s use of its customer license to restrict purchases of a competing product; it does not include the price challenge.
 
 #### Judgment
 
@@ -558,20 +559,20 @@ MiniFrame’s SoftXpand software permitted several users to share one Windows co
 | --- | --- | --- | --- |
 | Federal nonprice customer restriction | Vacated and remanded, 5–1–3 on the mandate | Kennedy, Ginsburg, Breyer, Sotomayor and Kagan | Stone-Zsela would reverse and direct proceedings toward proof. Scalia, Thomas and Roberts would affirm dismissal. |
 | Three dependent state dispositions | Returned insofar as they rested on the federal nonprice ruling, 6–3 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan | Scalia, Thomas and Roberts |
-| Separate pricing dismissal | Stands, 9–0 as to the result | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — |
+| Separate pricing dismissal | Left undisturbed and undecided, outside the question presented, 9–0 as to the result | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — |
 | Independent state grounds | Stand, 9–0 as to the result | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — |
 
 Chief Justice Stone-Zsela agrees with returning the dependent Washington §19.86.040 count and adds no distinct ground on that count.
 
 #### Opinions
 
-GINSBURG, J., delivered the opinion of the Court, in which KENNEDY, BREYER, SOTOMAYOR, and KAGAN, JJ., joined in full. STONE-ZSELA, C. J., filed an opinion concurring in part and dissenting in part. THOMAS, J., joined the pricing ground and filed a dissent from the vacatur, in which SCALIA and ROBERTS, JJ., joined.
+GINSBURG, J., delivered the opinion of the Court, in which KENNEDY, BREYER, SOTOMAYOR, and KAGAN, JJ., joined in full. The opinion of the Court decides no price question; GINSBURG, J., separately records an observation on the separate price allegation, not a holding. STONE-ZSELA, C. J., declined to address the price allegation and filed an opinion concurring in part and dissenting in part. THOMAS, J., joined the pricing observation and filed a dissent from the vacatur, in which SCALIA and ROBERTS, JJ., joined.
 
 | Portion of the Court’s opinion | Scope of agreement |
 | --- | --- |
 | Independent exclusion through customer restrictions | Chief Justice Stone-Zsela joins the five Justices who adopt the opinion in full. |
 | Application to the nonprice allegations and vacatur | The five who join in full return the case for consideration under the independent-exclusion rule. The Chief Justice would proceed to proof. Thomas, Scalia and Roberts dissent from vacatur and its dependent state consequences. |
-| Reason for sustaining the separate pricing dismissal | Thomas, Scalia and Roberts join this ground, bringing it to eight. The Chief Justice leaves the dismissal intact outside the grant. |
+| Separate price allegation (observation, not a holding) | Thomas, Scalia and Roberts join the pricing observation. The Chief Justice declines to address the price allegation and leaves the dismissal intact outside the grant. |
 
 #### Holdings
 
@@ -579,7 +580,7 @@ GINSBURG, J., delivered the opinion of the Court, in which KENNEDY, BREYER, SOTO
 
 The five Justices who join the opinion in full and Chief Justice Stone-Zsela hold that the absence of a prior course of dealing with a rival does not defeat a §2 claim alleging that a monopolist used its customer license and enforcement threats to exclude a competing product. Grinnell requires monopoly power and exclusionary acquisition or maintenance in the market charged. Spectrum Sports requires anticompetitive conduct, specific intent and a dangerous probability of success for an attempt. The plaintiff must connect weakened competition to its own injury.
 
-Trinko and Novell distinguish a demand for continued assistance from conduct independently impairing a competitive constraint. A platform may charge for additional seats and ordinarily need not furnish technical support to a rival. CSU v. Xerox protects valid intellectual-property justifications. It does not immunize a restriction that controls what customers may use. No prior approval of SoftXpand was alleged. That fact answers one possible duty-to-supply theory, but not this customer theory.
+Trinko and Novell distinguish a demand for continued assistance from conduct independently impairing a competitive constraint. A platform may charge for additional seats and ordinarily need not furnish technical support to a rival. Eastman Kodak (1999) recognizes the owner’s defined statutory rights to exclude, but it makes ownership no conclusive justification for a restriction on customers. Those rights reach the use of a licensed copy, not conditions on customers’ purchases from other firms. Genuine licensing and support costs can justify a restriction, but threats extending to unrelated products may exceed what those costs explain. No prior approval of SoftXpand was alleged. That fact answers one possible duty-to-supply theory, but not this customer theory.
 
 ##### Application at dismissal
 
@@ -591,26 +592,36 @@ As the dissent observes, ordinary per-user charges, effective alternative licens
 
 ##### Independent price allegation
 
-The eight Associate Justices agree that cost and recoupment are elements of predatory pricing, not of the independent customer-restraint theory. Under Brooke Group and linkLine a §2 price claimant must plausibly allege a price below an appropriate measure of the defendant’s costs and a dangerous probability of recoupment.
+The five Justices who join the opinion in full hold that the question presented concerns the customer license and does not include the separate dismissal of the price allegation, which the Court leaves undisturbed without deciding whether it was correct. Under Rule 14.1(a), preservation, usefulness and a shared statute do not by themselves place an independent question before the Court.
 
-Comparing the retail price of Windows plus MultiPoint with the retail price of Windows alone identifies neither cost nor a sale below it. That defect suffices to sustain the existing pricing dismissal.
+Yee applies that prudential limit to a related but independent question and retains a narrow exception for exceptional urgency or economy; Izumi finds neither in a separate ruling’s connection to the stated question. No such urgency or economy appears here. X-Citement Video and Lebron permit consideration of an included argument or alternative ground bearing on a presented claim, but neither reaches a distinct claim outside the question presented.
+
+Chief Justice Stone-Zsela reaches the same result, leaving the price dismissal outside the grant, and does not join this part.
 
 #### Precedent Treatment
 
 - *United States v. Grinnell* supplies the completed monopoly elements.
 - *Spectrum Sports v. McQuillan* supplies the attempt elements.
-- *Eastman Kodak* requires inquiry into substitutes and switching costs.
-- *CSU v. Xerox* preserves lawful intellectual-property justifications.
-- *United States v. Microsoft* distinguishes customer and distribution restraints from product superiority.
+- *Eastman Kodak* (1992) requires inquiry into substitutes and switching costs.
+- *Eastman Kodak* (1999) recognizes the owner’s defined rights to exclude and gives no conclusive immunity to a restriction on customers.
+- *United States v. Microsoft* informs the inquiry only by analogy, distinguishing customer and distribution restraints from product superiority.
 - *Trinko* and *Novell* preserve independent exclusion claims while protecting ordinary decisions against compelled cooperation.
 - *FTC v. Rambus* requires a connection to a competitive constraint.
-- *Brooke Group* and *linkLine* govern predatory pricing.
+- *Yee v. City of Escondido* applies Rule 14.1(a)’s limit on a related but independent question, with a narrow exception for exceptional urgency or economy.
+- *Izumi Seimitsu Kogyo v. U.S. Philips* applies the limit to a separate ruling and finds no exceptional urgency or economy in its connection to the stated question.
+- *United States v. X-Citement Video* permits consideration of an alternative ground defending the judgment on a presented claim.
+- *Lebron v. National Railroad Passenger Corp.* permits consideration of an included legal argument and does not dispense with the limit on a distinct claim or question.
+- *Brooke Group* and *linkLine* continue to govern predatory pricing; no holding applies them to the price allegation.
 
 #### Law After Decision
 
-A §2 complaint challenging a customer-facing software license must plausibly identify the market, the competitive constraint impaired, power or dangerous probability as the theory requires, and injury from the resulting reduction in competition. A lack of prior dealing with the plaintiff does not dispose of that inquiry. A retail bundle comparison without a below-cost allegation remains insufficient for a predatory-pricing claim.
+A §2 complaint challenging a customer-facing software license must plausibly identify the market, the competitive constraint impaired, power or dangerous probability as the theory requires, and injury from the resulting reduction in competition. A lack of prior dealing with the plaintiff does not dispose of that inquiry. The Court decides no price question, and Brooke Group and linkLine continue to govern predatory pricing.
 
 #### Separate Writings
+
+Justice Ginsburg separately records an observation on the separate price allegation, apart from the opinion of the Court and not a holding, joined by Justices Kennedy, Breyer, Sotomayor, Kagan, Scalia, Thomas and Roberts. Cost and recoupment are elements of predatory pricing, not of the independent customer-restraint theory. Under Brooke Group and linkLine a §2 price claimant must plausibly allege a price below an appropriate measure of the defendant’s costs and a dangerous probability of recoupment.
+
+Comparing the retail price of Windows plus MultiPoint with the retail price of Windows alone identifies neither cost nor a sale below it. Chief Justice Stone-Zsela declines to address that question.
 
 Chief Justice Stone-Zsela would reverse the federal nonprice dismissal and proceed to proof. In his view, steering customers toward server systems, access to manufacturers, the installed base and switching costs plausibly support maintenance of power in server operating systems. Pressure at the manufacturer and customer channels and the successful diversion of Hewlett-Packard’s business support specific intent and dangerous probability in PC sharing. The bank’s offer to pay for 80,000 licenses for its XP project, for which Microsoft then offered no competing XP solution, supports exclusion beyond a demand to pay for each user.
 
@@ -624,7 +635,7 @@ Reinstate the nonprice licensing claim for consideration on remand under the cor
 
 **Source Notes**
 
-15 U.S.C. §2. MiniFrame, Ltd. v. Microsoft Corp., 551 F. App’x 1 (2d Cir. 2013), No. 13-1607-cv. Petition No. 14-60, question presented and appendix.
+15 U.S.C. §2; Supreme Court Rule 14.1(a). MiniFrame, Ltd. v. Microsoft Corp., 551 F. App’x 1 (2d Cir. 2013), No. 13-1607-cv. Petition No. 14-60, question presented and appendix.
 
 **End of entry: MiniFrame, Ltd. v. Microsoft Corp., Merits decision, February 9, 2015.**
 

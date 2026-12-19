@@ -110,7 +110,7 @@ Justice Thomas separately objects that due process supplies neither a federal me
 
 ## 2007-02-20 — Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co.; 05-381; 549 U.S. 312 (2007)
 
-No separate writing.
+**Justice Scalia, concurring in part and dissenting in part. Justice Thomas joins.** Both join the two economic requirements, their application to the instruction and the vacatur. They would also hold that Ross-Simmons’s acceptance of the instructional defect and its withdrawal of a predatory-pricing instruction were deliberate trial choices, and they would not leave a new trial on the bidding theory open. *Unitherm* and *Weisgram* protect a party that preserved its objections, and a litigant who had notice and a full opportunity to try its case cannot obtain another trial by offering to improve its proof.
 
 ## 2007-02-21 — Marrama v. Citizens Bank of Massachusetts; 05-996; 549 U.S. 365 (2007)
 

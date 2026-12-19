@@ -426,6 +426,12 @@ Chief Justice Stone-Zsela joins the constitutional portion but would affirm the 
 
 Justice Thomas, joined by Justice Scalia, joins the constitutional portion but would affirm the statutory judgment on the maintained Holder, De Grandy and SCLC noncoverage ground: §2 does not authorize this vote-dilution challenge to a runoff mechanism. Their position does not adopt the lower court's denominators, deny constitutional review of intentional discrimination or supply the Court's statutory rule.
 
+## 1999-04-27 — Eastman Kodak Co. v. Image Technical Services, Inc., No. 97-1298; judgment below, 125 F.3d 1195 (9th Cir. 1997).
+
+**O'Connor, concurring in the judgment, joined by Scalia and Thomas.** They would vacate on the ground that ordinary protected refusals must be excluded from the predicate conduct altogether. The right to exclude and the protection of refusal in §271(d)(4) mean that a jury should be told that refusing to sell or license protected parts and diagnostics is not itself a ground of liability, and that only conduct beyond the owner's rights can be. Because the charge left such refusals available to the jury as predicate conduct, the judgment cannot stand. They join neither Part of the opinion of the Court and join none of the terms of remand.
+
+**Breyer, concurring in Part I and dissenting from Part II and the judgment.** He accepts the rule that the jury must account for the owner's right to exclude but would hold the omission harmless. The record covered a much wider policy than protected inputs: only 65 of thousands of parts were patented, the policy reached unprotected parts, and the parts manager had not considered patents. A jury properly charged would have found the policy exclusionary on that record, and he would affirm the Ninth Circuit's judgment. He joins no part of Part II.
+
 ## 1999-04-27 — United States v. Sun-Diamond Growers of California; No. 98-131; judgment below, 138 F.3d 961.
 
 No separate writing is issued.

@@ -886,7 +886,7 @@ The Federal Circuit decided this case before *Monsanto* took effect on April 19,
 - *United States Steel Corp. v. Fortner Enterprises, Inc.*, 429 U.S. 610. An attractive financing offer did not by itself establish power. Its requirement of actual leverage applies here.
 - *Morton Salt Co. v. G. S. Suppiger Co.*, 314 U.S. 488. Its patent-misuse analysis arose as a defense to infringement. The 1988 amendment, 35 U.S.C. §271(d)(5), protects an otherwise entitled patent holder from denial of relief or a finding of misuse merely for conditioning a patent license or sale on another patent license or the purchase of a separate product, unless the holder has market power in the relevant tying market. The amendment governs misuse and corroborates the distinction between patent rights and market power. §1 supplies the rule for this antitrust claim.
 - *Eastman Kodak Co. v. Image Technical Services, Inc.*, 504 U.S. 451. Actual demand distinguishes products. Substitution, information costs and switching barriers may support market power on an adequate record.
-- *CSU, L.L.C. v. Xerox Corp.* Its §2 decision gives lawful patent exclusion substantial justificatory weight while preserving proof of an independent antitrust offense. *Monsanto* applied the distinction to §1 ties.
+- *Eastman Kodak Co. v. Image Technical Services, Inc.* (April 27, 1999). In a §2 case involving protected and unprotected inputs, the jury must account for the statutory right to exclude in deciding which conduct is unlawful and which losses it caused, while the claimant keeps the burden of proving power, exclusion, injury and causation. The right to exclude supplies no immunity from an independently proved offense. *Monsanto* applied the same distinction between protected exclusion and an independently proved offense to §1 ties.
 - *State Oil Co. v. Khan*, 522 U.S. 3. A lower court follows this Court’s then-binding antitrust precedents. This Court determines their present force when an earlier categorical rule conflicts with the governing competitive inquiry.
 
 #### Law After Decision
@@ -1037,7 +1037,7 @@ ROBERTS, J., delivered the opinion of the Court. BREYER, J., filed a concurring 
 
 An agreement to hold a potential rival out of a market is subject to ordinary antitrust review even if it lasts no longer and covers no more products than a patent could lawfully exclude. The patent, presumed valid under 35 U.S.C. §282, can justify excluding an infringer. Its claims, remaining term, prospects of enforcement and litigation risks matter to what competition was realistically possible.
 
-The patent here covers a particular extended-release formulation of potassium chloride. Whether the proposed generics infringed remained contested. A negotiated promise of nonentry establishes what the parties agreed to do, not what the patent would have prevented in the absence of the agreement. *CSU v. Xerox* distinguishes the exercise of a patent right from an independently proved antitrust wrong. *Monsanto v. McFarling* likewise preserves scrutiny of a separate contractual condition.
+The patent here covers a particular extended-release formulation of potassium chloride. Whether the proposed generics infringed remained contested. A negotiated promise of nonentry establishes what the parties agreed to do, not what the patent would have prevented in the absence of the agreement. *Monsanto v. McFarling* preserves scrutiny of a separate contractual condition despite the patent’s right to exclude.
 
 Settling a bona fide infringement suit can save costs and permit entry before expiration. Those benefits must receive their demonstrated weight. They do not establish that every transfer to the challenger purchased only the lawful benefits of settlement.
 
@@ -1073,7 +1073,6 @@ The ESI finding could support relief against Schering alone. A sustained Upsher 
 
 #### Precedent Treatment
 
-- *CSU v. Xerox* remains controlling on the difference between exercising a patent right and using an agreement to commit a separately proved competition offense.
 - *Monsanto Co. v. McFarling* requires proof of the challenged restraint and its competitive predicates despite the patent’s right to exclude.
 - *Illinois Tool Works Inc. v. Independent Ink, Inc.* requires actual proof of tying-market power. Its patent rule neither proves nor forecloses competitive harm from these settlements.
 - *California Dental Assn. v. FTC* requires an inquiry capable of distinguishing anticompetitive harm from a credible business explanation.

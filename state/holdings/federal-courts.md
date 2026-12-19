@@ -8427,6 +8427,47 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 ### Patent counterclaims and the proper appellate circuit
 
+#### In re Independent Service Organizations Antitrust Litigation: CSU, L.L.C. v. Xerox Corporation (judgment below, 203 F.3d 1322)
+
+**Docket or dockets:** Federal Circuit No. 99-1323; District of Kansas MDL-1021; judgment below, 203 F.3d 1322; no Supreme Court docket supplied.
+**Decided:** June 4, 2001.
+
+##### Appellate jurisdiction over a plaintiff's antitrust action follows the plaintiff's well-pleaded claims
+
+**Holding:** Under 28 U.S.C. §1295(a)(1), the Federal Circuit hears an appeal only when the district court's jurisdiction rested in whole or in part on §1338, and that question turns on the claims in the plaintiff's well-pleaded complaint. A patent counterclaim, even a compulsory one that the district court has adjudicated, does not supply the §1338 basis, and a copyright or trademark claim alone falls within the statute's express exception, so the Federal Circuit had no jurisdiction over this appeal from an antitrust action whose complaint pleads no patent claim.
+
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer; seven direct votes. Ginsburg, joined by O'Connor, dissents: an adjudicated compulsory patent counterclaim supplies §1338 jurisdiction, and the Court should reach the question presented.
+
+**Material application:** CSU pleaded antitrust claims, and the reported proceedings show no patent claim by CSU and no amendment adding one. Xerox's patent counterclaim was adjudicated on liability, but it belongs to the defendant, and a defendant's answer cannot choose the appellate tribunal. Coordination in multidistrict proceeding No. 1021 adds no patent claim to CSU's action. A counterclaim is an affirmative claim and an independent controversy, a principle that decides whether a court may hear the claim and not which court of appeals hears the appeal.
+
+**Limits and questions not reached:** The Court examines the Federal Circuit's appellate power before the question on which review was granted and adds no wider order of threshold questions. The rule applies §1295(a)(1) to an action begun in 1994. A plaintiff's amended complaint adding a patent claim is not presented, and the Court decides no consequence of one. Patent validity, infringement, misuse and the antitrust merits are outside this decision, which announces no antitrust standard for exclusion in replacement-parts and service markets.
+
+**Treatment of earlier authority:**
+
+- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: applied; the plaintiff's well-pleaded complaint identifies the §1338 source for the Federal Circuit's appellate jurisdiction.
+- Cardinal Chemical Co. v. Morton International, Inc., 508 U.S. 83: remains intact; a counterclaim's independent controversy decides whether the claim may be heard, not which court of appeals hears the appeal.
+- Citizens for a Better Environment v. Steel Co., June 2, 1997: applied; contested jurisdiction is examined before the contested merits, here the Federal Circuit's appellate power.
+- Aerojet-General Corp. v. Machine Tool Gesellschaft, 895 F.2d 736 (Fed. Cir. 1990) (en banc): the Federal Circuit's rule that a compulsory patent counterclaim supports its appellate jurisdiction is rejected; its concern for uniform patent law cannot replace the statute's reference to the plaintiff's claims.
+
+##### The timely appeal is vacated and transferred under §1631, limited to claims finally appealable when noticed
+
+**Holding:** A court of appeals without jurisdiction over a timely appeal does not dismiss it but vacates any judgment it entered, and the appeal is transferred under 28 U.S.C. §1631 to the court that could have heard it when noticed, which treats it as noticed there on its original date. Transfer reaches only claims finally appealable when noticed; any portion not final then is dismissed without prejudice.
+
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer; seven direct votes for this holding and the remand instructions. Ginsburg, joined by O'Connor, dissents from the transfer disposition.
+
+**Material application:** The District of Kansas lies within the Tenth Circuit, which hears appeals from its final decisions under §§1291 and 1294(1), and the reported proceedings show no objection to the timeliness of the notice. CSU noticed its appeal to the Federal Circuit in reliance on that court's en banc Aerojet rule; reliance does not create jurisdiction, but it supports good faith, and dismissal would needlessly endanger a timely appeal. Xerox's patent liability determination, with damages outstanding, is outside the transfer: a ruling that resolves liability while leaving relief outstanding is not a final decision on the claim, Rule 54(b) certification cannot make an unfinished claim final, and §1292(c)(2) presupposes a case that would otherwise be appealable to the Federal Circuit.
+
+**Limits and questions not reached:** The Court decides no question of patent validity, infringement or misuse and no antitrust question. The antitrust standard for the transferred appeal is not announced; the Tenth Circuit decides it under the Sherman Act, the Court's antitrust precedents and the statutory protections of patents and copyrights.
+
+**Operative remedy or transition:** The Federal Circuit's judgment is vacated for want of appellate jurisdiction, 7–2, and the case is remanded with instructions to transfer the timely appeal of the completed antitrust and copyright judgments to the Tenth Circuit under §1631, with the original notice date preserved. Before transfer the Federal Circuit confirms what the January 1999 entry of judgment and its Rule 54(b) certification cover. Any portion not final when noticed, including the patent liability determination, is dismissed without prejudice, and Xerox's access to a court of appeals for that determination awaits final judgment. The District of Kansas judgments remain in place.
+
+**Treatment of earlier authority:**
+
+- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: applied; its course of vacating a court of appeals' judgment entered without jurisdiction and directing transfer is followed.
+- Liberty Mutual Insurance Co. v. Wetzel, 424 U.S. 737: applied; a ruling that resolves liability while leaving relief outstanding is not a final decision on the claim, and Rule 54(b) certification cannot make it one.
+- Reiter v. Cooper, 507 U.S. 258: applied for Rule 54(b)'s operation on a separable claim.
+- Aerojet-General Corp. v. Machine Tool Gesellschaft, 895 F.2d 736 (Fed. Cir. 1990) (en banc): reliance on its rule supports good faith and transfer.
+
 #### Holmes Group, Inc. v. Vornado Air Circulation Systems, Inc., 535 U.S. 826
 
 **Docket or dockets:** No. 01-408.
@@ -8434,7 +8475,7 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 ##### Whether a compulsory patent counterclaim supplies the specialized arising-under jurisdiction
 
-**Holding:** Under the then-operative 28 U.S.C. §§1295(a)(1) and 1338(a), a patent counterclaim alone, including a compulsory counterclaim, does not make an action arise under patent law when the plaintiff's well-pleaded complaint supplies no patent-law basis. The Federal Circuit therefore lacks the asserted specialized jurisdiction over this nonpatent Rule 54(b) judgment; that conclusion does not eliminate the district court's independent jurisdiction over Holmes's federal trade-dress action.
+**Holding:** Under the then-operative 28 U.S.C. §§1295(a)(1) and 1338(a), as the Court applied them in CSU v. Xerox (decided June 4, 2001), a patent counterclaim alone, including a compulsory counterclaim, does not make an action arise under patent law when the plaintiff's well-pleaded complaint supplies no patent-law basis, and a stayed counterclaim that no court has adjudicated is no stronger. The Federal Circuit therefore lacks the asserted specialized jurisdiction over this nonpatent Rule 54(b) judgment; that conclusion does not eliminate the district court's independent jurisdiction over Holmes's federal trade-dress action.
 
 **Proposition-level authority:** Part I of Stone-Zsela's opinion of the Court, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer, commands seven votes for the rule and application. O'Connor and Ginsburg agree with jurisdictional vacatur on the distinct ground described in their separate writing.
 
@@ -8442,7 +8483,8 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 **Treatment of earlier authority:**
 
-- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: its well-pleaded-claim analysis is extended to exclude a counterclaim-only patent basis; its transfer remedy is applied, with its actual-amendment reservation retained.
+- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: its well-pleaded-claim analysis, applied to compulsory counterclaims in CSU v. Xerox, excludes a counterclaim-only patent basis here; its transfer remedy is applied, with its actual-amendment reservation retained.
+- CSU, L.L.C. v. Xerox Corporation, decided June 4, 2001: its holding that a compulsory patent counterclaim does not make an antitrust action rest on §1338 for the appellate allocation is applied to a stayed counterclaim that no court has adjudicated.
 - Cardinal Chemical Co. v. Morton International, Inc., 508 U.S. 83: its independent-counterclaim and continuing-controversy holdings remain intact; they do not establish this specialized jurisdictional source.
 - TrafFix Devices, Inc. v. Marketing Displays, Inc.: its functionality rule is neither reached nor altered; substantive trade-dress law cannot supply missing appellate authority.
 
@@ -8452,10 +8494,11 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 **Proposition-level authority:** Part II of Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer, supplies nine votes for this rule, its application and the definite transfer mandate.
 
-**Limits and questions not reached:** The receiving court could hear the timely Rule 54(b) appeal under §§1291 and 1294(1). The substantial circuit precedent supporting the mistaken forum choice, absence of established abusive notice, and preservation of a timely appeal satisfy the interest of justice here; not every misdirected appeal necessarily qualifies. The Federal Circuit must transfer with the original notice date preserved. Vacatur and transfer do not affirm or reverse the district judgment for purposes of its separate conditional order.
+**Limits and questions not reached:** The receiving court could hear the timely Rule 54(b) appeal under §§1291 and 1294(1). The substantial circuit precedent supporting the mistaken forum choice, absence of established abusive notice, and preservation of a timely appeal satisfy the interest of justice here; not every misdirected appeal necessarily qualifies. Good faith is measured when Vornado chose its forum, even though CSU v. Xerox rejected that circuit interpretation while the Federal Circuit appeal was pending. The Federal Circuit must transfer with the original notice date preserved. Vacatur and transfer do not affirm or reverse the district judgment for purposes of its separate conditional order.
 
 **Treatment of earlier authority:**
 
+- CSU, L.L.C. v. Xerox Corporation, decided June 4, 2001: its course of vacatur and §1631 transfer for a timely appeal is followed.
 - Rivet v. Regions Bank of Louisiana, decided February 24, 1998: its insistence on an actual jurisdictional source is applied without treating an affirmative counterclaim as merely a defense.
 - Caterpillar Inc. v. Lewis, decided December 10, 1996: distinguished because it preserves a judgment after actual jurisdiction arose; convenience or consent supplies no comparable authority here.
 

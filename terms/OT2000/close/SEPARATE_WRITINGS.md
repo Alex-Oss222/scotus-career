@@ -518,11 +518,9 @@ He distinguishes an evidence-backed threat finding from speculation, but does no
 
 ## 2001-06-04 — In re Independent Service Organizations Antitrust Litigation: CSU, L.L.C. v. Xerox Corporation; Federal Circuit No. 99-1323; District of Kansas MDL-1021; judgment below, 203 F.3d 1322.
 
-**Scalia, dissenting, joined by O'Connor and Thomas.** They would affirm both components because the presented refusal theory identifies no adequate wrong beyond protected exclusion. Patent law protects the owner's decision to withhold protected products; service-market effects do not by themselves establish conduct outside that grant. CSU presents no procurement fraud, sham enforcement or illegal tie. For copyright, the strong statutory exclusion justification remains unrebutted by a legally sufficient showing of unlawful acquisition, extension or another independent wrong. Those are distinct grounds, not identically worded immunities.
+**Ginsburg, dissenting, joined by O'Connor.** They dissent from both holdings. A compulsory patent counterclaim is an independent affirmative claim, as Cardinal Chemical's independent-controversy principle recognizes, and here the district court actually adjudicated Xerox's patent claim on liability. In their view the district court's jurisdiction therefore rested in part on §1338, and the statute's purpose of uniform appellate adjudication of patent law supports Federal Circuit review of the whole case; the appellate allocation after a patent claim has been adjudicated differs from the plaintiff's choice of trial forum. Their ground depends on that actual adjudication.
 
-
-
-Kodak's inquiry into aftermarket power remains binding, but power does not itself establish prohibited conduct or decide the stronger statutory-right defense it left open. Its dissenting concerns about proprietary-product choices reinforce the need to identify an offense beyond refusal; they do not displace Kodak's actual holding. NYNEX keeps rival loss distinct from competitive injury, and Professional Real Estate Investors separates legally protected conduct from hostile motive without making every refusal an act of petitioning. These Justices preserve liability for an independently unlawful antitrust wrong; they reject the remand because the supported refusal theory supplies none here. Their position would end the affected antitrust claims, without deciding infringement, damages or compulsory access.
+With jurisdiction in the Federal Circuit, they would neither vacate nor transfer and would proceed to the question presented. They express no view on the antitrust merits. Because they find jurisdiction, they do not reach the limit of transfer to claims finally appealable when noticed.
 
 ## 2001-06-04 — Penry v. Johnson; No. 00-6677.
 

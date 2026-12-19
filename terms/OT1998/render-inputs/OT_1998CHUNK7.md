@@ -1,6 +1,6 @@
 # OT_1998CHUNK7 Render Input
 
-**October Term:** 1998. **Completed events:** 12. **Chronological range:** 1999-04-13 through 1999-05-17.
+**October Term:** 1998. **Completed events:** 13. **Chronological range:** 1999-04-13 through 1999-05-17.
 
 <!-- source-record: in_re_sealed_case_merits_1999-04-13.md -->
 ## Event
@@ -360,6 +360,106 @@ The case returns under the existing new-trial remand. Any retrial must otherwise
 ## Source Notes
 
 The reviewed judgment is 138 F.3d 961. The statute, challenged instruction, evidence account and scope of review are recited in [526 U.S. 398](https://www.law.cornell.edu/supct/html/98-131.ZO.html). The evidence is described to address the supported harmlessness contention, not to make a new finding about any gift's motive.
+
+---
+
+<!-- source-record: eastman_kodak_co_v_image_technical_services_inc_merits_1999-04-27.md -->
+## Event
+
+Eastman Kodak Co. v. Image Technical Services, Inc., No. 97-1298. Decided April 27, 1999, after argument this Term. On writ of certiorari to the Ninth Circuit, 125 F.3d 1195 (1997), in the case this Court returned for trial by its decision of June 8, 1992, 504 U.S. 451, which affirmed the reversal of summary judgment for Kodak. The petition was granted on a limited question: whether the patent and copyright instruction Kodak preserved should have been given, and whether its omission prejudiced Kodak. The question is how a jury is to be charged when a challenged course of conduct involves both protected and unprotected inputs.
+
+After the 1992 decision, the independent service organizations that sued over Kodak's restrictions on replacement parts (the repairers) withdrew their Sherman Act §1 tying and conspiracy claims and tried their §2 claims to a jury. The jury found that Kodak had monopolized, and attempted to monopolize, the market for servicing its equipment, in a verdict of about $71.8 million after trebling. The Ninth Circuit reversed one repairer's damages, ordered a new trial on used-equipment losses, sustained the remaining service damages and both liability determinations, and modified a ten-year injunction on the supply of parts; about $35.8 million in trebled damages remain.
+
+Kodak objected to Instruction 28 and asked that the jury be told that Kodak may lawfully exercise its patent and copyright rights. Instruction 37 in effect removed that defense once the jury found that Kodak had misused its power over parts. The court of appeals held that the omission did not prejudice Kodak. Kodak's objection to Instruction 27 on market share was waived and is not before the Court. Review under 28 U.S.C. §1254(1) is available although proceedings continue below, because the judgment leaves Kodak subject to an adverse monetary judgment.
+
+## Participation
+
+All nine Justices participated at argument and decision: Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+## Public Action
+
+The judgment of the Court of Appeals is vacated in part, 8–1, and the case is remanded for further proceedings consistent with this opinion.
+
+## Judgment & Remedy
+
+**Vacated in part and remanded, 8–1.**
+
+**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg.
+
+**Opposing:** Breyer.
+
+Eight Justices join the judgment of vacatur; the terms of the remand stated in Part II rest on the votes of five. The Court of Appeals' affirmance of both §2 liability determinations, of the remaining damages, of the dependent entitlement to fees and of the permanent injunction is vacated. Its reversal of one repairer's damages stands. The case is remanded to the Court of Appeals, which returns it to the District Court for retrial of the affected liability, injury and damages issues together, under an instruction conforming to Part I, unless particular findings are clearly separable. Used-equipment losses may be recovered only on renewed proof of a violation and of losses attributable to service exclusion. The repairers' §1 claims stay withdrawn. Any injunction requires the renewed showing, and any order reaching protected inputs the findings, stated in Part II.
+
+## Opinion Topology
+
+STEVENS, J., delivered the opinion of the Court. The joins differ by Part:
+
+| Portion | Justices joining, including the author | Controlling scope |
+|---|---|---|
+| Part I: the instruction when protected and unprotected inputs are combined | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer | Six direct joins |
+| Part II: prejudice, vacatur and the terms of remand | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg | Five direct joins |
+| O'Connor's concurrence in the judgment, joined by Scalia and Thomas | O'Connor, Scalia, Thomas | Vacatur on the ground that ordinary protected refusals must be excluded from the predicate conduct altogether; joins neither Part |
+| Breyer's opinion concurring in Part I and dissenting from Part II and the judgment | Breyer | Would hold the omission harmless; joins Part I only |
+
+Each controlling Part rests on the stated direct majority.
+
+## Holdings
+
+### I. A jury deciding whether conduct involving protected and unprotected inputs unlawfully maintains a service monopoly must be instructed to account for the owner's statutory right to exclude
+
+**Holding and operative rule:** When a plaintiff challenges as unlawful maintenance of a service monopoly a course of conduct that involves both protected and unprotected inputs, the jury must be instructed to account for the owner's statutory right to exclude, 35 U.S.C. §154 and 17 U.S.C. §106, in deciding which conduct is unlawful and which losses it caused, once the owner identifies the protected work or invention and the acts within its rights; the plaintiff keeps the burden of proving monopoly power and willful exclusion, or the attempt elements, with injury and causation. Section 271(d)(4) protects a refusal to license or use patent rights standing alone and is no general immunity from a proved Sherman Act violation, and a pure refusal unaccompanied by the wider conduct is not decided.
+
+**Authority:** Part I of Stevens's opinion of the Court, joined in full by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six direct votes.
+
+**Controlling explanation:** The statutes secure defined rights. A patent carries the right to exclude others from making, using, selling or importing the invention, 35 U.S.C. §154, and a copyright carries the exclusive rights listed in 17 U.S.C. §106. Section 271(d)(4) provides that a patent owner who has refused to license or use its patent rights is not for that reason denied relief or deemed guilty of misuse; it protects refusal standing alone and gives no general immunity from a proved Sherman Act violation. The right does not end at the boundary of a second market, so an owner's exercise of it keeps its protection although its effects are felt in service. Eastman Kodak (1992) settled neither a conclusive right to withhold inputs nor a duty to license.
+
+Fraud in procurement, sham litigation and tying are distinct wrongs. A repairer challenging independent commercial exclusion need prove none of them, and Professional Real Estate Investors remains the rule for a single suit. To obtain the instruction, the owner identifies the protected work or invention and the acts within its rights; it need not prove again that exclusive rights serve the public. The repairers keep the burden of proving monopoly power and willful exclusion under Grinnell, or the separate attempt elements under Spectrum Sports, together with the injury and causation required for recovery.
+
+The jury weighs restrictions on suppliers and on resale, the lawful alternatives open to independent repairers, and the practical importance of the protected inputs. Evidence of pretext may discredit a claimed quality justification. Dislike of competitors, or a failure to think about patents, cannot extinguish a valid right. The incentive reasoning of Data General is taken seriously, but the Court adopts no presumption from motive and no duty to assist competitors, consistent with Aspen Skiing. A pure refusal unaccompanied by the wider conduct tried here is not decided.
+
+**Precedent treatment:** Eastman Kodak (1992) is preserved at its stated scope. Grinnell, Spectrum Sports and Aspen Skiing are applied; Professional Real Estate Investors continues to govern a single suit; Data General is considered, with no motive-based presumption adopted.
+
+### II. The omission of the instruction affected substantial rights, and the affected liability, injury and damages issues are retried
+
+**Holding and operative rule:** A charge that leaves a combined course of conduct without any distinction between protected and unprotected exclusion affects substantial rights, 28 U.S.C. §2111 and Fed. R. Civ. P. 61, when a jury could rationally find the broad policy exclusionary yet find that lawful refusals alone would have caused particular losses; the affirmance of both §2 liability determinations, of the remaining damages, of the dependent fee entitlement and of the permanent injunction is vacated, and the affected liability, injury and damages issues are retried together unless particular findings are clearly separable. An injunction on retrial requires a renewed showing of threatened injury, present ability to comply and necessity, and an order reaching protected inputs requires findings explaining why narrower relief fails, with terms and duration tied to the harm.
+
+**Authority:** Part II of Stevens's opinion of the Court, joined in full by Stone-Zsela, Kennedy, Souter and Ginsburg; five direct votes.
+
+**Controlling explanation:** The court of appeals held that leaving out the instruction did not prejudice Kodak. Instruction 28 lacked the express recognition of Kodak's lawful exercise of its rights that Kodak sought, and Instruction 37 in effect withdrew that defense once the jury found misuse of power over parts. The court of appeals stressed that only 65 of thousands of parts were patented, that Kodak's policy reached unprotected parts, and that the parts manager had not considered patents. That is substantial evidence for the repairers. But the court of appeals also accepted that reliable access to the full range of parts mattered to servicing, and a single indispensable part can prevent servicing from being completed. To the extent protected material was indispensable, Kodak's copyrighted diagnostics further weaken any inference drawn from counting parts. A jury could rationally find the broad policy exclusionary yet find that lawful refusals alone would have caused particular losses, and the charge gave it no means to tell them apart. The breadth of the policy does not make the error harmless; it is why the jury needed that means. Neither rejection of a generic investment justification nor an appellate prediction about motive answers the question. The error lies in leaving the combined charge without an adequate distinction after the trial court's attention was directed to it; the instruction need not take the form Kodak requested.
+
+Spectrum Sports supports scrutiny of the route taken to judgment; its different verdict supplies no automatic retrial rule. Gasoline Products permits partial retrial only of a clearly separable issue, so the affected issues are retried together. The reversal of one repairer's damages stands, used-equipment losses are tried only on renewed proof of a violation and of losses attributable to service exclusion, and the withdrawn §1 claims are not revived. Removing an unlawful restraint on independent suppliers might suffice; no order to supply all parts follows automatically.
+
+**Precedent treatment:** Spectrum Sports is applied to scrutiny of the route to judgment, without an automatic retrial rule. Gasoline Products is applied to retrial of the affected issues together unless clearly separable.
+
+## Precedent Treatment
+
+- **Eastman Kodak Co. v. Image Technical Services, Inc., 504 U.S. 451, June 8, 1992:** Preserved at its stated scope; its four holdings and the affirmance of the reversal of summary judgment stand, and it creates no automatic patent or brand monopoly and no universal duty to deal. This decision adds the rule for instructing a jury on protected and unprotected inputs.
+- **United States v. Grinnell Corp., 384 U.S. 563 (1966):** Applied; the repairers keep the burden of proving monopoly power and willful exclusion, distinguished from growth through a superior product, business acumen or historic accident.
+- **Aspen Skiing Co. v. Aspen Highlands Skiing Corp., 472 U.S. 585 (1985):** Applied; the character of the exclusion and the business explanation are material, and no general duty to assist competitors follows.
+- **Spectrum Sports, Inc. v. McQuillan, 506 U.S. 447, January 25, 1993:** Applied; the attempt elements remain independent, and scrutiny of the route actually taken to judgment is supported without an automatic retrial rule.
+- **Professional Real Estate Investors, Inc. v. Columbia Pictures Industries, Inc., 508 U.S. 49, May 3, 1993:** Preserved; it remains the rule for a single suit, and fraud in procurement, sham litigation and tying are separate wrongs, proof of one being unnecessary for a challenge to independent commercial exclusion.
+- **Gasoline Products Co. v. Champlin Refining Co., 283 U.S. 494 (1931):** Applied; the affected issues are retried together unless clearly separable.
+- **Data General Corp. v. Grumman Systems Support Corp., 36 F.3d 1147 (1st Cir. 1994):** Considered as a lower-court decision; its incentive reasoning is taken seriously, and no motive-based presumption or duty to assist competitors is adopted.
+
+No precedent is overruled.
+
+## Law After Decision
+
+Effective April 27, 1999, a jury deciding whether a course of conduct involving both protected and unprotected inputs unlawfully maintains a monopoly in a service market is instructed to account for the owner's statutory right to exclude, 35 U.S.C. §154 and 17 U.S.C. §106, in deciding which conduct is unlawful and which losses it caused, once the owner identifies the protected work or invention and the acts within its rights. The statutes secure defined rights and give no general immunity from a proved Sherman Act violation; §271(d)(4) protects a refusal to license or use patent rights standing alone. The plaintiff keeps the burden of proving power and willful exclusion, or the attempt elements, with injury and causation, and the jury weighs restrictions on suppliers and resale, lawful alternatives, the practical importance of the protected inputs and evidence of pretext. Fraud in procurement, sham litigation and tying remain separate wrongs; proof of one is unnecessary for a challenge to independent commercial exclusion, and Professional Real Estate Investors remains the rule for a single suit. A charge that leaves a combined course of conduct without that distinction prejudices a party when a jury could find the broad policy exclusionary yet find that lawful refusals alone would have caused particular losses; the affected issues are then retried together unless clearly separable. No compulsory license follows, and a pure refusal unaccompanied by the wider conduct tried here is left for later decision. Eastman Kodak (1992) continues to govern at its stated scope.
+
+## Separate Writings
+
+**O'Connor, concurring in the judgment, joined by Scalia and Thomas.** They would vacate on the ground that ordinary protected refusals must be excluded from the predicate conduct altogether. The right to exclude and the protection of refusal in §271(d)(4) mean that a jury should be told that refusing to sell or license protected parts and diagnostics is not itself a ground of liability, and that only conduct beyond the owner's rights can be. Because the charge left such refusals available to the jury as predicate conduct, the judgment cannot stand. They join neither Part of the opinion of the Court and join none of the terms of remand.
+
+**Breyer, concurring in Part I and dissenting from Part II and the judgment.** He accepts the rule that the jury must account for the owner's right to exclude but would hold the omission harmless. The record covered a much wider policy than protected inputs: only 65 of thousands of parts were patented, the policy reached unprotected parts, and the parts manager had not considered patents. A jury properly charged would have found the policy exclusionary on that record, and he would affirm the Ninth Circuit's judgment. He joins no part of Part II.
+
+## Procedure After Action
+
+The judgment of the Ninth Circuit is vacated in the respects stated and the case is remanded to that court, which returns it to the district court. On remand the district court retries the affected liability, injury and damages issues together under an instruction that conforms to Part I, separating an issue only where its findings are clearly separable; tries used-equipment losses on renewed proof of a violation and of losses attributable to service exclusion; decides any request for an injunction on the renewed showing, and any order reaching protected inputs on the findings, that Part II states; and revisits fees with the resulting judgment. The repairers' §1 claims remain withdrawn, and the reversal of one repairer's damages stands. Supreme Court review is complete, subject to ordinary mandate procedures; no further Court event is prescribed.
+
+## Source Notes
+
+Eastman Kodak Co. v. Image Technical Services, Inc., 125 F.3d 1195 (9th Cir. 1997); 504 U.S. 451 (1992); 35 U.S.C. §§154 and 271(d)(4); 17 U.S.C. §106; Sherman Act §2, 15 U.S.C. §2; Clayton Act §4, 15 U.S.C. §15; 28 U.S.C. §§1254(1) and 2111; Fed. R. Civ. P. 61; Gasoline Products Co. v. Champlin Refining Co., 283 U.S. 494, 500 (1931); Data General Corp. v. Grumman Systems Support Corp., 36 F.3d 1147 (1st Cir. 1994). Review is on Kodak's petition from a judgment that leaves it subject to an adverse monetary judgment while proceedings continue below. The facts are those the Ninth Circuit reports. The objection to Instruction 27 on market share was waived and is outside review. Whether a pure refusal unaccompanied by the wider conduct tried here is itself actionable was not presented and is left open.
 
 ---
 

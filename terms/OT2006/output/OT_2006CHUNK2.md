@@ -6,7 +6,7 @@
 |---|---|---|---|
 | February 20, 2007 | Lawrence v. Florida | Merits decision | Dismissal of the federal habeas application as untimely stands. |
 | February 20, 2007 | Philip Morris USA v. Williams | Merits decision | The Supreme Court of Oregon must reconsider the punitive award. The compensatory judgment stands. |
-| February 20, 2007 | Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co. | Merits decision | The submitted bidding theory fails. The Ninth Circuit may consider any independent ground actually submitted and preserved that it previously left open. |
+| February 20, 2007 | Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co. | Merits decision | No recovery may rest on the submitted bidding charge. The courts below test harmlessness, examine the other asserted acts as submitted, preserved and viable, and decide whether a retrial on bidding is available. |
 | February 21, 2007 | Marrama v. Citizens Bank of Massachusetts | Merits decision | Conversion denied. The estate remains in Chapter 7. |
 | February 21, 2007 | Wallace v. Kato | Merits decision | Summary judgment ends the claim for detention before bindover. |
 | February 28, 2007 | Whorton v. Bockting | Merits decision | The Ninth Circuit must set aside relief on the *Crawford* ground. Any still-live, independently preserved claim may be considered. |
@@ -170,23 +170,30 @@ Merits decision, February 20, 2007
 
 #### Chronology and Posture
 
-Argued November 28, 2006. On certiorari to the Ninth Circuit. Ross-Simmons blamed the closing of its sawmill on Weyerhaeuser’s purchases of alder sawlogs in the Pacific Northwest. A jury awarded Ross-Simmons $26 million before trebling, and the Ninth Circuit upheld the verdict. Weyerhaeuser preserved its objection that the jury had to find both a production loss caused by the bidding and a dangerous probability of recovering that loss. The question is whether § 2 of the Sherman Act requires those findings when the alleged means of excluding a competing buyer is bidding up the price of inputs.
+Argued November 28, 2006. On certiorari to the Ninth Circuit. Ross-Simmons blamed the closing of its sawmill on Weyerhaeuser’s purchases of alder sawlogs in the Pacific Northwest. A jury found completed and attempted monopolization of the regional market for buying alder sawlogs and awarded Ross-Simmons $26 million before trebling. The district court denied Weyerhaeuser’s renewed motion for judgment as a matter of law and its alternative motion for a new trial. The Ninth Circuit sustained the attempt finding on the bidding theory and left Ross-Simmons’s other asserted acts, including supplier restrictions and misrepresentations, unexamined. Weyerhaeuser preserved its objection that the jury had to find both a production loss caused by the bidding and a dangerous probability of recovering that loss. The question is whether § 2 of the Sherman Act requires those findings when the alleged means of excluding a competing buyer is bidding up the price of inputs.
 
 All nine Justices participated at argument and at decision.
 
 #### Judgment
 
-**Vacated and remanded, 9–0.**
-
-**Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
-
-Ross-Simmons conceded that its predatory-bidding theory could not sustain the verdict if the two economic requirements applied. The award therefore falls insofar as it rests on that theory.
+| Component | Judgment | Supporting | Opposing |
+|---|---|---|---|
+| Two economic requirements, their application to the instruction and the vacatur | Vacated and remanded, 9–0. Both requirements apply to the bidding theory, and no recovery may rest on the submitted bidding charge. | Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts | None |
+| Directions for remand | Remanded on the stated directions, 7–2. The courts below test harmlessness, examine the other asserted acts as submitted, preserved and viable, and decide whether a retrial on bidding is available. | Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts | Justices Scalia and Thomas, who join the vacatur and would not leave a retrial on the bidding theory open |
 
 #### Opinions
 
-STEVENS, J., delivered the opinion for a unanimous Court. All nine Justices joined both elements of the rule, their application to the instruction, and the mandate.
+STEVENS, J., delivered the opinion of the Court. SCALIA, J., filed an opinion concurring in part and dissenting in part, in which THOMAS, J., joined.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead, both elements, their application to the instruction and the vacatur | Stevens | Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts agree in full. |
+| Signed lead, directions for remand | Stevens | Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. |
+| Opinion concurring in part and dissenting in part | Scalia | Justice Thomas joins. Both join the two elements and the vacatur and dissent from the directions that leave a retrial on the bidding theory open. |
 
 #### Holdings
+
+The opinion of the Court supplies both parts of the rule, their application to the instruction and the vacatur, and all nine Justices join them. Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts also join the directions for remand.
 
 ##### Loss on the buyer’s output
 
@@ -198,25 +205,39 @@ The rival must also prove a dangerous probability that the defendant could use i
 
 ##### The jury instruction
 
-The jury could impose liability if Weyerhaeuser bought more logs than it needed or paid more than necessary to keep Ross-Simmons from obtaining logs at a fair price. That instruction allowed a verdict without either required finding. Ross-Simmons argues that overbuying can raise its costs even when Weyerhaeuser does not sell lumber cheaply. It can, but the increase in a rival’s costs alone shows neither a loss on Weyerhaeuser’s output nor a means of recovering that loss at suppliers’ expense. Given Ross-Simmons’s concession, its submitted bidding theory fails. An independent means of exclusion would require its own factual and procedural basis.
+The jury could impose liability if Weyerhaeuser bought more logs than it needed or paid more than necessary to keep Ross-Simmons from obtaining logs at a fair price. That instruction allowed a verdict without either required finding. Ross-Simmons argues that overbuying can raise its costs even when Weyerhaeuser does not sell lumber cheaply. It can, but the increase in a rival’s costs alone shows neither a loss on Weyerhaeuser’s output nor a means of recovering that loss at suppliers’ expense. Ross-Simmons accepted that the charge was defective if the two requirements apply, so no recovery may rest on the submitted bidding charge. It disputed that its proof could not meet them and asked to try the claim under correct instructions. An independent means of exclusion would require its own factual and procedural basis.
+
+##### Directions for remand
+
+A verdict that rests on a charge omitting both required findings supports no recovery on that charge, and a claim that the error was harmless is tested against the whole charge, the findings and the damages basis. Judgment for insufficient evidence enters only on a ground properly raised in the trial motion and its renewal and absent a supported reason for retrial, and legally viable issues affected by prejudicial error, including intertwined damages, are retried.
+
+The Ninth Circuit’s reliance on bidding and the absence of an identified independent finding make harmlessness unlikely under Rule 61, because evidence sufficient for a lawful alternative would not show that the jury relied on it. Ross-Simmons’s other asserted acts, including supplier restrictions and misrepresentations, are examined only to the extent submitted, preserved and viable, and any independent defense to liability on those facts is assessed. *Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc.* requires a preverdict motion renewed after judgment for judgment on insufficient evidence, so a court checks each ground against the trial motion and its renewal before directing judgment. *Weisgram v. Marley Co.* and *Neely v. Martin K. Eby Construction Co.* permit judgment on a preserved motion when the record cannot sustain the verdict, after due consideration of the verdict winner’s supported new-trial grounds and fair opportunity. *Reeves v. Sanderson Plumbing Products, Inc.* governs the whole-record review that follows. A litigant with adequate notice and a full opportunity cannot obtain another trial merely by offering to improve its evidence. Withdrawal of a predatory-pricing instruction weighs against a claim of surprise but does not surrender a distinct objection to the remedy for error in the buying instruction. An acceptance that the charge was defective does not by itself foreclose a supported request for a new trial under correct instructions. The courts below decide whether withdrawal or waiver forecloses a new trial on bidding and whether the record and the presented grounds allow one. An award, a new trial or a final judgment follows only from those determinations.
 
 #### Precedent Treatment
 
 - *Brooke Group Ltd. v. Brown & Williamson Tobacco Corp.*, 509 U.S. 209 (1993). The Court extends its sacrifice and recoupment requirements from predatory selling to unilateral predatory bidding, adapting the loss comparison to the buyer’s output and the recovery inquiry to the input market. The reasonable-prospect formulation for primary-line price discrimination remains in its own statutory setting.
 - *Spectrum Sports, Inc. v. McQuillan*, 506 U.S. 447 (1993). The Court applies its requirement of anticompetitive conduct, specific intent and a dangerous probability of obtaining monopsony power to an attempt under § 2. That requirement concerns acquiring the power. Recovering a bidding loss through power over the purchase price is a separate showing, required for a completed offense and for an attempt alike when the alleged exclusion consists of unilateral bidding up of inputs.
 - *United States v. Grinnell Corp.*, 384 U.S. 563 (1966). The Court applies its requirement of actual power and its willful acquisition or maintenance through exclusion to monopsony power in a completed offense under § 2.
+- *Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc.*, 546 U.S. 394 (2006). The Court applies its requirement that a party seeking judgment for insufficient evidence raise the ground in a trial motion and renew it after judgment, and checks each ground against both motions before judgment is directed.
+- *Weisgram v. Marley Co.*, 528 U.S. 440 (2000). The Court applies its rule that an appellate court may direct judgment on a preserved motion when the record cannot sustain the verdict, with due consideration of the verdict winner’s supported new-trial grounds and fair opportunity to present them.
+- *Neely v. Martin K. Eby Construction Co.*, 386 U.S. 317 (1967). The Court applies its recognition of appellate judgment on a preserved motion and its safeguard that the verdict winner may assert new-trial grounds.
+- *Reeves v. Sanderson Plumbing Products, Inc.*, 530 U.S. 133 (2000). The Court applies its whole-record standard to any sufficiency determination the courts below make on the grounds that remain.
 
 #### Law After Decision
 
-A rival buyer pursuing a unilateral predatory-bidding claim under § 2 must establish both a bidding-induced loss on the defendant’s output and a dangerous probability of recoupment through below-competitive input prices. The showing turns on the defendant’s costs, revenues and prospective buyer power. A jury’s assessment of how many inputs the defendant needed or what price was fair cannot substitute for either finding.
+A rival buyer pursuing a unilateral predatory-bidding claim under § 2 must establish both a bidding-induced loss on the defendant’s output and a dangerous probability of recoupment through below-competitive input prices. The showing turns on the defendant’s costs, revenues and prospective buyer power. A jury’s assessment of how many inputs the defendant needed or what price was fair cannot substitute for either finding. A verdict resting in part on a charge that omitted both findings supports no recovery on that charge, and the courts below test any claim of harmlessness against the whole charge, the findings and the damages basis.
+
+#### Separate Opinions
+
+**Justice Scalia, concurring in part and dissenting in part. Justice Thomas joins.** Both join the two economic requirements, their application to the instruction and the vacatur. They would also hold that Ross-Simmons’s acceptance of the instructional defect and its withdrawal of a predatory-pricing instruction were deliberate trial choices, and they would not leave a new trial on the bidding theory open. *Unitherm* and *Weisgram* protect a party that preserved its objections, and a litigant who had notice and a full opportunity to try its case cannot obtain another trial by offering to improve its proof.
 
 #### Mandate, Remedy, and Stage
 
-The case returns to the Ninth Circuit, which may consider any independent ground actually submitted and preserved that it previously left open. Ross-Simmons’s conceded bidding theory cannot support further proceedings, and the jury’s rejection of its downstream monopolization theory stands.
+The Ninth Circuit, and the district court as the Ninth Circuit directs, apply the directions for remand to the remaining verdict, to Ross-Simmons’s other asserted acts and to the availability of a new trial on bidding, enter judgment or order the retrial that those determinations support, and revisit any fee award with the resulting judgment. The jury’s rejection of the downstream monopolization theory stands.
 
 #### Source Notes
 
-549 U.S. 312 (2007). Sherman Act § 2, 15 U.S.C. § 2. 411 F.3d 1030 (9th Cir. 2005) (instruction and judgment below). Brief for Respondent 49 and Transcript of Oral Argument 48–50, No. 05-381 (concession). Brief for the United States as Amicus Curiae Supporting Petitioner, No. 05-381 (buyer-side mechanism and independent exclusion theories).
+549 U.S. 312 (2007). Sherman Act § 2, 15 U.S.C. § 2. 411 F.3d 1030 (9th Cir. 2005) (instruction and judgment below). Brief for Respondent 49 and Transcript of Oral Argument 48–50, No. 05-381 (concession). Brief for the United States as Amicus Curiae Supporting Petitioner, No. 05-381 (buyer-side mechanism and independent exclusion theories). Fed. R. Civ. P. 50, 59 and 61.
 
 **End of entry: Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co., Merits decision, February 20, 2007.**
 

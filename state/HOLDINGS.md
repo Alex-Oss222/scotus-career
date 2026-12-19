@@ -14984,6 +14984,47 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 ### Patent counterclaims and the proper appellate circuit
 
+#### In re Independent Service Organizations Antitrust Litigation: CSU, L.L.C. v. Xerox Corporation (judgment below, 203 F.3d 1322)
+
+**Docket or dockets:** Federal Circuit No. 99-1323; District of Kansas MDL-1021; judgment below, 203 F.3d 1322; no Supreme Court docket supplied.
+**Decided:** June 4, 2001.
+
+##### Appellate jurisdiction over a plaintiff's antitrust action follows the plaintiff's well-pleaded claims
+
+**Holding:** Under 28 U.S.C. §1295(a)(1), the Federal Circuit hears an appeal only when the district court's jurisdiction rested in whole or in part on §1338, and that question turns on the claims in the plaintiff's well-pleaded complaint. A patent counterclaim, even a compulsory one that the district court has adjudicated, does not supply the §1338 basis, and a copyright or trademark claim alone falls within the statute's express exception, so the Federal Circuit had no jurisdiction over this appeal from an antitrust action whose complaint pleads no patent claim.
+
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer; seven direct votes. Ginsburg, joined by O'Connor, dissents: an adjudicated compulsory patent counterclaim supplies §1338 jurisdiction, and the Court should reach the question presented.
+
+**Material application:** CSU pleaded antitrust claims, and the reported proceedings show no patent claim by CSU and no amendment adding one. Xerox's patent counterclaim was adjudicated on liability, but it belongs to the defendant, and a defendant's answer cannot choose the appellate tribunal. Coordination in multidistrict proceeding No. 1021 adds no patent claim to CSU's action. A counterclaim is an affirmative claim and an independent controversy, a principle that decides whether a court may hear the claim and not which court of appeals hears the appeal.
+
+**Limits and questions not reached:** The Court examines the Federal Circuit's appellate power before the question on which review was granted and adds no wider order of threshold questions. The rule applies §1295(a)(1) to an action begun in 1994. A plaintiff's amended complaint adding a patent claim is not presented, and the Court decides no consequence of one. Patent validity, infringement, misuse and the antitrust merits are outside this decision, which announces no antitrust standard for exclusion in replacement-parts and service markets.
+
+**Treatment of earlier authority:**
+
+- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: applied; the plaintiff's well-pleaded complaint identifies the §1338 source for the Federal Circuit's appellate jurisdiction.
+- Cardinal Chemical Co. v. Morton International, Inc., 508 U.S. 83: remains intact; a counterclaim's independent controversy decides whether the claim may be heard, not which court of appeals hears the appeal.
+- Citizens for a Better Environment v. Steel Co., June 2, 1997: applied; contested jurisdiction is examined before the contested merits, here the Federal Circuit's appellate power.
+- Aerojet-General Corp. v. Machine Tool Gesellschaft, 895 F.2d 736 (Fed. Cir. 1990) (en banc): the Federal Circuit's rule that a compulsory patent counterclaim supports its appellate jurisdiction is rejected; its concern for uniform patent law cannot replace the statute's reference to the plaintiff's claims.
+
+##### The timely appeal is vacated and transferred under §1631, limited to claims finally appealable when noticed
+
+**Holding:** A court of appeals without jurisdiction over a timely appeal does not dismiss it but vacates any judgment it entered, and the appeal is transferred under 28 U.S.C. §1631 to the court that could have heard it when noticed, which treats it as noticed there on its original date. Transfer reaches only claims finally appealable when noticed; any portion not final then is dismissed without prejudice.
+
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer; seven direct votes for this holding and the remand instructions. Ginsburg, joined by O'Connor, dissents from the transfer disposition.
+
+**Material application:** The District of Kansas lies within the Tenth Circuit, which hears appeals from its final decisions under §§1291 and 1294(1), and the reported proceedings show no objection to the timeliness of the notice. CSU noticed its appeal to the Federal Circuit in reliance on that court's en banc Aerojet rule; reliance does not create jurisdiction, but it supports good faith, and dismissal would needlessly endanger a timely appeal. Xerox's patent liability determination, with damages outstanding, is outside the transfer: a ruling that resolves liability while leaving relief outstanding is not a final decision on the claim, Rule 54(b) certification cannot make an unfinished claim final, and §1292(c)(2) presupposes a case that would otherwise be appealable to the Federal Circuit.
+
+**Limits and questions not reached:** The Court decides no question of patent validity, infringement or misuse and no antitrust question. The antitrust standard for the transferred appeal is not announced; the Tenth Circuit decides it under the Sherman Act, the Court's antitrust precedents and the statutory protections of patents and copyrights.
+
+**Operative remedy or transition:** The Federal Circuit's judgment is vacated for want of appellate jurisdiction, 7–2, and the case is remanded with instructions to transfer the timely appeal of the completed antitrust and copyright judgments to the Tenth Circuit under §1631, with the original notice date preserved. Before transfer the Federal Circuit confirms what the January 1999 entry of judgment and its Rule 54(b) certification cover. Any portion not final when noticed, including the patent liability determination, is dismissed without prejudice, and Xerox's access to a court of appeals for that determination awaits final judgment. The District of Kansas judgments remain in place.
+
+**Treatment of earlier authority:**
+
+- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: applied; its course of vacating a court of appeals' judgment entered without jurisdiction and directing transfer is followed.
+- Liberty Mutual Insurance Co. v. Wetzel, 424 U.S. 737: applied; a ruling that resolves liability while leaving relief outstanding is not a final decision on the claim, and Rule 54(b) certification cannot make it one.
+- Reiter v. Cooper, 507 U.S. 258: applied for Rule 54(b)'s operation on a separable claim.
+- Aerojet-General Corp. v. Machine Tool Gesellschaft, 895 F.2d 736 (Fed. Cir. 1990) (en banc): reliance on its rule supports good faith and transfer.
+
 #### Holmes Group, Inc. v. Vornado Air Circulation Systems, Inc., 535 U.S. 826
 
 **Docket or dockets:** No. 01-408.
@@ -14991,7 +15032,7 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 ##### Whether a compulsory patent counterclaim supplies the specialized arising-under jurisdiction
 
-**Holding:** Under the then-operative 28 U.S.C. §§1295(a)(1) and 1338(a), a patent counterclaim alone, including a compulsory counterclaim, does not make an action arise under patent law when the plaintiff's well-pleaded complaint supplies no patent-law basis. The Federal Circuit therefore lacks the asserted specialized jurisdiction over this nonpatent Rule 54(b) judgment; that conclusion does not eliminate the district court's independent jurisdiction over Holmes's federal trade-dress action.
+**Holding:** Under the then-operative 28 U.S.C. §§1295(a)(1) and 1338(a), as the Court applied them in CSU v. Xerox (decided June 4, 2001), a patent counterclaim alone, including a compulsory counterclaim, does not make an action arise under patent law when the plaintiff's well-pleaded complaint supplies no patent-law basis, and a stayed counterclaim that no court has adjudicated is no stronger. The Federal Circuit therefore lacks the asserted specialized jurisdiction over this nonpatent Rule 54(b) judgment; that conclusion does not eliminate the district court's independent jurisdiction over Holmes's federal trade-dress action.
 
 **Proposition-level authority:** Part I of Stone-Zsela's opinion of the Court, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer, commands seven votes for the rule and application. O'Connor and Ginsburg agree with jurisdictional vacatur on the distinct ground described in their separate writing.
 
@@ -14999,7 +15040,8 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 **Treatment of earlier authority:**
 
-- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: its well-pleaded-claim analysis is extended to exclude a counterclaim-only patent basis; its transfer remedy is applied, with its actual-amendment reservation retained.
+- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: its well-pleaded-claim analysis, applied to compulsory counterclaims in CSU v. Xerox, excludes a counterclaim-only patent basis here; its transfer remedy is applied, with its actual-amendment reservation retained.
+- CSU, L.L.C. v. Xerox Corporation, decided June 4, 2001: its holding that a compulsory patent counterclaim does not make an antitrust action rest on §1338 for the appellate allocation is applied to a stayed counterclaim that no court has adjudicated.
 - Cardinal Chemical Co. v. Morton International, Inc., 508 U.S. 83: its independent-counterclaim and continuing-controversy holdings remain intact; they do not establish this specialized jurisdictional source.
 - TrafFix Devices, Inc. v. Marketing Displays, Inc.: its functionality rule is neither reached nor altered; substantive trade-dress law cannot supply missing appellate authority.
 
@@ -15009,10 +15051,11 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 **Proposition-level authority:** Part II of Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer, supplies nine votes for this rule, its application and the definite transfer mandate.
 
-**Limits and questions not reached:** The receiving court could hear the timely Rule 54(b) appeal under §§1291 and 1294(1). The substantial circuit precedent supporting the mistaken forum choice, absence of established abusive notice, and preservation of a timely appeal satisfy the interest of justice here; not every misdirected appeal necessarily qualifies. The Federal Circuit must transfer with the original notice date preserved. Vacatur and transfer do not affirm or reverse the district judgment for purposes of its separate conditional order.
+**Limits and questions not reached:** The receiving court could hear the timely Rule 54(b) appeal under §§1291 and 1294(1). The substantial circuit precedent supporting the mistaken forum choice, absence of established abusive notice, and preservation of a timely appeal satisfy the interest of justice here; not every misdirected appeal necessarily qualifies. Good faith is measured when Vornado chose its forum, even though CSU v. Xerox rejected that circuit interpretation while the Federal Circuit appeal was pending. The Federal Circuit must transfer with the original notice date preserved. Vacatur and transfer do not affirm or reverse the district judgment for purposes of its separate conditional order.
 
 **Treatment of earlier authority:**
 
+- CSU, L.L.C. v. Xerox Corporation, decided June 4, 2001: its course of vacatur and §1631 transfer for a timely appeal is followed.
 - Rivet v. Regions Bank of Louisiana, decided February 24, 1998: its insistence on an actual jurisdictional source is applied without treating an affirmative counterclaim as merely a defense.
 - Caterpillar Inc. v. Lewis, decided December 10, 1996: distinguished because it preserves a judgment after actual jurisdiction arose; convenience or consent supplies no comparable authority here.
 
@@ -116995,7 +117038,7 @@ Equipment competition remains relevant evidence.
 
 **Proposition-level authority:** Blackmun's opinion, joined by Stone, White, Stevens, Kennedy and Souter; six Justices.
 
-**Current-force modification:** CSU, L.L.C. v. Xerox Corporation, June 4, 2001, resolves the previously open patent and copyright defense to a supported monopoly-maintenance claim. Protected exclusion retains substantial justificatory force but supplies no conclusive defense or exhaustive fraud, sham-litigation, tying, unlawful-acquisition or beyond-grant prerequisite. Kodak's distinct power, unlawful-conduct and injury requirements remain; no duty to supply rivals or finding of liability follows.
+**Current-force modification:** Eastman Kodak Co. v. Image Technical Services, Inc., 125 F.3d 1195 (judgment below), April 27, 1999, states how the statutory rights of a patent or copyright owner bear on a supported monopoly-maintenance claim tried to a jury: when the challenged conduct involves both protected and unprotected inputs, the jury is instructed to account for the owner's statutory right to exclude in deciding which conduct is unlawful and which losses it caused, once the owner identifies the protected work or invention and the acts within its rights. Protected exclusion gives no general immunity from a proved Sherman Act violation, and fraud in procurement, sham litigation and tying are distinct wrongs that need not be proved to challenge independent commercial exclusion. Kodak's distinct power, unlawful-conduct and injury requirements remain; no duty to supply rivals or finding of liability follows.
 
 **Material application:** The quality explanation must be tested against self-service exceptions and independent-service evidence; the inventory explanation against evidence that parts needs do not depend on the service provider; and free-riding claims against the restrictions' operation and alternative-supply obstacles. Kodak may prove legitimate reasons and defeat liability.
 
@@ -117005,7 +117048,7 @@ Equipment competition remains relevant evidence.
 
 **Treatment of earlier authority:** *Grinnell*, 384 U.S. 563, distinguishes unlawful maintenance from lawful success. *Aspen Skiing Co. v. Aspen Highlands Skiing Corp.*, 472 U.S. 585, makes exclusion and business justification material without creating a universal supply duty. *Brunswick Corp. v. Pueblo Bowl-O-Mat, Inc.*, 429 U.S. 477, retains the distinct antitrust-injury requirement. *Holmes v. Securities Investor Protection Corp.*, March 24, 1992, retains its RICO directness and SIPA holdings without deciding these Sherman Act elements or injury.
 
-**Later-authority backlinks:** CSU, L.L.C. v. Xerox Corporation, June 4, 2001 — patent and copyright exclusion as defenses to maintenance of monopoly power in a distinct service market.
+**Later-authority backlinks:** Eastman Kodak Co. v. Image Technical Services, Inc., 125 F.3d 1195 (judgment below), April 27, 1999 — the instruction on the owner's statutory right to exclude when conduct challenged as monopoly maintenance in a distinct service market involves protected and unprotected inputs, and prejudice and remand after trial.
 
 ### Attempted monopolization and legally defective verdict grounds
 
@@ -117577,48 +117620,52 @@ For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third
 
 ### Patent and copyright exclusion in service-market monopolization
 
-#### In re Independent Service Organizations Antitrust Litigation: CSU, L.L.C. v. Xerox Corporation
+#### Eastman Kodak Co. v. Image Technical Services, Inc., 125 F.3d 1195 (judgment below)
 
-**Docket or dockets:** Federal Circuit No. 99-1323; District of Kansas MDL-1021; judgment below, 203 F.3d 1322.
-**Decided:** June 4, 2001.
+**Docket or dockets:** No. 97-1298. Judgment below, 125 F.3d 1195 (9th Cir. 1997).
+**Decided:** April 27, 1999.
 
-##### Patent exclusion and monopoly maintenance
+##### A jury deciding whether conduct involving protected and unprotected inputs unlawfully maintains a service monopoly must be instructed to account for the owner's statutory right to exclude
 
-**Holding:** A valid patent and unilateral refusal to supply protected parts neither establish monopolization nor conclusively defeat a supported claim that control of those inputs maintains monopoly power in a distinct service market. Without an additional prerequisite of procurement fraud, sham litigation or illegal tying, the plaintiff must prove relevant-market power, unlawful acquisition or maintenance, competitive injury and causation; lawful statutory exclusion and returns on invention retain substantive justificatory force.
+**Holding:** When a plaintiff challenges as unlawful maintenance of a service monopoly a course of conduct that involves both protected and unprotected inputs, the jury must be instructed to account for the owner's statutory right to exclude, 35 U.S.C. §154 and 17 U.S.C. §106, in deciding which conduct is unlawful and which losses it caused, once the owner identifies the protected work or invention and the acts within its rights; the plaintiff keeps the burden of proving monopoly power and willful exclusion, or the attempt elements, with injury and causation. Section 271(d)(4) protects a refusal to license or use patent rights standing alone and is no general immunity from a proved Sherman Act violation, and a pure refusal unaccompanied by the wider conduct is not decided.
 
-**Proposition-level authority:** Stevens's opinion of the Court, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer, supplies six direct votes for this proposition and the bounded remand. O'Connor, Scalia and Thomas dissent.
+**Proposition-level authority:** Part I of Stevens's opinion of the Court, joined in full by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six direct votes. O'Connor, joined by Scalia and Thomas, concurs in the judgment on a ground the Court does not adopt and joins neither Part.
 
-**Material application:** The asserted aftermarket must rest on actual substitutes and constraints. End-user sales, selective verification, alternate-supply barriers and service effects require assessment; none establishes a violation. Statutory exclusion is a substantive legal entitlement, and an antitrust market boundary alone does not show conduct outside the patent grant. Quality, inventory, support, innovation returns and supported efficiencies remain relevant.
+**Material application:** A patent carries the right to exclude others from making, using, selling or importing the invention, and a copyright carries the exclusive rights listed in 17 U.S.C. §106. The right does not end at the boundary of a second market, so an owner's exercise of it keeps its protection although its effects are felt in service. Fraud in procurement, sham litigation and tying are distinct wrongs; a repairer challenging independent commercial exclusion need prove none of them, and the owner obtains the instruction by identifying the protected work or invention and the acts within its rights, without proving again that exclusive rights serve the public. The jury weighs restrictions on suppliers and on resale, the lawful alternatives open to independent repairers and the practical importance of the protected inputs. Evidence of pretext may discredit a claimed quality justification, and dislike of competitors or a failure to think about patents cannot extinguish a valid right.
 
-**Limits and questions not reached:** Refusal, hostility to competitors, injury to CSU and a service-market label are insufficient. Competent documents, testimony and actual conduct can establish or defeat the elements; there is no universal econometric-study prerequisite. No general duty to assist rivals arises. Patent validity and infringement remain outside the accepted question.
-
-**Treatment of earlier authority:**
-
-- Eastman Kodak Co. v. Image Technical Services, Inc.: applies the distinct power, conduct and justification inquiries and its fact-supported aftermarket rule; the patent and copyright defense left open there is now resolved. Its tying holding creates no tying claim here.
-- United States v. Grinnell Corp.: preserves monopoly power and unlawful acquisition or maintenance as distinct requirements, with superiority, business acumen and accident outside the offense.
-- Aspen Skiing Co. v. Aspen Highlands Skiing Corp.: applies scrutiny of actual exclusion and business justification without a general duty to supply competitors.
-- Professional Real Estate Investors, Inc. v. Columbia Pictures Industries, Inc.: preserves its objectively-baseless-litigation prerequisite for the sham petitioning theory it addressed; that rule is not transplanted as immunity for commercial refusal.
-- TrafFix Devices, Inc. v. Marketing Displays, Inc.: its expired-patent functionality and trade-dress holding remains intact and supplies no disposition of valid patent or copyright exclusion here.
-
-**Later-authority backlinks:** Monsanto Co. v. McFarling, Federal Circuit Nos. 03-1177 and 03-1228, April 19, 2005, extends rejection of conclusive patent-scope immunity to the presented §1 tying defense while retaining that offense’s own elements and substantial patent justification. CSU’s §2 holding remains unchanged.
-
-##### Copyright justification and the required remand
-
-**Holding:** Copyright's exclusive rights provide a substantial justification for refusing protected manuals or diagnostic-software access, but do not conclusively defeat an objectively supported monopoly-maintenance claim merely because unlawful acquisition or extension beyond the copyright grant is absent. The same ordinary monopolization burdens apply; subjective pretext, rival injury or refusal alone cannot rebut the statutory justification, and every eventual remedy must fit a proved violation and causal injury while preserving lawful protected returns insofar as compatible with curing that violation.
-
-**Proposition-level authority:** Stevens's opinion of the Court, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer, supplies six direct votes for this proposition and the bounded remand. O'Connor, Scalia and Thomas dissent.
-
-**Material application:** The lower court treated copyright exclusion as presumptively justified and limited rebuttal to unlawful acquisition or extension beyond the grant. The Court preserves the justification's substance but removes that conclusive limitation. Protected rights, challenged conduct, competitive mechanism and supporting evidence must be identified separately.
-
-**Limits and questions not reached:** Actual market definition, durable power, unlawful exclusion, causation, antitrust injury and lawful relief remain to be established. Copyright ownership and infringement are outside review. No final misuse ruling follows; any consequence of removal of the lower court's patent-scope predicate requires its own preserved ground. Temporary settlement access establishes neither liability nor a right to forced access.
-
-**Operative remedy or transition:** The affected patent- and copyright-based antitrust summary judgments are vacated. Renewed summary judgment remains available on a supported failure of proof or lawful-exclusion ground. The mandate orders no discovery, hearing, trial, damages, parts supply or software license.
+**Limits and questions not reached:** The incentive reasoning of Data General is taken seriously, but the Court adopts no presumption from motive and no duty to assist competitors, and no compulsory license follows. Eastman Kodak (1992) settled neither a conclusive right to withhold inputs nor a duty to license. A pure refusal unaccompanied by the wider conduct tried here is left for later decision. The objection to Instruction 27 on market share was waived and is outside review.
 
 **Treatment of earlier authority:**
 
-- California Dental Association v. Federal Trade Commission: applies restraint-specific consideration of effects and substantial explanations; no automatic full-market study or motive-only test follows.
-- NYNEX Corp. v. Discon, Inc.: preserves the distinction between injury to one supplier and injury to the competitive process; its section 1 categories are not converted into a new section 2 exemption.
-- Brunswick Corp. v. Pueblo Bowl-O-Mat, Inc.: preserves the independent antitrust-injury requirement.
+- Eastman Kodak Co. v. Image Technical Services, Inc., 504 U.S. 451, June 8, 1992: preserved at its stated scope; its four holdings and the affirmance of the reversal of summary judgment stand, and it creates no automatic patent or brand monopoly and no universal duty to deal. This decision adds the rule for instructing a jury on protected and unprotected inputs.
+- United States v. Grinnell Corp., 384 U.S. 563 (1966): applied; the repairers keep the burden of proving monopoly power and willful exclusion, distinguished from growth through a superior product, business acumen or historic accident.
+- Aspen Skiing Co. v. Aspen Highlands Skiing Corp., 472 U.S. 585 (1985): applied; the character of the exclusion and the business explanation are material, and no general duty to assist competitors follows.
+- Spectrum Sports, Inc. v. McQuillan, 506 U.S. 447, January 25, 1993: applied; the attempt elements remain independent.
+- Professional Real Estate Investors, Inc. v. Columbia Pictures Industries, Inc., 508 U.S. 49, May 3, 1993: preserved; it remains the rule for a single suit, and fraud in procurement, sham litigation and tying are separate wrongs, proof of one being unnecessary for a challenge to independent commercial exclusion.
+- Data General Corp. v. Grumman Systems Support Corp., 36 F.3d 1147 (1st Cir. 1994): considered as a lower-court decision; its incentive reasoning is taken seriously, and no motive-based presumption or duty to assist competitors is adopted.
+
+**Later-authority backlinks:** Monsanto Co. v. McFarling, Federal Circuit Nos. 03-1177 and 03-1228, April 19, 2005, applies the same separation of the right to exclude from a proved Sherman Act violation (lawful exclusion is weighed, and §271(d)(4) is no general immunity) to the presented §1 tying defense while retaining that offense’s own elements and substantial patent justification. This decision's instruction rule remains unchanged.
+
+##### The omission of the instruction affected substantial rights, and the affected liability, injury and damages issues are retried
+
+**Holding:** A charge that leaves a combined course of conduct without any distinction between protected and unprotected exclusion affects substantial rights, 28 U.S.C. §2111 and Fed. R. Civ. P. 61, when a jury could rationally find the broad policy exclusionary yet find that lawful refusals alone would have caused particular losses; the affirmance of both §2 liability determinations, of the remaining damages, of the dependent fee entitlement and of the permanent injunction is vacated, and the affected liability, injury and damages issues are retried together unless particular findings are clearly separable. An injunction on retrial requires a renewed showing of threatened injury, present ability to comply and necessity, and an order reaching protected inputs requires findings explaining why narrower relief fails, with terms and duration tied to the harm.
+
+**Proposition-level authority:** Part II of Stevens's opinion of the Court, joined in full by Stone-Zsela, Kennedy, Souter and Ginsburg; five direct votes. Breyer joins Part I and dissents from Part II and the judgment. O'Connor, joined by Scalia and Thomas, concurs in the judgment and joins none of the terms of remand.
+
+**Material application:** Instruction 28 lacked the express recognition of Kodak's lawful exercise of its rights that Kodak sought, and Instruction 37 in effect withdrew that defense once the jury found misuse of power over parts. The court of appeals stressed that only 65 of thousands of parts were patented, that Kodak's policy reached unprotected parts and that the parts manager had not considered patents; that is substantial evidence for the repairers. But the court of appeals also accepted that reliable access to the full range of parts mattered to servicing, and a single indispensable part can prevent servicing from being completed; to the extent protected material was indispensable, Kodak's copyrighted diagnostics further weaken any inference drawn from counting parts. A jury could rationally find the broad policy exclusionary yet find that lawful refusals alone would have caused particular losses, and the charge gave it no means to tell them apart. The breadth of the policy does not make the error harmless; it is why the jury needed that means. The instruction need not take the form Kodak requested.
+
+**Limits and questions not reached:** Neither the rejection of a generic investment justification nor an appellate prediction about motive answers the question of prejudice. Removing an unlawful restraint on independent suppliers might suffice; no order to supply all parts follows automatically.
+
+**Operative remedy or transition:** The Ninth Circuit's affirmance of both §2 liability determinations, of the remaining damages, of the dependent fee entitlement and of the permanent injunction is vacated, 8–1 on the judgment, and its reversal of one repairer's damages stands. The case is remanded through the Ninth Circuit to the district court for retrial of the affected liability, injury and damages issues together under an instruction conforming to Part I, unless particular findings are clearly separable. Used-equipment losses may be recovered only on renewed proof of a violation and of losses attributable to service exclusion, and the repairers' §1 claims stay withdrawn. Fees are revisited with the resulting judgment.
+
+**Treatment of earlier authority:**
+
+- Spectrum Sports, Inc. v. McQuillan, 506 U.S. 447, January 25, 1993: applied to scrutiny of the route taken to judgment, without an automatic retrial rule.
+- Gasoline Products Co. v. Champlin Refining Co., 283 U.S. 494 (1931): applied; the affected issues are retried together unless clearly separable.
+
+##### Authority of the judgment and the concurrence in the judgment
+
+**Authority of the judgment:** Eight Justices join the judgment of vacatur: Stone-Zsela, Stevens, Kennedy, Souter and Ginsburg on the terms of Parts I and II, and O'Connor, Scalia and Thomas on a separate ground. Breyer accepts the rule of Part I but would hold the omission harmless because the record covered a much wider policy than protected inputs, and he dissents from Part II and the judgment. O'Connor, joined by Scalia and Thomas, would vacate on the ground that ordinary protected refusals must be excluded from the predicate conduct altogether: the right to exclude and §271(d)(4) mean that a jury should be told that refusing to sell or license protected parts and diagnostics is not itself a ground of liability, so that a charge leaving such refusals with the jury as predicate conduct cannot stand. That ground is not part of the Court's reasoning, and those three Justices join neither Part. Each controlling Part rests on its stated direct votes.
 
 ### Withdrawal of software interface support and monopoly maintenance
 
@@ -117629,25 +117676,25 @@ For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third
 
 ##### When withdrawal of support for a previously disclosed interface can maintain an operating-system monopoly
 
-**Holding:** A platform monopolist that induces developers to invest in a disclosed interface and times its withdrawal of support to impair a feasible source of competitive entry or expansion may violate Sherman Act §2. The independent exclusion must materially help maintain monopoly power in the charged market, and a private plaintiff must show injury flowing from that impairment. A prior profitable sale, a quantified sacrifice of immediate revenue and a fraudulent promise at disclosure are unnecessary to this theory.
+**Holding:** A platform monopolist that induces developers to invest in a disclosed interface and times its withdrawal of support to impair a feasible source of competitive entry or expansion may violate Sherman Act §2. The independent exclusion must materially help maintain monopoly power in the charged market, and a private plaintiff must show injury flowing from that impairment. A prior profitable sale, a quantified sacrifice of immediate revenue and a fraudulent promise at disclosure are unnecessary to this theory. The factfinder compares the actual sequence with the supported commercial course competition likely would have taken absent the challenged inducement and timing, and must address plausible explanations under which the same power would have survived. That comparison may consider early notice or nondisclosure before engineering commitments and whether a viable fallback would have been ready sooner. A feasible threat need not have been more likely than not to displace the operating system, but impairment of the competitive constraint and contribution to maintaining power must be shown by a preponderance.
 
 **Proposition-level authority:** Opinion of the Court by Stone-Zsela, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
 
-**Limits and questions not reached:** The platform owner ordinarily chooses its design and whether to help a rival. Favoring its own application, delaying a rival’s launch or causing lost application sales alone cannot establish impairment of operating-system competition.
+**Limits and questions not reached:** The platform owner ordinarily chooses its design and whether to help a rival. Favoring its own application, delaying a rival’s launch or causing lost application sales alone cannot establish impairment of operating-system competition. A profit earned by impairing a distinct threat to the platform cannot itself justify the impairment, but genuine compatibility, reliability and innovation benefits count throughout. Continued support is a permissible comparator only if the evidence shows that, absent the challenged exclusion, ordinary profitable cooperation probably would have continued. A false explanation given too late to affect any choice supplies no independent causal link.
 
-**Treatment of earlier authority:** *Grinnell* requires exclusionary maintenance of monopoly power. *Eastman Kodak* directs attention to actual constraints on that power. *Aspen Skiing* treats past profitable dealing and a short-term sacrifice as evidence of exclusion. *Trinko* and *CSU v. Xerox* preserve ordinary choices about supplying aid and intellectual property while permitting proof of independently exclusionary conduct. *linkLine* gives a rival no protected margin or entitlement to wholesale assistance absent a duty to deal.
+**Treatment of earlier authority:** *Grinnell* requires exclusionary maintenance of monopoly power. *Eastman Kodak* (1992) directs attention to actual constraints on that power. *Aspen Skiing* treats past profitable dealing and a short-term sacrifice as evidence of exclusion. *Trinko* and *Eastman Kodak* (1999) preserve ordinary choices about supplying aid and intellectual property while permitting proof of independently exclusionary conduct; *Eastman Kodak* (1999) also requires a jury to account for legitimate intellectual-property choices in deciding which conduct is unlawful and which losses it caused. *linkLine* gives a rival no protected margin or entitlement to wholesale assistance absent a duty to deal.
 
 ##### Whether Novell produced sufficient evidence of monopoly maintenance and resulting injury for a new trial
 
-**Holding:** Viewed in Novell’s favor under Rule 50, the evidence permitted a jury to find that a timely office suite usable across platforms could have reduced users’ cost of switching operating systems, and that Novell’s applications and middleware could have drawn developers to interfaces usable outside Windows. The jury could find that the loss of those opportunities helped preserve Windows’ monopoly and injured Novell.
+**Holding:** Under Rule 50 and *Reeves* the court takes the supported inferences for Novell and may not choose among supportable accounts. The jury could not reach a verdict, so no verdict exists to reinstate and the renewed motion tests sufficiency. Viewed in Novell’s favor, the evidence permitted a jury to find that a timely office suite usable across platforms could have reduced users’ cost of switching operating systems, and that Novell’s applications and middleware could have drawn developers to interfaces usable outside Windows. The jury could find that the loss of those opportunities helped preserve Windows’ monopoly and injured Novell.
 
 **Proposition-level authority:** The same six Justices joined Stone-Zsela’s opinion on sufficiency and the new trial.
 
-**Material application:** PerfectFit’s 1,555 interfaces, more than 1,000 developer partners, Microsoft’s assessment of AppWare and the roughly nine-month delay supported those inferences. Continued access to unsupported calls, alternative designs, Novell’s engineering choices, its earlier sales decline and the lack of a second-platform release could support a different finding about what would have happened with continued support.
+**Material application:** PerfectFit’s 1,555 interfaces, more than 1,000 developer partners, Microsoft’s assessment of AppWare and the roughly nine-month delay supported those inferences. Continued access to unsupported calls, alternative designs, Novell’s engineering choices, its earlier sales decline and the lack of a second-platform release could support a different finding about what would have happened with continued support. The contested exclusion is the timed impairment after developers invested, and delay of the very product that threatened the constraint can be the instrument of exclusion.
 
-**Operative remedy or transition:** The Court reversed judgment as a matter of law for Microsoft and ordered a new trial solely on the surviving operating-system monopoly-maintenance claim. Liability, causal injury and any damages remain for proof.
+**Operative remedy or transition:** The Court reversed judgment as a matter of law for Microsoft and ordered a new trial solely on the surviving operating-system monopoly-maintenance claim. Liability, causal injury and any damages remain for proof. Novell must prove the incremental delay, its effect on operating-system competition and monopoly maintenance, and antitrust injury attributable to the exclusion, and the jury considers the product-design and independent-cause evidence. Damages require proof of the loss attributable to the exclusion, measured against the supported comparator, not against the best support Microsoft could have given or the launch delay of about nine months, and losses from unrelated engineering choices are not charged to Microsoft.
 
-**Treatment of earlier authority:** *United States v. Microsoft* recognizes that the availability of applications can impede entry by other operating systems. *FTC v. Rambus* requires comparison with a supported account of competition absent the challenged conduct, including explanations under which the defendant would have retained its power.
+**Treatment of earlier authority:** *United States v. Microsoft* decided software tying and the disqualification of the trial judge; for the role of applications in protecting an operating-system position it supplies background and an analogy, and each mechanism here rests on the trial record. *FTC v. Rambus* requires comparison with a supported account of competition absent the challenged conduct, including explanations under which the defendant would have retained its power. *Reeves v. Sanderson Plumbing Products* requires Rule 50 review of the whole record, with the supported inferences drawn for the party opposing judgment and no choice among supportable accounts.
 
 ### Customer licensing restraints and independent predatory-pricing claims
 
@@ -117662,9 +117709,9 @@ For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third
 
 **Proposition-level authority:** Ginsburg’s opinion on the independent-exclusion rule, joined by Kennedy, Breyer, Sotomayor, Kagan and Stone-Zsela (six).
 
-**Limits and questions not reached:** A platform may charge for additional seats and ordinarily need not assist a competing product. The absence of prior approval for SoftXpand bears on a claimed duty to supply it, while the competitive effect of the license on customers presents a distinct question.
+**Limits and questions not reached:** A platform may charge for additional seats and ordinarily need not assist a competing product. The owner’s defined statutory rights to exclude reach the use of a licensed copy, not conditions on customers’ purchases from other firms, and ownership is no conclusive justification for a restriction on customers. Genuine licensing and support costs can justify a restriction, but threats extending to unrelated products may exceed what those costs explain. The absence of prior approval for SoftXpand bears on a claimed duty to supply it, while the competitive effect of the license on customers presents a distinct question.
 
-**Treatment of earlier authority:** *Grinnell* and *Spectrum Sports* supply the respective elements of completed and attempted monopolization. *Trinko* and *Novell* distinguish demands for a monopolist’s assistance from independent impairment of a competitive constraint. *CSU v. Xerox* preserves legitimate intellectual-property justifications, and *United States v. Microsoft* distinguishes customer and distribution restrictions from superior product design.
+**Treatment of earlier authority:** *Grinnell* and *Spectrum Sports* supply the respective elements of completed and attempted monopolization. *Trinko* and *Novell* distinguish demands for a monopolist’s assistance from independent impairment of a competitive constraint. *Eastman Kodak* (1999) recognizes the owner’s defined rights to exclude and gives no conclusive immunity to a restriction on customers. *United States v. Microsoft* informs the inquiry only by analogy, distinguishing customer and distribution restrictions from superior product design.
 
 ##### Whether Microsoft’s alleged restraints on SoftXpand customers could be dismissed solely as a refusal to deal
 
@@ -117676,17 +117723,65 @@ For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third
 
 **Operative remedy or transition:** The federal nonprice dismissal was vacated for reconsideration on independent grounds. The Washington §19.86.040 claim, New York Donnelly Act claim and tortious-interference claim return insofar as each dismissal depended on the federal ruling (6–3, the five plus Stone-Zsela). An agreement remains necessary under the Donnelly Act, and the interference claim remains subject to its own elements and defenses. All nine left intact independent state grounds, including dismissal under Washington §19.86.020 for failure to show capacity to deceive a substantial portion of the public or a per se unfair practice on the grounds pleaded. Count X for unfair competition was outside the appeal.
 
-**Treatment of earlier authority:** *Twombly* and *Iqbal* require facts supporting a plausible inference, drawing reasonable inferences for the plaintiff. *FTC v. Rambus* requires impairment of a competitive constraint beyond lost sales to a rival. *Eastman Kodak* directs examination of substitutes and switching costs.
+**Treatment of earlier authority:** *Twombly* and *Iqbal* require facts supporting a plausible inference, drawing reasonable inferences for the plaintiff. *FTC v. Rambus* requires impairment of a competitive constraint beyond lost sales to a rival. *Eastman Kodak* (1992) directs examination of substitutes and switching costs.
 
-##### Whether a retail bundle comparison adequately pleads an independent predatory-pricing claim
+##### Whether the separate price dismissal fell within the question presented on the customer license
 
-**Holding:** A predatory-pricing claim under §2 requires a plausible allegation of pricing below an appropriate measure of the defendant’s costs and a dangerous probability of recoupment. Comparing the retail prices of Windows with and without MultiPoint supplied no cost measure or allegation of a below-cost sale. These pricing elements apply solely to the predatory-pricing theory.
+**Holding:** The question presented concerned the customer license and did not include the separate dismissal of the price allegation, which the Court left undisturbed without deciding whether it was correct. Under Rule 14.1(a), preservation, usefulness and a shared statute do not by themselves place an independent question before the Court. A narrow exception for exceptional urgency or economy did not apply, because a separate ruling’s connection to the stated question supplies neither and none appeared here. An included argument or alternative ground bearing on a presented claim may be considered, but neither reaches a distinct claim outside the question presented.
 
-**Proposition-level authority:** All eight Associate Justices adopted Ginsburg’s pricing ground. All nine agreed to leave the pricing dismissal intact. Stone-Zsela left it outside the grant.
+**Proposition-level authority:** Ginsburg, Kennedy, Breyer, Sotomayor and Kagan joined the ruling on the question presented. Stone-Zsela reached the same result, leaving the price dismissal outside the grant, and did not join it. All nine agreed to leave the pricing dismissal undisturbed and undecided.
 
-**Treatment of earlier authority:** *Brooke Group* and *linkLine* supply the below-cost and recoupment requirements for the separate pricing claim.
+**Limits and questions not reached:** The opinion of the Court decides no price question. Ginsburg separately recorded an observation on the price allegation, not a holding, joined by Kennedy, Breyer, Sotomayor, Kagan, Scalia, Thomas and Roberts: cost and recoupment are elements of predatory pricing, not of the independent customer-restraint theory, and under *Brooke Group* and *linkLine* a §2 price claimant must plausibly allege a price below an appropriate measure of the defendant’s costs and a dangerous probability of recoupment. Comparing the retail price of Windows plus MultiPoint with the retail price of Windows alone identifies neither cost nor a sale below it. Stone-Zsela declined to address that question.
+
+**Treatment of earlier authority:** *Yee v. City of Escondido* applies Rule 14.1(a)’s limit on a related but independent question, with a narrow exception for exceptional urgency or economy. *Izumi Seimitsu Kogyo v. U.S. Philips* applies the limit to a separate ruling and finds no exceptional urgency or economy in its connection to the stated question. *United States v. X-Citement Video* permits consideration of an alternative ground defending the judgment on a presented claim, and *Lebron v. National Railroad Passenger Corp.* permits consideration of an included legal argument; neither dispenses with the limit on a distinct claim or question. *Brooke Group* and *linkLine* continue to govern predatory pricing; no holding applies them to the price allegation.
 
 ### Monopoly maintenance through conditions on distribution
+
+#### Eaton Corp. v. ZF Meritor, LLC, 696 F.3d 254 (judgment below)
+
+**Docket or dockets:** No. 12-1045, reviewing Third Circuit No. 11-3301, reported below at 696 F.3d 254.
+**Decided:** April 25, 2014.
+
+##### Must a plaintiff attacking rebate-backed constraints on dealing in competing goods prove below-cost pricing?
+
+**Holding:** Where the only exclusion asserted is that rivals cannot match the effective price, the plaintiff cannot avoid the price-cost requirements of predation law by calling the lost discount a penalty. Where the plaintiff proves that imposed purchasing or distribution constraints substantially foreclosed viable access to customers by a mechanism distinct from having to match a low price, above-cost pricing does not defeat the claim, although a missed rebate, a target percentage alone or a refusal to give a rival space in one’s own catalog is no violation by itself, and the constraints’ aggregate operation may be weighed without treating each provision as independently unlawful.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion of the Court, joined in full by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan; six direct votes. Roberts concurs in the judgment only and joins no Part; Scalia, joined by Thomas, dissents.
+
+**Material application:** The jury heard evidence of agreements lasting at least five years, rebate targets of 70 to 97.5 percent, standard positioning provisions, exclusive listing in two agreements, removal of the rival’s FreedomLine option, pressure on ordering choices, preferential pricing provisions and credible supply risk. Matching a discount removes none of those impediments, so the evidence separated closure from price. A right to match and continued listings at some manufacturers cut the other way; whether closure was enforceable and alternatives practical were jury questions.
+
+**Limits and questions not reached:** The distinct mechanism is shown by evidence that the rival was prevented from competing for business it could otherwise contest; if equivalent terms could win that business and only the net price changes, the theory fails. No separately preserved instruction permitting judgment on a price-only wrong is presented; were one shown with an inseparable verdict, *Spectrum Sports* would govern the error inquiry. The Eighth Circuit’s *Concord Boat* and the Third Circuit’s *Dentsply* point in contrasting directions, and neither controls.
+
+**Operative remedy or transition:** The Third Circuit’s rejection of Eaton’s demand for judgment on the ground that the plaintiffs offered no below-cost proof is affirmed, and the jury’s findings stand as resting on a single course of exclusive dealing that the governing law supports.
+
+**Material judgment:** Affirmed, 7–2. Six Justices join the opinion of the Court. Roberts concurs in the judgment on the particular listing restrictions and would leave to cases that present them the general rule distinguishing price-based exclusion from constraints on distribution and the elements the Court states. Scalia, joined by Thomas, dissents and would direct judgment for Eaton because the evidence failed to separate enforceable closure from matching discounts.
+
+**Treatment of earlier authority:**
+
+- Brooke Group Ltd. v. Brown & Williamson Tobacco Corp., 509 U.S. 209 (1993): applied; its cost and recoupment requirements govern a claim that the price itself excludes, and they do not govern a claim of foreclosure by a mechanism distinct from price matching.
+- Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co., 549 U.S. 312 (2007): applied; its sacrifice and recoupment requirements remain with price-based theories.
+- Pacific Bell Telephone Co. v. linkLine Communications, Inc., 555 U.S. 438 (2009): applied; a claim that the price itself excludes requires below-cost pricing and a dangerous probability of recoupment.
+- Spectrum Sports, Inc. v. McQuillan, 506 U.S. 447 (1993): applied; it supplies the error inquiry for a general verdict that may rest on a legally insufficient theory, should a separately preserved price-only instruction be shown.
+
+##### What must a plaintiff prove to condemn purchasing constraints that foreclose access to customers?
+
+**Holding:** A plaintiff must prove the elements of each statute: under Clayton Act §3, commodities in commerce and an agreement or understanding that in practical operation excludes dealings in competing goods, with a probable effect that may substantially lessen competition or tend to create monopoly in the line of commerce and area of competition; under Sherman Act §1, an agreement and an unreasonable restraint; and under Sherman Act §2, monopoly power and a material contribution of the exclusion to maintaining it. The plaintiff keeps the burden of persuasion, including proof of its own injury under Clayton Act §4 from the impaired competition, and neither a percentage presumption nor a rule assigning all discounts to the last unit applies.
+
+**Proposition-level authority:** Part III of Kennedy’s opinion of the Court, joined in full by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan; six direct votes. Roberts joins no Part.
+
+**Material application:** Section 3 expressly reaches discounts and rebates on the prohibited condition, so a universal above-cost defense would strip its text of much of its effect, and *Tampa Electric* requires practical evaluation of the opportunities lost. Under §1 the inquiry fits the actual restraint: the scale, duration and enforceability of closure, real alternatives, supply security, lower distribution costs and other supported efficiencies. Under §2, monopoly power, which Eaton did not contest on appeal, and a material contribution of this exclusion to maintaining it are required; an agreement alone does not meet that burden. Foreclosure is measured by business actually withheld from a competing product. The plaintiffs’ expert estimated that about 15 percent of the market remained open by 2003; subtracting Eaton’s observed share from the whole does not yield the contestable balance, and a customer who would have chosen Eaton anyway adds nothing. Evidence of access to order books, enforcement and practical alternatives for truck buyers can show how the agreements denied a rival scale. Demand contraction, servicing problems, warranty costs and dealer preferences could independently explain lost sales; the jury weighs them, and a court deciding judgment as a matter of law neither disregards them nor chooses between reasonable accounts. Damages isolate loss from the foreclosure and exclude losses from lawful price rivalry and independent business failures.
+
+**Limits and questions not reached:** The extent of any damages and the admissibility of any alternative model were not presented and are not decided.
+
+**Operative remedy or transition:** The exclusion of the plaintiffs’ damages model stands, and the plaintiffs may offer an alternative calculation using data already disclosed, subject to admissibility. The district court decides its admissibility, requires that it isolate loss caused by the foreclosure from losses caused by lawful price rivalry and independent business failures, and determines any damages the admissible evidence supports. The order vacating the injunction stands. Any award depends on admissible proof of loss caused by the foreclosure.
+
+**Treatment of earlier authority:**
+
+- Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP, 540 U.S. 398 (2004): applied; its statement of the section 2 elements governs the monopolization count, and its independent-exclusion requirement is met by the mechanism of foreclosure shown here.
+- Leegin Creative Leather Products, Inc. v. PSKS, Inc., 551 U.S. 877 (2007): applied; the rule of reason requires proof of harm to competition in the restraint’s actual setting.
+- American Needle, Inc. v. National Football League, 560 U.S. 183 (2010): applied; the section 1 inquiry is fitted to the particular agreement’s operation.
+- Tampa Electric Co. v. Nashville Coal Co., 365 U.S. 320 (1961): applied; Clayton Act §3 requires practical evaluation of the opportunities that the agreement closes to competitors.
+- Reeves v. Sanderson Plumbing Products, Inc., 530 U.S. 133 (2000): applied; judgment as a matter of law is decided on the whole record, with the weighing of competing explanations left to the jury.
 
 #### McWane, Inc. v. Federal Trade Commission — market power and exclusion
 
@@ -117792,7 +117887,7 @@ For the distinct damages-directness and prospective-remedy questions, see Federa
 
 ##### Whether discriminatory performance of regulated access duties independently maintains monopoly power — Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP, 2004-01-13
 
-**Holding:** A regulated firm's breach of an access duty violates Sherman Act section 2 only when the plaintiff independently establishes relevant-market monopoly power, unlawful acquisition or maintenance through an exclusionary competitive mechanism, and causally connected antitrust injury. Deliberate discriminatory degradation of rival-customer access may qualify when it maintains monopoly power and lacks an adequate business justification; regulatory breach, rival injury or exclusionary purpose alone supplies no substitute for those elements.
+**Holding:** A regulated firm's breach of an access duty violates Sherman Act section 2 only when relevant-market monopoly power and its unlawful acquisition or maintenance through an exclusionary competitive mechanism are independently established; a private plaintiff must also prove causally connected antitrust injury. Deliberate discriminatory degradation of rival-customer access may qualify when it maintains monopoly power and lacks an adequate business justification; regulatory breach, rival injury or exclusionary purpose alone supplies no substitute for those elements.
 
 **Proposition-level authority:** Part I of Stevens’s opinion, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six direct joins.
 
@@ -117802,7 +117897,7 @@ For the distinct damages-directness and prospective-remedy questions, see Federa
 
 **Operative remedy or transition:** The prior reinstatement basis is vacated for adjudication of the existing prospective claim under the independent offense and remedy requirements. Properly permitted amendment remains available; an insufficient theory is subject to ordinary dismissal.
 
-**Treatment of earlier authority:** CSU v. Xerox’s separation of statutory entitlement, exclusion and substantial justification extends to regulated network inputs. Kodak requires actual market analysis; Aspen Skiing illustrates unjustified exclusion without an exclusive prior-dealing gate. NYNEX separates regulatory wrongs from competitive harm; Spectrum Sports supplies each attempt element.
+**Treatment of earlier authority:** Grinnell requires relevant-market monopoly power and willful acquisition or maintenance through exclusion, as distinct from success by lawful means. Eastman Kodak (1999)’s separation of statutory entitlement, independent exclusion and substantial justification is applied by analogy to regulated network inputs; it supplies no general right to assistance. Eastman Kodak (1992) requires actual market analysis; Aspen Skiing illustrates unjustified exclusion without an exclusive prior-dealing gate. NYNEX separates regulatory wrongs from competitive harm; Spectrum Sports supplies each attempt element.
 
 #### United States Postal Service v. Flamingo Industries (USA) Ltd., 540 U.S. 736
 
@@ -117924,17 +118019,17 @@ For the utility-patent and contract holding of this April 19, 2005 decision, Fed
 
 **Proposition-level authority:** Souter’s opinion, Part II, unanimous; the separate application and remand below have six votes.
 
-**Limits and questions not reached:** Patent ownership alone does not establish market power, and a single-product, trait or patent label cannot conclusively defeat actual separate consumer demand. A preferred license or royalty expense alone proves no offense; lawful exclusion keeps substantive justificatory weight and refusal to license is not automatically unlawful.
+**Limits and questions not reached:** Patent ownership alone does not establish market power, and a single-product, trait or patent label cannot conclusively defeat actual separate consumer demand. A preferred license or royalty expense alone proves no offense; lawful exclusion keeps substantive justificatory weight and refusal to license is not automatically unlawful. The Patent Act protects the right to exclude and, in 35 U.S.C. §271(d)(4), a refusal to license or use patent rights, while §271(d)(5) separately treats a condition requiring a separate purchase; an agreement alleged to force a second purchase remains subject to Sherman Act §1 on its own terms. The reviewed counterclaim arises under §1, and no claim to a license under §2 is adjudicated.
 
-**Treatment of earlier authority:** CSU, L.L.C. v. Xerox Corporation’s rejection of conclusive patent-scope immunity is extended from §2 monopoly maintenance to the presented §1 tying defense. Eastman Kodak Co. v. Image Technical Services, Inc. and Jefferson Parish Hospital District No. 2 v. Hyde supply §1’s own demand and tying elements. Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP preserves offense-specific and causal-remedy requirements.
+**Treatment of earlier authority:** Eastman Kodak Co. v. Image Technical Services, Inc. (1999) draws the line between the right to exclude and a proved Sherman Act violation: exclusion is weighed in deciding which conduct is unlawful, but 35 U.S.C. §271(d)(4) is no general immunity, so patent scope does not conclusively defeat a properly established §1 tie. Eastman Kodak Co. v. Image Technical Services, Inc. (1992) and Jefferson Parish Hospital District No. 2 v. Hyde supply §1’s own demand and tying elements, and United States Steel Corp. v. Fortner Enterprises, Inc. (1977) requires actual economic power in the tying market. International Salt Co. v. United States remains authority that a patent does not immunize a condition requiring a separate purchase, but its inference of tying-market power from the patent alone is not followed. Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP preserves offense-specific and causal-remedy requirements.
 
 ##### Part III: The preserved tying claim requires its own adjudication
 
-**Holding:** The rejection of McFarling’s tying counterclaim must be vacated because the appellate court relied on conclusive patent-scope immunity and expressly declined to resolve the separate-product inquiry. On remand, the preserved record must be tested under the independent tying elements and ordinary summary-judgment requirements; actual failure of an element may support renewed judgment.
+**Holding:** The rejection of McFarling’s tying counterclaim must be vacated because the appellate court relied on conclusive patent-scope immunity and expressly declined to resolve the separate-product inquiry. On remand, the preserved record must be tested under the independent tying elements and ordinary summary-judgment requirements; actual failure of an element may support renewed judgment, and judgment for Monsanto follows if the only pertinent evidence shows a preference for broader reproduction rights.
 
 **Proposition-level authority:** Souter’s opinion, Part III, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer; six direct votes. O’Connor, Scalia and Thomas join the general Part II rule but dissent from this application and would affirm on their confined reproduction-license ground.
 
-**Material application:** The requested reproduction-license characterization is a substantial element-based defense. The court below nevertheless bypassed the acknowledged demand inquiry in favor of patent-scope immunity; that unresolved inquiry cannot be replaced by a conclusive appellate product-identity finding.
+**Material application:** The requested reproduction-license characterization is a substantial element-based defense. The court below nevertheless bypassed the acknowledged demand inquiry in favor of patent-scope immunity; that unresolved inquiry cannot be replaced by a conclusive appellate product-identity finding. An offer to pay a technology fee while replanting harvested seed may show only demand for a broader reproduction license; the remand is for summary-judgment review of the preserved record, and no expanded license is ordered.
 
 **Operative remedy or transition:** The antitrust rejection is vacated, 6–3, for application of the independent elements to the preserved record. Renewed summary judgment remains available on an actual element failure. Any consequence for contract enforcement must rest on a proved violation or defense and its governing requirements; the remand itself establishes neither a tie nor antitrust damages or compulsory licensing.
 
@@ -117984,7 +118079,7 @@ For judicial review of the Commission’s factual findings, see [Administrative 
 
 **Limits and questions not reached:** The Commission need not retry the patent case, show that the generic certainly would have prevailed or identify a single but-for entry date. It must connect the consideration to a real competitive loss. Neither payment alone, the patent alone, nor the ordinary effects of generic competition establishes causation. A settlement saving costs or permitting licensed entry before expiration receives the weight the evidence warrants.
 
-**Treatment of earlier authority:** *CSU v. Xerox* and *Monsanto v. McFarling* distinguish lawful patent exclusion from an independently proved restraint. *Indiana Federation of Dentists* permits direct proof of competitive harm in place of an inference from market power. *California Dental* requires examination of plausible commercial explanations, and *State Oil* limits automatic condemnation. *Illinois Tool Works* concerns actual power in a tying market, *Dagher* the internal pricing of an integrated venture, and *Professional Real Estate Investors* the protection of nonsham litigation. None conclusively protects agreements between separate potential rivals. *Valley Drug* cannot govern to the extent it treats potential patent scope as conclusive.
+**Treatment of earlier authority:** *Monsanto v. McFarling* preserves scrutiny of a separate contractual condition despite the patent’s right to exclude. *Indiana Federation of Dentists* permits direct proof of competitive harm in place of an inference from market power. *California Dental* requires examination of plausible commercial explanations, and *State Oil* limits automatic condemnation. *Illinois Tool Works* concerns actual power in a tying market, *Dagher* the internal pricing of an integrated venture, and *Professional Real Estate Investors* the protection of nonsham litigation. None conclusively protects agreements between separate potential rivals. *Valley Drug* cannot govern to the extent it treats potential patent scope as conclusive.
 
 **Later-authority backlinks:** [Federal Trade Commission v. Actavis, Inc., June 17, 2013](#did-the-allegations-concerning-the-androgel-agreements-state-an-antitrust-claim) — pleading that consideration purchased delayed generic entry.
 
@@ -118056,11 +118151,27 @@ For judicial review of the Commission’s factual findings, see [Administrative 
 
 ##### Can the verdict rest on buying more logs than necessary or paying more than a fair price?
 
-**Holding:** An instruction permitting liability on either basis fails to require both loss on the defendant’s output and probable recoupment through buyer power. Raising a rival’s costs, even enough to force it out, establishes neither element by itself.
+**Holding:** An instruction permitting liability on either basis fails to require both loss on the defendant’s output and probable recoupment through buyer power. Raising a rival’s costs, even enough to force it out, establishes neither element by itself. No recovery may rest on the submitted bidding charge.
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
-**Operative remedy or transition:** Vacated and remanded. Ross-Simmons conceded the submitted bidding theory failed under the two requirements. The Ninth Circuit may consider only an independent ground actually submitted, preserved and left open. The jury’s rejection of downstream monopolization stands.
+**Material application:** Ross-Simmons accepted that the charge was defective if the two requirements apply. It disputed that its proof could not meet them and asked to try the claim under correct instructions.
+
+**Operative remedy or transition:** Vacated and remanded, unanimously. The jury’s rejection of downstream monopolization stands. The directions for remand are stated below.
+
+##### How must the courts below proceed on remand from a verdict resting on the defective bidding charge?
+
+**Holding:** A verdict that rests on a charge omitting both required findings supports no recovery on that charge, and a claim that the error was harmless is tested against the whole charge, the findings and the damages basis. Judgment for insufficient evidence enters only on a ground properly raised in the trial motion and its renewal and absent a supported reason for retrial, and legally viable issues affected by prejudicial error, including intertwined damages, are retried.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), joined by Chief Justice Stone-Zsela and Justices Kennedy, Souter, Ginsburg, Breyer and Roberts; seven Justices adopt these directions. Justices Scalia and Thomas join the two requirements, their application to the instruction and the vacatur, and dissent from directions that leave a retrial on the bidding theory open.
+
+**Material application:** The Ninth Circuit’s reliance on bidding and the absence of an identified independent finding make harmlessness unlikely under Rule 61, because evidence sufficient for a lawful alternative would not show that the jury relied on it.
+
+**Limits and questions not reached:** Ross-Simmons’s other asserted acts, including supplier restrictions and misrepresentations, are examined only to the extent submitted, preserved and viable, and any independent defense to liability on those facts is assessed. A litigant with adequate notice and a full opportunity cannot obtain another trial merely by offering to improve its evidence. Withdrawal of a predatory-pricing instruction weighs against a claim of surprise but does not surrender a distinct objection to the remedy for error in the buying instruction, and an acceptance that the charge was defective does not by itself foreclose a supported request for a new trial under correct instructions. Whether withdrawal or waiver forecloses a new trial on bidding, and whether the record and the presented grounds allow one, are for the courts below.
+
+**Operative remedy or transition:** The Ninth Circuit, and the district court as the Ninth Circuit directs, apply these directions to the remaining verdict, to the other asserted acts and to the availability of a new trial on bidding, enter judgment or order the retrial that those determinations support, and revisit any fee award with the resulting judgment. An award, a new trial or a final judgment follows only from those determinations.
+
+**Treatment of earlier authority:** *Unitherm* requires a preverdict motion renewed after judgment for judgment on insufficient evidence, so each ground is checked against the trial motion and its renewal before judgment is directed. *Weisgram* and *Neely v. Martin K. Eby Construction Co.* permit judgment on a preserved motion when the record cannot sustain the verdict, after due consideration of the verdict winner’s supported new-trial grounds and fair opportunity. *Reeves* governs the whole-record review that follows.
 
 ### Inferring agreement from parallel conduct at the pleading stage
 

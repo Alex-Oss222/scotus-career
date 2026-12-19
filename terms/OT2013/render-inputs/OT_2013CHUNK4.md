@@ -1,6 +1,6 @@
 # OT_2013CHUNK4 Render Input
 
-**October Term:** 2013. **Completed events:** 13. **Chronological range:** 2014-04-07 through 2014-05-05.
+**October Term:** 2013. **Completed events:** 14. **Chronological range:** 2014-04-07 through 2014-05-05.
 
 <!-- source-record: texans-for-free-enterprise-v-texas-ethics-commission_merits_2014-04-07.md -->
 ## Event
@@ -425,6 +425,109 @@ The case returns through the Third Circuit to the Eastern District of Pennsylvan
 ## Source Notes
 
 U.S. Const. amend. I. 28 U.S.C. §§1254(1), 1292(a)(1). *B.H. v. Easton Area School District*, 827 F. Supp. 2d 392 (E.D. Pa. 2011), aff'd, 725 F.3d 293 (3d Cir. 2013) (en banc). The text on the bracelets appears at 725 F.3d 297–98.
+
+---
+
+<!-- source-record: eaton-corp-v-zf-meritor-llc_merits_2014-04-25.md -->
+## Event
+
+Eaton Corp. v. ZF Meritor, LLC, No. 12-1045. Merits decision, April 25, 2014. On writ of certiorari to the Third Circuit, whose judgment of September 28, 2012 in Third Circuit No. 11-3301, 696 F.3d 254, sustained a jury's liability findings against Eaton Corporation, vacated an injunction and reopened the opportunity to present an alternative damages calculation. Eaton petitioned after a timely extension. Certiorari was granted, limited to the Third Circuit's rejection of an indispensable price-cost showing, and the case was argued this Term. The question is whether a plaintiff attacking long-term supply agreements that pair rebates with restraints on a manufacturer's dealings in a rival's product must prove that the seller priced below cost.
+
+ZF Meritor, LLC and its co-plaintiff sued Eaton in the District of Delaware for antitrust damages under 28 U.S.C. §§1331 and 1337. Eaton's power in North American heavy-duty transmissions was not contested on appeal. Eaton made agreements with all four original equipment manufacturers, each lasting at least five years. Rebate target shares ranged from 70 percent to 97.5 percent across contracts and periods. All the agreements had standard positioning provisions, and two required forms of exclusive listing, subject to exceptions and changes. The plaintiffs offered evidence of the removal of their FreedomLine transmission as an option, pressure on ordering choices, preferential pricing provisions and credible supply risk. Eaton pointed to contractual rights to match competitive alternatives and to continued listings of the rival's product at some manufacturers.
+
+The jury found violations of Sherman Act §§1 and 2 and Clayton Act §3. Eaton renewed its motion for judgment as a matter of law and sought a new trial on the price-cost issue. The district court refused, awarded zero damages after excluding the plaintiffs' damages model, and issued an injunction that it stayed. On the final appeal and cross-appeal under 28 U.S.C. §1291 the Third Circuit sustained the liability result, vacated the injunction and reopened the opportunity to present an alternative damages calculation; Judge Greenberg dissented. Review under 28 U.S.C. §1254(1) is available although proceedings remain, because the liability determination carries real monetary consequences.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision.
+
+## Public Action
+
+The judgment of the Court of Appeals is affirmed, 7–2.
+
+## Judgment & Remedy
+
+**Affirmed, 7–2.**
+
+**Supporting:** Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan.
+
+**Opposing:** Scalia, Thomas.
+
+Six Justices join the opinion of the Court; Roberts supports the judgment only. The Third Circuit's rejection of Eaton's demand for judgment on the ground that the plaintiffs offered no below-cost proof is affirmed, and the jury's findings stand as resting on a single course of exclusive dealing that the governing law supports. The exclusion of the plaintiffs' original damages model stands, and the plaintiffs may offer an alternative calculation using previously disclosed data, subject to admissibility. The injunction remains vacated. Any award depends on admissible proof of loss caused by the foreclosure.
+
+## Opinion Topology
+
+KENNEDY, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and GINSBURG, BREYER, SOTOMAYOR and KAGAN, JJ., joined. ROBERTS, J., filed an opinion concurring in the judgment. SCALIA, J., filed a dissenting opinion, in which THOMAS, J., joined.
+
+| Writing | Author | Joined by | Relationship to judgment | Scope joined |
+|---|---|---|---|---|
+| Opinion of the Court | Kennedy | Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan | Affirms | Entire opinion, Parts I-III |
+| Concurrence in the judgment | Roberts | None | Supports the judgment only | Joins no Part |
+| Dissent | Scalia | Thomas | Would reverse and direct judgment for Eaton | Join no Part |
+
+## Holdings
+
+### I. Price rivalry stays under the predation requirements; constraints on distribution that foreclose viable access to customers are judged on their own operation
+
+**Holding and operative rule:** Where the only exclusion asserted is that rivals cannot match the effective price, the plaintiff cannot avoid the price-cost requirements of predation law by calling the lost discount a penalty. Where the plaintiff proves that imposed purchasing or distribution constraints substantially foreclosed viable access to customers by a mechanism distinct from having to match a low price, above-cost pricing does not defeat the claim, although a missed rebate, a target percentage alone or a refusal to give a rival space in one's own catalog is no violation by itself, and the constraints' aggregate operation may be weighed without treating each provision as independently unlawful.
+
+**Authority:** Part II of Kennedy's opinion of the Court, joined in full by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan; six direct votes.
+
+**Controlling explanation:** Brooke Group and Weyerhaeuser protect price competition, and linkLine holds that a claim that the price itself excludes requires pricing below an appropriate measure of cost and a dangerous probability of recoupment. Where the only exclusion asserted is that rivals cannot match the effective price, calling the lost discount a penalty does not avoid those requirements.
+
+A distribution constraint is judged by its own operation, and above-cost pricing does not excuse a restriction that closes buyers' ordering channels to a competing product. The jury heard evidence of agreements lasting at least five years, rebate targets of 70 to 97.5 percent, standard positioning provisions, exclusive listing in two agreements, removal of the rival's FreedomLine option, pressure on ordering choices, preferential pricing provisions and credible supply risk. Matching a discount removes none of those impediments, so the evidence separated closure from price. A right to match and continued listings at some manufacturers cut the other way; whether closure was enforceable and alternatives practical were jury questions.
+
+A missed rebate is no freestanding violation, a target percentage alone creates no liability, and no seller must offer a rival space in its own catalog. These were restrictions on the manufacturers' marketing of competing goods, and their aggregate operation may be weighed.
+
+Eaton and Judge Greenberg, dissenting below, argue that almost any foregone discount can be recast as financial pressure, inviting a jury to punish the most aggressive bidder. The answer is evidence that the rival was prevented from competing for business it could otherwise contest; if equivalent terms could win that business and only the net price changes, the theory fails. A rule asking which feature looks predominant gives less notice. Concord Boat (8th Cir.) and Dentsply (3d Cir.) point in contrasting directions, and neither controls.
+
+A judgment on the listing restrictions alone would leave unanswered whether the verdict stands without below-cost proof. No separately preserved instruction permitting judgment on a price-only wrong is presented; were one shown with an inseparable verdict, Spectrum Sports would govern the error inquiry.
+
+### II. The statutory elements, the plaintiff's burden and the measure of foreclosure and damages
+
+**Holding and operative rule:** A plaintiff must prove the elements of each statute: under Clayton Act §3, commodities in commerce and an agreement or understanding that in practical operation excludes dealings in competing goods, with a probable effect that may substantially lessen competition or tend to create monopoly in the line of commerce and area of competition; under Sherman Act §1, an agreement and an unreasonable restraint; and under Sherman Act §2, monopoly power and a material contribution of the exclusion to maintaining it. The plaintiff keeps the burden of persuasion, including proof of its own injury under Clayton Act §4 from the impaired competition, and neither a percentage presumption nor a rule assigning all discounts to the last unit applies.
+
+**Authority:** Part III of Kennedy's opinion of the Court, joined in full by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan; six direct votes.
+
+**Controlling explanation:** Under §3 the plaintiff identifies the commodities sold in commerce for domestic use, consumption or resale and an agreement or understanding that in practical operation excludes dealings in competing goods, then shows a probable effect in the line of commerce and area of competition that may substantially lessen competition or tend to create monopoly. Section 3 expressly reaches discounts and rebates on the prohibited condition, so a universal above-cost defense would strip its text of much of its effect. Tampa Electric requires practical evaluation of the opportunities lost.
+
+Under §1 the plaintiff proves agreement and an unreasonable restraint, and Leegin and American Needle fit the inquiry to the actual restraint: the scale, duration and enforceability of closure, real alternatives, supply security, lower distribution costs and other supported efficiencies. Under §2, as Trinko states, monopoly power, which Eaton did not contest on appeal, and a material contribution of this exclusion to maintaining it are required; an agreement alone does not meet that burden.
+
+Foreclosure is measured by business actually withheld from a competing product. The plaintiffs' expert estimated that about 15 percent of the market remained open by 2003; subtracting Eaton's observed share from the whole does not yield the contestable balance, and a customer who would have chosen Eaton anyway adds nothing. Evidence of access to order books, enforcement and practical alternatives for truck buyers can show how the agreements denied a rival scale. Demand contraction, servicing problems, warranty costs and dealer preferences could independently explain lost sales; under Reeves the jury weighs them, and a court deciding judgment as a matter of law neither disregards them nor chooses between reasonable accounts.
+
+Damages isolate loss from the foreclosure and exclude losses from lawful price rivalry and independent business failures.
+
+## Precedent Treatment
+
+- **Brooke Group Ltd. v. Brown & Williamson Tobacco Corp., 509 U.S. 209 (1993):** Applied; its cost and recoupment requirements govern a claim that the price itself excludes, and they do not govern a claim of foreclosure by a mechanism distinct from price matching.
+- **Spectrum Sports, Inc. v. McQuillan, 506 U.S. 447 (1993):** Applied; it supplies the error inquiry for a general verdict that may rest on a legally insufficient theory, should a separately preserved price-only instruction be shown.
+- **Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co., 549 U.S. 312 (2007):** Applied; its sacrifice and recoupment requirements remain with price-based theories.
+- **Pacific Bell Telephone Co. v. linkLine Communications, Inc., 555 U.S. 438 (2009):** Applied; a claim that the price itself excludes requires below-cost pricing and a dangerous probability of recoupment.
+- **Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP, 540 U.S. 398 (2004):** Applied; its statement of the section 2 elements governs the monopolization count, and its independent-exclusion requirement is met by the mechanism of foreclosure shown here.
+- **Leegin Creative Leather Products, Inc. v. PSKS, Inc., 551 U.S. 877 (2007):** Applied; the rule of reason requires proof of harm to competition in the restraint's actual setting.
+- **American Needle, Inc. v. National Football League, 560 U.S. 183 (2010):** Applied; the section 1 inquiry is fitted to the particular agreement's operation.
+- **Tampa Electric Co. v. Nashville Coal Co., 365 U.S. 320 (1961):** Applied; Clayton Act §3 requires practical evaluation of the opportunities that the agreement closes to competitors.
+- **Reeves v. Sanderson Plumbing Products, Inc., 530 U.S. 133 (2000):** Applied; judgment as a matter of law is decided on the whole record, with the weighing of competing explanations left to the jury.
+
+No precedent is overruled.
+
+## Law After Decision
+
+Effective April 25, 2014, a claim that a seller's price alone excludes rivals requires the cost and recoupment showings of predation law, however the lost discount is described. A claim that purchasing or distribution constraints substantially foreclosed viable access to customers by a mechanism distinct from price matching proceeds on the elements of Clayton Act §3 and Sherman Act §§1 and 2, and above-cost pricing does not defeat it. A rebate, a target percentage or a refusal to list a rival's goods is no violation by itself; the constraints' aggregate operation may be weighed, and the plaintiff proves foreclosure, anticompetitive effect and its own injury, with damages limited to loss caused by the foreclosure.
+
+## Separate Writings
+
+**Roberts, concurring in the judgment.** Justice Roberts would affirm on the particular listing restrictions. The evidence that a manufacturer removed the rival's FreedomLine option, that ordering choices were pressed, and that preferential pricing provisions and credible supply risk accompanied the agreements allowed the jury to find impediments beyond the loss of a discount, and that suffices to sustain this verdict. He joins no Part of the Court's opinion and would leave to cases that present them the general rule distinguishing price-based exclusion from constraints on distribution and the elements the Court states.
+
+**Scalia, joined by Thomas, dissenting.** They would reverse and direct judgment for Eaton. Price competition through discounts is protected by Brooke Group, Weyerhaeuser and linkLine, and a finding of exclusion needs evidence that separates enforceable closure from the loss of business to a matching discount. The record shows a contractual right to match competitive alternatives and continued listings of the rival's product at some manufacturers. The dissent finds that, given those facts, the positioning provisions, listing forms and pricing terms did not separate enforceable closure from the loss of business to a matching discount, so that the verdict rests on the loss of a discount for which the plaintiffs offered no below-cost proof. They would not let the combined weight of the provisions supply the missing separation.
+
+## Procedure After Action
+
+The judgment of the Third Circuit is affirmed and the case returns to the district court. The plaintiffs may offer an alternative damages calculation using previously disclosed data. The district court decides its admissibility, requires that it isolate loss caused by the foreclosure from losses caused by lawful price rivalry and independent business failures, and determines any damages the admissible evidence supports. The order vacating the injunction stands. Supreme Court review is complete, subject to ordinary mandate procedures; no further Court event is prescribed.
+
+## Source Notes
+
+ZF Meritor, LLC v. Eaton Corp., 696 F.3d 254 (3d Cir. 2012), Third Circuit No. 11-3301, judgment of September 28, 2012; Sherman Act §§1 and 2, 15 U.S.C. §§1 and 2; Clayton Act §§3 and 4, 15 U.S.C. §§14 and 15; 28 U.S.C. §§1254(1), 1291, 1331 and 1337; Tampa Electric Co. v. Nashville Coal Co., 365 U.S. 320 (1961); Concord Boat Corp. v. Brunswick Corp., 207 F.3d 1039 (8th Cir. 2000); United States v. Dentsply International, Inc., 399 F.3d 181 (3d Cir. 2005). Review is on certiorari limited to the Third Circuit's rejection of an indispensable price-cost showing, under §1254(1) although proceedings remain. The facts are those the Third Circuit reports. No separately preserved instruction permitting judgment on a price-only wrong is presented in this limited review, and the extent of damages and the admissibility of any alternative model are not before the Court.
 
 ---
 

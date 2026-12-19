@@ -136,175 +136,88 @@ The proceedings and state pretrial appeal route are reported in [Florida v. Thom
 <!-- source-record: CSU_v_Xerox_merits_2001-06-04.md -->
 ## Event
 
+In re Independent Service Organizations Antitrust Litigation: CSU, L.L.C. v. Xerox Corporation. Merits decision, June 4, 2001. On writ of certiorari to the Federal Circuit, No. 99-1323, 203 F.3d 1322, in multidistrict proceeding No. 1021 in the District of Kansas. The Federal Circuit affirmed summary judgment on February 17, 2000, and denied rehearing on April 13, 2000. The Court granted review of whether statutory patent or copyright exclusivity conclusively defeats the preserved monopolization claims concerning replacement parts, service manuals and diagnostic software. After the Court directed supplemental briefs, the first question is whether the Federal Circuit had appellate jurisdiction over the appeal. CSU seeks further adjudication of its antitrust claims; Xerox seeks affirmance on its statutory exclusion rights.
 
-
-In re Independent Service Organizations Antitrust Litigation: CSU, L.L.C. v. Xerox Corporation. Merits decision, June 4, 2001. Federal Circuit No. 99-1323; District of Kansas MDL-1021; judgment below, 203 F.3d 1322. The Federal Circuit affirmed summary judgment on February 17, 2000; rehearing was disposed of April 13, 2000. The intellectual-property counterclaims explain the Federal Circuit route. The Court reviews whether statutory patent or copyright exclusivity conclusively defeats the preserved monopolization claims concerning replacement parts, service manuals and diagnostic software. CSU seeks further adjudication; Xerox seeks affirmance on its statutory exclusion rights.
-
-
+CSU, an independent service organization that opted out of the class settlement, began its own federal antitrust action in 1994. It alleges that Xerox excluded service competition by limiting sales of unique replacement parts to end users, expanding that policy and tightening verification, directing its first verification efforts at six successful independents, stopping a European affiliate from supplying them, and restricting diagnostic software and service materials. Xerox counterclaimed for infringement of its patents, copyrights and trademarks. The district court entered summary judgment against CSU's antitrust claims and resolved the infringement matters in Xerox's favor, with patent damages outstanding. A January 1999 entry of judgment, with a Rule 54(b) certification, preceded CSU's appeal, which went to the Federal Circuit under that court's en banc rule in Aerojet. The reported proceedings show no patent claim by CSU and no amendment adding one. No procurement-fraud, sham-litigation or illegal-tying claim is presented. Market power, competitive effects and antitrust damages remain unproved in the present record.
 
 ## Participation
 
-
-
 Chief Justice Alex-Lamar Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer participate. No nonparticipation is established.
-
-
 
 ## Public Action
 
-
-
-The Court vacates the affected antitrust judgment and remands for assessment under the governing monopolization requirements, giving the distinct patent and copyright interests substantive weight.
-
-
+The Court vacates the Federal Circuit's judgment for want of appellate jurisdiction and remands with instructions to transfer the timely appeal of the completed antitrust and copyright judgments to the Tenth Circuit.
 
 ## Judgment & Remedy
 
-
-
 | Component | Disposition | Supporting | Opposing |
-
 |---|---|---|---|
+| Federal Circuit's appellate jurisdiction over the appeal | Federal Circuit judgment vacated for want of jurisdiction, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Breyer | O'Connor, Ginsburg |
+| Disposition of the timely appeal | Remanded with instructions to transfer the appeal of the completed antitrust and copyright judgments to the Tenth Circuit under §1631, original notice date preserved; any portion not final when noticed dismissed without prejudice, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Breyer | O'Connor, Ginsburg |
 
-| Patent-based defense to the preserved monopolization claims | Vacate and remand, 6–3 | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer | O'Connor, Scalia, Thomas |
-
-| Copyright-based defense to the preserved monopolization claims | Vacate and remand, 6–3 | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer | O'Connor, Scalia, Thomas |
-
-
-
-The judgment removes the conclusive legal barriers sustaining the affected summary judgments. It awards no damages, parts supply, software license or other compulsory access and determines no infringement issue. Summary judgment remains available on an adequately supported ground.
-
-
+The District of Kansas judgments remain in place. Before transfer the Federal Circuit confirms what the January 1999 entry of judgment and its Rule 54(b) certification cover. The transfer extends only to claims finally appealable when the appeal was noticed. The patent liability determination, on which damages remain outstanding, cannot become final through Rule 54(b) certification, and §1292(c)(2) presupposes a case that would otherwise reach the Federal Circuit, so any appeal of that portion is dismissed without prejudice. The Court does not reach the question on which review was granted and enters no ruling on patent validity, infringement or misuse or on the antitrust merits.
 
 ## Opinion Topology
 
-
-
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
-
 |---|---|---|---|---|
-
-| Opinion of the Court | Stevens | Stone-Zsela, Kennedy, Souter, Ginsburg, Breyer | Both vacaturs, 6–3 | Both holdings, ordinary proof requirements, substantive exclusion interests and bounded remand |
-
-| Dissent | Scalia | O'Connor, Thomas | Would affirm both components | Protected patent refusal and unrebutted copyright justification; no protection for an independently unlawful antitrust wrong |
-
-
+| Opinion of the Court | Stone-Zsela | Stevens, Scalia, Kennedy, Souter, Thomas, Breyer | Vacatur of the Federal Circuit's judgment and transfer, 7–2 | Both holdings: the pleaded-claim source of appellate jurisdiction and the transfer course limited to claims finally appealable when noticed |
+| Dissent | Ginsburg | O'Connor | Would hold that the Federal Circuit had jurisdiction and reach the question presented | An adjudicated compulsory patent counterclaim supplies §1338 jurisdiction; no view on the antitrust merits |
 
 ## Holdings
 
+**Common authority:** The opinion of the Court by Stone-Zsela is joined in full by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer. These seven directly adopt both holdings and the remand instructions. O'Connor and Ginsburg dissent from both.
 
+#### I. Appellate jurisdiction over a plaintiff's antitrust action follows the plaintiff's well-pleaded claims
 
-**Common authority:** The opinion of the Court by Stevens is joined in full by the other members of the six-Justice coalition: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. These six directly adopt both holdings and the remand. O'Connor, Scalia and Thomas dissent from both.
+**Holding and operative rule:** Under 28 U.S.C. §1295(a)(1), the Federal Circuit hears an appeal only when the district court's jurisdiction rested in whole or in part on §1338, and that question turns on the claims in the plaintiff's well-pleaded complaint. A patent counterclaim, even a compulsory one that the district court has adjudicated, does not supply the §1338 basis, and a copyright or trademark claim alone falls within the statute's express exception, so the Federal Circuit had no jurisdiction over this appeal from an antitrust action whose complaint pleads no patent claim.
 
+**Authority:** The opinion of the Court directly controls this holding: Stone-Zsela's opinion, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer. O'Connor and Ginsburg dissent.
 
+**Controlling explanation:** The Court examines the Federal Circuit's power to hear the appeal before it reaches the question on which review was granted. Citizens for a Better Environment v. Steel Co. requires a court to settle contested jurisdiction before the contested merits, and the Federal Circuit hears only the appeals Congress assigned it. Section 1295(a)(1) assigns appeals by the source of the district court's jurisdiction, and Christianson v. Colt Industries identifies that source in the plaintiff's well-pleaded complaint: patent law must create the claim, or the plaintiff's right to relief must depend on a substantial question of patent law. CSU pleaded antitrust claims. The reported proceedings show no patent claim by CSU and no amendment adding one.
 
-#### Patent exclusion and monopoly maintenance
+Xerox's counterclaims do not change that source. A counterclaim is an affirmative claim, and Cardinal Chemical v. Morton treats it as an independent controversy; that principle decides whether a court may hear the claim, not which court of appeals hears the appeal. The statute looks to the plaintiff's claims, and a defendant's answer cannot choose the appellate tribunal. The same is true when the counterclaim is compulsory and the district court has adjudicated it. A copyright or trademark claim alone falls within the statute's express exception. Coordination in multidistrict proceeding No. 1021 adds no patent claim to CSU's action.
 
+Aerojet-General Corp. v. Machine Tool Gesellschaft, which held en banc that a compulsory patent counterclaim supports Federal Circuit jurisdiction, is rejected. Its concern for uniform patent law has force once infringement is adjudicated, but the statute assigns appeals by the plaintiff's claims, and uniformity cannot replace that text. The rule applies section 1295(a)(1) to this action, begun in 1994. The Court decides no consequence of an amended complaint adding a patent claim.
 
+#### II. The timely appeal is vacated and transferred under §1631, limited to claims finally appealable when noticed
 
-**Holding and operative rule:** A valid patent and unilateral refusal to supply protected parts neither establish monopolization nor conclusively defeat a supported claim that control of those inputs maintains monopoly power in a distinct service market. Without an additional prerequisite of procurement fraud, sham litigation or illegal tying, the plaintiff must prove relevant-market power, unlawful acquisition or maintenance, competitive injury and causation; lawful statutory exclusion and returns on invention retain substantive justificatory force.
+**Holding and operative rule:** A court of appeals without jurisdiction over a timely appeal does not dismiss it but vacates any judgment it entered, and the appeal is transferred under 28 U.S.C. §1631 to the court that could have heard it when noticed, which treats it as noticed there on its original date. Transfer reaches only claims finally appealable when noticed; any portion not final then is dismissed without prejudice.
 
+**Authority:** The opinion of the Court directly controls this holding and the remand instructions: Stone-Zsela's opinion, joined by the same six Justices. O'Connor and Ginsburg dissent from the transfer disposition.
 
+**Controlling explanation:** Christianson supplies the course. When a court of appeals has decided the merits without jurisdiction, this Court vacates its judgment and directs transfer to the court that has it. Section 1631 requires transfer rather than dismissal when the receiving court could have heard the appeal when it was noticed and transfer serves the interest of justice. The District of Kansas lies within the Tenth Circuit, which hears appeals from its final decisions under sections 1291 and 1294(1). The reported proceedings show no objection to the timeliness of the notice. CSU noticed its appeal to the Federal Circuit in reliance on that court's en banc Aerojet rule. Reliance does not create jurisdiction, but it supports good faith, and dismissal would needlessly endanger a timely appeal. The Federal Circuit therefore transfers the appeal, which proceeds as though noticed in the Tenth Circuit on the original date.
 
-**Authority:** The common six-Justice Court opinion directly controls this patent holding.
-
-
-
-**Controlling explanation:** Eastman Kodak requires actual market and exclusion analysis and permits a single-brand aftermarket only when real substitutes and constraints support it. Its separate section 2 holding is not limited to tying, but it did not decide this patent defense. Grinnell distinguishes unlawful maintenance from success through superior products, business acumen or accident. Aspen Skiing makes actual exclusion and business explanation material without imposing a general duty to help rivals.
-
-
-
-Patent exclusion is a legal entitlement, not an ordinary preference that a rival's desire for access can overcome. Nor does a distinct antitrust market by itself prove conduct exceeds the patent grant. But neither the grant nor the patent-misuse protection against loss of relief merely for refusing to license supplies immunity from an independently proved monopolization wrong. The statutes operate together by requiring competitive misconduct beyond the ordinary consequences of enjoying exclusivity while retaining the entitlement's genuine weight.
-
-
-
-Xerox's end-user sales, selective verification, barriers to alternate supply and alleged service consequences warrant assessment under that rule, not a finding of liability. The lower court's exhaustive gate foreclosed that inquiry without fraud, sham suit or tying. Removing it leaves CSU the burden of competent evidence; refusal, hostility to competitors, harm to CSU and a service-market label are insufficient. Quality, inventory, workable support, superiority, lawful innovation returns and supported efficiencies remain material. Documents, testimony and actual conduct may establish or defeat the elements; no universal econometric-study requirement applies. Professional Real Estate Investors protects petitioning on its own terms, not every commercial refusal.
-
-
-
-#### Copyright justification and the required remand
-
-
-
-**Holding and operative rule:** Copyright's exclusive rights provide a substantial justification for refusing protected manuals or diagnostic-software access, but do not conclusively defeat an objectively supported monopoly-maintenance claim merely because unlawful acquisition or extension beyond the copyright grant is absent. The same ordinary monopolization burdens apply; subjective pretext, rival injury or refusal alone cannot rebut the statutory justification, and every eventual remedy must fit a proved violation and causal injury while preserving lawful protected returns insofar as compatible with curing that violation.
-
-
-
-**Authority:** The common six-Justice Court opinion directly controls this copyright holding and both remand components.
-
-
-
-**Controlling explanation:** The lower court's copyright analysis differs from its patent rule: it gave exclusion a presumptively valid justification and found no definitive rebuttal through unlawful acquisition or extension beyond the grant. The Court preserves the strength of that statutory justification but rejects a conclusive limit that excludes an otherwise supported antitrust wrong from consideration. A copyright label cannot replace the competitive inquiry, just as an allegation of exclusion cannot nullify copyright.
-
-
-
-California Dental requires attention to the actual competitive mechanism and substantial explanations rather than a fixed label or compulsory form of market study. NYNEX and Brunswick keep harm to competition and antitrust injury distinct from the loss suffered by one supplier. Those requirements remain CSU's burdens. The Court does not transfer Kodak's evidentiary result to this different record or treat ordinary copyright exclusion as unlawful intent.
-
-
-
-On remand, the courts must identify the actual protected rights, challenged conduct, competitive mechanism and supported evidence under ordinary summary-judgment standards. A failure of proof or a claim concerning only lawful exclusion permits renewed summary judgment; this decision requires no new discovery, hearing or trial automatically. The settlement's temporary access provisions neither establish antitrust liability nor show that forced access is an appropriate remedy for this opt-out plaintiff.
-
-
-
-**Limits and work remaining:** Actual market definition, durable monopoly power, unlawful exclusion, causation, antitrust injury and lawful relief require adjudication under the announced rule. They are remaining liability and remedial work, not reservations of the rule against categorical protection. Patent validity, infringement and copyright ownership are outside the presented question. No final misuse ruling follows; any live consequence of removing the lower court's patent-scope predicate must be decided below on its own preserved grounds. No damages or compulsory-access terms are entered.
-
-
+Transfer reaches only claims that were finally appealable when noticed. Liberty Mutual v. Wetzel holds that a ruling resolving liability while leaving relief outstanding is not a final decision on the claim, and Reiter v. Cooper applies Rule 54(b) to a separable claim; certification cannot make an unfinished claim final. Xerox's patent liability determination, with damages outstanding, is therefore outside the transfer. Section 1292(c)(2) reaches patent judgments final except for an accounting, but it presupposes a case that would otherwise be appealable to the Federal Circuit, and this one is not. The Court decides no question of patent validity, infringement or misuse and no antitrust question.
 
 ## Precedent Treatment
 
-
-
-- Eastman Kodak Co. v. Image Technical Services, Inc.: applies the distinct power, conduct and justification inquiries and its fact-supported aftermarket rule; the patent and copyright defense left open there is now resolved. Its tying holding creates no tying claim here.
-
-- United States v. Grinnell Corp.: preserves monopoly power and unlawful acquisition or maintenance as distinct requirements, with superiority, business acumen and accident outside the offense.
-
-- Aspen Skiing Co. v. Aspen Highlands Skiing Corp.: applies scrutiny of actual exclusion and business justification without a general duty to supply competitors.
-
-- California Dental Association v. Federal Trade Commission: applies restraint-specific consideration of effects and substantial explanations; no automatic full-market study or motive-only test follows.
-
-- NYNEX Corp. v. Discon, Inc.: preserves the distinction between injury to one supplier and injury to the competitive process; its section 1 categories are not converted into a new section 2 exemption.
-
-- Brunswick Corp. v. Pueblo Bowl-O-Mat, Inc.: preserves the independent antitrust-injury requirement.
-
-- Professional Real Estate Investors, Inc. v. Columbia Pictures Industries, Inc.: preserves its objectively-baseless-litigation prerequisite for the sham petitioning theory it addressed; that rule is not transplanted as immunity for commercial refusal.
-
-- TrafFix Devices, Inc. v. Marketing Displays, Inc.: its expired-patent functionality and trade-dress holding remains intact and supplies no disposition of valid patent or copyright exclusion here.
-
-
+- Christianson v. Colt Industries Operating Corp., 486 U.S. 800: applied; the plaintiff's well-pleaded complaint identifies the §1338 source for the Federal Circuit's appellate jurisdiction, and its course of vacating a court of appeals' judgment and directing transfer is followed.
+- Cardinal Chemical Co. v. Morton International, Inc., 508 U.S. 83: remains intact; a counterclaim's independent controversy decides whether the claim may be heard, not which court of appeals hears the appeal.
+- Citizens for a Better Environment v. Steel Co., June 2, 1997: applied; contested jurisdiction is examined before the contested merits, here the Federal Circuit's appellate power; the Court adds no wider order of threshold questions.
+- Liberty Mutual Insurance Co. v. Wetzel, 424 U.S. 737: applied; a ruling that resolves liability while leaving relief outstanding is not a final decision on the claim, and Rule 54(b) certification cannot make it one.
+- Reiter v. Cooper, 507 U.S. 258: applied for Rule 54(b)'s operation on a separable claim.
+- Aerojet-General Corp. v. Machine Tool Gesellschaft, 895 F.2d 736 (Fed. Cir. 1990) (en banc): the Federal Circuit's rule that a compulsory patent counterclaim supports its appellate jurisdiction is rejected; reliance on it supports good faith and transfer.
 
 ## Law After Decision
 
+In an antitrust action whose complaint pleads no patent claim, appeal from the final judgment lies in the regional court of appeals under sections 1291 and 1294, even when the defendant has asserted a compulsory patent counterclaim that the district court has adjudicated; a copyright or trademark claim alone falls within the express exception to Federal Circuit jurisdiction. A court of appeals that lacks jurisdiction over a timely appeal vacates its judgment and transfers the appeal under section 1631 with the original notice date preserved, as to claims finally appealable when noticed.
 
-
-A properly supported monopoly-maintenance claim involving protected parts or service information receives rights-sensitive section 2 analysis without an exhaustive fraud, sham-litigation, tying, unlawful-acquisition or beyond-grant gate. Genuine patent and copyright exclusion remain substantial legal interests. No automatic aftermarket, unlawful refusal, duty to supply or access entitlement follows. Both types of claim retain ordinary evidentiary and injury requirements; infringement and remedial design remain distinct.
-
-
+Here the Tenth Circuit decides the appeal of the completed antitrust and copyright judgments, and Xerox's access to a court of appeals for the patent liability determination awaits final judgment. This decision announces no antitrust standard for exclusion in replacement-parts and service markets; the Tenth Circuit decides that question under the Sherman Act, the Court's antitrust precedents and the statutory protections of patents and copyrights.
 
 ## Separate Writings
 
+**Ginsburg, dissenting, joined by O'Connor.** They dissent from both holdings. A compulsory patent counterclaim is an independent affirmative claim, as Cardinal Chemical's independent-controversy principle recognizes, and here the district court actually adjudicated Xerox's patent claim on liability. In their view the district court's jurisdiction therefore rested in part on §1338, and the statute's purpose of uniform appellate adjudication of patent law supports Federal Circuit review of the whole case; the appellate allocation after a patent claim has been adjudicated differs from the plaintiff's choice of trial forum. Their ground depends on that actual adjudication.
 
-
-**Scalia, dissenting, joined by O'Connor and Thomas.** They would affirm both components because the presented refusal theory identifies no adequate wrong beyond protected exclusion. Patent law protects the owner's decision to withhold protected products; service-market effects do not by themselves establish conduct outside that grant. CSU presents no procurement fraud, sham enforcement or illegal tie. For copyright, the strong statutory exclusion justification remains unrebutted by a legally sufficient showing of unlawful acquisition, extension or another independent wrong. Those are distinct grounds, not identically worded immunities.
-
-
-
-Kodak's inquiry into aftermarket power remains binding, but power does not itself establish prohibited conduct or decide the stronger statutory-right defense it left open. Its dissenting concerns about proprietary-product choices reinforce the need to identify an offense beyond refusal; they do not displace Kodak's actual holding. NYNEX keeps rival loss distinct from competitive injury, and Professional Real Estate Investors separates legally protected conduct from hostile motive without making every refusal an act of petitioning. These Justices preserve liability for an independently unlawful antitrust wrong; they reject the remand because the supported refusal theory supplies none here. Their position would end the affected antitrust claims, without deciding infringement, damages or compulsory access.
-
-
+With jurisdiction in the Federal Circuit, they would neither vacate nor transfer and would proceed to the question presented. They express no view on the antitrust merits. Because they find jurisdiction, they do not reach the limit of transfer to claims finally appealable when noticed.
 
 ## Procedure After Action
 
-
-
-The affected antitrust summary judgments return to the lower courts for proceedings under the two holdings. Ordinary summary judgment may resolve a deficient claim on the supported record. No new hearing, discovery, trial, parts supply or software license is required by this mandate. Other claims and counterclaims remain subject to their own preserved grounds.
-
-
+The Federal Circuit carries out the transfer and the dismissal directed above, after which the Tenth Circuit hears the appeal under sections 1291 and 1294(1). The District of Kansas judgments remain in place pending that review, and the patent liability determination awaits determination of damages and final judgment there.
 
 ## Source Notes
 
-
-
-The reported proceedings, allegations, statutory-right defenses and footnotes are in the [Federal Circuit opinion, 203 F.3d 1322](https://law.resource.org/pub/us/case/reporter/F3/203/203.F3d.1322.99-1323.html). Its February 17, 2000 merits date is distinct from April 13 rehearing. The reported allegations do not establish actual markets, monopoly power, consumer effects, the complete patent scope or causal allocation among protected and unprotected inputs.
+28 U.S.C. §§1254(1), 1291, 1292(c)(2), 1294(1), 1295(a)(1), 1338(a) and 1631; Fed. R. Civ. P. 13 and 54(b). The reported proceedings, allegations, counterclaims and statutory-right defenses are in the Federal Circuit opinion, 203 F.3d 1322 (No. 99-1323); its February 17, 2000 merits date is distinct from the April 13, 2000 denial of rehearing. Aerojet-General Corp. v. Machine Tool Gesellschaft, 895 F.2d 736 (Fed. Cir. 1990) (en banc); Christianson v. Colt Industries Operating Corp., 486 U.S. 800; Cardinal Chemical Co. v. Morton International, Inc., 508 U.S. 83; Reiter v. Cooper, 507 U.S. 258; Liberty Mutual Insurance Co. v. Wetzel, 424 U.S. 737; Citizens for a Better Environment v. Steel Co. (June 2, 1997). The reported proceedings show no patent claim in CSU's complaint and no amendment adding one. The January 1999 entry of judgment and its Rule 54(b) certification are identified by date; what they cover is for the Federal Circuit to confirm before transfer.
 
 ---
 
