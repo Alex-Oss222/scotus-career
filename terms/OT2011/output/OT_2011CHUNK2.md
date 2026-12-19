@@ -168,13 +168,13 @@ Congress used different language in adjacent provisions. Section 1333(a) extends
 
 ##### II. The connection that establishes coverage
 
-Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan require the claimant to show a significant causal link between the injury and the employer’s operations on the shelf to explore for, develop, remove or transport by pipeline its natural resources. The inquiry concerns the work that produced this injury and its relation to those operations.
+Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan require the claimant to show a significant causal link between the injury and the employer’s operations on the shelf to explore for, develop, remove or transport by pipeline its natural resources, or involving rights to those resources. The inquiry concerns the work that produced this injury and its relation to those operations.
 
 Valladolid’s offshore employment explains why he sometimes handled material used by the company. It does not establish what material he was handling or what purpose the task served when he died.
 
 A rule covering every injury that would not have occurred but for his employment would cover work only remotely related to extraction. A rule based on how much time a worker usually spent offshore would make coverage turn on his schedule even when the particular task directly served a platform.
 
-*Holmes v. Securities Investor Protection Corp.* illustrates why bare factual dependence can reach too far. Its RICO rule drew on that statute’s own antecedents. Here Congress chose a relationship between an injury and specified operations in a compensation system that does not depend on negligence. The agency can apply that relationship by finding where the scrap came from, why it was being consolidated and how the assignment served the shelf work.
+*Holmes v. Securities Investor Protection Corp.* illustrates why bare factual dependence can reach too far. Its RICO rule drew on that statute’s own antecedents. Here Congress chose a relationship between an injury and specified operations in a compensation system that does not depend on negligence. The agency can apply that relationship by finding where the scrap came from, why it was being consolidated and how the assignment served the shelf work. No issue of allocating responsibility among contractors is decided.
 
 #### Precedent Treatment
 

@@ -1071,7 +1071,7 @@ SOUTER, J., delivered the opinion of the Court, in which STEVENS, O'CONNOR, SCAL
 - **Copperweld Corp. v. Independence Tube Corp., 467 U.S. 752:** Applies the single-enterprise boundary to the Preliminary Net during common ownership, preserving separate analysis of later independent agreements.
 - **California Dental Association v. FTC, May 24, 1999:** Applies examination fitted to the actual competitive tendency and material explanation; an elaborate market study is not universally required.
 - **NYNEX Corp. v. Discon, Inc., 525 U.S. 128:** Applies classification by the actual agreement and the independent requirement of competitive injury.
-- **United States v. Microsoft Corp., June 28, 2002:** Applies by analogy the need for actual justification and competitive inquiry; its platform–browser setting does not itself classify this labor covenant.
+- **United States v. Microsoft Corp., January 22, 2002:** Applies by analogy the need for actual justification and competitive inquiry; its platform–browser setting does not itself classify this labor covenant.
 - **Eastman Kodak Co. v. Image Technical Services, Inc., 504 U.S. 451:** Applies its allowance of proof of costly lock-in; the asserted uniqueness of the pension package lacked record support here.
 - **Inter-Modal Rail Employees Association v. Atchison, Topeka & Santa Fe Railway Co., May 12, 1997:** Applies protection for prospective attainment and retains the remaining statutory elements.
 - **Hazen Paper Co. v. Biggins, 507 U.S. 604:** Distinguishes pension motive from age motive without exempting purposeful pension interference.

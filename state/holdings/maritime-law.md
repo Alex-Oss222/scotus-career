@@ -21,7 +21,7 @@
 
 ##### Which fiscal year fixes the initial ceiling when entitlement, payment and adjudication occur at different times?
 
-**Holding:** The initial maximum under §906(c) is the one in effect when injury first causes compensable incapacity to earn wages and entitles the employee to benefits. Under §906(a), disability lasting four through fourteen days ordinarily produces compensation beginning on day four. If it lasts more than fourteen days, compensation runs from onset. A later first payment, a resumption after interrupted payments or an order enforcing the same entitlement does not reset the initial ceiling.
+**Holding:** The initial maximum under §906(c) is the one in effect when injury first produces disability compensable under the applicable provision and entitles the employee to benefits. Loss of earning capacity governs where that provision requires it; neither a compensation order nor proof of individual wage loss is an additional condition for scheduled compensation. Under §906(a), the waiting period applies to ordinary wage disability. Disability lasting four through fourteen days ordinarily produces compensation beginning on day four. If it lasts more than fourteen days, compensation runs from onset. A later first payment, a resumption after interrupted payments or an order enforcing the same entitlement does not reset the initial ceiling.
 
 **Proposition-level authority:** Kagan’s Part II for eight Justices, all except Ginsburg, who joined Part I alone.
 
@@ -90,7 +90,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 ##### The causal connection required between an off-shelf injury and the employer’s covered operations
 
-**Holding:** The claimant must establish a significant causal link between the work that produced the injury and the employer’s operations on the shelf to explore for, develop, remove or transport by pipeline its natural resources. A connection based only on the employee’s job or the proportion of time usually spent offshore does not establish the required link.
+**Holding:** The claimant must establish a significant causal link between the injury and the employer’s operations on the shelf to explore for, develop, remove or transport by pipeline its natural resources, or involving rights to those resources. A connection based only on the employee’s job or the proportion of time usually spent offshore does not establish the required link. No issue of allocating responsibility among contractors is decided.
 
 **Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan. Scalia joined Part I and the judgment. He did not join the Part II standard.
 
@@ -107,7 +107,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 ##### Whether an LHWCA-listed occupation or voluntary unadjudicated benefits foreclose Jones Act seaman status
 
-**Holding:** Employment in an occupation listed by the Longshore and Harbor Workers' Compensation Act does not foreclose Jones Act seaman status because the LHWCA expressly excludes a vessel's master or crew. Receipt of voluntary LHWCA benefits without a final adjudication of status does not preclude a Jones Act suit; overlapping recovery remains subject to statutory credit.
+**Holding:** Employment in an occupation listed by the Longshore and Harbor Workers' Compensation Act does not foreclose Jones Act seaman status because the LHWCA expressly excludes a vessel's master or crew. Receipt of voluntary LHWCA benefits without a final adjudication of status does not preclude a Jones Act suit; amounts paid under the Jones Act or another workers' compensation law for the same injury, disability or death are credited against liability under the LHWCA by §903(e), which supplies no automatic deduction going the other way, and any different credit or reimbursement must rest on independently applicable law.
 
 **Proposition-level authority:** White's opinion for the Court, joined by Stone, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
 
@@ -115,7 +115,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Limits and questions not reached:** The effect of a final award or settlement, summary judgment on a conclusive record, ultimate crew status, negligence, unseaworthiness, maintenance and cure, and damages remain open.
 
-**Operative remedy or transition:** The Ninth Circuit is affirmed, leaving summary judgment reversed for factfinding on status and any viable injury claims. No ultimate status finding or damages award is made; statutory credit applies against overlapping recovery.
+**Operative remedy or transition:** The Ninth Circuit is affirmed, leaving summary judgment reversed for factfinding on status and any viable injury claims. No ultimate status finding or damages award is made. The mandate directs no offset, refund, lien or damages award beyond the §903(e) credit of Jones Act and other compensation payments against LHWCA liability.
 
 **Treatment of earlier authority:** McDermott International v. Wilander supplies the substantial employment-related connection to a vessel in navigation and contribution to its function without requiring traditional navigational duties. Swanson's separation of remedies and Tipton's rule that voluntary compensation does not conclusively determine status are applied unchanged. MCorp's express banking-review preclusion does not create administrative priority in this scheme.
 
@@ -195,7 +195,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Operative remedy or transition:** Reverse status reopening, 6–3, reinstating summary judgment only for seaman-dependent claims.
 
-**Treatment of earlier authority:** Chandris supplies actual-assignment analysis and conclusive-record judgment. Gizoni preserves genuine disputes, occupational neutrality, voluntary-unadjudicated benefits and statutory credit; its final-award reservation remains open.
+**Treatment of earlier authority:** Chandris supplies actual-assignment analysis and conclusive-record judgment. Gizoni preserves genuine disputes, occupational neutrality, voluntary-unadjudicated benefits and the §903(e) credit of Jones Act and other compensation payments against LHWCA liability (with no automatic deduction going the other way); its final-award reservation remains open.
 
 ##### Reversing the status ruling does not decide the separate vessel-negligence appeal
 
@@ -479,7 +479,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Treatment of earlier authority:** *Mitsubishi Motors v. Soler Chrysler-Plymouth* distinguishes choosing where to enforce a federal right from surrendering the right itself. *Sky Reefer* allowed arbitration where a feared loss of statutory protection was speculative. The Court applies that distinction to a seaman’s personal-injury remedy.
 
-##### Did the conflicting evidence on Bahamian law require findings before referral, and what follows from those findings?
+##### Did the conflicting evidence on Bahamian law require a determination before referral, and what follows from it?
 
 **Holding:** Before referring this claim, the district court must decide whether the Jones Act supplies an applicable nonwaivable protection and whether Lindo has proved that mandatory Bahamian law in the Nicaraguan arbitration would inevitably defeat it without effective later redress. The conflicting affidavits identified a concrete issue about recovery when employer negligence contributed even slightly to injury. The availability of a foreign negligence action did not resolve it. A stricter causation formula or a smaller award alone does not establish forfeiture.
 
@@ -487,7 +487,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Operative remedy or transition:** Refer the claim if Lindo fails to establish the waiver. If he establishes it, determine severability under the governing law and enforce a valid remainder that preserves the right. If the waiver is inseverable, refuse compulsion and proceed with the action. Severance does not permit the court to select a new governing law. For the stay required on referral, see *Lindo*, Eleventh Circuit No. 10-10367, November 25, 2011, [under Federal Courts](../HOLDINGS.md#must-the-removed-jones-act-action-remain-pending-if-arbitration-proceeds-in-nicaragua).
 
-**Treatment of earlier authority:** *CSX Transportation v. McBride* supplies the federal causation rule incorporated in the Jones Act. *PacifiCare Health Systems v. Book* permitted arbitration to resolve ambiguous remedial language. Lindo’s mandatory governing-law clause and conflicting evidence of its legal effect call for findings before referral.
+**Treatment of earlier authority:** *CSX Transportation v. McBride* supplies the federal causation rule incorporated in the Jones Act. *PacifiCare Health Systems v. Book* permitted arbitration to resolve ambiguous remedial language. Lindo’s mandatory governing-law clause and conflicting evidence of its legal effect call for a legal determination before referral.
 
 ### Prejudgment interest and comparative fault
 

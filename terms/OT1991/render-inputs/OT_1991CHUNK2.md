@@ -76,13 +76,13 @@ Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter participa
 The Ninth Circuit judgment is affirmed.
 
 ## 4. Judgment & Remedy
-8-0. All eight participating Justices support affirmance. Summary judgment remains reversed; status and any viable injury claims return for ordinary determination. No damages or status finding is made, and overlapping recovery remains subject to statutory credit.
+8-0. All eight participating Justices support affirmance. Summary judgment remains reversed; status and any viable injury claims return for ordinary determination. No damages or status finding is made. The mandate directs no offset, refund, lien or damages award beyond the §903(e) credit of Jones Act and other compensation payments against LHWCA liability.
 
 ## 5. Opinion Topology
 White delivered the opinion of the Court, joined by all participating Justices. No separate writing.
 
 ## 6. Holdings
-**Holding and operative rule:** Employment in an occupation listed by the LHWCA does not foreclose Jones Act seaman status because the LHWCA expressly excludes a vessel's master or crew. Receipt of voluntary LHWCA benefits without a final adjudication of status does not preclude a Jones Act suit; any overlapping recovery remains subject to statutory credit.
+**Holding and operative rule:** Employment in an occupation listed by the LHWCA does not foreclose Jones Act seaman status because the LHWCA expressly excludes a vessel's master or crew. Receipt of voluntary LHWCA benefits without a final adjudication of status does not preclude a Jones Act suit; amounts paid under the Jones Act or another workers' compensation law for the same injury, disability or death are credited against liability under the LHWCA by §903(e), which supplies no automatic deduction going the other way, and any different credit or reimbursement must rest on independently applicable law.
 
 **Authority:** White's opinion joined by all eight participating Justices.
 

@@ -810,7 +810,7 @@ The trial court's findings about the ladder, Papai's movement and Low's credibil
 
 - **Chandris, Inc. v. Latsis:** Applies its substantial nature-and-duration requirement, actual-assignment rule and conclusive-record boundary; clarifies the disputed fleet alternative through common ownership or operational control. Its approximate thirty-percent guide remains qualified and supplies no numerical disposition here.
 - **McDermott International, Inc. v. Wilander:** Applies contribution without a traditional-navigation requirement while retaining a substantial employment-related vessel connection and conclusive-record summary judgment.
-- **Southwest Marine, Inc. v. Gizoni:** Preserves occupational neutrality, the voluntary-unadjudicated-benefits rule, statutory credit and genuine status disputes. Its express reservation of final awards remains open; today's majority does not extend its payment holding to this adjudicated award.
+- **Southwest Marine, Inc. v. Gizoni:** Preserves occupational neutrality, the voluntary-unadjudicated-benefits rule, the §903(e) credit of Jones Act and other compensation payments against LHWCA liability (with no automatic deduction going the other way) and genuine status disputes. Its express reservation of final awards remains open; today's majority does not extend its payment holding to this adjudicated award.
 - **Astoria Federal Savings & Loan Association v. Solimino:** Its contextual administrative-preclusion framework remains undisturbed; the Court does not apply it to decide this award's collateral effect.
 - **Scindia Steam Navigation Co. v. De Los Santos:** The vessel/employer framework used below remains for the unresolved vessel-negligence appeal; status reversal decides no Scindia negligence issue.
 

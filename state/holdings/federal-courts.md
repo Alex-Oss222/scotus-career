@@ -2936,7 +2936,7 @@ For the reach of §6a and the causal connection to the foreign producer’s loss
 
 **Holding:** Arguing below that defendants had waived a jurisdictional objection did not preserve the distinct contention that they had surrendered a substantive statutory defense.
 
-**Proposition-level authority:** Scalia’s opinion, joined by all eight Associate Justices. Stone-Zsela joined only the disposition of this objection.
+**Proposition-level authority:** Scalia’s opinion, joined by the other seven Associate Justices. Stone-Zsela joined only the disposition of this objection.
 
 **Independent alternative holding:** The contractual undertaking incorporated the antitrust duties already applicable to the parties. It did not extend them to otherwise excluded conduct.
 
@@ -2946,7 +2946,7 @@ For the reach of §6a and the causal connection to the foreign producer’s loss
 
 **Holding:** The proposed amendment still failed to allege that a qualifying American price effect caused or sustained the plaintiff’s exclusion abroad. That futility supported denial of further leave under Rule 15(a)(2). Once all federal claims had been dismissed, the district court acted within its discretion under §1367(c)(3) in declining supplemental jurisdiction over the remaining state claims.
 
-**Proposition-level authority:** Scalia’s opinion, joined by all eight Associate Justices on both grounds. Stone-Zsela joined the dispositions alone.
+**Proposition-level authority:** Scalia’s opinion, joined by the other seven Associate Justices on both grounds. Stone-Zsela joined the dispositions alone.
 
 **Operative remedy or transition:** The refusal of leave and dismissal of the state claims were affirmed unanimously. The state claims received no determination on the merits.
 
@@ -7570,11 +7570,11 @@ For cost-based enforceability and the limited remand, see this case, No. 99-1235
 
 ##### May the court review a final dismissal accompanying a Convention referral and hear the objection to enforcement?
 
-**Holding:** Dismissal of the entire action after referral to arbitration is a final decision appealable under 9 U.S.C. §16(a)(3). Chapter 2 of the Federal Arbitration Act permitted removal under §205 and allows arbitration to be ordered at the agreed place under §206. A court may hear an objection to enforcement in the removed action. On a party’s request, Article II(3) of the New York Convention requires referral unless the agreement is null and void, inoperative or incapable of being performed.
+**Holding:** Dismissal of the entire action after referral to arbitration is a final decision appealable under 9 U.S.C. §16(a)(3). Chapter 2 of the Federal Arbitration Act permitted removal under §205 and allows arbitration to be ordered at the agreed place under §206. Section 1’s exclusion of employment contracts, applied in *Circuit City Stores, Inc. v. Adams* and *Rent-A-Center, West, Inc. v. Jackson*, forecloses Chapter 1 compulsion of this contract under §§3 and 4. Chapter 2 supplies a separate source of power for a covered Convention agreement, and §208 incorporates Chapter 1 only to the extent it does not conflict with Chapter 2 or the Convention. A court may hear an objection to enforcement in the removed action. On a party’s request, Article II(3) of the New York Convention requires referral unless the agreement is null and void, inoperative or incapable of being performed.
 
 **Proposition-level authority:** Part I of Kennedy’s opinion, unanimous.
 
-**Limits and questions not reached:** Article V supplies defenses at recognition or enforcement of an award. Its public-policy defense creates no independent ground for preaward review.
+**Limits and questions not reached:** Article V supplies defenses at recognition or enforcement of an award. Its public-policy defense creates no independent ground for preaward review. The reasoning on the Chapter 2 source of power explains the authority exercised in this case and decides no classification of another occupation or agreement.
 
 **Treatment of earlier authority:** *Green Tree Financial Corp.-Alabama v. Randolph* makes the complete dismissal appealable. For the showing required to defeat referral before an award, see *Lindo*, Eleventh Circuit No. 10-10367, November 25, 2011, [under Maritime Law](../HOLDINGS.md#when-may-a-seaman-resist-referral-because-the-chosen-forum-and-law-would-extinguish-a-federal-right).
 
