@@ -4976,6 +4976,7 @@ For the distinct limited collection judgment, see [International Society for Kri
 **Docket or dockets:** Nos. 90-1262 and 90-1266.
 
 **Decided:** February 26, 1992. · [Decision record](../records/Arkansas_v_Oklahoma_merits_1992-02-26.md)
+
 **Companion or consolidated matters:** *EPA v. Oklahoma*, No. 90-1266, consolidated with *Arkansas*; both concern the same federal permit.
 
 ##### How EPA’s incorporated downstream standards govern this federal permit
@@ -5556,6 +5557,7 @@ For the distinct limited collection judgment, see [International Society for Kri
 **Docket or dockets:** Nos. 90-1361 and 90-1484.
 
 **Decided:** February 25, 1992. · [Decision record](../records/Holywell_Corp_v_Smith_merits_1992-02-25.md)
+
 **Companion or consolidated matters:** *United States v. Smith*, No. 90-1484, consolidated with *Holywell*; both challenge the declaration of no filing or payment duty.
 
 ##### Whether the assignee of substantially all corporate property must file corporate returns and pay the associated tax
@@ -5730,6 +5732,7 @@ For the distinct limited collection judgment, see [International Society for Kri
 **Docket or dockets:** Nos. 90-1262 and 90-1266.
 
 **Decided:** February 26, 1992. · [Decision record](../records/Arkansas_v_Oklahoma_merits_1992-02-26.md)
+
 **Companion or consolidated matters:** *EPA v. Oklahoma*, No. 90-1266, consolidated with *Arkansas*; both concern EPA’s federal discharge permit for Fayetteville.
 
 ##### Whether EPA may condition this upstream federal permit on compliance with downstream state water-quality standards
