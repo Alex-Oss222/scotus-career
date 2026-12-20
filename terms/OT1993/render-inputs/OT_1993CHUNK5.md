@@ -886,7 +886,7 @@ The judgment of the Washington Supreme Court is affirmed, 7–2.
 
 ### Section 301 supplies one route incorporating water-quality standards
 
-**Controlling proposition:** Section 401(d)'s incorporation of §301 includes §301(b)(1)(C)'s more stringent limitations necessary to meet applicable water-quality standards, including standards adopted under §303. That statutory route independently permits certification conditions necessary to secure compliance with those standards, subject to the actual discharge trigger and the lawful scope of the standards themselves.
+**Controlling proposition:** Section 401(d)'s incorporation of §301 includes §301(b)(1)(C)'s more stringent limitations necessary to meet applicable water-quality standards, including standards adopted under §303. That statutory route independently permits conditions necessary to secure compliance with applicable water-quality standards, within their lawful scope, when the activity requiring a federal license or permit may result in a discharge into navigable waters.
 
 **Authority:** O'Connor's Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, Kennedy, Souter and Ginsburg; seven direct joins to this proposition and its explanation.
 

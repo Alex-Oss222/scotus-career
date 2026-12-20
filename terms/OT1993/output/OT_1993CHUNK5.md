@@ -715,7 +715,7 @@ NLRB v. Health Care & Retirement Corp. of America, May 23, 1994, preserves inter
 
 City of Chicago v. Environmental Defense Fund, Inc., May 2, 1994, and John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, December 13, 1993, preserve the requirement that an agency interpretation remain within the particular statutory boundary.
 
-Section 401(d)'s incorporation of §301 includes §301(b)(1)(C)'s more stringent limitations necessary to meet applicable water-quality standards, including standards adopted under §303. That statutory route independently permits certification conditions necessary to secure compliance with those standards, subject to the actual discharge trigger and the lawful scope of the standards themselves.
+Section 401(d)'s incorporation of §301 includes §301(b)(1)(C)'s more stringent limitations necessary to meet applicable water-quality standards, including standards adopted under §303. That statutory route independently permits conditions necessary to secure compliance with applicable water-quality standards, within their lawful scope, when the activity requiring a federal license or permit may result in a discharge into navigable waters.
 
 The seven Justices joining O'Connor's Opinion of the Court adopt this rule and its explanation.
 
