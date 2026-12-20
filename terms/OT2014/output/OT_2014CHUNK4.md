@@ -1011,7 +1011,7 @@ Section 7 requires a preparation room even at an establishment that ordinarily h
 
 ##### V. The food-service distinction retains a rational sanitary purpose
 
-Section 7 bars serving food or intoxicating beverages in a funeral establishment. It permits nonalcoholic beverages in a separate room that is not used to prepare or conduct funeral services. Refrigeration, ventilation and segregation of rooms reduce the risk the State invokes. Permission to serve drinks shows that Pennsylvania has drawn a line within the premises. It can nevertheless distinguish the limited handling of beverages in a separate room from food service where remains may be prepared. That present sanitary basis survives even accepting the operators’ evidence that a different design could work safely.
+Section 7 may prohibit food and intoxicating beverages while permitting nonalcoholic drinks in a separate room unused for preparing or conducting funeral services. The Commonwealth may reasonably limit the service of food at premises used to handle human remains. Better ventilation, refrigeration and the possibility of a safer layout do not eliminate the handling risks of food service as a class. The separate restriction on intoxicants reasonably protects against impairment and disruption where families meet to make funeral arrangements and attend services. The permission to serve other beverages in a separate room is consistent with both purposes. The facial challenges therefore fail.
 
 ##### VI. Protective trust requirements for prepaid funeral services are rational
 

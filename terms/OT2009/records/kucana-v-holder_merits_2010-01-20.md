@@ -17,7 +17,7 @@ The Chief assigns to Stevens. Counts before assignment: Stone-Zsela 1, Stevens 0
 
 The appointed amicus argues that a regulation issued under statutory authority is itself authority supplied under the subchapter. That reading gives insufficient effect to Congress's requirement that the discretion be specified there. Clause (i) identifies particular forms of relief by their statutory provisions. Clause (ii) uses the same statutory source to identify other discretionary decisions. Congress knew how to refer to regulations and did so expressly elsewhere in the Act. It preserved the motion to reopen against a longstanding practice of judicial review of its denial. The ordinary presumption favoring judicial review reinforces the textual reading. On the contrary construction the Executive could withdraw review by changing a regulation.
 
-Under *Dada v. Mukasey*, reopening gives a noncitizen a statutory opportunity to present material new facts. Under *INS v. Doherty*, the Board has considerable discretion in deciding whether those facts warrant reopening. Giving a court power to review that exercise for abuse respects both principles. Kucana filed his own motion and sought asylum. Neither refusal to reopen on the Board's own initiative nor a motion tied to an independently unreviewable underlying form of relief is presented here.
+Under *Dada v. Mukasey*, reopening gives a noncitizen a statutory opportunity to present material new facts. Under 8 C.F.R. § 1003.2(a), the Board has considerable discretion in deciding whether those facts warrant reopening. Giving a court power to review that exercise for abuse respects both principles. Kucana filed his own motion and sought asylum. Neither refusal to reopen on the Board's own initiative nor a motion tied to an independently unreviewable underlying form of relief is presented here.
 
 ## Fixed position on entry
 
@@ -120,12 +120,12 @@ Reversed and remanded, 9–0. **Supporting:** Stone-Zsela, Stevens, Scalia, Kenn
 
 The appointed amicus argues that a regulation issued under statutory authority is itself authority supplied under the subchapter. That reading gives insufficient effect to Congress's requirement that the discretion be specified there. Clause (i) identifies particular forms of relief by their statutory provisions. Clause (ii) uses the same statutory source to identify other discretionary decisions. Congress knew how to refer to regulations and did so expressly elsewhere in the Act. It preserved the motion to reopen against a longstanding practice of judicial review of its denial. The ordinary presumption favoring judicial review reinforces the textual reading. On the contrary construction the Executive could withdraw review by changing a regulation.
 
-Under *Dada v. Mukasey*, reopening gives a noncitizen a statutory opportunity to present material new facts. Under *INS v. Doherty*, the Board has considerable discretion in deciding whether those facts warrant reopening. Giving a court power to review that exercise for abuse respects both principles. Kucana filed his own motion and sought asylum. Neither refusal to reopen on the Board's own initiative nor a motion tied to an independently unreviewable underlying form of relief is presented here.
+Under *Dada v. Mukasey*, reopening gives a noncitizen a statutory opportunity to present material new facts. Under 8 C.F.R. § 1003.2(a), the Board has considerable discretion in deciding whether those facts warrant reopening. Giving a court power to review that exercise for abuse respects both principles. Kucana filed his own motion and sought asylum. Neither refusal to reopen on the Board's own initiative nor a motion tied to an independently unreviewable underlying form of relief is presented here.
 
 ## Precedent Treatment
 
 - *Dada v. Mukasey* supplies the statutory character and purpose of a party's motion to reopen. It supports treating access to that procedure separately from entitlement to the relief ultimately sought.
-- *INS v. Doherty* preserves the Board's discretion over reopening and the deferential review of its exercise.
+- The judgment in *INS v. Doherty* left the prior law undisturbed and supplied no controlling rationale for reopening. The Board's discretion here derives from § 1003.2(a). Consistently with *INS v. Abudu*, 485 U.S. 94, 104–05 (1988), a court of appeals reviews this discretionary denial for abuse of discretion, subject to the governing law and to the distinct standards applicable to its component determinations.
 
 ## Law After Decision
 

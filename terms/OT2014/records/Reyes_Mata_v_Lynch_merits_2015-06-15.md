@@ -25,7 +25,7 @@ Counts immediately before this event: Stone-Zsela 8, Scalia 8, Kennedy 9, Thomas
 
 | Writing | Author | Judgment and opinion joins | Counted lead |
 |---|---|---|---|
-| Opinion of the Court, Parts I and II | Breyer | Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan join in full. Stone-Zsela joins Part I (the circuit has jurisdiction). | Yes |
+| Opinion of the Court, Parts I and II | Breyer | Scalia, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan join in full. Stone-Zsela joins Part I (the circuit has jurisdiction). | Yes |
 | Concurrence in part and dissent in part | Stone-Zsela | Alone. Reverse the dismissal and direct denial on the Board’s independent hardship ground. | No |
 | Dissent | Thomas | Alone. Vacate and remand for the circuit to construe the particular filing. | No |
 
@@ -102,7 +102,7 @@ Remand for an appellate decision on the statutory challenge, 7–2. Supporting: 
 
 ## Opinion Topology
 
-Breyer delivered the opinion of the Court. Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan join both Parts I and II. Chief Justice Stone-Zsela joins Part I and files an opinion concurring in part and dissenting in part. Thomas dissents.
+Breyer delivered the opinion of the Court. Scalia, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan join both Parts I and II. Chief Justice Stone-Zsela joins Part I and files an opinion concurring in part and dissenting in part. Thomas dissents.
 
 ## Holdings
 

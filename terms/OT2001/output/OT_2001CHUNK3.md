@@ -1191,7 +1191,7 @@ The threatening-criminal-activity branch concerns other tenants' health, safety 
 
 **Authority:** Part VI, joined by all eight participating Justices. The following procedural and discretionary terms qualify the remand; none is a finding that an individual predicate has been satisfied.
 
-**Operative qualifications:** The 1997 regulations preserve these distinct requirements:
+**Operative qualifications:** Determine the date of each notice and the lease, statute and regulations governing that notice. The regulatory provisions described below govern steps subject to the 1997 rules. Under the then-applicable 42 U.S.C. §1437d(l)(3) and 24 C.F.R. §966.4(l)(3), absent nonpayment or a qualifying health or safety threat, thirty days' written notice was required. Apply the expanded grounds in the later 42 U.S.C. §1437d(l)(4) only to notices governed by that amendment. An earlier deficient notice cannot be sustained under the later amendment. For any fresh proceeding apply the notice and hearing provisions governing that proceeding and enforce the operative lease.
 
 - **Discretion:** Section 966.4(l)(5) permits consideration of all circumstances, including seriousness, family participation and effects on uninvolved family members. In appropriate cases remaining members may continue occupancy subject to exclusion of members who engaged in the activity. A member who used illegal drugs may be required to demonstrate successful treatment as a residence condition. These are options, not compulsory mitigation, mandatory severance or a universal prevention defense.
 - **Ordinary grievance coverage:** Sections 966.51(a)(1) and 966.53(a) cover individual tenant disputes about agency action or inaction contrary to the lease or agency regulations that adversely affects rights, duties, welfare or status. Section 966.51(b) separately excludes tenant disputes not involving the agency and class grievances; the procedure is not a forum for initiating or negotiating group policy changes. That agency-procedure limit does not bar this federal suit or adjudicate an individual defense.
@@ -1223,7 +1223,7 @@ Public-housing leases must permit termination for the statute's defined third-pa
 
 #### Source Notes
 
-Nos. 00-1770 and 00-1781; 535 U.S. 125; Rucker v. Davis, 237 F.3d 1113 (9th Cir. 2001) (en banc), and 203 F.3d 627, 647–649 (9th Cir. 2000); 42 U.S.C. §1437d(l)(2), (4)–(7); 24 C.F.R. §§966.4(d)(1), (f)(12), (l)–(n), 966.51 and 966.53 (1997). The actual lease's on-or-near limitation governs its coverage; the later statute's on-or-off language does not amend it retroactively. Alleged drug activity and the relevant relationships have not been finally adjudicated in this preliminary-injunction review.
+Nos. 00-1770 and 00-1781; 535 U.S. 125; Rucker v. Davis, 237 F.3d 1113 (9th Cir. 2001) (en banc), and 203 F.3d 627, 647–649 (9th Cir. 2000); 42 U.S.C. §1437d(l)(2)–(7); 24 C.F.R. §§966.4(d)(1), (f)(12), (l)–(n), 966.51 and 966.53 (1997). The actual lease's on-or-near limitation governs its coverage; the later statute's on-or-off language does not amend it retroactively. Alleged drug activity and the relevant relationships have not been finally adjudicated in this preliminary-injunction review.
 
 #### Mandate, Remedy, and Stage
 

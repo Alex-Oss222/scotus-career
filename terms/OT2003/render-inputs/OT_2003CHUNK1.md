@@ -25,13 +25,13 @@ The judgment of the Ninth Circuit is vacated, and the case is remanded for furth
 
 The Ninth Circuit's conditional judgment is vacated because it required reasonably prompt individualized consideration for a covered lawful permanent resident without regard to the duration of custody or a category dispute, a premise Part III rejects. On remand the agency makes the initial determinations, and the lower courts enforce the governing standards through the retained habeas channel. The agency must:
 
-1. determine each independently sufficient statutory basis asserted for mandatory detention, including the original theft theory and the added burglary and two-crimes grounds;
-2. apply Part II-B's substantial-category-dispute protection to each asserted ground;
-3. determine the duration and circumstances of Kim's mandatory custody relevant to the safeguard in Part III, including his continuous custody beginning February 2, 1999, his requested continuance and the course of the proceedings;
-4. conduct a prompt individualized custody hearing if either entitlement is established; and
-5. at that hearing, require the Government to prove a current justification for detention under Part IV—danger by clear and convincing evidence, or a substantial risk of flight by a preponderance of the evidence—and consider whether reasonably available conditions of release adequately address any risk established.
+1. test each independently sufficient statutory basis asserted for mandatory detention, including the original theft theory and the added burglary and two-crimes grounds, under Parts II-A and II-B;
+2. if no asserted ground applies, leave any continuing custody to ordinary authority, including section 1226(a);
+3. if the Government maintains its claim to mandatory custody, credit the continuous confinement beginning February 2, 1999 that the record establishes as exceeding six months;
+4. on Kim's request, conduct a prompt Part IV hearing without requiring further confinement or a showing of unreasonable delay, and conduct that hearing whenever a qualifying dispute under Part II-B independently requires it; and
+5. at that hearing, require the Government to prove a current justification for detention under Part IV—danger by clear and convincing evidence, or a substantial risk of flight by a preponderance of the evidence—that reasonably available conditions of release cannot adequately address.
 
-If the Government's justification fails, the adjudicator orders appropriate release on lawful conditions. If Kim is not within section 1226(c), custody proceeds under ordinary authority, including section 1226(a). Kim's existing release on $5,000 bond remains in effect pending prompt proceedings under these standards. The judgment finally adjudicates no removal ground and fixes no particular bond amount, and release under it grants no cancellation of removal or permanent exemption from custody.
+If the Government's justification fails, the adjudicator orders appropriate release on lawful conditions. Kim's existing release on $5,000 bond remains in effect pending prompt proceedings under these standards. The judgment finally adjudicates no removal ground and fixes no particular bond amount, and release under it grants no cancellation of removal or permanent exemption from custody.
 
 ## Opinion Topology
 
@@ -116,7 +116,7 @@ The concurrence in the judgment would draw a detainee allocation from 18 U.S.C. 
 
 #### V. The judgment below is vacated for application of these standards
 
-**Controlling proposition:** The Ninth Circuit's conditional judgment requiring reasonably prompt individualized consideration for Kim as a covered lawful permanent resident is vacated, and the case is remanded for application of the Court's holdings in Parts II-B, III and IV, with Kim's existing release on $5,000 bond preserved pending prompt proceedings under them.
+**Controlling proposition:** The Ninth Circuit's conditional judgment requiring reasonably prompt individualized consideration for Kim as a covered lawful permanent resident is vacated, and the case is remanded for application of the Court's holdings in Parts II-A, II-B, III and IV, with Kim's existing release on $5,000 bond preserved pending prompt proceedings under them.
 
 **Authority:** Part V, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer; six direct joins.
 
@@ -137,7 +137,7 @@ The concurrence in the judgment would draw a detainee allocation from 18 U.S.C. 
 - **Connecticut Department of Public Safety v. Doe:** Distinguished. It denies a hearing on a fact immaterial under the governing rule; here a substantial category dispute or the duration safeguard makes current risk material.
 - **Cooper v. Oklahoma:** Applied by analogy: an allocation of persuasion can misplace the consequences of uncertainty on the person facing a grave deprivation.
 - **National Center for Immigrants' Rights:** Applied to actual category determinations beneath a general custody rule; a charge does not itself settle a genuinely contested predicate.
-- **Ventura:** Applied to preserve initial agency determination of unresolved classification, duration and factual matters while the courts supply and enforce the legal standard.
+- **Ventura:** Applied to leave unresolved classification and disputed facts to the agency while the courts enforce the statutory and constitutional limits.
 - **Matter of Joseph:** Limited insofar as its substantially-unlikely-to-succeed threshold would be the sole route to bond consideration despite the substantial-question condition now required by Part II-B. Its category-review function remains available.
 - **Corona-Sanchez:** Considered as relevant lower-court authority requiring examination of the original theft classification; the added grounds receive their own analysis under the remand.
 

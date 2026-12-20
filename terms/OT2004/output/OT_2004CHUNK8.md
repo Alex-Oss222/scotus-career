@@ -316,7 +316,7 @@ STEVENS, J., delivered the unanimous opinion of the Court.
 
 ##### The earlier efficacy holding is overruled at its precise scope
 
-**Holding and operative rule:** Agins and Del Monte Dunes are overruled insofar as they recognize lack of substantial advancement as an independent taking predicate; Del Monte Dunes's allocation of that displaced substantive issue likewise ceases to govern. Its final judgment and award, independent complete-deprivation ground, municipal compensation rules, finality rulings, and constitutional jury entitlement and task allocation for surviving legal claims remain in force.
+**Holding and operative rule:** Agins and Del Monte Dunes are overruled insofar as they permit lack of substantial advancement alone to establish a taking, and the assignment of that question to a jury as a taking issue falls with it. Del Monte Dunes remains authority that the evidence there permitted a finding of complete deprivation, although its undifferentiated verdict does not show which alternative the jury accepted; its final judgment and award are undisturbed, its municipal compensation and finality rules remain in force subject to Forseth's intervening removal of the state-litigation requirement, and the right to a jury and the assignment of tasks on surviving legal claims remain unchanged.
 
 **Authority:** Part II of the unanimous opinion expressly changes the earlier controlling rule.
 
@@ -341,7 +341,7 @@ STEVENS, J., delivered the unanimous opinion of the Court.
 #### Precedent Treatment
 
 - Agins v. City of Tiburon is overruled only insofar as lack of substantial advancement supplies an independent taking ground.
-- Del Monte Dunes at Monterey, Ltd. v. City of Monterey is overruled at its accepted purpose-relationship alternative and the assignment of that displaced issue. Its final award, independent complete-deprivation holding, municipal compensation route, damages and finality rules, and jury entitlement and allocation for surviving claims remain controlling.
+- Del Monte Dunes at Monterey, Ltd. v. City of Monterey is overruled at its accepted purpose-relationship alternative and the assignment of that displaced issue. Its final award, the ruling that the evidence permitted a finding of complete deprivation, municipal compensation route, damages and finality rules, and jury entitlement and allocation for surviving claims remain controlling.
 - Loretto v. Teleprompter Manhattan CATV Corp. retains the categorical compelled-permanent-occupation rule.
 - Lucas v. South Carolina Coastal Council retains the total-beneficial-use rule and substantiated background-title limitation.
 - Penn Central Transportation Co. v. New York City retains the contextual property-burden inquiry.

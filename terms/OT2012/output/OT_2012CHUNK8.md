@@ -462,7 +462,7 @@ The dissent asks which particular dollars the District would take. Eastern Enter
 
 ##### Condition, fit and relief
 
-The estate must show that the District actually made the disputed work a condition of approval. A lawful way to obtain the same approval without providing the work would answer that claim. Offering to approve less development, however, does not explain what the District required to allow the development Koontz sought. Nor does a discussion of possible mitigation by itself establish a demand.
+The estate must show that the District actually required a dedication or its parcel-specific monetary substitute for the approval it sought. It may do so by showing that every route the District made available at the time of decision for that approval required such a concession; no single concession need have been indispensable. A genuinely available, lawful route to the same approval would answer that claim, and an agency that relies on an alternative route must justify each covered demand on it. Offering to approve less development, however, does not explain what the District required to allow the development Koontz sought. Nor does a discussion of possible mitigation by itself establish a demand.
 
 Florida's two categorical grounds prevented the state court from resolving the estate's claim under the proper federal rule. On remand it must address any surviving dispute about the alleged condition and, if a condition is established and its validity remains at issue, allow the District to demonstrate its connection and proportionality to the wetlands impact. Florida law determines what relief §373.617 affords for an unlawful condition that the owner refused.
 

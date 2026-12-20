@@ -149,7 +149,7 @@ For the showing required for a stay and the disposition of Nken’s application,
 
 **Operative remedy or transition:** The Seventh Circuit’s jurisdictional dismissal was reversed for review of the Board’s denial on Kucana’s claim of changed conditions in Albania.
 
-**Treatment of earlier authority:** *Dada v. Mukasey* recognizes a statutory opportunity to offer material new facts. The Court reads *INS v. Doherty* as preserving the Board’s discretion and deferential review of its exercise.
+**Treatment of earlier authority:** *Dada v. Mukasey* recognizes a statutory opportunity to offer material new facts. The judgment in *INS v. Doherty* left the prior law undisturbed and supplied no controlling rationale for reopening. The Board’s discretion here derives from §1003.2(a). Consistently with *INS v. Abudu*, 485 U.S. 94, 104–05 (1988), a court of appeals reviews this discretionary denial for abuse of discretion, subject to the governing law and to the distinct standards applicable to its component determinations.
 
 #### Rosillo-Puga v. Holder
 
@@ -191,13 +191,13 @@ For the showing required for a stay and the disposition of Nken’s application,
 
 **Proposition-level authority:** Breyer’s opinion, Part I, joined by all except Thomas. The jurisdictional dismissal is reversed, 8–1.
 
-**Treatment of earlier authority:** *Dada* identifies a party’s statutory right to move to reopen. *Kucana* holds that regulatory discretion over such a motion leaves judicial review available. *Rosillo-Puga* distinguishes a party’s motion from action on the Board’s own initiative.
+**Treatment of earlier authority:** *Dada* identifies a party’s statutory right to move to reopen. *Kucana* holds that regulatory discretion over such a motion leaves judicial review available. *Rosillo-Puga* distinguishes a party’s request from an immigration judge’s independent authority under §1003.23(b)(1). The Board has separate authority under §1003.2(a). When it disposes of both a statutory motion and a request that it act on its own initiative, the latter disposition cannot displace review otherwise available for the former. Review of a purely discretionary refusal to reopen on the Board’s own initiative is not decided.
 
 ##### Who must first address the Board’s grounds for rejecting the statutory motion?
 
 **Holding:** The Fifth Circuit must exercise its jurisdiction and decide the preserved challenge in the first instance. It must address the Board’s grounds, including any independent ground necessary to its disposition, review legal questions under governing law and review the denial of reopening for abuse of discretion.
 
-**Proposition-level authority:** Breyer’s opinion, Part II, joined by Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. These seven direct ordinary appellate review.
+**Proposition-level authority:** Breyer’s opinion, Part II, joined by Scalia, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan. These seven direct ordinary appellate review.
 
 **Limits and questions not reached:** The Court does not decide the availability or application of tolling, the classification of Mata’s assault conviction, or reviewability of a purely discretionary refusal to reopen on the Board’s own initiative.
 
@@ -936,15 +936,15 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 ##### What the vacatur and custody remand require
 
-**Holding:** The Ninth Circuit's conditional judgment requiring reasonably prompt individualized consideration for Kim as a covered lawful permanent resident is vacated, because Part III rejects a hearing for every covered resident upon arrest, and the case is remanded for application of Parts II-B, III and IV, with Kim's existing release on $5,000 bond preserved pending prompt proceedings under them.
+**Holding:** The Ninth Circuit's conditional judgment requiring reasonably prompt individualized consideration for Kim as a covered lawful permanent resident is vacated, because Part III rejects a hearing for every covered resident upon arrest, and the case is remanded for application of Parts II-A, II-B, III and IV, with Kim's existing release on $5,000 bond preserved pending prompt proceedings under them.
 
 **Proposition-level authority:** Part V of Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer; six direct joins. O'Connor, Scalia and Thomas dissent and would reverse the constitutional hearing requirement.
 
 **Material application:** Kim disputes the original theft ground, on which Corona-Sanchez bears, and the added burglary and two-crimes grounds. His mandatory custody began February 2, 1999 and continued for more than six months, including a continuance he requested, before his release on bond. Classification, the circumstances of that custody and his present risk require determinations the record does not supply.
 
-**Operative remedy or transition:** Vacated and remanded, 6–3. The agency must determine each independently sufficient statutory basis asserted for mandatory detention, including the original theft theory and the added burglary and two-crimes grounds; apply the Part II-B protection to each asserted ground; determine the duration and circumstances of Kim's mandatory custody relevant to Part III; conduct a prompt individualized custody hearing if either entitlement is established; and at that hearing require the Government to prove a current justification under Part IV and consider reasonably available release conditions. If the justification fails, the adjudicator orders appropriate release on lawful conditions; if Kim is not within section 1226(c), custody proceeds under ordinary authority, including section 1226(a). Kim's release on $5,000 bond remains in effect pending prompt proceedings under these standards. No removal ground is finally adjudicated, no particular bond amount is fixed, and release grants no cancellation of removal or permanent exemption from custody.
+**Operative remedy or transition:** Vacated and remanded, 6–3. Kim remains released on his existing $5,000 bond pending prompt proceedings. The agency must test each asserted mandatory ground under Parts II-A and II-B; if none applies, any continuing custody must rest on ordinary lawful authority, including section 1226(a). If the Government maintains its claim to mandatory custody, the agency must credit the continuous confinement exceeding six months already established in this case. On Kim's request it must conduct a prompt Part IV hearing without requiring further confinement or a showing of unreasonable delay, and a qualifying dispute under Part II-B independently requires that hearing. Unless the Government establishes a present justification under Part IV that reasonably available conditions cannot adequately address, the adjudicator must provide for release on lawful conditions. The judgment finally adjudicates no removal ground and fixes no particular bond amount, and release confers neither cancellation of removal nor permanent exemption from custody.
 
-**Treatment of earlier authority:** Ventura preserves initial agency determination of unresolved classification, duration and factual matters while the courts supply and enforce the legal standards.
+**Treatment of earlier authority:** Ventura leaves unresolved classification and disputed facts to the agency. Courts enforce the statutory and constitutional limits.
 
 For Demore v. Kim, No. 01-1491, October 14, 2003, on independent legal-authority habeas jurisdiction, see Federal Courts: Habeas and Collateral Review - Demore v. Kim.
 
@@ -1131,7 +1131,7 @@ For enforceable supervised release and lawful renewed custody in Clark and Benit
 
 ##### Must loss above $10,000 be an element of the fraud offense of conviction?
 
-**Holding:** For removal under 8 U.S.C. §1227(a)(2)(A)(iii), the fraud-or-deceit offense defined in §1101(a)(43)(M)(i), including a conspiracy under subparagraph (U) to commit it, requires actual victim losses exceeding $10,000 from the convicted conduct. The conviction must establish a qualifying offense. The amount is a circumstance the immigration court may determine even when the criminal statute has no dollar element.
+**Holding:** For removal under 8 U.S.C. §1227(a)(2)(A)(iii), the conviction must establish an offense involving fraud or deceit under §1101(a)(43)(M)(i) or a conspiracy under subparagraph (U) to commit such an offense. The amount of victim loss is a circumstance of the convicted conduct and need not be an element of the criminal statute. A completed offense under clause (M)(i) requires actual victim losses exceeding $10,000, and proof of such losses from the fraud agreed upon and carried out here satisfies the monetary requirement for this conspiracy. The Court reserves whether an attempt or conspiracy to cause losses exceeding $10,000 qualifies under (U) if those losses do not occur.
 
 **Proposition-level authority:** Justice Souter’s opinion for a unanimous Court.
 
@@ -1139,7 +1139,7 @@ For enforceable supervised release and lawful renewed custody in Clark and Benit
 
 ##### What proof connects actual victim losses to the convicted scheme in removal proceedings?
 
-**Holding:** Under §1229a(c)(3)(A), the Government must prove by clear and convincing evidence that victims actually lost more than $10,000 from the convicted fraud. Under §1229a(b)(4)(B), the respondent must have a reasonable opportunity to inspect and dispute the evidence and present contrary proof. Reliable sentencing and restitution records may establish the link. A label, intended loss alone, or losses attributable to acquitted, dismissed, uncharged or unrelated conduct outside the convicted scheme cannot supply the required amount.
+**Holding:** Under §1229a(c)(3)(A), the Government must establish the qualifying loss by clear and convincing evidence, and under §1229a(b)(4)(B) the respondent must have a reasonable opportunity to examine and dispute that evidence and offer contrary proof. Reliable sentencing and restitution records may establish actual loss if the evidence ties it to the convicted scheme, but a joint restitution award alone does not establish the connection. A label or intended loss alone cannot establish actual loss, and losses attributable to unrelated, acquitted, dismissed or uncharged conduct outside that scheme cannot count.
 
 **Proposition-level authority:** Justice Souter’s opinion for a unanimous Court.
 
@@ -1303,7 +1303,7 @@ See also [review of the legal classification despite conceded inadmissibility](.
 
 ##### Must the Board credit a parent’s earlier immigration status or residence toward a child’s eligibility for cancellation of removal?
 
-**Holding:** Under 8 U.S.C. § 1229b(a), the Board may require the applicant to have personally held lawful permanent resident status for five years and continuously resided in the United States for seven years after admission in any status. A child’s qualifying time living with a parent counts. The Board need not count the parent’s earlier residence toward the seven years or the parent’s earlier permanent-resident status toward the five. An applicant who meets both periods and has no aggravated-felony conviction is eligible for discretionary cancellation.
+**Holding:** Under 8 U.S.C. § 1229b(a), the Board may require the applicant to have personally held lawful permanent resident status for five years and continuously resided in the United States for seven years after admission in any status. A child’s qualifying time living with a parent counts. The Board need not count the parent’s earlier residence toward the seven years or the parent’s earlier permanent-resident status toward the five. An inadmissible or deportable applicant who meets both periods and has no aggravated-felony conviction satisfies subsection (a), but discretionary cancellation remains subject to subsection (c) and any other applicable statutory bar.
 
 **Proposition-level authority:** Kagan’s opinion of the Court, unanimous on eligibility, the two individual calculations and both judgments.
 
@@ -1353,7 +1353,7 @@ See also standing to seek an explanation of a spouse’s visa refusal in [Federa
 
 ##### What the Government must tell a citizen to allow correction of a material mistake in a consular refusal
 
-**Holding:** The Government must identify the ground the officer actually applied and ordinarily convey enough about it to permit a meaningful response to a material factual mistake. It may do so after refusal. A sufficiently specific statutory clause can identify both law and factual basis, or the Government may identify the legal ground and briefly describe the attributed conduct or relationship. The citizen need not first allege official dishonesty.
+**Holding:** The Government must identify the ground the officer actually applied and ordinarily convey enough about it to permit a meaningful response to a material factual mistake. The Government may explain after refusal. In deciding whether that explanation suffices, the district court must determine whether the citizen has a meaningful opportunity to submit a material correction for consideration by the consular officer. If necessary to afford that opportunity, the court may direct lawful reconsideration without prescribing its outcome. A sufficiently specific statutory clause can identify both law and factual basis, or the Government may identify the legal ground and briefly describe the attributed conduct or relationship. The citizen need not first allege official dishonesty.
 
 **Proposition-level authority:** Breyer’s opinion, Part III, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
 
@@ -1394,7 +1394,7 @@ See also standing to seek an explanation of a spouse’s visa refusal in [Federa
 
 **Proposition-level authority:** Thomas, joined by Stone-Zsela, Scalia, Kennedy and Roberts. Kagan took no part.
 
-**Material application:** Arizona must obtain and accept the federal determination of the worker’s immigration status. The state court decides the employer’s knowledge or intent and the license consequence without awaiting a federal adjudication of employer liability. Good-faith I-9 verification is an affirmative defense, and E-Verify use creates a rebuttable presumption of compliance. For a first knowing violation, termination and three years of quarterly reporting are mandatory, while suspension for up to ten business days is discretionary. A first intentional violation requires termination, five years of quarterly reporting and at least ten days’ suspension. Permanent revocation requires a qualifying repeat violation at the same location during probation there.
+**Material application:** Arizona must obtain and accept the federal determination of the worker’s immigration status. If that determination leaves authorization for the employment at issue unresolved, the State has not proved unauthorized employment. The state court may decide knowledge or intent and the license consequence without a prior federal adjudication of employer liability. The employer may establish the federal good-faith verification defense to a knowing-hire charge. Initial verification supplies no federal defense to knowingly continuing employment after discovering the lack of authorization. Verification of eligibility through E-Verify supplies a rebuttable presumption of compliance. For a first knowing violation, termination and three years of quarterly reporting are mandatory, while suspension for up to ten business days is discretionary. A first intentional violation requires termination, five years of quarterly reporting and at least ten days’ suspension. Permanent revocation requires a qualifying repeat violation at the same location during probation there.
 
 **Treatment of earlier authority:** Under *Crosby v. National Foreign Trade Council*, a state sanction cannot frustrate Congress’s allocation of decision-making authority. Arizona imposes licensing consequences while preserving the federal determination of worker status, the federal defenses and federal hiring-discrimination protections.
 
@@ -1418,7 +1418,7 @@ See also standing to seek an explanation of a spouse’s visa refusal in [Federa
 
 ##### May a federal immigration-status response alone disqualify a private tenant or subject either party to local penalties?
 
-**Holding:** A city may lawfully inquire about immigration status, and 8 U.S.C. §1373(c) requires federal officials to answer such an inquiry. It may not give an adverse response the automatic consequence of disqualifying an ordinary private tenant or penalizing a landlord who continues the tenancy. Congress entrusted removal proceedings, their timing and their execution to federal authorities under §§1229 and 1229a. Ordinary rental without more does not constitute knowing or reckless concealment, harboring or shielding from detection under §1324(a)(1)(A)(iii).
+**Holding:** A city may lawfully inquire about immigration status, and 8 U.S.C. §1373(c) requires federal officials to answer such an inquiry. It may not give an adverse response the automatic consequence of disqualifying an ordinary private tenant or penalizing a landlord who continues the tenancy. Sections 1229 and 1229a provide for notice and the ordinary federal adjudication of removability and relief. Section 1231 governs execution of removal orders, including the removal period and supervision when removal has not occurred. A response to a lawful status inquiry under §1373(c) settles none of those decisions. Ordinary rental without more does not constitute knowing or reckless concealment, harboring or shielding from detection under §1324(a)(1)(A)(iii).
 
 **Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
 
@@ -1434,7 +1434,7 @@ See also standing to seek an explanation of a spouse’s visa refusal in [Federa
 
 ##### May Hazleton require immigration registration as a condition of renting a home?
 
-**Holding:** Hazleton’s demand for immigration information as the price of occupancy compels a local registration that federal law reserves to the national government. This requirement serves the exclusion apart from the sanctions on landlords.
+**Holding:** Hazleton makes local registration of immigration status a condition of occupying a home. That registration obligation invades the field identified in *Hines v. Davidowitz* even apart from the penalty imposed on the landlord. Fremont’s license, issued on a completed application and payment before verification, does not for that reason alone impose the same obligation.
 
 **Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
 
@@ -1519,7 +1519,7 @@ See also standing to seek an explanation of a spouse’s visa refusal in [Federa
 
 ##### Did the United States show likely preemption of the South Carolina felonies for assisting another person?
 
-**Holding:** On the preliminary-injunction record, the United States showed that Act 69 §4(B) and (D) likely conflict with federal charging decisions under 8 U.S.C. §1324. South Carolina can bring an independent prosecution and impose its own penalty even when federal officials decline, and reaches attempts to evade state detection. Compliance with both laws is possible, but shared elements do not preserve federal control over prosecution.
+**Holding:** On the preliminary-injunction record, the United States showed that Act 69 §4(B) and (D) likely conflict with federal charging decisions under 8 U.S.C. §1324. A federal prosecutor’s possible decision to decline charges does not itself displace a state offense. Sections 4(B) and (D) make the enforcement of federal entry and presence restrictions the object of a separate state felony prosecution. They attach state punishment to transportation or concealment and related conduct undertaken to further unlawful entry or to evade state or federal apprehension or detection, including detection by the State itself. On this record the scheme likely supplants the division Congress made between arrest for the federal offenses and federal administration of the charges and penalties.
 
 **Proposition-level authority:** Sotomayor for the Court, joined throughout by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Kagan.
 
