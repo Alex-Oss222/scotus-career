@@ -291,7 +291,7 @@ Under Cheney, the Federal Circuit may issue the writ only if the Government has 
 
 #### Precedent Treatment
 
-- *United States v. Navajo Nation* requires identification of the statutory undertaking before a court uses ordinary trust principles to define it. The investment duties established here supply such an undertaking but do not transfer the Government’s attorney-client relationship.
+- *United States v. Navajo Nation* requires identification of an undertaking imposed by an applicable source of substantive law before a court uses ordinary trust principles to define it. The investment duties established here supply such an undertaking but do not transfer the Government’s attorney-client relationship.
 - *United States v. White Mountain Apache Tribe* permits traditional fiduciary principles to explain federal responsibility for property entrusted to and controlled by the Government. The specific trustee relationship there did not decide whom federal lawyers represent.
 - *Gros Ventre Tribe v. United States* distinguishes a defined management undertaking from general regulatory authority. Here there is an undertaking to manage the funds, and the client question must still be answered.
 - *Cheney v. United States District Court* supplies the three requirements for mandamus that govern reconsideration of the petition.

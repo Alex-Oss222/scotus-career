@@ -662,7 +662,7 @@ The original federal coal reservations, and the Tribe's succession to them, do n
 **Treatment of earlier authority:**
 
 - National Farmers Union Insurance Cos. v. Crow Tribe and Iowa Mutual Insurance Co. v. LaPlante retain their ordinary prudential exhaustion rule; it yields to this specific federal coverage task.
-- American Railway Express Co. v. Levee preserves alternative grounds for defending a decree but prohibits an unappealed enlargement.
+- An appellee may defend the decree on a preserved alternative ground appearing in the record, but without a cross-appeal may neither enlarge its rights under that decree nor diminish its adversary's rights. United States v. American Railway Express Co., 265 U.S. 425, 435–436 (1924).
 - Strate v. A-1 Contractors requires a substantive source of tribal authority and preserves proper-party, immunity and equitable limits; it does not decide these mining claims by label.
 - Quackenbush v. Allstate Insurance Co. keeps jurisdiction and prudential abstention distinct.
 - Minnesota v. Mille Lacs Band preserves instrument-specific rights; no unexamined treaty right is extinguished here.
@@ -1019,11 +1019,11 @@ For the section 1983 forum question in Nevada v. Hicks, No. 99-1994, decided Jun
 
 ##### Whether the governing coal-lease approval provisions supply the asserted fiduciary damages duty
 
-**Holding:** A tribal claim under the Indian Tucker Act requires a particular statutory or regulatory obligation that can fairly be interpreted to support compensation for breach. The conduct-date Indian Mineral Leasing Act and coal-leasing regulations governing this lease do not impose the asserted compensable fiduciary duty concerning the Secretary's approval and handling of the negotiated royalty amendment; the Nation's damages theory under those provisions therefore fails.
+**Holding:** The Indian Tucker Act supplies consent to suit and a forum. A tribe seeking damages for breach of trust must identify an applicable source of substantive law assigning the United States the particular duty allegedly breached and show that the law can fairly be read to require compensation for loss caused by that breach.
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, joined by Scalia, Kennedy, Thomas and Breyer; five direct votes for the complete source-specific holding.
 
-**Material application:** Tribal negotiation, required Secretarial approval and the operative royalty provisions do not establish this asserted monetary undertaking. The allegation that the Secretary secretly distorted bargaining cannot itself create the statutory duty. The Indian Tucker Act provides waiver and forum rather than that substantive obligation.
+**Material application:** The Indian Mineral Leasing Act and coal regulations in force when the Secretary handled and approved this negotiated amendment imposed no such compensable duty concerning the negotiation or approval. The Nation's claim under those provisions fails. Tribal negotiation, required Secretarial approval and the operative royalty provisions do not establish this asserted monetary undertaking. The allegation that the Secretary secretly distorted bargaining cannot itself create the statutory duty. The Indian Tucker Act provides waiver and forum rather than that substantive obligation.
 
 **Limits and questions not reached:** The decision does not require a management scheme identical to Mitchell II for every fiduciary claim and does not hold the alleged intervention lawful under all other law. The preliminary twenty-percent adjustment establishes no vested royalty entitlement. No alternative statutory, contractual or leasing claim is invented or established.
 
@@ -1192,7 +1192,7 @@ See also [proof and constitutional use of each count’s predicate convictions](
 
 **Limits and questions not reached:** The Nation may obtain the accounting and nonprivileged information due under the governing trust duties. Underlying facts remain discoverable under ordinary rules. Whether individual communications were privileged in the first instance, privilege was waived, or unprivileged portions could be separated remained open. Attorney work product lay outside the question presented. Part II’s account of a further statutory duty to furnish trust information had four votes and settled no such question.
 
-**Treatment of earlier authority:** *United States v. Navajo Nation* requires an identified statutory undertaking. *United States v. White Mountain Apache Tribe* permits ordinary fiduciary principles to illuminate responsibilities for entrusted property. *Gros Ventre Tribe v. United States* distinguishes an actual management undertaking from general regulatory authority. The Government undertook to manage these funds, but none of those rules made the Nation the client of federal counsel.
+**Treatment of earlier authority:** *United States v. Navajo Nation* requires an identified undertaking imposed by an applicable source of substantive law. *United States v. White Mountain Apache Tribe* permits ordinary fiduciary principles to illuminate responsibilities for entrusted property. *Gros Ventre Tribe v. United States* distinguishes an actual management undertaking from general regulatory authority. The Government undertook to manage these funds, but none of those rules made the Nation the client of federal counsel.
 
 For [effective relief after production](../HOLDINGS.md#does-compliance-with-a-discovery-order-under-a-protective-order-moot-the-governments-challenge-to-disclosure) and [the requirements for mandamus](../HOLDINGS.md#does-application-of-the-wrong-fiduciary-exception-rule-require-a-writ-directing-return-of-the-documents), see the related rulings in this case.
 

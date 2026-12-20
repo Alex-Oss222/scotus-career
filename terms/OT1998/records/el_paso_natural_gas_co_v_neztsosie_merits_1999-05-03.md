@@ -189,7 +189,7 @@ Justice Thomas delivers the unanimous Opinion of the Court, joined in full by Ch
 ## Precedent Treatment
 
 - National Farmers Union Insurance Cos. v. Crow Tribe and Iowa Mutual Insurance Co. v. LaPlante retain their ordinary prudential exhaustion rule; it yields to this specific federal coverage task.
-- American Railway Express Co. v. Levee preserves alternative grounds for defending a decree but prohibits an unappealed enlargement.
+- An appellee may defend the decree on a preserved alternative ground appearing in the record, but without a cross-appeal may neither enlarge its rights under that decree nor diminish its adversary's rights. United States v. American Railway Express Co., 265 U.S. 425, 435–436 (1924).
 - Strate v. A-1 Contractors requires a substantive source of tribal authority and preserves proper-party, immunity and equitable limits; it does not decide these mining claims by label.
 - Quackenbush v. Allstate Insurance Co. keeps jurisdiction and prudential abstention distinct.
 - Minnesota v. Mille Lacs Band preserves instrument-specific rights; no unexamined treaty right is extinguished here.

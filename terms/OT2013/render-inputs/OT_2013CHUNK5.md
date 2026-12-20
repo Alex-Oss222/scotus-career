@@ -371,7 +371,7 @@ On the alternative assumption that Vanderbilt is Indian land, compact §4(C) req
 
 **Immunity from a direct regulatory injunction.** Six Justices hold that a State cannot obtain a direct injunction against a federally recognized tribe's off-reservation commerce unless Congress unequivocally authorizes the suit or the tribe clearly consents to the forum, claim and relief. *Kiowa Tribe v. Manufacturing Technologies* applied that principle to contracts. Ordering the tribal government to close a business exercises the same coercive authority. *City of Sherrill v. Oneida Indian Nation* separates the substantive obligation from the power to enforce it by a particular remedy. Congress set territorial conditions on direct compact suits.
 
-Section 1166 of Title 18 adopts state gambling prohibitions as federal law in Indian country, excluding class I gaming, federally regulated class II gaming, and class III gaming under an approved compact in effect. Criminal prosecution is federal unless the Tribe consents to transfer under an approved compact or another provision of federal law. Even if §1166 permits state civil enforcement in Indian country as Michigan contends, it cannot reach play alleged to occur outside it. Michigan identifies no congressional authorization for this direct nuisance suit.
+Section 1166 of Title 18 adopts state gambling prohibitions as federal law in Indian country, excluding class I gaming, federally regulated class II gaming, and class III gaming under an approved compact in effect. Criminal prosecution is federal unless the Tribe consents to transfer under an approved compact or another provision of federal law. Even if §1166 permits state civil enforcement in Indian country as Michigan contends, Congress has not unequivocally authorized this suit against the Tribe. Michigan identifies no congressional authorization for this direct nuisance suit. Whether the site lies outside Indian lands under the gaming statute does not by itself determine its status under 18 U.S.C. §1151. The Court decides neither classification.
 
 The compact authorizes arbitration but expressly preserves both parties' immunity. *C & L Enterprises v. Citizen Band Potawatomi Indian Tribe* enforced an agreement to arbitrate with judicial enforcement. This compact contains no comparable undertaking. The sue-and-be-sued provision addressed to the Gaming Commission, subject to its waiver terms, binds no other entity.
 
@@ -404,7 +404,7 @@ The district court must dismiss Michigan's claims against Bay Mills. The prelimi
 
 ## Source Notes
 
-25 U.S.C. §§2703(4), 2710(d)(7)(A)(ii), 2719(a); 28 U.S.C. §1331; 18 U.S.C. §1166; Michigan Indian Land Claims Settlement Act, Pub. L. 105-143, §107(a)(3), 111 Stat. 2652; Bay Mills–Michigan Class III Gaming Compact §§4(C), 4(H). *Michigan v. Bay Mills Indian Community*, 695 F.3d 406, 410–17 (6th Cir. 2012); Transcript of Oral Argument, No. 12-515 (Dec. 2, 2013).
+25 U.S.C. §§2703(4), 2710(d)(7)(A)(ii), 2719(a); 28 U.S.C. §1331; 18 U.S.C. §§1151, 1166; Michigan Indian Land Claims Settlement Act, Pub. L. 105-143, §107(a)(3), 111 Stat. 2652; Bay Mills–Michigan Class III Gaming Compact §§4(C), 4(H). *Michigan v. Bay Mills Indian Community*, 695 F.3d 406, 410–17 (6th Cir. 2012); Transcript of Oral Argument, No. 12-515 (Dec. 2, 2013).
 
 ---
 
