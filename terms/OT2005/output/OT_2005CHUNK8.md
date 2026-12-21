@@ -890,11 +890,11 @@ Under *Karcher* voters must show an actual population difference that a practica
 
 ##### II. Partisan impairment
 
-Stone-Zsela, Stevens, Souter, Ginsburg, Breyer and Roberts reaffirm *Vieth* and *Martinez*. To establish an equal-protection violation, voters must prove by a preponderance (1) an identified, existing or attainable capacity to organize, nominate, participate or elect, (2) material impairment in ordinary political conditions, (3) political affiliation or activity as a substantial motivating reason for the disadvantage, and (4) material causation by the challenged boundaries.
+Stone-Zsela, Stevens, Souter, Ginsburg, Breyer and Roberts reaffirm *Vieth* and *Martinez*. A voter with a personal stake must prove by a preponderance an existing or demonstrably attainable practical capacity to organize, participate, nominate or elect, a material impairment of that capacity under ordinary political conditions, a substantial motivating purpose to impose that disadvantage on the affected voters because of their political affiliation or activity, and a material causal contribution by the challenged assignments.
 
-Only then must the State prove by a preponderance that its actual independent lawful priorities would have produced materially the same decision. A hypothetical permissible explanation does not carry that burden.
+The voter must support the comparison with feasible lawful conditions justified independently of partisan gain. A prior judicial map may supply that comparison when population, geography, electoral performance and necessary neighboring changes support it. Judicial authorship does not establish those facts or entitle voters to the former lines.
 
-A plaintiff needs a personal stake in the challenged assignment and a lawful, independently justified comparison. An operating predecessor can supply the comparison if geography, population, actual electoral performance and necessary neighboring changes make it reliable. Judicial authorship does not establish those facts or entitle voters to the former lines.
+The State then defeats liability only by proving by a preponderance that its actual independent lawful priorities would have produced materially the same decision without the prohibited purpose. A hypothetical permissible explanation does not carry that burden.
 
 Voters throughout Texas claim no constitutional right to preserve their party’s seat total. The local question is different. Before the split of Webb County, an increasingly competitive electorate nearly defeated the incumbent. Protecting an existing representative relationship can be legitimate, but calling a deliberate injury to his opponents *incumbent protection* does not itself explain why those particular voters were moved. Conversely, proof that Latino voters lost a statutory opportunity does not establish the independent political injury.
 

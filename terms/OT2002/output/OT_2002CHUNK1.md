@@ -22,7 +22,7 @@
 | 2003-03-24 | Commack Self-Service Kosher Meats, Inc. v. Weiss | Plenary merits decision | Declaration and injunction remain effective at their established scope. |
 | 2003-04-28 | Planned Parenthood of Southern Arizona v. Lawall | Plenary merits decision | Internal-handling judgment affirmed; outside-access claims return for further determination. |
 | 2003-06-26 | Georgia v. Ashcroft | Merits decision | Original Senate plan remains uncleared; other clearances and intervention stand. |
-| 2003-06-26 | Old Person v. Brown | Merits decision | Denial of relief affirmed without remand; appeal concluded. |
+| 2003-06-26 | Old Person v. Brown | Merits decision | Denial of relief vacated and remanded, 5–4. |
 
 ## Decisions and Dispositions
 
@@ -1241,30 +1241,33 @@ On writ of certiorari to the Ninth Circuit, No. 02-35171; certiorari granted Jan
 
 #### Judgment
 
-**Affirmed, 9–0.**
+**Vacated and remanded, 5–4.**
 
-**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+**Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
 
-The judgment rejecting the remaining plaintiffs' Section 2 claim and denying declaratory and injunctive relief stands without remand. Seven Justices adopt the corrected totality ground; Scalia and Thomas affirm on statutory noncoverage.
+**Opposing:** O'Connor, Scalia, Kennedy and Thomas.
+
+The judgment denying the remaining plaintiffs' declaratory and injunctive relief under Section 2 is vacated and remanded through the Ninth Circuit; the Court makes no liability finding and prescribes no map. Seven Justices adopt the totality framework and the justiciability holdings; O'Connor and Kennedy dissent from vacatur on harmlessness, and Scalia and Thomas dissent on statutory noncoverage.
 
 #### Opinion Topology
 
-STONE-ZSELA, C. J., delivered the opinion of the Court, in which STEVENS, O'CONNOR, KENNEDY, SOUTER, GINSBURG, and BREYER, JJ., joined. THOMAS, J., filed an opinion concurring in the judgment, in which SCALIA, J., joined.
+STONE-ZSELA, C. J., delivered the opinion of the Court, in which STEVENS, SOUTER, GINSBURG, and BREYER, JJ., joined, and in which O'CONNOR and KENNEDY, JJ., joined as to the framework and justiciability holdings. O'CONNOR and KENNEDY, JJ., dissented from the vacatur on harmlessness. THOMAS, J., filed an opinion dissenting on statutory noncoverage, in which SCALIA, J., joined.
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
-| Opinion of the Court | Stone-Zsela | Stevens, O'Connor, Kennedy, Souter, Ginsburg, Breyer | Supports affirmance | Corrected totality, clear-error review, and the liability/remedy distinction. |
-| Concurrence in the judgment | Thomas | Scalia | Supports affirmance on statutory noncoverage | Does not join the Court's Section 2 rationale. |
+| Opinion of the Court | Stone-Zsela | Stevens, Souter, Ginsburg, Breyer | Supports vacatur and remand | Totality framework, clear-error review, the liability/remedy distinction, and vacatur with remand. |
+| Opinion of the Court, framework and justiciability holdings only | Stone-Zsela | O'Connor, Kennedy | Dissent from vacatur on harmlessness | Totality framework, clear-error review, and the liability/remedy distinction. |
+| Dissent | Thomas | Scalia | Would affirm on statutory noncoverage | Does not join the Court's Section 2 rationale. |
 
 #### Controlling Propositions and Authority
 
 ##### Corrected totality and review of the supported finding
 
-**Holding and operative rule:** Established Gingles prerequisites do not alone prove a §2 violation; the full circumstances must show unequal opportunity to participate and elect preferred candidates, with proportionality and election results treated as contextual evidence. An appellate court must correct legal error but sustain a permissible factual totality finding under clear-error review; it may not replace supported findings with its own preferred weighing.
+**Holding and operative rule:** The Gingles conditions do not establish a §2 violation without proof of unequal electoral opportunity in the full circumstances. Proportionality and actual electoral success are distinct, contextual evidence. An appellate court must preserve supported subsidiary findings and review an ultimate finding made under the correct standard for clear error. If legal error materially affects that finding, the ultimate inquiry returns to the trial court unless an independent sufficient ground decides the claim or the record permits only one resolution.
 
-**Authority:** The complete seven-Justice Court opinion controls. Scalia and Thomas's independent statutory construction supplies no additional merits join.
+**Authority:** Stone-Zsela's opinion controls. Seven Justices (Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer) join the framework, and five (Stone-Zsela, Stevens, Souter, Ginsburg and Breyer) vote to vacate and remand. O'Connor and Kennedy dissent on harmlessness. Scalia and Thomas dissent on statutory noncoverage and supply no merits join.
 
-**Controlling explanation:** De Grandy requires actual opportunity, not a tally of favorable and unfavorable factors or an entitlement to proportional seats. The district court's residence-only proportionality calculation was erroneous; the broader disproportionality favors these plaintiffs. Discrimination, polarized voting, socioeconomic barriers, and racial appeals also remain substantial evidence. The full findings nevertheless include Indian-preferred representation in both relevant House districts and one Senate district, non-tenuous boundary policies, and the absence of other discriminatory election devices. Joey Jayne's victory against only a third-party general-election opponent requires qualification. An unusually easy contest cannot alone establish durable equal opportunity; weak general-election opposition also does not automatically erase a win when meaningful competition occurred during nomination. The actual nomination and election sequence determines its weight. Electoral success at totality does not negate the prerequisites already established. Gingles and Anderson v. Bessemer City require respect for a permissible factual assessment while allowing reversal for a definite, supported conviction of mistake. Correcting the proportionality and timing errors here requires no new appellate finding. The existing complete findings support the non-dilution conclusion under that standard, although another permissible weighing might favor plaintiffs. The statutory claim therefore fails on an independent lawful ground.
+**Controlling explanation:** De Grandy requires actual opportunity, not a tally of favorable and unfavorable factors or an entitlement to proportional seats. The district court's residence-only proportionality calculation was erroneous; the broader disproportionality favors these plaintiffs. Discrimination, polarized voting, socioeconomic barriers, and racial appeals also remain substantial evidence. The full findings nevertheless include Indian-preferred representation in both relevant House districts and one Senate district, non-tenuous boundary policies, and the absence of other discriminatory election devices. Joey Jayne's victory against only a third-party general-election opponent requires qualification. An unusually easy contest cannot alone establish durable equal opportunity; weak general-election opposition also does not automatically erase a win when meaningful competition occurred during nomination. The actual nomination and election sequence determines its weight. Electoral success at totality does not negate the prerequisites already established. Gingles and Anderson v. Bessemer City require respect for a permissible factual assessment while allowing reversal for a definite, supported conviction of mistake. The proper geographic comparison favors the plaintiffs, and the remaining findings support competing inferences that do not independently resolve the claim. A merely possible outcome cannot replace trial weighing after a factor changes sides.
 
 ##### Personal exposure, geographic evidence, and approaching redistricting
 
@@ -1272,13 +1275,13 @@ STONE-ZSELA, C. J., delivered the opinion of the Court, in which STEVENS, O'CONN
 
 **Authority:** The same seven-Justice opinion adopts these limits in resolving the asserted totality and remedy errors. Scalia and Thomas's conditional timing agreement does not enlarge the statutory rationale's coalition.
 
-**Controlling explanation:** De Grandy's geographic comparison is functional, not a command always to use statewide or county arithmetic. Evidence outside House Districts 73 and 85 and Senate Districts 37 and 43 may bear on these four plaintiffs' opportunity, but does not supply personal injury elsewhere. Reynolds permits courts to account for election disruption when shaping effective relief; it creates no categorical bar to special elections or exception to liability for maps nearing replacement. Growe respects timely lawful state districting, not a map that is merely anticipated. The United States' remedial argument supplies no missing proof of a violation. The present judgment is affirmed because the corrected totality finding is permissible, not because administering relief would be difficult or another plan is expected.
+**Controlling explanation:** De Grandy's geographic comparison is functional, not a command always to use statewide or county arithmetic. Evidence outside House Districts 73 and 85 and Senate Districts 37 and 43 may bear on these four plaintiffs' opportunity, but does not supply personal injury elsewhere. Reynolds permits courts to account for election disruption when shaping effective relief; it creates no categorical bar to special elections or exception to liability for maps nearing replacement. Growe respects timely lawful state districting, not a map that is merely anticipated. The United States' remedial argument supplies no missing proof of a violation. The remand permits reconsideration of unequal opportunity without treating remedial difficulty as a defense to liability.
 
 #### Precedent Treatment
 
 - Thornburg v. Gingles: applied to the separation of settled prerequisites from independent totality, special electoral circumstances, and factual review.
 - Johnson v. De Grandy: applied to contextual proportionality and actual opportunity; neither proportionality nor preferred-candidate success becomes a safe harbor or a maximization command.
-- Anderson v. Bessemer City: applied to preserve a permissible factual finding after legal errors are corrected; no new appellate factfinding is authorized.
+- Anderson v. Bessemer City: applied to preserve supported subsidiary findings and to review an ultimate finding made under the correct standard for clear error; no new appellate factfinding is authorized.
 - Valdespino: its lawful compact numerical-majority and dependable-crossover capacity routes remain intact; the prerequisites are already established here.
 - Balderas v. Texas: a genuinely independent sufficient lawful ground retains force; it does not permit an appellate court to invent missing findings.
 - Reynolds v. Sims: applied to practical remedial judgment without making impending elections or replacement a defense to liability.
@@ -1287,11 +1290,13 @@ STONE-ZSELA, C. J., delivered the opinion of the Court, in which STEVENS, O'CONN
 
 #### Law After Decision
 
-Courts must evaluate the full statutory opportunity evidence after the prerequisites, correct erroneous proportionality measures, and account for unusual elections without automatically erasing or treating them as conclusive. Clear-error review preserves supported factual judgments under the correct legal standard. Approaching replacement affects live relief when its actual legal operation warrants, rather than excusing an established violation. No fixed election count, demographic threshold, or universal geographic denominator is adopted.
+Courts must evaluate the full statutory opportunity evidence after the prerequisites, correct erroneous proportionality measures, and account for unusual elections without automatically erasing or treating them as conclusive. Clear-error review preserves supported subsidiary findings and an ultimate finding made under the correct legal standard; if legal error materially affects that finding, the trial court decides the ultimate inquiry unless an independent sufficient ground decides the claim or the record permits only one resolution. Approaching replacement affects live relief when its actual legal operation warrants, rather than excusing an established violation. No fixed election count, demographic threshold, or universal geographic denominator is adopted.
 
 #### Separate Positions Relevant to the Decision
 
-Thomas, joined by Scalia, concurs in the judgment on the statutory construction maintained in Holder, De Grandy, Page, and Balderas. He concludes that §2 does not authorize the asserted district-allocation claim and therefore does not join the Court's evaluation of Gingles, proportionality, or totality. His agreement that election timing cannot substitute for the elements of a legally recognized claim is conditional on the Court's governing coverage law; it is not acceptance of that coverage or of the seven-Justice factual assessment.
+Thomas, joined by Scalia, dissents on the statutory construction maintained in Holder, De Grandy, Page, and Balderas. He concludes that §2 does not authorize the asserted district-allocation claim and therefore does not join the Court's evaluation of Gingles, proportionality, or totality. His agreement that election timing cannot substitute for the elements of a legally recognized claim is conditional on the Court's governing coverage law; it is not acceptance of that coverage or of the seven-Justice framework.
+
+O'Connor and Kennedy join the Court's framework and justiciability holdings and dissent from the vacatur on harmlessness.
 
 #### Source Notes
 
@@ -1299,7 +1304,7 @@ Old Person v. Brown, 312 F.3d 1036 (9th Cir. 2002); 42 U.S.C. §1973; Thornburg 
 
 #### Mandate, Remedy, and Stage
 
-The judgment denying relief is affirmed and this appeal is concluded. No remedial proceedings follow from this judgment.
+Here the proper geographic comparison favors the plaintiffs. The remaining findings support competing inferences and do not independently resolve the claim. The judgment denying declaratory and injunctive relief under §2 is vacated and remanded through the Ninth Circuit for the District Court to determine whether a live controversy remains and, if so, to reassess the totality on the preserved findings under the proper comparison. The Court makes no liability finding and prescribes no map.
 
 **End of entry: Old Person v. Brown, merits decision, June 26, 2003.**
 

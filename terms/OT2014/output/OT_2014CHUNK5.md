@@ -894,7 +894,7 @@ A bankruptcy judge may identify which assets in the debtor’s possession belong
 
 ##### Informed choice in a supervised reference.
 
-Article III permits a bankruptcy judge to enter final judgment on an otherwise independent private claim in a congressionally authorized reference under district-court control when every necessary party knowingly and voluntarily chooses that adjudicator. The party invoking consent must prove that each necessary party made the choice before the bankruptcy judge entered judgment. The choice may be express or evident from conduct undertaken with knowledge of the right to decline and a meaningful opportunity to do so. The same six Justices join this holding.
+Article III permits a bankruptcy judge to enter final judgment on an otherwise independent private claim in a congressionally authorized reference under district-court control when all parties to the referred proceeding knowingly and voluntarily choose that adjudicator. The party invoking consent must prove that all parties to the referred proceeding made the choice before the bankruptcy judge entered judgment. The choice may be express or evident from conduct undertaken with knowledge of the right to decline and a meaningful opportunity to do so. The same six Justices join this holding.
 
 The district court makes the reference under §157(a), retains the power of withdrawal under §157(d), and remains available to decide a disputed private claim. Congress expressly authorized consensual referrals of related proceedings under §157(c)(2). Bankruptcy judges act as judicial adjuncts within that system. *Schor* directs attention to both individual choice and the institutional location of the power. *Peretz* recognizes the significance of voluntary participation before a judicial adjunct under court supervision. The arrangement leaves an Article III adjudicator available to an unwilling litigant. Consent does not grant a wholly separate institution the power to take private claims from the courts.
 
@@ -917,7 +917,7 @@ If the existing Count V judgment cannot stand after those inquiries, apply *Arki
 
 #### Law After Decision
 
-A bankruptcy judge may deny discharge for established defaults without deciding all rights to adversely held assets. Final adjudication of a distinct adverse private ownership claim in a properly supervised reference can rest on genuine, contemporaneous consent of the necessary parties. A reviewing court must distinguish proof of that choice from procedural forfeiture and provide an independent district judgment when required.
+A bankruptcy judge may deny discharge for established defaults without deciding all rights to adversely held assets. Final adjudication of a distinct adverse private ownership claim in a properly supervised reference can rest on genuine, contemporaneous consent of all parties to the referred proceeding. A reviewing court must distinguish proof of that choice from procedural forfeiture and provide an independent district judgment when required.
 
 #### Separate Writings
 

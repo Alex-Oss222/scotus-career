@@ -6,7 +6,7 @@
 |---|---|---|---|
 | February 19, 2013 | Bailey v. United States | Decision on the merits | Second Circuit may review the alternative reasonable-suspicion ruling and its evidentiary consequences. |
 | February 19, 2013 | Chafin v. Chafin | Decision on the merits | Returned to the Eleventh Circuit to reinstate and expedite the father’s appeal. |
-| February 19, 2013 | Enron Creditors Recovery Corp. v. Alfa, S.A.B. de C.V. | Decision on the merits | Summary judgment for Alfa and both ING funds stands on both avoidance claims. |
+| February 19, 2013 | Enron Creditors Recovery Corp. v. Alfa, S.A.B. de C.V. | Decision on the merits | Judgments for Alfa and both ING funds vacated on both avoidance claims; remanded to decide covered status for each challenged transfer. |
 | February 19, 2013 | Federal Trade Commission v. Phoebe Putney Health System, Inc. | Decision on the merits | FTC’s federal enforcement suit returns for consideration of relief after the acquisition closed. |
 | February 19, 2013 | Florida v. Harris | Decision on the merits | Denial of suppression reinstated on the reliability ground. Proceedings on the conviction return to Florida. |
 | February 19, 2013 | Wisconsin Right to Life State PAC v. Barland | Decision on the merits | Remanded for a permanent injunction protecting qualifying donations to the plaintiff PAC. |
@@ -206,16 +206,21 @@ The bankruptcy court declined to protect the redemptions under §546(e). The dis
 
 #### Judgment
 
-| Avoidance claim | Disposition and vote | Supporting Justices | Relief |
-| --- | --- | --- | --- |
-| Preference | Affirmed, 9–0 | Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | Summary judgment for Alfa and the ING funds. |
-| Constructive fraud | Affirmed, 9–0 | Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | Summary judgment for Alfa and the ING funds. |
+| Avoidance claim | Disposition and vote | Supporting Justices | Opposing Justices | Relief |
+| --- | --- | --- | --- | --- |
+| Preference | Vacated and remanded, 6–3 | Chief Justice Stone-Zsela and Justices Scalia, Thomas, Roberts, Sotomayor and Kagan | Justices Kennedy, Ginsburg and Breyer, who would affirm on Chase’s agency | Judgments for Alfa and the ING funds vacated. |
+| Constructive fraud | Vacated and remanded, 6–3 | Chief Justice Stone-Zsela and Justices Scalia, Thomas, Roberts, Sotomayor and Kagan | Justices Kennedy, Ginsburg and Breyer, who would affirm on Chase’s agency | Judgments for Alfa and the ING funds vacated. |
 
-The Second Circuit’s judgment stands. The holders retain the redemption payments.
+The judgments for Alfa and both ING funds are vacated. Whether the holders keep the redemption payments depends on the determinations made on remand.
 
 #### Opinions
 
-KAGAN, J., delivered the opinion for a unanimous Court on the settlement analysis, the covered-entity holding and the disposition of both claims against each holder.
+KAGAN, J., delivered the opinion of the Court. KENNEDY, J., filed an opinion concurring in part and dissenting in part, in which GINSBURG and BREYER, JJ., joined.
+
+| Writing | Author | Joined by | Relationship to judgment and scope of join |
+| --- | --- | --- | --- |
+| Opinion of the Court | Kagan | Stone-Zsela, Scalia, Thomas, Roberts and Sotomayor in full. | All nine Justices adopt the settlement analysis and the covered-entity rule. Kennedy, Ginsburg and Breyer join both rules but not the application or the vacatur and remand. |
+| Concurrence in part and dissent in part | Kennedy | Ginsburg and Breyer in full. | Join both rules. Would affirm on Chase’s agency. |
 
 #### Holdings
 
@@ -229,11 +234,9 @@ The estate contends that paying one’s own note extinguishes a debt and that sh
 
 ##### The statutory defense
 
-Under the §546(e) applicable to these transfers, a prepetition settlement payment made by or to a covered entity is protected against the preference and constructive-fraud claims.
+For these 2001 payments, §546(e) bars preference and constructive-fraud avoidance only if the defendant proves by a preponderance that the challenged transfer itself was a prepetition settlement payment made by or to a covered entity. A covered intermediary’s participation in a component transfer alone is insufficient. Neither retention of a beneficial interest nor proof of disruption to other trades is required. Section 548(a)(1)(A) remains available for actual intent to hinder, delay or defraud creditors.
 
-J.P. Morgan paid the holders through the Depository Trust Company, then delivered the notes to the account of Chase, the issuer’s paying agent. Enron’s funds went to the broker through the depository and the corresponding securities were retired. The covered broker, financial institution and securities clearing agency carried out the exchange. The statute does not require them to retain a beneficial stake or require these holders to prove that reversing their particular payments would disrupt other trades.
-
-Section 546(e) expressly preserves avoidance for actual intent to hinder, delay or defraud creditors under §548(a)(1)(A). The estate pleaded preference and constructive fraud against these holders.
+J.P. Morgan paid the holders through the Depository Trust Company and delivered the notes to Chase as Enron’s paying agent. Those facts establish settlement but do not alone establish coverage of each challenged payment.
 
 #### Precedent Treatment
 
@@ -241,7 +244,13 @@ The Court construes the settlement provisions applicable to these transfers. Uni
 
 #### Law After Decision
 
-An issuer’s early retirement of tradable commercial paper can complete settlement just as delivery to a buyer who keeps the instrument can. The statutory protection follows from the exchange through a covered entity, independent of the issuer’s financial distress, unusual price or ability to prove market-wide consequences. The actual-intent exception remains available on its own statutory terms.
+An issuer’s early retirement of tradable commercial paper can complete settlement just as delivery to a buyer who keeps the instrument can. The statutory protection follows when the defendant proves that the challenged transfer itself was a settlement payment made by or to a covered entity, independent of the issuer’s financial distress, unusual price or ability to prove market-wide consequences. The actual-intent exception remains available on its own statutory terms.
+
+#### Separate Opinions
+
+##### Justice Kennedy, concurring in part and dissenting in part, joined by Justices Ginsburg and Breyer
+
+They join both rules of the Court’s opinion but would affirm on Chase’s agency.
 
 #### Source Notes
 
@@ -249,7 +258,7 @@ An issuer’s early retirement of tradable commercial paper can complete settlem
 
 #### Mandate, Remedy, and Stage
 
-The judgment for Alfa, ING VP Balanced Portfolio and ING VP Bond Portfolio stands. These avoidance claims are concluded.
+The judgments for Alfa, ING VP Balanced Portfolio and ING VP Bond Portfolio are vacated and the case is remanded. On remand, the courts determine which transfers are challenged and decide any properly available basis for covered status separately for each. Where the defense fails, they decide the remaining elements and defenses before ordering any recovery.
 
 **End of entry: Enron Creditors Recovery Corp. v. Alfa, S.A.B. de C.V., Decision on the merits, February 19, 2013.**
 

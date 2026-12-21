@@ -4710,11 +4710,11 @@ For Old Person’s corrected totality holding, June 26, 2003, Ninth Circuit No. 
 
 **Holding:** Geographic evidence beyond a plaintiff's district may illuminate that plaintiff's actual electoral opportunity without conferring standing to invalidate every district; the comparison must fit the claim and electoral system. Anticipated redistricting does not defeat liability under an existing arrangement: an actual replacement may affect mootness or available relief, while practical election administration bears on the timing and scope of a remedy for a proved violation.
 
-**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer; seven votes. Scalia and Thomas affirm only on statutory noncoverage.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer on the framework and these limits; seven votes. Five (Stone-Zsela, Stevens, Souter, Ginsburg and Breyer) vote to vacate and remand; O'Connor and Kennedy dissent on harmlessness, and Scalia and Thomas dissent on statutory noncoverage.
 
 **Material application:** Outside-district evidence can illuminate opportunity in House Districts 73 and 85 and Senate Districts 37 and 43 without establishing these four plaintiffs’ injury elsewhere. Anticipated redistricting supplies neither an operative replacement nor a defense to proved liability.
 
-**Limits and questions not reached:** Actual replacement may affect mootness or relief. Election administration affects the scope and timing of effective relief, not liability; there is no categorical special-election bar. This affirmance rests on supported non-dilution rather than difficulty of remedy.
+**Limits and questions not reached:** Actual replacement may affect mootness or relief. Election administration affects the scope and timing of effective relief, not liability; there is no categorical special-election bar. The remand permits reconsideration of unequal opportunity without treating remedial difficulty as a defense to liability.
 
 **Treatment of earlier authority:** De Grandy requires a functional geographic comparison. Reynolds permits practical remedial judgment; Growe gives priority to timely lawful state districting rather than merely expected maps. Holder preserves workable comparisons and violation-matched relief.
 

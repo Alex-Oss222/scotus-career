@@ -56,7 +56,7 @@ Justice Ginsburg, joined by Justices Scalia and Breyer, concurs. A return procee
 
 ## 2013-02-19 — Enron Creditors Recovery Corp. v. Alfa, S.A.B. de C.V., Second Circuit Nos. 09-5122-bk and 09-5142-bk
 
-No separate opinion was filed.
+Justice Kennedy, joined by Justices Ginsburg and Breyer, concurs in part and dissents in part. They join both rules of the Court’s opinion but would affirm on Chase’s agency.
 
 ## 2013-02-19 — Federal Trade Commission v. Phoebe Putney Health System, Inc., No. 11-1160
 

@@ -195,7 +195,7 @@ The interstate application also requires its own justification. Lerman's statewi
 
 ### III. Otherwise eligible residents may circulate without voter enrollment
 
-**Holding and operative rule:** Illinois may not exclude otherwise qualified, accountable candidate-petition advocates merely because they are unregistered voters, including persons already resident in and eligible to register within the represented electorate. Under the graduated standard stated in Part II, the substantial restriction on the candidates' chosen advocates is not justified by the asserted nomination, local-support and signature-verification interests; the injunction therefore protects eligible unregistered Illinois residents in the Senate application and eligible unregistered seventh-district residents in the House application.
+**Holding and operative rule:** Applying Anderson and Burdick, Illinois may not bar otherwise qualified and accountable residents eligible to register in Illinois for Senate petitions or in the seventh district for House petitions from serving as chosen petition advocates solely because they have not registered. Excluding these chosen advocates substantially burdens association. Illinois has not demonstrated a substantial relationship between enrollment and its important nomination, local-support and verification interests. Signers establish support, and the retained certification, challenge and fraud procedures address reliability.
 
 **Authority:** Part III, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Souter and Ginsburg; six direct joins control this rule and its application. Thomas supplies a seventh judgment vote under traditional strict scrutiny. O'Connor and Breyer dissent from this component.
 
@@ -313,7 +313,7 @@ The interstate application also requires its own justification. Lerman's statewi
 
 ### III. Otherwise eligible residents may circulate without voter enrollment
 
-**Holding and operative rule:** Illinois may not exclude otherwise qualified, accountable candidate-petition advocates merely because they are unregistered voters, including persons already resident in and eligible to register within the represented electorate. Under the graduated standard stated in Part II, the substantial restriction on the candidates' chosen advocates is not justified by the asserted nomination, local-support and signature-verification interests; the injunction therefore protects eligible unregistered Illinois residents in the Senate application and eligible unregistered seventh-district residents in the House application.
+**Holding and operative rule:** Applying Anderson and Burdick, Illinois may not bar otherwise qualified and accountable residents eligible to register in Illinois for Senate petitions or in the seventh district for House petitions from serving as chosen petition advocates solely because they have not registered. Excluding these chosen advocates substantially burdens association. Illinois has not demonstrated a substantial relationship between enrollment and its important nomination, local-support and verification interests. Signers establish support, and the retained certification, challenge and fraud procedures address reliability.
 
 **Authority:** Part III, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Souter and Ginsburg; six direct joins control this rule and its application. Thomas supplies a seventh judgment vote under traditional strict scrutiny. O'Connor and Breyer dissent from this component.
 

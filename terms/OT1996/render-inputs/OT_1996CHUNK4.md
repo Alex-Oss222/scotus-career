@@ -239,7 +239,7 @@ Dalm preserves the connected statutory conditions without itself answering this 
 
 **Controlling explanation:** A timely claim does not necessarily entitle the claimant to recover older payments. Under (b)(2)(A), a claim within the three-year filing route reaches payments in the immediately preceding three years plus any extension for filing the return; the stamp-tax proviso uses three years. Subparagraph (B) limits other claims to payments within two years. Subparagraph (C) separately limits an allowance without a claim as though the claim were filed on the allowance date. A return-filing extension is not an assessment-extension agreement under §6511(c).
 
-Lundy supplies the distinction between selecting a claim route and measuring recoverable payments, although its Tax Court hypothetical differs from these actual claims. The Court need not reject a favorable late-return filing assumption to enforce the independent cap. The taxpayers argue that equitable filing relief must carry the amount interval with it to preserve an effective remedy. That reasoning presupposes the very equitable power the integrated text withholds; filing relief cannot itself move the dates of refundable payments. Williams preserves express refund consent with its actual conditions, and O'Gilvie's receipt rule creates no extension.
+Lundy supplies the distinction between selecting a claim route and measuring recoverable payments, although its Tax Court hypothetical differs from these actual claims. The Court need not reject a favorable late-return filing assumption to enforce the independent cap. The taxpayers argue that equitable filing relief must carry the amount interval with it to preserve an effective remedy. That reasoning presupposes the very equitable power the integrated text withholds; filing relief cannot itself move the dates of refundable payments. Williams preserves express refund consent with its actual conditions, and O'Gilvie's payment rule creates no extension.
 
 No qualifying assessment agreement, special-period tax item or mitigation circumstance is established. Their statutory conditions remain intact, but the Court announces no new operative construction of an unused exception. The result rejects the asserted equitable ground without treating McGill's deposit characterization as already decided.
 
@@ -258,7 +258,7 @@ No qualifying assessment agreement, special-period tax item or mitigation circum
 - Commissioner v. Lundy supplies the distinct filing-route and payment-window functions; its Tax Court hypothetical and separate statutory routes remain confined to their terms.
 - United States v. Williams preserves the express refund remedy with its administrative and timing requirements; its payer-eligibility holding supplies no equitable extension.
 - Henderson v. United States supplies provision-specific attention to text, function and authorized enlargement; its service holding supplies no general power to extend tax limitations.
-- O'Gilvie v. United States retains its payment-receipt trigger and expressly supplies no tolling rule.
+- O'Gilvie v. United States retains its payment trigger and expressly supplies no tolling rule.
 
 ## Law After Decision
 

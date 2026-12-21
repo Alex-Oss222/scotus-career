@@ -910,7 +910,9 @@ They also distinguish Nike's claimed present appellate injury from whether Kasky
 
 ## 2003-06-26 — Old Person v. Brown; Ninth Circuit No. 02-35171; October Term 2002.
 
-Thomas, joined by Scalia, concurs in the judgment on the statutory construction maintained in Holder, De Grandy, Page, and Balderas. He concludes that §2 does not authorize the asserted district-allocation claim and therefore does not join the Court's evaluation of Gingles, proportionality, or totality. His agreement that election timing cannot substitute for the elements of a legally recognized claim is conditional on the Court's governing coverage law; it is not acceptance of that coverage or of the seven-Justice factual assessment.
+Thomas, joined by Scalia, dissents on the statutory construction maintained in Holder, De Grandy, Page, and Balderas. He concludes that §2 does not authorize the asserted district-allocation claim and therefore does not join the Court's evaluation of Gingles, proportionality, or totality. His agreement that election timing cannot substitute for the elements of a legally recognized claim is conditional on the Court's governing coverage law; it is not acceptance of that coverage or of the seven-Justice framework.
+
+O'Connor and Kennedy join the Court's framework and justiciability holdings and dissent from the vacatur on harmlessness.
 
 ## 2003-06-26 — Stogner v. California; No. 01-1757; 539 U.S. 607.
 

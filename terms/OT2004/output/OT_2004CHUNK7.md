@@ -515,7 +515,7 @@ Material includes printed or written matter and photographs. Publication include
 **Supporting:** Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Breyer.
 **Opposing:** Stevens, Thomas and Ginsburg.
 
-The lower court must promptly apply the governing sponsor-identification rule to the named challengers' prospective claim and the presented facial challenge. It must identify the actual publication classes and financers, assess the State's justification for the required name and address exposure, and determine whether established invalid applications warrant protective, severable or facial relief. Facial sufficiency remains open under that inquiry. Vacatur of the appellate judgment does not reinstate the district court's blanket validation.
+The lower court must promptly apply the governing sponsor-identification rule to the named challengers' prospective claim and the presented facial challenge. It must identify the actual publication classes and financers, assess under the substantial-relation test the State's justification for the required name and address exposure, and determine whether established invalid applications warrant protective, severable or facial relief. Facial sufficiency remains open under that inquiry. Vacatur of the appellate judgment does not reinstate the district court's blanket validation.
 
 #### Opinion Topology
 
@@ -538,9 +538,9 @@ KENNEDY, J., delivered the opinion of the Court, in which all other Members join
 
 ##### 2. Organizational sponsor identification requires a material justification
 
-**Rule and authority.** A State may require factual identification of an organizational financer of electoral communication when it establishes a material electoral-information or source-tracing connection, subject to protection for substantiated associational injury. Government must justify the actual information and exposure demanded; a claimant seeking protective relief must substantiate the asserted injury, and government retains the burden of justifying remaining exposure. Part II is supported by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Breyer.
+**Rule and authority.** A State seeking to identify an organizational payer on an electoral communication must show that the particular disclosure bears a substantial relation to a sufficiently important electoral-information or source-tracing interest. The justification must address the class of publication, the information demanded, including any address, and the burden of placing it on the message. A claimant seeking additional protective relief must substantiate the particular associational injury. The State retains the burden of justifying any remaining exposure. Part II is supported by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Breyer.
 
-**Controlling explanation.** McIntyre protects ordinary independently produced individual political leaflets and reserves organizational campaign-finance settings. Stengel addresses that distinct setting by sustaining payer name-and-address identification for the presented organized paid candidate advocacy. McConnell sustains the challenged extension of sponsor identification beyond express advocacy where its material informational or source-tracing relation is established. Together, those decisions permit justified on-message attribution while requiring examination of its real scope and burden.
+**Controlling explanation.** McIntyre protects ordinary independently produced individual political leaflets and reserves organizational campaign-finance settings. Stengel addresses that distinct setting by sustaining payer name-and-address identification for the presented organized paid candidate advocacy. McConnell sustains the challenged extension of sponsor identification beyond express advocacy where a substantial relation to its informational or source-tracing interest is established. Together, those decisions permit justified on-message attribution while requiring examination of its real scope and burden.
 
 The Ninth Circuit gave inadequate weight to the established legitimate field when it discounted organizational payer information and treated placement on the message, as opposed to a financial report, as determinative. Factual identification can help voters understand who finances electoral expression and assist source tracing even if a violator might conceal the truth. McConnell's separate $10,000 financial-reporting threshold does not migrate into the sponsorship duty. An expenditure floor, election window or set of express-advocacy words is not universally required; each bears on the actual connection and burden.
 
@@ -548,7 +548,7 @@ The individual exception preserves McIntyre's protected setting rather than esta
 
 ##### 3. Facial invalidity and claimant protection require application of that rule
 
-**Rule and authority.** The lower court must compare established unjustified applications with the statute's legitimate reach before determining substantial overbreadth, and must decide supported prospective protection for the named claimants under the governing material-connection and associational-injury rules. Relief must follow the violation established and lawful severability. Part III is supported by the same six Justices.
+**Rule and authority.** The lower court must compare established unjustified applications with the statute's legitimate reach before determining substantial overbreadth, and must decide supported prospective protection for the named claimants under the governing substantial-relation and associational-injury rules. Relief must follow the violation established and lawful severability. Part III is supported by the same six Justices.
 
 **Controlling explanation.** The statute reaches ordinary information, small cooperative expenditures and speech outside a campaign period. Those are real features to assess against the valid financed-electoral applications established by Stengel and McConnell. The dissenters consider the existing excess sufficient for facial invalidity. But the appellate analysis discounted legitimate sponsorship applications rather than applying their governing force to that comparison. Its ultimate facial conclusion therefore requires reconsideration under the correct rule.
 
@@ -564,7 +564,7 @@ The remand leaves that conclusion genuinely open. The court must proceed promptl
 
 #### Law After Decision
 
-The governing rule applies to organizational electoral financing as a class: factual payer identification may be required when the State establishes the requisite material electoral-information or source-tracing connection and honors supported associational protection. Courts must examine the particular information, publication class and exposure demanded. Ordinary individual-leaflet protection and materially justified organized attribution coexist. Reporting and sponsorship remain distinct duties with distinct triggers. The facial and claimant-specific consequences of Nevada's broader statute await application of this settled standard on remand.
+The governing rule applies to organizational electoral financing as a class: factual payer identification may be required when the State establishes a substantial relation to a sufficiently important electoral-information or source-tracing interest and honors supported associational protection. Courts must examine the particular information, publication class and exposure demanded. Ordinary individual-leaflet protection and justified organized attribution coexist. Reporting and sponsorship remain distinct duties with distinct triggers. The facial and claimant-specific consequences of Nevada's broader statute await application of this settled standard on remand.
 
 #### Separate Positions Relevant to the Decision
 

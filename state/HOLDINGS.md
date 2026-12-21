@@ -3428,7 +3428,7 @@ No general ownership precedent is overruled. The statutory immobilization conseq
 
 **Proposition-level authority:** Stone-Zsela, O'Connor, Kennedy, Souter and Ginsburg adopt the Core-Preservation Review application in Part III. Stevens's separate opinion, Part A, is joined by O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; those eight independently adopt the tax-administration and registration ground stated here. All nine support the conviction affirmance; Stone adds no independent tax ground.
 
-**Limits and questions not reached:** Section 5841 registers a transferred firearm to the transferee through the transferor; it does not impose a universal duty on each possessor to seek late registration. Section 5812 requires advance transfer approval and denial if transfer, receipt or possession would violate law. Section 5822 separately requires advance making approval and denial if making or possession would violate law. A prosecution involving registration that could not lawfully be approved remains a different question. No unpreserved statutory element, tax exemption, knowledge issue or registration-impossibility defense is decided.
+**Limits and questions not reached:** Section 5841 registers a transferred firearm to the transferee through the transferor; it does not impose a universal duty on each possessor to seek late registration. Sections 5812 and 5822 require advance approval. Section 5812(a) requires denial if transfer, receipt or possession would place the transferee in violation of law. Section 5822 requires denial if making or possession would place the maker in violation of law. A prosecution involving registration that could not lawfully be approved remains a different question. No unpreserved statutory element, tax exemption, knowledge issue or registration-impossibility defense is decided.
 
 Core-Preservation Review governs restrictions on protected activity. The tier and ultimate validity of this machinegun restriction remain undecided; no closed weapons catalogue or categorical exclusion of dangerous arms is adopted. The applicable statutory exceptions and registration limits remain intact. The Court orders no acquittal, release, return of arms, new trial, automatic hearing, acceptance adjustment or particular sentence; the machinegun count and sentence return on their distinct grounds. A reserved legal challenge does not immunize false factual denials or other conduct inconsistent with actual acceptance.
 
@@ -6670,7 +6670,7 @@ For the other questions in this decision, see Criminal Procedure — Court-emplo
 **Docket or dockets:** Nos. 95-966 and 95-977.
 **Decided:** December 10, 1996.
 
-For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, decided December 10, 1996, see Federal Taxation - Income exclusions and erroneous refunds (These noncompensatory punitive receipts are taxable; Receipt of the refund checks starts the children's recovery period).
+For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, decided December 10, 1996, see Federal Taxation - Income exclusions and erroneous refunds (These noncompensatory punitive receipts are taxable; Issue and mailing do not start the erroneous-refund period).
 
 ##### The Government's appeal in the father's action was timely
 
@@ -29138,11 +29138,11 @@ For Old Person’s corrected totality holding, June 26, 2003, Ninth Circuit No. 
 
 **Holding:** Geographic evidence beyond a plaintiff's district may illuminate that plaintiff's actual electoral opportunity without conferring standing to invalidate every district; the comparison must fit the claim and electoral system. Anticipated redistricting does not defeat liability under an existing arrangement: an actual replacement may affect mootness or available relief, while practical election administration bears on the timing and scope of a remedy for a proved violation.
 
-**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer; seven votes. Scalia and Thomas affirm only on statutory noncoverage.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer on the framework and these limits; seven votes. Five (Stone-Zsela, Stevens, Souter, Ginsburg and Breyer) vote to vacate and remand; O'Connor and Kennedy dissent on harmlessness, and Scalia and Thomas dissent on statutory noncoverage.
 
 **Material application:** Outside-district evidence can illuminate opportunity in House Districts 73 and 85 and Senate Districts 37 and 43 without establishing these four plaintiffs’ injury elsewhere. Anticipated redistricting supplies neither an operative replacement nor a defense to proved liability.
 
-**Limits and questions not reached:** Actual replacement may affect mootness or relief. Election administration affects the scope and timing of effective relief, not liability; there is no categorical special-election bar. This affirmance rests on supported non-dilution rather than difficulty of remedy.
+**Limits and questions not reached:** Actual replacement may affect mootness or relief. Election administration affects the scope and timing of effective relief, not liability; there is no categorical special-election bar. The remand permits reconsideration of unequal opportunity without treating remedial difficulty as a defense to liability.
 
 **Treatment of earlier authority:** De Grandy requires a functional geographic comparison. Reynolds permits practical remedial judgment; Growe gives priority to timely lawful state districting rather than merely expected maps. Holder preserves workable comparisons and violation-matched relief.
 
@@ -41497,7 +41497,7 @@ For the five-Justice as-applied rule, see *McCutcheon*, April 2, 2014, No. 12-53
 
 ##### What disposition and relief are available on the committee ceilings and their amounts?
 
-**Holding:** The three-judge court must hear evidence and adjudicate separately the overall § 441a(a)(3)(B) committee ceiling, its application to the national parties, the nested ceiling on other committees, and the burden imposed by each amount. It may sustain a justified restriction or remedy the proved defect, applying BCRA § 401 on severability.
+**Holding:** Vacate dismissal of the committee claims. The three-judge court shall hear evidence and decide the overall committee limit, its national-party application and the burden of the amounts at issue. It shall consider the non-national sublimit in assessing the operation of that scheme and any necessary severability question under § 401. Before separately adjudicating the sublimit’s constitutionality, the court must identify a preserved claim and a plaintiff with standing to obtain that relief. Dismiss any such claim without prejudice if standing is absent. Apply Part III’s fit inquiry to each restriction properly before the court and grant relief only for a proved defect.
 
 **Proposition-level authority:** Part III of Stone-Zsela’s opinion, joined by all nine Justices.
 
@@ -42633,13 +42633,13 @@ For this decision’s other questions, see [Whether concrete intended anonymous 
 
 ##### How substantial-overbreadth and prospective relief follow the governing attribution rule
 
-**Holding:** The lower court must compare established unjustified applications with the statute's legitimate reach before determining substantial overbreadth, and must decide supported prospective protection for the named claimants under the governing material-connection and associational-injury rules. Relief must follow the violation established and lawful severability.
+**Holding:** The lower court must compare established unjustified applications with the statute's legitimate reach before determining substantial overbreadth, and must decide supported prospective protection for the named claimants under the governing substantial-relation and associational-injury rules. Relief must follow the violation established and lawful severability.
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), Parts II–III, joined by Stone-Zsela, O'Connor, Scalia, Souter and Breyer; six Justices.
 
 **Limits and questions not reached:** Facial sufficiency remains unresolved. The court must account for legitimate financed-electoral attribution alongside the broad information and small cooperative-expression coverage, and distinguish actual-financer identification from unrelated association records.
 
-**Operative remedy or transition:** The facial-invalidation judgment is vacated and remanded without reinstating the district court’s blanket validation. The court must promptly assess actual publication classes and financers, justification for name and address disclosure, established invalid applications, lawful severability and the named claimants’ prospective protection. Existing evidence governs unless genuinely necessary supplementation is needed; ordinary equitable standards govern interim relief.
+**Operative remedy or transition:** The facial-invalidation judgment is vacated and remanded without reinstating the district court’s blanket validation. The court must promptly assess actual publication classes and financers, the substantial-relation justification for name and address disclosure, established invalid applications, lawful severability and the named claimants’ prospective protection. Existing evidence governs unless genuinely necessary supplementation is needed; ordinary equitable standards govern interim relief.
 
 ### Dependent checkoff restraints and independently preserved claims
 
@@ -82343,7 +82343,7 @@ For the election-mootness holding in Norman v. Reed, decided January 14, 1992, N
 
 ##### Whether Hawaii's complete write-in prohibition is valid within the ballot-access system reviewed
 
-**Holding:** When a State closes its ordinary nomination routes before voters can respond, it must leave an effective route by which voters may support a genuine, legally eligible alternative candidate; a reasonable registered write-in procedure is one such route, and the State may require eligibility, the candidate's consent and declaration, and a reasonable registration date. Hawaii's complete prohibition leaves no such route within its reviewed system, and its interests in primary finality, sore-loser prevention, party raiding and uncontested primaries do not justify that full reach. The prohibition is invalid as applied to genuine eligible candidates.
+**Holding:** When ordinary nomination routes close, ask whether voters had a practical opportunity to organize support for a genuine, legally eligible alternative after they could reasonably ascertain the field seeking nomination. They need not be allowed to await the primary result. If ordinary routes closed before that opportunity existed, the State must leave an effective alternative. In Hawaii's system the complete write-in ban left no effective route at either the primary or the general election and is invalid as applied to genuine, eligible alternatives. Primary finality, prevention of defeated candidacies and raiding, and the treatment of uncontested races do not justify that exclusion. Hawaii may use a reasonable registered write-in procedure requiring eligibility, consent, declaration and timely registration, or another effective route.
 
 **Proposition-level authority:** Stone's opinion of the Court, joined by Blackmun, Stevens, Kennedy and Souter; five Justices support both the rationale and reversal. White, O'Connor, Scalia and Thomas disagree with this rule and its application and would affirm.
 
@@ -82376,7 +82376,7 @@ For the separate questions in Timmons v. Twin Cities Area New Party, 1997-04-28,
 
 ##### The categorical ban is not justified as applied to this consenting nomination
 
-**Holding:** Minnesota may not apply its categorical prohibition to prevent this qualified minor party from timely nominating a consenting, eligible candidate, and having that nomination officially recognized on the ballot, merely because he also seeks or holds another party's nomination. In this application the burden on the Party's candidate selection and on its members' ability to vote for their nominee under its name is substantial but not severe, and the interests in ballot integrity, defined nomination choices and a stable electoral system, though legitimate, are not shown to require the ban under Anderson and Burdick. When a qualified party genuinely nominates an eligible, consenting candidate, the State must provide a meaningful official means of recognizing that nomination; it may regulate ballot presentation through separate party lines or a single consolidated listing, require consent and prevent any ballot from being counted more than once.
+**Holding:** Minnesota may not apply its categorical prohibition to prevent this qualified minor party from timely nominating a consenting, eligible candidate, and having that nomination officially recognized on the ballot, merely because he also seeks or holds another party's nomination. In this application the burden on the Party's candidate selection and on its members' ability to vote for their nominee under its name is substantial but not severe, and the interests in ballot integrity, defined nomination choices and a stable electoral system, though legitimate, are not shown to require the ban under Anderson and Burdick. Where the State gives party nominations legal effect on the ballot, it must meaningfully identify this qualified party's timely nomination of an eligible, consenting candidate despite the candidate's pursuit or receipt of another party's nomination. It may list the candidate once with the applicable party names or use separate lines, require consent and count each ballot only once. The Court reserves systems in which advancement carries no official party nomination.
 
 **Proposition-level authority:** Stone-Zsela's Part II, joined by Stevens, Kennedy, Souter and Ginsburg; five direct joins.
 
@@ -82850,7 +82850,7 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 
 **Proposition-level authority:** Souter’s Part I, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
 
-**Current-force modification:** The results inquiry extends to disqualification that lasts only during incarceration. For that qualification the causal proof must connect relevant discrimination to the convictions and custody that produced the loss of the vote. The claimant retains the ultimate burden under the totality of the circumstances. See *Simmons v. Galvin*.
+**Current-force modification:** The results inquiry extends to disqualification that lasts only during incarceration. For an incarceration-only bar, discrimination must materially affect the felony conviction or custody in a way that causes disqualification. The claimant retains the ultimate burden under the totality of the circumstances. See *Simmons v. Galvin*.
 
 **Limits and questions not reached:** General criminal-justice inequality, disparate numbers or a desired racial share of voters cannot establish why the qualification denies equal access. Florida may offer competing causal explanations. Even a lawful reenactment leaves the §2 results question open.
 
@@ -82883,7 +82883,7 @@ See also [pleading and amending the voting claim](#what-allegations-plausibly-co
 
 ##### When does felony disqualification during incarceration violate §2 of the Voting Rights Act?
 
-**Holding:** Section 2 reaches a felony qualification that suspends the vote only during incarceration. Under the totality of circumstances the claimant must prove by a preponderance a racial disparity in disqualification, relevant discrimination in the criminal process, a material causal link from that discrimination to the convictions and imprisonment producing disqualification, and resulting unequal opportunity on account of race to participate in the election. The State may rebut causation by explaining the disparity on other grounds.
+**Holding:** Section 2 reaches a felony qualification that suspends the vote only during incarceration. Under the totality of circumstances the claimant must prove by a preponderance a racial disparity in disqualification, relevant discrimination in the criminal process, a material causal connection between that discrimination and the felony conviction or the custody that causes ballot loss, and resulting unequal electoral opportunity on account of race. A claimant need not prove discrimination at both stages. The State may offer other explanations for the disparity. The claimant retains the ultimate burden.
 
 **Proposition-level authority:** Stone-Zsela’s Part I, joined by Stevens, Kennedy, Ginsburg, Breyer and Sotomayor.
 
@@ -83162,7 +83162,7 @@ For the disposition of the pre-election order in this application, see [Federal 
 
 **Proposition-level authority:** Souter's Part IV, joined by the same six Justices. Both statutory dismissals are reversed 6–3.
 
-**Limits and questions not reached:** Virginia's baseline is November 1, 1964. Section 5 permits the prescribed D.D.C. declaration of absence of prohibited purpose and effect or Attorney General submission followed by sixty-day nonobjection. Good cause permits expedited affirmative nonobjection, subject to reexamination on additional information during the remaining sixty days. Neither nonobjection nor the declaration bars a later enforcement challenge. An earlier fee does not preclear a later change, and coverage alone is not retrogression.
+**Limits and questions not reached:** Virginia's baseline is November 1, 1964. Section 5 permits the prescribed D.D.C. declaration of absence of prohibited purpose and effect or Attorney General submission followed by sixty-day nonobjection. On good cause the Attorney General may expressly decline to object before sixty days expire and may reserve the right to reexamine if additional information comes to the Attorney General during the remaining period that would otherwise require objection under §5. Neither nonobjection nor the declaration bars a later enforcement challenge. An earlier fee does not preclear a later change, and coverage alone is not retrogression.
 
 **Operative remedy or transition:** Reverse Counts III and IV for the stated proceedings. No expired preliminary convention request is revived; no new convention, election, nominee, classwide repayment, general damages or fee amount is ordered. Separate constitutional Counts I–II and Count V's reported voluntary dismissal remain undisturbed; further prospective relief needs its own live basis.
 
@@ -83431,7 +83431,7 @@ For deferral of the constitutional challenge, see [Federal Courts](#may-the-cour
 
 **Material application:** Northwest Austin elects its board and must submit voting changes even though Travis County registers its voters. The three-judge district court must decide the district’s own record of compliance.
 
-**Operative remedy or transition:** The district must account for the ten years before suit and the period while it is pending. During that time no test or device in its territory may have denied or abridged voting by purpose or effect on grounds of race or color or in violation of §4(f)(2)’s language-minority guarantees. A final federal judgment establishing such discrimination disqualifies the district, except for a judgment denying bailout. A consent decree, settlement or agreement abandoning a practice challenged on those grounds also disqualifies it, as does the assignment of federal examiners or observers. An action alleging such a violation filed before the bailout suit bars relief while pending. The district and governmental units within it must have secured clearance before enforcing changes and repealed changes successfully objected to or denied clearance. The Attorney General must have interposed no objection except one overturned by final court judgment. No court may have denied §5 clearance, and no submission or §5 declaratory action may be pending.
+**Operative remedy or transition:** The district must account for the ten years before suit and the period while it is pending. During that time no test or device in its territory may have denied or abridged voting by purpose or effect on grounds of race or color or in violation of §4(f)(2)’s language-minority guarantees. Under §4(d), for the test-or-device finding, incidents do not establish prohibited use if they were few, were promptly and effectively corrected by state or local action, have no continuing effect and present no reasonable probability of recurrence. This rule excuses no independent bar. References in §4(a)(1)(A) and (B), (3) and (5) to §4(f)(2) apply when the declaration is sought under the second sentence of §4(a)(1). They do not limit the duty to establish full §5 compliance. A final federal judgment establishing such discrimination disqualifies the district, except for a judgment denying bailout. A consent decree, settlement or agreement abandoning a practice challenged on those grounds also disqualifies it, as does the assignment of federal examiners or observers. An action alleging such a violation filed before the bailout suit bars relief while pending. The district and governmental units within it must have secured clearance before enforcing changes and repealed changes successfully objected to or denied clearance. The Attorney General must have interposed no objection except one overturned by final court judgment. No court may have denied §5 clearance, and no submission or §5 declaratory action may be pending.
 
 The applicant and its governmental units must have eliminated impediments to or dilution of equal access, acted to eliminate intimidation and harassment, and taken other constructive measures, such as expanding access to registration and voting and appointing minority election officials throughout the territory at all stages. Section 4(a)(2) requires evidence on minority registration, voting, trends and participation disparities. Section 4(a)(3) separately looks back ten years from judgment. A violation of federal, state or local law concerning the specified voting discrimination in that period bars release unless the applicant proves it was trivial, promptly corrected and unrepeated.
 
@@ -85056,7 +85056,7 @@ The distinct defendant-immunity question is stated in the primary Federal Courts
 
 **Limits and questions not reached:** The response to protected activity must be examined rather than dismissed as voluntary. The decision establishes no constitutional parity entitlement, general insulation from an opponent's public resources, or immunity for a materially different suppressive application.
 
-**Treatment of earlier authority:** Buckley permits voluntary public financing with participant conditions. Reform Party of the United States v. Federal Election Commission rejects automatic funding parity while preserving actual exclusion or suppression review. Day v. Holahan retains its invalidating judgment and vote-supported propositions for its different mechanism; neither its four-Justice expressive-burden rationale nor Stone-Zsela's separate theory becomes controlling.
+**Treatment of earlier authority:** Buckley permits voluntary public financing with participant conditions. National Committee of the Reform Party of the United States of America v. Democratic National Committee (March 17, 1999) rejects a claim to equal public financing based solely on unequal resources and leaves practical suppression and discriminatory administration open to proof. Day v. Holahan retains its invalidating judgment and vote-supported propositions for its different mechanism; neither its four-Justice expressive-burden rationale nor Stone-Zsela's separate theory becomes controlling.
 
 ##### Combined operation of the contribution limit and financing option
 
@@ -85586,13 +85586,13 @@ The lower court must determine the remaining ordinary former-residence, age, reg
 
 ##### The federal minimum must satisfy the same electoral equality requirement
 
-**Holding:** Through the Fifth Amendment's equality protection, UOCAVA's preservation of presidential absentee eligibility for comparable former residents abroad cannot completely exclude Romeu solely because he resides in Puerto Rico unless the exclusion satisfies the same compelling-interest and narrow-tailoring requirement. It does not; a prospective as-applied declaration against the responsible federal officer is required.
+**Holding:** UOCAVA leaves New York free to extend absentee voting. Under the Fifth Amendment the distinct federal injury is exclusion from the protection Congress requires for comparable former residents abroad. If Romeu otherwise qualifies on the same terms and would lack any other presidential vote if excluded, that distinction must be narrowly drawn to serve a compelling electoral interest. It fails that test.
 
 **Proposition-level authority:** Part III of Souter's opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter and Ginsburg, controls.
 
 **Limits and questions not reached:** The decision adopts no alternative rational-basis holding or suspect classification for territorial residence. The federal overseas minimum remains operative, with ordinary qualifications preserved.
 
-**Operative remedy or transition:** The federal declaration, directed to the responsible federal officer, must state that UOCAVA's overseas-voter definitions in §1973ff-6(5)(B) and (C) may not be applied to deny an otherwise comparably qualified Romeu the presidential absentee eligibility preserved for former residents abroad solely because he resides in Puerto Rico. That direction includes the departure-linked former-domicile condition insofar as it recreates the same exclusion despite his last relevant state domicile in New York before moving to Puerto Rico. The declaration operates as applied; it does not deem Puerto Rico foreign or redefine the United States throughout the Act.
+**Operative remedy or transition:** The federal declaration runs prospectively against the responsible federal officer and states that §1973ff-6(5)(B) and (C) must afford Romeu the same federal protection for a New York presidential absentee ballot upon proof of ordinary qualifications, disregarding Puerto Rico residence and the corresponding departure condition and using his last relevant New York domicile. This declaration does not change territorial status, confer a second vote or direct a federal officer to issue a state ballot.
 
 **Treatment of earlier authority:**
 
@@ -85930,7 +85930,7 @@ For the June 20, 2002 holding in No. 01-721 rejecting the stated nonparty-preclu
 
 **Limits and questions not reached:** Severability requires its proper record. The separate reliance or prior-restraint contention and unpresented discrimination claim are outside review. No replacement dollar amount, blanket invalidation, retrospective liability or mandatory new evidence collection follows.
 
-**Operative remedy or transition:** Vacate and remand, 9–0. The already-established preventive interest is not reopened; the receiving court must justify actual ceilings and give appropriate relief for any that the State cannot sustain, using adequate existing proof where sufficient.
+**Operative remedy or transition:** Vacate and remand, 9–0. The preventive interest remains established. Missouri must justify each challenged ceiling on the record. The court shall decide whether Missouri has carried that burden, using adequate existing evidence where available, and grant appropriate relief against any ceiling Missouri cannot sustain.
 
 ### Legislative population deviations and independent racial-injury proof
 
@@ -86011,17 +86011,17 @@ For Old Person’s personal-exposure and approaching-redistricting limits, June 
 
 ##### Whether correcting legal errors requires replacing a permissible totality finding
 
-**Holding:** Established Gingles prerequisites do not alone prove a §2 violation; the full circumstances must show unequal opportunity to participate and elect preferred candidates, with proportionality and election results treated as contextual evidence. An appellate court must correct legal error but sustain a permissible factual totality finding under clear-error review; it may not replace supported findings with its own preferred weighing.
+**Holding:** The Gingles conditions do not establish a §2 violation without proof of unequal electoral opportunity in the full circumstances. Proportionality and actual electoral success are distinct, contextual evidence. An appellate court must preserve supported subsidiary findings and review an ultimate finding made under the correct standard for clear error. If legal error materially affects that finding, the ultimate inquiry returns to the trial court unless an independent sufficient ground decides the claim or the record permits only one resolution.
 
-**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer; seven votes. Scalia and Thomas affirm only on statutory noncoverage.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court; seven Justices (Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer) join the framework, and five (Stone-Zsela, Stevens, Souter, Ginsburg and Breyer) vote to vacate and remand. O'Connor and Kennedy dissent on harmlessness; Scalia and Thomas dissent on statutory noncoverage.
 
-**Material application:** The residence-only proportionality calculation was erroneous; broader disproportionality, discrimination, polarization, socioeconomic barriers and racial appeals favor plaintiffs. The complete findings also show preferred representation in both relevant House districts and one Senate district, non-tenuous policies and no other discriminatory devices. Those existing findings permit non-dilution under the corrected rule without new appellate facts.
+**Material application:** The residence-only proportionality calculation was erroneous; broader disproportionality, discrimination, polarization, socioeconomic barriers and racial appeals favor plaintiffs. The complete findings also show preferred representation in both relevant House districts and one Senate district, non-tenuous policies and no other discriminatory devices. The proper geographic comparison favors the plaintiffs, and the remaining findings support competing inferences that do not independently resolve the claim; the ultimate inquiry returns to the trial court.
 
 **Limits and questions not reached:** An unusually easy general election cannot alone establish durable opportunity; weak opposition also does not erase a victory when meaningful nomination competition occurred. Evaluate the actual sequence. Electoral success neither negates established Gingles prerequisites nor supplies a safe harbor; no factor count, fixed election threshold or universal geographic denominator is adopted.
 
-**Operative remedy or transition:** Affirm denial of the four plaintiffs’ Section 2 declaratory and injunctive relief without remand, 9–0; seven Justices adopt corrected totality rather than noncoverage.
+**Operative remedy or transition:** Vacate the judgment denying declaratory and injunctive relief under §2, 5–4, and remand through the Ninth Circuit for the District Court to determine whether a live controversy remains and, if so, to reassess the totality on the preserved findings under the proper comparison. No liability finding or map.
 
-**Treatment of earlier authority:** Gingles separates prerequisites from totality and respects special circumstances. De Grandy rejects conclusive proportionality, success and maximization. Anderson v. Bessemer City preserves permissible factual findings under correct law. Valdespino’s capacity routes remain intact but are not reopened. Balderas preserves independent sufficient grounds without authorizing invented findings.
+**Treatment of earlier authority:** Gingles separates prerequisites from totality and respects special circumstances. De Grandy rejects conclusive proportionality, success and maximization. Anderson v. Bessemer City preserves supported subsidiary findings and reviews an ultimate finding made under the correct standard for clear error. Valdespino’s capacity routes remain intact but are not reopened. Balderas preserves independent sufficient grounds without authorizing invented findings.
 
 ### Georgia congressional petitions and cumulative access allegations
 
@@ -86060,13 +86060,13 @@ For the vacatur of the Article I alternative and independent prematurity holding
 
 ##### Whether necessary-information requests prevented preclearance at the map deadline
 
-**Holding:** A covered congressional plan cannot be implemented without §5 preclearance merely because a state court adopted it. A nonfrivolous, warranted request for omitted necessary information prevents the original submission from completing the statutory review period; the period begins upon receipt of the required response, including a permitted statement that requested information is unavailable.
+**Holding:** A covered state-court congressional plan requires §5 preclearance before implementation. A timely, warranted written request under §51.37 for necessary omitted information prevents completion of the original period. A new sixty-day period runs upon receipt of the submitting authority's response supplying the information or stating its unavailability. For information obtained elsewhere the regulation's notice rule governs. A further request during that new period neither suspends it nor starts it anew upon response. Material supplementation under §51.39 is a separate question.
 
 **Proposition-level authority:** Stevens's unanimous opinion of the Court, Part I.
 
 **Material application:** The December 21, 2001 adoption preceded the December 26 submission of the map and Mauldin order. DOJ's warranted February 14 request, answered February 19 and 20, prevented a completed sixty-day review period by the February 25 deadline. State-court adoption, state-law authority and asserted nondiscrimination did not provide approval.
 
-**Limits and questions not reached:** The Court need not finally decide whether Mauldin itself was a covered voting change. The information rule concerns a warranted, nonfrivolous request for necessary omitted material, not automatic deference to unrelated demands.
+**Limits and questions not reached:** The Court need not finally decide whether Mauldin itself was a covered voting change. The information rule concerns a timely, warranted written request for necessary omitted material, not automatic deference to unrelated demands.
 
 **Treatment of earlier authority:** Georgia v. United States, 411 U.S. 526 (1973), supplies the jurisdiction's information duty and effect of the request. Lopez v. Monterey County requires submission-specific approval; Young v. Fordice and Foreman v. Dallas County preserve the same approval boundary. McDaniel v. Sanchez distinguishes governmental policy adopted by a court from an independently authorized temporary judicial remedy.
 
@@ -86149,11 +86149,11 @@ Neither proposed account of the older provision's full operation commands a majo
 
 ##### How must a court distinguish a finding of racial purpose from failure to disprove it?
 
-**Holding:** Under §5(c), the State separately bears the burden of proving by a preponderance that it lacked a prohibited racial purpose, including a purpose to perpetuate existing racial dilution. To find actual discriminatory purpose, the court must find that race was a substantial or motivating factor in the decision, after weighing any plausible partisan explanation. Political and racial motives can coexist. Mere awareness of racial consequences or evidence equally consistent with either explanation cannot alone establish actual racial purpose. If the evidence is in balance after weighing the competing explanations, the court must deny clearance because the State has failed to carry its burden. Intervenors need not establish that the plan was adopted with discriminatory intent.
+**Holding:** The State must separately prove by a preponderance that the plan lacks any discriminatory purpose under §5(c), including an aim to perpetuate racial dilution. To find intentional dilution affirmatively, the court must find that an aim to disadvantage voters in exercising the franchise on a protected ground was a substantial or motivating factor in adoption. Weigh any plausible partisan explanation. Political and discriminatory aims may coexist. Consideration of race to assess compliance, awareness of consequences or evidence equally consistent with a nondiscriminatory explanation cannot alone establish that aim. If the evidence is in balance, deny clearance for failure of the State’s proof. Intervenors need not prove intent.
 
 **Proposition-level authority:** Kagan’s opinion of the Court, unanimous on the purpose standard. Legal questions receive independent review and motive findings receive clear-error review.
 
-**Treatment of earlier authority:** The 1997 *Bossier Parish* decision distinguishes §2 liability from §5 clearance while allowing dilution evidence to bear on purpose. The 2000 decision reaches intentional dilution beyond intended retrogression. *Purcell* applies the amended purpose and effect rules independently. *Arlington Heights* permits proof from circumstances that race actually contributed to the decision.
+**Treatment of earlier authority:** The 1997 *Bossier Parish* decision distinguishes §2 liability from §5 clearance while allowing dilution evidence to bear on purpose. The 2000 decision reaches intentional dilution beyond intended retrogression. *Purcell* applies the amended purpose and effect rules independently. *Arlington Heights* permits circumstantial proof that a discriminatory objective actually contributed to adoption.
 
 ##### Which independent defects defeat preclearance of the 2011 congressional plan?
 
@@ -86173,7 +86173,7 @@ Neither proposed account of the older provision's full operation commands a majo
 
 ##### What findings were necessary to review denial of preclearance for State Senate District 10?
 
-**Holding:** When a finding about one district’s purpose is the sole basis for denying clearance, the trial court must address a plausible political explanation specific to that district and say whether the State proved the absence of a prohibited purpose. An affirmative finding of racial motive requires findings explaining how race actually influenced the choice. If the court remains unpersuaded after weighing the evidence, it must deny clearance on the State’s burden. Findings on another plan cannot supply the missing determination.
+**Holding:** When a finding about one district’s purpose is the sole basis for denying clearance, the trial court must address a plausible political explanation specific to that district and say whether the State proved the absence of a prohibited purpose. An affirmative finding must explain how a discriminatory objective identified under the foregoing standard motivated the district’s configuration. If the court remains unpersuaded after weighing the evidence, it must deny clearance on the State’s burden. Findings on another plan cannot supply the missing determination.
 
 **Proposition-level authority:** Kagan’s Senate ruling, joined by Scalia, Kennedy, Thomas and Roberts.
 
@@ -86221,7 +86221,7 @@ For the ruling on the motion to dismiss, see [Federal Courts: Justiciability](#d
 
 ##### Voter enrollment of otherwise eligible resident candidate-petition circulators
 
-**Holding:** Illinois also cannot exclude otherwise qualified, accountable advocates solely for nonregistration, including residents already eligible to register within the represented electorate. Applying the same graduated method, the substantial restriction on chosen advocates lacks justification in the asserted nomination, local-support and signature-verification interests; protection covers eligible unregistered Illinois residents for Senate petitions and eligible unregistered seventh-district residents for House petitions.
+**Holding:** Applying Anderson and Burdick, Illinois may not bar otherwise qualified and accountable residents eligible to register in Illinois for Senate petitions or in the seventh district for House petitions from serving as chosen petition advocates solely because they have not registered. Excluding these chosen advocates substantially burdens association. Illinois has not demonstrated a substantial relationship between enrollment and its important nomination, local-support and verification interests. Signers establish support, and the retained certification, challenge and fraud procedures address reliability.
 
 **Proposition-level authority:** Stevens's opinion of the Court, Part III, supported at this scope by Stone-Zsela, Stevens, Scalia, Kennedy, Souter and Ginsburg. Thomas supplies a seventh judgment vote through strict scrutiny; O'Connor and Breyer oppose this resident-enrollment invalidation. The six-Justice holding does not adopt a separate categorical characterization of the enrollment burden as severe.
 
@@ -86392,7 +86392,7 @@ For the distinct questions in McConnell, December 10, 2003, on these consolidate
 
 **Holding:** Section 323(b) may require federal financing for voter registration from 120 days before a regularly scheduled federal election through election day, and voter identification, get-out-the-vote or generic campaign activity in an election in which a federal candidate is on the ballot. Generic activity promotes a party rather than a federal or nonfederal candidate. Covered actors include state, district and local party committees, their directly or indirectly established, financed, maintained or controlled entities, officers or agents acting for such committees or entities, and associations or similar groups of state/local candidates or officeholders. The statutory exclusions remain: public communications referring solely to a clearly identified state/local candidate that are not registration or turnout/generic activity; contributions to state/local candidates not designated for federal-election activity; state/local conventions; and grassroots materials naming or depicting only a state/local candidate.
 
-The Levin allocation option applies only to the first two activity classes. It requires no reference to a federal candidate; no broadcast, cable or satellite cost except a communication referring solely to a clearly identified state/local candidate; compliance with state law; and no more than $10,000 from one donor to one committee in a calendar year, with controlled-person aggregation. The spending committee must raise the funds itself. Funds from another state/district/local committee, a national or national congressional committee, their representative officers or agents, or their controlled entities are excluded. The specially permitted nonfederal amounts may not be solicited, received, directed, transferred or spent by or in the name of section 323(a) or (e) actors. Joint fundraising by two or more state/district/local committees or their agents, or by a committee for one in another State, is excluded. Section 323(e)(3)'s permission to attend, speak or appear as a featured guest remains. These cumulative conditions govern that allocation option, rather than every lawful federal-fund transfer.
+Only a state, district or local party committee may use the Levin allocation for the first two classes of activity. The activity may not refer to a clearly identified federal candidate. Broadcast, cable or satellite costs are excluded unless the communication refers solely to a clearly identified state or local candidate. The nonfederal share must comply with state law and the $10,000 per donor, per committee, calendar-year limit, aggregating persons the donor establishes, finances, maintains or controls. The spending committee must raise both shares itself. Neither share may be supplied by another state, district or local committee, a national committee including a national congressional committee, their representative officers or agents, or their directly or indirectly established, financed, maintained or controlled entities. The nonfederal share may not be solicited, received, directed, transferred or spent by or in the name of section 323(a) or (e) actors, or solicited, received or directed through joint fundraising by two or more state, district or local committees or their agents, or by one such committee for a committee or its agent in another State. This last restriction does not itself bar joint solicitation of the spending committee's own federal share. Section 323(e)(3) remains applicable. These cumulative conditions govern that allocation option, rather than every lawful federal-fund transfer.
 
 **Proposition-level authority:** Stone-Zsela's portion of the Court's opinion; direct joins by Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg, Breyer, including the author (6 Justices), controlling at the exact scope stated.
 
@@ -86410,7 +86410,7 @@ The accommodation does not create a universal permissible contribution amount.
 
 ##### Federal-candidate communications by parties and state officials
 
-**Holding:** The class in section 301(20)(A)(iii), applied through section 323(b), covers a public communication referring to a clearly identified federal candidate and promoting, supporting, attacking or opposing that candidate for that office, whether or not it also identifies a state/local candidate or expressly advocates a vote. Mere mention, policy inquiry or incidental electoral effect alone does not satisfy that meaning. Public communications include broadcast, cable, satellite, newspaper, magazine, outdoor advertising, general-public political advertising, mass mailing and telephone banks. The last two categories require more than 500 identical or substantially similar mailed/faxed pieces or calls within 30 days. Section 323(f) applies the federal-funding rule to such communications by a state/local candidate or officeholder or their agent, subject to its own exception for a communication connected with that person's state/local election referring only to that person, other candidates for the same state/local office held or sought, or both.
+**Holding:** Under sections 301(20)(A)(iii) and 323(b), a public communication must refer to a clearly identified federal candidate and promote, support, attack or oppose a candidate for that office. The candidate promoted or opposed need not be the one whose identification satisfies the first condition. Neither reference to a state or local candidate nor absence of express voting words defeats coverage. Mere mention, policy inquiry or incidental electoral effect alone does not satisfy that meaning. Public communications include broadcast, cable, satellite, newspaper, magazine, outdoor advertising, general-public political advertising, mass mailing and telephone banks. The last two categories require more than 500 identical or substantially similar mailed/faxed pieces or calls within 30 days. Section 323(f) applies the federal-funding rule to such communications by a state/local candidate or officeholder or their agent, subject to its own exception for a communication connected with that person's state/local election referring only to that person, other candidates for the same state/local office held or sought, or both.
 
 **Proposition-level authority:** Stone-Zsela's portion of the Court's opinion; direct joins by Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg, Breyer, including the author (6 Justices), controlling at the exact scope stated.
 
@@ -86576,7 +86576,7 @@ The definitions neither broaden nor repeal those holdings.
 
 ##### Ordinary electioneering-finance reports
 
-**Holding:** Ordinary section 201 reporting survives the facial challenge. Government must establish a material connection between the information demanded and a legitimate electoral-information or source-tracing interest. A claimant seeking protective relief must substantiate the asserted associational injury; government retains justification of remaining exposure. Direct production or airing costs aggregating more than $10,000 in a calendar year trigger a report within 24 hours of each disclosure date and each later additional over-$10,000 aggregate. The report identifies the disburser, activity directors/controllers, records custodian and nonindividual principal place of business; disbursements over $200 and recipients; and relevant elections and candidates known or to be identified. Donors of $1,000 or more are identified over the period from the first day of the preceding calendar year through disclosure.
+**Holding:** Ordinary section 201 reporting survives the facial challenge. For each challenged disclosure the Government must show a substantial relation between the information required and a sufficiently important interest in informing voters or tracing electoral financing. Its justification must account for the actual burden of the disclosure. A claimant seeking protective relief must substantiate the asserted associational injury; government retains justification of remaining exposure. Direct production or airing costs aggregating more than $10,000 in a calendar year trigger a report within 24 hours of each disclosure date and each later additional over-$10,000 aggregate. The report identifies the disburser, activity directors/controllers, records custodian and nonindividual principal place of business; disbursements over $200 and recipients; and relevant elections and candidates known or to be identified. Donors of $1,000 or more are identified over the period from the first day of the preceding calendar year through disclosure.
 
 When the communication is paid from the qualifying segregated account consisting solely of direct contributions for electioneering communications by individual citizens, nationals or lawful permanent residents, donor disclosure is confined to that account, which may also be used for other purposes. Otherwise the statute reaches qualifying contributors to the disburser, not merely earmarked advertising donors. Reporting supplements other duties and preserves tax-law definitions. A demonstrated reasonable probability of threats, harassment or reprisals supports protective relief; disproportionate concrete associational burdens remain reviewable.
 
@@ -86598,7 +86598,7 @@ When the communication is paid from the qualifying segregated account consisting
 
 ##### Executed contracts under section 304(f)(5)
 
-**Holding:** The complete severance of section 304(f)(5) is reversed. An executed binding purchase obligation may be treated as a reportable disbursement before payment. Under the effective rule public distribution triggers the initial report after the aggregate threshold is exceeded; that report may include executed obligations for other communications that have not yet aired. The duty concerns actual financial commitments, with the same statutory thresholds, government-borne material-information connection and supported associational protections, rather than negotiations or preliminary drafts. All nine agree that unpaid obligations for an already disseminated communication are reportable.
+**Holding:** The complete severance of section 304(f)(5) is reversed. An executed binding purchase obligation may be treated as a reportable disbursement before payment. Under the effective rule public distribution triggers the initial report after the aggregate threshold is exceeded; that report may include executed obligations for other communications that have not yet aired. The duty concerns actual financial commitments, with the same statutory thresholds, government-borne substantial-relation requirement stated for ordinary reports and supported associational protections, rather than negotiations or preliminary drafts. All nine agree that unpaid obligations for an already disseminated communication are reportable.
 
 **Proposition-level authority:** Stone-Zsela's portion of the Court's opinion; direct joins by Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg, Breyer, including the author (6 Justices), controlling at the exact scope stated. All nine join reporting unpaid obligations for an already disseminated communication. Only the six named sustaining Justices approve reporting executed contracts for separate unbroadcast communications.
 
@@ -86615,7 +86615,7 @@ When the communication is paid from the qualifying segregated account consisting
 
 ##### The section 212 advance-reporting challenge
 
-**Holding:** Rejection of the presented section 212 challenge is affirmed on the actual-financial-obligation ground, rather than a separate ripeness holding. Government must justify the material electoral-information or source-tracing connection, with supported associational relief and justification of remaining exposure as stated for section 201. Statutory reports are due within 24 hours for $1,000-or-more independent-expenditure aggregates after the twentieth day but more than 24 hours before election, and within 48 hours for $10,000-or-more aggregates up to and including the twentieth day, with reports for successive corresponding aggregates for the same election. Contracts are included; receipt constitutes filing for the $1,000 report. The effective rule measures the deadlines from public distribution or dissemination.
+**Holding:** Rejection of the presented section 212 challenge is affirmed on the actual-financial-obligation ground, rather than a separate ripeness holding. The Government must meet the substantial-relation requirement stated for section 201, with the same protections for substantiated associational injury and the same responsibility to justify remaining exposure. Statutory reports are due within 24 hours for $1,000-or-more independent-expenditure aggregates after the twentieth day but more than 24 hours before election, and within 48 hours for $10,000-or-more aggregates up to and including the twentieth day, with reports for successive corresponding aggregates for the same election. Contracts are included; receipt constitutes filing for the $1,000 report. The effective rule measures the deadlines from public distribution or dissemination.
 
 **Proposition-level authority:** Stone-Zsela's portion of the Court's opinion; direct joins by Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg, Breyer, including the author (6 Justices), controlling at the exact scope stated.
 
@@ -86631,7 +86631,7 @@ The actual-obligation reasoning of the section 201 holding governs this parallel
 
 ##### Sponsor identification: section 311
 
-**Holding:** Section 311's challenged extension of sponsor identification to electioneering communications and other covered non-express advocacy is sustained. Government must justify the material electoral-information or source-tracing connection; a claimant must substantiate protective injury while government retains justification of remaining exposure. Factual designation of the responsible sponsor has that relation to the covered paid communication and is distinct from compelled ideological endorsement. This on-message duty has its own scope and does not acquire section 201's $10,000 reporting threshold.
+**Holding:** Section 311's challenged extension of sponsor identification to electioneering communications and other covered non-express advocacy is sustained. The Government must show that identifying the payer on the communication itself bears a substantial relation to a sufficiently important electoral-information or source-tracing interest, taking account of the burden on the message. A claimant must substantiate a particular protective injury. The Government must justify any exposure that remains. Factual designation of the responsible sponsor has that relation to the covered paid communication and is distinct from compelled ideological endorsement. This on-message duty has its own scope and does not acquire section 201's $10,000 reporting threshold.
 
 **Proposition-level authority:** Stone-Zsela's portion of the Court's opinion; direct joins by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Ginsburg, Breyer, including the author (8 Justices), controlling at the exact scope stated.
 
@@ -86813,7 +86813,7 @@ The distinct appointment-standing holding in Arakaki, April 8, 2004, review of 3
 
 **Treatment of earlier authority:** Washington v. Davis and Arlington Heights retain the ordinary motivating-factor rule; Crawford-El preserves ordinary proof. Powell, Sandoval and South Camden retain the distinct § 601 intent action, bounded direct prospective action under valid applicable § 602 effects regulations, and rejection of a regulation-created effects right under § 1983.
 
-Gingles and Voinovich govern statutory causal proof and totality. De Grandy retains the prohibition on maximization, conclusive proportionality defenses and geographic offsets. Valdespino preserves both its functional capacity route and judgment on an independently sufficient evidentiary ground; the latter ground resolves the claims here. Brooks requires attention to actual nomination opportunity.
+Gingles and Voinovich govern statutory causal proof and totality. De Grandy retains the prohibition on maximization, conclusive proportionality defenses and geographic offsets. Valdespino vacated the judgment resting on numerical exclusivity while preserving separate demographic and evidentiary rulings. Under Balderas, a court may sustain a judgment on a lawful ground independently established by the trial findings. Here the district-specific findings of electoral opportunity and, where applicable, the absence of a proved lawful improvement sustain the statutory judgments without assuming a 2004 runoff or offsetting any district's loss against another's gain. Brooks requires attention to actual nomination opportunity.
 
 Vieth governs the personal partisan equal-treatment claim, its complete four-element test, comparison, burdens, defense and remedy, as well as its separate Article I rule. Deliberate material disadvantage imposed because of political affiliation is not immunized as ordinary partisan advantage; mere awareness, partisan design and benefit alone do not establish the violation. Baker and Bandemer retain their justiciability work. Cano retains the requirement of an independently cognizable injury. Thornton does not support the proposed automatic injury from the source of congressional districting power. Growe preserves the State's initial responsibility to correct a proved districting violation.
 
@@ -86939,7 +86939,7 @@ For [statutory redistricting remedy](#how-the-three-judge-court-must-restore-the
 
 ##### How to prove local partisan impairment when the comparison is a former judicial map
 
-**Holding:** A voter with a personal stake and a lawful, independently justified comparison must prove by a preponderance an existing or attainable capacity to organize, nominate, participate or elect, a material impairment under ordinary political conditions, political affiliation or activity as a substantial motivating reason and material causation by the lines. The State then must prove by a preponderance that its actual independent lawful priorities would have produced materially the same decision.
+**Holding:** A voter with a personal stake must prove by a preponderance an existing or demonstrably attainable practical capacity to organize, participate, nominate or elect, a material impairment of that capacity under ordinary political conditions, a substantial motivating purpose to impose that disadvantage on the affected voters because of their political affiliation or activity, and a material causal contribution by the challenged assignments. The voter must support the comparison with feasible lawful conditions justified independently of partisan gain. A prior judicial map may supply that comparison when population, geography, electoral performance and necessary neighboring changes support it. The State then defeats liability only by proving by a preponderance that its actual independent lawful priorities would have produced materially the same decision without the prohibited purpose.
 
 **Proposition-level authority:** Stevens’s Part II on the governing rule, joined by Stone-Zsela, Souter, Ginsburg, Breyer and Roberts.
 
@@ -87129,27 +87129,27 @@ See also [recurrence of the restriction for this speaker](#whether-expiration-of
 
 **Material application:** Section 434(f) requires a report within 24 hours of the disclosure date once direct production or airing costs exceed $10,000 in a calendar year. Public distribution triggers the initial disclosure date when the threshold has been met. Each additional aggregate above $10,000 requires another report. The report names the spender, those directing the activity and the records custodian, identifies a nonindividual spender’s principal place of business, and specifies payments above $200, their recipients and the candidates and elections concerned. The donor threshold is at least $1,000 in aggregate contributions from the beginning of the preceding calendar year through disclosure. Where a qualifying account of direct electioneering donations by individual citizens, nationals or lawful permanent residents pays for the communication, report qualifying contributors to that account. Otherwise report qualifying contributors to the spender, even without an earmark for the advertisement.
 
-**Operative remedy or transition:** Affirm denial of an exemption for each of the four broadcasts. The reporting duty operates independently of the financing restriction.
+**Operative remedy or transition:** Affirm the denial of a constitutional exemption for the film and each promotion. On remand apply §201 only to communications within its definition after the statutory exclusions and only when its reporting conditions are met. Separate expenditure reporting, where independently required, remains in force. Permission to use treasury funds alone supplies no reporting exemption.
 
 **Treatment of earlier authority:** *Buckley* and *McConnell* permit substantially related source reporting. *Brown v. Socialist Workers ’74 Campaign Committee* supplies the protection against concrete risks to association.
 
 ##### Whether the film must identify its sponsor on the broadcast
 
-**Holding:** Section 311 may require the payer for an independent televised electoral appeal to identify itself on the program where identification materially informs the audience and no concrete basis for protection is shown. The payer must give its name and permanent street address, phone number or website, disclose the absence of candidate authorization, make a spoken statement of responsibility and provide a legible display for at least four seconds. Section 311 has no monetary threshold.
+**Holding:** For the covered televised appeal, the Government has shown that identifying the payer on the program bears a substantial relation to the sufficiently important interest in telling viewers who financed the appeal. No particular protective ground was shown. A communication excluded from §201 cannot be subjected to §311 solely as an electioneering communication. The payer must give its name and permanent street address, phone number or website, disclose the absence of candidate authorization, make a spoken statement of responsibility and provide a legible display for at least four seconds. Section 311 has no monetary threshold.
 
 **Proposition-level authority:** Ginsburg’s opinion, Part IV, unanimous.
 
-**Operative remedy or transition:** Affirm denial of the film’s exemption from on-screen identification, regardless of its ultimate entitlement to use treasury funds.
+**Operative remedy or transition:** Affirm denial of the film’s constitutional exemption, subject to statutory coverage.
 
 **Treatment of earlier authority:** *McConnell* permits viewers of an electoral appeal to learn who paid for it.
 
 ##### Whether sponsor identification may occupy four seconds of the promotional spots
 
-**Holding:** Section 311 also applies separately to both ten-second advertisements and the thirty-second advertisement naming Clinton and inviting viewers to obtain the electoral film near the primary. Identification at the time of the invitation materially informs those viewers. An external report serves a different audience, and the four-second burden on each short spot did not establish a concrete injury warranting an exemption.
+**Holding:** For each of the two ten-second spots and the thirty-second spot naming Clinton and inviting viewers to obtain the film near the primary, contemporaneous identification meets that same standard. Section 311 applies separately to each spot that satisfies a statutory ground for attribution. An external report serves a different audience, and the four-second burden on each short spot did not establish a concrete injury warranting an exemption.
 
 **Proposition-level authority:** Ginsburg’s opinion, Part V, joined by every Justice except Thomas.
 
-**Operative remedy or transition:** Affirm denial of an exemption on each advertisement.
+**Operative remedy or transition:** Affirm denial of each advertisement’s constitutional exemption, subject to statutory coverage.
 
 **Treatment of earlier authority:** *McIntyre* protects anonymous individual political leaflets. *McConnell* permits source identification on paid, candidate-specific broadcasts.
 
@@ -87344,7 +87344,7 @@ The scope of broader relief is treated under [Federal Courts: Immunities and Rem
 
 **Treatment of earlier authority:** *Kentucky Right to Life v. Stengel* requires separate examination of recipient functions and cumulative burdens. *Colorado Republican* recognizes coordinated party support as a financing route. *Missouri Republican Party v. Lamb* permits attention to tacit routing. *McConnell* permits regulation of evidenced fundraising and transfer channels. *Barland* protects segregated independent funds absent a demonstrated route to candidates.
 
-**Limits and questions not reached:** McCutcheon’s proposed national gifts did not identify an independent-only account. A new restriction on transfers of jointly raised money would require legislation. The Court returned the committee claims for adjudication.
+**Limits and questions not reached:** McCutcheon’s proposed national gifts did not identify an independent-only account. A new restriction on transfers of jointly raised money would require legislation. Vacate dismissal of the committee claims. The three-judge court shall hear evidence and decide the overall committee limit, its national-party application and the burden of the amounts at issue. It shall consider the non-national sublimit in assessing the operation of that scheme and any necessary severability question under § 401. Before separately adjudicating the sublimit’s constitutionality, the court must identify a preserved claim and a plaintiff with standing to obtain that relief. Dismiss any such claim without prejudice if standing is absent. Apply Part III’s fit inquiry to each restriction properly before the court and grant relief only for a proved defect.
 
 ### Treasury financing of legislative appeals during an election
 
@@ -87510,13 +87510,13 @@ Material includes printed or written matter and photographs. Publication include
 
 ##### When government may require organizational electoral-payer identification
 
-**Holding:** A State may require factual identification of an organizational financer of electoral communication when it establishes a material electoral-information or source-tracing connection, subject to protection for substantiated associational injury. Government must justify the actual information and exposure demanded; a claimant seeking protective relief must substantiate the asserted injury, and government retains the burden of justifying remaining exposure.
+**Holding:** A State seeking to identify an organizational payer on an electoral communication must show that the particular disclosure bears a substantial relation to a sufficiently important electoral-information or source-tracing interest. The justification must address the class of publication, the information demanded, including any address, and the burden of placing it on the message. A claimant seeking additional protective relief must substantiate the particular associational injury. The State retains the burden of justifying any remaining exposure.
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), Parts II–III, joined by Stone-Zsela, O'Connor, Scalia, Souter and Breyer; six Justices.
 
 **Limits and questions not reached:** The actual payer information, address exposure and publication class require justification. A spending threshold, election window or express-advocacy formula is not always required, but each may matter to fit and burden. Modest cooperation does not eliminate anonymity interests: small-group leaflets and remote neutral information require their own assessment. McConnell’s separate $10,000 reporting threshold is not a trigger for sponsorship attribution.
 
-**Treatment of earlier authority:** McIntyre preserves ordinary independent individual-leaflet anonymity. Stengel Part IV sustains justified payer names and addresses in organized paid candidate advocacy; McConnell permits materially justified attribution beyond express advocacy while separating reporting duties. Bartlett’s expenditure and committee-status rules do not automatically define attribution’s scope. NAACP and Brown protect substantiated associational injury while leaving government to justify remaining disclosure.
+**Treatment of earlier authority:** McIntyre preserves ordinary independent individual-leaflet anonymity. Stengel Part IV sustains justified payer names and addresses in organized paid candidate advocacy; McConnell permits justified attribution beyond express advocacy while separating reporting duties. Bartlett’s expenditure and committee-status rules do not automatically define attribution’s scope. NAACP and Brown protect substantiated associational injury while leaving government to justify remaining disclosure.
 
 ### Consensual primary invitations across party registrations
 
@@ -87543,7 +87543,7 @@ For this decision’s other questions, see [Prospective relief follows the commo
 
 ##### The continued-registration exclusion lacks sufficient justification
 
-**Holding:** Oklahoma may not exclude an otherwise qualified voter from a consenting party's primary solely because the voter retains another party registration when the State has not shown a sufficient regulatory need for that exclusion. On this record the burden is substantial but not severe, and the categorical disaffiliation condition fails contextual review without automatic strict scrutiny.
+**Holding:** Oklahoma substantially burdens the qualified party and its otherwise eligible invitees by making surrender of another party registration a condition of accepting the invitation. The burden falls short of severe. Oklahoma has not demonstrated a substantial relationship between that categorical condition and its important interests in party identity, continuity and orderly nominations. The potential to change a close result does not establish disruption. Oklahoma may not exclude these voters solely for retaining their registration.
 
 **Proposition-level authority:** Parts II–III of Chief Justice Stone-Zsela's opinion, joined by Stevens, Kennedy, Souter and Ginsburg; five direct joins. The four other Justices join only Part I.
 
@@ -87654,7 +87654,7 @@ See also [interim election relief, administrative disruption and enforceable cor
 
 ##### Who may clear a new covered change and how far an emergency authorization extends
 
-**Holding:** Substantive clearance must come through a declaratory judgment in the District Court for the District of Columbia or submission by an appropriate official to the Attorney General. Sixty days without objection ordinarily permit the fairly identified change on a sufficient, pursued submission. Good cause may support express earlier nonobjection, subject to reexamination on new information during the remaining period and later enforcement challenges. A warranted request for missing information starts a new period upon receipt of the required response, including an authorized explanation of unavailability. Time does not clear an incomplete or abandoned submission.
+**Holding:** The District Court for the District of Columbia may issue the statutory declaration. An appropriate official may instead make a sufficient submission to the Attorney General. Sixty days without objection ordinarily permit the fairly identified change while the jurisdiction pursues it. On good cause the Attorney General may expressly decline to object earlier, subject to the statutory reservation for information received during the remaining period that would otherwise require objection. Under §51.37 a timely, warranted written request for necessary omitted material starts a fresh period upon receipt of a response supplying it or stating unavailability, with the prescribed notice rule governing information obtained elsewhere. A follow-up in that fresh period does not itself suspend or restart it. Separate supplementation rules remain applicable. Passage of time cannot cure an incomplete or abandoned submission. Independent enforcement remains available.
 
 **Proposition-level authority:** Per curiam opinion, Part V-D, joined by all eight Associate Justices.
 
@@ -102272,7 +102272,7 @@ Spector, No. 03-1388, decided June 6, 2005, states its domestic Title III covera
 
 **Operative remedy or transition:** The Court reversed and remanded to set aside the surcharge and release the exempt $75,000, or restore the amount already charged.
 
-**Treatment of earlier authority:** *Taylor v. Freeland & Kronz* gives effect to expiration of the objection period. Its open misconduct question is resolved here for collection of administrative expenses barred by §522(k). *Schwab v. Reilly* identifies the fixed-dollar exemption. *Marrama* permits immediate enforcement of an established statutory bar to conversion. *Latman v. Burdette* is disapproved to the extent it allowed exempt property to pay expenses barred by §522(k).
+**Treatment of earlier authority:** *Taylor v. Freeland & Kronz* gives effect to expiration of the objection period. Its open misconduct question is resolved here for collection of administrative expenses barred by §522(k). *Schwab v. Reilly* identifies the fixed-dollar exemption. *Marrama* permits immediate denial for abuse only after the court establishes that it could and would immediately reconvert under §1307(c). It supplies no independent power to charge exempt property. *Latman v. Burdette* is disapproved to the extent it allowed exempt property to pay expenses barred by §522(k).
 
 ### Liens and claim valuation
 
@@ -102354,17 +102354,17 @@ Spector, No. 03-1388, decided June 6, 2005, states its domestic Title III covera
 
 **Holding:** Delivery of tradable commercial paper for an agreed cash price through the customary securities settlement system completes a settlement under 11 U.S.C. §741(8). The issuer may retire the notes immediately. Early redemption at a premium qualifies when the method of exchanging the instruments for payment is customary.
 
-**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+**Proposition-level authority:** Kagan’s opinion of the Court; all nine Justices adopt this rule.
 
 **Limits and questions not reached:** Processing an ordinary debt payment through a bank does not by itself establish an exchange of securities. The result here is the same whether customary usage qualifies the whole statutory list or only its residual category.
 
 ##### Does §546(e) protect the redemption payments from preference and constructive-fraud claims?
 
-**Holding:** Under the statute governing these prepetition transfers, §546(e) protects a settlement payment made by or to a covered entity from avoidance as a preference or constructive fraud. The covered participant need not retain a beneficial interest, and the holder need not show that unwinding the particular trade would disrupt other trades. Section 548(a)(1)(A) remains available for a transfer made with actual intent to hinder, delay or defraud creditors.
+**Holding:** For these 2001 payments, §546(e) bars preference and constructive-fraud avoidance only if the defendant proves by a preponderance that the challenged transfer itself was a prepetition settlement payment made by or to a covered entity. A covered intermediary’s participation in a component transfer alone is insufficient. Neither retention of a beneficial interest nor proof of disruption to other trades is required. Section 548(a)(1)(A) remains available for actual intent to hinder, delay or defraud creditors.
 
-**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+**Proposition-level authority:** Kagan’s opinion of the Court. All nine Justices adopt this rule; Stone-Zsela, Scalia, Thomas, Roberts and Sotomayor join the application and mandate in full. Kennedy, joined by Ginsburg and Breyer, joins the rule and would affirm on Chase’s agency.
 
-**Material application:** J.P. Morgan paid the holders through the Depository Trust Company and delivered the notes to Chase as Enron’s paying agent. A covered broker, securities clearing agency and financial institution thus carried out the exchange. The Court affirmed summary judgment on both avoidance claims against Alfa and both ING funds. The holders retain the payments.
+**Material application:** J.P. Morgan paid the holders through the Depository Trust Company and delivered the notes to Chase as Enron’s paying agent. Those facts establish settlement but do not alone establish coverage of each challenged payment. The Court vacated the judgments for Alfa and both ING funds on both claims and remanded. The courts must determine which transfers are challenged and decide any properly available basis for covered status separately for each. Where the defense fails, they decide the remaining elements and defenses before ordering any recovery.
 
 **Treatment of earlier authority:** *Union Bank v. Wolas* concerned the ordinary-course preference defense, and *BFP v. Resolution Trust Corp.* concerned foreclosure value. Neither adds a condition to this settlement defense.
 
@@ -102833,13 +102833,13 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 ##### Classification under Texas law of Grossman’s two advances on production and equity-placement terms
 
-**Holding:** Both the $200,000 and the $150,000 advance acquired equity under Texas law. Although each agreement contemplated repayment, it tied repayment to equity placements, promised a one-percent production royalty, and specified neither conventional interest nor a fixed maturity. Together those terms gave Grossman a return dependent on the fortunes of the venture.
+**Holding:** The equity-placement repayment terms, one-percent production royalty and absence of conventional interest or a fixed maturity in each agreement do not establish that either advance bought only equity. For each agreement Texas law governs whether the repayment promise created a creditor’s right, even if contingent, and what independent rights the royalty conferred. Only rights shown to be equity receive equity treatment.
 
 **Proposition-level authority:** Opinion of the Court (Roberts), unanimous on both advances.
 
-**Operative remedy or transition:** The plan must treat both claims, Nos. 164 and 171, as equity. The separate signature objections and unrelated contract claim fell outside this review.
+**Operative remedy or transition:** The Fifth Circuit’s judgment is vacated as to claims 164 and 171 and the case is remanded to determine each right, allow any proved debt subject to preserved objections and estimate under §502(c)(1) if required. No award is ordered. The separate signature objections and unrelated contract claim remain outside this review.
 
-**Treatment of earlier authority:** Arch Petroleum, Inc. v. Sharp supplies the Texas inquiry into the substance of the investment and the agreed return.
+**Treatment of earlier authority:** Arch Petroleum, Inc. v. Sharp construed a franchise-tax definition. Its note 3 supplies no controlling contract test.
 
 ### Tax priority and equitable subordination
 
@@ -102957,9 +102957,9 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 ##### May a Chapter 11 debtor sell collateral free of liens under a plan opposed by a secured class while denying the secured creditor a credit bid?
 
-**Holding:** When a plan would sell collateral free of liens over the secured class’s objection, 11 U.S.C. § 1129(b)(2)(A)(ii) governs the sale. Under § 363(k) the holder of an allowed claim secured by the property may bid and, if it buys the collateral, offset its claim against the price unless the bankruptcy court orders otherwise for cause. The liens attach to the proceeds for treatment under clause (i) or (iii). Offering the creditor the indubitable equivalent of its claim under clause (iii) does not excuse compliance with the sale provision.
+**Holding:** When confirmation under § 1129(b) is sought for a plan selling collateral free of liens and the impaired class secured by that collateral has not accepted the plan, § 1129(b)(2)(A)(ii) governs the sale. Under § 363(k) the holder of an allowed claim secured by the property may bid and, if it buys the collateral, offset its claim against the price unless the bankruptcy court orders otherwise for cause. The liens attach to the proceeds for treatment under clause (i) or (iii). Offering the creditor the indubitable equivalent of its claim under clause (iii) does not excuse compliance with the sale provision.
 
-**Proposition-level authority:** Sotomayor’s opinion of the Court, joined by all eight participating Justices. Kennedy took no part.
+**Proposition-level authority:** Sotomayor for all eight participating Justices. Kennedy took no part.
 
 **Operative remedy or transition:** The Seventh Circuit’s affirmance of the refusal to approve the cash-only auction stands. The bankruptcy court made no finding of cause to restrict credit bidding. The debtors may allow credit bids, establish cause for a restriction, or propose other treatment the Code authorizes.
 
@@ -103052,7 +103052,7 @@ See also [Congress’s authority to subject state creditors to recovery](#whethe
 
 ##### The record supports affirmance without a new fraud inquiry
 
-**Holding:** A finding of fraudulent repayment intent cannot stand on an objective inability-to-pay substitute for the subjective inquiry; factual findings remain subject to clear-error review and the governing legal standard to independent review. Here the reported bankruptcy explanation rests on that erroneous substitute, while substantial actual repayments corroborate the intent to repay and no independent contrary contemporaneous-intent finding is identified, so the Sixth Circuit's dischargeability judgment concerning AT&T is affirmed without further factfinding.
+**Holding:** A finding of fraudulent repayment intent cannot stand on an objective inability-to-pay substitute for the subjective inquiry; factual findings remain subject to clear-error review and the governing legal standard to independent review. When the wrong standard infects a finding, remand is ordinarily required unless the record permits only one resolution. On the proof reported here, AT&T cannot establish contemporaneous deceit by a preponderance. The adverse finding rests on inability to pay, and substantial payments corroborate the stated intent. The Sixth Circuit's judgment as to AT&T is affirmed.
 
 **Proposition-level authority:** Souter's unanimous opinion of the Court.
 
@@ -103073,7 +103073,7 @@ See also [Congress’s authority to subject state creditors to recovery](#whethe
 
 ##### Old equity cannot reserve this valuable investment opportunity because of its former ownership
 
-**Holding:** When an impaired senior unsecured class objects and is not paid in full, §1129(b)(2)(B)(ii) forbids a plan from reserving to old equity alone the opportunity to contribute new capital and acquire reorganized ownership where old ownership supplies that exclusive eligibility. The opportunity is property received under the plan on account of the old interest, even when the proposed investment purchases new ownership and the underlying valuations are unchallenged.
+**Holding:** When an impaired senior unsecured class has not accepted the plan and the plan fails §1129(b)(2)(B)(i)'s full-value requirement, §1129(b)(2)(B)(ii) forbids a plan from reserving to old equity alone the opportunity to contribute new capital and acquire reorganized ownership where old ownership supplies that exclusive eligibility. The opportunity is property received under the plan on account of the old interest, even when the proposed investment purchases new ownership and the underlying valuations are unchallenged.
 
 **Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer (eight Justices).
 
@@ -103130,7 +103130,7 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 
 **Holding:** A court may not reject §412(n)(4)(C)'s incorporation of rules similar to ERISA §4068(c), including its express Title 11 tax treatment, solely because the Bankruptcy Code does not refer back to the pension provision. It must determine the incorporated treatment's scope and satisfy the specified lien conditions and applicable pre-1994 §507(a)(7) requirements before granting tax priority; the Court grants none here.
 
-**Proposition-level authority:** Souter's Part I, joined by all eight Associate Justices; Stone-Zsela does not join the tax-priority remand.
+**Proposition-level authority:** Souter's Part I, joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer. Stone-Zsela joins only Part II.
 
 ##### Prepetition-service compensation does not become a new administrative debt merely because payment is later due
 
@@ -103142,11 +103142,11 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 
 **Holding:** Sections 1362(b)(1)(A) and 1301(a)(18), including the latter's incorporation of PBGC-prescribed assumptions, define the underlying unfunded-benefit liability and cannot be displaced categorically merely because the claim is in bankruptcy. Courts must apply that lawful measure together with §502(b)'s petition-date allowance command, enforce actual statutory limits and conflicts, and consider properly presented validity or application objections; the Court validates no universal methodology and fixes no amount.
 
-**Proposition-level authority:** Souter's Part III, joined by all eight Associate Justices; Stone-Zsela does not join the valuation remand.
+**Proposition-level authority:** Souter's Part III, joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer. Stone-Zsela joins only Part II.
 
 **Limits and questions not reached:** Section 412(n) concerns covered unpaid required contributions exceeding $1 million and a lien arising on the sixtieth day after the installment due date. The tax instruction concerns an amount with respect to which that lien is imposed and imports rules similar to §4068(c), (d), and (e). The lower finding that the installment was due fewer than sixty days prepetition, and the preserved no-lien/stay alternative, remain unresolved by this Court. No universal estate-benefit prerequisite, exclusion of postpetition statutory wrongs, PBGC methodology, duplicate discounting or universal pension rate is approved.
 
-**Operative remedy or transition:** Vacate tax priority and the $124,441,000 valuation for lawful construction and liability/allowance review; affirm denial of additional administrative priority for prepetition-service debt. Preserve the allowed postpetition-service component and Appeal Fund limit. No priority, amount, lien attachment, new rule or hearing is ordered.
+**Operative remedy or transition:** Vacate the denial of tax priority and the $124,441,000 valuation. Remand for application of the lien, tax-treatment and allowance rules stated here. Affirm denial of additional administrative priority for prepetition services. Preserve the allowed postpetition-service component and the Appeal Fund limit. The Court orders no lien, priority award, fixed amount or new hearing.
 
 **Treatment of earlier authority:**
 
@@ -103896,7 +103896,7 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 
 ##### When can informed consent authorize a final bankruptcy judgment on the independent private claim?
 
-**Holding:** In a congressionally authorized reference supervised by the district court, Article III permits final adjudication by the bankruptcy judge if the party relying on consent proves that every necessary party knowingly and voluntarily chose that forum before judgment. Conduct may establish the choice when the party knew of the right to decline and had a meaningful opportunity to exercise it. Consent binds only those for whom it is established.
+**Holding:** In a congressionally authorized reference supervised by the district court, Article III permits final adjudication of the independent private claim by the bankruptcy judge if the party invoking consent proves that all parties to the referred proceeding knowingly and voluntarily chose that forum before judgment. Conduct may establish the choice when the party knew of the right to decline and had a meaningful opportunity to exercise it. Consent binds only those for whom it is established.
 
 **Proposition-level authority:** Ginsburg, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
 
@@ -103906,7 +103906,7 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 
 ##### What must the reviewing court determine before giving the Count V decree effect?
 
-**Holding:** Whether the necessary parties actually chose the bankruptcy forum before judgment and whether Sharif forfeited his right to object on appeal require separate determinations. Forfeiture of an objection is not proof of the earlier choice. If the title judgment cannot stand, the bankruptcy decision may serve as proposed findings under §157(c)(1) after notice and opportunity for timely, specific objections. The district judge must decide contested matters independently and enter the final judgment. The existing record may be used.
+**Holding:** Whether all parties to the referred proceeding actually chose final bankruptcy adjudication before judgment and whether Sharif forfeited his right to object on appeal require separate determinations. Forfeiture of an objection is not proof of the earlier choice. If the title judgment cannot stand, the bankruptcy decision may serve as proposed findings under §157(c)(1) after notice and opportunity for timely, specific objections. The district judge must decide contested matters independently and enter the final judgment. The existing record may be used.
 
 **Proposition-level authority:** Ginsburg, Kennedy, Breyer, Sotomayor and Kagan adopted this ground and remand instruction. All nine agreed that fees attributable to Count V follow its disposition.
 
@@ -104005,21 +104005,21 @@ That exception applies only when all three conditions hold: the plan was establi
 
 ##### When may a bankruptcy court deny a debtor’s first conversion from Chapter 7 to Chapter 13 for bad faith?
 
-**Holding:** Section 706(a) ordinarily permits a debtor whose case has not previously been converted under § 1112, § 1208 or § 1307 to convert and makes an agreement waiving that right unenforceable. Under §§ 706(d) and 1307(c), even a debtor meeting § 109(e)’s income and debt limits may be denied conversion if the court affords a fair opportunity to contest the charge and establishes misconduct serious enough to justify immediate dismissal or reconversion for cause.
+**Holding:** Section 706(a) ordinarily permits a debtor whose case has not previously been converted under § 1112, § 1208 or § 1307 to convert and makes an agreement waiving that right unenforceable. The debtor must show eligibility under §§ 706(d) and 109(e). An objector seeking immediate denial for abuse must prove by a preponderance that exceptional bad faith warrants immediate removal under § 1307(c). After notice and an opportunity to be heard, the court may deny conversion on that ground only if it finds that it could lawfully and would immediately reconvert the case to Chapter 7 because that course better serves creditors and the estate than dismissal.
 
-**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer.
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer. Thomas, joined by Stone-Zsela, Scalia and Roberts, concurs in the judgment.
 
 **Material application:** Marrama transferred a house to a trust without consideration, retained the beneficial interest, reported its value as zero and omitted the transfer. He sought conversion after the trustee announced recovery efforts. The judge heard his explanation and found bad faith.
 
 **Limits and questions not reached:** An allegation, ordinary scheduling mistake or predicted plan failure does not establish cause for immediate removal. Good faith in proposing a particular plan is a separate confirmation issue under § 1325(a)(3). The Court accepted the misconduct finding and did not resolve disputed numerical eligibility.
 
-**Operative remedy or transition:** Denial of conversion was affirmed. The estate remains under Chapter 7.
+**Operative remedy or transition:** The judgment affirming denial was vacated and the case remanded. Chapter 7 continues pending decision. The bankruptcy court resolves disputed eligibility as necessary, retains the supported misconduct finding, hears the parties on the statutory alternatives and states its reasons for choosing between them. It denies conversion if the debtor is ineligible or immediate reconversion is warranted. Otherwise it allows conversion without prejudging dismissal or confirmation.
 
 ##### What authority permits immediate denial instead of conversion followed by removal?
 
-**Holding:** Once statutory cause for immediate removal is established, § 105(a) permits the bankruptcy judge to give §§ 706(d) and 1307(c) effect at the point of conversion. No additional finding that the debtor would misuse property in the interval is required. Section 105(a) supplies no independent eligibility condition or authority to override a Code entitlement.
+**Holding:** Section 105(a) permits a single hearing and order when immediate reconversion is warranted. It supplies no independent bar to conversion and requires no separate showing of likely abuse during the interval. If dismissal would be preferable or the choice remains unresolved, an otherwise eligible debtor may convert. Any later dismissal or conversion for that cause must follow § 1307(c).
 
-**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer.
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer. Thomas, joined by Stone-Zsela, Scalia and Roberts, concurs in the judgment.
 
 **Limits and questions not reached:** Ordinarily, § 1307(c) calls for a request by a party in interest or the United States trustee, notice and a hearing, and a choice between dismissal and conversion based on the best interests of creditors and the estate.
 
@@ -104088,7 +104088,7 @@ That exception applies only when all three conditions hold: the plan was establi
 
 ##### When may a bankruptcy court adjust the statutory disposable-income figure in projecting Chapter 13 payments?
 
-**Holding:** When the trustee or an allowed unsecured claimant objects to confirmation, §1325(b)(1) requires full payment of the allowed unsecured claim under the effective-date measure or commitment of all projected disposable income to unsecured creditors for the applicable period. Under the second route the court begins with statutory disposable income. In an exceptional case it may account for an increase or decrease in income or expenses shown to be known or virtually certain at confirmation.
+**Holding:** When the trustee or an allowed unsecured claimant objects to confirmation, §1325(b)(1) requires full payment of the allowed unsecured claim under the effective-date measure or commitment of all projected disposable income to unsecured creditors for the applicable period. Under the second route the court begins with statutory disposable income. In an exceptional case it may account for an increase or decrease in income or expenses shown to be known or virtually certain at confirmation. The $149.03 budget surplus is not a separate finding of statutory projected disposable income. Affirmance of the $144 payment establishes no tolerance for withholding part of that income.
 
 **Proposition-level authority:** Justice Thomas’s opinion for eight Justices. Scalia dissented.
 
@@ -104179,9 +104179,9 @@ See First Amendment on [the overbreadth challenge to the advice restriction and 
 
 ##### What recommendation to borrow in contemplation of bankruptcy does the first clause of § 526(a)(4) prohibit?
 
-**Holding:** The first clause bars affirmative advice to an assisted or prospective assisted person to incur additional debt because the prospect of bankruptcy relief drives the recommendation. It permits discussion of borrowing and its consequences and recommendations serving legitimate purposes independent of filing. Advice aimed at exploiting bankruptcy can come within the prohibition without proof of every element of fraud.
+**Holding:** The first clause bars affirmative advice to an assisted or prospective assisted person to incur additional debt because the prospect of bankruptcy relief drives the recommendation. It permits discussion of borrowing and its consequences and recommendations serving legitimate purposes independent of filing. Advice aimed at exploiting bankruptcy can come within the prohibition without proof of every element of fraud. To enforce §526(a)(4)’s first clause, the enforcing party must prove that the prospect of exploiting bankruptcy relief drove the provider’s affirmative recommendation that an assisted or prospective assisted person incur more debt. Neither proximity to filing nor an assessment of imprudence suffices.
 
-**Proposition-level authority:** Breyer for a unanimous Court.
+**Proposition-level authority:** Breyer for a unanimous Court on the construction. Breyer, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor adopted the enforcement limit. Stone-Zsela concurred in the judgment on the vagueness objection.
 
 **Limits and questions not reached:** The separate clause concerning debt incurred to pay a lawyer or petition preparer did not expand this prohibition. No fee-financing arrangement was presented, and the Court decided neither the scope of that clause as to a particular arrangement nor the constitutionality of such an application.
 
@@ -104825,13 +104825,15 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 
 **Proposition-level authority:** O'Connor's Part II, joined by all seven other Associate Justices; eight rationale joins. Stone-Zsela joins the judgment only.
 
-**Material application:** Section 5811 taxes transfers at $200, or $5 for an any-other-weapon under §5845(e), payable by the transferor; §5821 taxes making at $200, payable by the maker, subject to applicable exemptions not established here. Under §5841 the transferor registers a transferred firearm to the transferee. Sections 5812 and 5822 require advance approval and denial if the transfer, receipt or possession, or making or possession, respectively, would violate law. Section 5861(d) concerns registration to the possessor, not a universal late-application duty.
+**Material application:** Section 5811 taxes transfers at $200, or $5 for an any-other-weapon under §5845(e), payable by the transferor; §5821 taxes making at $200, payable by the maker, subject to applicable exemptions not established here. Under §5841 the transferor registers a transferred firearm to the transferee. Sections 5812 and 5822 require advance approval. Section 5812(a) requires denial if transfer, receipt or possession would place the transferee in violation of law. Section 5822 requires denial if making or possession would place the maker in violation of law. Section 5861(d) concerns registration to the possessor, not a universal late-application duty.
 
 **Limits and questions not reached:** No unlawful-registration-impossibility predicate, refused application or exemption is established; no remand to construct that different claim is ordered. An additional commerce ground is unnecessary.
 
 **Operative remedy or transition:** The three §5861(d) convictions remain affirmed; no further proceedings follow from the power objection.
 
 **Treatment of earlier authority:** Sonzinsky sustains genuine taxation and supporting registration despite regulatory effects; Miller rejects the presented general police-power objection; Freed explains lawful-transfer registration without deciding later §922(o). Staples's knowledge requirement remains distinct.
+
+**Later-authority backlinks:** United States v. Wright, October 5, 1998, Eleventh Circuit No. 95-8397, applies this rule to the pipe-bomb registration count. See Constitutional Structure. Legal impossibility remains open.
 
 ### Export-transit insurance
 
@@ -104960,9 +104962,9 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 
 **Treatment of earlier authority:** Schleier's receipt-specific causal rule is extended to this wholly punitive Kansas award, without pretending its reserved question was already decided. Burke's fractured judgment remains without a general controlling statutory rationale.
 
-##### Receipt of the refund checks starts the children's recovery period
+##### Issue and mailing do not start the erroneous-refund period
 
-**Holding:** For these refund checks, a refund is made for §§6532(b) and 7405(b) when the taxpayers receive payment, rather than when the Government merely writes or mails the checks. Receipt on July 9, 1990 makes the recovery actions filed July 9, 1992 timely under the two-year period.
+**Holding:** Under §§6532(b) and 7405(b), the ordinary two-year period starts upon payment, no earlier here than delivery of the refund checks. Allowance, issuance and mailing do not suffice. The children received the checks on July 9, 1990. The Government sued on July 9, 1992, in time even on the earliest possible date. The Court need not decide whether payment occurred on delivery or later upon clearance.
 
 **Proposition-level authority:** Stevens's Part III, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six Justices. The three tax dissenters do not reach this defense.
 
@@ -104970,7 +104972,7 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 
 **Operative remedy or transition:** Affirm both dockets, 6-3: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. All nine find the father's appeal timely; only the six tax-majority Justices reach the children's refund defense. No amount, additional recovery or required recomputation is ordered.
 
-**Treatment of earlier authority:** Wurts's payment-and-recovery reasoning is applied to the receipt question it did not itself decide; administrative allowance remains distinct from payment.
+**Treatment of earlier authority:** Wurts distinguishes administrative allowance from payment. It does not choose between delivery and clearance.
 
 ### Refund limitations and equitable tolling
 
@@ -105106,7 +105108,7 @@ For the review of Commerce’s classification in these consolidated cases, see [
 
 ##### The calculation retains its exceptions and timing conditions
 
-**Holding:** For an unpaid-loss reserve for an accident year before 1986, strengthening equals the excess of the reserve at the end of the taxable year beginning in 1986 over the preceding year-end reserve reduced by attributable claims and loss-adjustment payments during that 1986-beginning year; the amount by which that reserve is reduced as a result of reinsurance ceded in that year counts as a loss payment. Subject to the exceptions and timing conditions below, net strengthening is excluded from the fresh start and treated as occurring in the first taxable year beginning after December 31, 1986, without an additional requirement of unreasonable reserves or taxpayer discretion.
+**Holding:** For each pre-1986 accident-year reserve by business line, compute the change for each taxable year beginning in 1986. Subtract from the closing reserve the preceding closing reserve reduced by attributable claims and loss-adjustment payments. Treat reductions for reinsurance ceded that year as payments. Apply the exceptions and timing rules below. Combine the changes for that reserve. A decrease is weakening. An increase is strengthening, capped at the reserve including undiscounted strengthening at the end of the last taxable year beginning before 1987. Strengthening receives no fresh start and is treated as occurring in the first taxable year beginning after December 31, 1986. For that year include only the positive excess of weighted strengthening over weighted weakening across all applicable reserves. Weight each amount by one minus its applicable discount factor under §1.846-3(b). No separate finding of unreasonableness or discretion is required.
 
 **Proposition-level authority:** Souter's Part III, joined by all eight other Justices, controls the rule's application and limits.
 
@@ -105265,8 +105267,6 @@ For the other questions in Jefferson County v. Acker, decided 1999-06-21, at the
 **Proposition-level authority:** Chief Justice Stone-Zsela's unanimous opinion of the Court, Parts I–V.
 
 **Limits and questions not reached:** No exact refund, replacement assessment, severability ruling or particular taxpayer's satisfaction of payment and preservation conditions is decided. Ordinary valid preclusion and genuinely equivalent compensatory taxes remain possible under their own prerequisites. The Court does not reopen otherwise binding judgments or decide a new federal damages action.
-
-The Court determines no exact refund, replacement assessment, severability result or taxpayer's satisfaction of payment and preservation conditions. It does not reopen binding judgments or decide a new federal damages action.
 
 **Operative remedy or transition:** Reverse and remand for constitutionally adequate relief through lawful state mechanisms; the conditional backward-looking duty and independent prohibition on withdrawing a held-out postpayment remedy remain distinct.
 
@@ -105623,7 +105623,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 ##### Whether the actual receipt trades possess economic substance and sufficient business purpose
 
-**Holding:** The established purchase of Royal Dutch American Depository Receipts, acquisition of the dividend entitlement and resale must be recognized under the applicable income, capital-loss and foreign-tax-credit provisions: its actual return, acquired economic rights and market exposure establish economic substance and sufficient business purpose despite its tax objective. Substantive-sham scrutiny remains available, but tax motivation, rapid resale and the reduction of avoidable risk do not by themselves defeat recognition of this demonstrated arrangement.
+**Holding:** The established purchase of Royal Dutch American Depository Receipts, acquisition of the dividend entitlement and resale must be recognized under the applicable income, capital-loss and foreign-tax-credit provisions: its actual return, acquired economic rights and market exposure establish economic substance and sufficient business purpose despite its tax objective. Profit is computed by assuming the disputed credit cannot itself establish a business purpose. What the taxpayer could expect to retain after foreign charges and before United States tax benefits bears on that question, without imposing a minimum return. Here the purchased dividend right, actual trading exposure and return before income taxes together support the inference that Compaq sought the trading spread. Substantive-sham scrutiny remains available, but tax motivation, rapid resale and the reduction of avoidable risk do not by themselves defeat recognition of this demonstrated arrangement.
 
 **Proposition-level authority:** Part II of Stevens's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer, supplies nine votes for the complete bounded holding.
 
@@ -105788,7 +105788,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 ##### The same assessed tax may be collected from independently liable general partners
 
-**Holding:** A timely assessment of a partnership's employment tax preserves the statutory collection period under § 6502(a) for judicial collection of that tax from general partners independently liable for the same debt under state law; the Code does not require duplicate assessments solely because collection is sought from those partners. The Government must establish the timely assessed obligation and amount, the applicable basis of each partner's liability and the requirements of the collection proceeding, so the absence of a second assessment alone cannot defeat these bankruptcy claims.
+**Holding:** A timely assessment of a partnership's employment tax preserves the statutory collection period under § 6502(a) for judicial collection of that tax from general partners independently liable for the same debt under state law; the Code does not require duplicate assessments solely because collection is sought from those partners. The Government must establish the timely assessed obligation and amount, the applicable basis of each partner's liability and the requirements of the collection proceeding, so the absence of a second assessment alone cannot defeat these bankruptcy claims. This requirement preserves applicable presumptions and the allocation of proof under the law governing each issue. Bankruptcy alone shifts no ultimate burden of persuasion.
 
 **Proposition-level authority:** Breyer's opinion for the unanimous Court, joined in full by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg, controls the assessment rule and reversal.
 
@@ -105968,7 +105968,7 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 
 ##### How must the court separate, protect and order production of the papers covered by the tax summons?
 
-**Holding:** The taxpayer must substantiate protection document by document and, where practicable, passage by passage. The court must order production of segregable business material, may inspect disputed passages privately and may allow supported redactions. For qualifying work, disclosure waives protection if made to an adversary or if it materially increased an adversary’s access. To obtain unwaived ordinary work product, the IRS must show substantial need and inability to obtain its substantial equivalent without undue hardship. An order for production must protect counsel’s litigation impressions, conclusions, opinions and legal theories.
+**Holding:** The taxpayer must substantiate protection document by document and, where practicable, passage by passage. The court must order production of segregable business material, may inspect disputed passages privately and may allow supported redactions. For qualifying work, disclosure waives protection if made to an adversary or if it materially increased an adversary’s access. To obtain unwaived ordinary work product, the IRS must show substantial need and inability to obtain its substantial equivalent without undue hardship. When ordering disclosure of otherwise protected material under Rule 26(b)(3)(A), the court must shield the mental impressions, conclusions, opinions and legal theories of the party’s attorney or other representative concerning the litigation.
 
 **Proposition-level authority:** The same six Justices joined Part II of Breyer’s opinion.
 
@@ -106014,7 +106014,7 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 
 ##### Which workers the full-time rule excludes from the student exception
 
-**Holding:** Treasury may exclude the services of employees the employer considers full time and those whose normal schedule is at least forty hours a week regardless of the employer’s designation. Clinical work can be educational and still fall within the exclusion. For workers outside this rule, the remaining criteria for service incidental to study govern.
+**Holding:** Treasury may exclude an employee’s services from the student exception if the employee is full time under the employer’s standards and practices or normally works a schedule of at least forty hours a week regardless of designation. Clinical services performed as part of the job count even when educational. For others, apply the remaining criteria for service incidental to study. In measuring the normal schedule, disregard academic breaks and increases due to work demands unforeseen at the term’s start. Reevaluate full-time status for the rest of the term upon a change of position.
 
 **Proposition-level authority:** The same eight Justices joined Breyer’s classification holding.
 

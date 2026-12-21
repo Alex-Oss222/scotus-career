@@ -110,7 +110,7 @@
 
 **Operative remedy or transition:** The Court reversed and remanded to set aside the surcharge and release the exempt $75,000, or restore the amount already charged.
 
-**Treatment of earlier authority:** *Taylor v. Freeland & Kronz* gives effect to expiration of the objection period. Its open misconduct question is resolved here for collection of administrative expenses barred by §522(k). *Schwab v. Reilly* identifies the fixed-dollar exemption. *Marrama* permits immediate enforcement of an established statutory bar to conversion. *Latman v. Burdette* is disapproved to the extent it allowed exempt property to pay expenses barred by §522(k).
+**Treatment of earlier authority:** *Taylor v. Freeland & Kronz* gives effect to expiration of the objection period. Its open misconduct question is resolved here for collection of administrative expenses barred by §522(k). *Schwab v. Reilly* identifies the fixed-dollar exemption. *Marrama* permits immediate denial for abuse only after the court establishes that it could and would immediately reconvert under §1307(c). It supplies no independent power to charge exempt property. *Latman v. Burdette* is disapproved to the extent it allowed exempt property to pay expenses barred by §522(k).
 
 ### Liens and claim valuation
 
@@ -192,17 +192,17 @@
 
 **Holding:** Delivery of tradable commercial paper for an agreed cash price through the customary securities settlement system completes a settlement under 11 U.S.C. §741(8). The issuer may retire the notes immediately. Early redemption at a premium qualifies when the method of exchanging the instruments for payment is customary.
 
-**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+**Proposition-level authority:** Kagan’s opinion of the Court; all nine Justices adopt this rule.
 
 **Limits and questions not reached:** Processing an ordinary debt payment through a bank does not by itself establish an exchange of securities. The result here is the same whether customary usage qualifies the whole statutory list or only its residual category.
 
 ##### Does §546(e) protect the redemption payments from preference and constructive-fraud claims?
 
-**Holding:** Under the statute governing these prepetition transfers, §546(e) protects a settlement payment made by or to a covered entity from avoidance as a preference or constructive fraud. The covered participant need not retain a beneficial interest, and the holder need not show that unwinding the particular trade would disrupt other trades. Section 548(a)(1)(A) remains available for a transfer made with actual intent to hinder, delay or defraud creditors.
+**Holding:** For these 2001 payments, §546(e) bars preference and constructive-fraud avoidance only if the defendant proves by a preponderance that the challenged transfer itself was a prepetition settlement payment made by or to a covered entity. A covered intermediary’s participation in a component transfer alone is insufficient. Neither retention of a beneficial interest nor proof of disruption to other trades is required. Section 548(a)(1)(A) remains available for actual intent to hinder, delay or defraud creditors.
 
-**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+**Proposition-level authority:** Kagan’s opinion of the Court. All nine Justices adopt this rule; Stone-Zsela, Scalia, Thomas, Roberts and Sotomayor join the application and mandate in full. Kennedy, joined by Ginsburg and Breyer, joins the rule and would affirm on Chase’s agency.
 
-**Material application:** J.P. Morgan paid the holders through the Depository Trust Company and delivered the notes to Chase as Enron’s paying agent. A covered broker, securities clearing agency and financial institution thus carried out the exchange. The Court affirmed summary judgment on both avoidance claims against Alfa and both ING funds. The holders retain the payments.
+**Material application:** J.P. Morgan paid the holders through the Depository Trust Company and delivered the notes to Chase as Enron’s paying agent. Those facts establish settlement but do not alone establish coverage of each challenged payment. The Court vacated the judgments for Alfa and both ING funds on both claims and remanded. The courts must determine which transfers are challenged and decide any properly available basis for covered status separately for each. Where the defense fails, they decide the remaining elements and defenses before ordering any recovery.
 
 **Treatment of earlier authority:** *Union Bank v. Wolas* concerned the ordinary-course preference defense, and *BFP v. Resolution Trust Corp.* concerned foreclosure value. Neither adds a condition to this settlement defense.
 
@@ -671,13 +671,13 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 ##### Classification under Texas law of Grossman’s two advances on production and equity-placement terms
 
-**Holding:** Both the $200,000 and the $150,000 advance acquired equity under Texas law. Although each agreement contemplated repayment, it tied repayment to equity placements, promised a one-percent production royalty, and specified neither conventional interest nor a fixed maturity. Together those terms gave Grossman a return dependent on the fortunes of the venture.
+**Holding:** The equity-placement repayment terms, one-percent production royalty and absence of conventional interest or a fixed maturity in each agreement do not establish that either advance bought only equity. For each agreement Texas law governs whether the repayment promise created a creditor’s right, even if contingent, and what independent rights the royalty conferred. Only rights shown to be equity receive equity treatment.
 
 **Proposition-level authority:** Opinion of the Court (Roberts), unanimous on both advances.
 
-**Operative remedy or transition:** The plan must treat both claims, Nos. 164 and 171, as equity. The separate signature objections and unrelated contract claim fell outside this review.
+**Operative remedy or transition:** The Fifth Circuit’s judgment is vacated as to claims 164 and 171 and the case is remanded to determine each right, allow any proved debt subject to preserved objections and estimate under §502(c)(1) if required. No award is ordered. The separate signature objections and unrelated contract claim remain outside this review.
 
-**Treatment of earlier authority:** Arch Petroleum, Inc. v. Sharp supplies the Texas inquiry into the substance of the investment and the agreed return.
+**Treatment of earlier authority:** Arch Petroleum, Inc. v. Sharp construed a franchise-tax definition. Its note 3 supplies no controlling contract test.
 
 ### Tax priority and equitable subordination
 
@@ -795,9 +795,9 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 ##### May a Chapter 11 debtor sell collateral free of liens under a plan opposed by a secured class while denying the secured creditor a credit bid?
 
-**Holding:** When a plan would sell collateral free of liens over the secured class’s objection, 11 U.S.C. § 1129(b)(2)(A)(ii) governs the sale. Under § 363(k) the holder of an allowed claim secured by the property may bid and, if it buys the collateral, offset its claim against the price unless the bankruptcy court orders otherwise for cause. The liens attach to the proceeds for treatment under clause (i) or (iii). Offering the creditor the indubitable equivalent of its claim under clause (iii) does not excuse compliance with the sale provision.
+**Holding:** When confirmation under § 1129(b) is sought for a plan selling collateral free of liens and the impaired class secured by that collateral has not accepted the plan, § 1129(b)(2)(A)(ii) governs the sale. Under § 363(k) the holder of an allowed claim secured by the property may bid and, if it buys the collateral, offset its claim against the price unless the bankruptcy court orders otherwise for cause. The liens attach to the proceeds for treatment under clause (i) or (iii). Offering the creditor the indubitable equivalent of its claim under clause (iii) does not excuse compliance with the sale provision.
 
-**Proposition-level authority:** Sotomayor’s opinion of the Court, joined by all eight participating Justices. Kennedy took no part.
+**Proposition-level authority:** Sotomayor for all eight participating Justices. Kennedy took no part.
 
 **Operative remedy or transition:** The Seventh Circuit’s affirmance of the refusal to approve the cash-only auction stands. The bankruptcy court made no finding of cause to restrict credit bidding. The debtors may allow credit bids, establish cause for a restriction, or propose other treatment the Code authorizes.
 
@@ -890,7 +890,7 @@ See also [Congress’s authority to subject state creditors to recovery](../HOLD
 
 ##### The record supports affirmance without a new fraud inquiry
 
-**Holding:** A finding of fraudulent repayment intent cannot stand on an objective inability-to-pay substitute for the subjective inquiry; factual findings remain subject to clear-error review and the governing legal standard to independent review. Here the reported bankruptcy explanation rests on that erroneous substitute, while substantial actual repayments corroborate the intent to repay and no independent contrary contemporaneous-intent finding is identified, so the Sixth Circuit's dischargeability judgment concerning AT&T is affirmed without further factfinding.
+**Holding:** A finding of fraudulent repayment intent cannot stand on an objective inability-to-pay substitute for the subjective inquiry; factual findings remain subject to clear-error review and the governing legal standard to independent review. When the wrong standard infects a finding, remand is ordinarily required unless the record permits only one resolution. On the proof reported here, AT&T cannot establish contemporaneous deceit by a preponderance. The adverse finding rests on inability to pay, and substantial payments corroborate the stated intent. The Sixth Circuit's judgment as to AT&T is affirmed.
 
 **Proposition-level authority:** Souter's unanimous opinion of the Court.
 
@@ -911,7 +911,7 @@ See also [Congress’s authority to subject state creditors to recovery](../HOLD
 
 ##### Old equity cannot reserve this valuable investment opportunity because of its former ownership
 
-**Holding:** When an impaired senior unsecured class objects and is not paid in full, §1129(b)(2)(B)(ii) forbids a plan from reserving to old equity alone the opportunity to contribute new capital and acquire reorganized ownership where old ownership supplies that exclusive eligibility. The opportunity is property received under the plan on account of the old interest, even when the proposed investment purchases new ownership and the underlying valuations are unchallenged.
+**Holding:** When an impaired senior unsecured class has not accepted the plan and the plan fails §1129(b)(2)(B)(i)'s full-value requirement, §1129(b)(2)(B)(ii) forbids a plan from reserving to old equity alone the opportunity to contribute new capital and acquire reorganized ownership where old ownership supplies that exclusive eligibility. The opportunity is property received under the plan on account of the old interest, even when the proposed investment purchases new ownership and the underlying valuations are unchallenged.
 
 **Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer (eight Justices).
 
@@ -968,7 +968,7 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 
 **Holding:** A court may not reject §412(n)(4)(C)'s incorporation of rules similar to ERISA §4068(c), including its express Title 11 tax treatment, solely because the Bankruptcy Code does not refer back to the pension provision. It must determine the incorporated treatment's scope and satisfy the specified lien conditions and applicable pre-1994 §507(a)(7) requirements before granting tax priority; the Court grants none here.
 
-**Proposition-level authority:** Souter's Part I, joined by all eight Associate Justices; Stone-Zsela does not join the tax-priority remand.
+**Proposition-level authority:** Souter's Part I, joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer. Stone-Zsela joins only Part II.
 
 ##### Prepetition-service compensation does not become a new administrative debt merely because payment is later due
 
@@ -980,11 +980,11 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 
 **Holding:** Sections 1362(b)(1)(A) and 1301(a)(18), including the latter's incorporation of PBGC-prescribed assumptions, define the underlying unfunded-benefit liability and cannot be displaced categorically merely because the claim is in bankruptcy. Courts must apply that lawful measure together with §502(b)'s petition-date allowance command, enforce actual statutory limits and conflicts, and consider properly presented validity or application objections; the Court validates no universal methodology and fixes no amount.
 
-**Proposition-level authority:** Souter's Part III, joined by all eight Associate Justices; Stone-Zsela does not join the valuation remand.
+**Proposition-level authority:** Souter's Part III, joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer. Stone-Zsela joins only Part II.
 
 **Limits and questions not reached:** Section 412(n) concerns covered unpaid required contributions exceeding $1 million and a lien arising on the sixtieth day after the installment due date. The tax instruction concerns an amount with respect to which that lien is imposed and imports rules similar to §4068(c), (d), and (e). The lower finding that the installment was due fewer than sixty days prepetition, and the preserved no-lien/stay alternative, remain unresolved by this Court. No universal estate-benefit prerequisite, exclusion of postpetition statutory wrongs, PBGC methodology, duplicate discounting or universal pension rate is approved.
 
-**Operative remedy or transition:** Vacate tax priority and the $124,441,000 valuation for lawful construction and liability/allowance review; affirm denial of additional administrative priority for prepetition-service debt. Preserve the allowed postpetition-service component and Appeal Fund limit. No priority, amount, lien attachment, new rule or hearing is ordered.
+**Operative remedy or transition:** Vacate the denial of tax priority and the $124,441,000 valuation. Remand for application of the lien, tax-treatment and allowance rules stated here. Affirm denial of additional administrative priority for prepetition services. Preserve the allowed postpetition-service component and the Appeal Fund limit. The Court orders no lien, priority award, fixed amount or new hearing.
 
 **Treatment of earlier authority:**
 
@@ -1734,7 +1734,7 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 
 ##### When can informed consent authorize a final bankruptcy judgment on the independent private claim?
 
-**Holding:** In a congressionally authorized reference supervised by the district court, Article III permits final adjudication by the bankruptcy judge if the party relying on consent proves that every necessary party knowingly and voluntarily chose that forum before judgment. Conduct may establish the choice when the party knew of the right to decline and had a meaningful opportunity to exercise it. Consent binds only those for whom it is established.
+**Holding:** In a congressionally authorized reference supervised by the district court, Article III permits final adjudication of the independent private claim by the bankruptcy judge if the party invoking consent proves that all parties to the referred proceeding knowingly and voluntarily chose that forum before judgment. Conduct may establish the choice when the party knew of the right to decline and had a meaningful opportunity to exercise it. Consent binds only those for whom it is established.
 
 **Proposition-level authority:** Ginsburg, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
 
@@ -1744,7 +1744,7 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 
 ##### What must the reviewing court determine before giving the Count V decree effect?
 
-**Holding:** Whether the necessary parties actually chose the bankruptcy forum before judgment and whether Sharif forfeited his right to object on appeal require separate determinations. Forfeiture of an objection is not proof of the earlier choice. If the title judgment cannot stand, the bankruptcy decision may serve as proposed findings under §157(c)(1) after notice and opportunity for timely, specific objections. The district judge must decide contested matters independently and enter the final judgment. The existing record may be used.
+**Holding:** Whether all parties to the referred proceeding actually chose final bankruptcy adjudication before judgment and whether Sharif forfeited his right to object on appeal require separate determinations. Forfeiture of an objection is not proof of the earlier choice. If the title judgment cannot stand, the bankruptcy decision may serve as proposed findings under §157(c)(1) after notice and opportunity for timely, specific objections. The district judge must decide contested matters independently and enter the final judgment. The existing record may be used.
 
 **Proposition-level authority:** Ginsburg, Kennedy, Breyer, Sotomayor and Kagan adopted this ground and remand instruction. All nine agreed that fees attributable to Count V follow its disposition.
 
@@ -1843,21 +1843,21 @@ That exception applies only when all three conditions hold: the plan was establi
 
 ##### When may a bankruptcy court deny a debtor’s first conversion from Chapter 7 to Chapter 13 for bad faith?
 
-**Holding:** Section 706(a) ordinarily permits a debtor whose case has not previously been converted under § 1112, § 1208 or § 1307 to convert and makes an agreement waiving that right unenforceable. Under §§ 706(d) and 1307(c), even a debtor meeting § 109(e)’s income and debt limits may be denied conversion if the court affords a fair opportunity to contest the charge and establishes misconduct serious enough to justify immediate dismissal or reconversion for cause.
+**Holding:** Section 706(a) ordinarily permits a debtor whose case has not previously been converted under § 1112, § 1208 or § 1307 to convert and makes an agreement waiving that right unenforceable. The debtor must show eligibility under §§ 706(d) and 109(e). An objector seeking immediate denial for abuse must prove by a preponderance that exceptional bad faith warrants immediate removal under § 1307(c). After notice and an opportunity to be heard, the court may deny conversion on that ground only if it finds that it could lawfully and would immediately reconvert the case to Chapter 7 because that course better serves creditors and the estate than dismissal.
 
-**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer.
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer. Thomas, joined by Stone-Zsela, Scalia and Roberts, concurs in the judgment.
 
 **Material application:** Marrama transferred a house to a trust without consideration, retained the beneficial interest, reported its value as zero and omitted the transfer. He sought conversion after the trustee announced recovery efforts. The judge heard his explanation and found bad faith.
 
 **Limits and questions not reached:** An allegation, ordinary scheduling mistake or predicted plan failure does not establish cause for immediate removal. Good faith in proposing a particular plan is a separate confirmation issue under § 1325(a)(3). The Court accepted the misconduct finding and did not resolve disputed numerical eligibility.
 
-**Operative remedy or transition:** Denial of conversion was affirmed. The estate remains under Chapter 7.
+**Operative remedy or transition:** The judgment affirming denial was vacated and the case remanded. Chapter 7 continues pending decision. The bankruptcy court resolves disputed eligibility as necessary, retains the supported misconduct finding, hears the parties on the statutory alternatives and states its reasons for choosing between them. It denies conversion if the debtor is ineligible or immediate reconversion is warranted. Otherwise it allows conversion without prejudging dismissal or confirmation.
 
 ##### What authority permits immediate denial instead of conversion followed by removal?
 
-**Holding:** Once statutory cause for immediate removal is established, § 105(a) permits the bankruptcy judge to give §§ 706(d) and 1307(c) effect at the point of conversion. No additional finding that the debtor would misuse property in the interval is required. Section 105(a) supplies no independent eligibility condition or authority to override a Code entitlement.
+**Holding:** Section 105(a) permits a single hearing and order when immediate reconversion is warranted. It supplies no independent bar to conversion and requires no separate showing of likely abuse during the interval. If dismissal would be preferable or the choice remains unresolved, an otherwise eligible debtor may convert. Any later dismissal or conversion for that cause must follow § 1307(c).
 
-**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer.
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer. Thomas, joined by Stone-Zsela, Scalia and Roberts, concurs in the judgment.
 
 **Limits and questions not reached:** Ordinarily, § 1307(c) calls for a request by a party in interest or the United States trustee, notice and a hearing, and a choice between dismissal and conversion based on the best interests of creditors and the estate.
 
@@ -1926,7 +1926,7 @@ That exception applies only when all three conditions hold: the plan was establi
 
 ##### When may a bankruptcy court adjust the statutory disposable-income figure in projecting Chapter 13 payments?
 
-**Holding:** When the trustee or an allowed unsecured claimant objects to confirmation, §1325(b)(1) requires full payment of the allowed unsecured claim under the effective-date measure or commitment of all projected disposable income to unsecured creditors for the applicable period. Under the second route the court begins with statutory disposable income. In an exceptional case it may account for an increase or decrease in income or expenses shown to be known or virtually certain at confirmation.
+**Holding:** When the trustee or an allowed unsecured claimant objects to confirmation, §1325(b)(1) requires full payment of the allowed unsecured claim under the effective-date measure or commitment of all projected disposable income to unsecured creditors for the applicable period. Under the second route the court begins with statutory disposable income. In an exceptional case it may account for an increase or decrease in income or expenses shown to be known or virtually certain at confirmation. The $149.03 budget surplus is not a separate finding of statutory projected disposable income. Affirmance of the $144 payment establishes no tolerance for withholding part of that income.
 
 **Proposition-level authority:** Justice Thomas’s opinion for eight Justices. Scalia dissented.
 
@@ -2017,9 +2017,9 @@ See First Amendment on [the overbreadth challenge to the advice restriction and 
 
 ##### What recommendation to borrow in contemplation of bankruptcy does the first clause of § 526(a)(4) prohibit?
 
-**Holding:** The first clause bars affirmative advice to an assisted or prospective assisted person to incur additional debt because the prospect of bankruptcy relief drives the recommendation. It permits discussion of borrowing and its consequences and recommendations serving legitimate purposes independent of filing. Advice aimed at exploiting bankruptcy can come within the prohibition without proof of every element of fraud.
+**Holding:** The first clause bars affirmative advice to an assisted or prospective assisted person to incur additional debt because the prospect of bankruptcy relief drives the recommendation. It permits discussion of borrowing and its consequences and recommendations serving legitimate purposes independent of filing. Advice aimed at exploiting bankruptcy can come within the prohibition without proof of every element of fraud. To enforce §526(a)(4)’s first clause, the enforcing party must prove that the prospect of exploiting bankruptcy relief drove the provider’s affirmative recommendation that an assisted or prospective assisted person incur more debt. Neither proximity to filing nor an assessment of imprudence suffices.
 
-**Proposition-level authority:** Breyer for a unanimous Court.
+**Proposition-level authority:** Breyer for a unanimous Court on the construction. Breyer, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor adopted the enforcement limit. Stone-Zsela concurred in the judgment on the vagueness objection.
 
 **Limits and questions not reached:** The separate clause concerning debt incurred to pay a lawyer or petition preparer did not expand this prohibition. No fee-financing arrangement was presented, and the Court decided neither the scope of that clause as to a particular arrangement nor the constitutionality of such an application.
 

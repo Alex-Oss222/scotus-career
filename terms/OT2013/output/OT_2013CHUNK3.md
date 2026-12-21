@@ -164,7 +164,7 @@ Exposing a fictitious lien is neither kind of transaction. Siegel's attorneys di
 
 A court may use §105(a) and its inherent authority to enforce the Code and sanction abuse within statutory limits. It cannot withdraw an allowed exemption on a ground the governing exemption law does not supply.
 
-Section 522(b) gives an eligible debtor the choice to claim exempt property. A state-law condition can defeat a state exemption when its terms apply. Here the California homestead allowance stood unchallenged. Under Taylor the time to object expired, and under Schwab the fixed amount Law claimed identifies the protected interest. Calling the surcharge a denial of the exemption therefore fails both procedurally and on its proposed legal ground. Marrama allowed immediate enforcement of an established statutory disability at conversion. Here equity would create the very disability needed to justify the charge.
+Section 522(b) gives an eligible debtor the choice to claim exempt property. A state-law condition can defeat a state exemption when its terms apply. Here the California homestead allowance stood unchallenged. Under Taylor the time to object expired, and under Schwab the fixed amount Law claimed identifies the protected interest. Calling the surcharge a denial of the exemption therefore fails both procedurally and on its proposed legal ground. Marrama permits immediate denial for abuse only after the court establishes that it could and would immediately reconvert under §1307(c). It supplies no independent power to charge exempt property. Here equity would create the very disability needed to justify the charge.
 
 The trustee may seek compensation from available estate assets or a sanction under its own governing authority. A court may deny discharge on an established §727 ground, and bankruptcy fraud may be prosecuted under 18 U.S.C. §152. Those remedies have their own conditions and sources of payment.
 
@@ -173,7 +173,7 @@ The trustee may seek compensation from available estate assets or a sanction und
 - Taylor v. Freeland & Kronz, 503 U.S. 638, supplies the consequence of an untimely exemption objection. Today's decision resolves its open misconduct issue as to collection of barred administrative expenses.
 - Schwab v. Reilly, 560 U.S. 770, distinguishes the exempt dollar interest from the estate's interest in excess value. Law's $75,000 claim fits that rule.
 - United States v. Noland, 517 U.S. 535, bars use of equity to recast statutory priority categorically. The same limit on equitable authority governs the choice of a legally protected source of payment.
-- Marrama v. Citizens Bank of Massachusetts, 549 U.S. 365, permits immediate denial of conversion when established bad faith would justify immediate dismissal or reconversion under §§706(d) and 1307(c). Its §105(a) holding implements that statutory limit.
+- Marrama v. Citizens Bank of Massachusetts, 549 U.S. 365, permits immediate denial for abuse only after the court establishes that it could and would immediately reconvert under §1307(c). It supplies no independent power to charge exempt property.
 - Latman v. Burdette, 366 F.3d 774, is disapproved insofar as it permits using exempt property to pay administrative expenses that §522(k) bars.
 
 #### Law After Decision
@@ -1015,7 +1015,7 @@ A three-judge District Court for the District of Columbia heard the preliminary-
 | Candidate aggregate, § 441a(a)(3)(A), as applied | Dismissal reversed, 5–4 | Stone-Zsela, Scalia, Kennedy, Thomas and Roberts | Ginsburg, Breyer, Sotomayor and Kagan | Declaratory relief and an injunction protecting McCutcheon’s separate, base-compliant gifts from his own lawful funds to additional independently selected candidates for their own campaigns. |
 | Broader facial injunction against the candidate aggregate | Broader relief denied on this record, 5–4 | Stone-Zsela would confine relief to the application shown. Ginsburg, Breyer, Sotomayor and Kagan would uphold the ceiling. | Scalia, Kennedy, Thomas and Roberts would grant broader candidate relief and accept the narrower decree. | The candidate injunction extends only to McCutcheon’s specified gifts. |
 | Committee aggregate, § 441a(a)(3)(B), including its amount and the RNC’s national-party application | Dismissal vacated, 9–0 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — | Remanded for decision under the standard in Part III. |
-| Sublimit within (B) for all committees other than national party committees, including its amount | Dismissal vacated, 9–0 | All nine Justices | — | Remanded for separate consideration of the sublimit’s coverage and fit. |
+| Sublimit within (B) for all committees other than national party committees, including its amount | Dismissal vacated, 9–0 | All nine Justices | — | Remanded; the court considers the sublimit in assessing the operation of the committee scheme and separately adjudicates its constitutionality only on a preserved claim by a plaintiff with standing. |
 
 The committee ceilings remain in effect pending further judgment, subject to properly supported interim relief.
 
@@ -1064,13 +1064,13 @@ The court must assess actual solicitations, allocation, later transfers, expendi
 
 ##### 4. The reach and amounts of committee relief
 
-The same nine Justices join Part III’s directions. The three-judge court must decide separately the overall committee ceiling, its application to the national parties, the narrower ceiling on other recipients and the practical burden of each amount.
+The same nine Justices join Part III’s directions. The three-judge court shall hear evidence and decide the overall committee limit, its national-party application and the burden of the amounts at issue. It shall consider the non-national sublimit in assessing the operation of that scheme and any necessary severability question under § 401. Before separately adjudicating the sublimit’s constitutionality, the court must identify a preserved claim and a plaintiff with standing to obtain that relief; absent standing, any such claim is dismissed without prejudice.
 
 In 2011–12 McCutcheon wanted his total at each of the three national committees to reach $25,000, below the $30,800 annual limit for each. That $75,000 alone exceeded the $70,800 overall committee ceiling. Adding $20,000 to the Alabama party’s federal account and $2,000 to the Senate Conservatives Fund brings the total to $97,000. Only the latter $22,000 counted against the $46,200 non-national sublimit. The national gifts were blocked by the general ceiling, not that sublimit.
 
 The 2013–14 indexed limits were $48,600 for candidates, $74,600 for committees and $48,600 for non-national committees within that total.
 
-The district court must allow the parties to develop the evidence bearing on each route and the cumulative burden of the figures. It may sustain a supported restriction or grant relief commensurate with a demonstrated defect, applying BCRA § 401 on severability. Under *Nixon v. Shrink Missouri Government PAC*, selection of a defensible figure belongs to the legislature. The remand does not decide the merits of the facial or national-party committee claims.
+The court shall apply Part III’s fit inquiry to each restriction properly before it and grant relief only for a proved defect. Under *Nixon v. Shrink Missouri Government PAC*, selection of a defensible figure belongs to the legislature. The remand does not decide the merits of the facial or national-party committee claims.
 
 #### Precedent Treatment
 
@@ -1113,7 +1113,7 @@ U.S. Const. amend. I. 2 U.S.C. §§ 432(e)(3)(B), 439a(a)(4), 441a(a)(1), (3)–
 
 #### Mandate, Remedy, and Stage
 
-The three-judge district court will enter the as-applied candidate declaration and injunction. It will hear the parties on committee functions, actual financing routes, the amounts and the resulting burden, decide the national and non-national applications separately, and enter a judgment tailored to its findings.
+The three-judge district court will enter the as-applied candidate declaration and injunction. It will hear the parties on committee functions, actual financing routes, the amounts and the resulting burden, decide the overall committee limit and its national-party application, consider the non-national sublimit in assessing that scheme, and enter a judgment tailored to its findings.
 
 **End of entry: McCutcheon v. Federal Election Commission, merits decision, April 2, 2014.**
 

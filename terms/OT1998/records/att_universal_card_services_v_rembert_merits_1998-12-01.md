@@ -159,7 +159,7 @@ No confession, mandatory factor count, heightened burden or additional plan to f
 
 ### The record supports affirmance without a new fraud inquiry
 
-**Operative rule:** A finding of fraudulent repayment intent cannot stand on an objective inability-to-pay substitute for the subjective inquiry; factual findings remain subject to clear-error review and the governing legal standard to independent review. Here the reported bankruptcy explanation rests on that erroneous substitute, while substantial actual repayments corroborate the intent to repay and no independent contrary contemporaneous-intent finding is identified, so the Sixth Circuit's dischargeability judgment concerning AT&T is affirmed without further factfinding.
+**Operative rule:** A finding of fraudulent repayment intent cannot stand on an objective inability-to-pay substitute for the subjective inquiry; factual findings remain subject to clear-error review and the governing legal standard to independent review. When the wrong standard infects a finding, remand is ordinarily required unless the record permits only one resolution. On the proof reported here, AT&T cannot establish contemporaneous deceit by a preponderance. The adverse finding rests on inability to pay, and substantial payments corroborate the stated intent. The Sixth Circuit's judgment as to AT&T is affirmed.
 
 **Authority:** The same unanimous Opinion of the Court directly adopts this record-specific application and disposition.
 

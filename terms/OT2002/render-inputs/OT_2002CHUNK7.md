@@ -405,7 +405,7 @@ Stevens delivers the opinion of the Court, joined in full by Kennedy, Souter, Br
 
 ### I. The state plan lacked the required preclearance at the deadline
 
-**Holding and operative rule:** A covered congressional plan cannot be implemented without §5 preclearance merely because a state court adopted it. A nonfrivolous, warranted request for omitted necessary information prevents the original submission from completing the statutory review period; the period begins upon receipt of the required response, including a permitted statement that requested information is unavailable.
+**Holding and operative rule:** A covered state-court congressional plan requires §5 preclearance before implementation. A timely, warranted written request under §51.37 for necessary omitted information prevents completion of the original period. A new sixty-day period runs upon receipt of the submitting authority’s response supplying the information or stating its unavailability. For information obtained elsewhere the regulation’s notice rule governs. A further request during that new period neither suspends it nor starts it anew upon response. Material supplementation under §51.39 is a separate question.
 
 **Authority:** Part I of Stevens’s unanimous Court opinion.
 

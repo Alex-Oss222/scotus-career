@@ -626,9 +626,9 @@ This inquiry preserves an established opportunity. Bartlett's dispute over when 
 
 ##### Proof of prohibited purpose
 
-Texas must independently prove by a preponderance that the plan was adopted without a prohibited racial purpose. Under §5(c) and Bossier Parish, a purpose to preserve existing racial dilution can defeat clearance even without a worsening effect. The court may infer intent from circumstances under Arlington Heights. To find actual discriminatory purpose, it must find that race was a substantial or motivating factor and assess a plausible partisan explanation.
+The State must separately prove by a preponderance that the plan lacks any discriminatory purpose under §5(c), including an aim to perpetuate racial dilution. To find intentional dilution affirmatively, the court must find that an aim to disadvantage voters in exercising the franchise on a protected ground was a substantial or motivating factor in adoption.
 
-A political aim and an unlawful racial aim may both have informed the same decision. Awareness of racial effects, or evidence equally consistent with race and party, cannot alone establish an affirmative racial motive. But if the evidence remains equally balanced after the court weighs the explanations, Texas has failed to prove the absence of prohibited purpose and the court must deny clearance. Intervenors do not bear that burden. Factual findings on motive receive clear-error review.
+Weigh any plausible partisan explanation. Political and discriminatory aims may coexist. Consideration of race to assess compliance, awareness of consequences or evidence equally consistent with a nondiscriminatory explanation cannot alone establish that aim. If the evidence is in balance, deny clearance for failure of the State's proof. Intervenors need not prove intent. Factual findings on motive receive clear-error review.
 
 ##### Congressional plan
 
@@ -646,7 +646,7 @@ Scalia, Kennedy, Thomas, Roberts and Kagan join this holding. When denial of cle
 
 The district's configuration, differences in access to draft maps and departures from normal procedures can support an inference of intent. The district also presented a concrete political opportunity to defeat the incumbent. Unlike the four Justices who would affirm, the majority cannot tell from the findings how the panel weighed that explanation or whether it found an actual racial motive or found Texas's proof insufficient. The finding for another map cannot supply that answer.
 
-On remand the panel must weigh the competing explanations on the SD10 record and state whether Texas proved the absence of a prohibited motive. If it affirmatively finds such a motive, its findings must explain why race actually contributed to the choice. If it remains unpersuaded after weighing the proof, it must deny clearance on the State's burden. Vacating the denial does not authorize the Senate plan.
+On remand the panel must weigh the competing explanations on the SD10 record and state whether Texas proved the absence of a prohibited motive. An affirmative finding must explain how a discriminatory objective identified under the foregoing standard motivated the district's configuration. If it remains unpersuaded after weighing the proof, it must deny clearance on the State's burden. Vacating the denial does not authorize the Senate plan.
 
 #### Precedent Treatment
 
@@ -658,7 +658,7 @@ On remand the panel must weigh the competing explanations on the SD10 record and
 - *Bartlett v. Strickland* concerns the creation of districts under §2. Its separate statutory inquiry does not displace the §5 comparison.
 - *Reno v. Bossier Parish School Board (1997)* distinguishes §2 violations from the §5 clearance inquiry and recognizes that dilution evidence may bear on intent.
 - *Reno v. Bossier Parish School Board (2000)* permits denial for purposeful racial dilution extending beyond a purpose to cause retrogression.
-- *Village of Arlington Heights v. Metropolitan Housing Development Corp.* permits circumstantial proof that an unlawful consideration actually motivated a decision. A concurrent lawful motive does not foreclose that finding.
+- *Village of Arlington Heights v. Metropolitan Housing Development Corp.* permits circumstantial proof that a discriminatory objective actually contributed to adoption. A concurrent lawful motive does not foreclose that finding.
 
 #### Law After Decision
 

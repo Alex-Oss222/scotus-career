@@ -10484,7 +10484,7 @@ For the five-Justice as-applied rule, see *McCutcheon*, April 2, 2014, No. 12-53
 
 ##### What disposition and relief are available on the committee ceilings and their amounts?
 
-**Holding:** The three-judge court must hear evidence and adjudicate separately the overall § 441a(a)(3)(B) committee ceiling, its application to the national parties, the nested ceiling on other committees, and the burden imposed by each amount. It may sustain a justified restriction or remedy the proved defect, applying BCRA § 401 on severability.
+**Holding:** Vacate dismissal of the committee claims. The three-judge court shall hear evidence and decide the overall committee limit, its national-party application and the burden of the amounts at issue. It shall consider the non-national sublimit in assessing the operation of that scheme and any necessary severability question under § 401. Before separately adjudicating the sublimit’s constitutionality, the court must identify a preserved claim and a plaintiff with standing to obtain that relief. Dismiss any such claim without prejudice if standing is absent. Apply Part III’s fit inquiry to each restriction properly before the court and grant relief only for a proved defect.
 
 **Proposition-level authority:** Part III of Stone-Zsela’s opinion, joined by all nine Justices.
 
@@ -11620,13 +11620,13 @@ For this decision’s other questions, see [Whether concrete intended anonymous 
 
 ##### How substantial-overbreadth and prospective relief follow the governing attribution rule
 
-**Holding:** The lower court must compare established unjustified applications with the statute's legitimate reach before determining substantial overbreadth, and must decide supported prospective protection for the named claimants under the governing material-connection and associational-injury rules. Relief must follow the violation established and lawful severability.
+**Holding:** The lower court must compare established unjustified applications with the statute's legitimate reach before determining substantial overbreadth, and must decide supported prospective protection for the named claimants under the governing substantial-relation and associational-injury rules. Relief must follow the violation established and lawful severability.
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), Parts II–III, joined by Stone-Zsela, O'Connor, Scalia, Souter and Breyer; six Justices.
 
 **Limits and questions not reached:** Facial sufficiency remains unresolved. The court must account for legitimate financed-electoral attribution alongside the broad information and small cooperative-expression coverage, and distinguish actual-financer identification from unrelated association records.
 
-**Operative remedy or transition:** The facial-invalidation judgment is vacated and remanded without reinstating the district court’s blanket validation. The court must promptly assess actual publication classes and financers, justification for name and address disclosure, established invalid applications, lawful severability and the named claimants’ prospective protection. Existing evidence governs unless genuinely necessary supplementation is needed; ordinary equitable standards govern interim relief.
+**Operative remedy or transition:** The facial-invalidation judgment is vacated and remanded without reinstating the district court’s blanket validation. The court must promptly assess actual publication classes and financers, the substantial-relation justification for name and address disclosure, established invalid applications, lawful severability and the named claimants’ prospective protection. Existing evidence governs unless genuinely necessary supplementation is needed; ordinary equitable standards govern interim relief.
 
 ### Dependent checkoff restraints and independently preserved claims
 

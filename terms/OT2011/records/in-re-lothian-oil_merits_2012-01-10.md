@@ -1,21 +1,21 @@
 **Case and dockets:** In re Lothian Oil; 650 F.3d 539 (5th Cir. 2011)
 **Event and date:** Merits decision, 2012-01-10
-**Result:** Fifth Circuit affirmed as to both of Israel Grossman’s disputed advances, 9–0. Claims 164 and 171 receive equity treatment under the plan.
+**Result:** Fifth Circuit judgment vacated as to claims 164 and 171 and remanded to determine each right, 9–0. No award is ordered.
 **Version / lineage:** Original decision.
 
 ## Event, participation and governing law
 
 October Term 2011. *In re Lothian Oil Inc.*, 650 F.3d 539 (5th Cir. 2011). Decided January 10, 2012. On certiorari to the Fifth Circuit in a Chapter 11 claims proceeding. The court of appeals reversed the district court as to two advances by Israel Grossman and reinstated the bankruptcy court’s treatment of them as equity. It otherwise affirmed. The question granted is whether a bankruptcy court may determine that a purported debt is an equity interest and whether §502(b)(1) supplies the governing nonbankruptcy standard or §105(a) authorizes an independent federal test based on several equitable factors.
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Nine participated; six constitute a quorum, and five control a judgment. As of January 10, 2012, *Butner v. United States* and *Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.* directed a bankruptcy court to identify the entitlement arising outside bankruptcy, subject to an actual federal ground for changing it. Section 502(b)(1) tests enforceability upon objection and preserves genuine contingent and unmatured claims. *Raleigh v. Illinois Department of Revenue* preserved the substantive incidents of an underlying claim. *United States v. Noland* and *United States v. Reorganized CF&I Fabricators of Utah* required a lawful basis for equitable subordination of an allowed claim and rejected judicial rewriting of the Code’s priorities for an entire class. Texas law as applied in *Arch Petroleum, Inc. v. Sharp* examines the substance of the transaction. No preceding decision this term changes the source of law or the instruments to be characterized. Earlier effective Records: Cavazos v. Smith, R.J. Reynolds Tobacco Co. v. Martin, Bobby v. Dixon, KPMG LLP v. Cocchi, Greene v. Fisher, Lindo v. NCL (Bahamas), Hardy v. Cross, Judulang v. Holder, Baud v. Carroll.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision. Nine participated; six constitute a quorum, and five control a judgment. As of January 10, 2012, *Butner v. United States* and *Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.* directed a bankruptcy court to identify the entitlement arising outside bankruptcy, subject to an actual federal ground for changing it. Section 502(b)(1) tests enforceability upon objection and preserves genuine contingent and unmatured claims. *Raleigh v. Illinois Department of Revenue* preserved the substantive incidents of an underlying claim. *United States v. Noland* and *United States v. Reorganized CF&I Fabricators of Utah* required a lawful basis for equitable subordination of an allowed claim and rejected judicial rewriting of the Code’s priorities for an entire class. Texas law governs whether a repayment promise created a creditor’s right and what independent rights a royalty conferred; *Arch Petroleum, Inc. v. Sharp* construed a franchise-tax definition and supplies no controlling contract test. No preceding decision this term changes the source of law or the instruments to be characterized. Earlier effective Records: Cavazos v. Smith, R.J. Reynolds Tobacco Co. v. Martin, Bobby v. Dixon, KPMG LLP v. Cocchi, Greene v. Fisher, Lindo v. NCL (Bahamas), Hardy v. Cross, Judulang v. Holder, Baud v. Carroll.
 
 ## Chief Justice’s position
 
-Stone-Zsela reaches the §502(b)(1) objection to proofs 164 and 171 and joins affirmance of both classifications. He distinguishes the ordinary risk of a lender losing money on default from an advance whose agreed return participates in the enterprise and depends on its capital raising. His source of law, application to outsiders, rejection of a freestanding §105(a) test and remedy all fit the grant and the Fifth Circuit’s ruling. The existing circuit disposition of unrelated signature objections and a separate contract claim supplies no component on which to vote. Full joinder is supported with high confidence. No fallback or change in his position is used.
+Stone-Zsela reaches the §502(b)(1) objection to proofs 164 and 171 and joins vacatur of the Fifth Circuit’s judgment on both claims and the remand. He distinguishes the ordinary risk of a lender losing money on default from an advance whose agreed return participates in the enterprise and depends on its capital raising. His source of law, application to outsiders, rejection of a freestanding §105(a) test and remand all fit the grant. The existing circuit disposition of unrelated signature objections and a separate contract claim supplies no component on which to vote. Full joinder is supported with high confidence. No fallback or change in his position is used.
 
 ## Judgment and writings
 
-**Affirmed on claims 164 and 171, 9–0 on each.** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan support the judgment on both claims. Grossman holds equity interests for the $200,000 and $150,000 advances. The estate must treat both under the plan’s provisions for equity. The circuit court’s separate disposition of signature objections and an unrelated contract claim stands.
+**Vacated and remanded on claims 164 and 171, 9–0 on each.** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan support vacatur and remand on both claims. The Fifth Circuit’s judgment is vacated as to both claims and remanded to determine each right. No award is ordered. The circuit court’s separate disposition of signature objections and an unrelated contract claim stands.
 
 | Writing | Author | Joins and scope |
 |---|---|---|
@@ -27,18 +27,18 @@ Stone-Zsela reaches the §502(b)(1) objection to proofs 164 and 171 and joins af
 
 Section 101(5)(A) includes contingent and unmatured rights to payment. A genuine debt can therefore depend on a contingency, and even an unconditional loan carries a risk of loss on default. *Butner* supplies the rule that bankruptcy ordinarily respects the interests created outside it. *Travelers* applies that principle to claim allowance. A uniform federal checklist might compare the same terms in many cases, but §105(a) authorizes measures to carry out the Code. It provides no ground for displacing the law §502(b)(1) makes applicable. Equitable subordination under §510(c) changes an allowed claim’s distribution priority on a supported, claim-specific equitable ground after notice and a hearing. *Noland* enforces that distinction between a statutory distribution rule and judicial reprioritization. Here the court must first determine what the investor acquired.
 
-**Both agreements placed Grossman’s advances at the risk of the venture under Texas law.** *Arch Petroleum* looks to the substance of the investment. The writing for $200,000 contemplated repayment, evidence supporting a creditor relationship. But repayment was to come from equity placements, the return included a one-percent production royalty, and the writing provided neither conventional interest nor a fixed maturity. Taken together, the terms tied the investor’s right to a return to the fortunes of the enterprise. The separate $150,000 agreement also promised repayment from equity placements and a one-percent production royalty, without conventional interest or a fixed maturity. It likewise gave Grossman an interest in the venture. The Fifth Circuit properly restored equity treatment on each proof under Texas law.
+**Texas law determines whether either of Grossman’s advances bought only equity.** The equity-placement repayment terms, one-percent production royalty and absence of conventional interest or a fixed maturity in each agreement do not establish that either advance bought only equity. For each agreement Texas law governs whether the repayment promise created a creditor’s right, even if contingent, and what independent rights the royalty conferred. Only rights shown to be equity receive equity treatment.
 
 ## Continuing law and procedure
 
 - *Butner v. United States*, 440 U.S. 48 (1979), supplies the ordinary rule that the legal interests a claimant brings into bankruptcy are determined by applicable nonbankruptcy law unless federal law displaces it.
 - *Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.*, 549 U.S. 443 (2007), applies that rule on objection to a proof of claim and requires a statutory basis to disallow an otherwise enforceable obligation. It governs identification of the asserted debt here.
 - *United States v. Noland*, 517 U.S. 535 (1996), limits the use of equitable subordination to alter statutory priorities. Its distinct remedy presupposes an allowed claim whose priority is to be changed.
-- *Arch Petroleum, Inc. v. Sharp*, 958 S.W.2d 475 (Tex. App. 1997), supplies the Texas inquiry into whether the agreed return represents creditor recourse or a capital investment exposed to the enterprise’s fortunes.
+- *Arch Petroleum, Inc. v. Sharp*, 958 S.W.2d 475 (Tex. App. 1997), construed a franchise-tax definition. Its note 3 supplies no controlling contract test.
 
 An objector may contest an asserted debt by showing that applicable nonbankruptcy law recognizes the interest as equity from its inception. The identity of the investor as an outsider presents no bar. Contingent debt retains the protection of §§101(5)(A) and 502(b)(1). A party seeking a different priority for an actual debt must establish a separate basis under the Code.
 
-The bankruptcy court proceeds with administration under the plan. The Fifth Circuit’s restoration of equity treatment on claims 164 and 171 is conclusive as to their character. Grossman participates in any distribution on these interests according to the provisions for equity.
+The Fifth Circuit’s judgment is vacated as to claims 164 and 171 and the case is remanded to determine each right, allow any proved debt subject to preserved objections and estimate under §502(c)(1) if required. No award is ordered. The separate signature objections and unrelated contract claim remain outside this review.
 
 None.
 
@@ -117,15 +117,15 @@ Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and K
 
 ## Public Action
 
-The Court affirms the Fifth Circuit’s judgment on both disputed advances.
+The Court vacates the Fifth Circuit’s judgment on claims 164 and 171 and remands.
 
 ## Judgment & Remedy
 
-**Affirmed on claims 164 and 171, 9–0 on each.** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan support the judgment on both claims. Grossman holds equity interests for the $200,000 and $150,000 advances. The estate must treat both under the plan’s provisions for equity. The circuit court’s separate disposition of signature objections and an unrelated contract claim stands.
+**Vacated and remanded on claims 164 and 171, 9–0 on each.** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan support vacatur and remand on both claims. The Fifth Circuit’s judgment is vacated as to both claims and remanded to determine each right. No award is ordered. The circuit court’s separate disposition of signature objections and an unrelated contract claim stands.
 
 ## Opinion Topology
 
-Roberts delivered the opinion of the Court. Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor, Kagan joined in full on the source of authority and the classification of both advances.
+Roberts delivered the opinion of the Court. Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor, Kagan joined in full on the source of authority and the vacatur and remand on both claims.
 
 ## Holdings
 
@@ -133,14 +133,14 @@ Roberts delivered the opinion of the Court. Stone-Zsela, Scalia, Kennedy, Thomas
 
 Section 101(5)(A) includes contingent and unmatured rights to payment. A genuine debt can therefore depend on a contingency, and even an unconditional loan carries a risk of loss on default. *Butner* supplies the rule that bankruptcy ordinarily respects the interests created outside it. *Travelers* applies that principle to claim allowance. A uniform federal checklist might compare the same terms in many cases, but §105(a) authorizes measures to carry out the Code. It provides no ground for displacing the law §502(b)(1) makes applicable. Equitable subordination under §510(c) changes an allowed claim’s distribution priority on a supported, claim-specific equitable ground after notice and a hearing. *Noland* enforces that distinction between a statutory distribution rule and judicial reprioritization. Here the court must first determine what the investor acquired.
 
-**Both agreements placed Grossman’s advances at the risk of the venture under Texas law.** *Arch Petroleum* looks to the substance of the investment. The writing for $200,000 contemplated repayment, evidence supporting a creditor relationship. But repayment was to come from equity placements, the return included a one-percent production royalty, and the writing provided neither conventional interest nor a fixed maturity. Taken together, the terms tied the investor’s right to a return to the fortunes of the enterprise. The separate $150,000 agreement also promised repayment from equity placements and a one-percent production royalty, without conventional interest or a fixed maturity. It likewise gave Grossman an interest in the venture. The Fifth Circuit properly restored equity treatment on each proof under Texas law.
+**Texas law determines whether either of Grossman’s advances bought only equity.** The equity-placement repayment terms, one-percent production royalty and absence of conventional interest or a fixed maturity in each agreement do not establish that either advance bought only equity. For each agreement Texas law governs whether the repayment promise created a creditor’s right, even if contingent, and what independent rights the royalty conferred. Only rights shown to be equity receive equity treatment.
 
 ## Precedent Treatment
 
 - *Butner v. United States*, 440 U.S. 48 (1979), supplies the ordinary rule that the legal interests a claimant brings into bankruptcy are determined by applicable nonbankruptcy law unless federal law displaces it.
 - *Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.*, 549 U.S. 443 (2007), applies that rule on objection to a proof of claim and requires a statutory basis to disallow an otherwise enforceable obligation. It governs identification of the asserted debt here.
 - *United States v. Noland*, 517 U.S. 535 (1996), limits the use of equitable subordination to alter statutory priorities. Its distinct remedy presupposes an allowed claim whose priority is to be changed.
-- *Arch Petroleum, Inc. v. Sharp*, 958 S.W.2d 475 (Tex. App. 1997), supplies the Texas inquiry into whether the agreed return represents creditor recourse or a capital investment exposed to the enterprise’s fortunes.
+- *Arch Petroleum, Inc. v. Sharp*, 958 S.W.2d 475 (Tex. App. 1997), construed a franchise-tax definition. Its note 3 supplies no controlling contract test.
 
 ## Law After Decision
 
@@ -152,7 +152,7 @@ None.
 
 ## Procedure After Action
 
-The bankruptcy court proceeds with administration under the plan. The Fifth Circuit’s restoration of equity treatment on claims 164 and 171 is conclusive as to their character. Grossman participates in any distribution on these interests according to the provisions for equity.
+The Fifth Circuit’s judgment is vacated as to claims 164 and 171 and the case is remanded to determine each right, allow any proved debt subject to preserved objections and estimate under §502(c)(1) if required. No award is ordered. The separate signature objections and unrelated contract claim remain outside this review.
 
 ## Source Notes
 

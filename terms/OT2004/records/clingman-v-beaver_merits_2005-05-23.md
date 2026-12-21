@@ -74,7 +74,7 @@ STONE-ZSELA, C. J., delivered the opinion of the Court, unanimous as to Part I a
 
 ### The continued-registration exclusion lacks sufficient justification
 
-**Holding and operative rule:** Oklahoma may not exclude an otherwise qualified voter from a consenting party's primary solely because the voter retains another party registration when the State has not shown a sufficient regulatory need for that exclusion. On this record the burden is substantial but not severe, and the categorical disaffiliation condition fails contextual review without automatic strict scrutiny.
+**Holding and operative rule:** Oklahoma substantially burdens the qualified party and its otherwise eligible invitees by making surrender of another party registration a condition of accepting the invitation. The burden falls short of severe. Oklahoma has not demonstrated a substantial relationship between that categorical condition and its important interests in party identity, continuity and orderly nominations. The potential to change a close result does not establish disruption. Oklahoma may not exclude these voters solely for retaining their registration.
 
 **Authority:** Part II, joined by Stone-Zsela, Stevens, Kennedy, Souter and Ginsburg, supplies five direct joins.
 
@@ -300,7 +300,7 @@ STONE-ZSELA, C. J., delivered the opinion of the Court, unanimous as to Part I a
 
 ### The continued-registration exclusion lacks sufficient justification
 
-**Holding and operative rule:** Oklahoma may not exclude an otherwise qualified voter from a consenting party's primary solely because the voter retains another party registration when the State has not shown a sufficient regulatory need for that exclusion. On this record the burden is substantial but not severe, and the categorical disaffiliation condition fails contextual review without automatic strict scrutiny.
+**Holding and operative rule:** Oklahoma substantially burdens the qualified party and its otherwise eligible invitees by making surrender of another party registration a condition of accepting the invitation. The burden falls short of severe. Oklahoma has not demonstrated a substantial relationship between that categorical condition and its important interests in party identity, continuity and orderly nominations. The potential to change a close result does not establish disruption. Oklahoma may not exclude these voters solely for retaining their registration.
 
 **Authority:** Part II, joined by Stone-Zsela, Stevens, Kennedy, Souter and Ginsburg, supplies five direct joins.
 

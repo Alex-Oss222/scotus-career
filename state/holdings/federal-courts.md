@@ -113,7 +113,7 @@ For the other questions in this decision, see Criminal Procedure — Court-emplo
 **Docket or dockets:** Nos. 95-966 and 95-977.
 **Decided:** December 10, 1996.
 
-For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, decided December 10, 1996, see Federal Taxation - Income exclusions and erroneous refunds (These noncompensatory punitive receipts are taxable; Receipt of the refund checks starts the children's recovery period).
+For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, decided December 10, 1996, see Federal Taxation - Income exclusions and erroneous refunds (These noncompensatory punitive receipts are taxable; Issue and mailing do not start the erroneous-refund period).
 
 ##### The Government's appeal in the father's action was timely
 

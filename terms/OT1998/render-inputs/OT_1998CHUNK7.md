@@ -558,7 +558,7 @@ The challenged provisions and record appear in [Russell v. Burris, 146 F.3d 563]
 <!-- source-record: bank_of_america_v_203_north_lasalle_merits_1999-05-03.md -->
 ## Event
 
-Bank of America National Trust & Savings Ass’n v. 203 North LaSalle Street Partnership, No. 97-1418. Argued November 2, 1998; decided May 3, 1999. On writ of certiorari to the Seventh Circuit, 126 F.3d 955. The question is whether a plan may reserve to old equity the opportunity to contribute new capital and obtain reorganized ownership over an impaired, unpaid senior class's objection. The Bank preserves that absolute-priority objection but does not challenge the property valuation or other confirmation findings, appeal the refusal to terminate proposal exclusivity, or seek review of claim classification.
+Bank of America National Trust & Savings Ass’n v. 203 North LaSalle Street Partnership, No. 97-1418. Argued November 2, 1998; decided May 3, 1999. On writ of certiorari to the Seventh Circuit, 126 F.3d 955. The question is whether a plan may reserve to old equity the opportunity to contribute new capital and obtain reorganized ownership when an impaired, unpaid senior class has not accepted the plan. The Bank preserves that absolute-priority objection but does not challenge the property valuation or other confirmation findings, appeal the refusal to terminate proposal exclusivity, or seek review of claim classification.
 
 ## Participation
 
@@ -586,7 +586,7 @@ Justice Kennedy delivers the Opinion of the Court, joined in full by Chief Justi
 
 ### Old equity cannot reserve this valuable investment opportunity because of its former ownership
 
-**Holding and operative rule:** When an impaired senior unsecured class objects and is not paid in full, §1129(b)(2)(B)(ii) forbids a plan from reserving to old equity alone the opportunity to contribute new capital and acquire reorganized ownership where old ownership supplies that exclusive eligibility. The opportunity is property received under the plan on account of the old interest, even when the proposed investment purchases new ownership and the underlying valuations are unchallenged.
+**Holding and operative rule:** When an impaired senior unsecured class has not accepted the plan and the plan fails §1129(b)(2)(B)(i)'s full-value requirement, §1129(b)(2)(B)(ii) forbids a plan from reserving to old equity alone the opportunity to contribute new capital and acquire reorganized ownership where old ownership supplies that exclusive eligibility. The opportunity is property received under the plan on account of the old interest, even when the proposed investment purchases new ownership and the underlying valuations are unchallenged.
 
 **Authority:** Kennedy's Opinion of the Court is joined by Stone-Zsela, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, eight votes for the complete rule, application, reservations and remand.
 

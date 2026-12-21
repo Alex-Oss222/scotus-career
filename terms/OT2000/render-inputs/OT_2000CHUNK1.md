@@ -661,7 +661,7 @@ Section 1125(13) forbids spending beyond available fund revenue. If revenue cann
 - **Nixon v. Shrink Missouri Government PAC:** Applies that same standard to actual influence evidence and operational capacity; its result supplies no automatic approval of this amount.
 - **Buckley v. Valeo:** Preserves the contribution/expenditure distinction and lawful voluntary public financing with participant conditions; independent advocacy is not reclassified as a contribution.
 - **Day v. Holahan:** Preserves its judgment and actual vote-supported propositions while distinguishing Maine's capped, qualified mechanism. Neither its four-Justice burden rationale nor Stone-Zsela's separate position becomes controlling by aggregation.
-- **Reform Party of the United States v. Federal Election Commission:** Applies the absence of an automatic entitlement to public-funding parity while retaining review of actual exclusion or suppression.
+- **National Committee of the Reform Party of the United States of America v. Democratic National Committee, March 17, 1999:** Rejects a claim to equal public financing based solely on unequal resources and leaves practical suppression and discriminatory administration open to proof.
 
 ## Law After Decision
 

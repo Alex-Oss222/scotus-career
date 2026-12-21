@@ -642,13 +642,15 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 
 **Proposition-level authority:** O'Connor's Part II, joined by all seven other Associate Justices; eight rationale joins. Stone-Zsela joins the judgment only.
 
-**Material application:** Section 5811 taxes transfers at $200, or $5 for an any-other-weapon under §5845(e), payable by the transferor; §5821 taxes making at $200, payable by the maker, subject to applicable exemptions not established here. Under §5841 the transferor registers a transferred firearm to the transferee. Sections 5812 and 5822 require advance approval and denial if the transfer, receipt or possession, or making or possession, respectively, would violate law. Section 5861(d) concerns registration to the possessor, not a universal late-application duty.
+**Material application:** Section 5811 taxes transfers at $200, or $5 for an any-other-weapon under §5845(e), payable by the transferor; §5821 taxes making at $200, payable by the maker, subject to applicable exemptions not established here. Under §5841 the transferor registers a transferred firearm to the transferee. Sections 5812 and 5822 require advance approval. Section 5812(a) requires denial if transfer, receipt or possession would place the transferee in violation of law. Section 5822 requires denial if making or possession would place the maker in violation of law. Section 5861(d) concerns registration to the possessor, not a universal late-application duty.
 
 **Limits and questions not reached:** No unlawful-registration-impossibility predicate, refused application or exemption is established; no remand to construct that different claim is ordered. An additional commerce ground is unnecessary.
 
 **Operative remedy or transition:** The three §5861(d) convictions remain affirmed; no further proceedings follow from the power objection.
 
 **Treatment of earlier authority:** Sonzinsky sustains genuine taxation and supporting registration despite regulatory effects; Miller rejects the presented general police-power objection; Freed explains lawful-transfer registration without deciding later §922(o). Staples's knowledge requirement remains distinct.
+
+**Later-authority backlinks:** United States v. Wright, October 5, 1998, Eleventh Circuit No. 95-8397, applies this rule to the pipe-bomb registration count. See Constitutional Structure. Legal impossibility remains open.
 
 ### Export-transit insurance
 
@@ -777,9 +779,9 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 
 **Treatment of earlier authority:** Schleier's receipt-specific causal rule is extended to this wholly punitive Kansas award, without pretending its reserved question was already decided. Burke's fractured judgment remains without a general controlling statutory rationale.
 
-##### Receipt of the refund checks starts the children's recovery period
+##### Issue and mailing do not start the erroneous-refund period
 
-**Holding:** For these refund checks, a refund is made for §§6532(b) and 7405(b) when the taxpayers receive payment, rather than when the Government merely writes or mails the checks. Receipt on July 9, 1990 makes the recovery actions filed July 9, 1992 timely under the two-year period.
+**Holding:** Under §§6532(b) and 7405(b), the ordinary two-year period starts upon payment, no earlier here than delivery of the refund checks. Allowance, issuance and mailing do not suffice. The children received the checks on July 9, 1990. The Government sued on July 9, 1992, in time even on the earliest possible date. The Court need not decide whether payment occurred on delivery or later upon clearance.
 
 **Proposition-level authority:** Stevens's Part III, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six Justices. The three tax dissenters do not reach this defense.
 
@@ -787,7 +789,7 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 
 **Operative remedy or transition:** Affirm both dockets, 6-3: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. All nine find the father's appeal timely; only the six tax-majority Justices reach the children's refund defense. No amount, additional recovery or required recomputation is ordered.
 
-**Treatment of earlier authority:** Wurts's payment-and-recovery reasoning is applied to the receipt question it did not itself decide; administrative allowance remains distinct from payment.
+**Treatment of earlier authority:** Wurts distinguishes administrative allowance from payment. It does not choose between delivery and clearance.
 
 ### Refund limitations and equitable tolling
 
@@ -923,7 +925,7 @@ For the review of Commerce’s classification in these consolidated cases, see [
 
 ##### The calculation retains its exceptions and timing conditions
 
-**Holding:** For an unpaid-loss reserve for an accident year before 1986, strengthening equals the excess of the reserve at the end of the taxable year beginning in 1986 over the preceding year-end reserve reduced by attributable claims and loss-adjustment payments during that 1986-beginning year; the amount by which that reserve is reduced as a result of reinsurance ceded in that year counts as a loss payment. Subject to the exceptions and timing conditions below, net strengthening is excluded from the fresh start and treated as occurring in the first taxable year beginning after December 31, 1986, without an additional requirement of unreasonable reserves or taxpayer discretion.
+**Holding:** For each pre-1986 accident-year reserve by business line, compute the change for each taxable year beginning in 1986. Subtract from the closing reserve the preceding closing reserve reduced by attributable claims and loss-adjustment payments. Treat reductions for reinsurance ceded that year as payments. Apply the exceptions and timing rules below. Combine the changes for that reserve. A decrease is weakening. An increase is strengthening, capped at the reserve including undiscounted strengthening at the end of the last taxable year beginning before 1987. Strengthening receives no fresh start and is treated as occurring in the first taxable year beginning after December 31, 1986. For that year include only the positive excess of weighted strengthening over weighted weakening across all applicable reserves. Weight each amount by one minus its applicable discount factor under §1.846-3(b). No separate finding of unreasonableness or discretion is required.
 
 **Proposition-level authority:** Souter's Part III, joined by all eight other Justices, controls the rule's application and limits.
 
@@ -1082,8 +1084,6 @@ For the other questions in Jefferson County v. Acker, decided 1999-06-21, at the
 **Proposition-level authority:** Chief Justice Stone-Zsela's unanimous opinion of the Court, Parts I–V.
 
 **Limits and questions not reached:** No exact refund, replacement assessment, severability ruling or particular taxpayer's satisfaction of payment and preservation conditions is decided. Ordinary valid preclusion and genuinely equivalent compensatory taxes remain possible under their own prerequisites. The Court does not reopen otherwise binding judgments or decide a new federal damages action.
-
-The Court determines no exact refund, replacement assessment, severability result or taxpayer's satisfaction of payment and preservation conditions. It does not reopen binding judgments or decide a new federal damages action.
 
 **Operative remedy or transition:** Reverse and remand for constitutionally adequate relief through lawful state mechanisms; the conditional backward-looking duty and independent prohibition on withdrawing a held-out postpayment remedy remain distinct.
 
@@ -1440,7 +1440,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 ##### Whether the actual receipt trades possess economic substance and sufficient business purpose
 
-**Holding:** The established purchase of Royal Dutch American Depository Receipts, acquisition of the dividend entitlement and resale must be recognized under the applicable income, capital-loss and foreign-tax-credit provisions: its actual return, acquired economic rights and market exposure establish economic substance and sufficient business purpose despite its tax objective. Substantive-sham scrutiny remains available, but tax motivation, rapid resale and the reduction of avoidable risk do not by themselves defeat recognition of this demonstrated arrangement.
+**Holding:** The established purchase of Royal Dutch American Depository Receipts, acquisition of the dividend entitlement and resale must be recognized under the applicable income, capital-loss and foreign-tax-credit provisions: its actual return, acquired economic rights and market exposure establish economic substance and sufficient business purpose despite its tax objective. Profit is computed by assuming the disputed credit cannot itself establish a business purpose. What the taxpayer could expect to retain after foreign charges and before United States tax benefits bears on that question, without imposing a minimum return. Here the purchased dividend right, actual trading exposure and return before income taxes together support the inference that Compaq sought the trading spread. Substantive-sham scrutiny remains available, but tax motivation, rapid resale and the reduction of avoidable risk do not by themselves defeat recognition of this demonstrated arrangement.
 
 **Proposition-level authority:** Part II of Stevens's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer, supplies nine votes for the complete bounded holding.
 
@@ -1605,7 +1605,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 ##### The same assessed tax may be collected from independently liable general partners
 
-**Holding:** A timely assessment of a partnership's employment tax preserves the statutory collection period under § 6502(a) for judicial collection of that tax from general partners independently liable for the same debt under state law; the Code does not require duplicate assessments solely because collection is sought from those partners. The Government must establish the timely assessed obligation and amount, the applicable basis of each partner's liability and the requirements of the collection proceeding, so the absence of a second assessment alone cannot defeat these bankruptcy claims.
+**Holding:** A timely assessment of a partnership's employment tax preserves the statutory collection period under § 6502(a) for judicial collection of that tax from general partners independently liable for the same debt under state law; the Code does not require duplicate assessments solely because collection is sought from those partners. The Government must establish the timely assessed obligation and amount, the applicable basis of each partner's liability and the requirements of the collection proceeding, so the absence of a second assessment alone cannot defeat these bankruptcy claims. This requirement preserves applicable presumptions and the allocation of proof under the law governing each issue. Bankruptcy alone shifts no ultimate burden of persuasion.
 
 **Proposition-level authority:** Breyer's opinion for the unanimous Court, joined in full by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg, controls the assessment rule and reversal.
 
@@ -1785,7 +1785,7 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 
 ##### How must the court separate, protect and order production of the papers covered by the tax summons?
 
-**Holding:** The taxpayer must substantiate protection document by document and, where practicable, passage by passage. The court must order production of segregable business material, may inspect disputed passages privately and may allow supported redactions. For qualifying work, disclosure waives protection if made to an adversary or if it materially increased an adversary’s access. To obtain unwaived ordinary work product, the IRS must show substantial need and inability to obtain its substantial equivalent without undue hardship. An order for production must protect counsel’s litigation impressions, conclusions, opinions and legal theories.
+**Holding:** The taxpayer must substantiate protection document by document and, where practicable, passage by passage. The court must order production of segregable business material, may inspect disputed passages privately and may allow supported redactions. For qualifying work, disclosure waives protection if made to an adversary or if it materially increased an adversary’s access. To obtain unwaived ordinary work product, the IRS must show substantial need and inability to obtain its substantial equivalent without undue hardship. When ordering disclosure of otherwise protected material under Rule 26(b)(3)(A), the court must shield the mental impressions, conclusions, opinions and legal theories of the party’s attorney or other representative concerning the litigation.
 
 **Proposition-level authority:** The same six Justices joined Part II of Breyer’s opinion.
 
@@ -1831,7 +1831,7 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 
 ##### Which workers the full-time rule excludes from the student exception
 
-**Holding:** Treasury may exclude the services of employees the employer considers full time and those whose normal schedule is at least forty hours a week regardless of the employer’s designation. Clinical work can be educational and still fall within the exclusion. For workers outside this rule, the remaining criteria for service incidental to study govern.
+**Holding:** Treasury may exclude an employee’s services from the student exception if the employee is full time under the employer’s standards and practices or normally works a schedule of at least forty hours a week regardless of designation. Clinical services performed as part of the job count even when educational. For others, apply the remaining criteria for service incidental to study. In measuring the normal schedule, disregard academic breaks and increases due to work demands unforeseen at the term’s start. Reevaluate full-time status for the rest of the term upon a change of position.
 
 **Proposition-level authority:** The same eight Justices joined Breyer’s classification holding.
 

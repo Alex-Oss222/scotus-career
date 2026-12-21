@@ -24,14 +24,14 @@ The judgments of the Tenth Circuit are affirmed.
 | No. 95-966, children's erroneous-refund actions | Affirm, 6–3 | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer | O'Connor, Scalia, Thomas would reverse on taxability | Punitive receipts remain taxable; the recovery actions are timely. |
 | No. 95-977, father's refund action | Affirm, 6–3 | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer | O'Connor, Scalia, Thomas would reverse on taxability | Denial of the exclusion stands after rejection of the appellate-timeliness objection. |
 
-All nine find the Government's appeal timely. Six adopt the receipt trigger for the children's recovery actions; the three tax dissenters do not reach that defense and do not endorse mailing as its trigger. No tax amount, additional recovery, new factual remand or compulsory computation is ordered.
+All nine find the Government's appeal timely. Six hold that payment starts the period for the children's recovery actions and that issue and mailing do not; the three tax dissenters do not reach that defense and do not endorse mailing as its trigger. No tax amount, additional recovery, new factual remand or compulsory computation is ordered.
 
 ## Opinion Topology
 
 | Writing | Author | Joined by | Scope and judgment relationship |
 |---|---|---|---|
 | Opinion of the Court, Part I | Stevens | Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Father's appeal is timely; all nine reach its tax merits. |
-| Opinion of the Court, Parts II–III and mandate | Stevens | Stone-Zsela, Kennedy, Souter, Ginsburg, Breyer | Tax inclusion, children's receipt rule and affirmance of both judgments. |
+| Opinion of the Court, Parts II–III and mandate | Stevens | Stone-Zsela, Kennedy, Souter, Ginsburg, Breyer | Tax inclusion, children's refund-period rule and affirmance of both judgments. |
 | Dissent as to taxability | O'Connor | Scalia, Thomas | Would exclude the punitive receipts and reverse both judgments; does not reach the children's limitation defense. |
 | Separate dissent as to taxability | Scalia | No other Justice | Joins O'Connor's dissent and adds his health-injury construction. |
 
@@ -57,15 +57,15 @@ All nine find the Government's appeal timely. Six adopt the receipt trigger for 
 
 **Precedent treatment:** Schleier's receipt-specific causal rule is extended to this wholly punitive Kansas award, without pretending its reserved question was already decided. Burke's fractured judgment remains without a general controlling statutory rationale.
 
-### III. Receipt of the refund checks starts the children's recovery period
+### III. Issue and mailing do not start the erroneous-refund period
 
-**Holding and operative rule:** For these refund checks, a refund is made for §§6532(b) and 7405(b) when the taxpayers receive payment, rather than when the Government merely writes or mails the checks. Receipt on July 9, 1990 makes the recovery actions filed July 9, 1992 timely under the two-year period.
+**Holding and operative rule:** Under §§6532(b) and 7405(b), the ordinary two-year period starts upon payment, no earlier here than delivery of the refund checks. Allowance, issuance and mailing do not suffice. The children received the checks on July 9, 1990. The Government sued on July 9, 1992, in time even on the earliest possible date. The Court need not decide whether payment occurred on delivery or later upon clearance.
 
 **Authority:** Part III of Stevens's Opinion of the Court, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six direct joins. O'Connor, Scalia and Thomas do not reach the children's limitation defense.
 
-**Controlling explanation:** The Court holds that delivery of the mistaken payment connects the refund to the Government's enforceable recovery claim. Wurts distinguishes payment from administrative allowance and explains why an allowance does not itself begin the period for recovering money. A written or mailed check has not necessarily delivered the benefit to its recipient. The traditional mistaken-payment action likewise rests on receipt of that benefit. A postmark might offer convenient evidence, but convenience does not replace the statutory connection between making and recovering a refund. The children conceded receipt on July 9; the suits were brought exactly two years later. July 6 is the check-writing date, not an established mailing date. The Court adopts the receipt rule for these checks without announcing equitable tolling, a new deadline exception or a rule for every other payment mechanism.
+**Controlling explanation:** The Court holds that the two-year erroneous-refund period starts upon payment, no earlier here than delivery of the checks, and that allowance, issuance and mailing do not suffice. Wurts distinguishes payment from administrative allowance and explains why an allowance does not itself begin the period for recovering money. A written or mailed check has not necessarily delivered the benefit to its recipient. The traditional mistaken-payment action likewise rests on receipt of that benefit. A postmark might offer convenient evidence, but convenience does not replace the statutory connection between making and recovering a refund. The children conceded receipt on July 9; the suits were brought exactly two years later, in time even on the earliest possible date of payment. The Court need not decide whether payment occurred on delivery or later upon clearance. July 6 is the check-writing date, not an established mailing date. The Court adopts this rule for these checks without announcing equitable tolling, a new deadline exception or a rule for every other payment mechanism.
 
-**Precedent treatment:** Wurts's payment-and-recovery reasoning is applied to the receipt question it did not itself decide; administrative allowance remains distinct from payment.
+**Precedent treatment:** Wurts distinguishes administrative allowance from payment. It does not choose between delivery and clearance.
 
 ## Precedent Treatment
 
@@ -78,7 +78,7 @@ All nine find the Government's appeal timely. Six adopt the receipt trigger for 
 
 ## Law After Decision
 
-Effective December 10, 1996, the former exclusion does not cover punitive receipts having the noncompensatory character established here. The receipt-specific rule develops Schleier without adopting Burke's noncontrolling rationales. For the checks at issue, receipt starts the two-year erroneous-refund recovery period. Actual civil finality governs the father's appeal without any general restart rule. Compensatory damages, mixed allocations, different payment mechanisms and later statutory texts retain their separate questions.
+Effective December 10, 1996, the former exclusion does not cover punitive receipts having the noncompensatory character established here. The receipt-specific rule develops Schleier without adopting Burke's noncontrolling rationales. For the checks at issue, payment, no earlier than delivery, starts the two-year erroneous-refund recovery period; allowance, issuance and mailing do not. Actual civil finality governs the father's appeal without any general restart rule. Compensatory damages, mixed allocations, different payment mechanisms and later statutory texts retain their separate questions.
 
 ## Separate Writings
 

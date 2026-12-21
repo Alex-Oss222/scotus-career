@@ -25,7 +25,7 @@ All nine Justices participated at argument and decision: Stone-Zsela, Stevens, O
 
 ## Entering law and record scope
 
-Exact entries: **Notice-date selection of the Tax Court refund lookback** (Lundy, January 17, 1996); **Tax-refund filing and payment limits do not permit incapacity tolling** (Brockamp, February 18, 1997). Lundy separates the selecting claim and payment window but its Tax Court hypothetical is not this actual-return suit. Brockamp preserves both an independent amount ceiling and the genuine-deposit question. Sections 6513(b)(1)–(2), 6511(b)(2)(A), 31, 6151 and 6315 govern the specified remittances.
+Exact entries: **Notice-date selection of the Tax Court refund lookback** (Lundy, January 17, 1996); **No nonstatutory incapacity tolling under §6511** (Brockamp, February 18, 1997). Lundy separates the selecting claim and payment window but its Tax Court hypothetical is not this actual-return suit. Brockamp preserves both an independent amount ceiling and the genuine-deposit question. Sections 6513(b)(1)–(2), 6511(b)(2)(A), 31, 6151 and 6315 govern the specified remittances.
 
 Authority is the underlying holdings and effective current-term Records copied in the EARLY entering-law slice and the frozen entering neutral state through February 14, 2000. Same-day independent matters retain their common baseline. The readiness receipt supersedes obsolete mechanical-packet placeholders. No later law, modern rule amendment or new material factual premise is used.
 
