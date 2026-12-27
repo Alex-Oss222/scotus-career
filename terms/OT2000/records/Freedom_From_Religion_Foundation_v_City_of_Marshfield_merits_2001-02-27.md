@@ -1,11 +1,11 @@
 **Case and dockets:** Freedom From Religion Foundation, Inc. v. City of Marshfield; Seventh Circuit No. 99-1639, 203 F.3d 487; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-02-27; October Term 2000, chunk 3.
-**Result:** Affirmed, 6–3; corrective remand under the unified attribution-and-function inquiry, preserving the genuine conveyance and private expression.
+**Result:** Affirmed, 6–3; corrective remand to end the City's continuing municipal presentation, preserving the genuine conveyance and private expression.
 **Version / lineage:** Original decision.
 
 ## Event, chronology, and entering law
 
-The Seventh Circuit vacated defense summary judgment and remanded, reported at 203 F.3d 487. Its February 4, 2000 decision and March 20 amendment precede this granted merits submission; the October 1, 1999 argument was below. The February 27, 2001 decision date is the authorized organizational schedule. The separate granted-merits submission premise establishes ordinary notice and full merits briefing under Engine section 14; it adds no oral-argument date or new historical Supreme Court event. Entering law is the MIDDLE_RELIGION_SPEECH, MIDDLE_CURRENT and MIDDLE_PUBLIC_POSITIONS slices with the neutral refresh. Agostini governs attribution, Pinette and Chabad preserve genuinely private expression, Robinson distinguishes official identification, and Brentwood requires actual governmental responsibility. The public February 21 supplement changes none of those predicates. Uncoordinated same-day decisions share the earlier baseline.
+The Seventh Circuit vacated defense summary judgment and remanded, reported at 203 F.3d 487. Its February 4, 2000 decision and March 20 amendment precede this granted merits submission; the October 1, 1999 argument was below. The February 27, 2001 decision date is the authorized organizational schedule. The separate granted-merits submission premise establishes ordinary notice and full merits briefing under Engine section 14; it adds no oral-argument date or new historical Supreme Court event. Entering law is the MIDDLE_RELIGION_SPEECH, MIDDLE_CURRENT and MIDDLE_PUBLIC_POSITIONS slices with the neutral refresh. Agostini declines to make Lemon's considerations a mandatory test, Pinette and Chabad preserve genuinely private expression, Robinson distinguishes official identification, and Brentwood requires actual governmental responsibility. The public February 21 supplement changes none of those predicates. Uncoordinated same-day decisions share the earlier baseline.
 
 ## Participation and lawful channel
 
@@ -55,7 +55,7 @@ The following approved case-specific supplement is copied mechanically from the 
 
 ## Public action and judgment
 
-The Court affirms the corrective remand and specifies the governing attribution inquiry and limits of relief.
+The Court affirms the corrective remand and specifies the governing rule on continuing municipal presentation and the limits of relief.
 
 **Affirmed, 6–3.**
 
@@ -85,7 +85,7 @@ Final compatibility preserves every frozen Associate position. Stevens, O'Connor
 
 **Authority:** Chief Justice Stone-Zsela's opinion is joined in full by Stevens, O'Connor, Souter, Ginsburg and Breyer. Those six directly adopt both this application and the remedy in Holding II.
 
-**Controlling explanation:** Agostini requires identification of the governmental act and its function. It retains Lemon through a unified inquiry: governing specific prohibitions and distinct doctrines apply first, established permissible relationships retain their scope, and residual questions turn on actual attribution and function. Purpose, effects and institutional relationships are evidence within that inquiry; independent former prongs do not supply a different test.
+**Controlling explanation:** A genuine fair-price conveyance ends public ownership and ordinarily ends governmental speech. What remains reviewable is a municipality's retained administration of the site as a single public religious presentation, which differs from adjacency to a private parcel or a viewer's mistaken attribution; the proved continuing presentation, not similarity or visibility, is the violation. Agostini declines to make Lemon's purpose, effect and entanglement considerations a mandatory test for every claim; purpose, effects and institutional relationships are evidence only where they bear on whether the City itself continues to present the message.
 
 The act here is the City's continuing presentation of its own park as an integrated setting for this religious centerpiece. The parties' stipulation establishes that the Fund, not the City, maintains and lights its parcel. The fair-price, lawful sale is real; the public-use covenant has not been shown to have been enforced. Those facts materially favor private attribution. They do not resolve the separate significance of the City's continued surrounding presentation, retained park dedication and lack of intelligible differentiation. No single feature, including the covenant, establishes the violation by itself.
 
@@ -97,14 +97,14 @@ Pinette and Chabad protect genuinely private expression and reject attribution f
 
 **Authority:** The same six Justices directly join the Court's remedial holding and affirmance.
 
-**Controlling explanation:** Agostini ties the cure to the governmental function that violates the Constitution; Pinette protects the private religious expression that remains outside that function. The existing disclaimer is on Fund property and the record establishes no completed separation. The lower court may require accurate boundaries and clear attribution on municipal land, but cannot assume power to install a replacement sign on the Fund's parcel or compel the Fund to change its message. A disclaimer succeeds only when the City's actual presentation supports it.
+**Controlling explanation:** The cure is tied to the proved governmental presentation that violates the Constitution; Pinette protects the private religious expression that remains outside that presentation. The existing disclaimer is on Fund property and the record establishes no completed separation. The lower court may require accurate boundaries and clear attribution on municipal land, but cannot assume power to install a replacement sign on the Fund's parcel or compel the Fund to change its message. A disclaimer succeeds only when the City's actual presentation supports it.
 
 The final design, placement and lawful treatment of the retained-use arrangement require site and property details for implementation. Those are remedial tasks under the announced rule, not a reopening of the stipulated private maintenance and lighting. No particular fence, cancellation of the covenant, physical removal, relocation or destruction is necessary as a categorical condition. An equally effective lawful separation may suffice. The Court affirms corrective proceedings under that standard rather than endorsing the lower court's independent endorsement prong or a universal two-condition rule for all divestitures.
 
 ## Precedent treatment
 
-- Agostini v. Felton: applies the unified governmental-act and function inquiry to an unresolved monument divestiture; its distinct doctrines and established permissible relationships retain their actual scope.
-- Lemon v. Kurtzman: remains governing as modified by Agostini; its former independent prongs are not revived.
+- Agostini v. Felton: declines to treat Lemon's considerations as a test every claim must satisfy; the divestiture is decided under the specific rules on governmental religious presentation and private expression.
+- Lemon v. Kurtzman: its considerations are evidence where material to continuing municipal presentation, not independent prongs or a mandatory sequence.
 - Capitol Square Review and Advisory Board v. Pinette: preserves genuine private religious access and limits the cure; neither categorical forum immunity nor attribution from proximity follows.
 - Chabad-Lubavitch of Georgia v. Miller: preserves contextual private-expression protection; interior or adjacent public location alone is insufficient.
 - Robinson v. City of Edmond: applies the distinction between official institutional presentation and private expression without converting its seal holding into a categorical monument rule.
@@ -112,9 +112,9 @@ The final design, placement and lawful treatment of the retained-use arrangement
 
 ## Law after decision and continuity
 
-Effective February 27, 2001, the unified Establishment Clause inquiry has a controlling divestiture application: formal and operational private ownership cannot alone cure continuing municipal presentation of a religious message, while proximity, religious content or possible confusion alone cannot establish that presentation. Relief must end the proved governmental function through lawful, effective separation and preserve private expression. No general sale, wall, disclaimer or removal prerequisite applies to every monument.
+Effective February 27, 2001, the controlling divestiture rule is that a genuine private conveyance is recognized, but formal and operational private ownership cannot alone cure a proved continuing municipal presentation or integration of a religious message, while proximity, religious content or possible confusion alone cannot establish that presentation. Relief must end the proved governmental function through lawful, effective separation and preserve private expression. No general sale, wall, disclaimer or removal prerequisite applies to every monument.
 
-**Justice Scalia, joined by Kennedy and Thomas, dissenting.** The genuine conveyance, actual private maintenance and lighting, and absence of asserted covenant enforcement establish private operation on this stipulated record. Pinette and Chabad protect that expression; Agostini and Brentwood require a governmental act, not an association drawn from visual continuity or ordinary public access. Robinson concerned an actual official emblem, which this privately operated parcel is not. The dissent regards the surrounding public park's continued operation as insufficient to turn the Fund's message into the City's. It would reverse and restore defense summary judgment without a new factual hearing or disclaimer prerequisite. Its conclusion does not protect a future sham transfer, actual governmental adoption or enforcement directing religious operation.
+**Justice Scalia, joined by Kennedy and Thomas, dissenting.** The genuine conveyance, actual private maintenance and lighting, and absence of asserted covenant enforcement establish private operation on this stipulated record. Pinette and Chabad protect that expression; Brentwood requires a governmental act, not an association drawn from visual continuity or ordinary public access. Robinson concerned an actual official emblem, which this privately operated parcel is not. The dissent regards the surrounding public park's continued operation as insufficient to turn the Fund's message into the City's. It would reverse and restore defense summary judgment without a new factual hearing or disclaimer prerequisite. Its conclusion does not protect a future sham transfer, actual governmental adoption or enforcement directing religious operation.
 
 The case returns for corrective proceedings applying the Court's attribution rule and lawful-remedy limits. The genuine transfer remains effective, the stipulated private upkeep facts remain fixed, and the lower court determines implementation details needed to end the City's continuing presentation.
 
@@ -167,7 +167,7 @@ Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Soute
 
 ## Public Action
 
-The Court affirms the corrective remand and specifies the governing attribution inquiry and limits of relief.
+The Court affirms the corrective remand and specifies the governing rule on continuing municipal presentation and the limits of relief.
 
 ## Judgment & Remedy
 
@@ -193,7 +193,7 @@ The Seventh Circuit's vacatur of defense summary judgment and remand stand. The 
 
 **Authority:** Chief Justice Stone-Zsela's opinion is joined in full by Stevens, O'Connor, Souter, Ginsburg and Breyer. Those six directly adopt both this application and the remedy in Holding II.
 
-**Controlling explanation:** Agostini requires identification of the governmental act and its function. It retains Lemon through a unified inquiry: governing specific prohibitions and distinct doctrines apply first, established permissible relationships retain their scope, and residual questions turn on actual attribution and function. Purpose, effects and institutional relationships are evidence within that inquiry; independent former prongs do not supply a different test.
+**Controlling explanation:** A genuine fair-price conveyance ends public ownership and ordinarily ends governmental speech. What remains reviewable is a municipality's retained administration of the site as a single public religious presentation, which differs from adjacency to a private parcel or a viewer's mistaken attribution; the proved continuing presentation, not similarity or visibility, is the violation. Agostini declines to make Lemon's purpose, effect and entanglement considerations a mandatory test for every claim; purpose, effects and institutional relationships are evidence only where they bear on whether the City itself continues to present the message.
 
 The act here is the City's continuing presentation of its own park as an integrated setting for this religious centerpiece. The parties' stipulation establishes that the Fund, not the City, maintains and lights its parcel. The fair-price, lawful sale is real; the public-use covenant has not been shown to have been enforced. Those facts materially favor private attribution. They do not resolve the separate significance of the City's continued surrounding presentation, retained park dedication and lack of intelligible differentiation. No single feature, including the covenant, establishes the violation by itself.
 
@@ -205,14 +205,14 @@ Pinette and Chabad protect genuinely private expression and reject attribution f
 
 **Authority:** The same six Justices directly join the Court's remedial holding and affirmance.
 
-**Controlling explanation:** Agostini ties the cure to the governmental function that violates the Constitution; Pinette protects the private religious expression that remains outside that function. The existing disclaimer is on Fund property and the record establishes no completed separation. The lower court may require accurate boundaries and clear attribution on municipal land, but cannot assume power to install a replacement sign on the Fund's parcel or compel the Fund to change its message. A disclaimer succeeds only when the City's actual presentation supports it.
+**Controlling explanation:** The cure is tied to the proved governmental presentation that violates the Constitution; Pinette protects the private religious expression that remains outside that presentation. The existing disclaimer is on Fund property and the record establishes no completed separation. The lower court may require accurate boundaries and clear attribution on municipal land, but cannot assume power to install a replacement sign on the Fund's parcel or compel the Fund to change its message. A disclaimer succeeds only when the City's actual presentation supports it.
 
 The final design, placement and lawful treatment of the retained-use arrangement require site and property details for implementation. Those are remedial tasks under the announced rule, not a reopening of the stipulated private maintenance and lighting. No particular fence, cancellation of the covenant, physical removal, relocation or destruction is necessary as a categorical condition. An equally effective lawful separation may suffice. The Court affirms corrective proceedings under that standard rather than endorsing the lower court's independent endorsement prong or a universal two-condition rule for all divestitures.
 
 ## Precedent Treatment
 
-- Agostini v. Felton: applies the unified governmental-act and function inquiry to an unresolved monument divestiture; its distinct doctrines and established permissible relationships retain their actual scope.
-- Lemon v. Kurtzman: remains governing as modified by Agostini; its former independent prongs are not revived.
+- Agostini v. Felton: declines to treat Lemon's considerations as a test every claim must satisfy; the divestiture is decided under the specific rules on governmental religious presentation and private expression.
+- Lemon v. Kurtzman: its considerations are evidence where material to continuing municipal presentation, not independent prongs or a mandatory sequence.
 - Capitol Square Review and Advisory Board v. Pinette: preserves genuine private religious access and limits the cure; neither categorical forum immunity nor attribution from proximity follows.
 - Chabad-Lubavitch of Georgia v. Miller: preserves contextual private-expression protection; interior or adjacent public location alone is insufficient.
 - Robinson v. City of Edmond: applies the distinction between official institutional presentation and private expression without converting its seal holding into a categorical monument rule.
@@ -220,11 +220,11 @@ The final design, placement and lawful treatment of the retained-use arrangement
 
 ## Law After Decision
 
-Effective February 27, 2001, the unified Establishment Clause inquiry has a controlling divestiture application: formal and operational private ownership cannot alone cure continuing municipal presentation of a religious message, while proximity, religious content or possible confusion alone cannot establish that presentation. Relief must end the proved governmental function through lawful, effective separation and preserve private expression. No general sale, wall, disclaimer or removal prerequisite applies to every monument.
+Effective February 27, 2001, the controlling divestiture rule is that a genuine private conveyance is recognized, but formal and operational private ownership cannot alone cure a proved continuing municipal presentation or integration of a religious message, while proximity, religious content or possible confusion alone cannot establish that presentation. Relief must end the proved governmental function through lawful, effective separation and preserve private expression. No general sale, wall, disclaimer or removal prerequisite applies to every monument.
 
 ## Separate Writings
 
-**Justice Scalia, joined by Kennedy and Thomas, dissenting.** The genuine conveyance, actual private maintenance and lighting, and absence of asserted covenant enforcement establish private operation on this stipulated record. Pinette and Chabad protect that expression; Agostini and Brentwood require a governmental act, not an association drawn from visual continuity or ordinary public access. Robinson concerned an actual official emblem, which this privately operated parcel is not. The dissent regards the surrounding public park's continued operation as insufficient to turn the Fund's message into the City's. It would reverse and restore defense summary judgment without a new factual hearing or disclaimer prerequisite. Its conclusion does not protect a future sham transfer, actual governmental adoption or enforcement directing religious operation.
+**Justice Scalia, joined by Kennedy and Thomas, dissenting.** The genuine conveyance, actual private maintenance and lighting, and absence of asserted covenant enforcement establish private operation on this stipulated record. Pinette and Chabad protect that expression; Brentwood requires a governmental act, not an association drawn from visual continuity or ordinary public access. Robinson concerned an actual official emblem, which this privately operated parcel is not. The dissent regards the surrounding public park's continued operation as insufficient to turn the Fund's message into the City's. It would reverse and restore defense summary judgment without a new factual hearing or disclaimer prerequisite. Its conclusion does not protect a future sham transfer, actual governmental adoption or enforcement directing religious operation.
 
 ## Procedure After Action
 

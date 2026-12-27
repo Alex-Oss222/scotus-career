@@ -3070,7 +3070,7 @@ The holding permits the described program; it does not command onsite delivery, 
 
 **Treatment of earlier authority:** Rufo's suitable-tailoring requirement controls implementation and preserves any independently lawful obligation. Its consent-decree rule is not converted into a presumption that this adjudicated injunction contains a voluntary stricter undertaking.
 
-For the Lemon test and the onsite secular-service rule in Holdings I–II, see First Amendment, “Public instruction on religious-school premises,” Agostini, June 23, 1997, Nos. 96-552 and 96-553.
+For the category-specific approach and onsite secular-service rule in Holdings I–II, see First Amendment, “Public instruction on religious-school premises,” Agostini, June 23, 1997, Nos. 96-552 and 96-553.
 
 ### Modification and territorial reach of a contested educational injunction
 
@@ -3128,7 +3128,7 @@ See Federal Courts: Justiciability on [the decree beneficiary’s standing to ch
 
 **Proposition-level authority:** Part II of Stone-Zsela’s opinion for the Court, joined by Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
 
-**Treatment of earlier authority:** Rufo v. Inmates of Suffolk County Jail requires a significant change and tailored adjustment. Agostini v. Felton and Horne v. Flores apply the standard to existing injunctions and preserve an effective remedy for continuing violations.
+**Treatment of earlier authority:** Rufo v. Inmates of Suffolk County Jail requires a significant change and tailored adjustment. Agostini v. Felton and Horne v. Flores apply the standard to existing injunctions and preserve an effective remedy for continuing violations. Freedom From Religion Foundation, Inc. v. City of Marshfield recognizes a genuine private conveyance but preserves review of proved continuing governmental control or integrated public religious presentation. Mere proximity or possible confusion does not suffice, and a transfer of federal land is assessed on the actual retained governmental obligations, designation and control.
 
 ##### Did the judgment of vacatur establish that this transfer cures the violation or that further findings are required?
 
@@ -8643,9 +8643,9 @@ For the likelihood of success on the lewdness and disruption grounds in Easton (
 
 **Operative remedy or transition:** The Second Circuit’s reversal of summary judgment for Greece is affirmed, 5–4. The district court must enter the declaration and determine the need and terms of any injunction.
 
-**Treatment of earlier authority:** *Forsyth County v. Joyner* directs relief to the government’s conduct while protecting private religious expression.
+**Treatment of earlier authority:** *Forsyth County v. Joyner* distinguishes lawmakers’ historically permitted solemnization from an official devotional program inviting residents to participate in connection with public business, and directs relief to the government’s conduct while protecting private religious expression; no denomination-frequency requirement or guest-prayer censorship is implied. *Santa Fe Independent School District v. Doe* distinguishes official adoption of the exercise from private composition of the words.
 
-For the underlying violation in *Town of Greece*, No. 12-696, May 5, 2014, see [official adoption of a faith’s devotion](../HOLDINGS.md#when-does-a-town-board-make-devotion-identified-with-one-faith-its-official-opening-before-residents) in First Amendment.
+For the underlying violation in *Town of Greece*, No. 12-696, May 5, 2014, see [the official devotional opening addressed to residents](../HOLDINGS.md#when-does-a-town-board-make-its-legislative-prayer-an-official-devotional-exercise-addressed-to-residents) in First Amendment.
 
 ### Municipal liability and relief for a school’s commencement practice
 
@@ -8656,13 +8656,13 @@ For the underlying violation in *Town of Greece*, No. 12-696, May 5, 2014, see [
 
 ##### Who may obtain damages or prospective relief for the District’s staging of commencement?
 
-**Holding:** Under §1983, the repeated use of the sanctuary at two schools with the superintendent’s approval, continued after objections, was a district custom that caused the Establishment Clause injury to those personally exposed. A claimant who proves personal exposure in violation of the Establishment Clause is entitled to nominal damages if actual injury is unproved. Compensatory damages require proof of the claimant’s own injury.
+**Holding:** Under §1983, the repeated use of the sanctuary at two schools with the superintendent’s approval, continued after objections, is a district policy or custom attributable to the District, but a custom supplies liability only if it caused a proved constitutional violation. Whether official worship, authorized religious solicitation or substantial school-created religious pressure occurred must be resolved on remand. Nominal damages are available only to a claimant personally subjected to a proved violation. Compensatory damages require proof of the claimant’s own injury.
 
-**Proposition-level authority:** Breyer’s opinion of the Court, joined throughout by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+**Proposition-level authority:** Stone-Zsela’s opinion of the Court, joined throughout by Scalia, Kennedy, Thomas and Roberts.
 
-**Limits and questions not reached:** The move to a field house in 2010 left the option of a return open. That voluntary change failed to establish that recurrence could not reasonably be expected. Prospective relief still requires an eligible plaintiff personally facing recurrence and a present need for an order. Such an order may govern the shared ceremony to the extent needed to protect that plaintiff, and must address the District’s staging while leaving the church free to maintain its sanctuary.
+**Limits and questions not reached:** The move to a field house in 2010 left the option of a return open. The change of venue is not alone conclusive on mootness. Prospective relief still requires an eligible plaintiff personally facing recurrence, a present need for an order and the ordinary equitable requirements. Any order may govern the shared ceremony only to the extent needed to protect that plaintiff, must address the District’s own conduct and must leave the church free to maintain its sanctuary.
 
-**Operative remedy or transition:** Affirm the Seventh Circuit on liability, 5–4. On remand identify affected plaintiffs, award damages according to proof and assess the present need for prospective relief.
+**Operative remedy or transition:** Vacate the Seventh Circuit’s judgment of liability and associated relief and remand, 5–4. The Seventh Circuit reconsiders under the ordinary requirements for summary judgment and proof of official adoption. No judgment is directed for the District, and no forced move, removal of the church’s symbols, damages or prospective injunction is ordered. Independent claims and defenses are preserved.
 
 **Treatment of earlier authority:** *Monell v. Department of Social Services* requires the District’s own policy or custom to have caused the violation. *Memphis Community School District v. Stachura* ties compensation to actual injury.
 
@@ -11975,7 +11975,7 @@ For Green Party's controlling substantial-burden holding, Second Circuit No. 03-
 
 **Operative remedy or transition:** The district court must evaluate the actual proposed arrangement, choose effective lawful relief and retain enforcement authority. Removal or a genuinely explanatory historical arrangement may be considered; nominal changes leaving official adoption intact are insufficient.
 
-**Treatment of earlier authority:** Marshfield makes the resulting presentation decisive: religious content alone does not defeat genuine historical exposition, and preservation of the object does not establish an effective cure.
+**Treatment of earlier authority:** Marshfield requires cessation of proved official religious presentation while protecting genuine private expression. Historical preservation or a genuinely explanatory presentation may be an effective cure; no prescribed design is required.
 
 For Van Orden's June 27, 2005 finding of official adoption, No. 03-1500, see [First Amendment](../HOLDINGS.md#official-monument-presentation-and-adoption-of-religious-commands).
 
@@ -11989,13 +11989,13 @@ For Van Orden's June 27, 2005 finding of official adoption, No. 03-1500, see [Fi
 
 ##### What relief must end official religious identification at each Utah patrol memorial?
 
-**Holding:** Relief must address the government conduct that makes the private memorial appear to speak for the patrol. Officials may withdraw permission to use the badge or adopt another measure that actually separates the tribute from the official presentation. The court must evaluate any clarification as visitors see it at the site and fit the order to each defendant’s authority there.
+**Holding:** Relief must address the government conduct that makes the private memorial appear to speak for the patrol. Officials may withdraw permission to use the badge or adopt another measure that actually separates the tribute from the official presentation. The court must evaluate any clarification as visitors see it at the site and fit the order to each defendant’s authority there. The decree must respect genuinely private individual commemoration and does not require suppression of the private cross.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
 
 **Operative remedy or transition:** The Tenth Circuit was affirmed in both dockets. On remand the district court must determine the measures each site requires and direct the association and responsible officials to end the official identification.
 
-**Treatment of earlier authority:** *Salazar v. Buono* requires effective separation and permits a cure that leaves genuinely private commemoration in place.
+**Treatment of earlier authority:** *Salazar v. Buono* requires an effective end to a proved official religious presentation and permits a cure that leaves genuinely private commemoration in place.
 
 See Federal Courts: Justiciability on [standing to challenge the patrol memorials](../HOLDINGS.md#do-repeated-encounters-with-the-utah-patrol-memorials-support-standing-against-officials-who-control-the-site-or-the-emblem) and First Amendment on [Utah’s identification with a religious symbol](../HOLDINGS.md#does-utahs-authorization-of-the-patrol-insignia-identify-the-state-with-the-standardized-memorial-crosses).
 
@@ -12008,13 +12008,13 @@ See Federal Courts: Justiciability on [standing to challenge the patrol memorial
 
 ##### How must the district court choose relief for the federal presentation at Mount Soledad?
 
-**Holding:** The federal presentation must change enough to end the identification of veterans’ service with one faith. The district court selects the remedy in the first instance after hearing the parties. It must judge proposed redesign, relocation or separation by the resulting physical setting, designation and actual control. A transfer can cure the violation if it genuinely separates governmental control and presentation.
+**Holding:** The federal presentation must change enough to end the identification of veterans’ service with one faith. The district court selects the remedy in the first instance after hearing the parties. It must judge proposed redesign, relocation or separation by the resulting physical setting, designation and actual control. An actual transfer that ends the federal presentation can cure the violation if it genuinely separates governmental control and presentation.
 
 **Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Ginsburg, Breyer, Sotomayor and Kagan.
 
 **Operative remedy or transition:** The Ninth Circuit’s liability judgment was affirmed. On remand the district court must consider the responsible officials’ proposal, hear the parties, select effective relief and supervise its implementation. Veterans’ commemoration may continue.
 
-**Treatment of earlier authority:** *Salazar v. Buono* requires a transfer proposed as a remedy to end the government’s religious identification in practice.
+**Treatment of earlier authority:** *Freedom From Religion Foundation, Inc. v. City of Marshfield* and *Salazar v. Buono* require a transfer offered as a remedy to end the government’s own presentation in practice.
 
 See First Amendment on [religious identification at the federal memorial](../HOLDINGS.md#does-the-federal-presentation-of-mount-soledads-dominant-cross-as-the-common-symbol-of-veterans-service-violate-the-establishment-clause).
 
@@ -12035,7 +12035,7 @@ See First Amendment on [religious identification at the federal memorial](../HOL
 
 **Operative remedy or transition:** Affirmed and remanded; the injunction remains against the identified third arrangements during prompt ordinary modification proceedings. The court must proceed toward final adjudication and may use the existing record where sufficient; interim relief cannot become permanent through inertia.
 
-**Treatment of earlier authority:** Agostini requires assessment of the present governmental function; Marshfield requires genuine effective changes to receive their actual legal effect.
+**Treatment of earlier authority:** Van Orden distinguishes presenting theological commands as current civic authority from historical display; Adland addresses a monument coupled with official theological proclamation. Rufo and Agostini govern modification of continuing relief, and Marshfield requires genuine effective changes to receive their actual legal effect. Repeal and an altered display may end a prior violation, but continuity of the official undertaking remains reviewable. No independent inquiry into the legislators' motives is required.
 
 For McCreary's preliminary actual-function holding, No. 03-1693, decided June 27, 2005, see [First Amendment](../HOLDINGS.md#official-display-revisions-and-evidence-of-continuing-religious-adoption).
 

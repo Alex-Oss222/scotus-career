@@ -56,7 +56,7 @@ All eight Associates’ frozen positions accept the actual-use rule, effective p
 
 **Authority:** The unanimous Opinion of the Court supplies nine direct joins to the financing rule, the rejection of the private-choice-only rationale and the payment-specific remand.
 
-**Controlling explanation:** Agostini directs attention to the governmental function, Mitchell requires actual-use proof and effective relief at the proved scope, and Columbia Union protects genuinely separated secular work. Strout and Zelman establish that private selection does not change the character of an integrated devotional service government actually buys. These rules apply to correctional treatment as to the public purchases they already govern.
+**Controlling explanation:** Agostini allows publicly financed secular services administered on neutral terms, Mitchell requires actual-use proof and effective relief at the proved scope, and Columbia Union protects genuinely separated secular work. Strout and Zelman establish that private selection does not change the character of an integrated devotional service government actually buys. These rules apply to correctional treatment as to the public purchases they already govern.
 
 Wisconsin reimburses part of the cost of a selected placement under its contract with Faith Works, whose treatment integrates Christianity. The offender selects among contracted providers rather than receives an independently distributed grant for broad personal expenses. Locke's individual scholarship and its confined permission not to support ministry preparation therefore supply no private-choice immunity for this contractual expenditure.
 
@@ -228,7 +228,7 @@ Justice Breyer delivered the unanimous Opinion of the Court, joined by Stone-Zse
 
 **Authority:** The unanimous Opinion of the Court supplies nine direct joins to the financing rule, the rejection of the private-choice-only rationale and the payment-specific remand.
 
-**Controlling explanation:** Agostini directs attention to the governmental function, Mitchell requires actual-use proof and effective relief at the proved scope, and Columbia Union protects genuinely separated secular work. Strout and Zelman establish that private selection does not change the character of an integrated devotional service government actually buys. These rules apply to correctional treatment as to the public purchases they already govern.
+**Controlling explanation:** Agostini allows publicly financed secular services administered on neutral terms, Mitchell requires actual-use proof and effective relief at the proved scope, and Columbia Union protects genuinely separated secular work. Strout and Zelman establish that private selection does not change the character of an integrated devotional service government actually buys. These rules apply to correctional treatment as to the public purchases they already govern.
 
 Wisconsin reimburses part of the cost of a selected placement under its contract with Faith Works, whose treatment integrates Christianity. The offender selects among contracted providers rather than receives an independently distributed grant for broad personal expenses. Locke's individual scholarship and its confined permission not to support ministry preparation therefore supply no private-choice immunity for this contractual expenditure.
 
@@ -248,7 +248,7 @@ The lower court must promptly determine the contract's covered work, payment ter
 
 ## Precedent Treatment
 
-Agostini v. Felton is applied through its unified governmental-function inquiry. Mitchell v. Helms is applied to actual-use proof and effective relief at the demonstrated scope. Strout v. Albanese and Zelman v. Simmons-Harris are extended to the analogous restricted purchase of correctional treatment; private selection does not alter the function purchased. Columbia Union College v. Oliver and K.D.M. v. Reedsport School District retain equal treatment for reliably separated secular work at religious institutions. Locke v. Davey retains its confined ministry-degree nonfunding permission and distinct individual-assistance classification; it supplies no immunity for this provider-reimbursement contract. Witters’s independent vocational-benefit relationship remains distinct. Lee v. Weisman retains its coercion inquiry, which does not exhaust the financing question.
+Agostini v. Felton is applied to preserve publicly financed secular services administered on neutral terms. Mitchell v. Helms is applied to actual-use proof and effective relief at the demonstrated scope. Strout v. Albanese and Zelman v. Simmons-Harris are extended to the analogous restricted purchase of correctional treatment; private selection does not alter the function purchased. Columbia Union College v. Oliver and K.D.M. v. Reedsport School District retain equal treatment for reliably separated secular work at religious institutions. Locke v. Davey retains its confined ministry-degree nonfunding permission and distinct individual-assistance classification; it supplies no immunity for this provider-reimbursement contract. Witters’s independent vocational-benefit relationship remains distinct. Lee v. Weisman retains its coercion inquiry, which does not exhaust the financing question.
 
 ## Law After Decision
 

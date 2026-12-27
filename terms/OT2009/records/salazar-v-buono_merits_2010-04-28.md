@@ -104,9 +104,9 @@ Marshfield applied this distinction to a genuine municipal sale where operation 
 - Alvarez v. Smith requires a personal stake through review. Unlike the completed dispositions there, an identified federal act here threatens the protection at issue.
 - Frew v. Hawkins recognizes authority to enforce a lawful obligation embodied in a federal decree.
 - Rufo v. Inmates of Suffolk County Jail requires proof of significant change and tailoring of a prospective modification to that change.
-- Agostini v. Felton applies that inquiry to an adjudicated injunction and tests religious establishment by the function attributable to the Government.
+- Agostini v. Felton applies that inquiry to an adjudicated injunction.
 - Horne v. Flores requires the official seeking modification to prove that changed conditions make continued enforcement inequitable. Relief must remain effective for any continuing violation.
-- Freedom From Religion Foundation, Inc. v. City of Marshfield applies to federal divestiture. Actual official operation may perpetuate governmental religious presentation after a real sale. Relief must end that function while respecting private ownership and expression.
+- Freedom From Religion Foundation, Inc. v. City of Marshfield applies to federal divestiture and recognizes a genuine sale. Actual governmental presentation or adoption may continue after transfer; federal designation, conditions and reversion, responsibility and control may matter, and physical adjacency alone is not dispositive. Relief must end that presentation while respecting private ownership and expression.
 
 ## Law After Decision
 

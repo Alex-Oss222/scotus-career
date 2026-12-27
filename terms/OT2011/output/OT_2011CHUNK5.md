@@ -276,15 +276,15 @@ SOTOMAYOR, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., 
 
 #### Controlling Propositions and Authority
 
-A county may solemnize its legislative deliberations with prayer under *Marsh v. Chambers*. It exceeds that allowance when its continuing practice makes devotion identified with one faith the board’s own opening act before residents there to conduct public business. Broad eligibility to give the prayer does not cure the resulting official preference. All five members of the Court’s majority join this rule, its application and the remedy.
+A county may solemnize its legislative deliberations with prayer under *Marsh v. Chambers*. It exceeds that allowance when it makes persons who appear before it for public business participants in its official religious ceremony. Calling residents’ participation voluntary does not privatize the board’s religious undertaking. All five members of the Court’s majority join this rule, its application and the remedy.
 
-*Marsh* traced legislative chaplaincy to the First Congress. The historical practice allows legislators to open their deliberations with prayer but forbids exploiting the occasion to advance or disparage a faith. The first question is whose occasion it is. As *Tanford v. Brand* and *Chaudhuri v. Tennessee* illustrate, a speaker may compose the words and still deliver the devotional part of a government program. The agenda here designated an invocation, the clerk sought a leader to give it, and the commission began public business with the exercise. That organization distinguishes the official opening from a resident’s private remarks in a generally available comment period.
+*Marsh* traced legislative chaplaincy to the First Congress. The historical practice allows legislators to open their deliberations with prayer but forbids exploiting the occasion to advance or disparage a faith. The first question is whose occasion it is. As *Tanford v. Brand* and *Chaudhuri v. Tennessee* illustrate, a speaker may compose the words and still deliver the devotional part of a government program. The agenda here designated an invocation, the clerk sought a leader to give it, and the commission began public business with the exercise. The chair introduced the speaker and invited those present to stand for worship, and commissioners and most of the audience stood. That arrangement addressed residents as well as commissioners and distinguishes the official opening from a resident’s private remarks in a generally available comment period.
 
-Here the evidence of preference lies in how the county repeatedly used its opening. Nearly four-fifths of the sampled prayers following adoption of the written policy expressly identified Christianity. That sustained course at the start of the board’s own meetings matters because people coming to seek government action encountered it as the commission’s ceremony. An open list and the absence of script approval weigh against exclusion in choosing speakers. They leave in place the particular religious identification that this practice produced. A count of words, an isolated sectarian reference or a numerical threshold does not supply the rule. The county can comply by changing its own opening, without screening speakers’ theology or apportioning invocations among faiths.
+Here the defect lies in what the county did with its opening, not in the denominations of those who gave it. Nearly four-fifths of the sampled prayers following adoption of the written policy expressly identified Christianity. That frequency shows a recurring devotional practice but supplies no denominational count as the test. A guest’s own expression of faith is not itself the violation. What matters is that the chair’s invitation placed people coming to seek government action within the commission’s ceremony. An open list and the absence of script approval bear on who may be invited. They do not make the residents’ participation private. A count of words, an isolated sectarian reference or a numerical threshold does not supply the rule. The county can comply by confining its opening to the commissioners’ own solemnization and ending the invitation to those present, without screening speakers’ theology or apportioning invocations among faiths.
 
 #### Precedent Treatment
 
-*Marsh v. Chambers* supplies both the historical allowance and its limit on official use of the occasion to advance a faith. Both govern county legislative practice.
+*Marsh v. Chambers* supplies both the historical allowance for solemnizing legislative deliberations and its limit when a body makes those who appear before it participants in its own religious ceremony. Both govern county legislative practice.
 
 *Tanford v. Brand* treats a university’s designated devotional ceremony as official despite independent authorship of the prayer.
 
@@ -294,7 +294,7 @@ Here the evidence of preference lies in how the county repeatedly used its openi
 
 #### Law After Decision
 
-An adult legislative body using prayer at its own meetings must remain within *Marsh* in actual operation. An inclusive invitation system bears on that inquiry, but courts may remedy a sustained official practice identifying the body’s proceedings with a particular faith. Relief addresses the government’s conduct and preserves independent religious expression.
+An adult legislative body using prayer at its own meetings must remain within *Marsh* in actual operation. An inclusive invitation system bears on who may speak, but courts may remedy an official practice that invites residents appearing on public business to take part in the body’s religious exercise. Relief addresses the government’s conduct and preserves independent religious expression.
 
 #### Separate Positions
 
@@ -306,7 +306,7 @@ U.S. Const. amend. I. *Joyner v. Forsyth County*, 653 F.3d 341, 344–47, 353–
 
 #### Mandate, Remedy, and Stage
 
-The declaration and injunction sustained by the Fourth Circuit govern the county’s established opening practice at future meetings, including those attended by the plaintiffs. The county must comply with the continuing relief against the practice as conducted. It may open with secular remarks or silence and permit residents to speak independently under its ordinary forum rules.
+The declaration and injunction sustained by the Fourth Circuit govern the county’s established opening practice at future meetings, including those attended by the plaintiffs. The county must comply with the continuing relief against the practice as conducted. It may confine its opening to solemnization of the commissioners’ own deliberations, open with secular remarks or silence, and permit residents to speak independently under its ordinary forum rules.
 
 **End of entry: Forsyth County v. Joyner, Merits decision, April 2, 2012.**
 
@@ -592,7 +592,7 @@ The Establishment Clause forbids the board’s practice. Six members of the Cour
 
 *Marsh v. Chambers* applies to the opening of adult legislative deliberations.
 
-*Forsyth County v. Joyner* holds that a county’s sustained identification with one faith in its own opening exceeds that allowance, even with broad invitations to clergy. Indian River’s regular conduct of school affairs with participating students places its own invocation within the school-prayer decisions. Those decisions apply because the school conducts worship, irrespective of the faith expressed.
+*Forsyth County v. Joyner* likewise preserves solemnization of adult legislative deliberations but does not authorize government-organized devotional participation by persons appearing in a nonlegislative capacity, whether or not clergy are broadly invited. The board’s devotional opening addressed to students in their school capacities is governed by *Lee* and *Ingebretsen*. Indian River’s regular conduct of school affairs with participating students places its own invocation within the school-prayer decisions. Those decisions apply because the school conducts worship, irrespective of the faith expressed.
 
 *Lee v. Weisman* supplies the prohibition on official school worship and separately recognizes substantial practical pressure as a ground for relief.
 
@@ -614,7 +614,7 @@ The official-school-worship prohibition governs a school board’s own prayer at
 
 **Kennedy**, joined by Sotomayor, finds an additional and sufficient ground in the practical choice confronting these students. Students seeking recognition, participating in school programs or appearing on school matters must decide whether to join the officials’ prayer, make their abstention apparent before those officials, or forgo the school occasion. *Lee v. Weisman* recognizes that this pressure can be substantial without a legal penalty. The incidental presence of a child at an adult legislative session would give the argument a different factual basis. Kennedy joins the Court’s treatment of this setting and its judgment. Sotomayor also joins the Court’s independent sponsorship ground. Two Justices adopt this separate ground as applied here.
 
-**Scalia**, joined by Thomas, would reverse the policy judgment. They agree the board conducts the prayer but view it as an opening addressed to the adults who deliberate. They accept Forsyth County’s limit on the use of a legislative opening to advance one faith and find no comparable denominational pattern here. The holding of awards ceremonies and the appearance of students on later business do not themselves demonstrate that members asked students to worship or conditioned a school opportunity on assent. Those Justices would sustain the policy while permitting relief against a demonstrated use of the exercise to enlist or pressure students in a particular educational appearance.
+**Scalia**, joined by Thomas, would reverse the policy judgment. They agree the board conducts the prayer but view it as an opening addressed to the adults who deliberate. They accept Forsyth County’s limit on a legislative opening that makes those present participants in an official religious exercise and find no comparable invitation to students here. The holding of awards ceremonies and the appearance of students on later business do not themselves demonstrate that members asked students to worship or conditioned a school opportunity on assent. Those Justices would sustain the policy while permitting relief against a demonstrated use of the exercise to enlist or pressure students in a particular educational appearance.
 
 #### Source Notes
 

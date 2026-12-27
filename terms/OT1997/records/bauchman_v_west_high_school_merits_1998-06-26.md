@@ -65,13 +65,13 @@ Parts I–IV have nine direct supporters. Part V has eight. No judgment-only agg
 
 **Authority:** Part II of Ginsburg's opinion; all nine Justices join the complete rule and its bounded original-complaint application.
 
-**Controlling explanation:** Lemon, as Agostini modified it, directs one inquiry into the governmental act and the function it performs. Purpose, effects and institutional relationships are evidence: a specific prohibition or distinct doctrine controls conduct it resolves; an established permissible relationship resolves that relationship; otherwise a legally sufficient unresolved allegation proceeds through attribution and function under ordinary procedure. Settle protects genuine academic study without making curricular discretion constitutional immunity.
+**Controlling explanation:** Schempp distinguishes academic examination of religion from devotional practice, and Lee and Tanford prohibit official worship. Repertoire and venue alone do not establish a constitutional claim; concrete allegations of official devotional administration remain reviewable under ordinary procedure. Settle protects genuine academic study without making curricular discretion constitutional immunity.
 
 Sacred music forms a substantial part of the choral repertoire. Its academic study and performance may remain music instruction in a church. The original reviewed theory rested on repertoire and location without adequately alleging that the school was conducting worship or prescribing religious profession. Its dismissal and the corresponding reconsideration ruling stand at that scope. This does not turn the academic explanations supplied by the Court of Appeals on the pleadings into findings of the defendants' actual purposes. Nor does it require particular subjective-intent words in every complaint: an adequately alleged official devotional function is actionable without that formula. The reported ridicule remains context, not an adjudicated independent retaliation claim.
 
 Lee, Ingebretsen and Tanford preserve the prohibition on official devotional activity even where another purpose is sincere. That distinct allegation is presented through the Establishment Clause amendment. The Court finds neither actual worship nor that all practical consequences of participation were voluntary, and independently applies no separate religious-pressure ground.
 
-**Precedent treatment:** Agostini supplies the unified Lemon inquiry; Settle preserves genuine pedagogy without immunity for unconstitutional function; Lee, Ingebretsen and Tanford retain their distinct official-worship and pressure rules.
+**Precedent treatment:** Schempp distinguishes academic study from devotional practice; Settle preserves genuine pedagogy without immunity for unconstitutional function; Lee, Ingebretsen and Tanford retain their distinct official-worship and pressure rules.
 
 #### III. The genuine grade-neutral option defeats the original compelled-singing theory
 
@@ -89,7 +89,7 @@ Lee, Ingebretsen and Tanford preserve the prohibition on official devotional act
 
 **Authority:** Part IV of Ginsburg's opinion, joined by all eight other Justices; nine direct joins.
 
-**Controlling explanation:** The amendment alleged a continuing practice of using public teaching authority to promote religion, including earlier worship performances, religious exercises, admission inquiries and classroom devotional direction. Those concrete allegations differ from an inference based only on the teacher's faith. Their possible relevance to the program's 1994–95 function does not depend on Bauchman's standing to recover for other pupils' injuries. Agostini forbids using a secular objective to justify prohibited devotional means. A plausible academic explanation identified by a court cannot dispose of adequately presented allegations of a different actual function.
+**Controlling explanation:** The amendment alleged a continuing practice of using public teaching authority to promote religion, including earlier worship performances, religious exercises, admission inquiries and classroom devotional direction. Those concrete allegations differ from an inference based only on the teacher's faith. Their possible relevance to the program's 1994–95 function does not depend on Bauchman's standing to recover for other pupils' injuries. Lee and Tanford forbid using a secular objective to justify prohibited devotional means. A plausible academic explanation identified by a court cannot dispose of adequately presented allegations of a different actual function.
 
 Foman permits supported reasons to deny leave, but the categorical exclusion supplies no lawful futility ground. The same error undermines the alternative summary-judgment forecast; no summary judgment was actually entered. A legally proper futility forecast remains available after the error is removed. Conley supplies then-operative fair-notice pleading. Leatherman bars heightened municipal pleading while preserving Monell and Canton's actual attribution and causation requirements. Settle and Crawford-El distinguish supported lawful grounds from merely possible explanations and preserve ordinary case management; their claim-specific burdens are not transplanted here.
 
@@ -109,7 +109,7 @@ The allegations remain allegations. Temporal connection, truth, weight, admissib
 
 ## Precedent treatment and resulting law
 
-- **Lemon v. Kurtzman, as modified by Agostini v. Felton:** Applied as one attribution-and-function inquiry, not independent purpose, effects and entanglement prongs; genuine academic religious subjects remain distinct from official devotion.
+- **School District of Abington Township v. Schempp:** Applied to distinguish academic examination of religion from devotional practice; no general inquiry into motive, primary effect or entanglement is required, and genuine academic religious subjects remain distinct from official devotion.
 - **Settle v. Dickson County School Board:** Applied to protect genuine pedagogy while denying immunity to impermissible religious activity or a merely possible lawful explanation. Its separate causation framework is not imposed on this claim.
 - **Lee v. Weisman; Ingebretsen v. Jackson Public School District; Tanford v. Brand:** Preserve official-worship prohibitions and their distinct pressure grounds. No new pressure finding is made and no opt-out exemption from official worship is created.
 - **West Virginia State Board of Education v. Barnette; Sherman v. Community Consolidated School District 21:** Apply the protection against compulsory affirmation at the actual grade-neutral option's scope; Sherman's civic setting is not treated as permission for worship.
@@ -214,13 +214,13 @@ Parts I–IV have nine direct supporters. Part V has eight. No judgment-only agg
 
 **Authority:** Part II of Ginsburg's opinion; all nine Justices join the complete rule and its bounded original-complaint application.
 
-**Controlling explanation:** Lemon, as Agostini modified it, directs one inquiry into the governmental act and the function it performs. Purpose, effects and institutional relationships are evidence: a specific prohibition or distinct doctrine controls conduct it resolves; an established permissible relationship resolves that relationship; otherwise a legally sufficient unresolved allegation proceeds through attribution and function under ordinary procedure. Settle protects genuine academic study without making curricular discretion constitutional immunity.
+**Controlling explanation:** Schempp distinguishes academic examination of religion from devotional practice, and Lee and Tanford prohibit official worship. Repertoire and venue alone do not establish a constitutional claim; concrete allegations of official devotional administration remain reviewable under ordinary procedure. Settle protects genuine academic study without making curricular discretion constitutional immunity.
 
 Sacred music forms a substantial part of the choral repertoire. Its academic study and performance may remain music instruction in a church. The original reviewed theory rested on repertoire and location without adequately alleging that the school was conducting worship or prescribing religious profession. Its dismissal and the corresponding reconsideration ruling stand at that scope. This does not turn the academic explanations supplied by the Court of Appeals on the pleadings into findings of the defendants' actual purposes. Nor does it require particular subjective-intent words in every complaint: an adequately alleged official devotional function is actionable without that formula. The reported ridicule remains context, not an adjudicated independent retaliation claim.
 
 Lee, Ingebretsen and Tanford preserve the prohibition on official devotional activity even where another purpose is sincere. That distinct allegation is presented through the Establishment Clause amendment. The Court finds neither actual worship nor that all practical consequences of participation were voluntary, and independently applies no separate religious-pressure ground.
 
-**Precedent treatment:** Agostini supplies the unified Lemon inquiry; Settle preserves genuine pedagogy without immunity for unconstitutional function; Lee, Ingebretsen and Tanford retain their distinct official-worship and pressure rules.
+**Precedent treatment:** Schempp distinguishes academic study from devotional practice; Settle preserves genuine pedagogy without immunity for unconstitutional function; Lee, Ingebretsen and Tanford retain their distinct official-worship and pressure rules.
 
 #### III. The genuine grade-neutral option defeats the original compelled-singing theory
 
@@ -238,7 +238,7 @@ Lee, Ingebretsen and Tanford preserve the prohibition on official devotional act
 
 **Authority:** Part IV of Ginsburg's opinion, joined by all eight other Justices; nine direct joins.
 
-**Controlling explanation:** The amendment alleged a continuing practice of using public teaching authority to promote religion, including earlier worship performances, religious exercises, admission inquiries and classroom devotional direction. Those concrete allegations differ from an inference based only on the teacher's faith. Their possible relevance to the program's 1994–95 function does not depend on Bauchman's standing to recover for other pupils' injuries. Agostini forbids using a secular objective to justify prohibited devotional means. A plausible academic explanation identified by a court cannot dispose of adequately presented allegations of a different actual function.
+**Controlling explanation:** The amendment alleged a continuing practice of using public teaching authority to promote religion, including earlier worship performances, religious exercises, admission inquiries and classroom devotional direction. Those concrete allegations differ from an inference based only on the teacher's faith. Their possible relevance to the program's 1994–95 function does not depend on Bauchman's standing to recover for other pupils' injuries. Lee and Tanford forbid using a secular objective to justify prohibited devotional means. A plausible academic explanation identified by a court cannot dispose of adequately presented allegations of a different actual function.
 
 Foman permits supported reasons to deny leave, but the categorical exclusion supplies no lawful futility ground. The same error undermines the alternative summary-judgment forecast; no summary judgment was actually entered. A legally proper futility forecast remains available after the error is removed. Conley supplies then-operative fair-notice pleading. Leatherman bars heightened municipal pleading while preserving Monell and Canton's actual attribution and causation requirements. Settle and Crawford-El distinguish supported lawful grounds from merely possible explanations and preserve ordinary case management; their claim-specific burdens are not transplanted here.
 
@@ -258,7 +258,7 @@ The allegations remain allegations. Temporal connection, truth, weight, admissib
 
 ## Precedent Treatment
 
-- **Lemon v. Kurtzman, as modified by Agostini v. Felton:** Applied as one attribution-and-function inquiry, not independent purpose, effects and entanglement prongs; genuine academic religious subjects remain distinct from official devotion.
+- **School District of Abington Township v. Schempp:** Applied to distinguish academic examination of religion from devotional practice; no general inquiry into motive, primary effect or entanglement is required, and genuine academic religious subjects remain distinct from official devotion.
 - **Settle v. Dickson County School Board:** Applied to protect genuine pedagogy while denying immunity to impermissible religious activity or a merely possible lawful explanation. Its separate causation framework is not imposed on this claim.
 - **Lee v. Weisman; Ingebretsen v. Jackson Public School District; Tanford v. Brand:** Preserve official-worship prohibitions and their distinct pressure grounds. No new pressure finding is made and no opt-out exemption from official worship is created.
 - **West Virginia State Board of Education v. Barnette; Sherman v. Community Consolidated School District 21:** Apply the protection against compulsory affirmation at the actual grade-neutral option's scope; Sherman's civic setting is not treated as permission for worship.

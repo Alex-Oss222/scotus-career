@@ -647,7 +647,7 @@ SOUTER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and
 
 **Authority:** The opinion of the Court, joined by all nine Justices, controls this holding and the statutory-administration and remand holdings below.
 
-**Controlling explanation:** Custody limits ordinary means of obtaining materials, associating and observing religious practices. Relieving that government-created dependence restores private exercise; it does not necessarily make the exercise an official religious program. Section 3 selects no denomination, requires no religious adherence and assigns no civil authority to a sect. Kiryas Joel permits accommodation beyond the constitutional minimum while forbidding denominational allocation of government power. Agostini directs attention to the actual governmental act and function, with purpose, effects and entanglement as evidence within its unified inquiry. This provision performs an accommodation function. Doe v. Porter concerns the different act of adopting devotional instruction as a public institution's own program.
+**Controlling explanation:** Custody limits ordinary means of obtaining materials, associating and observing religious practices. Relieving that government-created dependence restores private exercise; it does not necessarily make the exercise an official religious program. Section 3 selects no denomination, requires no religious adherence and assigns no civil authority to a sect. Amos and Kiryas Joel permit secular governmental accommodation of religious needs beyond the constitutional minimum while preserving denominational neutrality and civil authority. The constraints of government custody supply the independent public reason for this accommodation. Caldor and the constitutional rights of other persons remain material when an accommodation burdens them. Doe v. Porter concerns the different act of adopting devotional instruction as a public institution's own program.
 
 The categorical objection that religion receives greater protection than other interests overlooks that distinction. The possibility that accommodation makes private religious practice more attractive does not itself establish coercion or sponsorship. At the same time, accommodation remains subject to neutrality, other persons' constitutional rights and the prohibition on governmental devotion. Those limits and the statute's justification defense require adjudication of concrete demands rather than dismissal of the entire protection.
 
@@ -670,7 +670,8 @@ Religious exercise need not be compelled by or central to a belief system; since
 ## Precedent Treatment
 
 - **Kiryas Joel:** Applied to distinguish permissible accommodation beyond the Free Exercise minimum from denominational allocation of civil authority or particular sectarian privilege.
-- **Agostini v. Felton:** Applied through its unified governmental-act/function inquiry. Purpose, effects and entanglement remain evidence within that inquiry; the former independent Lemon prongs are not a separate fallback.
+- **Corporation of Presiding Bishop v. Amos:** Applied with Kiryas Joel to permit secular governmental accommodation of religious needs beyond the constitutional minimum while preserving denominational neutrality and civil authority.
+- **Estate of Thornton v. Caldor, Inc.:** Preserved; the constitutional rights of other persons remain material when an accommodation burdens them.
 - **Doe v. Porter:** Distinguished because official adoption of devotional instruction differs from restoring private religious exercise constrained by custody.
 - **City of Boerne v. Flores:** Preserved at its section 5 scope. Its rejection of RFRA's universal state/local command does not determine the distinct Spending or Commerce objections reserved here.
 
@@ -688,7 +689,7 @@ The case returns for ordinary adjudication of the inmates' statutory claims and 
 
 ## Source Notes
 
-Religious Land Use and Institutionalized Persons Act of 2000, Pub. L. 106-274, §§3–6, 8, 114 Stat. 803; 42 U.S.C. §§2000cc-1 through 2000cc-5; 349 F.3d 257; 544 U.S. 709. Board of Education of Kiryas Joel Village School District v. Grumet, 512 U.S. 687; Agostini v. Felton (June 23, 1997); City of Boerne v. Flores (June 25, 1997); Doe v. Porter (April 26, 2005).
+Religious Land Use and Institutionalized Persons Act of 2000, Pub. L. 106-274, §§3–6, 8, 114 Stat. 803; 42 U.S.C. §§2000cc-1 through 2000cc-5; 349 F.3d 257; 544 U.S. 709. Board of Education of Kiryas Joel Village School District v. Grumet, 512 U.S. 687; Corporation of Presiding Bishop v. Amos, 483 U.S. 327; Estate of Thornton v. Caldor, Inc., 472 U.S. 703; City of Boerne v. Flores (June 25, 1997); Doe v. Porter (April 26, 2005).
 
 ---
 

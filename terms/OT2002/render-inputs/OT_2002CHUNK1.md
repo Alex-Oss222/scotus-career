@@ -939,7 +939,7 @@ The college’s religious character cannot establish every asset’s use. Conver
 - Valley Forge Christian College v. Americans United preserves the exclusion of abstract constitutional disagreement; this supported local fiscal injury is distinct.
 - Lujan v. Defenders of Wildlife supplies concrete injury, causation and redress requirements; none is displaced by taxpayer status.
 - Friends of the Earth v. Laidlaw supports proof of likely redress without certainty; it does not itself create taxpayer standing.
-- Agostini v. Felton supplies the unified governmental-authority-and-function inquiry, extended to the affirmative project-financing assistance here.
+- Agostini v. Felton asks what governmental authority actually does, without a compulsory universal test; the Court extends that attention to the affirmative project-financing assistance here.
 - Jackson v. Benson preserves actual instructional-function review despite routing through another decisionmaker.
 - Strout v. Albanese preserves the distinction between financing integrated devotional work and genuinely separated secular service.
 - Zelman v. Simmons-Harris preserves the requirement to connect the actual benefit to the instructional work and retain lawful separation.
@@ -1085,7 +1085,7 @@ Breyer delivers the unanimous opinion of the Court, joined in full by Stone-Zsel
 
 **Authority:** Part I of the unanimous Court opinion; all nine Justices directly join the rule and its qualifications.
 
-**Controlling explanation:** Agostini forbids government from governing theology or adopting doctrine as public truth; Brown distinguishes private religious activity from official religious action. Kiryas Joel and Larkin preserve the limits on religious exercise of civil power, while Ballard separates factual representations from adjudication of religious truth. The challenged provisions make Orthodox religious requirements the State’s own standard for lawful commerce, and officials apply religious law to decide violations. This is more than expert evidence about a seller’s factual claim.
+**Controlling explanation:** Larkin and Kiryas Joel prohibit delegating governing civil authority on religious terms, and Kiryas Joel preserves that structural boundary while permitting civic authority exercised on civil terms. Ballard bars governmental adjudication of religious truth, though officials may verify the fact of certification or how meat was prepared. Brown distinguishes private religious activity from official religious action. Agostini’s limited public-service holding creates no exception for coercively enforcing religious standards. The challenged provisions make Orthodox religious requirements the State’s own standard for lawful commerce, and officials apply religious law to decide violations. This is more than expert evidence about a seller’s factual claim.
 
 Consumer protection remains legitimate. A representation of certification by an identified organization can be tested against whether certification occurred; a representation of a specified preparation step can be tested against the act. But calling doctrine a trade standard does not remove its religious function. Requiring fraudulent intent limits culpability without changing the substantive religious command. Consumer preference cannot justify that command, and no conversion or additional coercion finding is needed once the governmental religious function is established.
 
@@ -1107,7 +1107,7 @@ Consumer protection remains legitimate. A representation of certification by an 
 
 ## Precedent Treatment
 
-- Agostini v. Felton supplies the unified governmental-authority inquiry and its prohibition on adopting doctrine as public truth; no former independent Lemon prong is revived.
+- Agostini v. Felton resolves a public-service question and creates no exception for coercively enforcing religious standards.
 - Brown v. Gilmore preserves the boundary between private religion and government religious activity, applied here to official enforcement.
 - Board of Education of Kiryas Joel Village School District v. Grumet supplies the civil-authority and denominational limits, applied to regulatory authority without combining its distinct earlier opinion coalitions.
 - Larkin v. Grendel’s Den supplies the prohibition on a religious body’s civil veto, applied to mandatory religious authorization in commerce.

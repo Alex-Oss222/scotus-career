@@ -34083,7 +34083,7 @@ The holding permits the described program; it does not command onsite delivery, 
 
 **Treatment of earlier authority:** Rufo's suitable-tailoring requirement controls implementation and preserves any independently lawful obligation. Its consent-decree rule is not converted into a presumption that this adjudicated injunction contains a voluntary stricter undertaking.
 
-For the Lemon test and the onsite secular-service rule in Holdings I–II, see First Amendment, “Public instruction on religious-school premises,” Agostini, June 23, 1997, Nos. 96-552 and 96-553.
+For the category-specific approach and onsite secular-service rule in Holdings I–II, see First Amendment, “Public instruction on religious-school premises,” Agostini, June 23, 1997, Nos. 96-552 and 96-553.
 
 ### Modification and territorial reach of a contested educational injunction
 
@@ -34141,7 +34141,7 @@ See Federal Courts: Justiciability on [the decree beneficiary’s standing to ch
 
 **Proposition-level authority:** Part II of Stone-Zsela’s opinion for the Court, joined by Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
 
-**Treatment of earlier authority:** Rufo v. Inmates of Suffolk County Jail requires a significant change and tailored adjustment. Agostini v. Felton and Horne v. Flores apply the standard to existing injunctions and preserve an effective remedy for continuing violations.
+**Treatment of earlier authority:** Rufo v. Inmates of Suffolk County Jail requires a significant change and tailored adjustment. Agostini v. Felton and Horne v. Flores apply the standard to existing injunctions and preserve an effective remedy for continuing violations. Freedom From Religion Foundation, Inc. v. City of Marshfield recognizes a genuine private conveyance but preserves review of proved continuing governmental control or integrated public religious presentation. Mere proximity or possible confusion does not suffice, and a transfer of federal land is assessed on the actual retained governmental obligations, designation and control.
 
 ##### Did the judgment of vacatur establish that this transfer cures the violation or that further findings are required?
 
@@ -39656,9 +39656,9 @@ For the likelihood of success on the lewdness and disruption grounds in Easton (
 
 **Operative remedy or transition:** The Second Circuit’s reversal of summary judgment for Greece is affirmed, 5–4. The district court must enter the declaration and determine the need and terms of any injunction.
 
-**Treatment of earlier authority:** *Forsyth County v. Joyner* directs relief to the government’s conduct while protecting private religious expression.
+**Treatment of earlier authority:** *Forsyth County v. Joyner* distinguishes lawmakers’ historically permitted solemnization from an official devotional program inviting residents to participate in connection with public business, and directs relief to the government’s conduct while protecting private religious expression; no denomination-frequency requirement or guest-prayer censorship is implied. *Santa Fe Independent School District v. Doe* distinguishes official adoption of the exercise from private composition of the words.
 
-For the underlying violation in *Town of Greece*, No. 12-696, May 5, 2014, see [official adoption of a faith’s devotion](#when-does-a-town-board-make-devotion-identified-with-one-faith-its-official-opening-before-residents) in First Amendment.
+For the underlying violation in *Town of Greece*, No. 12-696, May 5, 2014, see [the official devotional opening addressed to residents](#when-does-a-town-board-make-its-legislative-prayer-an-official-devotional-exercise-addressed-to-residents) in First Amendment.
 
 ### Municipal liability and relief for a school’s commencement practice
 
@@ -39669,13 +39669,13 @@ For the underlying violation in *Town of Greece*, No. 12-696, May 5, 2014, see [
 
 ##### Who may obtain damages or prospective relief for the District’s staging of commencement?
 
-**Holding:** Under §1983, the repeated use of the sanctuary at two schools with the superintendent’s approval, continued after objections, was a district custom that caused the Establishment Clause injury to those personally exposed. A claimant who proves personal exposure in violation of the Establishment Clause is entitled to nominal damages if actual injury is unproved. Compensatory damages require proof of the claimant’s own injury.
+**Holding:** Under §1983, the repeated use of the sanctuary at two schools with the superintendent’s approval, continued after objections, is a district policy or custom attributable to the District, but a custom supplies liability only if it caused a proved constitutional violation. Whether official worship, authorized religious solicitation or substantial school-created religious pressure occurred must be resolved on remand. Nominal damages are available only to a claimant personally subjected to a proved violation. Compensatory damages require proof of the claimant’s own injury.
 
-**Proposition-level authority:** Breyer’s opinion of the Court, joined throughout by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+**Proposition-level authority:** Stone-Zsela’s opinion of the Court, joined throughout by Scalia, Kennedy, Thomas and Roberts.
 
-**Limits and questions not reached:** The move to a field house in 2010 left the option of a return open. That voluntary change failed to establish that recurrence could not reasonably be expected. Prospective relief still requires an eligible plaintiff personally facing recurrence and a present need for an order. Such an order may govern the shared ceremony to the extent needed to protect that plaintiff, and must address the District’s staging while leaving the church free to maintain its sanctuary.
+**Limits and questions not reached:** The move to a field house in 2010 left the option of a return open. The change of venue is not alone conclusive on mootness. Prospective relief still requires an eligible plaintiff personally facing recurrence, a present need for an order and the ordinary equitable requirements. Any order may govern the shared ceremony only to the extent needed to protect that plaintiff, must address the District’s own conduct and must leave the church free to maintain its sanctuary.
 
-**Operative remedy or transition:** Affirm the Seventh Circuit on liability, 5–4. On remand identify affected plaintiffs, award damages according to proof and assess the present need for prospective relief.
+**Operative remedy or transition:** Vacate the Seventh Circuit’s judgment of liability and associated relief and remand, 5–4. The Seventh Circuit reconsiders under the ordinary requirements for summary judgment and proof of official adoption. No judgment is directed for the District, and no forced move, removal of the church’s symbols, damages or prospective injunction is ordered. Independent claims and defenses are preserved.
 
 **Treatment of earlier authority:** *Monell v. Department of Social Services* requires the District’s own policy or custom to have caused the violation. *Memphis Community School District v. Stachura* ties compensation to actual injury.
 
@@ -42988,7 +42988,7 @@ For Green Party's controlling substantial-burden holding, Second Circuit No. 03-
 
 **Operative remedy or transition:** The district court must evaluate the actual proposed arrangement, choose effective lawful relief and retain enforcement authority. Removal or a genuinely explanatory historical arrangement may be considered; nominal changes leaving official adoption intact are insufficient.
 
-**Treatment of earlier authority:** Marshfield makes the resulting presentation decisive: religious content alone does not defeat genuine historical exposition, and preservation of the object does not establish an effective cure.
+**Treatment of earlier authority:** Marshfield requires cessation of proved official religious presentation while protecting genuine private expression. Historical preservation or a genuinely explanatory presentation may be an effective cure; no prescribed design is required.
 
 For Van Orden's June 27, 2005 finding of official adoption, No. 03-1500, see [First Amendment](#official-monument-presentation-and-adoption-of-religious-commands).
 
@@ -43002,13 +43002,13 @@ For Van Orden's June 27, 2005 finding of official adoption, No. 03-1500, see [Fi
 
 ##### What relief must end official religious identification at each Utah patrol memorial?
 
-**Holding:** Relief must address the government conduct that makes the private memorial appear to speak for the patrol. Officials may withdraw permission to use the badge or adopt another measure that actually separates the tribute from the official presentation. The court must evaluate any clarification as visitors see it at the site and fit the order to each defendant’s authority there.
+**Holding:** Relief must address the government conduct that makes the private memorial appear to speak for the patrol. Officials may withdraw permission to use the badge or adopt another measure that actually separates the tribute from the official presentation. The court must evaluate any clarification as visitors see it at the site and fit the order to each defendant’s authority there. The decree must respect genuinely private individual commemoration and does not require suppression of the private cross.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
 
 **Operative remedy or transition:** The Tenth Circuit was affirmed in both dockets. On remand the district court must determine the measures each site requires and direct the association and responsible officials to end the official identification.
 
-**Treatment of earlier authority:** *Salazar v. Buono* requires effective separation and permits a cure that leaves genuinely private commemoration in place.
+**Treatment of earlier authority:** *Salazar v. Buono* requires an effective end to a proved official religious presentation and permits a cure that leaves genuinely private commemoration in place.
 
 See Federal Courts: Justiciability on [standing to challenge the patrol memorials](#do-repeated-encounters-with-the-utah-patrol-memorials-support-standing-against-officials-who-control-the-site-or-the-emblem) and First Amendment on [Utah’s identification with a religious symbol](#does-utahs-authorization-of-the-patrol-insignia-identify-the-state-with-the-standardized-memorial-crosses).
 
@@ -43021,13 +43021,13 @@ See Federal Courts: Justiciability on [standing to challenge the patrol memorial
 
 ##### How must the district court choose relief for the federal presentation at Mount Soledad?
 
-**Holding:** The federal presentation must change enough to end the identification of veterans’ service with one faith. The district court selects the remedy in the first instance after hearing the parties. It must judge proposed redesign, relocation or separation by the resulting physical setting, designation and actual control. A transfer can cure the violation if it genuinely separates governmental control and presentation.
+**Holding:** The federal presentation must change enough to end the identification of veterans’ service with one faith. The district court selects the remedy in the first instance after hearing the parties. It must judge proposed redesign, relocation or separation by the resulting physical setting, designation and actual control. An actual transfer that ends the federal presentation can cure the violation if it genuinely separates governmental control and presentation.
 
 **Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Ginsburg, Breyer, Sotomayor and Kagan.
 
 **Operative remedy or transition:** The Ninth Circuit’s liability judgment was affirmed. On remand the district court must consider the responsible officials’ proposal, hear the parties, select effective relief and supervise its implementation. Veterans’ commemoration may continue.
 
-**Treatment of earlier authority:** *Salazar v. Buono* requires a transfer proposed as a remedy to end the government’s religious identification in practice.
+**Treatment of earlier authority:** *Freedom From Religion Foundation, Inc. v. City of Marshfield* and *Salazar v. Buono* require a transfer offered as a remedy to end the government’s own presentation in practice.
 
 See First Amendment on [religious identification at the federal memorial](#does-the-federal-presentation-of-mount-soledads-dominant-cross-as-the-common-symbol-of-veterans-service-violate-the-establishment-clause).
 
@@ -43048,7 +43048,7 @@ See First Amendment on [religious identification at the federal memorial](#does-
 
 **Operative remedy or transition:** Affirmed and remanded; the injunction remains against the identified third arrangements during prompt ordinary modification proceedings. The court must proceed toward final adjudication and may use the existing record where sufficient; interim relief cannot become permanent through inertia.
 
-**Treatment of earlier authority:** Agostini requires assessment of the present governmental function; Marshfield requires genuine effective changes to receive their actual legal effect.
+**Treatment of earlier authority:** Van Orden distinguishes presenting theological commands as current civic authority from historical display; Adland addresses a monument coupled with official theological proclamation. Rufo and Agostini govern modification of continuing relief, and Marshfield requires genuine effective changes to receive their actual legal effect. Repeal and an altered display may end a prior violation, but continuity of the official undertaking remains reviewable. No independent inquiry into the legislators' motives is required.
 
 For McCreary's preliminary actual-function holding, No. 03-1693, decided June 27, 2005, see [First Amendment](#official-display-revisions-and-evidence-of-continuing-religious-adoption).
 
@@ -74697,7 +74697,7 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Proposition-level authority for alternative holding:** Kennedy's concurrence in part and in the judgment, joined by Blackmun, Stevens, O'Connor and Souter; five Justices expressly adopt this independently sufficient ground. It controls through direct majority support, not Marks. Stone does not join this writing.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's independent majority holdings on school-organized worship and on school-created pressure remain controlling in their setting.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -74859,7 +74859,7 @@ The Court does not invalidate supported rules against in-person coercion, false 
 
 **Proposition-level authority:** White’s establishment portion; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Souter (6 Justices). Direct majority support at this level of generality; no Marks synthesis.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's permission for equal access to speech that stays private in attribution remains controlling in its setting.
 
 **Limits and questions not reached:** The separate Sunday-worship application and the facial validity of every religious-use restriction are outside review. No unlimited public forum, school sponsorship, compulsory worship or public devotional financing is required.
 
@@ -74896,7 +74896,7 @@ The Court does not invalidate supported rules against in-person coercion, false 
 
 **Proposition-level authority:** Souter's Part II, joined by Stone-Zsela, O'Connor, Ginsburg and Breyer; five direct votes for the contextual explanation. Scalia, Kennedy and Thomas join Part I's concrete rejection of the establishment defense but not Part II's complete rationale.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's holding that equal access to a private forum led by parents and attended with parental permission does not establish religion remains controlling in its setting; it creates no new inspection duty.
 
 **Material application:** Parent leadership, voluntary attendance with parental permission and notices of private sponsorship establish actual separation. The 11–15-year-old audience, ongoing extracurricular day and available late bus do not on this record convert the private program into school speech; earlier involvement of a former board member establishes no current control.
 
@@ -75305,13 +75305,13 @@ No complete rationale is established by combining the writings.
 - Larson v. Valente, 456 U.S. 228: applies denominational neutrality to the State's choice of recipients of general public authority; no general disability on religious communities follows.
 - McDaniel v. Paty, 435 U.S. 618: preserves equal political citizenship and distinguishes religious officeholders from governmental allocation by denomination.
 
-**Independent alternative holding:** Chapter 748 independently violates religious neutrality by conferring an anomalously particular benefit of general school-government power on this selected denominational community without neutral terms or dependable assurance of equal treatment for comparable communities. The defect follows from this enactment's design and context, not a rule that every special act is invalid, every general statute is neutral, or an unproved finding that another religious community has already been refused.
+**Independent alternative holding:** Chapter 748 independently violates the Establishment Clause because the terms, design and circumstances of its conferral of general school-government power establish a preference for one denomination, and the grant does not survive the strict scrutiny that Larson requires. The defect follows from this enactment's design and context, not a rule that every special act is invalid, every general statute is neutral, or an unproved finding that another religious community has already been refused. The singular form of the enactment and the absence of terms of general application are circumstantial evidence only; no assurance of comparable future enactments is required.
 
 **Proposition-level authority for alternative holding:** Souter's opinion, Part II-B, joined by Stone-Zsela, Blackmun, Stevens, O'Connor and Ginsburg: six Justices. This is an independently sufficient alternative ground; Kennedy expressly declines it.
 
 **Treatment of earlier authority:**
 
-- Larson v. Valente: applies the prohibition on denominational preference to the particular governmental benefit and its allocation.
+- Larson v. Valente: applies strict scrutiny to the demonstrated denominational preference in the conferral of school-government powers.
 - Corporation of Presiding Bishop v. Amos, 483 U.S. 327: distinguishes its general nonprofit religious-employer accommodation from a special denominational franchise; its permission to accommodate remains effective.
 
 ##### Accommodation preserves educational access but does not cure this allocation
@@ -75320,7 +75320,7 @@ No complete rationale is established by combining the writings.
 
 **Proposition-level authority:** Souter's opinion, Part II-C and the implementing limits in Part III, joined by Stone-Zsela, Blackmun, Stevens, O'Connor and Ginsburg: six Justices. This holding rejects the accommodation defense and defines the remedy's limits; Kennedy reaches the judgment on his separate ground.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+**Current-force modification:** The judgment and holdings remain effective. Effective June 23, 1997, Agostini v. Felton, Holding I, rejects any mandatory universal Lemon sequence, and Holding II overrules Aguilar's categorical onsite bar and Ball's corresponding Shared Time rationale at the scope described there. Agostini does not revisit the denominational school-district allocation adjudicated here.
 
 Aguilar no longer supplies a categorical constitutional bar to the separately administered, safeguarded public Title I service described in Agostini v. Felton, Holding II, and Ball's corresponding Shared Time rationale has no contrary force at that scope. Ball's completed judgment, Community Education and unaddressed holdings remain undisturbed. Independent prohibitions on governmental worship, devotional financing and improper institutional control remain; public employment and neutral eligibility do not immunize supported devotional conduct. Kiryas Joel's denominational-allocation and accommodation holdings remain intact; its preservation of Aguilar and Ball established the rule entering Agostini, not a bar to that decision's express overruling.
 
@@ -75334,8 +75334,8 @@ Aguilar no longer supplies a categorical constitutional bar to the separately ad
 - Zorach v. Clauson, 343 U.S. 306: preserves lawful accommodation of private religious needs without authorizing this governmental franchise.
 - Wolman v. Walter, 433 U.S. 229: preserves the possibility of properly administered neutral-site services; no particular replacement is approved.
 - Board of Education v. Wieder, 72 N.Y.2d 174, 527 N.E.2d 767: respects the state court's recognition of local educational discretion without turning permission into a compulsory separate school.
-- Aguilar v. Felton, 473 U.S. 402, and School District of Grand Rapids v. Ball, 473 U.S. 373: neither is overruled, modified or used to order restoration of the terminated annex program.
-- Lemon v. Kurtzman, 403 U.S. 602: remains governing law; this bounded neutrality decision neither replaces its framework nor imposes a new universal analytical sequence.
+- Aguilar v. Felton, 473 U.S. 402, and School District of Grand Rapids v. Ball, 473 U.S. 373: neither is overruled, modified or used to order restoration of the terminated annex program; the holdings of Aguilar and the relevant portions of Ball remain controlling in their proper fields unless reconsidered in a case presenting those questions.
+- Lemon v. Kurtzman, 403 U.S. 602: its general methodology need not be reached and is not replaced; this bounded neutrality decision announces no new universal rule or analytical sequence.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -75881,7 +75881,7 @@ Section 100.05(1)(g) requires written refund terms and conditions when a refund 
 
 - Landgraf v. USI Film Products, 511 U.S. 244 (1994): applies the distinction between future enforcement and new legal consequences for completed conduct, consistently with RFRA's express temporal direction; neither Landgraf's general framework nor its distinct relevant-activity rationale is enlarged.
 - Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, 508 U.S. 520 (1993): preserves its objective religious-targeting, substantial secular-underinclusion, and strict-scrutiny holdings; the statutory remand neither supplies a purpose finding nor converts the enactment-history discussion into a controlling test.
-- Board of Education of Kiryas Joel Village School District v. Grumet, 512 U.S. 687 (1994): preserves the distinct denominational-allocation and unequal particular-grant rules; accommodation does not cure an establishment violation, and RFRA does not decide that constitutional question.
+- Board of Education of Kiryas Joel Village School District v. Grumet, 512 U.S. 687 (1994): preserves accommodation as distinct from denominational allocation of public power, with Larson's bar on demonstrated denominational preference; RFRA leaves that constitutional question undecided.
 
 **Later-authority backlinks:** City of Boerne v. Flores, June 25, 1997, resolves the reserved §5 power question and limits future State and local applications at that scope.
 
@@ -76105,7 +76105,7 @@ For the other questions in Capitol Square Review and Advisory Board v. Pinette, 
 
 **Proposition-level authority:** Stone, Parts II–III, joined by O’Connor, Scalia, Kennedy, Souter, Thomas and Breyer: seven votes for this bounded speech and access holding. Those seven do not adopt one comprehensive Establishment Clause test.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. Under this decision's own holding, no categorical Establishment Clause prohibition excludes a private religious display from an open forum, and no universal disclaimer is required. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location.
 
 **Limits and questions not reached:** The offered readable clarification of private sponsorship had negotiable wording; it is distinct from the later actual sign and the injunction's terms. No finding establishes approved final wording or the sign's adequacy. Government-sponsored displays, actual religious favoritism and future rules remain open. Parts II–III have seven direct joins; Part IV's four-vote contextual explanation and the three-vote private-access rationale supply no controlling comprehensive test or Marks subset. No categorical forum immunity or universal disclaimer requirement is adopted.
 
@@ -76146,7 +76146,7 @@ For the other questions in Chabad-Lubavitch of Georgia v. Miller, decided June 2
 
 **Proposition-level authority:** Souter, Part III, joined by Stone, O’Connor, Ginsburg and Breyer: five votes for this contextual rule. The additional decree-specific inquiry proposed in Part IV has only O’Connor, Souter, Ginsburg and Breyer; it is not a five-Justice mandate.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's own holding remains controlling in its setting: it fixes no disclaimer and creates no new coercive remedy. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship.
 
 **Limits and questions not reached:** The identifying greeting names Chabad but does not expressly disclaim state sponsorship; an offered disclaimer is not a finding of an effective completed safeguard. The four-Justice additional decree-specific attribution inquiry is not part of the mandate. Neither a universal sign duty, preferential religious access nor a duty to keep the forum open is imposed.
 
@@ -76177,7 +76177,7 @@ For the [effect of removal on each form of relief](#whether-ordinary-campus-expo
 
 **Material application:** Approving, prominently placing and retaining the sculpture made its exhibition an official act. Attribution of the account of confession to the artist, the rotating multiwork collection, its map and the president’s invitation to discuss the work showed presentation for examination rather than institutional adoption of contempt for Catholic belief. Affirm judgment for the defendants on nominal damages.
 
-**Treatment of earlier authority:** *Agostini* supplies the inquiry into the attribution and function of the official act. *Van Orden* involved an official adoption of religious commands, and *McCreary County* makes presentation history relevant. *Pinette* concerned private use of public space rather than a curated exhibition. *Bauchman* distinguishes academic examination from religious practice, and *Finley* recognizes selection for artistic purposes.
+**Treatment of earlier authority:** *Van Orden* prohibits official publication of religious doctrine as an authoritative governmental position, and *McCreary County* makes the history of the official presentation relevant. *Pinette* concerned private use of public space rather than a curated exhibition. *Bauchman* distinguishes academic examination from religious practice, and *Finley* recognizes selection for artistic purposes.
 
 ### Private student publications and religious viewpoints
 
@@ -76206,7 +76206,7 @@ For the [effect of removal on each form of relief](#whether-ordinary-campus-expo
 
 **Proposition-level authority:** Kennedy’s Opinion of the Court; Stone-Zsela, O’Connor, Scalia and Thomas join this concrete program conclusion. Lemon remains governing law; no new universal framework is adopted.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms. It concerns financing, not merely facility access; it neither decided Agostini's public-teaching case nor authorized every devotional expenditure.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms. It concerns financing, not merely facility access; it neither decided Agostini's public-teaching case nor authorized every devotional expenditure.
 
 **Limits and questions not reached:** The actual purpose, effect and entanglement inquiry remains; neutral availability alone neither authorizes unrestricted devotional financing nor governmental worship. Compelled-fee challenges, unrestricted religious aid and particular awards are outside review.
 
@@ -76422,7 +76422,7 @@ The commerce and federalism holding is under Constitutional Structure, American 
 
 **Proposition-level authority:** O'Connor's Part II, joined by Stevens, Souter, Ginsburg and Breyer; five Justices. Kennedy, Scalia and Thomas withhold this comprehensive methodology while joining the concrete civic ground.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's civic-Pledge holding alone settles the civic exercise on this record and remains controlling in its setting.
 
 **Limits and questions not reached:** Possible disagreement or exclusion alone does not establish primary religious advancement; absence of supported hazing proof does not establish that every child feels no pressure. The decision reaches no universal historical exemption, other public motto, adult legislative prayer, historical-instruction or teacher-employment question.
 
@@ -77004,7 +77004,7 @@ For recurring-contact standing, see *Robinson*, March 31, 1997, Nos. 94-6237 and
 
 **Proposition-level authority for alternative holding:** Part IV, unanimous. The Court directly adopts the bounded distinction from Kennedy's *Allegheny* separate writing; nine direct votes, rather than a combination of incompatible rationales, establish its authority here.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's judgment ending the cross-bearing seal as the City's official identifier remains controlling in its setting, as does its unanimous independent holding against deliberately and pervasively making a recognizable faith symbol a permanent identifying element of present civil authority; accurate historical preservation of records and displays remains permitted.
 
 **Limits and questions not reached:** The effects ground demands neither an offense poll nor coercion and creates no context-free graphic prohibition. Purpose and entanglement need not be independently decided. No new credibility finding or universal constitutional-fact review rule is adopted.
 
@@ -77076,7 +77076,7 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Material application:** Students came to be recognized, take part in educational programs and appear before the officials responsible for their schools. Their presence was part of the board’s school business.
 
-**Treatment of earlier authority:** *Marsh v. Chambers* concerns prayer opening the deliberations of an adult legislature. *Forsyth County v. Joyner* addresses denominational identification in a county’s legislative opening. The board’s school exercise falls under the school-prayer decisions whatever faith the prayer expresses.
+**Treatment of earlier authority:** *Marsh v. Chambers* concerns prayer opening the deliberations of an adult legislature. *Forsyth County v. Joyner* likewise preserves solemnization of adult legislative deliberations but does not authorize government-organized devotional participation by persons appearing in a nonlegislative capacity. The board’s devotional opening addressed to students in their school capacities falls under *Lee v. Weisman* and *Ingebretsen* whatever faith the prayer expresses.
 
 ##### Must a student show personal pressure to establish that the board’s sponsorship of prayer violates the Establishment Clause?
 
@@ -77121,7 +77121,7 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Proposition-level authority:** Stone-Zsela's Part III, joined by Stevens, O'Connor, Souter, Ginsburg and Breyer; six direct joins. Scalia, Kennedy and Thomas do not join the complete methodology.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+**Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's unanimous judgment for the adult program stands as decided. Its six-vote rationale, which applied Lemon's considerations in full, is a historical statement of that reasoning and not a mandatory method; the decision creates no new monitoring duty.
 
 **Limits and questions not reached:** A neutral identification notice is available but is no condition of the injunction. No universal disclaimer, devotional-monitoring duty or compulsory financing right follows.
 
@@ -77146,27 +77146,27 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 **Docket or dockets:** Nos. 96-552 and 96-553.
 **Decided:** June 23, 1997.
 
-##### I. Lemon governs through one inquiry into governmental religious authority and function
+##### I. The Lemon considerations are not a mandatory test for every Establishment Clause claim
 
-**Holding:** Lemon remains the governing Establishment Clause test, modified so that purpose, effects and entanglement are evidence within one inquiry: a specific prohibition or distinct doctrine controls when it resolves the conduct; an established permissible relationship defeats the claim on that ground; otherwise a legally sufficient unresolved allegation is decided through attribution and function under ordinary procedure. These are three routes within the updated Lemon test, not freestanding prongs, exemptions from review or an alternative test for uncertain cases.
+**Holding:** The Establishment Clause imposes real limits on governmental authority in matters of religion, but the variety of governmental activity it reaches does not make a common analytical sequence compulsory. The Court declines to treat Lemon's purpose, effects and entanglement considerations as a test every governmental act must independently satisfy. Purpose, effect and institutional relationship are evidence where the precedent applicable to the claim makes them material, existing specific holdings keep their force except where this decision expressly displaces them, and no new three-part or three-route inquiry or alternative test is created. The State may provide otherwise lawful supplementary secular instruction on religious-school premises under neutral eligibility rules; religious location, incidental savings to the school and ordinary administrative cooperation do not establish governmentally financed religious instruction or a union of religious and civil authority, and no separate bureaucracy, exclusive facilities, additional pre-enactment findings or extraordinary monitoring is required solely because religious institutions participate. Public officials assigned to lawful secular duties may be expected to discharge them absent concrete reason to conclude otherwise, but a legally sufficient claim that the program itself conducts or pays for religious instruction, diverts funds to a prohibited use or places public decision-making under religious control is adjudicated on its merits, on the program's terms and reasonably evidenced operation rather than its label. Ordinary procedural and evidentiary burdens apply, with no heightened pleading, irrebuttable presumption, need to prove completed conversion or misuse, or requirement to await disbursement when the statute itself directs a prohibited use.
 
 **Proposition-level authority:** Part I of the Opinion of the Court; Chief Justice Stone-Zsela and Justices O'Connor, Scalia, Kennedy and Thomas join this modification in full, supplying five direct joins at this level of generality.
 
-**Limits and questions not reached:** The court identifies the governmental act—an official message, organized event, exercise of supervisory power or expenditure—and the function it performs. For financing, the question is what government purchases or performs; all religious conduct of the recipient need not become government speech. Private-access authorization, religious identity and physical location are relevant in context but are not individually decisive.
+**Limits and questions not reached:** For supplementary secular instruction, the governmental service is distinguished from the school's own work. For financing, the question is what government purchases or performs; all religious conduct of the recipient need not become government speech. Private-access authorization, religious identity and physical location are relevant in context but are not individually decisive.
 
 Government may not organize worship as its own activity, prescribe religious profession or observance, adopt doctrine as governmental truth, solicit religious adherence through public authority, govern theology or confer civil authority on a religious basis. Denominational classifications retain their distinct strict-scrutiny rule. Independently identifiable secular work in a religious setting may be purchased with enforceable controls against devotional use and diversion. Restoration of private exercise restricted by custody or comparable governmental control remains subject to the applicable accommodation inquiry, not an automatic financing prohibition. Those distinct doctrines retain their own sources and burdens.
 
-Lemon addresses governmental sponsorship of religion, financing of religious functions and the improper union of civil and religious authority. Its method must identify those acts rather than condemn an independently secular service because officials supervise it to remain secular. Aguilar exposes that defect: location and repeated contact become substitutes for examining what the public program actually does. The Court therefore modifies Lemon's operation while retaining its constitutional concerns.
+Lemon addresses governmental sponsorship of religion, financing of religious functions and the improper union of civil and religious authority. Any applicable rule must identify those acts rather than condemn an independently secular service because officials supervise it to remain secular. Aguilar exposes that defect: location and repeated contact become substitutes for examining what the public program actually does. The Court therefore declines to apply Lemon as a mandatory sequence while retaining its constitutional concerns.
 
 Purpose and effects help identify the governmental function; institutional relationships show who directs it. Once prohibited conduct is established, actual conversion, religious success or a completed penalty is unnecessary. A secular objective cannot justify prohibited religious means. Conversely, a provider's religious motivation does not make its secular work devotional. Ordinary monitoring of secular performance is not itself establishment, even when repeated; civil control of doctrine and religious control of public authority remain forbidden.
 
-This method requires real operational separation and reliable accountability for funded work, but not invariably separate institutional governance or wholly distinct personnel. Shared structures cannot excuse devotional financing, and they do not automatically defeat a genuinely severable public service. Here public selection, staffing, materials and supervision identify the remedial service to be examined. The school's entire religious mission is not the governmental act.
+Governmental purchase of secular work in a religious setting requires real operational separation and reliable accountability for funded work, but not invariably separate institutional governance or wholly distinct personnel. Shared structures cannot excuse devotional financing, and they do not automatically defeat a genuinely severable public service. Here public selection, staffing, materials and supervision identify the remedial service to be examined. The school's entire religious mission is not the governmental act.
 
-The dissent's institutional-support objection warrants scrutiny of the service, not a presumption that its secular and religious functions are inseparable. Existing specific holdings continue to govern their established relationships: Kiryas Joel restricts denominational allocation of civil power; Rosenberger permits its controlled publication benefit; Pinette and Chabad distinguish private expression and governmental attribution. The Court does not decide absent voucher, monument, legislative-prayer or accommodation programs, or declare every future application compatible with every preserved precedent.
+The dissent's institutional-support objection warrants scrutiny of the service, not a presumption that its secular and religious functions are inseparable. Existing specific holdings continue to govern their established relationships: Kiryas Joel restricts denominational allocation of civil power; Rosenberger permits its controlled publication benefit; Pinette and Chabad distinguish private expression and governmental attribution. The Court does not decide absent voucher, direct-grant, monument, legislative-prayer or accommodation programs, or declare every future application compatible with every preserved precedent.
 
 The Court decides no tuition-voucher or provider-redemption scheme, monument, legislative-prayer program, general accommodation rule or all forms of direct aid. Parental selection does not itself answer what a particular expenditure purchases; no conclusion about an absent program displaces Witters or Mueller. Religious editorial viewpoint in Rosenberger is not automatically purchased devotional instruction. Private speech, free exercise, institutional religious autonomy, denominational scrutiny and accommodation retain their distinct sources and burdens. No controlling rationale is drawn from separate opinions under Marks.
 
-**Treatment of earlier authority:** Lemon v. Kurtzman remains governing, with its independent purpose, primary-effect and excessive-entanglement prongs modified into the three routes of this single inquiry. The actual holdings of Kiryas Joel, Rosenberger, Pinette, Chabad, Witters and Mueller remain in force; Zobrest supplies no Establishment Clause merits holding. Kiryas Joel's denominational-allocation and accommodation holdings remain intact; its preservation of Aguilar and Ball established the rule entering this decision, not a bar to the Court's express overruling. Zobrest's antecedent-law remand remains; it supplied no Establishment Clause merits holding and did not already undermine Aguilar by such a holding. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms; it concerns financing, not merely facility access, and neither decided this public-teaching case nor authorized every devotional expenditure. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship. Witters's actual benefit holding remains in force; no absent tuition-voucher or provider-redemption scheme is decided. Mueller's actual tax-benefit holding remains in force; the Court does not decide an absent funding program or silently enlarge or displace that holding.
+**Treatment of earlier authority:** Lemon v. Kurtzman's purpose, primary-effect and excessive-entanglement considerations are not a universal test. The actual holdings of Kiryas Joel, Rosenberger, Pinette, Chabad, Witters and Mueller remain in force; Zobrest supplies no Establishment Clause merits holding. Kiryas Joel's denominational-allocation and accommodation holdings remain intact; its preservation of Aguilar and Ball established the rule entering this decision, not a bar to the Court's express overruling. Zobrest's antecedent-law remand remains; it supplied no Establishment Clause merits holding and did not already undermine Aguilar by such a holding. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms; it concerns financing, not merely facility access, and neither decided this public-teaching case nor authorized every devotional expenditure. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship. Witters's actual benefit holding remains in force; no absent tuition-voucher or provider-redemption scheme is decided. Mueller's actual tax-benefit holding remains in force; the Court does not decide an absent funding program or silently enlarge or displace that holding.
 
 ##### II. Separately administered secular instruction is not forbidden because of its religious-school location
 
@@ -77174,17 +77174,17 @@ The Court decides no tuition-voucher or provider-redemption scheme, monument, le
 
 **Proposition-level authority:** Part II of the Court's opinion; Chief Justice Stone-Zsela and Justices O'Connor, Scalia, Kennedy and Thomas directly joins the rule, its secular-control qualifications and its precise treatment of precedent.
 
-**Material application:** The Court holds that the constitutional inquiry must distinguish the public remedial service from the religious school's own instruction. Lemon, as updated in Part I, identifies the governmental act and its religious or secular function, using purpose, effects and institutional relationships as evidence within that inquiry. Here the remedial purpose, independent selection of eligible children, public staffing and supervision, secular materials and restrictions on religious participation identify a supplementary public service. Those safeguards establish this program's severable secular operation; operational separation and reliable accountability do not invariably require wholly distinct personnel or separate institutional governance. Ordinary consultation about a child's secular educational needs is distinct from joint teaching. Neutral eligibility or public employment alone would not excuse devotional instruction or diversion.
+**Material application:** The Court holds that the constitutional inquiry must distinguish the public remedial service from the religious school's own instruction. Part I's distinction between the public remedial service and the school's own instruction identifies the governmental act and its religious or secular function, with purpose, effects and institutional relationships as evidence where material. Here the remedial purpose, independent selection of eligible children, public staffing and supervision, secular materials and restrictions on religious participation identify a supplementary public service. Those safeguards establish this program's severable secular operation; operational separation and reliable accountability do not invariably require wholly distinct personnel or separate institutional governance. Ordinary consultation about a child's secular educational needs is distinct from joint teaching. Neutral eligibility or public employment alone would not excuse devotional instruction or diversion.
 
 Aguilar treated the supervision needed to preserve secular instruction as a reason to prohibit the instruction on religious premises. That categorical inference is unsound: supervising public teachers' secular work is not, without more, governing the school's religious affairs. The absence of a finding of indoctrination does not prove every possible defect absent, but location cannot substitute for the connection between the challenged public service and an actual constitutional objection. Nor does an incidental institutional benefit alone turn this separately controlled service into religious teaching.
 
-These safeguards existed when Aguilar was decided. The legal defect is the categorical inference that confuses secular supervision with religious sponsorship and control, not a newly discovered factual transformation. Continuing expense and impaired access make the consequence substantial; they are not the constitutional rule. Property, contractual, completed-transaction and educational-service interests receive their actual weight. No identified concrete property or completed-transaction entitlement requires retaining the categorical ban; established obligations and service continuity remain protected in implementation. Ball's Shared Time program implicated the corresponding inference about supplementary public teaching. Its distinct Community Education program predominantly used religious-school teachers and principals, and today's holding neither approves that arrangement nor reopens its judgment. The onsite rule applies Lemon as modified in Part I; the Court does not approve every program considered in Ball or reopen its completed judgment.
+These safeguards existed when Aguilar was decided. The legal defect is the categorical inference that confuses secular supervision with religious sponsorship and control, not a newly discovered factual transformation. Continuing expense and impaired access make the consequence substantial; they are not the constitutional rule. Property, contractual, completed-transaction and educational-service interests receive their actual weight. No identified concrete property or completed-transaction entitlement requires retaining the categorical ban; established obligations and service continuity remain protected in implementation. Ball's Shared Time program implicated the corresponding inference about supplementary public teaching. Its distinct Community Education program predominantly used religious-school teachers and principals, and today's holding neither approves that arrangement nor reopens its judgment. The onsite rule applies Part I's distinction; the Court does not approve every program considered in Ball or reopen its completed judgment.
 
 **Limits and questions not reached:** Independent prohibitions on governmental worship, devotional financing and improper institutional control remain; public employment and neutral eligibility do not immunize supported devotional conduct.
 
-**Material judgment:** Both judgments vacated and remanded, 5–4, for tailored prospective Rule 60(b)(5) relief; Lemon modified as the governing test; Aguilar's categorical rule overruled and Ball's corresponding Shared Time rationale displaced at the stated scope.
+**Material judgment:** Both judgments vacated and remanded, 5–4, for tailored prospective Rule 60(b)(5) relief; Lemon's considerations not treated as a mandatory test; Aguilar's categorical rule overruled and Ball's corresponding Shared Time rationale displaced at the stated scope.
 
-**Treatment of earlier authority:** Aguilar v. Felton is overruled as authority for categorically excluding this safeguarded public Title I service from religious-school premises; no reopening of completed claims or authorization of religious instruction follows. School District of Grand Rapids v. Ball loses its contrary Shared Time rationale at the same scope, insofar as religious location, presumed inculcation, incidental school benefit or ordinary secular monitoring categorically condemns the separately administered public service; its Community Education judgment and unaddressed grounds remain undisturbed. Lemon v. Kurtzman governs through the updated inquiry stated in Holding I.
+**Treatment of earlier authority:** Aguilar v. Felton is overruled as authority for categorically excluding this safeguarded public Title I service from religious-school premises; no reopening of completed claims or authorization of religious instruction follows. School District of Grand Rapids v. Ball loses its contrary Shared Time rationale at the same scope, insofar as religious location, presumed inculcation, incidental school benefit or ordinary secular monitoring categorically condemns the separately administered public service; its Community Education judgment and unaddressed grounds remain undisturbed. Holding I states why Lemon's considerations are not applied as a mandatory test.
 
 For the significant-change inquiry and injunction remedy in Holdings III–IV, see Federal Courts, “Modification of continuing injunctions,” Agostini, June 23, 1997, Nos. 96-552 and 96-553.
 
@@ -77197,15 +77197,15 @@ For the significant-change inquiry and injunction remedy in Holdings III–IV, s
 
 ##### When does a district make a church’s devotional presentation part of its public school commencement?
 
-**Holding:** The First and Fourteenth Amendments forbid a district to incorporate a faith’s devotional presentation into the graduation it conducts. Attribution turns on the district’s arrangements for the ceremony. Religious ownership of the premises, an incidental symbol, secular reasons for renting the hall, and a program without prayer do not by themselves resolve the question.
+**Holding:** The First and Fourteenth Amendments forbid a district to incorporate a faith’s devotional presentation into the graduation it conducts. Responsibility turns on the district’s own conduct in arranging the ceremony. Religious ownership of the premises, an incidental symbol, secular reasons for renting the hall, and a program without prayer do not by themselves resolve the question. A district’s choice of a privately owned religious facility for an otherwise secular graduation, and the host’s religious objects or privately maintained literature, do not without more establish official religious observance; arranging worship, incorporating religious solicitation directed at pupils as part of the ceremony, or exerting substantial school-created pressure to take part remains forbidden. The record shows religious outreach during the events but not on what terms it occurred or whether the district made it part of its program, so a judgment of liability requires proof of official adoption under the ordinary requirements for summary judgment.
 
-**Proposition-level authority:** Breyer’s opinion of the Court, joined throughout by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+**Proposition-level authority:** Stone-Zsela’s opinion of the Court, joined throughout by Scalia, Kennedy, Thomas and Roberts.
 
-**Material application:** After objections, the District continued to seat graduates in pews with devotional and outreach materials facing the cross over the diploma stage. The church controlled its property, but the schools controlled how and where students could graduate with their classmates. Taken together, those arrangements made the devotional setting part of the schools’ presentation.
+**Material application:** After objections, the District continued to seat graduates in pews with devotional and outreach materials facing the cross over the diploma stage. The church controlled its property and refused requests to cover the cross. The record shows religious outreach during the events but not on what terms it occurred or whether the District made it part of its program. The District’s choice of venue and the host’s objects and literature do not alone establish that the devotional setting was part of the schools’ own presentation, and genuine disputes about authorized outreach remain for proof.
 
-**Treatment of earlier authority:** *Doe v. Porter* distinguishes using privately owned premises from adopting their devotional use. *Lee v. Weisman* recognizes the practical cost to a student of missing graduation. *Santa Fe Independent School District v. Doe*, *Indian River School District v. Doe* and *Town of Greece v. Galloway* direct attention to the public body’s control over the occasion even when someone else supplies the religious message.
+**Treatment of earlier authority:** *Doe v. Porter* distinguishes using privately owned premises from adopting their devotional use. *Lee v. Weisman* recognizes the practical cost to a student of missing graduation. *Lee*, *Ingebretsen v. Jackson Public School District*, *Santa Fe Independent School District v. Doe* and *Porter* govern official organization of worship, devotional instruction or solicitation, and *Indian River School District v. Doe* looks to who arranges the official occasion. *Bauchman v. West High School* distinguishes actual religious use from academic activity at religious premises. *Town of Greece v. Galloway* illustrates government adoption of a religious exercise despite private authorship, not a rule attributing every message at a selected venue to government.
 
-See also [municipal liability and relief for the affected plaintiffs](#who-may-obtain-damages-or-prospective-relief-for-the-districts-staging-of-commencement) in Federal Courts: Immunities and Remedies.
+See also [the conditions for municipal liability and relief](#who-may-obtain-damages-or-prospective-relief-for-the-districts-staging-of-commencement) in Federal Courts: Immunities and Remedies.
 
 ### Religious freedom and congressional enforcement
 
@@ -77236,7 +77236,7 @@ For Congress's congruent-and-proportional enforcement authority and its limits, 
 
 **Limits and questions not reached:** No blanket reopening, retrospective recovery or reconsideration of independent constitutional or state-law grounds follows. Particular transactional or remedial reliance claims require their own lawful source.
 
-**Treatment of earlier authority:** Church of Scientology and Swanner are limited prospectively in the invalid §5-based State and local field, preserving completed judgments, independent grounds and statutory reasoning where validly operative. Agostini retains Lemon as the governing Establishment Clause test and updates it into one inquiry with three routes: a specific prohibition or distinct doctrine controls; an established permissible relationship defeats the claim on that ground; otherwise a legally sufficient unresolved allegation receives the attribution-and-function inquiry. Purpose, effects and entanglement are evidence within that inquiry, not freestanding prongs or an alternative test. Its overruling of Aguilar's categorical onsite rule and displacement of Ball's corresponding Shared Time rationale concern a different Establishment Clause setting and supply no RFRA power ruling. Plyler's prospective-relief rule does not authorize redefinition of substantive rights.
+**Treatment of earlier authority:** Church of Scientology and Swanner are limited prospectively in the invalid §5-based State and local field, preserving completed judgments, independent grounds and statutory reasoning where validly operative. Agostini rejects compulsory application of Lemon as a universal Establishment Clause test and expressly displaces the categorical prohibition of safeguarded onsite public supplementary secular instruction, overruling Aguilar and displacing Ball's corresponding Shared Time rationale. That distinct Establishment Clause ruling concerns a different setting and supplies no basis for federal power to impose RFRA's universal State and local command. Plyler's prospective-relief rule does not authorize redefinition of substantive rights.
 
 ### Compelled financing of collective marketing
 
@@ -77426,11 +77426,11 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 
 ##### Official university commencement worship violates the Establishment Clause on this record
 
-**Holding:** A public university violates the Establishment Clause when it incorporates officially arranged religious prayer into its commencement exercises, as the University did by selecting a religious leader to conduct actual invocation and benediction prayers as components of its official commencement. The violation does not depend on whether attendance is compulsory, whether the prayer is sectarian, or whether the ceremony also serves secular purposes. This governmental organization of worship falls under the specific-prohibition route of Lemon as Agostini modified it; mature attendance, meaningful freedom to abstain, brevity, nonsectarian language and a sincere ceremonial purpose do not cure it.
+**Holding:** A public university violates the Establishment Clause when it incorporates officially arranged religious prayer into its commencement exercises, as the University did by selecting a religious leader to conduct actual invocation and benediction prayers as components of its official commencement. The violation does not depend on whether attendance is compulsory, whether the prayer is sectarian, or whether the ceremony also serves secular purposes. This governmental organization of worship is forbidden by the rule against school-organized worship that Lee and Ingebretsen apply; mature attendance, meaningful freedom to abstain, brevity, nonsectarian language and a sincere ceremonial purpose do not cure it.
 
 **Proposition-level authority:** Stone-Zsela's Parts II–III, joined by Stevens, O'Connor, Souter, Ginsburg and Breyer; six Justices.
 
-**Limits and questions not reached:** The specific official-worship prohibition resolves this practice under Lemon as modified by Agostini; no independent primary-effect prong, separate coercion showing, sham-purpose, denominational-exclusion or excessive-entanglement finding is required. No other adult ceremonial arrangement is decided.
+**Limits and questions not reached:** The specific official-worship prohibition of Lee and Ingebretsen resolves this practice; no independent primary-effect prong, separate coercion showing, sham-purpose, denominational-exclusion or excessive-entanglement finding is required. No other adult ceremonial arrangement is decided.
 
 ##### Relief must address the supported official practice and preserve private expression
 
@@ -77442,47 +77442,47 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 
 **Operative remedy or transition:** Reversed and remanded, 6–3, for prospective relief limited to the supported official prayer practice, subject to continuing standing and ordinary injunction requirements. No damages, fee ruling or automatic hearing is ordered.
 
-**Treatment of earlier authority:** Lee and Ingebretsen's official-worship prohibition is applied to the actual university commencement program; their separate substantial-pressure rules remain unchanged and need not be applied to find a violation here. Engel and Schempp retain their official-worship protections despite nonsectarian wording and permission to abstain. Lemon remains the governing test as Agostini modified it: the specific-prohibition route resolves this governmental organization of worship, and primary religious effect is evidence rather than an independent prong. Agostini's onsite secular-service holding does not authorize governmental worship. Marsh is distinguished by its legislative context, and Sherman by its civic exercise. Pinette, Rosenberger, Good News and Mergens preserve genuinely private religious expression; their neutral-access holdings do not authorize governmental worship. No precedent is overruled.
+**Treatment of earlier authority:** Lee and Ingebretsen's official-worship prohibition is applied to the actual university commencement program; their separate substantial-pressure rules remain unchanged and need not be applied to find a violation here. Engel and Schempp retain their official-worship protections despite nonsectarian wording and permission to abstain. Agostini does not make Lemon's purpose, effects and entanglement considerations a test for every claim: the official-worship rule resolves this governmental organization of worship, and primary religious effect is evidence rather than an independent prong. Agostini's onsite secular-service holding does not authorize governmental worship. Marsh is distinguished by its legislative context, and Sherman by its civic exercise. Pinette, Rosenberger, Good News and Mergens preserve genuinely private religious expression; their neutral-access holdings do not authorize governmental worship. No precedent is overruled.
 
-### Religious preference in a county commission’s opening prayers
+### Official religious exercise in a county commission’s opening prayers
 
 #### Forsyth County v. Joyner, 653 F.3d 341 (4th Cir. 2011) (judgment below)
 
 **Docket or dockets:** Review of the Fourth Circuit judgment reported at 653 F.3d 341.
 **Decided:** April 2, 2012.
 
-##### When does a county’s legislative-prayer practice make one faith’s devotion the commission’s own?
+##### When does a county’s legislative prayer make residents participants in its official religious ceremony?
 
-**Holding:** A county may open legislative deliberations with prayer, but it exceeds the historical allowance when its sustained practice identifies the board’s official opening before residents conducting public business with one faith. Inviting clergy on inclusive terms and allowing them to choose their words do not cure a preference the county’s practice actually produces.
+**Holding:** A county may open legislative deliberations with prayer, but it exceeds the historical allowance when it makes persons who appear before it for public business participants in its official religious ceremony. Inviting clergy on inclusive terms and allowing them to choose their words do not privatize the board’s religious undertaking when its chair invites those present to join.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
 
-**Material application:** The board placed the invocation on its agenda, the clerk recruited the speaker and the board used the exercise to open public business. Nearly four-fifths of the prayers sampled under the policy expressly identified Christianity. That pattern bore on the use the county made of its ceremony.
+**Material application:** The board placed the invocation on its agenda, the clerk recruited the speaker and the board used the exercise to open public business. The chair introduced the speaker and invited those present to stand for worship, and commissioners and most of the audience stood. Nearly four-fifths of the prayers sampled under the policy expressly identified Christianity, which shows a recurring practice but supplies no denominational test.
 
-**Limits and questions not reached:** Neither an isolated faith-specific reference nor a particular percentage establishes a violation by itself. Relief addresses the county’s conduct. It does not require officials to edit prayers, divide opportunities among faiths or restrict residents’ independent remarks.
+**Limits and questions not reached:** Neither an isolated faith-specific reference nor a particular percentage establishes a violation by itself. A guest’s own expression of faith is not itself the violation. Relief ends the resident-directed program and leaves the commissioners’ own solemnization in place. It does not require officials to edit prayers, divide opportunities among faiths or restrict residents’ independent remarks.
 
 **Operative remedy or transition:** The Fourth Circuit’s judgment is affirmed. The declaration and prospective injunction against the practice as conducted remain in effect.
 
-**Treatment of earlier authority:** *Marsh v. Chambers* permits legislative prayer within the historical limit against using the occasion to advance or disparage a faith. *Tanford v. Brand* and *Chaudhuri v. Tennessee* explain why independently composed prayer can still be an official exercise. *Bronx Household of Faith v. Board of Education* concerned a private group organizing its own meeting in a forum open to comparable groups.
+**Treatment of earlier authority:** *Marsh v. Chambers* permits legislative prayer that solemnizes the body’s own deliberations; it does not authorize making those who appear before the body participants in its religious ceremony. *Tanford v. Brand* and *Chaudhuri v. Tennessee* explain why independently composed prayer can still be an official exercise. *Bronx Household of Faith v. Board of Education* concerned a private group organizing its own meeting in a forum open to comparable groups.
 
 ### Municipal legislative prayer before residents conducting public business
 
-#### Town of Greece v. Galloway, 572 U.S. 565 (2014) — official identification with a faith
+#### Town of Greece v. Galloway, 572 U.S. 565 (2014) — official devotional opening addressed to residents
 
 **Docket or dockets:** No. 12-696.
 **Decided:** May 5, 2014.
 
-##### When does a town board make devotion identified with one faith its official opening before residents?
+##### When does a town board make its legislative prayer an official devotional exercise addressed to residents?
 
-**Holding:** A board may open legislative deliberations with prayer. It violates the Establishment Clause when its sustained course of conduct makes devotion identified with one faith the board’s official ceremony before residents appearing on public business. Attribution turns on who arranges and presents the opening, whom it addresses and how it operates over time. Open invitations and guest authorship bear on attribution but do not cure established official identification.
+**Holding:** A board may solemnize its legislative deliberations with prayer. It violates the Establishment Clause when it organizes and repeatedly presents a devotional opening addressed to residents appearing on public business and invites their participation as part of its official procedure. The inquiry turns on who arranges and presents the opening, whom it addresses and whether it invites residents to take part. Guest authorship of the words and the absence of a sanction for refusing do not make the exercise private.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five Justices).
 
-**Material application:** The supervisor regularly introduced a town chaplain at the official opening, and speakers invited residents to pray with the board before it heard their business. Against the long pattern of Christian invocations, the Town’s willingness to receive volunteers and four intervening non-Christian invocations did not overcome the evidence of official adoption.
+**Material application:** The supervisor regularly introduced a town chaplain at the official opening, and speakers invited residents to pray with the board before it heard their business. The Town’s willingness to receive volunteers and four intervening non-Christian invocations did not change the official arrangement or its invitation to residents, and the Court does not rest on how often Christian invocations occurred.
 
-**Limits and questions not reached:** An isolated reference, a numerical tally or an observer’s personal offense cannot decide attribution. Residents need not prove that the board rejected a volunteer, threatened a penalty or decided a petition according to belief.
+**Limits and questions not reached:** An isolated reference, a numerical tally or an observer’s personal offense does not itself establish a violation. The rule requires neither a showing of denominational frequency nor the censorship of guests’ prayers. Residents need not prove that the board rejected a volunteer, threatened a penalty or decided a petition according to belief.
 
-**Treatment of earlier authority:** *Marsh v. Chambers* permits legislative solemnization subject to the prohibition on advancing or disparaging a faith. *Forsyth County v. Joyner* governs a board’s sustained identification with a faith before residents seeking action. *Santa Fe Independent School District v. Doe* explains why a guest’s authorship alone cannot make an officially presented devotion private, although this case concerns adults before a legislative body.
+**Treatment of earlier authority:** *Marsh v. Chambers* permits solemnization of legislative deliberations, not making religious participation part of residents’ civic encounter with the board. *Forsyth County v. Joyner* distinguishes lawmakers’ historically permitted solemnization from an official devotional program inviting residents to participate in connection with public business. *Santa Fe Independent School District v. Doe* distinguishes official adoption of the exercise from private composition of the words, although this case concerns adults before a legislative body.
 
 For the relief in *Town of Greece*, No. 12-696, May 5, 2014, see [the declaration and limits on prospective relief](#what-relief-may-a-court-order-against-the-towns-unconstitutional-opening-practice) in Federal Courts: Immunities and Remedies.
 
@@ -77581,7 +77581,7 @@ For the related state claim’s retention after revival of federal claims, see V
 
 **Treatment of earlier authority:**
 
-- **Agostini v. Felton:** Applied. Purpose, effects and entanglement inform one inquiry; no former independent Lemon prong returns.
+- **Agostini v. Felton:** Applied. Lemon’s purpose, effects and entanglement considerations are not a mandatory test for every Establishment Clause claim, and no general inquiry into motive, primary effect or entanglement is needed here.
 - **Tanford v. Brand:** Applied to officially arranged devotional prayer at the supported university functions beyond commencement; its private-expression and remedial limits remain.
 - **Lee v. Weisman:** Applied for the independent prohibition on official worship. Its practical-pressure ground remains intact and is not decided here.
 - **Ingebretsen v. Jackson Public School District:** Applied for official attribution and relief preserving private expression; student or private delivery alone cannot privatize official worship.
@@ -77631,7 +77631,7 @@ For the related state claim’s retention after revival of federal claims, see V
 
 **Proposition-level authority:** Breyer's Part I is joined by all eight other Justices. It answers the establishment question without determining the separate scope of the speech forum.
 
-**Limits and questions not reached:** The congregation, rather than school officials, would arrange the services. Genuine official adoption, control or preferential operation requires its own inquiry. Agostini’s modified Lemon framework applies; the ruling neither opens every public building nor immunizes every religious use.
+**Limits and questions not reached:** The congregation, rather than school officials, would arrange the services. Genuine official adoption, control or preferential operation requires its own inquiry. The private-forum rules of Lamb’s Chapel, Pinette and Chabad apply; the ruling neither opens every public building nor immunizes every religious use.
 
 ##### 2. An admitted instructional subject cannot exclude its religious perspective
 
@@ -77653,7 +77653,7 @@ For the related state claim’s retention after revival of federal claims, see V
 
 **Treatment of earlier authority:**
 
-- **Agostini:** The governing modified Lemon inquiry is applied without reinstating independent former prongs or replacing it with a coercion-only rule.
+- **Agostini:** Lemon's purpose, effects and entanglement considerations are not applied as a mandatory test for this claim; the specific private-forum holdings govern, and no coercion-only rule displaces them.
 - **Lamb's Chapel; Good News/Good Sports; Church on the Rock:** Their instruction and viewpoint holdings apply; their standalone-worship reservations are answered only for the present comparable use.
 - **Rosenberger:** Viewpoint neutrality within the actual program supplies the speech principle; its printing-benefit setting is not converted into a general funding obligation.
 - **Pinette and Chabad:** Preserve bounded private access and contextual attribution; location and religious identity alone are insufficient.
@@ -77764,9 +77764,9 @@ For the other questions decided in this same case, docket and date, see Federal 
 
 **Proposition-level authority:** Part II of Ginsburg's opinion; all nine Justices join the complete rule and its bounded original-complaint application.
 
-**Limits and questions not reached:** Agostini's unified attribution-and-function inquiry governs; separate purpose, effects and entanglement prongs are not revived. The original repertoire/venue theory differs from the amendment's concrete devotional allegations. No actual purpose, worship, universal voluntariness, independent retaliation claim or separate pressure finding is adjudicated.
+**Limits and questions not reached:** Settle and Schempp permit genuine academic study, and Lee and Tanford prohibit official worship; no general inquiry into motive, primary effect or entanglement is required. The original repertoire/venue theory differs from the amendment's concrete devotional allegations. No actual purpose, worship, universal voluntariness, independent retaliation claim or separate pressure finding is adjudicated.
 
-**Treatment of earlier authority:** Agostini supplies the unified Lemon inquiry; Settle preserves genuine pedagogy without immunity for unconstitutional function; Lee, Ingebretsen and Tanford retain their distinct official-worship and pressure rules.
+**Treatment of earlier authority:** Schempp distinguishes academic study from devotional practice; Settle preserves genuine pedagogy without immunity for unconstitutional function; Lee, Ingebretsen and Tanford retain their distinct official-worship and pressure rules.
 
 ##### The genuine grade-neutral option defeats the original compelled-singing theory
 
@@ -78187,7 +78187,7 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 
 ##### Parental choice does not alter the constitutional character of what government purchases
 
-**Holding:** The Establishment Clause prohibits government from paying for worship, religious indoctrination, or instructional work in which religious formation is inseparable from the publicly financed service. Parental choice does not alter the constitutional character of what government purchases. A religious institution remains eligible to provide an independently identifiable secular service, but only where the funded work is genuinely secular and enforceable conditions prevent public payment for devotional activity. Religious affiliation alone neither proves a violation nor establishes an entitlement to funding. The rule protects genuinely private benefits and public services whose secular function can be reliably separated from religious instruction. Wisconsin therefore cannot use taxpayer funds to purchase demonstrated, integrated devotional instruction merely because the payment passes through parental choice; neutral eligibility does not cure an unconstitutional governmental expenditure.
+**Holding:** The Establishment Clause prohibits government from paying for worship, religious indoctrination, or instructional work in which religious formation is inseparable from the publicly financed service. Parental choice does not alter the constitutional character of what government purchases. A religious institution remains eligible to provide an independently identifiable secular service, but only where the funded work is genuinely secular and enforceable conditions prevent public payment for devotional activity. Religious affiliation alone neither proves a violation nor establishes an entitlement to funding. Ordinary eligibility, cost documentation and public-fund restrictions remain sufficient absent a concrete showing of unconstitutional design or use. The rule protects genuinely private benefits and public services whose secular function can be reliably separated from religious instruction. Wisconsin therefore cannot use taxpayer funds to purchase demonstrated, integrated devotional instruction merely because the payment passes through parental choice; neutral eligibility does not cure an unconstitutional governmental expenditure.
 
 **Proposition-level authority:** O'Connor's Part I is joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Six direct joins control the rule and its application; the remedy has the separate coalition stated below.
 
@@ -78209,8 +78209,8 @@ The lower courts must apply the actual funded-function holding to provider/payme
 
 **Treatment of earlier authority:**
 
-- **Agostini v. Felton:** Applied. Its inquiry into what the governmental expenditure purchases governs, and its reserved voucher question is answered at that level: parental routing does not alter the character of what government purchases. Its permission for separately administered secular instruction under reliable public controls marks the secular services that remain eligible. Its modified Lemon inquiry remains governing.
-- **Lemon v. Kurtzman:** Continues through Agostini's unified inquiry. Its former independent prongs are not restored.
+- **Agostini v. Felton:** Applied to publicly delivered secular instruction: its permission for separately administered secular instruction under reliable public controls marks the secular services that remain eligible. It did not decide tuition vouchers; for a restricted provider-cost payment, parental routing does not alter the character of what government purchases. Its refusal to treat Lemon's considerations as a mandatory test is followed.
+- **Lemon v. Kurtzman:** Not applied as a mandatory test; its purpose, effect and entanglement considerations are evidence only where the funded-function rule makes them material.
 - **Witters v. Washington Department of Services for the Blind; Mueller v. Allen:** Preserved as genuinely private benefits (an individual vocational grant; a generally available tax deduction). Neither makes a restricted payment for integrated devotional instruction a private benefit.
 - **Rosenberger v. Rector and Visitors of the University of Virginia:** Preserved as an actual controlled printing benefit for independently attributed expression; it does not equate all spending with a forum or authorize every devotional expenditure.
 - **Bronx Household of Faith; Pinette; Chabad:** Preserve genuinely private expression and contextual attribution. Private access does not itself resolve governmental purchase of instructional work.
@@ -78399,8 +78399,8 @@ See also [the scope of interlocutory review](#coverage-questions-on-an-appeal-fr
 **Treatment of earlier authority:**
 
 - **Jackson v. Benson:** Applied to the actual integrated instructional function; its provider-cost formula is distinguished in amount, without making capped tuition sufficient to separate devotional work. Its limits preserving private benefits and secular services remain.
-- **Agostini v. Felton:** Applied as the governing unified Lemon inquiry and to the distinction between integrated devotional work and separately controlled secular instruction; no categorical inference follows from religious location.
-- **Lemon v. Kurtzman:** Continues only through Agostini's unified inquiry; the former independent purpose, effect and entanglement prongs are not revived.
+- **Agostini v. Felton:** Applied to the distinction between integrated devotional work and separately controlled secular instruction; no categorical inference follows from religious location. Its refusal to treat Lemon's considerations as a mandatory test is followed.
+- **Lemon v. Kurtzman:** Not applied as a mandatory test; the former independent purpose, effect and entanglement prongs are not revived and matter only where the funding rule makes them material.
 - **Rosenberger v. Rector and Visitors of the University of Virginia:** Its controlled printing benefit for independently directed expression remains valid; that relationship does not determine the ordinary tuition purchase here.
 - **Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah:** Its neutrality and religious-targeting inquiry is preserved; refusal of the demonstrated devotional purchase is not a license for hostile religious discrimination.
 - **Shahar v. Bowers:** Applied to the independent free-exercise inquiry and the irrelevance of theological compulsion to sincere exercise.
@@ -78417,7 +78417,7 @@ See also [the scope of interlocutory review](#coverage-questions-on-an-appeal-fr
 
 ##### Whether allegations that an intermediary directs credited contributions to inseparably religious tuition state an Establishment Clause claim
 
-**Holding:** Taxpayers state a claim by alleging that a scholarship organization restricts credited payments to tuition that purchases instruction inseparable from religious formation. A family’s choice of school does not establish at the pleading stage that the family independently controlled the benefit or that the payment bought secular instruction.
+**Holding:** Taxpayers state a claim by alleging that a scholarship organization restricts credited payments to tuition that purchases instruction inseparable from religious formation. Neither a donor’s contribution through the credit nor a family’s choice of school establishes at the pleading stage that the benefit was independently controlled or that the payment bought secular instruction.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
 
@@ -78425,7 +78425,7 @@ See also [the scope of interlocutory review](#coverage-questions-on-an-appeal-fr
 
 **Operative remedy or transition:** Affirm reinstatement of the claim and allow proof of the alleged uses. Any prospective decree must stop the religious financing proved at the affected providers while preserving separable lawful uses.
 
-**Treatment of earlier authority:** *Agostini v. Felton* applies *Lemon v. Kurtzman* to the function of the financed activity and whether it is attributable to government. *Zelman v. Simmons-Harris* requires examination of the service actually purchased despite the route through the family and preserves genuine private benefits and separately identifiable secular instruction.
+**Treatment of earlier authority:** *Agostini v. Felton* judges public aid by the particular program’s restriction, control and actual financed function. *Zelman v. Simmons-Harris* requires examination of the service actually purchased despite the route through the family and preserves genuine private benefits and separately identifiable secular instruction.
 
 ### Public funding of a religious prison rehabilitation curriculum
 
@@ -78491,7 +78491,7 @@ No Establishment, free-exercise, RFRA or state claim is revived or decided. Reli
 - **Rosenberger v. Rector and Visitors of the University of Virginia, June 29, 1995:** Its private-publication viewpoint equality and controlled printing-benefit holdings remain intact. The compulsory-fee question it reserved is resolved here for the defined broad educational expression program, with separate safeguards for payers and recipients.
 - **Gibson v. Florida Bar, December 4, 1991:** Its advance-protection, chargeability-burden and impartial-review requirements remain for established compulsory nongermane charges. It does not itself establish a violation in the ordinary program upheld here, so those procedures are not imposed on that program.
 - **Air Line Pilots Association v. Miller, May 26, 1998:** Its distinction between offering impartial arbitration and requiring nonconsenting objectors to exhaust it remains unchanged. No new mandatory arbitration mechanism is created.
-- **Agostini v. Felton, June 23, 1997; Jackson v. Benson, March 16, 1999; Strout v. Albanese, February 28, 2000:** Their distinct rules concerning the actual governmental religious function remain effective. This private-expression decision does not replace Agostini's unified Lemon inquiry, authorize a devotional purchase or treat religious identity alone as governmental religious work.
+- **Agostini v. Felton, June 23, 1997; Jackson v. Benson, March 16, 1999; Strout v. Albanese, February 28, 2000:** Their distinct rules concerning the actual governmental religious function remain effective. This private-expression decision does not alter Agostini's treatment of public aid and service administration, authorize a devotional purchase or treat religious identity alone as governmental religious work.
 
 ### Communicative targeting in public-nudity regulation
 
@@ -78755,8 +78755,8 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Treatment of earlier authority:**
 
-- **Agostini v. Felton:** Applied as the governing governmental-act/function inquiry; purpose, effects and entanglement remain evidence within that inquiry, not independent surviving prongs.
-- **Lemon v. Kurtzman:** Continues in the form Agostini adopted; the Court revives neither an independent purpose test nor an independent endorsement test.
+- **Agostini v. Felton:** Concerns public aid and publicly delivered secular instruction; its refusal to make Lemon's considerations a mandatory test leaves Lee and Ingebretsen's rule against school-organized worship controlling here.
+- **Lemon v. Kurtzman:** Not applied as a mandatory test; the Court revives neither an independent purpose test nor an independent endorsement test.
 - **Lee v. Weisman:** Its official-organization rule applies to this school-created invocation mechanism. Its independently sufficient substantial-pressure rule remains, without a compulsory-attendance prerequisite; no new pressure holding is made here.
 - **Ingebretsen v. Jackson Public School District:** Its rejection of automatic insulation by student delivery and its protection of lawful private expression apply. Its provision-sensitive interim ruling is not recast as a universal rule invalidating every future religious message.
 - **Tanford v. Brand:** Preserved for its established official devotional program and its distinction between independent wording and private access; the Court does not transplant every feature of university commencement to football.
@@ -78780,7 +78780,7 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Proposition-level authority:** Breyer's opinion of the Court, Parts I-III, unanimous at the stated substantive scope. Agreement does not adopt earlier unjoined theories.
 
-**Limits and questions not reached:** Agostini's unified governmental-authority-and-function inquiry remains operative. An independently sufficient specific prohibition or established permissible relationship is addressed first; otherwise unresolved legally sufficient allegations receive ordinary attribution and function analysis. Per-capita enrollment allocation does not alone establish individual direction of the funded religious use.
+**Limits and questions not reached:** Agostini's refusal to treat Lemon's considerations as a mandatory test applies; the funded-function rule, not a generic sequence, resolves the claim. Neutral allocation alone does not authorize a proved funded religious use, and separate personnel, corporate restructuring and a universal failsafe monitoring system are not categorical prerequisites. Per-capita enrollment allocation does not alone establish individual direction of the funded religious use.
 
 ##### 2. Actual use is established here; affiliation and possible diversion cannot replace proof
 
@@ -78810,8 +78810,8 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Treatment of earlier authority:**
 
-- Agostini v. Felton governs through the modified, unified Lemon inquiry, with actual operational control and secular-service qualifications. Religious location and incidental savings do not supply a presumption, while nominal neutrality does not excuse actual devotional financing.
-- Lemon v. Kurtzman remains in force only as modified in Agostini; its former independent prongs do not return as an alternative test.
+- Agostini v. Felton is applied for its rejection of a presumption from religious location or incidental savings, its adjudication of a sufficient claim on the program's terms and reasonably evidenced operation, and its attention to actual operational control; nominal neutrality does not excuse actual devotional financing.
+- Lemon v. Kurtzman's considerations are not applied as a mandatory test; purpose, effect and institutional relationship are evidence only where the funded-function rule makes them material.
 - Jackson v. Benson supplies the actual financed-function prohibition and the conflict-specific remedial inquiry, preserving lawful separable applications rather than treating all benefits to religious education alike.
 - Strout v. Albanese preserves that financed-function boundary in its tuition relationship and expressly protects genuine secular separation; it is not a universal voucher judgment.
 - Meek v. Pittenger and Wolman v. Walter are displaced insofar as their conclusive equipment-category reasoning condemns reliably lawful secular relationships by religious character or presumed diversion. Unrelated holdings and applicable safeguards are not erased.
@@ -78946,7 +78946,7 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Material application:** The Fund owns, maintains and lights its parcel under a genuine fair-price sale; no covenant enforcement is established. The continuing governmental act is the City's presentation of its surrounding park as an undifferentiated setting for its historical religious centerpiece, with a retained park dedication and ineffective separation. No one feature independently establishes the violation.
 
-**Limits and questions not reached:** Agostini supplies the unified governmental-act and function inquiry; governing distinct prohibitions and established permissible relationships retain their scope, with purpose, effect and institutional relationships serving as evidence. Mere location, religious content, offense or possible confusion does not establish governmental attribution. This site is not established as a generally available forum. The challenge to the continuing municipal function remains live after the sale.
+**Limits and questions not reached:** A genuine fair-price conveyance ends ownership and ordinarily ends governmental speech; the proved continuing municipal presentation or integration of the site, not adjacency or a viewer's mistaken attribution, preserves review. Agostini declines to make Lemon's considerations a mandatory test; purpose, effect and institutional relationships are evidence only where they bear on whether the City itself continues to present the message. Mere location, religious content, offense or possible confusion does not establish governmental attribution. This site is not established as a generally available forum. The challenge to the continuing municipal function remains live after the sale.
 
 ##### What lawful corrective relief may end sponsorship while protecting the private parcel
 
@@ -78960,8 +78960,8 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Treatment of earlier authority:**
 
-- Agostini v. Felton: applies the unified governmental-act and function inquiry to an unresolved monument divestiture; its distinct doctrines and established permissible relationships retain their actual scope.
-- Lemon v. Kurtzman: remains governing as modified by Agostini; its former independent prongs are not revived.
+- Agostini v. Felton: declines to treat Lemon's considerations as a test every claim must satisfy; the divestiture is decided under the specific rules on governmental religious presentation and private expression.
+- Lemon v. Kurtzman: its considerations are evidence where material to continuing municipal presentation, not independent prongs or a mandatory sequence.
 - Capitol Square Review and Advisory Board v. Pinette: preserves genuine private religious access and limits the cure; neither categorical forum immunity nor attribution from proximity follows.
 - Chabad-Lubavitch of Georgia v. Miller: preserves contextual private-expression protection; interior or adjacent public location alone is insufficient.
 - Robinson v. City of Edmond: applies the distinction between official institutional presentation and private expression without converting its seal holding into a categorical monument rule.
@@ -78986,7 +78986,7 @@ See Federal Courts: Justiciability on [the decree beneficiary’s standing to ch
 
 **Limits and questions not reached:** No majority determined whether this exchange would actually end the governmental presentation.
 
-**Treatment of earlier authority:** Freedom From Religion Foundation, Inc. v. City of Marshfield applies to a federal divestiture. Actual public operation and ineffective separation can perpetuate governmental presentation after a genuine sale. Agostini v. Felton directs attention to the function attributable to the Government.
+**Treatment of earlier authority:** Freedom From Religion Foundation, Inc. v. City of Marshfield recognizes a genuine divestiture but holds that actual governmental presentation or adoption may continue after transfer. Federal designation, conditions and reversion, responsibility and control may matter; physical adjacency alone is not dispositive.
 
 ### Attribution of privately owned memorials bearing police insignia
 
@@ -78998,11 +78998,13 @@ See Federal Courts: Justiciability on [the decree beneficiary’s standing to ch
 
 ##### Does Utah’s authorization of the patrol insignia identify the State with the standardized memorial crosses?
 
-**Holding:** Utah violated the Establishment Clause by authorizing its highway patrol’s official badge on a prominent, repeated series of roadside and station-house crosses. Although families consented and a private association bought and maintained the crosses, the State continued to put its agency’s credentials on the religious symbol. The challengers showed that the integrated display conveyed that identification to people encountering it.
+**Holding:** Utah violated the Establishment Clause by authorizing its highway patrol’s official badge on a prominent, repeated series of roadside and station-house crosses. Although families consented and a private association bought and maintained the crosses, the State continued to put its agency’s credentials on the religious symbol. The challengers showed that the integrated display conveyed that identification to people encountering it. The State may acknowledge an individual officer’s service on a privately chosen memorial without adopting the family’s faith; the violation is the patrol’s collective institutional use of its emblem, not the private cross or the family’s belief.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
 
 **Material application:** Motorists could recognize the cross and badge before they could read the fallen officer’s name. A disclaimer away from the display did little to change that local presentation. Families and the association retain their freedom to commemorate officers in their own names.
+
+**Limits and questions not reached:** A rule authorizing the emblem only for a preferred religious symbol would raise a distinct neutrality question. It is not decided on counsel’s prediction about an alternative that has not been submitted.
 
 **Treatment of earlier authority:** *Pleasant Grove City v. Summum* looks to selection, control and presentation, here the State’s continued use of its emblem even on private property. *Capitol Square v. Pinette* protects private religious speech in a neutral forum, which confers no right to use government credentials. *Salazar v. Buono* places the burden of showing continued official presentation on the challengers.
 
@@ -79023,7 +79025,7 @@ See Federal Courts: Justiciability on [standing to challenge the patrol memorial
 
 **Material application:** The cross, dedicated in 1954 and long used at Easter, stood above veterans’ plaques added later. Congress acquired the entire arrangement in 2006. Inclusive individual tributes and a legitimate commemorative purpose did not alter the cross’s continuing role above them. An emblem chosen for one individual’s grave presents a different question.
 
-**Treatment of earlier authority:** *Pleasant Grove City v. Summum* attributes an adopted public monument to the government that selects, controls and presents it. *Utah Highway Patrol Ass’n v. American Atheists* distinguishes attribution of the display from the religious identification it conveys. *Van Orden* and *McCreary County* examine a symbol’s current civic function in its historical and physical setting.
+**Treatment of earlier authority:** *Pleasant Grove City v. Summum* attributes an adopted public monument to the government that selects, controls and presents it. *Utah Highway Patrol Ass’n v. American Atheists* distinguishes official collective religious identification from acknowledging the service of an individual privately memorialized officer. *Van Orden* and *McCreary County* distinguish governmental proclamation from historical preservation.
 
 See Federal Courts: Immunities and Remedies on [selection of effective relief](#how-must-the-district-court-choose-relief-for-the-federal-presentation-at-mount-soledad).
 
@@ -79199,7 +79201,7 @@ Incorporated section 18.2-390 definitions:
 
 **Limits and questions not reached:** Medicare requires an effective signed election opposing nonexcepted treatment on sincere religious grounds and a condition otherwise qualifying for inpatient or extended care. Treatment received involuntarily or required by law is excepted. Elections ordinarily begin on execution and last until revocation; written notice permits voluntary revocation, and Medicare reimbursement for nonexcepted treatment produces deemed revocation. The form separately warns of revocation upon receiving nonexcepted services. After two elections and revocations, the next election requires one year from the most recent revocation and subsequent elections require five years. No individual election or coverage facts are adjudicated. Medicaid's separate statutory substitutions and supervision exemptions are not replaced by Medicare's election mechanism.
 
-**Treatment of earlier authority:** Amos permits accommodation beyond constitutional necessity without creating a general subsidy rule. Kiryas Joel's denominational neutrality and civil-authority limits survive; this limited benefit differs from a governmental franchise. Agostini and Mitchell require attention to the actual secular service purchased rather than treating religious identity as conclusive.
+**Treatment of earlier authority:** Amos permits accommodation beyond constitutional necessity without creating a general subsidy rule. Kiryas Joel's Larson strict scrutiny of a demonstrated denominational preference in conferring general civil authority survives; this limited benefit differs from conferral of governmental authority on a sect. Agostini and Mitchell require attention to the actual secular service purchased rather than treating religious identity as conclusive.
 
 ##### Initial institutional recommendations and retained independent public coverage decisions
 
@@ -79223,7 +79225,7 @@ Incorporated section 18.2-390 definitions:
 
 **Operative remedy or transition:** Uphold the limited eligibility criterion and reject categorical delegation, while vacating operational summary judgment for bounded application of the actual-function rules. Any relief must fit a proved financed function and preserve lawful applications. No benefit extension, severability relief against the upheld criterion, appropriation, repayment, automatic suspension, new hearing or universal audit is ordered.
 
-**Treatment of earlier authority:** Agostini's modified unified Lemon inquiry governs without reviving independent former prongs. Mitchell requires actual financed-use proof, distinguishes controls from compliance and preserves lawful applications through fitted relief. Marshfield requires scrutiny of continuing public conduct despite formal change, without transferring its monument-specific outcome to health benefits.
+**Treatment of earlier authority:** Agostini declines to apply Lemon's considerations as a compulsory universal test and rejects an inference of prohibited religious service solely because the provider is religious; no independent former prong is revived. Mitchell requires actual financed-use proof, distinguishes controls from compliance and preserves lawful applications through fitted relief. Marshfield distinguishes real cessation of a proved governmental undertaking from a formal change leaving the undertaking intact; its monument-specific judgment does not decide health-benefit cases.
 
 ### Disclosure by lawful recipients of an unlawfully intercepted public-bargaining conversation
 
@@ -79335,7 +79337,7 @@ See also [the prohibited course and fault as to its consequences](#federal-stalk
 
 **Limits and questions not reached:** Public control and secular performance must be effective in operation. Neither neutral eligibility nor public employment excuses actual religious teaching. Inseparably devotional services and reimbursement of religious tuition are outside the decision.
 
-**Treatment of earlier authority:** Agostini supplies the unified actual-function inquiry and permission for operationally separate, publicly controlled instruction. Mitchell distinguishes actual financed religious use from identity, location or possible-diversion presumptions. Freiler’s selected religious instructional function is distinguished; official attribution alone does not establish devotion. Children’s Healthcare remains a program-specific accommodation. Zobrest supplies no establishment merits ruling or independent service entitlement.
+**Treatment of earlier authority:** Agostini controls on public secular services and permits operationally separate, publicly controlled instruction. Mitchell distinguishes actual financed religious use from identity, location or possible-diversion presumptions. Freiler’s selected religious instructional function is distinguished; official attribution alone does not establish devotion. Children’s Healthcare remains a program-specific accommodation. Zobrest supplies no establishment merits ruling or independent service entitlement.
 
 ##### What constitutional relief preserves the service program’s independent rules
 
@@ -79358,15 +79360,15 @@ See also [the prohibited course and fault as to its consequences](#federal-stalk
 
 ##### Could Detroit reimburse church signs and protective glazing under its exterior-improvement program?
 
-**Holding:** A city may reimburse a religious property owner for eligible secular exterior work on the same terms as other owners when the expenditure finances a distinct secular function. Neutral eligibility alone cannot justify buying a devotional message or a fixture whose use is inseparably devotional. The inquiry turns on what the city actually paid for and whether religious activity can be attributed to the city.
+**Holding:** A city may reimburse a religious property owner for eligible secular exterior work on the same terms as other owners when the expenditure finances a distinct secular function. Neutral eligibility alone cannot justify buying a devotional message or a fixture whose use is inseparably devotional. The inquiry turns on what the city actually paid for and whether public money purchased religious activity. A building’s religious character raises no presumption of diversion or devotion.
 
 **Proposition-level authority:** Thomas for a unanimous Court, Part II.
 
-**Material application:** Detroit inspected the work and required proof of costs. All three signs identified church property. Two could display changing messages, but the churches chose and paid for the messages. Clear storm coverings protected two existing stained-glass windows without creating or restoring their religious images.
+**Material application:** Detroit inspected the work and required proof of costs; ordinary inspection and proof of cost sufficed, and no programwide audit was required. All three signs identified church property. Two could display changing messages, but the churches chose and paid for the messages. Clear storm coverings protected two existing stained-glass windows without creating or restoring their religious images.
 
 **Operative remedy or transition:** The restraints on all four reimbursements were dissolved.
 
-**Treatment of earlier authority:** *Agostini v. Felton* directs attention to the function and attribution of the aid. *Mitchell v. Helms* requires a showing of actual religious use, beyond the possibility of diversion. *Columbia Union College v. Oliver* directs courts to identify the specific work public money purchases.
+**Treatment of earlier authority:** *Agostini v. Felton* judges a program on the secular work its payments actually finance. *Mitchell v. Helms* requires a showing of actual religious use, beyond the possibility of diversion. *Columbia Union College v. Oliver* directs courts to identify the specific work public money purchases.
 
 For the taxpayers' standing, see [Federal Courts: Justiciability](#could-detroit-taxpayers-challenge-the-unpaid-grants-or-obtain-relief-against-the-city-for-grants-it-had-already-paid). For retrospective relief and the fee award, see [Federal Courts: Immunities and Remedies](#could-the-taxpayers-obtain-repayment-or-another-tracing-proceeding-against-st-johns).
 
@@ -79389,7 +79391,7 @@ For the taxpayers' standing, see [Federal Courts: Justiciability](#could-detroit
 
 **Operative remedy or transition:** The injunction against requiring the complete April 19, 1994 disclaimer and the dependent fee judgment are affirmed. The Court prescribes no replacement curriculum, new fee rule, damages or additional evidentiary proceeding.
 
-**Treatment of earlier authority:** Agostini v. Felton supplies the unified attribution-and-function inquiry; Lemon's purpose, effects and institutional relationships remain evidence rather than independent tests. Epperson v. Arkansas and Edwards v. Aguillard prohibit religious tailoring of instruction without reviving freestanding motive or endorsement rules. Settle preserves academic study and proper pedagogical requirements. Lee and Santa Fe govern official religious activity without supplying a new prayer or coercion finding. Good News Club's private access differs from a mandatory teacher message. Marshfield requires examination of continuing government conduct; Children's Healthcare permits its bounded secular-care accommodation, not official preservation of doctrine.
+**Treatment of earlier authority:** Agostini v. Felton declines to make Lemon's considerations a mandatory test; purpose, effects and institutional relationships remain evidence where material rather than independent tests. Epperson v. Arkansas and Edwards v. Aguillard control this curricular act and prohibit religious tailoring of instruction without reviving freestanding motive or endorsement rules. Settle preserves academic study and proper pedagogical requirements. Lee and Santa Fe govern official religious activity without supplying a new prayer or coercion finding. Good News Club's private access differs from a mandatory teacher message. Marshfield distinguishes real cessation of a governmental undertaking from formal change leaving it intact; Children's Healthcare permits its bounded secular-care accommodation, not official preservation of doctrine.
 
 ### Religious moral instruction in a public-school community forum
 
@@ -79418,11 +79420,11 @@ For the taxpayers' standing, see [Federal Courts: Justiciability](#could-detroit
 
 **Material application:** Private adult leadership, parental authorization and after-school operation, considered with the four-minute dismissal interval, elementary ages, room assignment, permission practices, school activities and audiovisual use, establish administration of private access rather than a governmental devotional function or substantial school-created pressure. The defense's legal insufficiency is determined separately from rejection of Milford's own summary-judgment motion.
 
-**Limits and questions not reached:** Agostini's modified Lemon rule asks whether government exercises religious authority or function; purpose, effects and entanglement inform that inquiry rather than operating as independent fallback prongs. Lee and Santa Fe separately prohibit official worship and substantial governmental religious pressure. Parental permission and neutral availability are relevant circumstances, not automatic immunity. Official recruitment, teacher-led devotion, actual compelled participation or materially different governmental adoption require their own inquiry. A possible child's misunderstanding and religious intensity alone do not supply governmental action. Separate equality and RFRA theories need not be reached because the speech holding supplies relief.
+**Limits and questions not reached:** Purpose, effects and entanglement are evidence only where they bear on school-led devotion or substantial school-created pressure, not independent fallback prongs. Lee and Santa Fe separately prohibit official worship and substantial governmental religious pressure. Parental permission and neutral availability are relevant circumstances, not automatic immunity. Official recruitment, teacher-led devotion, actual compelled participation or materially different governmental adoption require their own inquiry. A possible child's misunderstanding and religious intensity alone do not supply governmental action. Separate equality and RFRA theories need not be reached because the speech holding supplies relief.
 
 **Operative remedy or transition:** The Second Circuit is reversed for implementation of equal access and appropriate declaratory and access relief under genuine neutral rules. The rejected establishment defense is not reopened. Damages and fees require independent determinations; no fixed permit, injunction, resource entitlement, disclaimer or permanent forum-opening obligation is imposed.
 
-**Treatment of earlier authority:** Agostini’s modified Lemon inquiry is applied unchanged. Bronx Household supplies the private-access attribution rule. Lee and Santa Fe retain their independent official-worship and pressure protections. Marshfield is distinguished because it addresses an actual continuing governmental presentation; its functional inquiry remains operative.
+**Treatment of earlier authority:** Bronx Household supplies the private-access attribution rule. Lee and Santa Fe retain their independent official-worship and pressure protections. Marshfield is distinguished because it addresses a proved continuing municipal presentation at a former public devotional centerpiece; it requires actual continued presentation, not public adjacency alone.
 
 ### Tobacco advertising and physical access
 
@@ -79983,7 +79985,7 @@ Subsection (a) permits a fine up to $50,000, imprisonment up to six months, or b
 
 **Operative remedy or transition:** Affirm rejection of the facial challenge and deny the requested injunction on this record.
 
-**Treatment of earlier authority:** Lemon as modified by Agostini supplies the unified authority/function inquiry, without independent purpose, effects and entanglement fallback prongs. Chaudhuri's genuine-silence rule is applied with separate attention to compulsory classrooms and children. Lee preserves both official-worship and substantial-pressure prohibitions; Santa Fe distinguishes delegated official religious choice. Good News Club supplies the private/government distinction without transferring its voluntary-forum result. Wallace retains contextual relevance but does not restore independent-purpose review.
+**Treatment of earlier authority:** Agostini rejects compulsory application of Lemon as a universal test, so purpose, effects and entanglement are evidence only where a controlling rule makes them material, not independent fallback prongs. Chaudhuri's genuine-silence rule is applied with separate attention to compulsory classrooms and children. Lee preserves both official-worship and substantial-pressure prohibitions; Santa Fe distinguishes delegated official religious choice. Good News Club supplies the private/government distinction without transferring its voluntary-forum result. Wallace retains contextual relevance but does not restore independent-purpose review.
 
 ### Advance identification and permits for noncommercial canvassing
 
@@ -80074,7 +80076,7 @@ These are the statute's permissions and duties, not findings that any consumer, 
 
 **Limits and questions not reached:** The rule addresses the actual restricted purchase, not all activity of a religious school or identity-based exclusion. Neutral eligibility and parental choice do not substitute for reliable separation of the financed work.
 
-**Treatment of earlier authority:** Agostini’s unified governmental-authority-and-function inquiry governs, retaining Lemon as modified rather than restoring independent purpose, effect and entanglement prongs. Jackson and Strout control integrated devotional purchases despite parental routing and ordinary tuition caps. Mueller’s tax deduction, Witters’s individual vocational benefit and Rosenberger’s independently directed publication and controlled printing benefit retain their distinct protected relationships. Mitchell preserves genuine private benefits and requires correction of proved funded religious use. Zobrest supplies no Establishment Clause merits holding, and Nyquist’s aid limitations are not displaced by parental selection alone.
+**Treatment of earlier authority:** Agostini rejects compulsory application of Lemon as a universal test, and no general funding test governs the restricted purchase. Jackson and Strout control integrated devotional purchases despite parental routing and ordinary tuition caps. Mueller’s tax deduction, Witters’s individual vocational benefit and Rosenberger’s independently directed publication and controlled printing benefit retain their distinct protected relationships. Mitchell preserves genuine private benefits and requires correction of proved funded religious use. Zobrest supplies no Establishment Clause merits holding, and Nyquist’s aid limitations are not displaced by parental selection alone.
 
 ##### Actual funded function determines the supported scope
 
@@ -80193,7 +80195,7 @@ For Steele’s standing and remedial holdings, March 3, 2003, Sixth Circuit Nos.
 
 **Limits and questions not reached:** Institutional religious identity, mere fungibility, incidental savings or hypothetical diversion do not establish unlawful use. A contractual secular-use prohibition matters but does not prove compliance. Divisible functions require workable allocation and effective controls proportionate to actual risk; separate incorporation, wholly distinct personnel and fixed monitoring are not invariably required. Genuinely independent private benefits remain distinct; institutional borrowing does not itself establish such a benefit.
 
-**Treatment of earlier authority:** Agostini’s governmental-function inquiry extends to affirmative project financing. Jackson, Strout and Zelman preserve actual instructional-use analysis despite financial routing. Mitchell requires use-specific proof and lawful secular separation. Hunt remains restricted secular-project authority and establishes no conduit immunity; Walz and Mueller retain their distinct general-tax and private-resource relationships.
+**Treatment of earlier authority:** Agostini’s attention to what governmental authority actually does, without a compulsory universal test, extends to affirmative project financing. Jackson, Strout and Zelman preserve actual instructional-use analysis despite financial routing. Mitchell requires use-specific proof and lawful secular separation. Hunt remains restricted secular-project authority and establishes no conduit immunity; Walz and Mueller retain their distinct general-tax and private-resource relationships.
 
 ### Civil enforcement of religious orthodoxy and religious authorization
 
@@ -80212,7 +80214,7 @@ For Commack’s bounded decree, March 24, 2003, with no Supreme Court docket sup
 
 **Limits and questions not reached:** Consumer protection and fraudulent-intent requirements do not transform a substantive religious command into factual regulation. No conversion or additional coercion finding is required once the governmental religious function is established. Verification that named certification occurred or a stated preparation act occurred remains permissible without official theological judgment.
 
-**Treatment of earlier authority:** Agostini prohibits government adoption of doctrine as public truth without reviving independent Lemon prongs. Brown separates private religion from government religious action; Kiryas Joel and Larkin constrain religious civil power. Ballard distinguishes provable factual representations from adjudication of religious truth.
+**Treatment of earlier authority:** Larkin and Kiryas Joel prohibit delegation of governing civil authority on religious terms, while Kiryas Joel preserves civic authority exercised on civil terms. Brown separates private religion from government religious action. Ballard bars adjudication of religious truth and permits verification of the fact of certification or of a stated preparation act. Agostini resolves a public-service question and creates no exception for coercively enforcing religious standards.
 
 ##### Whether Section 201-f’s rabbinic-washing condition confers impermissible civil authority
 
@@ -80607,9 +80609,9 @@ For standing and fitness for preinstallation review in this case, March 4, 2003,
 
 **Limits and questions not reached:** Historical display is permissible without a mandatory curatorial format or exhaustive catalogue. The unchallenged school provision and materially different historical arrangements are not decided.
 
-**Operative remedy or transition:** Affirm the permanent injunction against the specified Section 8 placement and official framing. A materially different proposal may be addressed through ordinary compliance or modification proceedings applying the same functional inquiry.
+**Operative remedy or transition:** Affirm the permanent injunction against the specified Section 8 placement and official framing. A materially different proposal may be addressed through ordinary compliance or modification proceedings applying the same rule.
 
-**Treatment of earlier authority:** Agostini's integrated attribution-and-function inquiry governs, with specific prohibitions and established permissible relationships controlling their own settings; purpose, effect and institutional relationships are evidence rather than independent Lemon prongs. Robinson distinguishes historical reference from identification of present civil authority with faith. Santa Fe focuses on the adopted operation. Good News Club's independent private expression is a different relationship.
+**Treatment of earlier authority:** Agostini declines to treat Lemon as a test every governmental act must satisfy; purpose, effect and institutional relationships are evidence where the controlling rule makes them material, not independent Lemon prongs. Robinson distinguishes historical reference from identification of present civil authority with faith. Santa Fe focuses on the adopted operation. Good News Club's independent private expression is a different relationship.
 
 ### Selective attachment enforcement against a privately maintained eruv
 
@@ -80640,7 +80642,7 @@ For standing and fitness for preinstallation review in this case, March 4, 2003,
 
 **Material application:** The association maintains the eruv and the utilities permitted the attachments. The Borough administers an access rule; equal permissions do not attribute the private boundary's religious significance to the government. Utility consent does not eliminate lawful municipal regulation.
 
-**Treatment of earlier authority:** Agostini's attribution-and-function inquiry and established permissible relationships govern. Good News Club, Pinette and Chabad distinguish private religious use from official adoption. Marshfield is distinguished because it concerned continuing municipal presentation of a religious centerpiece.
+**Treatment of earlier authority:** Good News Club, Pinette and Chabad establish in their own settings that equal access and private religious expression are not official sponsorship, and distinguish private religious use from official adoption. Marshfield is distinguished because it concerned continuing municipal presentation of a religious centerpiece; it requires actual continuing governmental presentation or control, not appearance or location alone.
 
 ### Violent arcade games and minors’ expressive access
 
@@ -81365,9 +81367,9 @@ The unequal-treatment holding is under Civil Rights, and the correct-rule remand
 
 **Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
 
-**Limits and questions not reached:** A secular label, predominantly secular purpose or unsupported affidavit does not excuse proved devotional teaching. Separate corporate governance and wholly separate personnel are not categorical conditions of operational separation. Religious governance, worship elsewhere, hypothetical diversion, fungibility and incidental savings do not establish the funded function. Enrollment-based allocation does not convert this direct institutional grant into an independently directed student benefit or private-expression forum, and absence of disbursement does not immunize proposed devotional financing from review.
+**Limits and questions not reached:** A secular label, predominantly secular purpose or unsupported affidavit does not excuse proved devotional teaching. Separate corporate governance, wholly separate personnel and appropriation by individual dollar are not categorical conditions of operational separation. Religious governance, worship elsewhere, hypothetical diversion, fungibility and incidental savings do not establish the funded function. Enrollment-based allocation does not convert this direct institutional grant into an independently directed student benefit or private-expression forum, and absence of disbursement does not immunize proposed devotional financing from review.
 
-**Treatment of earlier authority:** Lemon v. Kurtzman remains operative as modified by Agostini v. Felton: a specific prohibition or distinct doctrine governs when applicable; an established permissible relationship defeats the objection on that ground; otherwise a legally sufficient unresolved claim receives ordinary attribution-and-function review, with purpose, effects and entanglement as evidence. Mitchell v. Helms supplies actual-use proof and rejects identity-based assumptions. Jackson v. Benson, Strout v. Albanese and Zelman v. Simmons-Harris preserve the boundary between integrated devotional purchases and separated secular work; financial routing alone does not establish a permissible relationship. Steele v. Industrial Development Board applies that inquiry across financial mechanisms. Roemer v. Board of Public Works, Hunt v. McNair and Tilton v. Richardson retain supported restricted-secular-financing principles, subject to later actual-function doctrine rather than controlling institutional classifications. Rosenberger and Good News Club retain their distinct private-expression protections.
+**Treatment of earlier authority:** Agostini v. Felton declines to treat Lemon v. Kurtzman's purpose, effect and entanglement considerations as a test every governmental act must independently satisfy; they are evidence where the precedent applicable to the claim makes them material. No categorical constitutional disability or added evidence burden attaches to a religious college merely because it is religious. Mitchell v. Helms supplies actual-use proof and rejects identity-based assumptions. Jackson v. Benson, Strout v. Albanese and Zelman v. Simmons-Harris preserve the boundary between integrated devotional purchases and separated secular work; financial routing alone does not establish lawful use. Steele v. Industrial Development Board applies the same actual-function principle across financial mechanisms. Roemer v. Board of Public Works, Hunt v. McNair and Tilton v. Richardson retain supported restricted-secular-financing principles, subject to later actual-function doctrine rather than controlling institutional classifications. Rosenberger and Good News Club retain their distinct private-expression protections.
 
 ##### Whether the posttrial findings and separate statutory controls sustain the identified grant
 
@@ -81410,7 +81412,7 @@ For taxpayer standing, see [Federal Courts: Justiciability](#whether-an-associat
 
 **Material application:** Teachers identified the work they counted. Training, activity records, certifications, reporting and site visits made separation practical. Three discriminatory recruitment postings were corrected. Shared staff and location did not establish public payment for religious teaching.
 
-**Treatment of earlier authority:** *Agostini* identifies the function financed. *Zelman* and *Eulitt* concern public purchases of integrated religious education. Here the participant earned a personal benefit for separable secular work. Private selection of a sponsor could not justify credit for devotional hours.
+**Treatment of earlier authority:** *Agostini* permits public secular services provided on neutral terms. *Zelman* and *Eulitt* concern public purchases of integrated religious education. Here the participant earned a personal benefit for separable secular work. Private selection of a sponsor could not justify credit for devotional hours.
 
 ##### Whether the government may pay a religious sponsor directly for the secular costs of administering AmeriCorps
 
@@ -81578,7 +81580,7 @@ Under §254(h)(6)(F), knowing failure to comply with annual certification-submis
 
 **Operative remedy or transition:** Vacate and remand, 6–3. An enforceably confined requested-assistance duty may stand. Established compulsory affiliations, denominational evaluation or clerical licensing control and dependent sanctions must be restrained while preserving secular referrals and voluntary assistance under state severability law. Existing material may suffice; ordinary equity governs interim requests.
 
-**Treatment of earlier authority:** Commack applies Agostini's distinction between private religious choice and governmental religious judgment or compulsory civil religious power.
+**Treatment of earlier authority:** Commack, Larkin and Kiryas Joel distinguish voluntary private religious arrangements and objective factual administration from imposition of governmental religious standards or compulsory religious authority over civil regulation; requested contact assistance is permissible, but legally binding compulsory arrangements are not.
 
 For this case's medical and patient-information questions, see Civil Rights — Abortion-facility qualifications and identified inspection records; for notice and residual sanctions, see Administrative Law — Ascertainable medical-facility duties and residual sanctions.
 
@@ -81707,7 +81709,7 @@ For the other questions in this decision, see Civil Rights — whether parental 
 
 **Operative remedy or transition:** Pastoral-degree payment refusal is sustained through reversal, 6–3. The five opinion joiners restore Washington's favorable judgment without the proposed secular-component remand, 5–4; the four opposing that restoration do not share a single alternative remedy.
 
-**Treatment of earlier authority:** Walz v. Tax Commission recognizes permissible separation beyond constitutional prohibition. Witters preserves individual vocational aid without compelling every devotional subsidy. Strout and Zelman retain their rules for different integrated or restricted purchases. Agostini retains actual-function analysis. K.D.M. and Columbia Union retain equality for independently identifiable secular work. Lukumi's targeting rule is distinguished from this bounded ministry-support choice.
+**Treatment of earlier authority:** Walz v. Tax Commission recognizes permissible separation beyond constitutional prohibition. Witters preserves individual vocational aid without compelling every devotional subsidy. Strout and Zelman retain their rules for different integrated or restricted purchases. Agostini retains its rule that a claim of religious funding is decided on the program's actual terms and operation rather than an identity presumption. K.D.M. and Columbia Union retain equality for independently identifiable secular work. Lukumi's targeting rule is distinguished from this bounded ministry-support choice.
 
 #### Freedom From Religion Foundation, Inc. v. McCallum (judgment below: 324 F.3d 880) — First Amendment, OT2003
 
@@ -81728,7 +81730,7 @@ For the other questions in this decision, see Federal Courts: Justiciability —
 
 **Operative remedy or transition:** The choice-only sustainment is reversed, with application to the existing trial record and additional findings only for material application gaps. The separate Workforce Development judgment remains undisturbed.
 
-**Treatment of earlier authority:** Agostini supplies unified governmental-function analysis; Mitchell requires actual-use proof. Strout and Zelman extend to analogous restricted correctional-service purchases. Columbia Union and K.D.M. preserve reliably separated secular eligibility. Locke and Witters retain their distinct individual-assistance relationships. Lee v. Weisman retains its coercion inquiry, which does not exhaust the financing issue.
+**Treatment of earlier authority:** Agostini preserves publicly financed secular services administered on neutral terms; Mitchell requires actual-use proof. Strout and Zelman extend to analogous restricted correctional-service purchases. Columbia Union and K.D.M. preserve reliably separated secular eligibility. Locke and Witters retain their distinct individual-assistance relationships. Lee v. Weisman retains its coercion inquiry, which does not exhaust the financing issue.
 
 ### Prison religious diets
 
@@ -81932,7 +81934,7 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 
 **Operative remedy or transition:** The program injunction is affirmed throughout the affected school system. The Board must stop scheduling or authorizing the devotional classes and notify responsible principals, subject to ordinary district-court enforcement and compliance reporting.
 
-**Treatment of earlier authority:** Agostini supplies the governmental-act and function inquiry; McCollum and Schempp supply the public-instruction prohibition. Lee and Santa Fe prevent private delivery or abstention options from erasing official sponsorship. Good News Club protects independent private access, which this school-adopted curriculum is not.
+**Treatment of earlier authority:** McCollum and Schempp supply the public-instruction prohibition. Lee and Santa Fe prevent private delivery or abstention options from erasing official sponsorship. Good News Club protects independent private access, which this school-adopted curriculum is not.
 
 ### Operational government authorship and compulsory program financing
 
@@ -82018,7 +82020,7 @@ For this decision’s other questions, see [What follows for RLUIPA claims and r
 
 **Limits and questions not reached:** Accommodation remains subject to denominational neutrality, other persons’ constitutional rights and the prohibition on governmental devotion. The Act selects no denomination, requires no religious adherence and transfers no civil authority to a sect. The possibility that accommodation makes private exercise more attractive does not itself establish coercion or sponsorship.
 
-**Treatment of earlier authority:** Kiryas Joel permits accommodation beyond the Free Exercise minimum while forbidding sectarian civil authority. Agostini’s unified governmental-act/function inquiry governs, with purpose, effects and entanglement as evidence rather than independent Lemon fallback prongs. Doe v. Porter concerns official devotional instruction, unlike relief of custody-imposed constraints on private exercise.
+**Treatment of earlier authority:** Amos and Kiryas Joel permit accommodation of religious needs beyond the Free Exercise minimum while preserving denominational neutrality and forbidding sectarian civil authority; Caldor and the constitutional rights of other persons remain material when an accommodation burdens them. Doe v. Porter concerns official devotional instruction, unlike relief of custody-imposed constraints on private exercise.
 
 ##### What coverage, burden, defense and statutory qualifications govern institutional religious-accommodation claims
 
@@ -82103,7 +82105,7 @@ For this decision’s other questions, see [Whether the injunction beneficiary�
 
 **Operative remedy or transition:** Affirmed on the parents' own claim; the requested tuition payment and injunction are denied.
 
-**Treatment of earlier authority:** Agostini supplies the governmental-function inquiry; Strout applies the integrated-tuition rule without having adjudicated these parents' distinct equality claim. Zelman and McCallum make the restricted purchase's function decisive despite private selection or payment routing. Columbia Union and K.D.M. retain equal eligibility for separated, accountable secular services. Locke retains its bounded individual ministry-scholarship holding.
+**Treatment of earlier authority:** Agostini supports public secular services provided on neutral terms; Strout applies the integrated-tuition rule without having adjudicated these parents' distinct equality claim. Zelman and McCallum make the restricted purchase's function decisive despite private selection or payment routing. Columbia Union and K.D.M. retain equal eligibility for separated, accountable secular services. Locke retains its bounded individual ministry-scholarship holding.
 
 For the independent institutional-hindrance holding in Eulitt, decided June 20, 2005, on review of 386 F.3d 344, see [Federal Courts: Justiciability](#parents-asserting-a-religious-schools-separate-rights).
 
@@ -82124,7 +82126,7 @@ For the independent institutional-hindrance holding in Eulitt, decided June 20, 
 
 **Operative remedy or transition:** Reversed and remanded; effective prospective relief must end the prohibited presentation.
 
-**Treatment of earlier authority:** Agostini supplies the unified act-and-function inquiry; Robinson distinguishes historical explanation from official religious identification. Marshfield requires assessment of the continuing presentation and actual cure. Pinette's genuine private-expression protection is distinguished from a permanent display selected by the State.
+**Treatment of earlier authority:** Robinson distinguishes historical explanation from official religious identification: government may preserve objects attesting to religion's role in history but may not use its own monument to proclaim religious duties as civil authority. Marshfield requires assessment of the continuing presentation and actual cure. Pinette's genuine private-expression protection is distinguished from a permanent display selected by the State.
 
 For Van Orden's effective-cure rule, No. 03-1500, decided June 27, 2005, see [Federal Courts: Immunities and Remedies](#effective-prospective-cure-of-an-official-religious-monument).
 
@@ -82145,7 +82147,7 @@ For Van Orden's effective-cure rule, No. 03-1500, decided June 27, 2005, see [Fe
 
 **Limits and questions not reached:** Official history illuminates current function and creates no permanent disability against lawful historical exposition. Neither sacred content nor a secular title alone decides the issue. The post-repeal function is for remand under the resolved standard.
 
-**Treatment of earlier authority:** Agostini's unified function inquiry controls rather than an independent-purpose rule. Marshfield requires examination of continuing presentation and genuine correction. Robinson preserves historical exposition; Stone v. Graham remains bounded by its school-display setting. Doe v. Porter, Cutter and Eulitt retain their distinctions among official devotion, secular work and accommodation.
+**Treatment of earlier authority:** Robinson and Adland forbid government to adopt religious doctrine as civic authority while preserving historical exposition. Van Orden distinguishes presenting theological commands as current civic authority from historical display; Adland addresses a monument coupled with official theological proclamation. No independent inquiry into the legislators' motives is required. Marshfield requires examination of continuing presentation and genuine correction. Stone v. Graham remains bounded by its school-display setting. Doe v. Porter, Cutter and Eulitt retain their distinctions among official devotion, secular work and accommodation.
 
 For McCreary's June 27, 2005 modification and confined-relief directions after repeal, No. 03-1693, see [Federal Courts: Immunities and Remedies](#modification-of-religious-display-relief-after-material-governmental-change).
 

@@ -42,9 +42,9 @@ BREYER, J., delivered the opinion of the Court. All other Justices join Parts I 
 
 **Rule and authority.** A public school may not incorporate teaching religious doctrine as truth or prescribed religious observance into its own instructional program by assigning delivery to a private religious provider. Governmental adoption of the instructional function and its actual devotional content must be established under ordinary civil proof; summary judgment requires the absence of a genuine dispute of material fact. Part II is unanimous.
 
-**Controlling explanation.** Agostini supplies the inquiry into the actual governmental act and function. McCollum and Schempp establish the public-school instructional prohibition, while Lee and Santa Fe show why private delivery or an opportunity to abstain does not erase official sponsorship. Here the Board supplies regular classroom periods during the elementary-school day, and the actual lessons teach religious commands, divine creation, salvation and devotional conduct. Leaving their composition to college volunteers does not turn the school's instruction into private access. A secular character-education objective cannot justify devotional means, and some secular lessons do not cure the proved program.
+**Controlling explanation.** McCollum and Schempp establish the public-school instructional prohibition, while Lee and Santa Fe show why private delivery or an opportunity to abstain does not erase official sponsorship. Here the Board supplies regular classroom periods during the elementary-school day, and the actual lessons teach religious commands, divine creation, salvation and devotional conduct. Leaving their composition to college volunteers does not turn the school's instruction into private access. The private provider is not a forum speaker. A secular character-education objective cannot justify devotional means, and some secular lessons do not cure the proved program.
 
-Religious affiliation, location and moral vocabulary alone are insufficient. Agostini protects genuinely secular instruction by religious persons, and Good News Club protects independent private access; neither describes this school-adopted devotional curriculum. The supported operation warrants cessation of the program throughout the schools where it operates. A particular redesigned curriculum is outside the record and receives no advance approval.
+Religious affiliation, location and moral vocabulary alone are insufficient. Genuinely secular instruction by religious persons remains permissible, and Good News Club protects independent private access; neither describes this school-adopted devotional curriculum. The supported operation warrants cessation of the program throughout the schools where it operates. A particular redesigned curriculum is outside the record and receives no advance approval.
 
 ### 3. The tailored protective order preserves meaningful defense access
 
@@ -60,7 +60,7 @@ Religious affiliation, location and moral vocabulary alone are insufficient. Ago
 
 ## Precedent Treatment
 
-- **Agostini v. Felton:** Applied as the governing governmental-act and function inquiry; its specific prohibition of governmental religious instruction controls this program.
+- **Agostini v. Felton:** Preserved for enforceably secular instruction in religious settings; it does not protect actual devotional instruction adopted as part of a public-school program.
 - **Illinois ex rel. McCollum v. Board of Education and School District of Abington Township v. Schempp:** Applied for the established boundary against devotional instruction as part of public education.
 - **Lee v. Weisman and Santa Fe Independent School District v. Doe:** Applied because official adoption remains governmental action despite private composition or delivery.
 - **Good News Club v. Milford Central School:** Distinguished because independent private access differs from the school's own instructional program.

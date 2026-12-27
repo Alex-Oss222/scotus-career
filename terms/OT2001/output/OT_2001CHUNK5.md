@@ -542,7 +542,7 @@ KENNEDY, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., an
 
 **Authority:** Kennedy's Opinion of the Court is joined in full by Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer. All nine directly support this holding and its limits.
 
-**Controlling explanation:** Under Lemon as modified by Agostini: specific prohibitions and distinct doctrines govern conduct they resolve, an established permissible relationship governs at its actual scope, and otherwise attribution and function determine whether government exercises religious authority. Purpose, effects and institutional relationships are evidence within that inquiry, not independent fallback prongs.
+**Controlling explanation:** Lemon's considerations are not a mandatory test. Chaudhuri's genuine-silence rule and the Lee and Santa Fe prohibitions on official worship and government-created substantial pressure control; the statute prescribes no devotional activity. Purpose, effects and institutional relationships are evidence where those rules make them material, not independent fallback prongs.
 
 Chaudhuri permits genuine silence leaving religious thought to the participant. Its university setting does not eliminate scrutiny of compulsory classrooms and younger children. Lee forbids official worship and independently protects against substantial school-created religious pressure; Santa Fe rejects delegation of the school's religious choice even before a prayer is delivered. Good News Club distinguishes private expression from governmental adoption, but its voluntary after-school forum does not decide this compulsory-school question.
 
@@ -554,16 +554,16 @@ The prayer-related preamble, retained prayer reference, mandatory amendment, leg
 
 #### Precedent Treatment
 
-- **Lemon v. Kurtzman, 403 U.S. 602 (1971), and Agostini v. Felton, June 23, 1997:** Apply the governing unified inquiry into governmental religious authority and function; the former independent purpose, effect and entanglement prongs do not return.
+- **Lemon v. Kurtzman, 403 U.S. 602 (1971), and Agostini v. Felton, June 23, 1997:** Agostini rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test; the independent prongs do not return, and the specific rules on genuine silence, official worship and substantial pressure control.
 - **Chaudhuri v. Tennessee, April 27, 1998:** Applies its genuine-silence and private-choice rule while separately examining the compulsory school setting and younger audience.
 - **Lee v. Weisman, 505 U.S. 577 (1992):** Preserves both the independent prohibition on official worship and protection against substantial school-created religious pressure; optionality or silence during an actual prayer would not automatically remove either defect.
 - **Santa Fe Independent School District v. Doe, 530 U.S. 290 (2000):** Distinguishes an official representative religious-choice mechanism from this private-thought interval; a delivered prayer is not a prerequisite to finding an unlawful official program.
 - **Good News Club v. Milford Central School, 533 U.S. 98 (2001):** Uses its distinction between private expression and governmental adoption without transferring its after-school forum result to compulsory classrooms.
-- **Wallace v. Jaffree, 472 U.S. 38 (1985):** Retains its significance in identifying religious solicitation from statutory history and context; its independent-purpose method does not displace Agostini's current inquiry. This different statutory and operational record establishes genuine private silence.
+- **Wallace v. Jaffree, 472 U.S. 38 (1985):** Retains its significance in identifying religious solicitation from statutory history and context; its independent-purpose method is not a mandatory test for this challenge. This different statutory and operational record establishes genuine private silence.
 
 #### Law After Decision
 
-Genuine school silence leaving thought private is constitutionally permissible under the stated conditions. Religious supporters, an express permission to pray and compulsory silence do not themselves establish official worship. Courts must still examine actual governmental function, attribution and substantial pressure in the school setting. Neither secular objectives nor neutral statutory wording protects actual directed devotion. The decision sustains this facial arrangement without restoring independent Lemon prongs or establishing immunity for later administration.
+Genuine school silence leaving thought private is constitutionally permissible under the stated conditions. Religious supporters, an express permission to pray and compulsory silence do not themselves establish official worship. Courts must still examine whether the school organizes or directs devotion and whether it creates substantial pressure in the school setting. Neither secular objectives nor neutral statutory wording protects actual directed devotion. The decision sustains this facial arrangement without restoring independent Lemon prongs or establishing immunity for later administration.
 
 #### Source Notes
 

@@ -386,7 +386,7 @@ The college’s religious character cannot establish every asset’s use. Conver
 - Valley Forge Christian College v. Americans United preserves the exclusion of abstract constitutional disagreement; this supported local fiscal injury is distinct.
 - Lujan v. Defenders of Wildlife supplies concrete injury, causation and redress requirements; none is displaced by taxpayer status.
 - Friends of the Earth v. Laidlaw supports proof of likely redress without certainty; it does not itself create taxpayer standing.
-- Agostini v. Felton supplies the unified governmental-authority-and-function inquiry, extended to the affirmative project-financing assistance here.
+- Agostini v. Felton asks what governmental authority actually does, without a compulsory universal test; the Court extends that attention to the affirmative project-financing assistance here.
 - Jackson v. Benson preserves actual instructional-function review despite routing through another decisionmaker.
 - Strout v. Albanese preserves the distinction between financing integrated devotional work and genuinely separated secular service.
 - Zelman v. Simmons-Harris preserves the requirement to connect the actual benefit to the instructional work and retain lawful separation.

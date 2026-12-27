@@ -1484,7 +1484,7 @@ SOUTER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and
 
 **Authority:** Part I of Justice Souter's Opinion of the Court; Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer directly join this rule and its application.
 
-**Controlling explanation:** The Court holds that the challenged act is the public purchase made by restricted provider-redeemed tuition. Agostini retains Lemon as a unified inquiry into governmental authority and function: a specific prohibition or established permissible relationship controls when applicable; otherwise ordinary proof resolves attribution and function. Jackson addresses financed integrated devotional instruction, and Strout applies that rule to ordinary capped tuition. Neither neutral criteria nor the form of parental endorsement separates the instructional function bought by the payment.
+**Controlling explanation:** The Court holds that the challenged act is the public purchase made by restricted provider-redeemed tuition. No general Lemon funding test governs the expenditure; the specific rules on restricted tuition and actual use control, and ordinary proof resolves what the payment purchases. Jackson addresses financed integrated devotional instruction, and Strout applies that rule to ordinary capped tuition. Neither neutral criteria nor the form of parental endorsement separates the instructional function bought by the payment.
 
 The State's educational purpose is legitimate, and parents remain free to choose religious education. Their range of options can bear on genuine independence and coercion. The strongest contrary argument is that independently selected schools deliver an individual benefit to the child rather than governmental instruction. But this restricted payment purchases the integrated service identified in the record. Parental direction alone does not answer that distinct financing prohibition. Strout already rejects treating the cap on ordinary tuition as sufficient separation. Sustaining this purchase on the asserted choice ground would require reconsidering those holdings; the Court applies them.
 
@@ -1524,8 +1524,8 @@ The remand resolves those application and severability questions without an auto
 
 #### Precedent Treatment
 
-- Agostini v. Felton, June 23, 1997: its unified governmental-authority-and-function inquiry governs the actual expenditure, preserving specific prohibitions, established permissible relationships and ordinary attribution proof.
-- Lemon v. Kurtzman, 403 U.S. 602: remains governing as modified in Agostini; independent purpose, effect and entanglement prongs are not restored.
+- Agostini v. Felton, June 23, 1997: declines to treat Lemon as a test every governmental act must satisfy and does not decide tuition payments; the actual expenditure is governed by Jackson, Strout and Mitchell.
+- Lemon v. Kurtzman, 403 U.S. 602: its purpose, effect and entanglement considerations are not a mandatory funding test; independent prongs are not restored.
 - Jackson v. Benson, March 16, 1999: its restriction on demonstrated integrated devotional purchases is applied to parental routing, and its provider/payment remedy preserves lawful severable applications.
 - Strout v. Albanese, February 28, 2000: its application to ordinary capped tuition defeats the claim that a tuition cap and parental selection alone separate the financed devotional function.
 - Mitchell v. Helms, June 28, 2000: actual-use proof, effective correction and preservation of lawful applications govern; affiliation, possible diversion and incidental savings are insufficient substitutes, and its equipment-category treatment is not enlarged.
@@ -1533,7 +1533,7 @@ The remand resolves those application and severability questions without an auto
 - Witters v. Washington Department of Services for the Blind, 474 U.S. 481: its actual individual vocational-benefit relationship remains distinct; it supplies no automatic resolution of this integrated purchase.
 - Rosenberger v. Rector and Visitors of the University of Virginia, June 29, 1995: its private editorial direction, independent attribution and controlled printing benefit remain effective together; the holding does not convert every expenditure into a speech forum.
 - Zobrest v. Catalina Foothills School District, 509 U.S. 1: its antecedent-law remand supplies no Establishment Clause merits holding or automatic tuition authorization.
-- Committee for Public Education v. Nyquist, 413 U.S. 756: its aid limitations are not displaced merely by parental selection; the present application rests on the actual financed function under Agostini.
+- Committee for Public Education v. Nyquist, 413 U.S. 756: its aid limitations are not displaced merely by parental selection; the present application rests on the actual financed function under Jackson, Strout and Mitchell.
 - Dalton v. Little Rock Family Planning Services, 516 U.S. 474: conflict-specific federal relief remains distinct from unsupported programwide invalidation.
 - Leavitt v. Jane L., 518 U.S. 137: state-law severability governs the consequences of removing the actual federal conflict while independently supported protections remain.
 - Brown v. Gilmore, May 20, 2002: its private silent interval purchases no instruction and does not change the expenditure rule.

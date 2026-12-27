@@ -4,7 +4,7 @@
 
 | Effective date | Case or matter | Event | Posture after event |
 | --- | --- | --- | --- |
-| May 8, 2014 | Elmbrook School District v. Doe | Affirmed | The District’s liability stands. The district court will determine relief for the affected plaintiffs. |
+| May 8, 2014 | Elmbrook School District v. Doe | Vacated and remanded | The judgment of liability and associated relief is vacated. The Seventh Circuit must reconsider under the ordinary requirements for summary judgment and proof of official adoption. |
 | May 19, 2014 | Petrella v. Metro-Goldwyn-Mayer, Inc. | Reversed and remanded | The copyright claim returns for adjudication of timely infringements. |
 | May 22, 2014 | City of Hazleton v. Lozano, City of Farmers Branch v. Villas at Parkside Partners, and Keller v. City of Fremont | Third and Fifth Circuits affirmed. Eighth Circuit reversed on rental preemption and case remanded. | The Hazleton and Farmers Branch injunctions stand. The Eighth Circuit must restore the injunction against the severable Fremont provisions. |
 | May 27, 2014 | Hall v. Florida | Reversed and remanded | Florida must determine Hall’s eligibility for execution. Execution is barred pending that determination and an opportunity for review. |
@@ -30,38 +30,37 @@ On review of the Seventh Circuit sitting en banc. Two public high schools repeat
 
 #### Judgment
 
-**Seventh Circuit affirmed, 5–4.**
+**Seventh Circuit judgment of liability and associated relief vacated and case remanded, 5–4.**
 
-**Supporting:** Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+**Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
 
-**Opposing:** Scalia, Kennedy, Thomas and Roberts.
+**Opposing:** Ginsburg, Breyer, Sotomayor and Kagan.
 
-The reversal of judgment for the District and of the denial of the families’ motion on liability stands. The case returns for relief for the plaintiffs personally affected.
+The Seventh Circuit’s judgment of liability and associated relief is vacated. The case returns to the Seventh Circuit for reconsideration under the ordinary requirements for summary judgment and proof of official adoption. The Court directs no judgment for the District, orders no forced move, removal of the church’s symbols, damages or prospective injunction, and preserves independently lawful claims and defenses.
 
 #### Opinion Topology
 
-BREYER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and GINSBURG, SOTOMAYOR and KAGAN, JJ., joined. KENNEDY, J., filed a dissenting opinion, in which SCALIA, THOMAS and ROBERTS, JJ., joined in part. THOMAS, J., filed a separate dissenting opinion on coercion.
+STONE-ZSELA, C. J., delivered the opinion of the Court, in which SCALIA, KENNEDY, THOMAS and ROBERTS, JJ., joined. BREYER, J., filed a dissenting opinion, in which GINSBURG, SOTOMAYOR and KAGAN, JJ., joined. THOMAS, J., filed a separate concurring opinion on coercion.
 
 | Writing or part | Author | Joined by | Relationship to judgment | Scope joined |
 | --- | --- | --- | --- | --- |
-| Dissent on attribution | Kennedy | Scalia, Thomas and Roberts | Would restore judgment for the District. | The church remained the speaker. |
-| Dissent on practical pressure | Kennedy | Roberts | Would restore judgment for the District. | Silent attendance at graduation carried no expectation of worship, affirmation or response. |
+| Dissent | Breyer | Ginsburg, Sotomayor and Kagan | Would affirm liability. | The combined orientation, child-directed materials and practical cost of avoiding the ceremony establish the District’s responsibility. |
 
 #### Controlling Propositions and Authority
 
 ##### Responsibility for the setting of commencement
 
-All five Justices joining the opinion of the Court hold that the First and Fourteenth Amendments forbid a public school district to make a particular faith’s devotional presentation part of its graduation ceremony. Responsibility turns on how the district uses the premises to conduct its own event. A religious institution may rent an ordinary hall to a public school. An incidental symbol and a devotional setting chosen to frame the conferral of diplomas have different significance.
+All five Justices joining the opinion of the Court hold that the First and Fourteenth Amendments forbid a public school district to make a particular faith’s devotional presentation part of its graduation ceremony. Responsibility turns on how the district uses the premises to conduct its own event. A public school may use a privately owned religious facility for an otherwise secular graduation. Its choice of location and the religious objects or privately maintained literature found there do not without more establish official religious observance. The district’s actual conduct controls. Arranging worship, incorporating religious solicitation directed at pupils as part of the ceremony, or exerting substantial school-created pressure to take part remains forbidden.
 
-The students wanted a large, comfortable hall. The church owned the cross and refused requests to cover it. But the District decided, repeatedly and after objections, where students would sit and where the schools would recognize them. The graduates entered through a lobby with outreach directed to young people. They sat in pews furnished with hymnals, offering envelopes and invitations to religious participation, facing the cross displayed over the stage where diplomas were conferred. These facts together made the presentation part of the occasion the District offered its graduates. Knowing that the church owned the objects did not give a student another way to graduate with classmates.
+The students wanted a large, comfortable hall. The church owned the cross and refused requests to cover it. But the District decided, repeatedly and after objections, where students would sit and where the schools would recognize them. The graduates entered through a lobby with outreach directed to young people. They sat in pews furnished with hymnals, offering envelopes and invitations to religious participation, facing the cross displayed over the stage where diplomas were conferred. The record shows religious outreach during the events but does not establish on what terms it occurred or whether the District made it part of its program. The setting’s religious character alone cannot sustain the judgment of liability. The evidence must be weighed under the ordinary requirements for summary judgment and proof of official adoption.
 
-*Doe v. Porter* distinguishes a school’s adoption of private devotional activity from the use of privately owned premises. *Lee v. Weisman* explains why absence from graduation is a costly choice for a student. *Santa Fe* and *Indian River* look to who arranges the official occasion. *Town of Greece* considered an opening before a town board, but its distinction between private authorship and the public body’s presentation applies here. The absence of a prayer from the program answers one possible objection to the ceremony. It leaves intact the objection to the school’s own staging. The District controlled that choice and can change it while the church retains control of its sanctuary.
+*Doe v. Porter* distinguishes a school’s adoption of private devotional activity from the use of privately owned premises. *Lee v. Weisman* explains why absence from graduation is a costly choice for a student. *Santa Fe* and *Indian River* look to who arranges the official occasion. *Town of Greece* illustrates government adoption of a religious exercise despite private authorship, not a rule attributing every message at a selected venue to government. The absence of a prayer from the program answers one possible objection to the ceremony. It leaves open whether the District itself incorporated the outreach into its program.
 
 ##### District liability and relief
 
-Under §1983 and *Monell*, a district answers for exposure caused by its own official policy or settled custom. Both high schools used the sanctuary repeatedly with the superintendent’s approval and continued after objections. That custom caused the constitutional injury to attendees subjected to the practice. A claimant who proves the violation is entitled to nominal damages if actual injury is unproved. Under *Stachura*, compensatory damages must measure the injury the claimant proves.
+Under §1983 and *Monell*, a district answers for exposure caused by its own official policy or settled custom. Both high schools used the sanctuary repeatedly with the superintendent’s approval and continued after objections. That venue policy or custom is attributable to the District, but a custom supplies liability only if it caused a proved constitutional violation. Whether official worship, authorized religious solicitation or substantial school-created religious pressure occurred must be resolved on remand. Nominal damages are available only to a claimant personally subjected to a proved violation, and then if actual injury is unproved. Under *Stachura*, compensatory damages must measure the injury the claimant proves.
 
-The District moved commencement to its field house in 2010 but reserved the option to return. That voluntary change did not establish that recurrence could not reasonably be expected. A forward-looking order also requires an eligible plaintiff who personally faces recurrence and a present need for equitable relief. An order necessary to protect that plaintiff may govern the shared ceremony. It must address the District’s conduct in staging the event and leave the church free to maintain its property.
+The District moved commencement to its field house in 2010 but reserved the option to return. That voluntary change is not alone conclusive on mootness. A forward-looking order also requires an eligible plaintiff who personally faces recurrence and a present need for equitable relief. An order necessary to protect that plaintiff may govern the shared ceremony. It must address the District’s conduct in staging the event and leave the church free to maintain its property. The Court enters no such order. It directs no judgment for the District, because genuine disputes about authorized outreach could support an as-applied violation, and it orders no forced move, removal of the church’s symbols, damages or prospective injunction. Independently lawful claims and defenses are preserved.
 
 #### Precedent Treatment
 
@@ -69,19 +68,21 @@ The District moved commencement to its field house in 2010 but reserved the opti
 - *Lee v. Weisman* supplies the practical importance of attending graduation alongside one’s class.
 - *Santa Fe Independent School District v. Doe* looks to the school’s responsibility for the event it organizes even when a private person supplies a message.
 - *Indian River School District v. Doe* applies that responsibility to official proceedings arranged for students and distinguishes sponsorship from compelled observance.
-- *Town of Greece v. Galloway* distinguishes privately supplied religious expression from the government’s adoption of it in the conduct of public business. The Court applies that principle to the school’s staging.
-- *Monell v. Department of Social Services* requires a municipal policy or custom causing the violation. The repeated approved choice of setting satisfies that requirement.
+- *Ingebretsen v. Jackson Public School District* holds that student delivery or a disclaimer does not insulate official school worship. With *Lee*, *Santa Fe* and *Porter*, it governs a school’s official organization of worship, devotional instruction or solicitation. Each concerns actual organization of devotional activity by the school, not passive objects within a secular rented venue.
+- *Bauchman v. West High School* distinguishes actual religious use from academic activity at religious premises.
+- *Town of Greece v. Galloway* distinguishes privately supplied religious expression from the government’s adoption of it in the conduct of public business. It illustrates government adoption of a religious exercise despite private authorship, not a rule attributing every message at a selected venue to government.
+- *Monell v. Department of Social Services* requires a municipal policy or custom causing the violation. The repeated approved choice of setting is attributable to the District, but it supplies liability only if it caused a proved constitutional violation.
 - *Memphis Community School District v. Stachura* measures compensatory relief by actual injury to the claimant.
 
 #### Law After Decision
 
-A public school may use religiously owned property for a secular ceremony. When its own arrangements make the landlord’s devotional presentation part of the recognition it gives its students, the district is responsible for that presentation. Relief runs against the district’s practice and depends on the injury or continuing exposure of each claimant.
+A public school may use religiously owned property for a secular ceremony. The religious character of the setting, and the objects and literature its owner keeps there, do not without more make the ceremony official religious observance. A district is responsible when its own conduct arranges worship, incorporates religious solicitation directed at pupils into the ceremony or creates substantial pressure to take part. Liability and relief run against the district’s own conduct and depend on proof of a violation and on the injury or continuing exposure of each claimant.
 
 #### Separate Positions Relevant to the Decision
 
-Justice Kennedy, joined on attribution by Justices Scalia, Thomas and Roberts, would restore judgment for the District. Under *Porter* and *Agostini*, the question is who adopted the religious message. The congregation kept the symbols and literature in its sanctuary on its own terms. The students sought a comfortable hall and the school conducted a secular program there. The dissent would distinguish a school’s choice to use the building from a school’s choice to lead devotion under *Lee* or *Indian River*. Justice Roberts also joins Justice Kennedy’s conclusion that, despite the practical importance of graduation, silent attendance here carried no expectation of worship, affirmation or response.
+Justice Breyer, joined by Justices Ginsburg, Sotomayor and Kagan, would affirm liability. Applying his opinions in *Porter* and *Santa Fe*, he relies on the combined orientation of the graduates toward the cross, the child-directed materials left in place and the practical cost of avoiding the ceremony, and finds that the secular reasons for renting the premises do not answer those facts. The dissenters would limit relief to the District’s conduct. None would exclude religious premises categorically or require a church to alter its sanctuary, and they would leave damages to be proved and prospective relief to depend on a continuing threat to an eligible plaintiff despite the venue change and graduation.
 
-Justice Thomas would also reject the coercion claim on the ground he stated in *Town of Greece*. Compulsion to take part in religion backed by governmental authority differs from social pressure to attend an important ceremony. The school imposed no obligation to worship. He joins the common dissent’s separate analysis of official attribution.
+Justice Thomas joins the opinion of the Court and writes separately. He reads its reference to school-created pressure to reach only compulsion to take part in religion backed by governmental authority, the ground he stated in *Town of Greece*, and not social pressure to attend an important ceremony. The school imposed no obligation to worship.
 
 #### Source Notes
 
@@ -89,7 +90,7 @@ Doe ex rel. Doe v. Elmbrook School District, 687 F.3d 840, 842–55 (7th Cir. 20
 
 #### Mandate, Remedy, and Stage
 
-The case returns to the district court to identify the plaintiffs personally exposed, award damages under the applicable proof rules, and determine on current facts whether an eligible plaintiff needs prospective protection from a renewed district practice.
+The case returns to the Seventh Circuit for reconsideration, within ordinary procedural limits, under the distinction the Court states between a school’s use of a religious facility and its own conduct. Whether the District authorized or adopted the religious outreach, and whether any claimant was personally subjected to a violation, must be resolved under the ordinary requirements for summary judgment and proof. Damages and prospective relief await that determination and proof of each claimant’s injury or exposure.
 
 **End of entry: Elmbrook School District v. Doe, Merits decision, May 8, 2014.**
 

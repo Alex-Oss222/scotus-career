@@ -233,7 +233,7 @@ Congress enacted and funded a specific national-service program. The association
 
 The $4,725 award belongs to the individual after 1,700 qualifying hours and may be used for approved education expenses or student-loan repayment. Religious instruction, worship and proselytizing cannot earn hours. A participant may undertake them independently, on personal time, without credit or program insignia.
 
-Agostini v. Felton directs attention to the governmental function performed. The public purchases the qualifying service. Activity records, training, certifications, reporting and site visits give the restriction practical force. Teachers in religious schools identify the specific work they count. Three discriminatory recruitment postings were corrected. Shared personnel and a religious location do not prove that the program pays for religious instruction.
+Agostini v. Felton permits public secular services delivered on neutral terms at religious schools. The public purchases the qualifying service. Activity records, training, certifications, reporting and site visits give the restriction practical force. Teachers in religious schools identify the specific work they count. Three discriminatory recruitment postings were corrected. Shared personnel and a religious location do not prove that the program pays for religious instruction.
 
 Zelman v. Simmons-Harris and Eulitt v. Maine Department of Education concern restricted purchases of integrated religious education. Here the participant earns an individual benefit through separable secular work. The participant’s choice of sponsor explains the placement but cannot justify public credit for devotional hours.
 
@@ -254,7 +254,7 @@ The prohibition on sectarian use and the evidence of the work and its cost suppo
 - *Flast v. Cohen* supplies the links between Congress’s spending decision, the actual appropriation challenged and the constitutional limitation asserted.
 - *Meek v. Pittenger* recognizes the taxpayer status of an association’s members as a basis for representative standing.
 - *Bowen v. Kendrick* permits review of how an agency makes disbursements under a congressional spending program.
-- *Agostini v. Felton* directs courts to examine the religious or secular function government actually finances.
+- *Agostini v. Felton* permits public secular services provided on neutral terms at religious schools.
 - *Mitchell v. Helms* requires correction of proved religious use to the extent the evidence establishes it.
 - *Zelman v. Simmons-Harris* rejects private routing as sufficient justification for public purchase of integrated religious instruction.
 - *Eulitt v. Maine Department of Education* distinguishes ordinary tuition buying integrated religious education from genuine personal benefits and separately accountable secular services.

@@ -156,7 +156,7 @@ By contrast, the work left campus in July 2004 at the scheduled end of the exhib
 
 The Establishment Clause permits a public university to exhibit work addressing religion as part of a secular artistic or educational program. It forbids the university to use the exhibition to prescribe or discredit religious doctrine as the institution’s own position.
 
-Under *Agostini*, the controlling question is what the institution itself did. Its selection, placement, accompanying text, history, purposes, effects and subsequent official conduct together establish the function of the display. Government adoption can violate the Clause without compulsory assent. The claimant bears the ordinary civil burden of establishing that prohibited official act.
+Under *Van Orden*, the controlling question is whether the institution itself adopted religious doctrine, or hostility to it, as its own position. *Bauchman* and *Finley* distinguish academic and artistic examination from adoption of the view examined. The exhibition’s selection, placement, accompanying text, history, purposes, effects and subsequent official conduct together show whether the university adopted the view displayed as its own. Government adoption can violate the Clause without compulsory assent. The claimant bears the ordinary civil burden of establishing that prohibited official act.
 
 ##### The actual exhibition
 
@@ -172,7 +172,7 @@ Nearby works, an exhibition map and the rotating use of the site placed the scul
 
 *Carey v. Piphus* supplies nominal redress for a proved constitutional violation where compensation is unproved. *Farrar v. Hobby* recognizes the enforceable change in the parties’ legal relationship that even nominal damages can effect.
 
-*Agostini v. Felton* directs the unified inquiry into the attribution and function of governmental action. *Van Orden v. Perry* found official adoption of religious commands, and *McCreary County v. ACLU of Kentucky* made the history of the official presentation relevant to its present function. The exhibition here had a different function.
+*Van Orden v. Perry* distinguishes historical or academic exhibition from official adoption of religious commands as the government’s own position, and *McCreary County v. ACLU of Kentucky* makes the history of an official presentation relevant to whether government adopted it. The exhibition here presented an artist’s view for examination, and the university did not adopt it.
 
 *Capitol Square Review and Advisory Board v. Pinette* makes location relevant to attribution but involved private use of public space. Washburn exercised curatorial control. *Bauchman v. West High School* distinguishes relief for a completed injury from continuing school exposure and academic examination of religious material from religious practice. *National Endowment for the Arts v. Finley* illustrates selection for artistic purposes. Here the actual institutional use of the selected work determines its constitutional character.
 
