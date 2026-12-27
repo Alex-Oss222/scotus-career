@@ -11780,7 +11780,7 @@ See also [independent and combined obstacles and lesser burdens](../HOLDINGS.md#
 
 ##### How far must a decree reach where overlapping service areas distribute the loss of previability care?
 
-**Holding:** Once providers prove a common violation, the affected population and the policy’s reach, the State must establish that any smaller decree fully protects those beneficiaries. The obstacle proved for each condition requires statewide relief for previability care. Each condition’s unjustified meaningful burdens independently warrant that scope because the requirement cannot be divided to provide a complete cure.
+**Holding:** Once providers prove a common violation, the affected population and the policy’s reach, the State must establish that any smaller decree fully protects those beneficiaries. The obstacle proved for each condition requires statewide relief for previability care. Each condition’s remaining meaningful burdens, shown to be substantially excessive, independently warrant that scope because the requirement cannot be divided to provide a complete cure.
 
 **Proposition-level authority:** Chief Justice Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger join the obstacle-based statewide remedy. Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger also join that remedy on both alternative grounds.
 
