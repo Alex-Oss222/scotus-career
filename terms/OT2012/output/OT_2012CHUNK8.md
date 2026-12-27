@@ -264,7 +264,7 @@ SCALIA, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and
 
 ##### The employee must prove that retaliation made a difference to the adverse decision
 
-Section 704(a) of Title VII protects a person who opposes an unlawful employment practice or makes a charge, testifies, assists or participates in a Title VII investigation, proceeding or hearing. The employee must prove by a preponderance of the evidence that, without the protected activity, the employer would not have taken the materially adverse action. Several motives may have contributed.
+Under Title VII §704(a), the claimant must prove by a preponderance that the employer would not have taken the materially adverse action absent protected opposition to a practice reasonably understood to violate Title VII or participation by making a charge, testifying, assisting or participating in a Title VII investigation, proceeding or hearing. When the claimant was deliberately injured as the means of reprisal, the protected conduct may be another worker’s, as in Thompson. Several motives may have contributed.
 
 The employee may use circumstantial as well as direct evidence. An employer’s explanation bears on whether the employee carried the burden of persuasion. It does not shift that burden to the employer.
 

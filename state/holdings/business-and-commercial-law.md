@@ -113,6 +113,8 @@
 
 **Proposition-level authority:** White’s Opinion of the Court, II; Stone-Zsela, White, Blackmun, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Current-force modification:** Under the provisions governing Texas, §§3701(c) and 3717 excluded state agencies from the mandatory mechanism without extinguishing this independent obligation. Statutory minimum rates, fees and penalties therefore did not govern that debt. For claims governed by the 1996 amendment, §3701(c) excludes federal agencies only. Apply §3717 subject to its coverage, exceptions and waiver provisions. The contractual holding does not resolve a unilateral penalty.
+
 **Limits and questions not reached:** The rate, accrual period and application of any legally available qualification are left for the common-law inquiry on remand; the Court fixes none of them. The holding does not create common law whenever federal funds are involved or apply §3717’s minimum rate, fees or penalties. Principal liability and refusal to waive reimbursement are outside review.
 
 **Operative remedy or transition:** Reverse and remand for the common-law prejudgment-interest determination on this assumed matured reimbursement debt. No interest amount or generalized balancing permission is supplied.
@@ -677,6 +679,8 @@ For review of the district court’s exceptionality finding, fee decision and am
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Current-force modification:** The agency restriction described in *Heintz* is historical. Check amended §1692l(d) for Bureau rulemaking.
+
 **Limits and questions not reached:** A covered debt is an obligation or alleged obligation of a consumer to pay money arising from a transaction whose money, property, insurance or services are primarily for personal, family or household purposes, whether or not reduced to judgment. The retained §1692a(6)(D) exception concerns a person while serving or attempting to serve legal process on another in connection with judicial enforcement of a debt; it does not create a whole-attorney exemption. No factual statutory exception is established here.
 
 Section 1692e prohibits false, deceptive or misleading representations in debt collection; §1692f(1) addresses collection of an amount not expressly authorized by the agreement creating the debt or permitted by law. The alleged $4,173 charge remains to be tested under those provisions. Section 1692e(5) concerns threatened action that cannot legally be taken or is not intended; failure to prevail alone does not necessarily satisfy it. No authoritative resolution of those conduct applications is made.
@@ -1172,7 +1176,7 @@ See also [competitive injury and recurrence after performance](../HOLDINGS.md#bi
 
 **Proposition-level authority:** Per curiam summary opinion, unanimous in both dockets.
 
-**Operative remedy or transition:** Both petitions granted, both judgments vacated and both cases remanded, 9–0. In No. 11-391 the state court must reconsider unconscionability separately for Brown and Taylor. It may consider one-sided collection rights, fees and the circumstances of admission to the extent evenhanded contract law gives them weight. No. 11-394 presented only the certified statutory objection. The state court’s answer that federal law displaces W. Va. Code §16-5C-15(c) for the covered agreement stands. Other contract defenses must be properly presented before they may be decided. The Court ordered no claim to arbitration.
+**Operative remedy or transition:** Both petitions granted, both judgments vacated and both cases remanded, 9–0. In No. 11-391 the state court must reconsider unconscionability separately for Brown and Taylor. It may consider one-sided collection rights, fees and the circumstances of admission to the extent evenhanded contract law gives them weight. No. 11-394 presented only the certified statutory objection. In No. 11-394, on remand the state court shall answer the certified question that the Federal Arbitration Act displaces W. Va. Code §16-5C-15(c) insofar as that provision bars enforcement of the covered agreement. The vacatur leaves no prior judgment in force and directs no order compelling arbitration. Other contract defenses must be properly presented before they may be decided. The Court ordered no claim to arbitration.
 
 **Treatment of earlier authority:** *AT&T Mobility LLC v. Concepcion* allows review of a term’s practical effect on access to relief where the same state-law objection would apply to an equivalent waiver in court. Any order compelling arbitration must respect the terms left enforceable.
 
@@ -1811,7 +1815,7 @@ For the other questions in Atherton v. Federal Deposit Insurance Corporation, No
 
 ##### Who must explain an otherwise unexplained required narrowing amendment
 
-**Holding:** Prosecution-history estoppel bars recapture of subject matter surrendered by narrowing to satisfy a patentability objection. When a required narrowing amendment lacks a disclosed legally sufficient reason, the patentee seeking an equivalent bears the explanatory burden; after fair consideration, inadequate explanation permits a rebuttable presumption of a patentability-related reason and estoppel at the affected limitation.
+**Holding:** Prosecution-history estoppel prevents recapture of subject matter surrendered by narrowing a claim to secure the patent. The party asserting amendment-based estoppel must identify the amendment and establish actual narrowing of the relevant limitation. When a required narrowing lacks an established reason, the patentee seeking an equivalent bears the burden of explaining it. If the reason remains unexplained after fair consideration of the available evidence, the court shall presume a patentability-related purpose, subject to rebuttal. The court must consider a supported explanation unrelated to patentability and determine whether the change effected a surrender. Historical silence is no finding of misconduct.
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous, including the older-prosecution qualification.
 
@@ -2071,6 +2075,8 @@ For exclusion of the unavailable insider’s regulatory deposition, see [Crimina
 
 **Proposition-level authority:** Opinion of the Court (Stone-Zsela), joined by Scalia, Kennedy, Thomas and Ginsburg; five direct joins.
 
+**Current-force modification:** The earlier §109 construction does not invalidate a multiple-common-bond charter authorized under amended §1759.
+
 **Limits and questions not reached:** Multiple employer groups may share a genuine common occupational bond; no single-employer rule is adopted. The Court does not decide the full breadth of an occupation or association, geographic charters, individual retention rights, or invalidate an interpretation merely because it changed.
 
 ##### The disposition enforces the challenged boundary without rewriting membership law
@@ -2103,7 +2109,7 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 
 **Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Breyer, Roberts and Sotomayor. Kagan took no part.
 
-**Limits and questions not reached:** Ownership permits disposition of the particular copy, without conferring a reproduction right. The import restriction retains force before an authorized first sale and against importers who lack ownership or the owner’s authorization. Separately granted territorial rights were outside the question presented.
+**Limits and questions not reached:** Ownership permits disposition of the particular copy, without conferring a reproduction right. The import restriction can still apply to a person who neither owns the particular copy nor acts with its owner’s authority. The defense here rests on a sale into ownership if the facts establish that transfer. The Court does not decide other modes of acquiring title. Separately granted territorial rights were outside the question presented.
 
 **Operative remedy or transition:** The Ninth Circuit must apply the owner’s defense to the watches and enter judgment for Costco on the distribution claim if authorized manufacture, first sale and ownership are undisputed.
 
@@ -2157,7 +2163,7 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 
 **Material application:** Wiley authorized manufacture and sales of these Thai editions, and the buyers acquired title. Separate markets, different prices, notices and use of an affiliate did not establish either retained title or independently vested territorial rights.
 
-**Limits and questions not reached:** The defense depends on an authorized sale into ownership and on action by the owner or with that owner’s authority. Ownership confers no right to reproduce the work. The effect of independently vested territorial copyrights remains open. Section 602(a)(1) otherwise requires acquisition abroad and import without authority of the U.S. copyright owner.
+**Limits and questions not reached:** The authorized sale established ownership here. The person invoking §109(a) must own the particular lawfully made copy or act with its owner’s authority. Other means of acquiring ownership remain open. Ownership confers no right to reproduce the work. The effect of independently vested territorial copyrights remains open. Section 602(a)(1) otherwise requires acquisition abroad and import without authority of the U.S. copyright owner.
 
 **Operative remedy or transition:** The Court reversed and remanded for application of first sale and disposition of any remaining preserved matters. The $75,000 award on each of eight works could not stand on exclusion of the defense.
 
@@ -2841,7 +2847,7 @@ For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Ci
 
 ##### Whether a seller’s failure to report sales to the State permits a city to recover its residents’ unpaid cigarette taxes under civil RICO
 
-**Holding:** Civil RICO under 18 U.S.C. §1964(c) requires injury to business or property factually and proximately caused by the particular violation. A seller’s fraudulent concealment of information through a statutory reporting channel specifically designed to enable collection of an identified tax is not categorically too remote merely because the report passes through an intermediary or the tax is owed by the buyer. The plaintiff must establish that the violation directly impaired its ability to collect identified, legally collectible debts, that the claimed loss is attributable to that impairment rather than to independent nonpayment or ordinary enforcement deficiencies, and that the loss is not duplicative. Intent to frustrate collection and ownership of a debt alone do not establish those elements.
+**Holding:** Civil RICO under 18 U.S.C. §1964(c) requires injury to business or property factually and proximately caused by the particular violation. Where a statute requires sales reports to the State and an established arrangement provides for prompt transmission to a city to collect an identified tax, fraudulent concealment of the required information is not categorically too remote merely because the State receives the reports or the buyer owes the tax. The plaintiff must establish that the violation directly impaired its ability to collect identified, legally collectible debts, that the claimed loss is attributable to that impairment rather than to independent nonpayment or ordinary enforcement deficiencies, and that the loss is not duplicative. Intent to frustrate collection and ownership of a debt alone do not establish those elements.
 
 **Proposition-level authority:** Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Kennedy and Breyer; five of the eight participating Justices. Sotomayor took no part.
 
@@ -3287,6 +3293,8 @@ See also [injury from the demand for payment](../HOLDINGS.md#personal-exposure-o
 
 **Proposition-level authority:** Ginsburg's opinion, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Breyer, controls this statutory construction, the exception's application and the limited nonreach below. Scalia and Thomas agree with the judgment on their separately stated ground.
 
+**Current-force modification:** For amended §1681p use the earlier of two years from discovery of the violation or five years from the violation.
+
 **Material application:** Andrews did not allege the material and willful misrepresentation of required information necessary for the express exception.
 
 **Limits and questions not reached:** Whether liability first arose with actual loss rather than disclosure is not decided because that distinct argument was first presented in this Court. The decision does not determine all willful-claim elements, establish the alleged loss date or prescribe a universal federal accrual rule.
@@ -3315,6 +3323,8 @@ See also [injury from the demand for payment](../HOLDINGS.md#personal-exposure-o
 **Holding:** Under 15 U.S.C. §1681n a violation is willful if committed knowingly or in reckless disregard of a statutory duty. Recklessness requires an objectively unjustifiable risk of violating the Act, substantially greater than negligence, that was known or so obvious the company should have known it. A claim of good faith cannot excuse an objectively unreasonable risk.
 
 **Proposition-level authority:** Souter’s opinion, Parts I and IV, unanimous.
+
+**Current-force modification:** Where §1681m(h)(8) applies, failures under §1681m are administratively enforced. Sections 1681n and 1681o do not supply that private remedy.
 
 **Material application:** Safeco read an increase in price to require a previous premium. Ordinary usage supported that reading and no controlling judicial interpretation or authoritative agency guidance then warned against it. An informal staff letter failed to address the disputed reading. Even assuming Safeco owed notice, alleged subjective bad faith could not establish recklessness on that record. Statutory uncertainty alone would not excuse a reading incompatible with clear text or authoritative guidance.
 
@@ -3345,6 +3355,8 @@ See also [injury from the demand for payment](../HOLDINGS.md#personal-exposure-o
 **Holding:** Continued collection of the same previously disclosed premium ordinarily requires no new notice. If credit information causes an increase over the prior charge, notice may be due even if the new premium remains below the original price calculated without credit information.
 
 **Proposition-level authority:** Part III of Souter’s opinion on renewals, joined by Scalia, Kennedy, Thomas, Breyer and Roberts. Scalia relied on the statute alone.
+
+**Limits and questions not reached:** The Court used later dealings to explain the first-offer comparison. The two questions recorded here did not turn on a renewal. The discussion guides like-for-like price comparisons and does not decide a change in coverage, a previously undisclosed disadvantage or an independent refusal of insurance.
 
 ### Debit interchange costs, network availability and merchant routing
 
@@ -3534,7 +3546,7 @@ For what the district court must decide before restraining those transmissions, 
 
 ##### Who must explain an otherwise unexplained required narrowing
 
-**Holding:** When required narrowing lacks a disclosed legally sufficient reason, the patentee seeking an equivalent bears the explanatory burden. After fair consideration, an inadequate explanation permits the rebuttable presumption of a patentability-related reason and estoppel at the limitation; a supported nonpatentability explanation must be considered, including in the context of an older prosecution record.
+**Holding:** The party invoking amendment-based estoppel must establish actual narrowing. When required narrowing lacks an established reason, the patentee seeking an equivalent must explain it. If the reason remains unexplained after fair consideration, the court shall presume a patentability-related purpose, subject to rebuttal. A supported nonpatentability explanation must be considered in its historical setting. Voluntary changes require the same inquiry into scope and purpose, without a presumption from the mere fact of an edit.
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, unanimous.
 
@@ -3544,7 +3556,7 @@ For what the district court must decide before restraining those transmissions, 
 
 ##### Whether qualifying narrowing extinguishes every equivalent
 
-**Holding:** Once patentability-related narrowing is established, the patentee presumptively surrendered the asserted equivalent at the affected limitation. The patentee may rebut with a concrete, objectively supported basis, anchored in the prosecution, showing that the actual relinquishment did not encompass that variation—for example, that the equivalent was not reasonably foreseeable at the relevant prosecution stage, that the amendment's rationale related only tangentially to it, or that it could not reasonably have been described within the claim at that time.
+**Holding:** For patentability-related narrowing the court shall presume surrender of the territory between the former and amended limitations. The party invoking that presumption must identify how the asserted substitute falls within that territory. The patentee may rebut by objective evidence grounded in the prosecution showing that the concession did not reach that substitute. Relevant grounds include reasonable unforeseeability at amendment, a rationale only tangentially related to the substitute, or inability reasonably to describe it at the time. Rebuttal removes this bar alone. The patentee must still prove equivalence for each disputed limitation.
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, unanimous.
 
@@ -3590,7 +3602,7 @@ For what the district court must decide before restraining those transmissions, 
 
 **Limits and questions not reached:** The Stoll exchanges do not establish general abandonment or a Carroll waiver. The reported absence of Carroll estoppel at summary judgment retains only its own procedural scope. Remaining factual infringement issues retain ordinary factfinder treatment.
 
-**Operative remedy or transition:** Vacate the Federal Circuit complete-bar judgment and remand for scope rebuttal at the three established narrowing triggers, properly presented preservation objections and remaining all-elements and infringement issues. The trigger determinations are not reopened. Neither an infringement judgment, damages, further hearing nor new evidence is automatic.
+**Operative remedy or transition:** Vacate the Federal Circuit’s complete-bar judgment and remand. Leave all three narrowing and purpose determinations closed. Consider any proper rebuttal by Festo on the nonmagnetizable sleeve. On each ring, require the estoppel proponent to show how that single-ring substitute fell within the former limitation and was excluded by the amendment. Resolve that comparison on the proper record before shifting the scope burden to Festo. If the proponent fails, no amendment presumption reaches that substitute. If it succeeds, decide rebuttal. Identify any actual preservation failure by patent, defense and procedural act. No cross-patent waiver, new evidence, hearing, infringement judgment or damages award follows automatically. Only legally available substitutions proceed to the remaining all-elements inquiry and any relief.
 
 **Treatment of earlier authority:** Warner-Jenkinson's element-specific equivalents rule remains controlling; overall similarity cannot erase a material limitation. Its existing no-bad-intent rule is not reconsidered, and retains that decision's eight-Justice authority.
 
@@ -3875,6 +3887,8 @@ For the interlocutory appeal and the distinct Fifth Amendment damages claim, see
 
 **Proposition-level authority:** Stone-Zsela's unanimous opinion; all nine Justices join the rule, record application and remedy.
 
+**Current-force modification:** If the 2006 Act governs, apply amended §1125(c) to later covered uses. It requires likely dilution by blurring or tarnishment.
+
 **Material application:** The officer recognized Victoria’s Secret and directed his offense at the junior store; the expert’s general brand discussion did not connect the junior use to reduced identifying capacity. The proof therefore fails the claimant’s summary-judgment burden.
 
 **Limits and questions not reached:** The 1995 Act governs. Actual dilution need not await destruction of the mark or subsequent economic loss. Nonidentical marks may dilute, but identity alone does not create liability. The complete taxonomy of tarnishment is unnecessary to this evidentiary disposition.
@@ -3895,13 +3909,13 @@ For the interlocutory appeal and the distinct Fifth Amendment damages claim, see
 
 ##### Who may sue for false advertising under § 1125(a)(1)(B)?
 
-**Holding:** The claimant must allege and ultimately prove lost sales or injury to its own commercial reputation proximately caused by the defendant’s false advertising. Both the protected interest and the sufficiently direct causal connection are elements of the statutory cause of action. Direct competition is unnecessary. A consumer’s disappointment, even in a purchase for business use, falls outside the protected interest. A creditor’s loss through an injured debtor ordinarily is too remote.
+**Holding:** A claimant seeking compensation for its own loss must allege and ultimately prove lost sales or injury to its own commercial reputation proximately caused by the false advertising. Both the protected interest and the sufficiently direct causal connection are elements of the statutory cause of action. Direct competition is unnecessary. A consumer’s disappointment, even in a purchase for business use, falls outside the protected interest. A creditor’s loss through an injured debtor ordinarily is too remote.
 
 **Proposition-level authority:** Thomas’s unanimous opinion of the Court.
 
 **Material application:** Static Control’s alleged lost business established injury in fact for Article III. Its statutory interest and the directness of the injury remained distinct questions on the merits.
 
-**Limits and questions not reached:** The Court assumed commercial advertising or promotion for the question presented. It left other causes of action and general limits on asserting third parties’ rights outside the decision.
+**Limits and questions not reached:** The Court assumed commercial advertising or promotion for the question presented. It left other causes of action and general limits on asserting third parties’ rights outside the decision. Guidance on prospective relief, not a holding: A claimant seeking to prevent injury must identify a concrete, impending threat of such harm proximately caused by the challenged advertising and support it with the showing required at each stage. Completed loss is unnecessary for that purpose. Article III and the equitable requirements for the relief sought apply independently. Application to a threatened loss alone remains open.
 
 **Treatment of earlier authority:** *Arbaugh* distinguishes statutory coverage from subject-matter jurisdiction. *Thompson* looks to the interests the particular enactment protects. *Holmes* requires a direct relation between the wrong and the plaintiff’s own injury, beyond Article III traceability. The antitrust balancing factors in *Associated General Contractors* do not govern this action, and the Sixth Circuit’s reasonable-interest test does not establish the statutory elements.
 
@@ -3930,7 +3944,7 @@ For the interlocutory appeal and the distinct Fifth Amendment damages claim, see
 
 ##### May a competitor invoke the Lanham Act against a materially misleading food or drink label regulated by the FDA?
 
-**Holding:** Section 43(a)(1)(B) permits a competitor to challenge a materially misleading representation on an FDA-regulated label when deception proximately injures its own sales or business reputation. The claimant must prove that independent commercial wrong. A breach of an FDA rule alone does not suffice.
+**Holding:** Section 43(a)(1)(B) permits a competitor alleging diversion of its own sales to challenge a materially misleading presentation on an FDA-regulated food or beverage label. The claimant must establish the causal commercial injury required by *Lexmark* for the relief it seeks. The claimant must prove that independent commercial wrong. A breach of an FDA rule alone does not suffice.
 
 **Proposition-level authority:** Kagan for all eight participants on the independent claim. Breyer took no part.
 
@@ -4020,7 +4034,7 @@ For the interlocutory appeal and the distinct Fifth Amendment damages claim, see
 
 ##### Originality in an arrangement of familiar material
 
-**Holding:** An independently created selection, coordination or arrangement of familiar elements is protected to the extent of its original contribution when it possesses at least minimal creativity, without any novelty requirement or ownership of the alphabet, isolated colors, familiar symbols or generic formats. A certificate of registration completed before or within five years after first publication supplies rebuttable initial evidence of validity and its stated facts; a later certificate receives the weight the court assigns.
+**Holding:** An independently created selection, coordination or arrangement of familiar elements is protected to the extent of its original contribution when it possesses at least minimal creativity, without any novelty requirement or ownership of the alphabet, isolated colors, familiar symbols or generic formats. A certificate is prima facie evidence of validity and the facts stated if the registration was made before or within five years after first publication. For a registration made later, the court determines the certificate’s evidentiary weight.
 
 **Proposition-level authority:** O'Connor's opinion of the Court, unanimous.
 
@@ -4108,7 +4122,7 @@ For Specht’s FAA §4 formation-trial ruling, decided March 31, 2003, judgment 
 
 ##### What enforcement and decisionmaker inquiries remain after the commerce obstacle is removed
 
-**Holding:** FAA commerce coverage leaves enforcement dependent on the actual agreement, the parties and claims within its lawful reach, and preserved generally applicable defenses. Courts decide foundational assent and ordinary substantive scope unless the requisite clear delegation exists; a genuine forum time requirement within agreed arbitration presumptively belongs to the arbitrator unless the parties assigned it differently.
+**Holding:** FAA commerce coverage leaves enforcement dependent on the actual agreement, the parties and claims within its lawful reach, and preserved generally applicable defenses. The court must first determine whether the party to be bound agreed to delegate the particular question. Unless an independently established agreement clearly and unmistakably submits the issue, the court decides disputed formation and substantive scope. A genuine forum time limit within an agreed submission presumptively belongs to the arbitrator unless the parties provide otherwise.
 
 **Proposition-level authority:** The same unanimous per curiam opinion applies the existing agreement and decisionmaker rules.
 
@@ -4184,7 +4198,7 @@ For HUD’s authority over undivided charges, see *Freeman*, No. 10-1042, May 24
 
 ##### Allocation of class-procedure interpretation within an accepted broad arbitration agreement
 
-**Holding:** When the underlying dispute falls within an accepted broad arbitration agreement, the arbitrator ordinarily interprets whether the integrated bargain permits class proceedings, unless the parties assign that issue elsewhere. Genuinely disputed foundational assent and ordinary substantive coverage remain for independent judicial decision absent clear and unmistakable delegation. The party invoking arbitration must establish the agreement, and the party seeking aggregation must identify contractual authorization under neutral governing law; silence creates neither special permission nor a universal prohibition.
+**Holding:** When the underlying dispute falls within an accepted broad arbitration agreement, the arbitrator ordinarily interprets whether the integrated bargain permits class proceedings, unless the parties assign that issue elsewhere. The court must independently establish any agreement to delegate. It decides disputed formation and substantive coverage unless that proved agreement clearly and unmistakably delegates the particular issue. The party invoking arbitration must establish the agreement, and the party seeking aggregation must identify contractual authorization under neutral governing law; silence creates neither special permission nor a universal prohibition.
 
 **Proposition-level authority:** Scalia's opinion of the Court, joined in full by Stone-Zsela, Souter, Ginsburg and Breyer; the same five support all three holdings in this entry.
 
@@ -5012,7 +5026,7 @@ See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-h
 
 ##### What must private investors allege against someone who assisted another speaker’s fraud?
 
-**Holding:** Private §10(b) liability may rest on affirmative, substantial assistance to an underlying fraud if the assistant knew or severely recklessly disregarded both the deception and its own assisting role. Investors must plead reliance on the underlying fraud and resulting economic loss, with particular allegations of each defendant’s acts and a culpable inference, on the allegations as a whole, at least as compelling as a plausible innocent account. Investors need not have known the assistant’s identity.
+**Holding:** Private §10(b) liability may rest on affirmative, substantial assistance to an underlying fraud if the assistant knew or severely recklessly disregarded both the deception and its own assisting role. Investors must plead reliance on the underlying fraud and economic loss proximately caused by it. For each defendant and each assisting act, the particularized facts considered together must support a cogent inference of the required state of mind at least as compelling as the strongest plausible innocent explanation supported by the materials properly considered on dismissal. Investors need not have known the assistant’s identity.
 
 **Proposition-level authority:** Thomas’s five-Justice opinion.
 

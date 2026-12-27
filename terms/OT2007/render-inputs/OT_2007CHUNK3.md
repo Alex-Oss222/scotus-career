@@ -448,7 +448,7 @@ Impaired driving endangers other road users. Even assuming a comparable degree o
 
 *Shepard v. United States* limits the records that may establish the offense admitted in a prior plea. Sentencing cannot turn on a reconstruction of the driving incidents.
 
-*United States v. Gatewood* requires a verdict or valid admission on a charged, disputed historical fact indispensable to increasing the authorized range. Classification of these established offenses is a question of law.
+*United States v. Gatewood* requires a verdict or valid admission on any historical fact essential to an increased binding range, subject to lawful waiver, with proof beyond a reasonable doubt still required after jury waiver. Classification of these established offenses is a question of law.
 
 ## Law After Decision
 
@@ -499,7 +499,7 @@ The Court affirms the judgment of the Fourth Circuit.
 
 Section 841 uses the very phrase Congress defined. Section 802(44) refers to an offense and supplies both the subject of the prohibition and the punishment threshold. *Colautti v. Franklin* recognizes the ordinary force of a complete statutory definition. Applying §802(13) as well would add a state or federal felony-classification condition that §802(44) omits. It would make federal exposure depend on local terminology and leave the express provision for foreign offenses difficult to apply. Section 802(13) continues to govern the separate word felony. The 1994 amendment replaced a classification based on local law with a measure of authorized imprisonment. The caption describing a conforming amendment cannot undo that change in the enacted words. Under *Bifulco*, lenity operates after the usual interpretive tools have left substantial doubt; the text and structure resolve the issue here.
 
-South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
+South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. On the predicate as presented for classification, the applicable minimum rose from ten to twenty years. The Court decides no separate challenge to charging, admission or proof. Lack of dispute alone does not establish a predicate as an element. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
 
 ## Precedent Treatment
 
@@ -509,7 +509,7 @@ South Carolina’s prohibition on possession of cocaine falls within the specifi
 
 *James v. United States* permits a sentencing court to classify a legally established conviction by reference to the offense and its statutory elements.
 
-*United States v. Gatewood* preserves the charging and proof requirements for genuinely disputed facts indispensable to an increased range. The facts establishing Burgess’s prior offense and its authorized penalty were undisputed.
+*United States v. Gatewood* preserves the charging and proof requirements for all facts indispensable to an increased range. No separate challenge to charging, admission or proof is decided here.
 
 ## Law After Decision
 

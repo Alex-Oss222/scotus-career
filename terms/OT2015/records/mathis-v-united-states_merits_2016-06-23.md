@@ -172,7 +172,7 @@ The fifteen-year minimum requires three qualifying prior convictions for offense
 
 *Johnson v. United States* (2015) removed the residual definition of violent felony. The surviving provisions cover qualifying force offenses, enumerated offenses and serious drug offenses. The Government presented no other basis for counting these burglaries. Mathis abandoned his objection to counting the interference conviction on appeal. Even counting it in full leaves two missing predicates.
 
-Judges classify established offenses as a matter of law. Under *United States v. Gatewood* and Part II of *Shepard*, a disputed fact about a prior conviction necessary to raise a binding federal floor or ceiling receives the applicable federal grand-jury charging protection and must be proved beyond a reasonable doubt to a unanimous jury, subject to valid admission as an element with the necessary waivers. After lawful jury waiver a judge may decide the fact within the charge under the same proof standard. An earlier state plea does not waive those federal protections.
+Judges classify established offenses as a matter of law. Under *United States v. Gatewood* and Part II of *Shepard*, any historical fact about a prior conviction necessary to raise a binding federal floor or ceiling receives the applicable federal grand-jury charging protection and must be proved beyond a reasonable doubt to a unanimous jury, subject to valid admission as an element with the necessary waivers. After lawful jury waiver a judge may decide the fact within the charge under the same proof standard. An earlier state plea does not waive those federal protections.
 
 Those safeguards govern how a legally relevant fact can be established. Even a new federal jury’s finding about the premises Mathis entered could not change the elements of the Iowa convictions. The statutory mismatch therefore forecloses the enhancement.
 
@@ -183,7 +183,7 @@ Those safeguards govern how a legally relevant fact can be established. Even a n
 - *Shepard v. United States* governs the conclusive plea materials and preserves the independent federal requirements for disputed facts increasing punishment.
 - *State v. Duncan* authoritatively establishes that Iowa permits disagreement about the particular kind of occupied structure.
 - *Johnson v. United States* (2015) leaves only the surviving statutory categories available for enhancement.
-- *United States v. Gatewood* requires element protections for disputed facts about prior offenses indispensable to a higher binding range.
+- *United States v. Gatewood* requires element protections for every historical fact about prior offenses indispensable to a higher binding range.
 - *United States v. Booker* preserves binding Guidelines subject to lawful proof of the facts authorizing the range and the retained departure provisions.
 
 ## Law After Decision

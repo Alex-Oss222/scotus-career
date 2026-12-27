@@ -98,7 +98,7 @@ The force clause, the enumerated offenses and the serious-drug-offense provision
 
 *Sykes v. United States* rejected the Indiana simple-flight enhancement. Five Justices in different writings accepted comparable danger in degree. The votes for exclusion did not agree on a single ground. Its exclusion judgment stands, and its residual methodologies are superseded.
 
-*Taylor v. United States* supplies the elements-based method for the surviving definitions. *Shepard v. United States* limits the conviction records that may identify the offense. *Gatewood*, *Alleyne* and *Descamps* retain their requirements for charging and proving a disputed predicate fact indispensable to a higher range, including a jury finding beyond a reasonable doubt or a valid admission.
+*Taylor v. United States* supplies the elements-based method for the surviving definitions. *Shepard v. United States* limits the conviction records that may identify the offense. *Gatewood*, *Alleyne* and *Descamps* require proper charging and unanimous jury proof beyond a reasonable doubt of every indispensable historical predicate fact, subject to valid element admission and lawful waiver. A lawful jury waiver preserves the charge and proof standard.
 
 ## Law After Decision
 

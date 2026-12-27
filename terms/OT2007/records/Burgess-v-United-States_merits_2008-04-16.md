@@ -9,7 +9,7 @@ Argued March 24, 2008. The Fourth Circuit affirmed Burgess’s federal drug sent
 
 Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts participated at argument and decision. Six constitute a quorum. Five votes suffice for judgment. Uncoordinated decisions on this date take the law effective before the date; their order does not change the merits baseline.
 
-As of April 16, 2008, §841(b)(1)(A) uses the composite term defined in §802(44). Section 802(13) separately defines felony. Section 851 governs notice and challenge procedures for the prior conviction. James allows a court to determine the legal consequences of an established offense; Gatewood and Shepard protect proof of contested historical facts. Logan is an earlier illustration of classification under a differently worded statute. Lopez and Toledo-Flores apply a different incorporated federal felony definition. The statutory-floor rulings in Gall and Kimbrough settled no state-label issue. Rodriquez concerns a distinct ten-year maximum under ACCA. The material prior published positions and participation are collected in the [neutral preflight](../entering-law/OT_2007CHUNK3_PREFLIGHT.md). The event-specific [entering-law slice](../entering-law/OT_2007CHUNK3_37.md) supplies the exact operative authorities. The controlling rules, treatment of earlier decisions, and mandate are set out in the corresponding blocks below.
+As of April 16, 2008, §841(b)(1)(A) uses the composite term defined in §802(44). Section 802(13) separately defines felony. Section 851 governs notice and challenge procedures for the prior conviction. James allows a court to determine the legal consequences of an established offense; Gatewood and Shepard protect proof of historical facts indispensable to a higher range. Logan is an earlier illustration of classification under a differently worded statute. Lopez and Toledo-Flores apply a different incorporated federal felony definition. The statutory-floor rulings in Gall and Kimbrough settled no state-label issue. Rodriquez concerns a distinct ten-year maximum under ACCA. The material prior published positions and participation are collected in the [neutral preflight](../entering-law/OT_2007CHUNK3_PREFLIGHT.md). The event-specific [entering-law slice](../entering-law/OT_2007CHUNK3_37.md) supplies the exact operative authorities. The controlling rules, treatment of earlier decisions, and mandate are set out in the corresponding blocks below.
 
 ## Chief Justice's position and final compatibility
 
@@ -23,7 +23,7 @@ All nine agree on the complete definition, the distinct function of §802(13), t
 
 Section 841 uses the very phrase Congress defined. Section 802(44) refers to an offense and supplies both the subject of the prohibition and the punishment threshold. *Colautti v. Franklin* recognizes the ordinary force of a complete statutory definition. Applying §802(13) as well would add a state or federal felony-classification condition that §802(44) omits. It would make federal exposure depend on local terminology and leave the express provision for foreign offenses difficult to apply. Section 802(13) continues to govern the separate word felony. The 1994 amendment replaced a classification based on local law with a measure of authorized imprisonment. The caption describing a conforming amendment cannot undo that change in the enacted words. Under *Bifulco*, lenity operates after the usual interpretive tools have left substantial doubt; the text and structure resolve the issue here.
 
-South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
+South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. On the predicate as presented for classification, the applicable minimum rose from ten to twenty years. The Court decides no separate challenge to charging, admission or proof. Lack of dispute alone does not establish a predicate as an element. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
 
 ## Continuity and sources
 
@@ -117,7 +117,7 @@ The Court affirms the judgment of the Fourth Circuit.
 
 Section 841 uses the very phrase Congress defined. Section 802(44) refers to an offense and supplies both the subject of the prohibition and the punishment threshold. *Colautti v. Franklin* recognizes the ordinary force of a complete statutory definition. Applying §802(13) as well would add a state or federal felony-classification condition that §802(44) omits. It would make federal exposure depend on local terminology and leave the express provision for foreign offenses difficult to apply. Section 802(13) continues to govern the separate word felony. The 1994 amendment replaced a classification based on local law with a measure of authorized imprisonment. The caption describing a conforming amendment cannot undo that change in the enacted words. Under *Bifulco*, lenity operates after the usual interpretive tools have left substantial doubt; the text and structure resolve the issue here.
 
-South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
+South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. On the predicate as presented for classification, the applicable minimum rose from ten to twenty years. The Court decides no separate challenge to charging, admission or proof. Lack of dispute alone does not establish a predicate as an element. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
 
 ## Precedent Treatment
 
@@ -127,7 +127,7 @@ South Carolina’s prohibition on possession of cocaine falls within the specifi
 
 *James v. United States* permits a sentencing court to classify a legally established conviction by reference to the offense and its statutory elements.
 
-*United States v. Gatewood* preserves the charging and proof requirements for genuinely disputed facts indispensable to an increased range. The facts establishing Burgess’s prior offense and its authorized penalty were undisputed.
+*United States v. Gatewood* preserves the charging and proof requirements for all facts indispensable to an increased range. No separate challenge to charging, admission or proof is decided here.
 
 ## Law After Decision
 

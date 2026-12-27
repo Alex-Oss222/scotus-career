@@ -45,6 +45,8 @@
 
 **Proposition-level authority:** Souter's opinion; Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter support the proposition unanimously among the eight participants.
 
+**Current-force modification:** For reemployment initiated from the first day after the 60-day period beginning October 13, 1994, apply USERRA §8 and 38 U.S.C. §4312, subject to the Act's exceptions. Count cumulative service with that employer, including earlier service unless excluded. Apply the five-year limit, statutory exclusions and independent notice, return and employer-defense provisions. Earlier reemployment remains subject to the transition rule. Under §8(a)(4), for service begun before the transition period ended, compliance with applicable former notice law satisfies §4312(a)(1) for reemployment initiated during or after that period.
+
 **Material application:** The Army required the three-year tour associated with King's position. Neighboring service categories contain express duration limits, while §2024(d) ties protected leave to the period required for covered duty without adding such a cap.
 
 **Limits and questions not reached:** The holding concerns only an implied duration restriction. It does not excuse failure to satisfy the provision's enacted coverage, notice, service, or return requirements, decide damages, or determine obligations after a failure properly to return.
@@ -410,7 +412,7 @@ For the separate questions in Chamber of Commerce v. Reich, D.C. Circuit No. 95-
 
 **Treatment of earlier authority:**
 
-- Clews v. Jamieson, 182 U.S. 461: equitable monetary restoration for breach of trust, including surcharge and restoration against a knowing participant, applied.
+- Clews v. Jamieson, 182 U.S. 461, 479–480, supports a monetary decree enforcing a trustee’s obligations. For the distinct equitable responsibility of one who knowingly assists a breach, compare Seminole Nation v. United States, 316 U.S. 286, 296–297. Neither authority supplies the reserved statutory cause of action.
 - Firestone Tire & Rubber Co. v. Bruch, 489 U.S. 101: trust law applied to identify surcharge against fiduciaries and the remedy against a knowing participant.
 - Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134: its rejection of extracontractual and punitive recovery under §409 preserved; no punitive or general compensatory remedy is recognized here.
 
@@ -623,6 +625,8 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 **Holding:** Under ERISA §401(b)(2), a guaranteed-benefit policy itself is a plan asset, while the insurer's underlying assets are not deemed plan assets solely because it issued the policy to the extent the policy genuinely guarantees the amount of benefits. The disputed nonguaranteed free-funds component is not excluded: its plan-asset character subjects Hancock to fiduciary obligations to the extent it exercises authority or control over management or disposition of those assets under §3(21)(A), without deciding breach, causation, loss, or remedy.
 
 **Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone, Blackmun, Stevens, Scalia, and Souter. Six Justices adopt the component-specific construction and its application to the disputed free funds.
+
+**Current-force modification:** For later disputes apply 29 U.S.C. §1101(c) and 29 C.F.R. §2550.401c-1. A qualifying transition policy issued through December 31, 1998 remains a plan asset, but compliant general-account assets supporting it are excluded as the regulation provides. Check the rule’s cure, takeover, liability and timing provisions. The statutory amendment excludes actions begun before November 7, 1995.
 
 **Treatment of earlier authority:**
 
@@ -934,7 +938,7 @@ See also [certification of the Iowa class and allocation of the verdict](../HOLD
 
 ##### Are warehouse employees entitled to overtime credit for waiting for and undergoing a required exit screening after their last principal activity?
 
-**Holding:** A preliminary or postliminary task is principal work when it is an assigned duty or is both intrinsic to and indispensable to the work the employee is hired to perform. Under 29 U.S.C. §254(a), warehouse workers hired to pick and pack orders do not accrue compensable time for a postshift theft check or its queue when the check can be eliminated without impairing their work.
+**Holding:** An activity is principal work if the employee is employed to perform it or it is both intrinsic and indispensable to performing that work. Requiring employees to submit to an exit procedure does not by itself satisfy either ground. Under 29 U.S.C. §254(a), warehouse workers hired to pick and pack orders do not accrue compensable time for a postshift theft check or its queue when the check can be eliminated without impairing their work.
 
 **Proposition-level authority:** Thomas’s unanimous opinion of the Court.
 
@@ -1131,7 +1135,7 @@ See also [certification of the Iowa class and allocation of the verdict](../HOLD
 
 ##### Does sponsor adoption of pension amendments create fiduciary prohibited-transaction liability?
 
-**Holding:** Designing and adopting these pension-plan amendments is sponsor conduct, not ERISA fiduciary conduct. Subject to §408's statutory exceptions, §406(a)(1) requires a fiduciary to cause a transaction the fiduciary knows or should know is prohibited; employer party-in-interest status alone is insufficient, and actual implementation must be assessed separately under §3(21)(A)'s functional terms, including asset-disposition control without an additional discretion requirement.
+**Holding:** Designing and adopting these pension-plan amendments is sponsor conduct, not ERISA fiduciary conduct. Subject to §408, a violation of §406(a)(1) requires that a fiduciary cause the plan to engage in a transaction the fiduciary knows or should know has the characteristics specified in the applicable subparagraph. The plaintiff need not show knowledge of the legal prohibition. Employer party-in-interest status alone is insufficient. Assess implementation separately under §3(21)(A), which requires no added discretion when the actor exercises authority or control over the disposition of plan assets.
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), Part I, unanimous; Part IV-A's independent-claims directions likewise unanimous.
 
@@ -1481,7 +1485,9 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), unanimous.
 
-**Limits and questions not reached:** The case assumes completed assignment with no further train responsibility or other service; a transport label cannot remove actual work from the duty provisions. The ordinary eight-consecutive-hours-off requirement within the preceding twenty-four hours and ten after twelve consecutive duty hours remain. Section (c)'s separate wreck/relief emergency permission adds up to four hours in twenty-four for emergency-related work and ends when the track is clear and the line reopened; it is not invoked. Interim rest away from a designated terminal or shorter than four hours at a terminal remains duty under (b)(5)–(6). Section (b)(7) excludes an interim period available for at least four hours at a place with suitable food/lodging when casualty, track obstruction, act of God, derailment or major equipment failure prevents reaching the terminal; derailment/equipment-failure causes must have been unknown and unforeseeable to the carrier or officer/agent in charge when the employee left the terminal. No predicate is found or excused here. No maximum waiting time, compensation, penalty or individual rest entitlement is decided.
+**Current-force modification:** Where the 2008 amendments apply from July 16, 2009, ordinary rest is ten consecutive hours in the prior twenty-four. Neutral return waiting and travel count toward §21103(a)(1)'s 276-hour monthly limit. Apply (c) to qualifying return time after twelve consecutive hours of duty, ordinarily capped at 40 hours monthly through October 15, 2009 and 30 thereafter, with its exceptions, reporting and any further regulatory limit. Check separate passenger-service coverage first. Under (c)(4) add off-duty time equal to the excess of duty and qualifying return time combined over twelve consecutive hours. The emergency provision is now (d).
+
+**Limits and questions not reached:** The case assumes completed assignment with no further train responsibility or other service; a transport label cannot remove actual work from the duty provisions. Historical 1994 text: the ordinary eight-consecutive-hours-off requirement within the preceding twenty-four hours and ten after twelve consecutive duty hours remained. Former §21103(c)'s separate wreck/relief emergency permission added up to four hours in twenty-four for emergency-related work and ended when the track was clear and the line reopened; it was not invoked. Interim rest away from a designated terminal or shorter than four hours at a terminal remains duty under (b)(5)–(6). Section (b)(7) excludes an interim period available for at least four hours at a place with suitable food/lodging when casualty, track obstruction, act of God, derailment or major equipment failure prevents reaching the terminal; derailment/equipment-failure causes must have been unknown and unforeseeable to the carrier or officer/agent in charge when the employee left the terminal. No predicate is found or excused here. No maximum waiting time, compensation, penalty or individual rest entitlement is decided.
 
 **Operative remedy or transition:** Affirm the Seventh Circuit's classification, 9–0. Exclusion from duty gives no restorative-rest credit and does not find absence of fatigue.
 
@@ -1818,7 +1824,7 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-can-recover-a-l
 
 **Operative remedy or transition:** Dismissal was affirmed as to each Fidelity defendant.
 
-**Treatment of earlier authority:** *Pegram v. Herdrich* requires identifying the act undertaken as fiduciary. *John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank* looks to the discretion actually reserved or exercised over the function or assets at issue.
+**Treatment of earlier authority:** *Pegram v. Herdrich* requires identifying the act undertaken as fiduciary. *John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank* distinguishes discretionary plan management or administration from the exercise of any authority or control over management or disposition of plan assets. The latter requires no added discretion.
 
 ##### Did disclosure of total fund expenses without a breakdown of payments state an independent claim?
 
@@ -2332,7 +2338,7 @@ For the delegated choice and notice supporting the 1975 rule, see [Administrativ
 
 **Material application:** The decisionmaker’s acknowledgment that the religious reprimand played a role, coupled with the connected evidence and protected conduct within it, meets both O’Connor’s narrower Price Waterhouse trigger and the plurality’s. Legitimate performance, budget and organizational reasons remain evidence but do not prove the same discharge would have occurred without religion; the whole completed account cannot carry that counterfactual burden.
 
-**Limits and questions not reached:** Mere awareness, stray remarks and unprotected resource use are insufficient. Uncertainty is not invariably a dispositive admission, and no sole-cause requirement, special evidence category or formulaic answer is imposed. The Court preserves Rule 52’s ordinary protection of permissible findings and resolves no other disagreement among the Price Waterhouse writings.
+**Limits and questions not reached:** Mere awareness, stray remarks and unprotected resource use are insufficient. Religion need not have been the sole cause. The employee must first show by direct decisional evidence that protected religion was a substantial factor actually relied on under the former statute. The employer may prove its same-decision defense by ordinary evidence. No formula of words is required, and an equivocal answer alone need not decide the defense. The Court preserves Rule 52’s ordinary protection of permissible findings and resolves no other disagreement among the Price Waterhouse writings.
 
 **Operative remedy or transition:** The five-day trial supplied the opportunity to prove this preexisting defense; no relevant exclusion or newly imposed burden warrants reopening. The affirmed remand is for relief only.
 
@@ -2678,7 +2684,7 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 
 ##### What causal connection must an employee prove to establish Title VII retaliation?
 
-**Holding:** Under Title VII §704(a), an employee must prove by a preponderance that the employer would not have taken the materially adverse action absent the employee’s protected opposition to an unlawful employment practice or participation by making a charge, testifying, assisting or participating in a Title VII investigation, proceeding or hearing. Retaliation need not be the sole motive. Direct or circumstantial evidence may establish causation, and the employee retains the burden of persuasion when the employer offers a lawful explanation.
+**Holding:** Under Title VII §704(a), the claimant must prove by a preponderance that the employer would not have taken the materially adverse action absent protected opposition to a practice reasonably understood to violate Title VII or participation by making a charge, testifying, assisting or participating in a Title VII investigation, proceeding or hearing. When the claimant was deliberately injured as the means of reprisal, the protected conduct may be another worker’s, as in *Thompson*. Retaliation need not be the sole motive. Direct or circumstantial evidence may establish causation, and the employee retains the burden of persuasion when the employer offers a lawful explanation.
 
 **Proposition-level authority:** Scalia’s opinion for the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts.
 
@@ -3282,6 +3288,8 @@ Duffy v. Wolle, Eighth Circuit No. 96-3210; no separate Supreme Court docket sup
 
 **Proposition-level authority:** Opinion of the Court (Thomas). All nine Justices adopt Thomas's Part III; nine direct rationale votes.
 
+**Current-force modification:** Apply the former action-related text to McKenzie. For conduct from May 20, 2009, consult FERA §4(d), (f), including its protection of employees, contractors and agents. The intermediate text reaches efforts to stop violations. Under Dodd-Frank §1079A(c), effective July 22, 2010, §3730(h)(1) protects lawful acts in furtherance of an FCA action or other efforts to stop one or more FCA violations. The latter route requires no contemplated suit. Knowledge and retaliation because of protected conduct remain necessary. Apply §3730(h)(3) where effective. For the limitations period governing retaliation claims, see [Graham County Soil & Water Conservation District v. United States ex rel. Wilson, decided June 20, 2005](../HOLDINGS.md#retaliation-actions-use-the-appropriate-borrowed-state-period).
+
 **Material application:** McKenzie alleged persistent reporting of the fraud beyond ordinary dispatcher tasks, presentation to supervisors of a newspaper account of similar federal qui tam litigation, and responsive threats and harassment. These facts permit an inference that BellSouth understood her conduct as connected to contemplated federal enforcement. The employer need not hear the precise statutory label when the alleged facts provide the required notice. Ordinary performance complaints without such a connection are not automatically protected. Robinson supports reading retaliation protection in its statutory context while keeping prohibited conduct, notice and causation distinct; its Title VII rule does not supply FCA elements. Discovery may disprove any predicate. The judgment finds neither actual fraud nor retaliation, disability causation or an entitlement to reinstatement, back pay or damages. The claim proceeds under its own statutory conditions rather than falling automatically with a distinct qui tam jurisdictional ruling.
 
 **Treatment of earlier authority:**
@@ -3307,7 +3315,7 @@ Related questions in United States ex rel. McKenzie v. BellSouth Telecommunicati
 
 ##### What conduct and causal connection must a contractor’s employee establish under §1514A?
 
-**Holding:** Section 1514A(a)(1) protects lawfully giving or causing information to be given, or otherwise assisting an investigation, about conduct reasonably believed to violate the mail, wire, bank or securities fraud statutes (18 U.S.C. §§1341, 1343, 1344, 1348), an SEC rule or regulation, or federal law concerning fraud against shareholders. The recipient or investigator must be a federal regulatory or law-enforcement agency, a member or committee of Congress, or a supervisor or other person working for the employer with authority to investigate, discover or stop the misconduct. Section 1514A(a)(2) separately protects lawful filing, causing a filing, testimony, participation or assistance in a proceeding concerning an alleged such violation filed or about to be filed with the employer’s knowledge. Each employee must prove by a preponderance that protected activity contributed to the adverse employment action. The employer may defeat relief by clear and convincing evidence that it would have taken the same action without the protected activity.
+**Holding:** Section 1514A(a)(1) protects lawfully giving or causing information to be given, or otherwise assisting an investigation, about conduct reasonably believed to violate the mail, wire, bank or securities fraud statutes (18 U.S.C. §§1341, 1343, 1344, 1348), an SEC rule or regulation, or federal law concerning fraud against shareholders. Under §1514A(a)(1), the information or assistance must go to, or the investigation be conducted by, a federal regulatory or law-enforcement agency, a member or committee of Congress, a person with supervisory authority over the reporting employee, or another person working for the employer with authority to investigate, discover or stop misconduct. Section 1514A(a)(2) separately protects lawful filing, causing a filing, testimony, participation or assistance in a proceeding concerning an alleged such violation filed or about to be filed with the employer’s knowledge. Each employee must prove by a preponderance that protected activity contributed to the adverse employment action. The employer may defeat relief by clear and convincing evidence that it would have taken the same action without the protected activity.
 
 **Proposition-level authority:** Part I of Kagan’s opinion, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer and Roberts (seven Justices).
 
@@ -3411,9 +3419,9 @@ For the other questions in Alden v. Maine, decided 1999-06-23, at the dockets st
 
 ##### ADEA collective-action participation
 
-**Holding:** Section 626(b)'s incorporation of §216(b) requires an employee's written consent before that employee becomes a party plaintiff to an ADEA collective action. An ordinary opt-out class analogy cannot treat these pilots as earlier party plaintiffs without that consent.
+**Holding:** Under §626(b) and incorporated §216(b), an employee joins an ADEA collective action as a party plaintiff only by giving written consent and having that consent filed in the court hearing the action. An opt-out analogy cannot make these pilots parties without that filing.
 
-**Proposition-level authority:** Ginsburg's opinion of the Court on the statutory question, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; Stone-Zsela does not join this distinct ground.
+**Proposition-level authority:** Ginsburg's opinion of the Court on the statutory question, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Breyer; Stone-Zsela does not join this distinct ground.
 
 For the other questions in American Airlines, Inc. v. Tice, decided 1999-06-10, at the dockets stated above, see Federal Courts. The complete event-wide precedent treatment and operative mandate appear with this case in Federal Courts.
 
@@ -3428,7 +3436,7 @@ See also [defense of the reinstatement decree (Federal Courts)](../HOLDINGS.md#m
 
 ##### Who may participate in the wage action while the named employee’s claim remains live?
 
-**Holding:** Under 29 U.S.C. §216(b), an employee with a live claim may ask the court to authorize appropriate notice. Another employee becomes a party only upon filing written consent. Notice facilitates joinder and by itself neither creates an independent collective entity nor determines an absent worker’s wages.
+**Holding:** Under 29 U.S.C. §216(b), an employee with a live claim may ask the court to authorize appropriate notice. Another employee becomes a party only upon filing written consent. Nothing in this decision exempts a named claimant in an FLSA collective action from §256’s commencement provisions. The Court decides no dispute about the sufficiency or timing of consent. Notice facilitates joinder and by itself neither creates an independent collective entity nor determines an absent worker’s wages.
 
 **Proposition-level authority:** Ginsburg’s opinion of the Court, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
 
@@ -3865,7 +3873,7 @@ See Federal Courts: Justiciability on [the relief still available after producti
 
 The cap is 480 hours for the specified public-safety, emergency-response or seasonal work, and 240 for other covered work. Additional overtime at the applicable cap must be compensated as overtime. Cashout may occur at any time using the regular rate when paid. Termination requires at least the higher of the final regular rate or the average over the last three years. For termination-rate averaging, employment after a break is treated as a new period when the break was intended to be permanent and post-April 14, 1986 credits were cashed out at the initial separation; if the final period is shorter than three years, averaging uses that period. No termination or rate calculation is decided here.
 
-For employee requests, customary schedules, peak demands, emergency staffing, substitutes and compatible agreement terms inform a reasonable period. An employer must reasonably and in good faith anticipate an unreasonable burden on acceptable public service to establish undue disruption; inconvenience alone is insufficient, and the statute does not guarantee the employee's exact chosen date. Section 553.25 forbids using time to evade overtime or coercing acceptance beyond what can realistically and in good faith be made available within a reasonable request period. Its request provisions exclude separately defined other compensatory time, including pre-April 15, 1986 accruals. The separate court-reporter transcript provision is not presented in this Sheriff's Department case. No violation of these distinct protections is found.
+For employee requests, customary schedules, peak demands, emergency staffing, substitutes and compatible agreement terms inform a reasonable period. An employer must reasonably and in good faith anticipate an unreasonable burden on acceptable public service. Inconvenience alone is insufficient. The Court does not decide when an employer may decline the date requested and offer another within a reasonable period. The employees abandoned their refusal claim. Section 553.25 forbids using time to evade overtime or coercing acceptance beyond what can realistically and in good faith be made available within a reasonable request period. Its request provisions exclude separately defined other compensatory time, including pre-April 15, 1986 accruals. The separate court-reporter transcript provision is not presented in this Sheriff's Department case. No violation of these distinct protections is found.
 
 No constitutional property question or blanket employer power is decided. The absence of a demonstrated agreement term defeating the categorical claim is not a finding that every employee consented or that no agreement exists.
 
@@ -4111,7 +4119,7 @@ For the exclusion of retail and other employment contracts from FAA coverage, se
 
 ##### May a State require the designated federal life-insurance beneficiary to turn over the value of the proceeds solely because of divorce?
 
-**Holding:** The Federal Employees’ Group Life Insurance Act preempts Virginia’s §20-111.1(D) claim against a recipient who took other than for value, because liability for the proceeds would give effect to the same divorce-based beneficiary substitution that federal law displaced before payment. Under 5 U.S.C. §8705(a) a signed, witnessed beneficiary designation received before death has first priority, subject to §8705(e). A divorce, annulment or legal-separation decree, related order or court-approved property settlement incident to the decree controls to the extent it expressly provides for another recipient and the employing agency or Office of Personnel Management, as applicable, receives it before death.
+**Holding:** The Federal Employees’ Group Life Insurance Act preempts Virginia’s §20-111.1(D) claim against a recipient who took other than for value, because liability for the proceeds would give effect to the same divorce-based beneficiary substitution that federal law displaced before payment. Subject to §8705(e), a signed and witnessed designation received by the office specified in §8705(a) before death has first priority. To displace that priority, a divorce, annulment or legal-separation decree, related court order or court-approved property settlement incident to such a decree must expressly provide for the other recipient and reach the employing agency, or the Office of Personnel Management if the employee has separated from service, before the date of the employee’s death.
 
 **Proposition-level authority:** Ginsburg’s opinion for eight Justices. Thomas concurred only in the judgment.
 
@@ -4311,6 +4319,8 @@ Both document statutes retain exceptions for lawfully authorized investigative, 
 **Holding:** Sections 9701(c)(2) and 9706 do not authorize assigning a signatory operator's beneficiaries to an asset purchaser solely because it directly succeeded to that operator's business. A purchaser independently within an enumerated related-person class remains subject to the statute; the holding does not determine an independent contractual obligation or every contested meaning of successor.
 
 **Proposition-level authority:** Thomas's opinion of the Court, joined by Stone-Zsela, Scalia, Kennedy, Souter and Ginsburg, controls the complete statutory rule, its limits and the affirmance.
+
+**Current-force modification:** For plan years beginning October 1, 2007 onward apply §9706(h)'s restrictions to non-1988 operators, preserving paragraph (2)'s transfer rule and paragraph (3)'s transitional premiums.
 
 **Limits and questions not reached:** Section 9701(c)(2)(A) identifies the signatory's section 52(a) controlled-group members, including the signatory; a section 52(b) commonly controlled trade or business; and a coal-industry partnership or joint-venture interest with a signatory employing eligible beneficiaries, except an interest held solely as a limited partner. The successor sentence refers to these enumerated classes. Section 9701(c)(2)(B) measures the relationship on July 20, 1992, or immediately before an earlier cessation of business. Section 9706(a)'s priorities do not enlarge those classes. Section 9706(b)(2) separately permits post-enactment assignment transfer under its conditions, retaining transferor and related-person guarantees and requiring trustee notice; it does not automatically reach this earlier purchase.
 
@@ -4674,7 +4684,7 @@ For the opportunity to cure an omitted effort in Mach Mining, No. 13-1019, April
 
 **Proposition-level authority:** Part II of Thomas's opinion is joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer, supplying six votes. O'Connor, Scalia and Kennedy dissent from this component.
 
-**Limits and questions not reached:** Actual continuity must be established through the conduct, participants, persistence and any material interruption; those considerations are not an exclusive checklist, and a mere empty interval is not necessarily dispositive. Protected-status causation, contextual severity or pervasiveness, and existing actual-aid employer-attribution requirements remain necessary. The Court does not find that every alleged event belongs to one environment; distinct discrete decisions keep their separate clocks, and the backpay ceiling and equitable defenses retain independent force.
+**Limits and questions not reached:** Actual continuity must be established through the conduct, participants, persistence and any material interruption; those considerations are not an exclusive checklist, and a mere empty interval is not necessarily dispositive. The claimant must still establish protected-status causation, actionable hostile conditions under Harris and a supported basis for employer attribution. Material aid from delegated power is required only on the actual-authority theory. The Court does not find that every alleged event belongs to one environment; distinct discrete decisions keep their separate clocks, and the backpay ceiling and equitable defenses retain independent force.
 
 **Treatment of earlier authority:**
 
@@ -4759,13 +4769,15 @@ For the June 20, 2002 holding in No. 00-1021 on enforcement of the saved medical
 
 ##### What substantive and decisionmaking limits remain on late Coal Act assignments
 
-**Holding:** A late initial assignment remains lawful only if the Coal Act’s employment and covered-entity requirements are satisfied; direct asset succession alone does not authorize assignment, and the agency must substantiate contested statutory predicates before dependent premiums are imposed. Courts independently resolve preserved statutory objections and premium calculations, but must return a material factual assignment judgment entrusted initially to the Commissioner if it remains unperformed, unless the result is legally compelled.
+**Holding:** A late assignment must satisfy the Coal Act’s employment and covered-entity requirements. Direct asset succession alone is insufficient. The Commissioner must support the assignment, but §9706(f) requires the operator seeking administrative review to present prima facie evidence of error and the assigned operator to pay §9704 premiums pending review under that subsection. A finding of error by the Commissioner triggers §9706(f)(3)(A)’s notice, credit or repayment and reassignment review. Courts independently resolve preserved statutory objections and premium calculations, but must return a material factual assignment judgment entrusted initially to the Commissioner if it remains unperformed, unless the result is legally compelled.
 
 **Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer; six Justices. Part II controls.
 
+**Current-force modification:** For plan years beginning October 1, 2007 onward apply §9706(h)'s restrictions to non-1988 operators, preserving paragraph (2)'s transfer rule and paragraph (3)'s transitional premiums.
+
 **Limits and questions not reached:** The related-person categories remain the signatory's §52(a) controlled group, including the signatory; a §52(b) commonly controlled trade or business; and an interest in a coal-industry partnership or joint venture with a signatory employing eligible beneficiaries, excluding an interest held solely as a limited partner. The relationship is measured on July 20, 1992, or immediately before an earlier cessation of business. Under §9706(b)(2), an operator may transfer an eligible beneficiary's assignment to a successor arising after enactment; the successor becomes the assigned operator, the transferor and related persons remain benefit guarantors, and the operator must notify the Combined Fund trustees. No other successor class is added.
 
-**Operative remedy or transition:** Preserved substantive, notice, review and calculation objections remain for adjudication. The agency must establish contested employment and entity predicates; courts independently decide preserved legal objections and return an unperformed factual assignment judgment to the Commissioner unless law compels the result. A separate delay claim requires its own maintained basis.
+**Operative remedy or transition:** Preserved substantive, notice, review and calculation objections remain for adjudication. The agency must support contested employment and entity predicates subject to §9706(f)'s review and payment rules; courts independently decide preserved legal objections and return an unperformed factual assignment judgment to the Commissioner unless law compels the result. A separate delay claim requires its own maintained basis.
 
 **Treatment of earlier authority:** Sigmon Coal preserves the enacted liability classes and direct-asset-successor limit; revenue policy adds no class. Ventura governs initially assigned agency factual judgments while preserving independent legal review and the legally compelled-result qualification. The deadline holding appears under Administrative Law, Barnhart v. Peabody Coal Co., Nos. 01-705 and 01-715, January 15, 2003.
 
@@ -4780,7 +4792,7 @@ For the remedy on the general award, see [Federal Courts: Immunities and Remedie
 
 ##### What instruction must a railroad receive when an employee with asbestosis claims cancer fear?
 
-**Holding:** Under the Federal Employers’ Liability Act, when an employee with actionable asbestosis seeks damages for present fear of cancer and the railroad fairly requests an instruction, the jury must be told that the worker must prove by a preponderance that the fear is genuine, serious and connected to the compensable disease. The judge may choose the wording. Evidence sufficient to submit the claim and a general instruction on emotional suffering do not convey that burden to the jury.
+**Holding:** Under the Federal Employers’ Liability Act, when a worker with actionable asbestosis claims damages for present cancer fear and the railroad fairly requests an instruction, the judge must tell the jury that the worker must prove by a preponderance that the fear is genuine, serious and connected to the bodily disease or to the negligent conduct that caused it. The judge may choose the words. A sufficiency ruling or general suffering charge does not convey that burden.
 
 **Proposition-level authority:** Per curiam opinion joined on this question by Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Breyer and Roberts.
 
@@ -4897,7 +4909,7 @@ For Miller’s independent deemer and federal-enforcement boundaries, decided Ap
 
 ##### Which settlement proceeds does New York protect and what recovery rights survive?
 
-**Holding:** The 2009 statute excluded covered economic losses paid or owed by a benefit provider from the settlement and protected the settlement against reimbursement or subrogation. It excepted statutory reimbursement rights and excluded subrogation to recover additional first-party automobile benefits. Under the 2013 amendment, personal-injury, malpractice and wrongful-death settlements entered on or after November 12, 2009, including before suit, conclusively exclude health costs, lost earnings and other economic losses to the extent an insurer has paid or owes them under a policy or insurance contract. The protection extends to other settling parties.
+**Holding:** The 2009 law and the 2013 amendment both concern personal injury, medical, dental or podiatric malpractice, and wrongful death. The 2009 text covered a plaintiff’s settlement with a defendant in an action and protected losses paid or owed by a benefit provider, subject to statutory reimbursement rights and the additional first-party auto subrogation exclusion. The 2013 amendment governs settlements entered on or after November 12, 2009, including before suit. The settlement conclusively excludes health costs, lost earnings and other economic loss to the extent an insurer has paid them or owes them under a policy or insurance contract. Subject to §5-335(b)–(c), the insurer has no lien, subrogation or reimbursement right against any settling person or other settlement party for those amounts.
 
 **Proposition-level authority:** Scalia’s unanimous opinion.
 
@@ -4920,11 +4932,15 @@ For the jurisdictional ground in this case, see [Federal Courts](../HOLDINGS.md#
 
 **Proposition-level authority:** Thomas's opinion of the Court, unanimous.
 
+**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, Part II, forecloses the complete defense reserved here after proof of authority-aided discrimination. Prevention and nonuse may support only an otherwise lawful reduction for specific avoidable loss proved by the employer. This later treatment leaves the earlier unanimous vote, harassment holding and transfer judgment unchanged.
+
 **Material application:** Frequency, severity, physical threat or humiliation and work interference bear on the whole environment; none is indispensable. Psychological injury, treatment, diagnosis, lost productivity and economic loss are not additional liability requirements, while mere offense remains insufficient. Assignment, discipline, daily-duty or leave power can materially aid harassment; title and proximity alone cannot.
 
 **Limits and questions not reached:** Final hiring/firing authority, a fulfilled threat, completed personnel action and higher-management notice are not invariably required. Employer negligence has its own proof requirements; apparent authority requires an employer-attributable manifestation and reasonable reliance. Policy awareness and nonreporting alone establish no complete defense. Ellerth’s possible effective-protection/unreasonable-nonuse defense remains open, including elements, burden, relationship to tangible employment action and distinct relief limits, because its factual predicates are unproved here. A preserved constructive-discharge theory requires its separate resignation showing; remedies retain their factual and statutory conditions.
 
 **Treatment of earlier authority:** Harris supplies the objective-and-subjective severe-or-pervasive rule; Oncale keeps sex causation distinct. Faragher and Ellerth require actual delegated power materially aiding the environment and preserve separate attribution routes and the reserved defense. Fitzpatrick preserves the statutory remedy against covered state employers.
+
+**Later-authority backlinks:** Pennsylvania State Police v. Suders, No. 03-95, June 14, 2004, Part II — complete-defense reservation and employer-proved avoidable loss.
 
 ##### The transfer evidence does not establish the asserted discriminatory denial
 
@@ -5029,7 +5045,7 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 
 **Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Stevens, Souter and Ginsburg. Those five adopted the evidentiary and actual-purpose requirements. No more precise threshold for how strongly the evidence must predict liability commanded a majority.
 
-**Treatment of earlier authority:** *Stout v. Baxter Healthcare* supplies the burdens on the underlying impact claim. The claimant proves disproportionate exclusion caused by the practice, treating a process as a whole if its elements cannot be separated. The employer then proves job relatedness for the position and business necessity. The claimant may still establish liability through an equally effective, available and less discriminatory practice the employer refuses. Business necessity provides no general defense to intentional discrimination. *Piscataway Township Board of Education v. Taxman* continues to bar a race-selected discharge for diversity alone.
+**Treatment of earlier authority:** *Stout v. Baxter Healthcare* supplies the burdens on the underlying impact claim. The claimant must demonstrate the causal disparate impact of each challenged practice. Under §703(k)(1)(B)(i), the process may be analyzed as one practice if the claimant demonstrates to the court that its elements cannot be separated for analysis. The employer then proves job relatedness for the position and business necessity. The claimant may still establish liability through an equally effective, available and less discriminatory practice the employer refuses. Business necessity provides no general defense to intentional discrimination. *Piscataway Township Board of Education v. Taxman* continues to bar a race-selected discharge for diversity alone.
 
 ##### How does Title VII distinguish designing a promotion test, withdrawing the list and changing candidates’ scores?
 
@@ -5115,11 +5131,15 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 
 **Proposition-level authority:** Parts II–III of Breyer's opinion, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg; seven Justices.
 
+**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, Part II, closes the complete-defense reservation preserved here. Prevention and nonuse cannot erase proved authority-aided discrimination. The employer may reduce otherwise compensable loss only to the extent ordinary remedial law permits and the employer proves causal avoidability. This later treatment leaves the earlier vote, judgment and remand unchanged.
+
 **Limits and questions not reached:** Psychiatric injury, treatment and lost productivity are not additional liability elements. Actual-authority attribution does not invariably require higher-management notice, a completed employment action or tangible economic loss. Whether genuinely effective protection and unreasonable nonuse create a general complete defense remains reserved.
 
 **Operative remedy or transition:** Affirm the hostile-environment remand for ordinary adjudication of cause, environment, employer responsibility and relief. Compensatory injury must be proved separately; nominal and prospective relief retain their own conditions. The unappealed retaliatory-discharge dismissal remains effective.
 
 **Treatment of earlier authority:** Harris preserves the objective-and-subjective environment test without an injury floor. Oncale, Faragher and Ellerth supply the actual-authority/material-aid requirement and preserve the distinct negligence route and existing complete-defense reservation.
+
+**Later-authority backlinks:** Pennsylvania State Police v. Suders, No. 03-95, June 14, 2004, Part II — complete-defense reservation and employer-proved avoidable loss.
 
 ### Working physician-shareholders and ADA workforce coverage
 
@@ -5611,6 +5631,8 @@ For the effect of an unused remedy on liability and recoverable loss in Ames v. 
 
 **Proposition-level authority:** Opinion of the Court (Souter), joined by Stone-Zsela, O’Connor, Scalia, Kennedy and Thomas; six Justices adopt the complete construction and remand. Stevens concurs in the judgment on a separate ground.
 
+**Current-force modification:** For retaliation governed by §3730(h)(3), added by Pub. L. 111-203 §1079A(c)(2) effective July 22, 2010, suit must be brought within three years after retaliation. Do not borrow a state period or run §3731(b)’s fraud clock. Apply the statutory text governing the claim. This note does not revive expired claims.
+
 **Limits and questions not reached:** The decision concerns §3731(b)(1), not paragraph (b)(2)’s federal-official-knowledge provision. The proper North Carolina analogue was not decided below or included in the grant. Section 1658 supplies no period for this 1986 cause.
 
 **Operative remedy or transition:** Reverse and remand for selection and application of the appropriate state analogue, accrual and supported tolling. Reversal does not reinstate the district court’s dismissal or approve its three-year selection; the separate fraud claim retains its own limitations rules.
@@ -5754,7 +5776,7 @@ For review of the verdict and the limits on monetary relief in *Ledbetter*, see 
 
 ##### Does an independent investigation break the causal connection to biased discipline, and did the evidence permit the verdict?
 
-**Holding:** An investigation can establish that the employer actually decided on grounds wholly independent of the biased act. Merely reviewing the file or considering additional grounds does not sever causation if the decisionmaker still relied on the biased report and the other grounds did not independently justify the action.
+**Holding:** An investigation may show that the decision rested wholly on reasons independent of the biased act. Reviewing a file or finding another sufficient reason does not itself break the causal chain. If the employee proves the attributable, intentional and proximately causative act described above, the employer must prove by a preponderance that it would have taken the same action absent protected service or status. Proof that it could have done so is insufficient.
 
 **Proposition-level authority:** Scalia for seven participating Justices. Thomas joined the judgment only. Kagan took no part.
 

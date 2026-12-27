@@ -136,7 +136,7 @@ Impaired driving endangers other road users. Even assuming a comparable degree o
 
 *Shepard v. United States* limits the records that may establish the offense admitted in a prior plea. Sentencing cannot turn on a reconstruction of the driving incidents.
 
-*United States v. Gatewood* requires a verdict or valid admission on a charged, disputed historical fact indispensable to increasing the authorized range. Classification of these established offenses is a question of law.
+*United States v. Gatewood* requires a verdict or valid admission on any historical fact essential to an increased binding range, subject to lawful waiver, with proof beyond a reasonable doubt still required after jury waiver. Classification of these established offenses is a question of law.
 
 ## Law After Decision
 

@@ -166,7 +166,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, joined by Stevens, Souter, Ginsburg and Breyer.
 
-**Material application:** Kansas required unanimous findings beyond a reasonable doubt of a statutory aggravator and that mitigation did not outweigh aggravation. Failure of proof or unanimity meant life, but a unanimous finding of equality required death even after jurors considered all mitigation, including mercy. The defect applies whenever that command governs. Marsh need not show that his original jury actually found a tie.
+**Material application:** Kansas required unanimous findings beyond a reasonable doubt of a statutory aggravator and that mitigation did not outweigh aggravation. Failure of proof or unanimity meant life, but a unanimous finding of equality required death even after jurors considered all mitigation, including mercy. The defect applies whenever that command governs. The independent new-trial order entitles Marsh to a lawful charge without proving an earlier tie. The Court does not decide the remedial effect of that defect on a still-standing sentence.
 
 **Limits and questions not reached:** The rule concerns the selection of punishment after eligibility. It prescribes no numerical weighting formula and leaves the burdens of proving guilt and the eligibility facts intact.
 
@@ -449,7 +449,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 ##### What findings and credits must support the restitution amount?
 
-**Holding:** The sentencing court must identify outstanding losses from continued circulation, explain the evidence linking this possession to a reasonable share, permit both sides to test the estimate, and credit amounts actually collected for the same loss. An unpaid order against another offender is not a collection. The defendant’s finances may affect payment terms.
+**Holding:** The sentencing court must identify outstanding losses from continued circulation, explain the evidence linking this possession to a reasonable share, permit both sides to test the estimate, and prevent duplicate recovery by accounting for restitution actually collected for the same loss. An unpaid order is no collection. Insurance or other compensating benefits do not reduce the loss valuation. Apply § 3664(j) to provider payment after victims and to qualifying later civil recoveries. The defendant’s finances may affect payment terms.
 
 **Proposition-level authority:** Part III of Breyer’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg and Kagan (five Justices).
 
@@ -676,7 +676,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 ##### What showing is required for discovery or an evidentiary hearing about a refusal
 
-**Holding:** A defendant seeking discovery or an evidentiary hearing about a refused substantial-assistance motion must make a substantial threshold showing of improper motive; useful assistance alone, with or without generalized accusations, is insufficient. Wade's assistance-only proffer does not justify discovery, a hearing, a remand to develop an unspecified claim, or a sentence reduction.
+**Holding:** A defendant seeking discovery or an evidentiary hearing about a refused substantial-assistance motion must make a substantial threshold showing, through specific facts, of an unconstitutional purpose or a refusal without rational relation to any legitimate governmental end; useful assistance alone, with or without generalized accusations, is insufficient. Wade's assistance-only proffer does not justify discovery, a hearing, a remand to develop an unspecified claim, or a sentence reduction.
 
 **Proposition-level authority:** Part B of Souter's Opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas: eight Justices adopt the discovery threshold and its application. Stone agrees that this proffer fails but does not join the general threshold; his separate concurrence is not a limit on the eight-Justice rule.
 
@@ -701,7 +701,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), Part I, all participants except Stevens; eight direct joins. O'Connor and Breyer join this rule but oppose affirmance; Stevens concurs in the judgment only.
 
-**Limits and questions not reached:** The sentencing court determines extent once authority exists; the prosecutor does not dictate it. Authorized sentences must comply with §994 guidelines and policies, while §994(n) cannot replace Congress's motion condition. The condition is not declared jurisdictional. Wade's review for unconstitutional purpose, including race or religion, or refusal unrelated to a legitimate governmental end remains; assistance alone establishes neither. Discovery or hearing requires a substantial threshold showing of improper motive, not useful assistance plus general accusation. No refusal claim or particular corrective remedy is decided.
+**Limits and questions not reached:** The sentencing court determines extent once authority exists; the prosecutor does not dictate it. Authorized sentences must comply with §994 guidelines and policies, while §994(n) cannot replace Congress's motion condition. The condition is not declared jurisdictional. Wade's review for unconstitutional purpose, including race or religion, or refusal unrelated to a legitimate governmental end remains; assistance alone establishes neither. Discovery or hearing requires a substantial threshold showing of unconstitutional purpose or of refusal unrelated to any legitimate governmental end, not useful assistance plus general accusation. No refusal claim or particular corrective remedy is decided.
 
 **Treatment of earlier authority:** Wade's motion and refusal-review rules are preserved while the previously reserved request relationship is decided. Stinson's delegated-choice, constitutional, statutory and textual limits on commentary and Neal's distinction between statute and delegated Guidelines measures prevent Commission displacement of the statutory condition.
 
@@ -728,7 +728,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 ##### Facial validity of Idaho’s narrowed aggravator
 
-**Holding:** Idaho’s utter-disregard aggravator, as authoritatively limited to the cold-blooded, pitiless slayer—one who kills without feeling or sympathy—provides adequate guidance and genuinely narrows its broad first-degree-murder class. The holding does not approve the unqualified statutory words alone or establish that Creech satisfies the aggravator.
+**Holding:** Idaho’s utter-disregard aggravator sufficiently narrows first-degree murder only as authoritatively confined to a cold-blooded, pitiless killing. Idaho’s construction requires a finding that the slayer acted without feeling or sympathy in the sense of emotional detachment. Pitilessness or brutality alone does not suffice. The holding does not approve the unqualified statutory words alone or establish that Creech satisfies the aggravator.
 
 **Proposition-level authority:** O'Connor’s Opinion of the Court, I–II; White, O'Connor, Scalia, Kennedy, Souter, Thomas (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
@@ -828,7 +828,7 @@ For the diagnostic finding used in No. 13-632, see [James v. United States / Med
 
 **Material application:** The jury did not separate relishing the crime from gratuitous violence in its finding of heinousness or depravity. Arizona must distinguish the expert’s independent evidence from the absent examiner’s findings and consider the actual instructions, aggravating bases and mitigating proof.
 
-**Operative remedy or transition:** In No. 13-735 Stone-Zsela, Scalia, Thomas, Ginsburg, Roberts, Sotomayor and Kagan voted to vacate the sentence (7–2), leaving the conviction intact. By 6–3 it returned preservation and, for preserved error, harmlessness to Arizona for first decision. Arizona may enforce an applicable independent and adequate rule and apply its resulting state standard. If relief is required, death may be imposed again only after a lawful new penalty proceeding.
+**Operative remedy or transition:** In No. 13-735 Stone-Zsela, Scalia, Thomas, Ginsburg, Roberts, Sotomayor and Kagan voted to vacate the sentence (7–2), leaving the conviction intact. By 6–3 it returned preservation and, for preserved error, harmlessness to Arizona for first decision. Arizona may enforce an applicable independent and adequate rule and apply its resulting state standard. The vacated sentence cannot be enforced. If an adequate independent state ground or a proper effect determination defeats relief, Arizona may reenter a lawful sentence on the existing record as state law permits. If relief is required, death may be imposed again only after a lawful new penalty proceeding.
 
 **Treatment of earlier authority:** Chapman supplies the State’s burden for preserved constitutional error. Brown v. Sanders requires examination of improper aggravating use even if another aggravator supported eligibility.
 
@@ -869,7 +869,7 @@ For the diagnostic finding used in No. 13-632, see [James v. United States / Med
 
 ##### The submitted background evidence also requires effective consideration
 
-**Independent alternative holding:** A capital sentencing system may not prevent a jury from acting on the material culpability significance it finds in a defendant's disturbed upbringing merely because that evidence also bears on future dangerousness or lacks a uniquely severe permanent handicap. The evidence of Graham's mother's recurring mental illness and hospitalizations and his shifting family care supports such a mitigating judgment, which the submitted special issues cannot adequately express; this independently requires the same sentencing remedy.
+**Independent alternative holding:** A capital sentencing system may not prevent a jury from acting on the material culpability significance it finds in a defendant's disturbed upbringing merely because that evidence also bears on future dangerousness or lacks a uniquely severe permanent handicap. The evidence of Graham's mother's recurring mental illness and hospitalizations and his shifting family care supports such a mitigating judgment, which the submitted special issues cannot adequately express; this supplies a second independent ground for conditional sentencing relief. Even assuming harmless-error review applies, Texas has failed for each restriction separately to prove beyond a reasonable doubt that it made no contribution to death. The factual answers left no lawful way to act on reduced blame from age seventeen or, separately, from disruption of parental care. Those answers do not resolve either judgment.
 
 **Proposition-level authority for alternative holding:** Parts III and V of Souter's opinion, joined by Stone-Zsela, Blackmun, Stevens and O'Connor; five Justices adopt this independent background-evidence ground and the conditional sentencing remedy.
 
@@ -1065,7 +1065,7 @@ Mere admission or some future-danger relevance is insufficient when supported cu
 
 ##### Direct review permits the necessary sentence correction
 
-**Holding:** Because this is direct review of the preserved mitigation claim, Teague does not bar relief. The death sentence must be reversed for an effective sentencing vehicle permitting the material youth mitigation to affect punishment without a false answer to a factual special issue; Texas may provide adequate capital resentencing or a lawful noncapital sentence, while the guilt judgment remains intact.
+**Holding:** This preserved claim is on direct review. Texas has not proved beyond a reasonable doubt that the restriction made no contribution to death. The findings of deliberateness and danger left the jury no lawful answer expressing diminished blame from youth. The death sentence must be reversed for an effective sentencing vehicle permitting the material youth mitigation to affect punishment without a false answer to a factual special issue; Texas may provide adequate capital resentencing or a lawful noncapital sentence, while the guilt judgment remains intact.
 
 **Proposition-level authority:** O’Connor’s Opinion of the Court, Direct review permits the necessary sentence correction portion; Stone-Zsela, Blackmun, Stevens, O’Connor, Souter (5 Justices). Direct proposition-level majority; no Marks aggregation.
 
@@ -1393,6 +1393,8 @@ For review of Oregon’s federal evidentiary direction, see [Federal Courts](../
 **Holding:** Where Alabama requires consideration of an unwaived advisory recommendation but assigns final sentencing to the judge, the Constitution does not additionally require Tedder's particular substantive override standard. On Harris's actual individualized findings and appellate review, the absence of a prescribed weight or separate comparative formula for rejecting the life recommendation establishes no constitutional error; this ruling does not excuse disregard of the recommendation, mitigation or a proved independent sentencing defect.
 
 **Proposition-level authority:** O'Connor's Part II, joined by Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: seven Justices.
+
+**Current-force modification:** From June 24, 2002, this holding concerns selection after lawful eligibility. Under *Ring* a judge may not alone establish the indispensable present-offense aggravator in a jury-tried case absent valid admission. A valid jury waiver leaves proof beyond reasonable doubt necessary.
 
 **Operative remedy or transition:** The Alabama Supreme Court is affirmed, 7–2, on the admitted sentencing challenge. No penalty rehearing is ordered, and the guilt judgment is undisturbed. Unanimity on the absence of a numerical-weight requirement does not establish unanimous approval of the sentence.
 
@@ -1812,7 +1814,7 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), seven Justices; the same coalition joins both holdings.
 
-**Material application:** Under §3584, simultaneous terms ordinarily run concurrently absent a contrary judicial direction or statutory command, while terms imposed at different times ordinarily run consecutively absent a concurrency direction. Its prohibition on consecutive punishment for an attempt and its sole-objective offense remains distinct and supplies no exception for this firearm sentence; no such pair is found here. Section 3553(a)’s factors govern the remaining discretion under §3584(b), and administrative aggregation under §3584(c) does not prescribe service order.
+**Material application:** Under §3584, simultaneous terms ordinarily run concurrently absent a contrary judicial direction or statutory command, while a term imposed when an earlier term remains undischarged ordinarily runs consecutively absent a concurrency direction. Its prohibition on consecutive punishment for an attempt and its sole-objective offense remains distinct and supplies no exception for this firearm sentence; no such pair is found here. Section 3553(a)’s factors govern the remaining discretion under §3584(b), and administrative aggregation under §3584(c) does not prescribe service order.
 
 **Limits and questions not reached:** Credit calculations, administrative sequence and the validity of underlying convictions remain unadjudicated.
 
@@ -1833,7 +1835,7 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 
 **Operative remedy or transition:** The mandate increasing Greenlaw’s term from 442 to 622 months is vacated. Despite the fifteen-year shortfall on the second §924(c) conviction, the district court must restore the 442-month term, enter the corrected judgment and send it to the custodial authority for recalculation. The rejection of Greenlaw’s own objections stands.
 
-**Treatment of earlier authority:** *United States v. American Railway Express Co.* distinguishes defending a judgment from improving it without an appeal. *Deal v. United States* required twenty-five years for the second distinct §924(c) conviction in the same prosecution. *United States v. Olano* concerns the limited authority to correct forfeited errors already before the court.
+**Treatment of earlier authority:** *United States v. American Railway Express Co.* distinguishes defending a judgment from improving it without an appeal. *Deal* permits a second distinct §924(c) conviction in the same prosecution to trigger the enhanced tier. The statute then in force set that term at twenty-five years. *United States v. Olano* concerns the limited authority to correct forfeited errors already before the court.
 
 ### Career-offender maximum and sentence reductions
 
@@ -1907,7 +1909,7 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 
 ##### What facts may support a binding enhanced range on renewed review
 
-**Holding:** The court may classify elements established by an earlier judgment. Under *Booker* and *Gatewood*, a disputed prior-offense fact indispensable to a higher binding floor or ceiling requires the applicable federal charge and unanimous jury proof beyond reasonable doubt, subject to valid admission or lawful waiver. After a valid jury waiver, the judge may find the charged fact beyond reasonable doubt. A preserved omission of an indispensable charge bars enhancement absent a valid charging waiver. A forfeited objection receives plain-error review.
+**Holding:** The court may classify elements established by an earlier judgment. Under *Booker* and *Gatewood*, every historical fact indispensable to a higher binding floor or ceiling requires the applicable federal charge and unanimous jury proof beyond a reasonable doubt, subject to valid element admission or lawful waiver. Failure to dispute the history does not establish it as an element. After a valid jury waiver, the judge may find the charged fact beyond reasonable doubt. A preserved omission of an indispensable charge bars enhancement absent a valid charging waiver. A forfeited objection receives plain-error review.
 
 **Proposition-level authority:** Unanimous per curiam opinion.
 
@@ -1947,7 +1949,7 @@ For the restriction on categorical refusal to hear a new ground in Joseph v. Uni
 
 ##### How must the circuit decide Joseph’s challenge to use of his June 2002 conviction?
 
-**Holding:** The Eleventh Circuit must accept supplemental briefing, allow the United States to answer and decide whether counting the prior conviction under 21 U.S.C. §843(b) produced correctable plain error. Under the applicable §4B1.2 commentary, the prior offense had to establish an underlying qualifying felony punishable by more than one year involving manufacture, import, export, distribution or dispensing of a controlled or counterfeit substance, or possession with intent to undertake one of those acts.
+**Holding:** The Eleventh Circuit must accept supplemental briefing, allow the United States to answer and decide whether counting the prior conviction under 21 U.S.C. §843(b) produced correctable plain error. First construe the governing §4B1.2 under *Stinson*. The commentary can implement only a choice that the Guideline lawfully leaves open. Counting a §843(b) conviction requires that the conviction necessarily establish an underlying felony punishable by more than one year involving manufacture, import, export, distribution or dispensing of a controlled or counterfeit substance, or possession with intent to undertake one of those acts. Apply *Gatewood* to any historical fact essential to a higher binding range.
 
 **Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five). These five directed briefing under 28 U.S.C. §2106.
 
@@ -2175,7 +2177,7 @@ For appealability of the representation order and the appointment’s reach in l
 
 **Proposition-level authority:** Part V of the per curiam opinion, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. This is application of Carriger's existing controlling rule; the Chief Justice supplies no additional temporal-law ground.
 
-**Limits and questions not reached:** The accuracy of the commutation instruction is assumed for the presented effect question, not independently decided; the error is trial error and does not warrant automatic structural relief. Guilt remains undisturbed. No actual harmlessness, automatic writ denial, evidence admission, new hearing, deadline, immediate release, execution or stay is ordered. Other penalty claims retain their actual appellate status, and independent habeas conditions remain effective.
+**Limits and questions not reached:** For the effect inquiry the Court assumes the constitutional defect found below. It does not decide the accuracy of the commutation instruction; the error is trial error and does not warrant automatic structural relief. Guilt remains undisturbed. No actual harmlessness, automatic writ denial, evidence admission, new hearing, deadline, immediate release, execution or stay is ordered. Other penalty claims retain their actual appellate status, and independent habeas conditions remain effective.
 
 **Treatment of earlier authority:** Carriger's April 16, 1998 pending-capital holding is applied without change. Lindh's noncapital holding and preserved statutory exceptions remain intact.
 
@@ -2204,7 +2206,7 @@ For appealability of the representation order and the appointment’s reach in l
 
 ##### There is no universal deadlock script, but a false sentencing choice must be corrected here
 
-**Holding:** Neither the Eighth Amendment nor a supervisory rule requires a fixed deadlock-consequence instruction in every capital case. In this case, however, the preserved request for an accurate account of the lawful consequence required correction of the charge's materially misleading below-life alternative; refusing that correction requires a new penalty proceeding.
+**Holding:** Neither the Eighth Amendment nor a supervisory rule requires a fixed deadlock-consequence instruction in every capital case. In this case, however, the preserved request for an accurate account of the lawful consequence required correction of the charge's materially misleading below-life alternative; the Government has not established beyond a reasonable doubt under 18 U.S.C. §3595(c)(2) that the refusal was harmless. The charge could induce a vote for death to avert a lesser punishment the law forbade. Vacate death and remand for a lawful new penalty hearing if death is pursued, otherwise for the lawful nondeath sentence.
 
 **Proposition-level authority:** Part I-B's rejection of a universal script is unanimous. Part II's case-specific corrective duty and remedy are directly adopted by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. The Court does not adopt every constitutional or plain-error reason stated in the separate concurrence.
 
@@ -2240,7 +2242,7 @@ If the Government pursues death, the new penalty proceeding must accurately stat
 
 ##### I. The particular renewed method election defeats this gas objection
 
-**Holding:** A prisoner who affirmatively selects lethal gas when injection is available as the statutory alternative and default, and reaffirms that selection after an express opportunity to choose injection, cannot obtain relief on this gas-method objection when injection is not challenged in the present proceeding. The Court treats that repeated choice as waiver of this particular objection, without holding that every capital punishment protection may be waived or that every selected punishment is constitutional.
+**Holding:** A prisoner who affirmatively selects lethal gas when injection is available as the statutory alternative and default, and reaffirms that selection after an express opportunity to choose injection, cannot obtain relief on this gas-method objection when injection is not challenged in the present proceeding. The Court infers a knowing and voluntary relinquishment of this particular objection from the affirmative renewal of the election in the circumstances here. The State invoking waiver must establish that relinquishment. An election alone does not waive an objection to a materially different or previously undisclosed procedure. The Court decides neither the method's validity nor the waivability of other capital protections.
 
 **Proposition-level authority:** Part I of the per curiam opinion is joined by O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. These seven agree on the same operative proposition, including the qualified present nonchallenge-to-injection premise; no fractured-opinion inference is needed.
 
@@ -2514,11 +2516,11 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 ##### How many days of unlawful storage did the general verdict establish for the per-day fine?
 
-**Holding:** Under 42 U.S.C. §6928(d), each day of unlawful storage could support a fine up to $50,000. The indictment alleged 762 days, but the instructions permitted conviction for storage on any one day. The general verdict therefore authorized at most $50,000. Evidence that could have supported findings of additional days cannot substitute for the missing findings.
+**Holding:** Under 42 U.S.C. §6928(d), each day of unlawful storage could support a fine up to $50,000. The indictment alleged 762 days, but the instructions permitted conviction for storage on any one day. The general verdict establishes one day and permits $50,000 under §6928(d). If the record lawfully establishes that the defendant is an organization, 18 U.S.C. §3571(c)(1) and (3) authorize the greater of that amount and $500,000. No §3571(e) exemption or higher lawfully established amount appears. On that basis the ceiling is $500,000, without adding the two amounts. Evidence of further days cannot substitute for findings.
 
 **Proposition-level authority:** The same seven Justices joined Scalia on the verdict and remedy.
 
-**Operative remedy or transition:** The conviction stands. On remand the district court must vacate both the $6 million fine and the linked $12 million community-service obligation and resentence within the one-day fine ceiling. Any distinct probation condition requires its own statutory and factual justification and cannot replace the unauthorized fine.
+**Operative remedy or transition:** The conviction stands. Vacate the $6 million fine and linked $12 million obligation. After hearing the parties, verify that organizational status is lawfully established before applying the $500,000 ceiling. Otherwise apply only a ceiling supported by the facts lawfully established. Any distinct probation condition requires its own statutory and factual justification and cannot replace the unauthorized fine.
 
 **Treatment of earlier authority:** *United States v. Angle* requires use of the lesser factual basis that suffices under the actual instructions and verdict.
 
@@ -2558,7 +2560,7 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 **Proposition-level authority:** Kagan’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer and Kagan controls both commands and the remedy, 5–4.
 
-**Limits and questions not reached:** For an authorized choice the court considers §3553(a), subject to statutes governing the terms. Simultaneously imposed terms run together unless the court orders or a statute requires consecutive service. Terms imposed at different times run consecutively unless the court orders concurrency. An attempt and the offense that was its sole objective cannot receive consecutive terms. These defaults confer no authority over an unpronounced term.
+**Limits and questions not reached:** For an authorized choice the court considers §3553(a), subject to statutes governing the terms. Simultaneously imposed terms run together unless the court orders or a statute requires consecutive service. The different-time default presupposes an undischarged term already in existence at federal sentencing. Neither the absence nor the removal of a direction about a future state term supplies a default for the Bureau’s designation decision. An attempt and the offense that was its sole objective cannot receive consecutive terms. These defaults confer no authority over an unpronounced term.
 
 **Treatment of earlier authority:** *Brockman v. United States* supplies the statutory trigger for either binding direction. *Rollins v. United States* permits refusal of advance concurrency, a prediction or a recommendation. *Witte v. United States* involved an existing undischarged term, *United States v. Gonzales* a distinct §924(c) mandate, and *Oregon v. Ice* factfinding under state law.
 
@@ -2586,7 +2588,7 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 **Proposition-level authority:** Part I of Kennedy’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
 
-**Limits and questions not reached:** Within the authorized situations, terms imposed together run concurrently unless the court orders or a statute mandates otherwise. Terms imposed at different times run consecutively absent a concurrency order. These defaults add no occasion to bind service. The judge considers §3553(a) under §3584(b) and may not impose consecutive terms for an attempt and the offense that was its sole objective. The Bureau of Prisons may designate a state institution as federal law permits and must consider a relevant judicial statement. It cannot resentence. The later state judge retains authority over the state judgment.
+**Limits and questions not reached:** Within the authorized situations, terms imposed together run concurrently unless the court orders or a statute mandates otherwise. The different-time default applies when the defendant is already subject to an undischarged term at federal sentencing. Mere silence as to an unissued state term supplies no statutory presumption of consecutive service in later designation review. These defaults add no occasion to bind service. The judge considers §3553(a) under §3584(b) and may not impose consecutive terms for an attempt and the offense that was its sole objective. The Bureau of Prisons may designate a state institution as federal law permits and must consider a relevant judicial statement. It cannot resentence. The later state judge retains authority over the state judgment.
 
 **Operative remedy or transition:** Brockman preserved his objection. The Fifth Circuit judgment is vacated, and the federal court must remove its consecutive-service command.
 
@@ -3171,13 +3173,13 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 ##### The withdrawn recommendation was conditioned on surrender of the floor; the vacatur is affirmed for a limited remand
 
-**Holding:** The proposed agreement's affirmative-defense waiver demanded surrender of the floor, as did its impeachment waiver to the extent it would reach information within the floor; the continuing factual-innocence promise did not cover the floor's element and complete-defense categories. Because the fast-track recommendation was withdrawn after Ruiz refused the waiver, her constitutional allegation is connected to the sentence, and section 3742(a)(1) supports review; the Ninth Circuit's sentence vacatur is affirmed on these grounds. On remand the district court determines whether Ruiz's rejection of the impermissible component materially contributed to the withholding of the recommendation, and whether the Government would have withheld it for independent lawful reasons; refusal of the impermissible component is not such a reason. The decision orders no automatic departure, enforcement of the unaccepted offer, plea withdrawal, innocence finding or prescribed sentence; Ruiz's conviction stands.
+**Holding:** The proposed agreement's affirmative-defense waiver demanded surrender of the floor, as did its impeachment waiver to the extent it would reach information within the floor; the continuing factual-innocence promise did not cover the floor's element and complete-defense categories. Because the fast-track recommendation was withdrawn after Ruiz refused the waiver, her constitutional allegation is connected to the sentence, and section 3742(a)(1) supports review; the Ninth Circuit's sentence vacatur is affirmed on these grounds. Ruiz must show by a preponderance that refusing the impermissible condition materially contributed to withholding the recommendation. The Government may defeat causation by proving by a preponderance that it would have withheld the recommendation for independent lawful reasons. If causation is established, the Government must reconsider the recommendation without that condition before lawful resentencing. Otherwise the court may reenter the prior lawful sentence. The decision orders no automatic departure, enforcement of the unaccepted offer, plea withdrawal, innocence finding or prescribed sentence; Ruiz's conviction stands.
 
 **Proposition-level authority:** Part VI of Breyer’s opinion, joined by Stone-Zsela, Stevens, Souter and Ginsburg: five direct rationale votes. O’Connor, Scalia, Kennedy and Thomas would reverse.
 
 **Limits and questions not reached:** The absence of a particular withheld item limits the remedy, not the validity of the condition. Lack of an entitlement to the recommendation or rejection of the offer does not defeat the claim. Because the rejected waiver also reached impeachment information outside the floor, the remand asks whether refusal of the impermissible component materially contributed. The Court adds no innocence prerequisite or second harmlessness hurdle to a completed constitutional violation.
 
-**Operative remedy or transition:** Affirm the Ninth Circuit’s sentence vacatur on modified grounds, 5–4. The district court determines whether Ruiz’s rejection of the impermissible component materially contributed to the withheld recommendation and whether the Government would have withheld it for independent lawful reasons; any resentencing proceeds under existing authority without an automatic departure, enforcement of the unaccepted offer or a prescribed sentence. The conviction stands.
+**Operative remedy or transition:** Affirm the Ninth Circuit’s sentence vacatur on modified grounds, 5–4. Ruiz must show by a preponderance that refusing the impermissible condition materially contributed to withholding the recommendation. The Government may defeat causation by proving by a preponderance that it would have withheld the recommendation for independent lawful reasons. If causation is established, the Government must reconsider the recommendation without that condition before lawful resentencing. Otherwise the court may reenter the prior lawful sentence. Any resentencing proceeds under existing authority without an automatic departure, enforcement of the unaccepted offer or a prescribed sentence. The conviction stands.
 
 **Treatment of earlier authority:** Wade v. United States’s constitutional limits on prosecutorial sentencing discretion extend to a recommendation withheld for refusal of an unconstitutional plea condition, and its substantial-threshold requirement for an evidentiary hearing is applied and met by the admitted sequence of the conditioned offer, Ruiz’s refusal and the withdrawal. Mezzanatto’s limited, knowing and voluntary impeachment-use waiver remains operative; it does not convert Ruiz’s rejected offer into an accepted agreement or supply a power to demand surrender of the floor.
 
@@ -3223,11 +3225,11 @@ See also [standing to contest the assessments](../HOLDINGS.md#payment-of-municip
 
 ##### Was application of the higher compulsory floor harmless because the judge could have chosen seven years?
 
-**Holding:** On a preserved objection, the Government must show beyond a reasonable doubt that the judge-found enhancement did not contribute to the sentence. The verdict did not necessarily establish brandishing, and the judge applied seven years as compulsory without independently selecting that term. The availability of the same term as a discretionary sentence did not establish harmlessness.
+**Holding:** On a preserved objection, the Government must show beyond a reasonable doubt that the judge-found enhancement did not contribute to the sentence. The verdict did not necessarily establish brandishing, and the judge applied seven years as compulsory without independently selecting that term. Even if a separate lawful route to seven years existed, its availability would not prove harmlessness.
 
 **Proposition-level authority:** Scalia’s unanimous opinion of the Court.
 
-**Operative remedy or transition:** The convictions stand. The firearm sentence is vacated for a fresh choice from the lawful five-year consecutive floor. Supported conduct may inform a higher discretionary term within the authorized range.
+**Operative remedy or transition:** The convictions stand. Vacate the firearm sentence and resentence from the five-year consecutive statutory minimum. Under §2K2.4(b) that minimum is the guideline sentence unless subsection (c) governs. An increase requires independent lawful authority, including compliance with binding-range proof and applicable departure and remand requirements. Supported conduct may guide a choice only within those limits.
 
 **Treatment of earlier authority:** Neder and Washington v. Recuenco permit review of an omitted element, including a sentencing enhancement, for harmless error.
 
@@ -3530,7 +3532,7 @@ For §2254(d)(1), the 1997 substantive-law cutoff and the conditional sentence-o
 
 **Proposition-level authority:** Part II of Ginsburg's opinion for the Court, joined by Stone-Zsela, Stevens, Souter and Breyer; five direct votes. Part III, joined by Stone-Zsela, Stevens and Breyer, would also find the clearest proof of punishment if Alaska's civil design were established; it is a four-Justice plurality and not controlling. Souter joins Parts I and II and concurs, finding intent ambiguous and the close direct-effects balance tipped to punishment. Stone-Zsela joins in full and separately proposes a broader remedial presumption with only his vote. O'Connor, joined by Scalia, Kennedy and Thomas, joins Part I and dissents, finding civil intent established and the clearest proof absent.
 
-**Material application:** Alaska placed the registration duties in its criminal-procedure title and wrote them into plea and conviction-judgment administration, while placing the public registry in its health-and-safety title for a genuine protective objective; that mixed design makes the civil label relevant but not conclusive. The obligations attach only because of a prior conviction, last fifteen years or for life, require quarterly verification and are enforced by criminal prosecution; current identifying information reaches an unrestricted audience, and no ordinary mechanism ends the obligations. The absence of direct residence, employment or movement restraints, of quarterly physical appearance and of compelled viewing is weighed but does not offset compulsory lifetime reporting and official identification that no showing can end.
+**Material application:** Alaska placed the registration duties in its criminal-procedure title and wrote them into plea and conviction-judgment administration, while placing the public registry in its health-and-safety title for a genuine protective objective; that mixed design makes the civil label relevant but not conclusive. The obligations attach only because of a prior conviction, require annual verification for the fifteen-year class and at least quarterly verification for the lifetime class and are enforced by criminal prosecution; current identifying information reaches an unrestricted audience, and no ordinary mechanism ends the obligations. The absence of direct residence, employment or movement restraints, of quarterly physical appearance and of compelled viewing is weighed but does not offset compulsory lifetime reporting and official identification that no showing can end.
 
 **Limits and questions not reached:** The holding classifies this retrospective combination; it does not make every registration duty, public conviction record or conviction-based regulation punishment, and no presumption of punishment arises. Lawful prospective registration, independently lawful publication of conviction information and justified punishment for future offenses remain available. Whether the same combination would overcome a clearly established civil design commands four votes and is not controlling.
 
@@ -3624,7 +3626,7 @@ The honest-services and dependent-laundering remand is under Criminal Procedure,
 
 ##### Imprisonment for unpaid fines or costs requires inquiry into means and alternatives
 
-**Holding:** Before imprisonment for unpaid fines or costs, a court must determine why payment failed and distinguish willful refusal or inadequate genuine efforts from inability despite bona fide efforts. If inability persists despite those efforts, imprisonment requires consideration of lawful alternatives and a finding that they cannot adequately serve the lawful purposes of punishment.
+**Holding:** Before imprisonment for unpaid fines or costs, a court must determine why payment failed and distinguish willful refusal or inadequate genuine efforts from inability despite bona fide efforts. If inability persists despite those efforts, the court may consider otherwise authorized confinement only after finding lawful alternatives inadequate to serve legitimate punishment purposes. That finding supplies no independent custody authority. Poverty cannot extend a statutory maximum or automatically convert a fine into jail.
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
@@ -3900,11 +3902,11 @@ For the record available on federal review, the statutory assessment of the two 
 
 **Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
 
-**Material application:** South Carolina classified cocaine possession as a misdemeanor but authorized imprisonment for two years. Burgess's undisputed prior conviction raised his minimum from ten to twenty years. The Government's substantial-assistance motion under 18 U.S.C. §3553(e) permitted the 156-month sentence, which the Court affirmed.
+**Material application:** South Carolina classified cocaine possession as a misdemeanor but authorized imprisonment for two years. On the predicate as presented for classification, the applicable minimum rose from ten to twenty years. The Court decides no separate challenge to charging, admission or proof. Lack of dispute alone does not establish a predicate as an element. The Government's substantial-assistance motion under 18 U.S.C. §3553(e) permitted the 156-month sentence, which the Court affirmed.
 
 **Limits and questions not reached:** Section 802(13) still defines the separate word “felony.” Its classification requirement does not carry over to the defined phrase “felony drug offense.”
 
-**Treatment of earlier authority:** *Colautti* gives the enacted definition its ordinary controlling effect. Under *Bifulco*, lenity applies only if substantial doubt survives ordinary interpretation. *James* lets the judge legally classify an established conviction. *Gatewood* retains its charging and proof requirements for disputed facts essential to increasing the range.
+**Treatment of earlier authority:** *Colautti* gives the enacted definition its ordinary controlling effect. Under *Bifulco*, lenity applies only if substantial doubt survives ordinary interpretation. *James* lets the judge legally classify an established conviction. *Gatewood* retains its charging and proof requirements for all facts essential to increasing the range.
 
 ### Capital-eligibility omissions and structural error
 
@@ -4033,7 +4035,7 @@ For the underlying action and the scope of relief, see [Habeas and Collateral Re
 **Docket or dockets:** No. 14-7955.
 **Decided:** June 29, 2015.
 
-For civil action and preliminary relief, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-entitled-glossip-grant-and-cole-to-preliminary-protection-in-their-1983-action).
+For civil action and preliminary relief, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-entitled-glossip-grant-and-cole-to-preliminary-protection-in-their-1983-action). That preliminary relief is limited to the necessary, narrowly drawn and least intrusive restraint, giving substantial weight to effects on public safety and criminal justice, and the preliminary injunction expires ninety days after entry unless the district court makes the findings required by §3626(a)(1) and makes the order final before expiration.
 
 ##### What must a prisoner show about the danger of severe suffering under the challenged execution procedure?
 
@@ -4704,7 +4706,7 @@ See also [the effect of overlap and the decision whether to correct](../HOLDINGS
 
 **Proposition-level authority:** Justice Stevens’s opinion, unanimous on the sentencing standard.
 
-**Treatment of earlier authority:** *Booker* preserves the binding range and statutory departure authority. Under *Koon*, the Guidelines, policy statements and commentary determine how the Commission treated the ground. A forbidden ground cannot qualify, an encouraged ground may qualify if the guideline has not accounted for it, and a discouraged or already considered ground must distinguish the case to an exceptional degree or in an exceptional way. For an unmentioned factor the judge must examine the Guidelines’ structure and theory. Under *Stinson*, interpretive commentary controls unless unconstitutional, contrary to a statute, inconsistent with the guideline or plainly erroneous in construing it.
+**Treatment of earlier authority:** *Booker* preserves the binding range and statutory departure authority. Under *Koon*, the Guidelines, policy statements and commentary determine how the Commission treated the ground. A forbidden ground cannot qualify, an encouraged ground may qualify if the guideline has not accounted for it, and a discouraged or already considered ground must distinguish the case to an exceptional degree or in an exceptional way. For an unmentioned factor the judge must examine the Guidelines’ structure and theory. Under *Stinson*, the court construes the applicable Guideline independently and gives commentary operative force only within a choice the text and lawful delegation leave open. Commentary cannot amend the Guideline, contradict superior law or displace a binding construction that left no choice open. Its reasoning may otherwise persuade.
 
 ##### How must a court of appeals review a departure on the Government’s appeal?
 
@@ -5010,7 +5012,7 @@ See also [review of the federal ground](../HOLDINGS.md#review-of-a-state-ruling-
 
 ##### The independent charging, proof and sentencing conditions governing the enhancement remand
 
-**Holding:** A disputed adult-recidivist fact necessary to increase a federal sentencing ceiling or mandatory floor requires the applicable federal charge and unanimous jury proof beyond a reasonable doubt, unless a valid admission and required lawful waivers establish it. A lawful jury waiver permits a judge to determine the fact under the same proof standard and charging limits; legal classification of already established elements remains judicial, and a permissible conviction record does not cure an omitted essential charge or authorize resolution of a new disputed enhancement fact.
+**Holding:** Every historical fact about an adult predicate necessary to raise a binding federal floor or ceiling must be charged as federal law requires and proved beyond a reasonable doubt to a unanimous jury, unless personally admitted as an element under lawful charging and waiver procedures. A valid jury waiver permits judicial determination within the charge under the same proof standard. Silence does not admit the fact. The judge classifies established elements. A permissible record can neither enlarge the charge nor authorize a new judicial finding of an indispensable historical fact without lawful waiver.
 
 **Proposition-level authority:** Part II of Thomas's opinion, unanimous, applies the existing Gatewood and Booker rules. The three Part I dissenters' agreement with this governing-law remand does not enlarge the six-Justice statutory coalition.
 
@@ -5037,7 +5039,7 @@ See also [review of the federal ground](../HOLDINGS.md#review-of-a-state-ruling-
 
 ##### Which facts and range may govern resentencing once the California enumerated-burglary predicate is excluded?
 
-**Holding:** A disputed predicate fact needed to raise the federal sentencing floor or ceiling must be charged as federal law requires and proved beyond a reasonable doubt to a unanimous jury, validly admitted as an element with the necessary waivers, or proved beyond a reasonable doubt to the judge after a lawful jury waiver. An earlier state plea does not waive these federal protections. The judge classifies the established elements and sentences within the binding range supported by lawful predicates, subject to authorized departures.
+**Holding:** Every historical predicate fact needed to raise the federal sentencing floor or ceiling must be charged as federal law requires and proved beyond a reasonable doubt to a unanimous jury, validly admitted as an element with the necessary waivers, or proved to that standard to the judge after a lawful jury waiver. An earlier state plea does not waive these federal protections. The judge classifies the established elements and sentences within the binding range supported by lawful predicates, subject to authorized departures.
 
 **Proposition-level authority:** Thomas’s unanimous opinion of the Court.
 
@@ -5045,7 +5047,7 @@ See also [review of the federal ground](../HOLDINGS.md#review-of-a-state-ruling-
 
 **Operative remedy or transition:** Ninth Circuit reversed. Resentence without counting the California conviction as enumerated burglary. Both the state conviction and the federal firearm conviction stand.
 
-**Treatment of earlier authority:** Gatewood and Shepard Part II supply federal element protections for a disputed predicate. Booker and Peugh preserve the binding range supported by lawfully established facts and the availability of lawful departures.
+**Treatment of earlier authority:** Gatewood and Shepard Part II supply federal element protections for every indispensable predicate fact. Booker and Peugh preserve the binding range supported by lawfully established facts and the availability of lawful departures.
 
 ### Listed alternatives in Iowa burglary and federal sentence enhancement
 
@@ -5076,7 +5078,7 @@ See also [review of the federal ground](../HOLDINGS.md#review-of-a-state-ruling-
 
 **Operative remedy or transition:** Reverse the Eighth Circuit, vacate the 180-month sentence and resentence without the enhancement under the ten-year ceiling of §924(a)(2) and the binding Guidelines range lawfully established, subject to authorized departures. Leave the federal plea and all convictions intact.
 
-**Treatment of earlier authority:** *Johnson* (2015) removed the residual clause. No surviving route counted these burglaries. Under *Gatewood* and *Shepard* Part II a judge classifies established elements. Any disputed prior-offense fact legally necessary to raise a binding floor or ceiling requires applicable federal grand-jury charging and proof beyond reasonable doubt to a unanimous jury unless validly admitted as an element with the necessary waivers or tried within the charge to a judge after lawful jury waiver under the same standard. A state plea supplies no federal waiver. *Booker* preserves the binding range and authorized departures.
+**Treatment of earlier authority:** *Johnson* (2015) removed the residual clause. No surviving route counted these burglaries. Under *Gatewood* and *Shepard* Part II a judge classifies established elements. Any historical prior-offense fact legally necessary to raise a binding floor or ceiling requires applicable federal grand-jury charging and proof beyond reasonable doubt to a unanimous jury unless validly admitted as an element with the necessary waivers or tried within the charge to a judge after lawful jury waiver under the same standard. A state plea supplies no federal waiver. *Booker* preserves the binding range and authorized departures.
 
 ### Visible capital-sentencing restraints and individualized necessity
 
@@ -5293,7 +5295,7 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 - United States v. Angle applies the protections to binding limits within a larger outer range. California's mandatory middle term has that effect.
 - Blakely v. Washington measures the ceiling by the sentence available without another finding, which was twelve years here.
 - United States v. Booker retains binding federal ranges supported by lawful eligibility findings and allows judicial selection within them. The distinction applies to California's scheme.
-- United States v. Gatewood forecloses a categorical exemption for an indispensable disputed recidivist fact. California relied here on other circumstances.
+- United States v. Gatewood forecloses a categorical exemption for any indispensable recidivist fact, even if unopposed. California relied here on other circumstances.
 - People v. Black treated selection of the California upper term as discretionary on the verdict alone. Its construction cannot sustain that sentence under the federal jury guarantee.
 
 ##### Whether the omitted aggravator was harmless and what punishment could follow on remand
@@ -5333,7 +5335,7 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 ##### Whether a sentencing judge may classify the charged and admitted conviction
 
-**Holding:** When the charging instrument identifies a prior conviction and the defendant admits it, the sentencing judge may classify the offense from its legal elements. A genuinely disputed fact indispensable to a higher sentencing range must be charged and proved by verdict or valid admission. The judge cannot reconstruct the earlier conduct from police reports to establish it.
+**Holding:** When the charging instrument identifies a prior conviction and the defendant admits it, the sentencing judge may classify the offense from its legal elements. An indispensable historical fact requires a proper federal charge and unanimous jury proof beyond a reasonable doubt, a valid personal element admission with the requisite waivers, or judicial proof to the same standard on a lawful jury waiver. Failure to object alone is no admission. The judge cannot reconstruct the earlier conduct from police reports to establish it.
 
 **Proposition-level authority:** The same five Justices joined Chief Justice Stone-Zsela on this question.
 
@@ -5341,7 +5343,7 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Operative remedy or transition:** The Court affirmed the Eleventh Circuit’s vacatur of the 71-month sentence and its direction to resentence under §924(e)(1), which requires at least fifteen years for a §922(g) offender with three violent-felony or serious-drug convictions committed on different occasions.
 
-**Treatment of earlier authority:** *Shepard v. United States* restricts the material a sentencing court may use to establish what a prior plea admitted. *United States v. Gatewood* governs the charging and proof of a disputed fact essential to an enhanced range.
+**Treatment of earlier authority:** *Shepard v. United States* restricts the material a sentencing court may use to establish what a prior plea admitted. *United States v. Gatewood* governs the charging and proof of a fact essential to an enhanced range.
 
 ### Felony impaired driving under the Armed Career Criminal Act
 
@@ -5360,7 +5362,7 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 
 **Operative remedy or transition:** The Tenth Circuit’s judgment is reversed. The sentencing court must recalculate the range without counting the DUI convictions toward the fifteen-year minimum. The firearm conviction stands.
 
-**Treatment of earlier authority:** *Taylor* requires classification by elements. *James* continues to cover Florida attempted dwelling burglary because an overt act directed toward entry creates the characteristic confrontation risk of completed burglary. *Leocal* distinguishes accidental injury from the active use of force under a different statute. *Shepard* limits the records used to identify a conviction on a plea, and *Gatewood* requires a verdict or valid admission for a disputed historical fact essential to an increased range. The established convictions here present a question of law.
+**Treatment of earlier authority:** *Taylor* requires classification by elements. *James* continues to cover Florida attempted dwelling burglary because an overt act directed toward entry creates the characteristic confrontation risk of completed burglary. *Leocal* distinguishes accidental injury from the active use of force under a different statute. *Shepard* limits the records used to identify a conviction on a plea, and *Gatewood* requires a verdict or valid admission for any historical fact essential to an increased binding range, subject to lawful waiver, with proof beyond a reasonable doubt still required after jury waiver. The established convictions here present a question of law.
 
 **Later-authority backlinks:** [*Johnson v. United States*, No. 13-7120, June 26, 2015](../HOLDINGS.md#whether-the-armed-career-criminal-act-may-increase-a-sentence-under-its-residual-definition-of-violent-felony) — the comparison of felony DUI with the enumerated offenses.
 
@@ -5453,7 +5455,7 @@ See also [presentation, collateral effect and the certificate of appealability](
 
 **Operative remedy or transition:** The Court reversed the Eighth Circuit, set aside the 180-month sentence, and remanded for resentencing within the ordinary ten-year maximum, without a fifteen-year minimum. The guilty plea and firearm conviction stand.
 
-**Treatment of earlier authority:** *James v. United States* is overruled as to its residual classification of Florida attempted burglary. Its distinction between classifying an offense and identifying a conviction survives. *Begay* and *Chambers* continue to exclude the impaired-driving and failure-to-report offenses they addressed. Their residual comparisons no longer determine eligibility, while legally distinct offenses must still be distinguished. *Sykes*’s judgment excluding Indiana simple flight stands, while its residual methodologies are superseded. *Taylor*’s elements-based classification and *Shepard*’s limits on conviction records remain applicable. *Gatewood*, *Alleyne* and *Descamps* continue to require proper charging and proof of indispensable disputed predicate facts by jury finding beyond a reasonable doubt or a valid admission.
+**Treatment of earlier authority:** *James v. United States* is overruled as to its residual classification of Florida attempted burglary. Its distinction between classifying an offense and identifying a conviction survives. *Begay* and *Chambers* continue to exclude the impaired-driving and failure-to-report offenses they addressed. Their residual comparisons no longer determine eligibility, while legally distinct offenses must still be distinguished. *Sykes*’s judgment excluding Indiana simple flight stands, while its residual methodologies are superseded. *Taylor*’s elements-based classification and *Shepard*’s limits on conviction records remain applicable. *Gatewood*, *Alleyne* and *Descamps* require proper charging and unanimous jury proof beyond a reasonable doubt of every indispensable historical predicate fact, subject to valid element admission and lawful waiver. A lawful jury waiver preserves the charge and proof standard.
 
 **Later-authority backlinks:** *Welch v. United States*, No. 15-6418, April 18, 2016, on [retroactivity and the certificate of appealability](../HOLDINGS.md#collateral-effect-of-invalidating-the-armed-career-criminal-act-residual-clause).
 
@@ -5702,7 +5704,7 @@ For the federal collateral-review and conditional-writ rulings in No. 05-11287, 
 
 ##### Could postsentencing rehabilitation independently support a departure or variance below the binding range on Pepper’s remand?
 
-**Holding:** Guidelines § 5K2.19 forbids a downward departure on resentencing for the same offense based on rehabilitation after the original prison sentence was imposed. Section 3553(b)(1) permits a departure for a circumstance inadequately considered in kind or degree that warrants a different sentence. An expressly forbidden factor cannot qualify even to an exceptional degree. Section 3553(a) and disagreement with the Guidelines supply no independent variance authority.
+**Holding:** Where the governing Manual contains the prohibition applied here, § 5K2.19 forbids a downward departure on resentencing for the same offense based on rehabilitation after the original prison sentence was imposed. Section 3553(b)(1) permits a departure for a circumstance inadequately considered in kind or degree that warrants a different sentence. An expressly forbidden factor cannot qualify even to an exceptional degree. Section 3553(a) and disagreement with the Guidelines supply no independent variance authority.
 
 **Proposition-level authority:** Part II of Breyer’s opinion, joined by all eight participating Justices.
 

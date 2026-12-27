@@ -9205,7 +9205,7 @@ The EMTALA duty is under Administrative Law, and the hospital civil-action requi
 
 ##### Common proof for the RESPA class must address the complete statutory wrong
 
-**Holding:** A class proponent must establish a common proof method satisfying Rule 23(a) and (b)(3), including the referral agreement and compensation elements and material differences in services, payments and defenses. Certification resting on uniform rate-sheet premiums and missing itemization alone fails because those facts do not conclusively establish statutory liability.
+**Holding:** A class proponent must establish a common proof method satisfying Rule 23(a) and (b)(3), including the referral agreement and compensation elements and material differences in services, payments and defenses. Uniform rate-sheet premiums and the absence of an itemized link between premiums and services alone supply no common method for resolving material differences in the work performed, the compensation received and the purpose of the payments across this putative class. The proponent must show how the actual disputed elements and defenses can be tried consistently with Rule 23(a) and (b)(3). Certification does not require conclusive proof of liability.
 
 **Proposition-level authority:** Thomas's Part III, unanimous; independent of HUD's controlling interpretive force.
 

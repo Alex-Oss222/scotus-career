@@ -122,7 +122,7 @@ The Government's concession that this offense permits only death or life does no
 
 ### There is no universal deadlock script, but a false sentencing choice must be corrected here
 
-Neither the Eighth Amendment nor a supervisory rule requires a fixed deadlock-consequence instruction in every capital case. In this case, however, the preserved request for an accurate account of the lawful consequence required correction of the charge's materially misleading below-life alternative; refusing that correction requires a new penalty proceeding.
+Neither the Eighth Amendment nor a supervisory rule requires a fixed deadlock-consequence instruction in every capital case. In this case, however, the preserved request for an accurate account of the lawful consequence required correction of the charge's materially misleading below-life alternative; the Government has not established beyond a reasonable doubt under 18 U.S.C. §3595(c)(2) that the refusal was harmless. The charge could induce a vote for death to avert a lesser punishment the law forbade. Vacate death and remand for a lawful new penalty hearing if death is pursued, otherwise for the lawful nondeath sentence.
 
 **Authority:** Part I-B's rejection of a universal script is unanimous. Part II's case-specific corrective duty and remedy are directly adopted by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. The Court does not adopt every constitutional or plain-error reason stated in the separate concurrence.
 

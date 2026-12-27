@@ -464,7 +464,7 @@ KENNEDY, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., an
 
 ##### II. Continuing authority preserves the actual assignment criteria and the proper initial decisionmaker
 
-**Controlling proposition:** A late initial assignment remains lawful only if the Coal Act’s employment and covered-entity requirements are satisfied; direct asset succession alone does not authorize assignment, and the agency must substantiate contested statutory predicates before dependent premiums are imposed. Courts independently resolve preserved statutory objections and premium calculations, but must return a material factual assignment judgment entrusted initially to the Commissioner if it remains unperformed, unless the result is legally compelled.
+**Controlling proposition:** A late assignment must satisfy the Coal Act’s employment and covered-entity requirements. Direct asset succession alone is insufficient. The Commissioner must support the assignment, but §9706(f) requires the operator seeking administrative review to present prima facie evidence of error and the assigned operator to pay §9704 premiums pending review under that subsection. A finding of error by the Commissioner triggers §9706(f)(3)(A)’s notice, credit or repayment and reassignment review. Courts independently resolve preserved statutory objections and premium calculations, but must return a material factual assignment judgment entrusted initially to the Commissioner if it remains unperformed, unless the result is legally compelled.
 
 **Authority:** Part II of the Court opinion; the same six Justices adopt the eligibility limits and bounded remedial direction.
 
@@ -492,7 +492,7 @@ Effective January 15, 2003, the Coal Act’s initial-assignment authority contin
 
 #### Mandate, Remedy, and Stage
 
-Both consolidated timing-based judgments are reversed. Proceedings resume on properly maintained objections to assignments and dependent premiums. The Commissioner must substantiate contested statutory predicates; the reviewing court decides preserved legal objections independently, returning an unperformed statutory factual task to the Commissioner unless the outcome is legally compelled. A late date alone cannot require permanent unassignment.
+Both consolidated timing-based judgments are reversed. Proceedings resume on properly maintained objections to assignments and dependent premiums. The Commissioner must support contested employment and covered-entity predicates, subject to §9706(f)’s review and payment rules; the reviewing court decides preserved legal objections independently, returning an unperformed statutory factual task to the Commissioner unless the outcome is legally compelled. A late date alone cannot require permanent unassignment.
 
 **End of entry: Barnhart v. Peabody Coal Co., merits decision, January 15, 2003.**
 

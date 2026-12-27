@@ -31,7 +31,7 @@ The district court’s inference of dependable protection treated incapacitation
 
 Reversed and remanded, 5–4. Supporting: Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Opposing: Scalia, Kennedy, Thomas and Roberts. The district court must enjoin Oklahoma from using the challenged procedure on Glossip, Grant and Cole while their claims are heard promptly. Their sentences remain in force.
 
-The district court must enter the limited injunction and hold an expedited merits hearing. It may modify the preliminary restraint on a supported showing of material change.
+The district court must enter the limited injunction and hold an expedited merits hearing. It may modify the preliminary restraint on a supported showing of material change. Limit relief to the necessary, narrowly drawn and least intrusive restraint, giving substantial weight to effects on public safety and criminal justice. The preliminary injunction expires ninety days after entry unless the district court makes the findings required by §3626(a)(1) and makes the order final before expiration. Schedule the merits decision accordingly.
 
 The opinion topology and separate writings below preserve the published noncontrolling positions and their precise joins. The Record enters term state effective 2015-06-29.
 
@@ -126,7 +126,7 @@ A prisoner may establish a constitutional violation by affirmative proof of an o
 
 ## Procedure After Action
 
-The district court must enter the limited injunction and hold an expedited merits hearing. It may modify the preliminary restraint on a supported showing of material change.
+The district court must enter the limited injunction and hold an expedited merits hearing. It may modify the preliminary restraint on a supported showing of material change. Limit relief to the necessary, narrowly drawn and least intrusive restraint, giving substantial weight to effects on public safety and criminal justice. The preliminary injunction expires ninety days after entry unless the district court makes the findings required by §3626(a)(1) and makes the order final before expiration. Schedule the merits decision accordingly.
 
 ## Source Notes
 

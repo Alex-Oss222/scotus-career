@@ -517,7 +517,7 @@ Wiley authorized manufacture and sale of these editions. The Thai transactions t
 
 ## Law After Decision
 
-The statutory defense follows the particular authorized copy into its owner’s hands. Before an authorized first sale, or when the importer neither owns the copy nor acts for its owner, §109(a) supplies no first-sale defense. To establish an infringement under §602(a)(1), the claimant must still show that the copies were acquired abroad and imported without the authority of the owner of the U.S. copyright. Ownership of a physical book conveys no right to reproduce the work. The record establishes common copyright ownership, authorized manufacture and a transfer of title in these books.
+The statutory defense follows the particular authorized copy into its owner’s hands. When the importer neither owns the copy nor acts for its owner, §109(a) supplies no first-sale defense. Other means of acquiring ownership remain open. To establish an infringement under §602(a)(1), the claimant must still show that the copies were acquired abroad and imported without the authority of the owner of the U.S. copyright. Ownership of a physical book conveys no right to reproduce the work. The record establishes common copyright ownership, authorized manufacture and a transfer of title in these books.
 
 ## Separate Writings
 

@@ -7,7 +7,7 @@
 | January 23, 2012 | *Ryburn v. Huff* | Summary disposition | The Ninth Circuit must enter judgment for Ryburn and Zepeda on the entry claims. |
 | February 21, 2012 | *Howes, Warden v. Fields* | Merits decision | The district court’s denial of Fields’s Miranda claim is reinstated. |
 | February 21, 2012 | *Kawashima v. Holder* | Merits decision | Akio’s petition remains denied. Fusako’s case returns to the Board for a finding on her individual loss. |
-| February 21, 2012 | *Marmet Health Care Center, Inc. v. Brown* | Summary disposition | Brown’s and Taylor’s contract defenses return for reconsideration. Marchio’s case returns on the state court’s answer to the statutory question. |
+| February 21, 2012 | *Marmet Health Care Center, Inc. v. Brown* | Summary disposition | Brown’s and Taylor’s contract defenses return for reconsideration. Marchio’s case returns for the state court to answer the certified statutory question. |
 | February 21, 2012 | *Prost v. Anderson* | Merits decision | The dismissal stands. The Missouri convictions and sentence remain enforceable. |
 | February 21, 2012 | *Uthman v. Obama, Latif v. Obama, and Almerfedi v. Obama* | Merits decisions | All three petitions return for prompt, independent district-court findings. |
 | February 21, 2012 | *Wetzel v. Lambert* | Summary disposition | The 120-day new-trial or release order is vacated. Lambert’s claim returns to the Third Circuit. |
@@ -239,7 +239,7 @@ The Court grants both petitions for certiorari.
 | Docket | Disposition and vote | Supporting Justices | Remedy on remand |
 | --- | --- | --- | --- |
 | No. 11-391, Brown and Taylor | Vacated and remanded, 9–0 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | The public-policy bar falls. Each claimant’s contract defenses return for reconsideration. |
-| No. 11-394, Marchio on behalf of Willett’s estate | Vacated and remanded, 9–0 | Same nine Justices | The public-policy bar falls. The state court’s distinct answer that federal law displaces the statutory anti-waiver rule remains in effect. |
+| No. 11-394, Marchio on behalf of Willett’s estate | Vacated and remanded, 9–0 | Same nine Justices | The public-policy bar falls. In No. 11-394, on remand the state court shall answer the certified question that the Federal Arbitration Act displaces W. Va. Code §16-5C-15(c) insofar as that provision bars enforcement of the covered agreement. The vacatur leaves no prior judgment in force and directs no order compelling arbitration. |
 
 #### Opinion Topology
 
@@ -273,7 +273,7 @@ A State may protect residents through ordinary rules governing assent, authority
 
 In No. 11-391 the state court must consider Brown's and Taylor's agreements separately, without the displaced policy. The provisions reserving collection claims to one side, the fees and the circumstances of admission bear on enforcement to the extent ordinary, evenhanded state contract law makes them relevant. Any order compelling arbitration must reflect the parties bound, the scope of their promises and the terms that remain enforceable.
 
-In No. 11-394 Marchio raised only the anti-waiver provision of W. Va. Code §16-5C-15(c). West Virginia had answered that the federal Act displaces that provision for the covered agreement involving the resident's representative. The case returns on that answer, free of the separate public-policy bar. Any further contract objection must be properly raised and determined in the ensuing proceedings.
+In No. 11-394 Marchio raised only the anti-waiver provision of W. Va. Code §16-5C-15(c). On remand the state court shall answer the certified question that the federal Act displaces that provision insofar as it bars enforcement of the covered agreement involving the resident's representative, free of the separate public-policy bar. Any further contract objection must be properly raised and determined in the ensuing proceedings.
 
 **End of entry: Marmet Health Care Center, Inc. v. Brown, summary disposition, February 21, 2012.**
 

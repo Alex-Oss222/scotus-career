@@ -580,7 +580,7 @@ A range of market fees and legitimate payment for recordkeeping are possible exp
 
 ##### III. The complaints about the two Fidelity companies fail on their particular functions
 
-The eight Justices joining Part III apply ERISA § 3(21)(A), which attaches fiduciary responsibility to authority over the activity challenged. *Pegram v. Herdrich* requires identification of the act performed in a fiduciary capacity. *John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank* directs attention to the discretion actually reserved or exercised.
+The eight Justices joining Part III apply ERISA § 3(21)(A), which attaches fiduciary responsibility to authority over the activity challenged. *Pegram v. Herdrich* requires identification of the act performed in a fiduciary capacity. *John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank* distinguishes discretionary plan management or administration from the exercise of any authority or control over management or disposition of plan assets. The latter requires no added discretion.
 
 Deere had the final power to designate the investments. Fidelity Management Trust Company served as directed trustee and recordkeeper and managed two investments. Its performance of those services and receipt of compensation did not give it authority, on the facts pleaded, to choose the plan menu or set its own compensation. Fidelity Management & Research Company advised its mutual funds and shared part of their receipts with the trustee. Neither its work for the funds nor its payments identify an exercise of discretionary authority over the charged plan decisions. Each company is entitled to dismissal on its own pleaded conduct.
 

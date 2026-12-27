@@ -133,7 +133,7 @@ Reverse facial invalidity in part, 6–3; independent resentencing grounds undis
 
 #### Facial validity of Idaho’s narrowed aggravator
 
-**Holding and operative rule:** Idaho’s utter-disregard aggravator, as authoritatively limited to the cold-blooded, pitiless slayer—one who kills without feeling or sympathy—provides adequate guidance and genuinely narrows its broad first-degree-murder class. The holding does not approve the unqualified statutory words alone or establish that Creech satisfies the aggravator.
+**Holding and operative rule:** Idaho’s utter-disregard aggravator sufficiently narrows first-degree murder only as authoritatively confined to a cold-blooded, pitiless killing. Idaho’s construction requires a finding that the slayer acted without feeling or sympathy in the sense of emotional detachment. Pitilessness or brutality alone does not suffice. The holding does not approve the unqualified statutory words alone or establish that Creech satisfies the aggravator.
 
 **Authority:** O'Connor’s Opinion of the Court, I–II; White, O'Connor, Scalia, Kennedy, Souter, Thomas (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 

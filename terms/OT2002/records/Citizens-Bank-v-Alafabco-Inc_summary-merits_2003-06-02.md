@@ -100,7 +100,7 @@ Alabama's approach isolated the restructuring papers from the business they fina
 
 ### Enforcement follows the actual agreement and preserved grounds
 
-**Holding and operative rule:** Removal of the erroneous commerce obstacle returns the arbitration request for disposition according to the actual agreements, the persons and claims they lawfully cover, and properly preserved generally applicable defenses. Courts determine foundational assent and ordinary substantive scope absent clear delegation; an actual forum time requirement within agreed arbitration presumptively belongs to the arbitrator unless the agreement assigns it otherwise.
+**Holding and operative rule:** Removal of the erroneous commerce obstacle returns the arbitration request for disposition according to the actual agreements, the persons and claims they lawfully cover, and properly preserved generally applicable defenses. The court must first determine whether the party to be bound agreed to delegate the particular question. Unless an independently established agreement clearly and unmistakably submits the issue, the court decides disputed formation and substantive scope. A genuine forum time limit within an agreed submission presumptively belongs to the arbitrator unless the parties provide otherwise.
 
 **Authority:** The same unanimous per curiam opinion, applying the existing enforcement and decisionmaker rules.
 

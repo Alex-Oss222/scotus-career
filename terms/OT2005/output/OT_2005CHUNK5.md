@@ -75,7 +75,7 @@ Counsel made no sentencing objection, and Salinas first raised his mandatory-Gui
 
 ##### 4. Review must use the binding range authorized by lawfully established facts
 
-United States v. Booker retains the binding Guidelines and statutory appellate review for sentences based on constitutionally established facts. Under United States v. Gatewood a disputed prior-offense fact necessary to increase a binding floor or ceiling requires the applicable federal charge and proof beyond reasonable doubt to a unanimous jury, subject to valid admission or lawful waiver. On a valid jury waiver a judge may find the fact beyond reasonable doubt within the charge. A court may classify elements already established by a prior judgment. Shepard v. United States distinguishes a fact necessarily admitted by a plea from a factual account to which the defendant never assented.
+United States v. Booker retains the binding Guidelines and statutory appellate review for sentences based on constitutionally established facts. Under United States v. Gatewood every historical fact indispensable to a higher binding floor or ceiling requires the applicable federal charge and proof beyond reasonable doubt to a unanimous jury, subject to valid element admission or lawful waiver. Failure to dispute the history does not establish it as an element. On a valid jury waiver a judge may find the fact beyond reasonable doubt within the charge. A court may classify elements already established by a prior judgment. Shepard v. United States distinguishes a fact necessarily admitted by a plea from a factual account to which the defendant never assented.
 
 Salinas’s present pleas establish the bank robberies, without admitting the relationship or chronology of his prior offenses. A preserved omission of an indispensable charge bars the enhanced punishment absent a valid charging waiver. A forfeited objection receives the review described above. The possibility that a judge could have imposed 120 months under an advisory system supplies no basis for affirming this binding-range sentence.
 
@@ -85,7 +85,7 @@ Salinas’s present pleas establish the bank robberies, without admitting the re
 - *United States v. LaBonte* requires the Commission to respect the governing statute and supports applying the predicate definition according to its terms.
 - *Buford v. United States* retains deferential appellate review of a record-based functional-consolidation determination.
 - *United States v. Booker* preserves the binding Guidelines within constitutional limits, with the enacted mechanisms for review and remand.
-- *United States v. Gatewood* governs indispensable disputed recidivist facts and displaces any categorical prior-conviction exemption attributed to Almendarez-Torres v. United States.
+- *United States v. Gatewood* governs indispensable historical recidivist facts and displaces any categorical prior-conviction exemption attributed to Almendarez-Torres v. United States.
 - *Shepard v. United States* preserves the distinction between classification of facts a conviction establishes and a new finding about prior conduct.
 - *Williams v. United States* supplies the causal inquiry for a preserved Guidelines error under §3742.
 - *United States v. Olano* supplies each condition for correcting forfeited error under Rule 52(b).

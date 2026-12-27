@@ -5,7 +5,7 @@
 | Effective date | Case or matter | Event | Posture after event |
 |---|---|---|---|
 | June 21, 2012 | *Knox v. Service Employees International Union, Local 1000* | Merits decision | Remanded for an accounting of the special assessment and determination of class members’ entitlements. |
-| June 21, 2012 | *Southern Union Co. v. United States* | Merits decision | Conviction stands. Remanded for resentencing under the $50,000 ceiling on this verdict. |
+| June 21, 2012 | *Southern Union Co. v. United States* | Merits decision | Conviction stands. Remanded for resentencing on the one-day verdict. |
 | June 21, 2012 | *United States v. Barton* | Merits decision | Both possession convictions affirmed. |
 | June 25, 2012 | *American Tradition Partnership, Inc. v. Bullock* | Summary disposition | Judgment affirmed as to Champion and Shooting Sports. Western’s claim remanded for findings on financing and the voluntary fund. |
 | June 25, 2012 | *Arizona v. United States* | Merits decision | Preliminary relief continues against §§3, 5(C) and 6. The facial restraint on §2(B) must be lifted. |
@@ -129,7 +129,7 @@ The longstanding authority of judges to assess a fine where the law leaves the a
 
 ##### The jury authorized one day of fines.
 
-Under 42 U.S.C. §6928(d), unlawful storage of hazardous waste carries a fine of up to $50,000 for each day of violation. The indictment alleged 762 days of mercury storage. The instructions permitted conviction upon a violation on any one of those days. An allegation gives notice. A verdict returned on those instructions establishes one day and permits a $50,000 fine.
+Under 42 U.S.C. §6928(d), unlawful storage of hazardous waste carries a fine of up to $50,000 for each day of violation. The indictment alleged 762 days of mercury storage. The instructions permitted conviction upon a violation on any one of those days. An allegation gives notice. A verdict returned on those instructions establishes one day and permits $50,000 under §6928(d). If the record lawfully establishes that the defendant is an organization, 18 U.S.C. §3571(c)(1) and (3) authorize the greater of that amount and $500,000. No §3571(e) exemption or higher lawfully established amount appears. On that basis the ceiling is $500,000, without adding the two amounts.
 
 No finding necessarily covered the 761 additional days the sentencing court used to reach $38.1 million. Evidence from which a jury might have found continued storage cannot be treated as the finding this jury made. The $6 million fine and the linked $12 million community-service obligation must be reconsidered together. A distinct probation condition requires its own statutory and factual basis and may not serve as a substitute for the unauthorized fine.
 
@@ -154,7 +154,7 @@ In a jury-triable criminal prosecution, a per-day statutory fine may be multipli
 
 #### Mandate, Remedy, and Stage
 
-The First Circuit must return the case for resentencing. The district court must vacate the fine and linked community-service obligation, apply the $50,000 ceiling on this verdict, and identify the statutory authority and factual justification for any separate condition of probation.
+The First Circuit must return the case for resentencing. The district court must vacate the $6 million fine and linked $12 million obligation. After hearing the parties, it must verify that organizational status is lawfully established before applying the $500,000 ceiling. Otherwise it must apply only a ceiling supported by the facts lawfully established. It must also identify the statutory authority and factual justification for any separate condition of probation.
 
 **End of entry: Southern Union Co. v. United States, Merits decision, June 21, 2012.**
 

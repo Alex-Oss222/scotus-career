@@ -233,7 +233,7 @@ Under the issuer-only reading, no one performing these funds' daily work could c
 
 ##### The protected conduct and the reprisal must be established for each employee
 
-Under §1514A(a)(1), the employee must lawfully give or cause information to be given, or otherwise assist an investigation, about conduct reasonably believed to violate the federal mail, wire, bank or securities fraud prohibitions in 18 U.S.C. §§1341, 1343, 1344 and 1348, an SEC rule or regulation, or a federal law concerning fraud against shareholders. The recipient or investigator must be a federal regulator or law-enforcement agency, a member or committee of Congress, or a supervisor or other person working for the employer with authority to investigate, discover or stop the misconduct.
+Under §1514A(a)(1), the employee must lawfully give or cause information to be given, or otherwise assist an investigation, about conduct reasonably believed to violate the federal mail, wire, bank or securities fraud prohibitions in 18 U.S.C. §§1341, 1343, 1344 and 1348, an SEC rule or regulation, or a federal law concerning fraud against shareholders. Under §1514A(a)(1), the information or assistance must go to, or the investigation be conducted by, a federal regulatory or law-enforcement agency, a member or committee of Congress, a person with supervisory authority over the reporting employee, or another person working for the employer with authority to investigate, discover or stop misconduct.
 
 Under §1514A(a)(2), lawful filing, testimony, participation or assistance, including causing a filing, in a proceeding filed or about to be filed with the employer's knowledge concerning an alleged such violation is also protected. A personal grievance alone does not satisfy these conditions.
 
@@ -728,7 +728,7 @@ The unanimous Court adopts the statutory rule and each of the two independently 
 
 ##### Who may sue
 
-A claimant under 15 U.S.C. §1125(a)(1)(B) must allege, and ultimately prove, injury to its own commercial interest in sales or business reputation proximately caused by the defendant's false advertising. These are conditions of the cause of action. Static Control's alleged loss of business supplies injury in fact.
+A claimant seeking compensation for its own loss must allege and ultimately prove lost sales or injury to its own commercial reputation proximately caused by the false advertising. These are conditions of the cause of action. Static Control's alleged loss of business supplies injury in fact.
 
 Under *Arbaugh*, statutory coverage is a merits question unless Congress clearly makes it jurisdictional. Under *Thompson*, the interests protected depend on the enactment invoked. Section 1127 identifies protection against unfair competition as a purpose of this Act. A buyer's disappointment in a product, even one purchased by a business for its own use, lies outside that commercial protection.
 

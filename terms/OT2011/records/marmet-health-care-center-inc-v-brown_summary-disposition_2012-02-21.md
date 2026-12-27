@@ -1,6 +1,6 @@
 **Case and dockets:** Marmet Health Care Center, Inc. v. Brown (with the Marchio matter); 565 U.S. 530; Nos. 11-391 and 11-394
 **Event and date:** Summary disposition, 2012-02-21
-**Result:** Both petitions granted. The judgments of the Supreme Court of Appeals of West Virginia are vacated and the cases remanded, 9–0. The state public-policy prohibition is displaced in all three disputes. Brown and Taylor's contract defenses require separate reconsideration. The favorable answer on statutory preemption in Marchio stands.
+**Result:** Both petitions granted. The judgments of the Supreme Court of Appeals of West Virginia are vacated and the cases remanded, 9–0. The state public-policy prohibition is displaced in all three disputes. Brown and Taylor's contract defenses require separate reconsideration. In Marchio the state court answers the certified statutory question on remand.
 **Version / lineage:** Original decision.
 
 ## Event, participation and entering law
@@ -44,7 +44,7 @@ The case-specific [dated law](../entering-law/OT_2011CHUNK3_DATED.md) and [earli
 
 ## Judgment and writings
 
-**Supporting vacatur and remand in both dockets (9):** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The public-policy bar falls in all three disputes. Brown's and Taylor's contract defenses return for reconsideration. In Marchio's case the state court's distinct answer that federal law displaces the statutory anti-waiver rule remains in effect.
+**Supporting vacatur and remand in both dockets (9):** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The public-policy bar falls in all three disputes. Brown's and Taylor's contract defenses return for reconsideration. In No. 11-394, on remand the state court shall answer the certified question that the Federal Arbitration Act displaces W. Va. Code §16-5C-15(c) insofar as that provision bars enforcement of the covered agreement. The vacatur leaves no prior judgment in force and directs no order compelling arbitration.
 
 The Court issues one per curiam opinion. Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan join it in full in both dockets.
 
@@ -66,7 +66,7 @@ None.
 
 In No. 11-391 the state court must consider Brown's and Taylor's agreements separately, without the displaced policy. The provisions reserving collection claims to one side, the fees and the circumstances of admission bear on enforcement to the extent ordinary, evenhanded state contract law makes them relevant. Any order compelling arbitration must reflect the parties bound, the scope of their promises and the terms that remain enforceable.
 
-In No. 11-394 Marchio raised only the anti-waiver provision of W. Va. Code §16-5C-15(c). West Virginia had answered that the federal Act displaces that provision for the covered agreement involving the resident's representative. The case returns on that answer, free of the separate public-policy bar. Any further contract objection must be properly raised and determined in the ensuing proceedings.
+In No. 11-394 Marchio raised only the anti-waiver provision of W. Va. Code §16-5C-15(c). On remand the state court shall answer the certified question that the federal Act displaces that provision insofar as it bars enforcement of the covered agreement involving the resident's representative, free of the separate public-policy bar. Any further contract objection must be properly raised and determined in the ensuing proceedings.
 
 ## Source basis
 
@@ -127,7 +127,7 @@ The Court grants both petitions for certiorari, vacates the judgments and remand
 
 ## Judgment & Remedy
 
-**Supporting vacatur and remand in both dockets (9):** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The public-policy bar falls in all three disputes. Brown's and Taylor's contract defenses return for reconsideration. In Marchio's case the state court's distinct answer that federal law displaces the statutory anti-waiver rule remains in effect.
+**Supporting vacatur and remand in both dockets (9):** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The public-policy bar falls in all three disputes. Brown's and Taylor's contract defenses return for reconsideration. In No. 11-394, on remand the state court shall answer the certified question that the Federal Arbitration Act displaces W. Va. Code §16-5C-15(c) insofar as that provision bars enforcement of the covered agreement. The vacatur leaves no prior judgment in force and directs no order compelling arbitration.
 
 ## Opinion Topology
 
@@ -157,7 +157,7 @@ None.
 
 In No. 11-391 the state court must consider Brown's and Taylor's agreements separately, without the displaced policy. The provisions reserving collection claims to one side, the fees and the circumstances of admission bear on enforcement to the extent ordinary, evenhanded state contract law makes them relevant. Any order compelling arbitration must reflect the parties bound, the scope of their promises and the terms that remain enforceable.
 
-In No. 11-394 Marchio raised only the anti-waiver provision of W. Va. Code §16-5C-15(c). West Virginia had answered that the federal Act displaces that provision for the covered agreement involving the resident's representative. The case returns on that answer, free of the separate public-policy bar. Any further contract objection must be properly raised and determined in the ensuing proceedings.
+In No. 11-394 Marchio raised only the anti-waiver provision of W. Va. Code §16-5C-15(c). On remand the state court shall answer the certified question that the federal Act displaces that provision insofar as it bars enforcement of the covered agreement involving the resident's representative, free of the separate public-policy bar. Any further contract objection must be properly raised and determined in the ensuing proceedings.
 
 ## Source Notes
 

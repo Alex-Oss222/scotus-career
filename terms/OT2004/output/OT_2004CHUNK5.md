@@ -193,7 +193,7 @@ The Government's shared-understanding approach would allow a sentencing court to
 
 ##### II. The enhancement and resentencing must satisfy the existing charging and proof rules
 
-**Holding and operative rule:** Any genuinely disputed adult-recidivist fact indispensable to a higher federal sentencing maximum or mandatory minimum must satisfy Gatewood's applicable charging and unanimous jury-proof requirements beyond a reasonable doubt, or rest on a valid admission and any necessary lawful waiver. Courts may legally classify elements already established by qualifying records, but a permissible document does not itself cure an indispensable omitted charge or authorize judicial resolution of a new disputed enhancement fact. A lawful jury waiver permits judicial determination under the same reasonable-doubt standard and charging boundary.
+**Holding and operative rule:** Every historical fact about an adult predicate necessary to raise a binding federal floor or ceiling must be charged as federal law requires and proved beyond a reasonable doubt to a unanimous jury, unless personally admitted as an element under lawful charging and waiver procedures. A valid jury waiver permits judicial determination within the charge under the same proof standard. Silence does not admit the fact. The judge classifies established elements. A permissible record can neither enlarge the charge nor authorize a new judicial finding of an indispensable historical fact without lawful waiver.
 
 **Authority:** All nine Justices join Part II's application of the governing Gatewood and Booker rules and its remand. The statutory disagreement in Part I remains distinct from agreement that those existing rules control the sentencing court.
 
@@ -206,14 +206,14 @@ Booker retains the binding Guidelines in their lawful applications. The district
 #### Precedent Treatment
 
 - Taylor v. United States is extended to guilty pleas under broader burglary statutes through judicial records establishing the elements necessarily admitted; its conviction-centered method retains force.
-- United States v. Gatewood is applied directly to disputed adult predicates and the operative federal charging and admission record. Legal classification of established elements remains judicial.
+- United States v. Gatewood is applied directly to adult predicates and the operative federal charging and admission record. Legal classification of established elements remains judicial.
 - United States v. Angle and Harris v. United States preserve the equivalent treatment of increased maximums and mandatory minimums.
 - Almendarez-Torres v. United States supplies no surviving constitutional recidivism exception after Gatewood.
 - United States v. Booker governs resentencing through the retained binding Guidelines, lawful factfinding and existing sentencing provisions.
 
 #### Law After Decision
 
-ACCA qualification of a guilty plea under a broader burglary statute turns on conclusive judicial plea records establishing generic elements, with an express distinction between adopted facts and unadopted investigative accounts. The separate Gatewood requirements govern any indispensable disputed enhancement fact, and Booker supplies the ordinary binding sentencing framework on remand.
+ACCA qualification of a guilty plea under a broader burglary statute turns on conclusive judicial plea records establishing generic elements, with an express distinction between adopted facts and unadopted investigative accounts. The separate Gatewood requirements govern any indispensable enhancement fact, and Booker supplies the ordinary binding sentencing framework on remand.
 
 #### Separate Positions Relevant to the Decision
 

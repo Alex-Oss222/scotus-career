@@ -54,7 +54,7 @@ The five-Justice cause alternative supports only the first component's vacatur i
 
 ### I. The particular renewed method election defeats this gas objection
 
-**Holding and operative rule:** A prisoner who affirmatively selects lethal gas when injection is available as the statutory alternative and default, and reaffirms that selection after an express opportunity to choose injection, cannot obtain relief on this gas-method objection when injection is not challenged in the present proceeding. The Court treats that repeated choice as waiver of this particular objection, without holding that every capital punishment protection may be waived or that every selected punishment is constitutional.
+**Holding and operative rule:** A prisoner who affirmatively selects lethal gas when injection is available as the statutory alternative and default, and reaffirms that selection after an express opportunity to choose injection, cannot obtain relief on this gas-method objection when injection is not challenged in the present proceeding. The Court infers a knowing and voluntary relinquishment of this particular objection from the affirmative renewal of the election in the circumstances here. The State invoking waiver must establish that relinquishment. An election alone does not waive an objection to a materially different or previously undisclosed procedure. The Court decides neither the method's validity nor the waivability of other capital protections.
 
 **Authority:** Part I of the per curiam opinion is joined by O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. These seven agree on the same operative proposition, including the qualified present nonchallenge-to-injection premise; no fractured-opinion inference is needed.
 
@@ -179,7 +179,7 @@ The five-Justice cause ground independently supports injunction vacatur and lawf
 
 ### I. The particular renewed method election defeats this gas objection
 
-**Holding and operative rule:** A prisoner who affirmatively selects lethal gas when injection is available as the statutory alternative and default, and reaffirms that selection after an express opportunity to choose injection, cannot obtain relief on this gas-method objection when injection is not challenged in the present proceeding. The Court treats that repeated choice as waiver of this particular objection, without holding that every capital punishment protection may be waived or that every selected punishment is constitutional.
+**Holding and operative rule:** A prisoner who affirmatively selects lethal gas when injection is available as the statutory alternative and default, and reaffirms that selection after an express opportunity to choose injection, cannot obtain relief on this gas-method objection when injection is not challenged in the present proceeding. The Court infers a knowing and voluntary relinquishment of this particular objection from the affirmative renewal of the election in the circumstances here. The State invoking waiver must establish that relinquishment. An election alone does not waive an objection to a materially different or previously undisclosed procedure. The Court decides neither the method's validity nor the waivability of other capital protections.
 
 **Authority:** Part I of the per curiam opinion is joined by O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. These seven agree on the same operative proposition, including the qualified present nonchallenge-to-injection premise; no fractured-opinion inference is needed.
 

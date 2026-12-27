@@ -313,7 +313,7 @@ Justice Kennedy, joined by Justice Breyer, concurs in the federal disposition an
 
 ## Procedure After Action
 
-No. 13-632 is concluded with affirmance. In No. 13-735 Arizona may enforce a properly applicable, adequate and independent preservation rule and apply the consequent state standard to the established error. If the claim was preserved, Arizona must perform the review required by Chapman. If the error requires relief, any renewed effort to impose death requires a lawful new penalty proceeding. The guilt judgment remains in force.
+No. 13-632 is concluded with affirmance. In No. 13-735 Arizona may enforce a properly applicable, adequate and independent preservation rule and apply the consequent state standard to the established error. If the claim was preserved, Arizona must perform the review required by Chapman. The vacated sentence cannot be enforced. If an adequate independent state ground or a proper effect determination defeats relief, Arizona may reenter a lawful sentence on the existing record as state law permits. If the error requires relief, any renewed effort to impose death requires a lawful new penalty proceeding. The guilt judgment remains in force.
 
 ## Source Notes
 

@@ -9,7 +9,7 @@ Argued January 14, 2013. All nine participated at argument and decision, with a 
 
 ## Chief Justice’s position
 
-Stone-Zsela applies Harris to the preserved objection. The Government must establish harmlessness on the actual record. The five-year consecutive floor governs a fresh sentencing hearing on this count only. The judge may consider supported facts within the authorized range, including facts capable of supporting a discretionary term of seven years. The Chief joins the rule and remedy in full. No fallback.
+Stone-Zsela applies Harris to the preserved objection. The Government must establish harmlessness on the actual record. The five-year consecutive floor governs a fresh sentencing hearing on this count only. The judge may consider supported facts only within the limits that independent lawful authority sets. The Chief joins the rule and remedy in full. No fallback.
 
 ## Decision, joinder and assignment
 
@@ -23,9 +23,9 @@ All nine Justices join Scalia’s opinion.
 
 **The special verdict fixes the statutory floor.** A fact about the charged offense that raises the minimum punishment must receive the protections of an element. In a federal prosecution it must be charged as federal law requires and, unless the defendant validly admits it, proved beyond a reasonable doubt to the jury or to the judge sitting as factfinder after a valid jury waiver. Section 924(c)(1)(A)(i) requires five consecutive years for using or carrying a firearm during and in relation to the predicate crime. Subparagraph (ii) raises that floor to seven years for brandishing. This jury’s finding authorized the first floor.
 
-*Harris v. United States* applied the element rule to brandishing under this very provision. *Apprendi v. New Jersey* protects the jury’s role in fixing the lawful range of punishment, and *In re Winship* requires proof beyond a reasonable doubt of each element. Raising the least punishment the judge must impose changes what the verdict legally requires. The Government emphasizes that a sentence of seven years was available on the jury’s finding. That answers a different question. The judge could choose seven years on supported facts within the authorized range. The judge could not make seven years compulsory by finding brandishing at sentencing.
+*Harris v. United States* applied the element rule to brandishing under this very provision. *Apprendi v. New Jersey* protects the jury’s role in fixing the lawful range of punishment, and *In re Winship* requires proof beyond a reasonable doubt of each element. Raising the least punishment the judge must impose changes what the verdict legally requires. The Government emphasizes that a sentence of seven years was available on the jury’s finding. That answers a different question. Even if a separate lawful route to seven years existed, its availability would not prove harmlessness. The judge could not make seven years compulsory by finding brandishing at sentencing.
 
-**The error requires a new sentencing decision.** Where the defendant preserved his objection to a judge-found enhancement, the Government must establish beyond a reasonable doubt that the error did not contribute to the sentence. *Neder v. United States* and *Washington v. Recuenco* permit harmless-error review of an omitted element. The jury’s verdict established use or carriage, which does not necessarily establish brandishing. The special verdict left the judge free to consider the underlying conduct in selecting a discretionary term. The judge instead applied seven years as the minimum, and the record does not establish that he independently selected the same punishment. A fresh exercise of discretion from the lawful floor is required.
+**The error requires a new sentencing decision.** Where the defendant preserved his objection to a judge-found enhancement, the Government must establish beyond a reasonable doubt that the error did not contribute to the sentence. *Neder v. United States* and *Washington v. Recuenco* permit harmless-error review of an omitted element. The jury’s verdict established use or carriage, which does not necessarily establish brandishing. Supported conduct may guide a choice only within the limits that independent lawful authority sets. The judge instead applied seven years as the minimum, and the record does not establish that he independently selected the same punishment. A fresh exercise of discretion from the lawful floor is required.
 
 ## Continuity, sources and validation
 
@@ -80,9 +80,9 @@ All nine Justices join Scalia’s opinion.
 
 **The special verdict fixes the statutory floor.** A fact about the charged offense that raises the minimum punishment must receive the protections of an element. In a federal prosecution it must be charged as federal law requires and, unless the defendant validly admits it, proved beyond a reasonable doubt to the jury or to the judge sitting as factfinder after a valid jury waiver. Section 924(c)(1)(A)(i) requires five consecutive years for using or carrying a firearm during and in relation to the predicate crime. Subparagraph (ii) raises that floor to seven years for brandishing. This jury’s finding authorized the first floor.
 
-*Harris v. United States* applied the element rule to brandishing under this very provision. *Apprendi v. New Jersey* protects the jury’s role in fixing the lawful range of punishment, and *In re Winship* requires proof beyond a reasonable doubt of each element. Raising the least punishment the judge must impose changes what the verdict legally requires. The Government emphasizes that a sentence of seven years was available on the jury’s finding. That answers a different question. The judge could choose seven years on supported facts within the authorized range. The judge could not make seven years compulsory by finding brandishing at sentencing.
+*Harris v. United States* applied the element rule to brandishing under this very provision. *Apprendi v. New Jersey* protects the jury’s role in fixing the lawful range of punishment, and *In re Winship* requires proof beyond a reasonable doubt of each element. Raising the least punishment the judge must impose changes what the verdict legally requires. The Government emphasizes that a sentence of seven years was available on the jury’s finding. That answers a different question. Even if a separate lawful route to seven years existed, its availability would not prove harmlessness. The judge could not make seven years compulsory by finding brandishing at sentencing.
 
-**The error requires a new sentencing decision.** Where the defendant preserved his objection to a judge-found enhancement, the Government must establish beyond a reasonable doubt that the error did not contribute to the sentence. *Neder v. United States* and *Washington v. Recuenco* permit harmless-error review of an omitted element. The jury’s verdict established use or carriage, which does not necessarily establish brandishing. The special verdict left the judge free to consider the underlying conduct in selecting a discretionary term. The judge instead applied seven years as the minimum, and the record does not establish that he independently selected the same punishment. A fresh exercise of discretion from the lawful floor is required.
+**The error requires a new sentencing decision.** Where the defendant preserved his objection to a judge-found enhancement, the Government must establish beyond a reasonable doubt that the error did not contribute to the sentence. *Neder v. United States* and *Washington v. Recuenco* permit harmless-error review of an omitted element. The jury’s verdict established use or carriage, which does not necessarily establish brandishing. Supported conduct may guide a choice only within the limits that independent lawful authority sets. The judge instead applied seven years as the minimum, and the record does not establish that he independently selected the same punishment. A fresh exercise of discretion from the lawful floor is required.
 
 ## Precedent Treatment
 
@@ -92,7 +92,7 @@ All nine Justices join Scalia’s opinion.
 
 ## Law After Decision
 
-Harris continues to govern the five- and seven-year statutory floors. A judicial finding can inform a discretionary term within the verdict-authorized range. A sentencing court must distinguish that choice from enforcement of a higher compulsory minimum.
+Harris continues to govern the five- and seven-year statutory floors. A judicial finding can guide a choice only within the limits that independent lawful authority sets. A sentencing court must distinguish that choice from enforcement of a higher compulsory minimum.
 
 ## Separate Writings
 
@@ -100,7 +100,7 @@ No separate opinion.
 
 ## Procedure After Action
 
-The case returns for a new hearing on the consecutive firearm sentence.
+The case returns for a new hearing on the consecutive firearm sentence. Resentencing begins from the five-year consecutive statutory minimum. Under §2K2.4(b) that minimum is the guideline sentence unless subsection (c) governs. An increase requires independent lawful authority, including compliance with binding-range proof and applicable departure and remand requirements.
 
 ## Source Notes
 

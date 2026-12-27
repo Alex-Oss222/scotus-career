@@ -532,7 +532,7 @@ Impaired driving endangers other road users. Even assuming a comparable degree o
 - *James v. United States* remains controlling for attempted burglary of a Florida dwelling. An overt act directed at entry and the resulting confrontation risk furnish a close analogue to completed burglary.
 - *Leocal v. Ashcroft* distinguished accident from active use of force under a different statute. Its analysis illuminates the character of ordinary DUI, while § 924(e)’s text supplies the governing comparison here.
 - *Shepard v. United States* limits the records that may establish the offense admitted in a prior plea. Sentencing cannot turn on a reconstruction of the driving incidents.
-- *United States v. Gatewood* requires a verdict or valid admission on a charged, disputed historical fact indispensable to increasing the authorized range. Classification of these established offenses is a question of law.
+- *United States v. Gatewood* requires a verdict or valid admission on any historical fact essential to an increased binding range, subject to lawful waiver, with proof beyond a reasonable doubt still required after jury waiver. Classification of these established offenses is a question of law.
 
 #### Law After Decision
 
@@ -586,14 +586,14 @@ All nine Justices hold that 21 U.S.C. § 802(44) supplies the entire meaning of 
 
 Section 841 uses the very phrase Congress defined. Section 802(44) refers to an offense and supplies both the subject of the prohibition and the punishment threshold. *Colautti v. Franklin* recognizes the ordinary force of a complete statutory definition. Applying § 802(13) as well would add a state or federal felony-classification condition that § 802(44) omits. It would make federal exposure depend on local terminology and leave the express provision for foreign offenses difficult to apply. Section 802(13) continues to govern the separate word felony. The 1994 amendment replaced a classification based on local law with a measure of authorized imprisonment. The caption describing a conforming amendment cannot undo that change in the enacted words. Under *Bifulco*, lenity operates after the usual interpretive tools have left substantial doubt. The text and structure resolve the issue here.
 
-South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
+South Carolina’s prohibition on possession of cocaine falls within the specified class and authorized two years’ imprisonment. Under *James*, the legal classification of this established conviction was for the sentencing court. On the predicate as presented for classification, the applicable minimum rose from ten to twenty years. The Court decides no separate challenge to charging, admission or proof. Lack of dispute alone does not establish a predicate as an element. South Carolina’s misdemeanor label therefore gives Burgess no right to resentencing.
 
 #### Precedent Treatment
 
 - *Colautti v. Franklin* supplies the rule that an enacted definition ordinarily governs the term Congress defined.
 - *Bifulco v. United States* places lenity after consideration of the statute’s meaning. Its rule leaves no occasion for lenity where Congress answered the question.
 - *James v. United States* permits a sentencing court to classify a legally established conviction by reference to the offense and its statutory elements.
-- *United States v. Gatewood* preserves the charging and proof requirements for genuinely disputed facts indispensable to an increased range. The facts establishing Burgess’s prior offense and its authorized penalty were undisputed.
+- *United States v. Gatewood* preserves the charging and proof requirements for all facts indispensable to an increased range. No separate challenge to charging, admission or proof is decided here.
 
 #### Law After Decision
 

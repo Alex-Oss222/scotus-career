@@ -109,7 +109,7 @@ Stevens delivered the opinion of the Court, in which Stone-Zsela, O'Connor, Scal
 
 ### I. Nonpayment imprisonment requires the means and alternatives inquiry
 
-**Holding and operative rule:** Before imprisoning a person because fines or costs remain unpaid, the tribunal must determine the reasons for nonpayment and distinguish willful refusal or inadequate bona fide efforts from inability despite those efforts. When inability persists despite bona fide efforts, imprisonment requires consideration of lawful alternatives and a determination that they are inadequate to serve the lawful purposes of punishment.
+**Holding and operative rule:** Before imprisoning a person because fines or costs remain unpaid, the tribunal must determine the reasons for nonpayment and distinguish willful refusal or inadequate bona fide efforts from inability despite those efforts. If inability persists despite those efforts, the court may consider otherwise authorized confinement only after finding lawful alternatives inadequate to serve legitimate punishment purposes. That finding supplies no independent custody authority. Poverty cannot extend a statutory maximum or automatically convert a fine into jail.
 
 **Authority:** The unanimous opinion of the Court; all nine Justices directly join this proposition and its explanation.
 

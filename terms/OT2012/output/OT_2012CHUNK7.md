@@ -48,13 +48,13 @@ A fact about the charged offense that raises the minimum punishment must receive
 
 *Harris v. United States* applied the element rule to brandishing under this very provision. *Apprendi v. New Jersey* protects the jury’s role in fixing the lawful range of punishment, and *In re Winship* requires proof beyond a reasonable doubt of each element.
 
-Raising the least punishment the judge must impose changes what the verdict legally requires. The Government emphasizes that a sentence of seven years was available on the jury’s finding. That answers a different question. The judge could choose seven years on supported facts within the authorized range. The judge could not make seven years compulsory by finding brandishing at sentencing.
+Raising the least punishment the judge must impose changes what the verdict legally requires. The Government emphasizes that a sentence of seven years was available on the jury’s finding. That answers a different question. Even if a separate lawful route to seven years existed, its availability would not prove harmlessness. The judge could not make seven years compulsory by finding brandishing at sentencing.
 
 ##### The error requires a new sentencing decision.
 
 Where the defendant preserved his objection to a judge-found enhancement, the Government must establish beyond a reasonable doubt that the error did not contribute to the sentence. *Neder v. United States* and *Washington v. Recuenco* permit harmless-error review of an omitted element.
 
-The jury’s verdict established use or carriage, which does not necessarily establish brandishing. The special verdict left the judge free to consider the underlying conduct in selecting a discretionary term. The judge instead applied seven years as the minimum, and the record does not establish that he independently selected the same punishment. A fresh exercise of discretion from the lawful floor is required.
+The jury’s verdict established use or carriage, which does not necessarily establish brandishing. Supported conduct may guide a choice only within the limits that independent lawful authority sets. The judge instead applied seven years as the minimum, and the record does not establish that he independently selected the same punishment. A fresh exercise of discretion from the lawful floor is required.
 
 #### Precedent Treatment
 
@@ -66,11 +66,11 @@ The jury’s verdict established use or carriage, which does not necessarily est
 
 #### Law After Decision
 
-Harris continues to govern the five- and seven-year statutory floors. A judicial finding can inform a discretionary term within the verdict-authorized range. A sentencing court must distinguish that choice from enforcement of a higher compulsory minimum.
+Harris continues to govern the five- and seven-year statutory floors. A judicial finding can guide a choice only within the limits that independent lawful authority sets. A sentencing court must distinguish that choice from enforcement of a higher compulsory minimum.
 
 #### Mandate, Remedy, and Stage
 
-The convictions stand. The case returns to the District Court for a new sentencing hearing on the firearm count. The District Court must sentence Alleyne anew from the five-year consecutive minimum.
+The convictions stand. The case returns to the District Court for a new sentencing hearing on the firearm count. The District Court must sentence Alleyne anew from the five-year consecutive statutory minimum. Under §2K2.4(b) that minimum is the guideline sentence unless subsection (c) governs. An increase requires independent lawful authority, including compliance with binding-range proof and applicable departure and remand requirements.
 
 **Source Notes**
 
@@ -528,12 +528,12 @@ The United States argues that the plea proceeding reliably identifies the nature
 
 ##### What sentence may the court impose?
 
-All nine Justices direct resentencing within the binding range authorized by the firearm conviction and any lawfully established qualifying predicates, subject to authorized departures. Under *United States v. Gatewood* and Part II of Shepard, a disputed fact necessary to increase a federal sentencing floor or ceiling must be charged as federal law requires and found by a unanimous jury beyond a reasonable doubt, validly admitted as an element with the required waivers, or proved to the judge beyond a reasonable doubt after a lawful jury waiver. The judge classifies the elements thus established. An earlier state plea does not waive these federal protections. The mandate excludes this conviction as enumerated burglary.
+All nine Justices direct resentencing within the binding range authorized by the firearm conviction and any lawfully established qualifying predicates, subject to authorized departures. Under *United States v. Gatewood* and Part II of Shepard, every historical predicate fact needed to raise the federal sentencing floor or ceiling must be charged as federal law requires and proved beyond a reasonable doubt to a unanimous jury, validly admitted as an element with the necessary waivers, or proved to that standard to the judge after a lawful jury waiver. The judge classifies the elements thus established. An earlier state plea does not waive these federal protections. The mandate excludes this conviction as enumerated burglary.
 
 #### Precedent Treatment
 
 - *Taylor v. United States* supplies the elements of generic burglary and the method of comparing convictions with those elements.
-- *Shepard v. United States* limits the use of plea records to matters necessarily established and separately governs federal proof of a disputed predicate. The Court clarifies that even an authorized document cannot supply an element absent from the statute.
+- *Shepard v. United States* limits the use of plea records to matters necessarily established and separately governs federal proof of every indispensable predicate fact. The Court clarifies that even an authorized document cannot supply an element absent from the statute.
 - *Johnson v. United States* requires classification on the elements established when the record does not identify a narrower alternative.
 - *United States v. Gatewood* requires federal element protections for facts necessary to increase punishment on account of a prior conviction.
 - *United States v. Booker* and *Peugh v. United States* preserve binding Guidelines ranges based on lawfully established facts and lawful departure authority.

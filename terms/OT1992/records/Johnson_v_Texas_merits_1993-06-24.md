@@ -99,7 +99,7 @@ Stone assigns O’Connor from the five-Justice reversal coalition. Her own Penry
 
 #### Direct review permits the necessary sentence correction
 
-**Holding and operative rule:** Because this is direct review of the preserved mitigation claim, Teague does not bar relief. The death sentence must be reversed for an effective sentencing vehicle permitting the material youth mitigation to affect punishment without a false answer to a factual special issue; Texas may provide adequate capital resentencing or a lawful noncapital sentence, while the guilt judgment remains intact.
+**Holding and operative rule:** This preserved claim is on direct review. Texas has not proved beyond a reasonable doubt that the restriction made no contribution to death. The findings of deliberateness and danger left the jury no lawful answer expressing diminished blame from youth. The death sentence must be reversed for an effective sentencing vehicle permitting the material youth mitigation to affect punishment without a false answer to a factual special issue; Texas may provide adequate capital resentencing or a lawful noncapital sentence, while the guilt judgment remains intact.
 
 **Authority:** O’Connor’s Opinion of the Court, Direct review permits the necessary sentence correction portion; Stone-Zsela, Blackmun, Stevens, O’Connor, Souter (5 Justices). Direct proposition-level majority; no Marks aggregation.
 

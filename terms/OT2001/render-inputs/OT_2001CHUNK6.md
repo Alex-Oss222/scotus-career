@@ -867,7 +867,7 @@ Amtrak and the partial dissent emphasize that an employee could have sued after 
 
 The connection must be established, not assumed from the allegation list. The kind and persistence of conduct, participants and a material interruption inform whether one environment continued; these are contextual considerations rather than a mandatory exclusive checklist. An empty interval is not automatically dispositive, but a change ending the environment prevents a later incident from reviving it. A discrete personnel decision does not become timely merely because it also supplies evidence of hostility.
 
-The claim remains subject to proof of the substantive environment, protected-status causation and employer attribution under the governing actual-aid rules. The two-year backpay ceiling and traditional equitable defenses remain distinct. On remand the courts must determine continuity and the evidentiary consequences under this rule; the present record does not establish that every alleged event belonged to one practice.
+The claimant must still establish protected-status causation, actionable hostile conditions under Harris and a supported basis for employer attribution. Material aid from delegated power is required only on the actual-authority theory. The two-year backpay ceiling and traditional equitable defenses remain distinct. On remand the courts must determine continuity and the evidentiary consequences under this rule; the present record does not establish that every alleged event belonged to one practice.
 
 **Precedent treatment:** Harris and Oncale supply the collective substantive practice; Rotella is distinguished; the existing Andrade, Faragher and Harrison attribution rules remain separate and unchanged.
 

@@ -53,7 +53,7 @@ O'CONNOR, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., a
 
 ##### Originality in an arrangement of familiar material
 
-**Holding and operative rule:** An independently created selection, coordination or arrangement of familiar elements is protected to the extent of its original contribution when it possesses at least minimal creativity, without any novelty requirement or ownership of the alphabet, isolated colors, familiar symbols or generic formats. A certificate of registration completed before or within five years after first publication supplies rebuttable initial evidence of validity and its stated facts; a later certificate receives the weight the court assigns.
+**Holding and operative rule:** An independently created selection, coordination or arrangement of familiar elements is protected to the extent of its original contribution when it possesses at least minimal creativity, without any novelty requirement or ownership of the alphabet, isolated colors, familiar symbols or generic formats. A certificate is prima facie evidence of validity and the facts stated if the registration was made before or within five years after first publication. For a registration made later, the court determines the certificate's evidentiary weight.
 
 **Authority:** O'Connor's opinion of the Court, joined in full by Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer; all nine Justices adopt this holding, the following similarity rule, and the remedial instructions.
 

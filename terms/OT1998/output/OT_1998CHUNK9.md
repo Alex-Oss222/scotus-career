@@ -469,7 +469,7 @@ A judgment cannot extinguish an absent pilot's individual ADEA claim merely beca
 
 ##### ADEA collective-action participation
 
-Section 626(b)'s incorporation of §216(b) requires an employee's written consent before that employee becomes a party plaintiff to an ADEA collective action. An ordinary opt-out class analogy cannot treat these pilots as earlier party plaintiffs without that consent.
+Under §626(b) and incorporated §216(b), an employee joins an ADEA collective action as a party plaintiff only by giving written consent and having that consent filed in the court hearing the action. An opt-out analogy cannot make these pilots parties without that filing.
 
 **Authority:** The Court's statutory ruling controls through the eight Associate Justices identified above; Stone-Zsela does not join this distinct ground.
 

@@ -270,7 +270,7 @@ A Rule 68 offer of complete monetary relief that expires without acceptance, pay
 
 ##### Proceedings under §216(b)
 
-An employee with a live claim may pursue it and ask the district court to authorize appropriate notice. Another employee becomes a party only by filing written consent. *Tice* gives effect to that statutory choice. As *Smith v. Bayer* and *Standard Fire* illustrate in the class context, a proposal to represent others gives the named claimant no power to bind them. Notice facilitates joinder. It does not itself create an independent collective entity or adjudicate an absent employee’s wages. Here no one had filed consent. Symczyk’s own claim sustains jurisdiction, so the Court has no occasion to apply relation back to an actually extinguished claim.
+An employee with a live claim may pursue it and ask the district court to authorize appropriate notice. Another employee becomes a party only by filing written consent. *Tice* gives effect to that statutory choice. Nothing in this decision exempts a named claimant in an FLSA collective action from §256’s commencement provisions. The Court decides no dispute about the sufficiency or timing of consent. As *Smith v. Bayer* and *Standard Fire* illustrate in the class context, a proposal to represent others gives the named claimant no power to bind them. Notice facilitates joinder. It does not itself create an independent collective entity or adjudicate an absent employee’s wages. Here no one had filed consent. Symczyk’s own claim sustains jurisdiction, so the Court has no occasion to apply relation back to an actually extinguished claim.
 
 #### Precedent Treatment
 

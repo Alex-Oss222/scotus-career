@@ -730,7 +730,7 @@ Stone-Zsela, Kennedy, Souter, Breyer and Roberts hold that this offense qualifie
 
 ##### Legal classification of the admitted conviction
 
-The same five hold that a sentencing judge classifies the legal elements of a charged and admitted prior conviction. Under *Shepard* and *Gatewood*, a genuinely disputed fact indispensable to a higher range must be charged and established by verdict or valid admission. The judge may not reconstruct the underlying events from police reports to supply such a fact. James admitted the charged Florida dwelling conviction together with the other identified felonies. Classifying that defined offense required no finding about where he stood or whom he encountered. A facial vagueness challenge, the other predicate and the commerce challenges to § 922(g) were outside the grant.
+The same five hold that a sentencing judge classifies the legal elements of a charged and admitted prior conviction. Under *Shepard* and *Gatewood*, an indispensable historical fact requires a proper federal charge and unanimous jury proof beyond a reasonable doubt, a valid personal element admission with the requisite waivers, or judicial proof to the same standard on a lawful jury waiver. Failure to object alone is no admission. The judge may not reconstruct the underlying events from police reports to supply such a fact. James admitted the charged Florida dwelling conviction together with the other identified felonies. Classifying that defined offense required no finding about where he stood or whom he encountered. A facial vagueness challenge, the other predicate and the commerce challenges to § 922(g) were outside the grant.
 
 #### Precedent Treatment
 
@@ -738,7 +738,7 @@ The same five hold that a sentencing judge classifies the legal elements of a ch
 
 *Shepard v. United States*, 544 U.S. 13. Its limits on plea records preserve the difference between legal classification of admitted elements and judicial reconstruction of earlier conduct.
 
-*United States v. Gatewood*. Its charging and proof rule governs disputed facts indispensable to an enhanced range. James admitted the pertinent offense.
+*United States v. Gatewood*. Its charging and proof rule governs facts indispensable to an enhanced range. James admitted the pertinent offense.
 
 *Jones v. State*, 608 So. 2d 797, and *State v. Hamilton*, 660 So. 2d 1038. Florida law supplies the directed overt act and enclosed-curtilage limits, respectively.
 

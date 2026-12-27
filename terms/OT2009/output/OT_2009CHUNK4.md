@@ -686,7 +686,7 @@ KENNEDY, J., delivered the opinion of the Court in both cases. SCALIA, J., and S
 
 A federal judge may fix the federal term and recommend how it should be served. The judge may not order that term to run consecutively to a state sentence that has yet to be imposed. The five Justices joining Part I so hold.
 
-Section 3584(a) gives a sentencing court power to coordinate terms when it imposes multiple terms at the same time or when the defendant is already subject to an undischarged term of imprisonment. Even in those circumstances it bars consecutive terms for an attempt and the offense that was the sole objective of the attempt. Terms imposed together run concurrently unless a court orders or a statute mandates otherwise. Terms imposed at different times run consecutively unless a court orders concurrency.
+Section 3584(a) gives a sentencing court power to coordinate terms when it imposes multiple terms at the same time or when the defendant is already subject to an undischarged term of imprisonment. Even in those circumstances it bars consecutive terms for an attempt and the offense that was the sole objective of the attempt. Terms imposed together run concurrently unless a court orders or a statute mandates otherwise. The different-time default applies when the defendant is already subject to an undischarged term at federal sentencing. Mere silence as to an unissued state term supplies no statutory presumption of consecutive service in later designation review.
 
 These defaults explain what happens without a contrary order within the statutory scheme. They do not supply an additional occasion to make a binding order. Section 3584(b) directs the court to consider the § 3553(a) sentencing factors when exercising the authorized choice.
 

@@ -467,7 +467,7 @@ But once they agree the two sides genuinely balance, the statute commands death.
 
 *Buchanan* requires an effective opportunity to give mitigating evidence its independent significance for culpability. *Tuilaepa* and *Harris* leave States considerable discretion over the form of weighing, including the freedom to dispense with numerical weights. Neither makes an inconclusive balance an affirmative choice of death.
 
-The defect is in the command governing every jury to which it applies. Its validity does not depend on showing that Marsh’s first jury actually found equality. The rule governs the selection of punishment and leaves the burden on guilt and the proof of eligibility intact.
+The defect is in the command governing every jury to which it applies. The independent new-trial order entitles Marsh to a lawful charge without proving an earlier tie. The Court does not decide the remedial effect of that defect on a still-standing sentence. The rule governs the selection of punishment and leaves the burden on guilt and the proof of eligibility intact.
 
 #### Precedent Treatment
 
