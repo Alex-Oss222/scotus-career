@@ -4,7 +4,7 @@ The [case index](../case-list.md) schedules **83 events on 40 dates** in seven c
 
 ## Scheduled inventory
 
-Rows 1–10 are complete through January 10, 2017. Rows 11–82 remain open for merits review, including summary review where applicable. Row 83 combines petitions and interim applications in one listed MERITS event. The 13 captions ending in ` +` are the grants in [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up). Each is already granted for merits review. Its docket cell identifies the case below and its assigned date schedules review here. The other 70 dates follow the historical calendar. Category, event type and “per curiam” in a caption serve only to schedule the event. They determine no form of decision, participation, division, vote or result.
+Rows 1–20 are complete through March 6, 2017. Rows 21–82 remain open for merits review, including summary review where applicable. Row 83 combines petitions and interim applications in one listed MERITS event. The 13 captions ending in ` +` are the grants in [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up). Each is already granted for merits review. Its docket cell identifies the case below and its assigned date schedules review here. The other 70 dates follow the historical calendar. Category, event type and “per curiam” in a caption serve only to schedule the event. They determine no form of decision, participation, division, vote or result.
 
 **Entering law for every row.** Use the opening law as changed by effective authority before that event date. All rows with the same date form one group and share the baseline preceding it, even across chunks. Apply the group’s decisions together only to later dates. No express same-day dependency is supplied.
 
@@ -23,16 +23,16 @@ Rows 1–10 are complete through January 10, 2017. Rows 11–82 remain open for 
 | 2016-12-12 | OT_2016CHUNK1 | Shaw v. United States | 15-5991 | MERITS | Merits decision (historical date) | Completed: shaw-v-united-states_merits_2016-12-12.md | 8 | Criminal law: bank fraud and property interests |
 | 2017-01-09 | OT_2016CHUNK1 | White v. Pauly (per curiam) | 16-67 | MERITS | Per curiam decision (historical date) | Completed: white-v-pauly_merits_2017-01-09.md | 9 | Civil rights: qualified immunity and use of force |
 | 2017-01-10 | OT_2016CHUNK1 | Hunter v. Social Security Administration + | 11th Cir. 15-12625; 808 F.3d 818 | MERITS | Merits decision (supplied simulated date) | Completed: hunter-v-social-security-administration_merits_2017-01-10.md | 10 | Social Security: later disability award and sentence-six remand |
-| 2017-01-18 | OT_2016CHUNK2 | Lightfoot v. Cendant Mortgage Corp. | 14-1055 | MERITS | Merits decision (historical date) | Open | 11 | Federal courts: Fannie Mae charter and jurisdiction |
-| 2017-01-23 | OT_2016CHUNK2 | Home Care Association of America v. Weil + | D.C. Cir. 15-5018; 799 F.3d 1084 | MERITS | Merits decision (supplied simulated date) | Open | 12 | Labor law: domestic-service exemptions and agency rulemaking |
-| 2017-02-22 | OT_2016CHUNK2 | Fry v. Napoleon Community Schools | 15-497 | MERITS | Merits decision (historical date) | Open | 13 | Education and disability: IDEA administrative exhaustion |
-| 2017-02-22 | OT_2016CHUNK2 | Life Technologies Corp. v. Promega Corp. | 14-1538 | MERITS | Merits decision (historical date) | Open | 14 | Patent law: export of component and extraterritorial infringement |
-| 2017-02-22 | OT_2016CHUNK2 | Buck v. Davis | 15-8049 | MERITS | Merits decision (historical date) | Open | 15 | Habeas and capital sentencing: racial testimony and Rule 60(b) |
-| 2017-02-27 | OT_2016CHUNK2 | Mech v. School Board of Palm Beach County + | 11th Cir. 15-10778; 806 F.3d 1070 | MERITS | Merits decision (supplied simulated date) | Open | 16 | First Amendment: school sponsorship and government speech |
-| 2017-03-01 | OT_2016CHUNK2 | Bethune-Hill v. Virginia State Board of Elections | 15-680 | MERITS | Merits decision (historical date) | Open | 17 | Election law: racial district design |
-| 2017-03-06 | OT_2016CHUNK2 | Beckles v. United States | 15-8544 | MERITS | Merits decision (historical date) | Open | 18 | Sentencing: Guidelines and vagueness |
-| 2017-03-06 | OT_2016CHUNK2 | Peña-Rodriguez v. Colorado | 15-606 | MERITS | Merits decision (historical date) | Open | 19 | Criminal procedure: jury secrecy and racial bias |
-| 2017-03-06 | OT_2016CHUNK2 | Rippo v. Baker (per curiam) | 16-6316 | MERITS | Per curiam decision (historical date) | Open | 20 | Due process: judicial disqualification |
+| 2017-01-18 | OT_2016CHUNK2 | Lightfoot v. Cendant Mortgage Corp. | 14-1055 | MERITS | Merits decision (historical date) | Completed: lightfoot-v-cendant-mortgage-corp_merits_2017-01-18.md | 11 | Federal courts: Fannie Mae charter and jurisdiction |
+| 2017-01-23 | OT_2016CHUNK2 | Home Care Association of America v. Weil + | D.C. Cir. 15-5018; 799 F.3d 1084 | MERITS | Merits decision (supplied simulated date) | Completed: home-care-association-of-america-v-weil_merits_2017-01-23.md | 12 | Labor law: domestic-service exemptions and agency rulemaking |
+| 2017-02-22 | OT_2016CHUNK2 | Fry v. Napoleon Community Schools | 15-497 | MERITS | Merits decision (historical date) | Completed: fry-v-napoleon-community-schools_merits_2017-02-22.md | 13 | Education and disability: IDEA administrative exhaustion |
+| 2017-02-22 | OT_2016CHUNK2 | Life Technologies Corp. v. Promega Corp. | 14-1538 | MERITS | Merits decision (historical date) | Completed: life-technologies-corp-v-promega-corp_merits_2017-02-22.md | 14 | Patent law: export of component and extraterritorial infringement |
+| 2017-02-22 | OT_2016CHUNK2 | Buck v. Davis | 15-8049 | MERITS | Merits decision (historical date) | Completed: buck-v-davis_merits_2017-02-22.md | 15 | Habeas and capital sentencing: racial testimony and Rule 60(b) |
+| 2017-02-27 | OT_2016CHUNK2 | Mech v. School Board of Palm Beach County + | 11th Cir. 15-10778; 806 F.3d 1070 | MERITS | Merits decision (supplied simulated date) | Completed: mech-v-school-board-of-palm-beach-county_merits_2017-02-27.md | 16 | First Amendment: school sponsorship and government speech |
+| 2017-03-01 | OT_2016CHUNK2 | Bethune-Hill v. Virginia State Board of Elections | 15-680 | MERITS | Merits decision (historical date) | Completed: bethune-hill-v-virginia-state-board-of-elections_merits_2017-03-01.md | 17 | Election law: racial district design |
+| 2017-03-06 | OT_2016CHUNK2 | Beckles v. United States | 15-8544 | MERITS | Merits decision (historical date) | Completed: beckles-v-united-states_merits_2017-03-06.md | 18 | Sentencing: Guidelines and vagueness |
+| 2017-03-06 | OT_2016CHUNK2 | Peña-Rodriguez v. Colorado | 15-606 | MERITS | Merits decision (historical date) | Completed: pena-rodriguez-v-colorado_merits_2017-03-06.md | 19 | Criminal procedure: jury secrecy and racial bias |
+| 2017-03-06 | OT_2016CHUNK2 | Rippo v. Baker (per curiam) | 16-6316 | MERITS | Per curiam decision (historical date) | Completed: rippo-v-baker_merits_2017-03-06.md | 20 | Due process: judicial disqualification |
 | 2017-03-21 | OT_2016CHUNK3 | Manuel v. City of Joliet | 14-9496 | MERITS | Merits decision (historical date) | Open | 21 | Fourth Amendment: detention after legal process |
 | 2017-03-21 | OT_2016CHUNK3 | SCA Hygiene Products Aktiebolag v. First Quality Baby Products, LLC | 15-927 | MERITS | Merits decision (historical date) | Open | 22 | Patent law: laches and damages period |
 | 2017-03-21 | OT_2016CHUNK3 | National Labor Relations Board v. SW General, Inc. | 15-1251 | MERITS | Merits decision (historical date) | Open | 23 | Administrative law: acting officers and FVRA |
@@ -123,7 +123,8 @@ Standing State §4 carries these 12 matters separately. Each remains open at the
 Apply Engine §6 at argument or submission and again at decision. No case-specific exclusion is established at opening.
 
 - **Every OT2016 matter.** At neutral preflight apply the Part II screen in `foundation/KRUGER_PROFILE.md` for Justice Kruger’s earlier representative work.
-- **18 · Beckles v. United States** (2017-03-06). Establish Justice Kagan’s participation. The historical note of nonparticipation alone establishes no exclusion here.
+- **14 · Life Technologies** (2017-02-22). Roberts participated at argument and did not participate at decision. The financial interest in the corporate parent was identified after argument.
+- **18 · Beckles** (2017-03-06). Kagan did not participate at either milestone. The earlier attorney listing in No. 09-5482 concerns this sentence. Both participation findings are case-specific.
 - **32 · The Gillette Co. v. Franchise Tax Board** (2017-04-17) and **66 · Bristol-Myers Squibb Co. v. Superior Court of California, San Francisco County** (2017-06-19). For each case, check the California Supreme Court docket during Justice Kruger’s service there beginning January 5, 2015, before her September 21, 2015 federal oath. Establish what the court did during that interval and whether she took part. The state judgments of December 31, 2015 and August 29, 2016, respectively, do not resolve those questions.
 - **69 · Ziglar v. Abbasi** (2017-06-19). Establish participation separately for Justices Sotomayor and Kagan. Their historical nonparticipation supplies no finding or reason here.
 
@@ -131,7 +132,6 @@ Apply Engine §6 at argument or submission and again at decision. No case-specif
 
 Reconcile each later matter against the effective decisions and verified procedure then available. These are checks for Run. A related question alone creates no dependency. A separate docket mentioned here adds no scheduled event.
 
-- **19 · Peña-Rodriguez** (2017-03-06). Distinguish the juror issue from the sentencing evidence and collateral posture in *Buck* (15).
 - **21 · Manuel** (2017-03-21). Check *White* (9) if personal immunity becomes material.
 - **26 · Endrew F.** (2017-03-22). Keep the exhaustion question in *Fry* (13) distinct from the adequacy of the education program.
 - **28 · Moore** (2017-03-28). Distinguish *Bosse* (1) on victim impact from eligibility for a capital sentence.
