@@ -460,13 +460,14 @@ Argued October 12, 2010. Eight Justices participated at argument and decision. O
 
 #### Opinions
 
-ROBERTS, J., delivered the opinion of the Court, in which SCALIA, KENNEDY, THOMAS, BREYER, and SOTOMAYOR, JJ., joined in full, and in which STONE-ZSELA, C. J., joined in part. GINSBURG, J., filed an opinion concurring in the judgment.
+ROBERTS, J., delivered the opinion of the Court, in which KENNEDY, BREYER, and SOTOMAYOR, JJ., joined in full, in which SCALIA and THOMAS, JJ., joined in all but the direction on an earlier related state decision, and in which STONE-ZSELA, C. J., joined in part. GINSBURG, J., filed an opinion concurring in the judgment.
 
 | Writing or portion | Agreement | Relationship to judgment |
 |---|---|---|
-| Summary state order and standard of review | The Chief Justice and the six Justices joining the full opinion | Review under §2254(d) of the unexplained denial. |
+| Summary state order and standard of review | The Chief Justice, Roberts, Scalia, Kennedy, Thomas, Breyer and Sotomayor | Review under §2254(d) of the unexplained denial. |
+| Earlier related state decision | The Chief Justice, Roberts, Kennedy, Breyer and Sotomayor | Attribution of earlier reasons; not necessary to the judgment. |
 | Prejudice | The same seven Justices | Independently sufficient ground for reversal. California could reasonably reject the claim for lack of prejudice. |
-| Performance | The six Justices joining the full opinion | Independently sufficient ground for reversal. California could reasonably find counsel’s preparation adequate. |
+| Performance | Roberts, Scalia, Kennedy, Thomas, Breyer and Sotomayor | Independently sufficient ground for reversal. California could reasonably find counsel’s preparation adequate. |
 | Ginsburg concurrence | Ginsburg alone | Judgment only, on independent constitutional review of prejudice. |
 
 #### Controlling Propositions and Authority
@@ -477,7 +478,9 @@ When a state court denies a properly presented federal claim without reasons, th
 
 Section 2254(d) governs a claim already adjudicated on the merits. As *Early v. Packer* explains, state compliance does not depend on citing this Court’s cases. The same principle permits a state court to decide without a written explanation or a choice between the two requirements of *Strickland*. *Ylst* gives significance to an earlier reasoned state disposition. *Cone* permits independent review when the state courts did not reach the claim.
 
-Under the unreasonable-application clause of §2254(d)(1), a federal court identifies arguments that supported or could support the result on the evidence before the state court. Under *Williams v. Taylor*, the question is whether any fair-minded jurist could defend the result on a legally sufficient ground under this Court’s holdings at the time. Federal disagreement on the underlying constitutional issue is insufficient. A legally supportable argument draws its facts from the state record.
+Where, as here, no earlier reasoned decision supplies the basis, a federal court applying §2254(d)(1)’s unreasonable-application clause identifies arguments that supported or could support the result on the evidence before the state court. Under *Williams v. Taylor*, the question is whether any fair-minded jurist could defend the result on a legally sufficient ground under this Court’s holdings at the time. Federal disagreement on the underlying constitutional issue is insufficient. A legally supportable argument draws its facts from the state record.
+
+Stone-Zsela, Kennedy, Breyer, Roberts and Sotomayor further state that when a later state merits denial is unexplained but an earlier related state decision supplies the reasons, the federal court ordinarily presumes that the later denial adopted them. A party may rebut that inference by showing a more probable different basis supported by the state record, applicable state procedure or other reliable evidence. The court examines the actual or thus-attributed independent grounds under §2254(d), not an invented explanation in place of available reasons. Scalia and Thomas do not join this statement, which is not necessary to the judgment.
 
 ##### Reasonableness of counsel’s preparation
 
@@ -503,7 +506,7 @@ A mixed sample could contain the victim’s blood, a possibility the defense had
 
 #### Law After Decision
 
-Federal courts apply a rebuttable merits presumption to the unexplained denial of a properly presented federal claim. If it stands, §2254(d)(1) requires testing lawful, record-supported grounds for the state result against this Court’s then-established holdings. In an ineffective-assistance case, a reasonable rejection on either performance or prejudice sustains the adjudication. Trial prejudice turns on the difference additional investigation could have made to the whole case.
+Federal courts apply a rebuttable merits presumption to the unexplained denial of a properly presented federal claim. If it stands, §2254(d)(1) requires testing the actual or attributed grounds of an earlier related state decision or, where no relevant reasoned decision supplies them, lawful, record-supported grounds for the state result against this Court’s then-established holdings. In an ineffective-assistance case, a reasonable rejection on either performance or prejudice sustains the adjudication. Trial prejudice turns on the difference additional investigation could have made to the whole case.
 
 #### Separate Positions
 

@@ -918,13 +918,13 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 
 ##### Whether valid convictions and the absence of a traditional prior restraint suffice to sustain forfeiture of lawful expressive inventory
 
-**Holding:** Where obscenity predicates produce forfeiture of an expressive enterprise and removal of lawful inventory, the judgment sustaining that forfeiture cannot rest solely on the existence of valid convictions and the absence of a traditional prior restraint. The judgment must be vacated for an independent First Amendment examination of the challenged expressive burden, distinguishing the judicial forfeiture from subsequent administrative destruction and confining correction to a reviewable injury and available relief.
+**Holding:** Where obscenity predicates produce forfeiture of an expressive enterprise and removal of lawful inventory, the judgment sustaining that forfeiture cannot rest solely on the existence of valid convictions and the absence of a traditional prior restraint. The judgment must be vacated, distinguishing the judicial forfeiture from subsequent administrative destruction and confining correction to a reviewable injury and available relief. On remand the court must identify the statutory and proved nexus for each challenged class of assets, distinguish enforcement of ordinary forfeiture rules directed to property or proceeds linked to the adjudicated offenses from any additional penalty selecting protected works because of their expression, and independently examine any resulting First Amendment burden under the rules applicable to that selection. A protected book is not immune from an otherwise lawful neutral property sanction, but adjudication of an obscenity offense does not by itself establish a sufficient justification to confiscate other works because of their protected content.
 
 **Proposition-level authority:** Souter's Part II, joined by Stone-Zsela, Blackmun, Stevens, Kennedy; five Justices expressly adopt this limited rule and remand. Their separate positions do not establish a majority rule either categorically immunizing expressive inventory or adopting a comprehensive scrutiny framework for every postconviction forfeiture.
 
 **Limits and questions not reached:** The Court leaves the ultimate constitutional treatment of the distinct assets unresolved. Neither categorical immunity for expressive inventory nor a comprehensive scrutiny framework commands a majority. Judicial forfeiture, subsequent administrative destruction, statutory nexus, causation, reviewable injury and available relief remain distinct. The Court neither adopts a content-selection rationale from R.A.V. nor enlarges its entered overbreadth rule.
 
-**Operative remedy or transition:** Vacate the Eighth Circuit judgment insofar as it sustains the challenged forfeiture without independent First Amendment examination, and remand. The lower court must address statutory nexus and reviewable injury attributable to the judgment, distinguishing subsequent administrative destruction. Relief remains confined to what this appeal can supply: no return of destroyed stock, new damages cause of action or mandatory business restoration is ordered. The convictions remain undisturbed.
+**Operative remedy or transition:** Vacate the Eighth Circuit judgment insofar as it sustains the challenged forfeiture without independent First Amendment examination, and remand. The lower court must identify the statutory and proved nexus for each challenged class of assets, separate ordinary forfeiture of linked property or proceeds from any additional penalty selecting protected works because of their expression, examine any resulting First Amendment burden, and address reviewable injury attributable to the judgment, distinguishing subsequent administrative destruction. Relief remains confined to what this appeal can supply: no return of destroyed stock, new damages cause of action or mandatory business restoration is ordered. The convictions remain undisturbed.
 
 **Treatment of earlier authority:**
 
@@ -1228,7 +1228,7 @@ Aguilar no longer supplies a categorical constitutional bar to the separately ad
 
 **Limits and questions not reached:** Inspection of words alone does not make a law content based. Message-independent limits on physical hazards remain subject to ordinary time, place and manner review. A rule directed to danger arising from the particular message must satisfy the heightened review it triggers.
 
-**Treatment of earlier authority:** *Turner Broadcasting* distinguishes a regulation’s operation from its professed purpose. *Ward* permits message-independent time, place and manner rules narrowly tailored to a significant interest with ample alternative channels. *Hill* addressed physical approach and *McCullen* a physical boundary, with neutrality and fit reviewed separately.
+**Treatment of earlier authority:** *Turner Broadcasting* distinguishes a regulation’s operation from its professed purpose. *Ward* permits message-independent time, place and manner rules narrowly tailored to a significant interest with ample alternative channels. *Hill* sustained at its authoritative scope a specified knowing, nonconsensual physical approach rule and addressed the availability of stationary speech and consensual contact. It supplies no general authority to classify a restriction as content neutral merely because of its purpose, geographic scope or inclusion of a physical element when the restriction changes expressive rights according to the subject, idea or communicative function of the speech. The validity of *Hill*’s particular oral-purpose branch under the classification rule announced here is not presented or decided. *McCullen* concerned a marked physical exclusion and is consistent with this distinction; neutrality and fit are reviewed separately.
 
 ##### Did Gilbert justify treating temporary event directions less favorably than ideological and political signs?
 
@@ -2607,7 +2607,7 @@ No earlier decision is overruled. The separate opinions' broader grounds do not 
 
 **Proposition-level authority:** Souter’s Part I, unanimous.
 
-**Current-force modification:** The requirement of a genuine pedagogical ground extends to an eligible private contribution a family chooses for a defined classroom activity. A school may enforce age-appropriate requirements and prevent an adult from leading worship. Intentional exclusion of an otherwise eligible choice for its religious viewpoint requires heightened justification. See *Busch v. Marple Newtown School District*.
+**Current-force modification:** The requirement of a genuine pedagogical ground extends to an eligible private contribution a family chooses for a defined classroom activity. A school may enforce age-appropriate requirements and prevent an adult from leading worship. Intentional exclusion of an otherwise eligible privately chosen contribution for its religious viewpoint requires strict scrutiny under *Busch v. Marple Newtown School District*.
 
 **Material application:** The teacher-only submission is not presumed publicly attributable to the school or an open forum. Objective inquiry may be distinguished from devotion or personal testimony. Genuine factual or evaluative mistakes can remain pedagogical judgments, while a legally impermissible categorical religious ban does not become valid as an honest academic mistake. The full policy permits objective, respectful, balanced academic religious treatment without promoting tenets or demeaning belief and accommodates student-initiated belief or nonbelief; neither provision guarantees approval.
 
@@ -2660,11 +2660,11 @@ See also [equality claims](../HOLDINGS.md#how-must-the-federal-and-pennsylvania-
 
 ##### What justification must support intentional religious-viewpoint exclusion under the federal and Pennsylvania speech claims?
 
-**Holding:** The school must offer heightened constitutional justification if it intentionally excluded an otherwise eligible private contribution because of its religious viewpoint. Ordinary curricular reasonableness is insufficient. The coextensive Pennsylvania speech claim receives the same analysis.
+**Holding:** If the family establishes that an otherwise eligible private contribution was intentionally excluded because of its religious viewpoint, the school must justify that exclusion under strict scrutiny: it bears the burden of showing that the differential treatment is narrowly tailored to a compelling governmental interest. Genuine subject, age, duration and pedagogical eligibility requirements and a lawful independent same-decision defense under Part I remain available. Avoiding the mere presence of a religious perspective does not establish an Establishment Clause interest; prevention of actual school-directed worship or coercion may justify a restriction appropriate to that distinct conduct. The coextensive Pennsylvania speech claim receives the same analysis.
 
-**Proposition-level authority:** Kennedy’s Part II, joined by Scalia, Thomas, Ginsburg, Roberts and Sotomayor. Stone-Zsela joins Part I on federal speech and concurs only in the judgment on Pennsylvania speech.
+**Proposition-level authority:** Kennedy’s Part II, joined on strict scrutiny by Scalia, Thomas, Roberts and Sotomayor; Ginsburg joins the rejection of ordinary curricular reasonableness and reserves the level of scrutiny. Stone-Zsela joins Part I on federal speech and concurs only in the judgment on Pennsylvania speech.
 
-**Limits and questions not reached:** The Court prescribes no particular level of heightened scrutiny. The judgments concerning establishment and endorsement were outside the grant.
+**Limits and questions not reached:** Ordinary assignment requirements do not trigger strict scrutiny. The judgments concerning establishment and endorsement were outside the grant.
 
 **Operative remedy or transition:** Both defense speech judgments are vacated for separate reconsideration of the cross-motions. The Court does not decide whether the reading had to be allowed.
 
@@ -2925,7 +2925,7 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Material application:** Students came to be recognized, take part in educational programs and appear before the officials responsible for their schools. Their presence was part of the board’s school business.
 
-**Treatment of earlier authority:** *Marsh v. Chambers* concerns prayer opening the deliberations of an adult legislature. *Forsyth County v. Joyner* likewise preserves solemnization of adult legislative deliberations but does not authorize government-organized devotional participation by persons appearing in a nonlegislative capacity. The board’s devotional opening addressed to students in their school capacities falls under *Lee v. Weisman* and *Ingebretsen* whatever faith the prayer expresses.
+**Treatment of earlier authority:** *Marsh v. Chambers* concerns prayer opening the deliberations of an adult legislature. *Forsyth County v. Joyner* likewise preserves solemnization of adult legislative deliberations but does not authorize a body to adopt devotion identified with one faith as its own ceremony before persons appearing in a nonlegislative capacity. The board’s devotional opening addressed to students in their school capacities falls under *Lee v. Weisman* and *Ingebretsen* whatever faith the prayer expresses.
 
 ##### Must a student show personal pressure to establish that the board’s sponsorship of prayer violates the Establishment Clause?
 
@@ -3211,7 +3211,7 @@ For Congress's congruent-and-proportional enforcement authority and its limits, 
 
 **Proposition-level authority:** Kennedy's Part II-B, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer: eight direct joins. Stone-Zsela joins the corrective disposition without this additional rationale.
 
-**Limits and questions not reached:** An inadequate-assistance claim requires actual or evidence-supported imminent hindrance of a qualifying nonfrivolous claim. Protection does not necessarily end when the case is filed; independent retaliation does not require a failed lawsuit. Necessary assistance, the claimant’s own filings, frivolous conduct and any independently grounded communication or petition theory must be separated. There is no unrestricted right to be another prisoner’s chosen lawyer.
+**Limits and questions not reached:** An inadequate-assistance claim requires actual hindrance of a qualifying nonfrivolous claim for a completed denial; concrete evidence of an imminent hindrance can support ordinary prospective relief, but no retrospective recovery rests solely on future risk. Protection does not necessarily end when the case is filed; independent retaliation does not require a failed lawsuit. Necessary assistance, the claimant’s own filings, frivolous conduct and any independently grounded communication or petition theory must be separated. There is no unrestricted right to be another prisoner’s chosen lawyer.
 
 **Treatment of earlier authority:**
 
@@ -3302,17 +3302,19 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 
 ##### When does a county’s legislative prayer make residents participants in its official religious ceremony?
 
-**Holding:** A county may open legislative deliberations with prayer, but it exceeds the historical allowance when it makes persons who appear before it for public business participants in its official religious ceremony. Inviting clergy on inclusive terms and allowing them to choose their words do not privatize the board’s religious undertaking when its chair invites those present to join.
+**Holding:** A county may open legislative deliberations with prayer within the historical allowance recognized in *Marsh*. It violates the Establishment Clause when its sustained course of official conduct adopts devotion identified with one faith as its own ceremony before residents conducting public business. A pattern of guest invocations is relevant only insofar as it supports a finding of that official adoption; a disparity in faith representation or the religious composition of an otherwise genuine, neutrally administered invitation practice is not itself a violation. Inclusive invitations and guest authorship do not excuse otherwise established official adoption, and the Constitution does not require officials to edit prayers or allocate opportunities by denomination. The county’s practice as found on this record exceeds the historical allowance.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
 
-**Material application:** The board placed the invocation on its agenda, the clerk recruited the speaker and the board used the exercise to open public business. The chair introduced the speaker and invited those present to stand for worship, and commissioners and most of the audience stood. Nearly four-fifths of the prayers sampled under the policy expressly identified Christianity, which shows a recurring practice but supplies no denominational test.
+**Material application:** The board placed the invocation on its agenda, the clerk recruited the speaker and the board used the exercise to open public business. The chair introduced the speaker and invited those present to stand for worship, and commissioners and most of the audience stood. Nearly four-fifths of the prayers sampled under the policy expressly identified Christianity, which corroborates, but cannot substitute for, official adoption and supplies no denominational test.
 
 **Limits and questions not reached:** Neither an isolated faith-specific reference nor a particular percentage establishes a violation by itself. A guest’s own expression of faith is not itself the violation. Relief ends the resident-directed program and leaves the commissioners’ own solemnization in place. It does not require officials to edit prayers, divide opportunities among faiths or restrict residents’ independent remarks.
 
 **Operative remedy or transition:** The Fourth Circuit’s judgment is affirmed. The declaration and prospective injunction against the practice as conducted remain in effect.
 
-**Treatment of earlier authority:** *Marsh v. Chambers* permits legislative prayer that solemnizes the body’s own deliberations; it does not authorize making those who appear before the body participants in its religious ceremony. *Tanford v. Brand* and *Chaudhuri v. Tennessee* explain why independently composed prayer can still be an official exercise. *Bronx Household of Faith v. Board of Education* concerned a private group organizing its own meeting in a forum open to comparable groups.
+**Treatment of earlier authority:** *Marsh v. Chambers* permits legislative prayer that solemnizes the body’s own deliberations; it does not authorize the body to adopt devotion identified with one faith as its own ceremony before those who appear before it. *Tanford v. Brand* and *Chaudhuri v. Tennessee* explain why independently composed prayer can still be an official exercise. *Bronx Household of Faith v. Board of Education* concerned a private group organizing its own meeting in a forum open to comparable groups.
+
+**Later-authority backlinks:** [Town of Greece v. Galloway, May 5, 2014](../HOLDINGS.md#when-does-a-town-board-make-its-legislative-prayer-an-official-devotional-exercise-addressed-to-residents), on a town board’s adoption of one faith’s devotion before residents appearing on public business.
 
 ### Municipal legislative prayer before residents conducting public business
 
@@ -3323,7 +3325,7 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 
 ##### When does a town board make its legislative prayer an official devotional exercise addressed to residents?
 
-**Holding:** A board may solemnize its legislative deliberations with prayer. It violates the Establishment Clause when it organizes and repeatedly presents a devotional opening addressed to residents appearing on public business and invites their participation as part of its official procedure. The inquiry turns on who arranges and presents the opening, whom it addresses and whether it invites residents to take part. Guest authorship of the words and the absence of a sanction for refusing do not make the exercise private.
+**Holding:** A board may open legislative deliberations with prayer. It violates the Establishment Clause when its sustained course of conduct adopts devotion identified with one faith as its official ceremony before residents appearing on public business. Attribution turns on the board’s actual arrangements, whom the ceremony addresses and how it operates over time. The frequency of a faith’s guest invocations is evidence only to the extent it helps establish official adoption; frequency, local demography, an isolated reference or an inclusive invitation practice cannot alone establish a violation. Open invitations and guest authorship do not cure separately established governmental identification, and no coercion finding, denominational quota or governmental editing of prayers is required. The town’s directed presentation to residents as found on this record establishes the impermissible official adoption.
 
 **Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five Justices).
 
@@ -3331,7 +3333,7 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 
 **Limits and questions not reached:** An isolated reference, a numerical tally or an observer’s personal offense does not itself establish a violation. The rule requires neither a showing of denominational frequency nor the censorship of guests’ prayers. Residents need not prove that the board rejected a volunteer, threatened a penalty or decided a petition according to belief.
 
-**Treatment of earlier authority:** *Marsh v. Chambers* permits solemnization of legislative deliberations, not making religious participation part of residents’ civic encounter with the board. *Forsyth County v. Joyner* distinguishes lawmakers’ historically permitted solemnization from an official devotional program inviting residents to participate in connection with public business. *Santa Fe Independent School District v. Doe* distinguishes official adoption of the exercise from private composition of the words, although this case concerns adults before a legislative body.
+**Treatment of earlier authority:** *Marsh v. Chambers* permits solemnization of legislative deliberations, not a board’s adoption of one faith’s devotion as its official ceremony before residents appearing on public business. *Forsyth County v. Joyner* distinguishes lawmakers’ historically permitted solemnization from a body’s adoption of one faith’s devotion as its own ceremony before residents conducting public business. *Santa Fe Independent School District v. Doe* distinguishes official adoption of the exercise from private composition of the words, although this case concerns adults before a legislative body.
 
 For the relief in *Town of Greece*, No. 12-696, May 5, 2014, see [the declaration and limits on prospective relief](../HOLDINGS.md#what-relief-may-a-court-order-against-the-towns-unconstitutional-opening-practice) in Federal Courts: Immunities and Remedies.
 
@@ -3911,7 +3913,7 @@ See also [immunity in the administrative forum](../HOLDINGS.md#can-state-immunit
 
 ##### When can a gubernatorial adviser claim protection for speaking about discrimination in the governor’s office?
 
-**Holding:** Identify the employee’s actual duties, speaker, audience, subject and purpose to determine whether she spoke for herself on a public concern or performed work assigned by the State. For private-capacity speech on a public concern, weigh the interests of the employee and public against impairment of the office’s operations or a reasonable forecast of impairment supported by facts. The need for political confidence depends on the duties actually entrusted to the employee. The employee must show protected speech substantially motivated the challenged act. The State may prove by a preponderance that lawful reasons would actually have produced the same result.
+**Holding:** Identify the employee’s actual duties, the person or institution whose expression is at issue, the audience, subject and purpose. Assignment of work is relevant but does not alone negate the employee’s own expressive interest; the State may prescribe and supervise its own official message. When the employee asserts a personal expressive interest on a matter of public concern, apply *Pickering* rather than treating the job title or the assignment as conclusive. For private-capacity speech on a public concern, weigh the interests of the employee and public against impairment of the office’s operations or a reasonable forecast of impairment supported by facts. The need for political confidence depends on the duties actually entrusted to the employee. The employee must show protected speech substantially motivated the challenged act. The State may prove by a preponderance that lawful reasons would actually have produced the same result.
 
 **Proposition-level authority:** Stevens’s Part II, joined in full by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Stone-Zsela joins the actual-duty, public-concern and causation inquiries, without joining the forecast ground.
 
@@ -4431,6 +4433,10 @@ The adjudication concerns protected nonobscene adult programming. Equal protecti
 **Proposition-level authority:** Breyer's opinion of the Court, Parts I-III, joined by Stone-Zsela, Stevens, O'Connor, Souter and Ginsburg; six direct joins.
 
 **Limits and questions not reached:** Classification requires actual operation and justification, not a benign objective or conduct label. The Court recognizes no general right to avoid unpopular ideas, no medical-area exception to public-forum rights and no independent suppression rationale based on emotional offense.
+
+**Current-force modification:** *Reed v. Town of Gilbert* (June 18, 2015) identifies this holding as sustaining a specified knowing, nonconsensual physical approach rule at its authoritative scope. It supplies no general authority to classify a restriction as content neutral merely because of its purpose, geographic scope or inclusion of a physical element when the restriction changes expressive rights according to the subject, idea or communicative function of the speech. The validity of the oral protest, education or counseling branch under *Reed*'s classification rule has not been presented or decided.
+
+**Later-authority backlinks:** [Reed v. Town of Gilbert, June 18, 2015 — message-based sign restrictions](../HOLDINGS.md#what-scrutiny-governs-size-and-time-limits-that-vary-with-the-message-on-a-private-sign).
 
 ##### 3. The limited approach rule satisfies Ward's fit and alternative-channel requirements
 
@@ -5011,7 +5017,7 @@ Incorporated section 18.2-390 definitions:
 
 ##### Whether withholding publications until promotion within the segregation unit reasonably serves a prison objective
 
-**Holding:** A prison may reserve newspapers and magazines as a reward for advancement when it supports the link to improved conduct and the class fails to show a ready alternative that would fully accommodate the asserted interest at little cost to that objective. In applying *Turner*, courts examine the connection to a legitimate neutral objective, remaining means of communication, the institutional effects of accommodation and ready alternatives. Officials may support a prediction with professional experience. The prisoners bear ultimate persuasion, and each party moving for summary judgment must establish entitlement with reasonable inferences drawn for its opponent.
+**Holding:** A prison may reserve newspapers and magazines as a reward for advancement where supported evidence establishes a reasonable relationship between the restriction and improved conduct, assessed in light of the other *Turner* factors. A claimant’s demonstration of an obvious, low-cost accommodation can show an exaggerated response; failure to identify one does not independently establish constitutional validity. Professional experience may support a reasoned prediction; at summary judgment all reasonable inferences favor the nonmovant. In applying *Turner*, courts examine the connection to a legitimate neutral objective, remaining means of communication, the institutional effects of accommodation and ready alternatives. The prisoners bear ultimate persuasion, and each party moving for summary judgment must establish entitlement.
 
 **Proposition-level authority:** Breyer’s publication ruling, joined by Scalia, Kennedy, Souter, Thomas and Roberts. Scalia and Thomas agreed on the application assuming the communication interests asserted.
 
@@ -6236,7 +6242,7 @@ For the injunction's operative coverage and asset-restraint disposition in Plann
 
 **Material application:** Testimony and demonstrations supported protective caps, masks and gloves as workable anonymity measures. The trial court considered communication, struggles and recruitment concerns; its supported findings receive clear-error review. Avoiding an appearance of brutality is not a legitimate concealment ground.
 
-**Limits and questions not reached:** Officials need not await an actual attack. Workable protective clothing is not a universal least-restrictive-means mandate, and the Court does not choose a stronger general closure standard because this restriction fails Turner. The state-law alternative is unnecessary.
+**Limits and questions not reached:** Officials need not await an actual attack. Workable protective clothing is not a universal least-restrictive-means mandate. The challenged categorical concealment fails even the deferential Turner inquiry. The Court therefore does not decide whether denial of the independent public-access right recognized here is governed by the overriding-interest closure standard rather than Turner. An order modifying this decree must establish its lawful basis on its own record; prison administration alone does not conclusively resolve the applicable constitutional standard. The state-law alternative is unnecessary.
 
 **Operative remedy or transition:** Affirm the permanent injunction requiring continuous observation from chamber entry through declaration of death. A materially changed threat must receive supported, fitted treatment through the decree’s modification process.
 
@@ -6797,19 +6803,19 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 
 ##### Does a duty to furnish employee coverage substantially burden an objecting employer’s religious exercise?
 
-**Holding:** Not merely because the employer or its owners religiously object to particular lawful medical services that covered beneficiaries may independently choose. The claimant must establish material interference with the claimant’s own religious exercise. Sincerity establishes that the conviction is genuine and does not settle the legal character or substantiality of the burden. Penalties for noncompliance are relevant pressure but cannot supply the missing connection to protected exercise. No substantial burden was established on this preliminary record.
+**Holding:** Yes, on the assumed eligibility and sincere objections. Assuming the claimant is a person capable of religious exercise under RFRA, government substantially burdens that exercise when it imposes substantial pressure, including serious financial penalties, on the claimant to perform an act the claimant sincerely understands to violate its religious obligations. Courts determine the obligation actually imposed, the sincerity of the claimed religious exercise and the degree of practical pressure, but do not decide whether independently chosen conduct of beneficiaries makes the claimant’s own act religiously permissible. A mere objection to others’ lawful conduct without a material interference with the claimant’s own exercise is insufficient. On the assumed eligibility and sincere religious objections here, requiring these claimants to arrange the contested coverage under serious penalties substantially burdens their own exercise. Corporate eligibility, independent shareholder claims, and ultimate statutory justification are distinct questions.
 
-**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+**Proposition-level authority:** Stone-Zsela’s separate writing, joined on this assumed-eligibility holding by Scalia, Kennedy, Thomas and Roberts (five). Ginsburg, Breyer, Sotomayor and Kagan do not join.
 
-**Material application:** The regulations require the corporations to arrange compliant coverage. They require no employer, shareholder or director to obtain, use, prescribe, recommend or endorse a contraceptive or to abandon worship or observance. The beneficiary decides, with a provider, whether to use a covered service.
+**Material application:** The regulations require the corporations to arrange compliant coverage. They require no employer, shareholder or director to obtain, use, prescribe, recommend or endorse a contraceptive or to abandon worship or observance. The beneficiary decides, with a provider, whether to use a covered service. That choice does not settle whether arranging the coverage, under serious penalties, is permissible for the claimant.
 
-**Limits and questions not reached:** Whether an ordinary commercial corporation may exercise religion under RFRA is undecided: Stone-Zsela, Ginsburg and Sotomayor would hold that it may not, Scalia, Kennedy, Thomas and Roberts would hold that these closely held corporations may, and Breyer and Kagan reserve the question. The Court assumes eligibility and does not decide the availability of shareholder claims. Courts decide no question of theological correctness or religious centrality.
+**Limits and questions not reached:** Whether an ordinary commercial corporation may exercise religion under RFRA is undecided: Stone-Zsela, Ginsburg and Sotomayor would hold that it may not, Scalia, Kennedy, Thomas and Roberts would hold that these closely held corporations may, and Breyer and Kagan reserve the question. The Court assumes eligibility and does not decide the availability of shareholder claims. Courts decide no question of theological correctness, religious centrality or religious complicity.
 
 **Treatment of earlier authority:** *Thomas v. Review Board*, *Bowen v. Roy* and *Hernandez v. Commissioner* separate sincerity from the legal assessment of burden. *People of Guam v. Guerrero* and *Navajo Nation v. United States Forest Service* recognize practical impairment without making every objected-to obligation a substantial burden.
 
 ##### Did the Government justify applying the coverage requirement to these employers and their employees?
 
-**Holding:** Yes, on the preliminary record, as an independently sufficient ground assuming a substantial burden. The Government has a compelling interest in effective, continuous and cost-free preventive care for the actual employees and dependents whose coverage the exemption would reduce. Beneficiaries’ ability to pay, seek charity, rely on another policy or arrange separate coverage does not satisfy that interest. No legally operative alternative was shown to serve it equally effectively for these beneficiaries.
+**Holding:** Yes, on the preliminary record, notwithstanding the substantial burden. The Government has established on this preliminary record a compelling interest in effective, continuous, cost-free preventive coverage for these employees and dependents and that the requested exemptions would compromise that interest without an equally effective, less restrictive means shown to be feasible on this record. The Government bears both production and persuasion on that justification, including the burden of addressing genuinely feasible, less religiously burdensome means even where implementation would require a lawful regulatory change; an alternative need not already be in force. The inability of a court to create new spending obligations or impose unauthorized duties on nonparties, and demonstrated practical or legal barriers to an alternative, may establish the absence of a feasible solution. Neither beneficiaries’ ability to pay, charity or alternative coverage nor the claimant’s failure to devise a legally operative substitute independently satisfies the Government’s burden. This preliminary ruling does not foreclose later proof of a lawful equally effective accommodation or require claimants to bear the risk of balanced evidence.
 
 **Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
 
@@ -6821,15 +6827,15 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 
 ##### Does the grandfather provision defeat the coverage requirement’s neutrality or general applicability?
 
-**Holding:** No. A transitional provision that preserves existing plans, applied to religious and secular sponsors alike without assessment of their reasons, does not require heightened scrutiny. The coverage requirement is neutral and generally applicable.
+**Holding:** It does not establish religious targeting on its face, and general applicability is not decided. The grandfather provision’s application on transitional terms without evaluating religious reasons does not establish religious targeting on its face. Facial neutrality is distinct from general applicability: an otherwise neutral exemption may undermine the interests asserted against religious exercise when it permits materially comparable conduct. The Court need not decide whether the grandfather provision creates such underinclusion on this record and assumes heightened scrutiny for the constitutional exemption claim.
 
 **Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
 
-**Treatment of earlier authority:** *Employment Division v. Smith* is preserved. The targeting in *Church of Lukumi Babalu Aye v. Hialeah* and the selective administration in *Tenafly Eruv Association v. Borough of Tenafly* are absent.
+**Treatment of earlier authority:** *Employment Division v. Smith* is preserved. The targeting condemned in *Church of Lukumi Babalu Aye v. Hialeah* is not established on the face of the provision, and whether it leaves the requirement underinclusive, as *Lukumi* and *Tenafly Eruv Association v. Borough of Tenafly* describe, is not decided.
 
 ##### Did the Free Exercise Clause entitle Conestoga or the Hahns to an exemption?
 
-**Holding:** No. The requirement satisfies the neutrality and general-applicability inquiry. Independently, even under heightened scrutiny, the Government’s interest in the affected employees’ access and the absence of an equally effective alternative on this record defeat the exemption.
+**Holding:** No. Assuming without deciding that heightened Free Exercise scrutiny governs Conestoga’s and the Hahn family’s claims, the Government has established on this preliminary record a compelling interest in effective, continuous, cost-free preventive coverage for the employees and dependents affected and the absence of a feasible, equally effective and less restrictive means of maintaining that coverage under the requested exemption. The exemption claims therefore fail at this stage on the justification ground, without deciding general applicability, corporate constitutional entitlement or a materially different later accommodation.
 
 **Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Scalia, Kennedy, Thomas and Roberts would resolve the case on RFRA and do not reach the constitutional claim.
 
@@ -6866,13 +6872,13 @@ See also [notice, interim protection and further proceedings](../HOLDINGS.md#lit
 
 ##### Viewpoint-independent cross burning intended as threatening intimidation
 
-**Holding:** Virginia may prohibit burning a cross on another's property, a highway, or another public place with intent to intimidate a person or group through a serious threat of unlawful violence, when the prohibition operates without regard to the speaker's viewpoint. The State must prove the threatening communication and the statutory intent beyond a reasonable doubt in the circumstances of the particular act; an intent actually to carry out the threatened violence is unnecessary.
+**Holding:** Virginia may prohibit burning a cross on another's property, a highway, or another public place with intent to intimidate a person or group through a serious threat of unlawful violence. The State may select this defined threatening method because its historically demonstrated capacity for intimidation bears directly on the reason true threats may be proscribed, not because of any view the symbol conveys. The prohibition must operate without regard to viewpoint, and the State must establish the actual threatening communication and the statutory intent beyond a reasonable doubt in the particular context. Intent to execute the threatened violence is unnecessary. This holding does not authorize selection of a threatening method merely because the associated political, religious or ideological ideas are disliked.
 
 **Proposition-level authority:** O'Connor's Court opinion, Parts I, II and IV, is directly joined by Stone-Zsela, Stevens, Scalia and Breyer; five direct votes. Thomas supports the confined permission on distinct conduct and alternative First Amendment grounds.
 
 **Limits and questions not reached:** The symbol's history does not establish meaning or intent in each case. Political, religious or hostile ideological expression remains outside the offense unless the actual serious threat and intent are proved in context. The minimum culpability for criminal statutes lacking Virginia's express intent element is outside the grant.
 
-**Treatment of earlier authority:** R. A. V. retains substantial-overbreadth doctrine; Black resolves its reserved content-selection question only for this defined viewpoint-independent method of intentional intimidation. American Life League distinguishes harmful conduct from advocacy. ACLA supplies contextual threatening meaning and attribution, while its civil purpose-or-knowledge rule remains distinct from Virginia's express criminal intent requirement.
+**Treatment of earlier authority:** R. A. V. retains substantial-overbreadth doctrine; Black resolves its reserved content-selection question only for this defined viewpoint-independent method of intentional intimidation, selected for a reason bearing directly on why true threats may be proscribed. American Life League distinguishes harmful conduct from advocacy. ACLA supplies contextual threatening meaning and attribution, while its civil purpose-or-knowledge rule remains distinct from Virginia's express criminal intent requirement.
 
 ##### The constitutional ambiguity in Black’s by-itself instruction
 
@@ -7666,7 +7672,7 @@ For the reach of the final decree, see [Federal Courts: Immunities and Remedies]
 
 ##### Did the Government show that user-controlled filters were less effective than COPA at protecting minors?
 
-**Holding:** Where a criminal content restriction burdens lawful adult Internet speech, the Government must establish that an available, materially less restrictive alternative would work less effectively in practice. On the completed trial record it failed to show that COPA’s publisher restrictions protected minors more effectively than filtering at the receiving end.
+**Holding:** When a criminal content restriction burdens lawful adult Internet expression and a concrete, plausibly effective measure would materially reduce that speech burden, the Government must establish that the alternative’s practical inadequacy in serving the compelling child-protection interest is sufficient to justify the broader burden. A speculative alternative is insufficient, but a marginal advantage of the challenged law does not alone establish its necessity. On this completed trial record the Government has not made that showing for COPA in comparison with receiving-end filtering.
 
 **Proposition-level authority:** The same seven Justices joined Thomas on the comparative showing.
 
@@ -7821,7 +7827,7 @@ For this decision’s other questions, see [The dependent whole-program decree l
 
 ##### Generic funding identification does not establish the facial attribution claim
 
-**Holding:** The statute's compulsory financing and generic identification of producers as the funding source do not establish that every objector must personally endorse the advertising. Because the statute does not require a named dissenter's endorsement, this facial attribution objection supplies no independent basis for the reviewed statutory bar; a properly presented individual-attribution claim requires its own facts and adjudication.
+**Holding:** Compulsory financing and generic identification of producers as the funding source do not, on this record, establish a facially unconstitutional requirement of personal endorsement. The statute neither requires an identified dissenter to endorse the message nor establishes a substantial class of applications in which governmental promotional expression is objectively attributed to unwilling private speakers as their endorsement. A properly presented attribution claim remains distinct from the subsidy objection; its resolution turns on the actual words, presentation and context, not solely on the presence or absence of the objector's name.
 
 **Proposition-level authority:** Thomas's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia and Breyer; five direct joins in Parts I–IV. Ginsburg's agreement in formal vacatur and remand does not join this rationale or its operative mandate.
 
@@ -7912,7 +7918,7 @@ For the scope of the individual injunction in Holt v. Hobbs, No. 13-6827, Januar
 
 **Limits and questions not reached:** The decision concerns Holt’s request under the statute as applied to him.
 
-**Treatment of earlier authority:** Cutter v. Wilkinson assigns the burdens of proof and gives weight to supported prison security concerns. Gonzales v. O Centro Espírita Beneficente União do Vegetal requires justification for refusing the particular exemption. Burwell v. Hobby Lobby Stores concerned a claimed burden on another’s exercise and an accommodation that would compromise others’ coverage. Holt sought permission for his own observance.
+**Treatment of earlier authority:** Cutter v. Wilkinson assigns the burdens of proof and gives weight to supported prison security concerns. Gonzales v. O Centro Espírita Beneficente União do Vegetal requires justification for refusing the particular exemption. Burwell v. Hobby Lobby Stores recognized a substantial burden on the assumed-eligible employers’ own exercise and separately upheld the challenged requirement on claimant-specific justification at the preliminary stage, considering lost coverage for affected employees and dependents and the absence of a feasible equally effective alternative on that record. The Government retains the burden of persuasion. Here workable alternatives meet the demonstrated security interests and no comparable loss of an independent benefit to nonclaimants was established.
 
 ### Changed circumstances and a complete public-topic speech prohibition
 
@@ -8057,11 +8063,11 @@ See also [personal standing after a challenged legislative district assignment (
 
 ##### May the same recusal also prevent advocacy of the measure within the decisional proceeding?
 
-**Holding:** A legislative body may bar a member validly disqualified from the vote from advocating passage or defeat of the measure in that proceeding. Nevada otherwise allowed the officer to participate in its consideration.
+**Holding:** The separate restriction on advocacy of passage or defeat in the decisional proceeding affords no independent ground to sustain the judgment below because no independently sufficient challenge to that restriction is properly presented. The Court’s holding respecting a binding vote does not decide the constitutional validity of restrictions on actual speech; a properly presented challenge to a prohibition on participation through protected expression must be adjudicated under the applicable constitutional standard in light of the setting and the actual terms of the restriction. Speech outside the proceeding and the unpreserved association and vagueness arguments remain undecided.
 
 **Proposition-level authority:** Scalia’s opinion, Part II, joined by Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Stone-Zsela joined only Part I and the judgment.
 
-**Limits and questions not reached:** No independently sufficient challenge to the paired advocacy restriction was presented. Objections based on private political association or vagueness were unpreserved. Speech outside the decisional proceeding was beyond the question decided.
+**Limits and questions not reached:** Nevada otherwise allowed the officer to participate in considering the matter. The constitutional validity of the advocacy restriction is not decided.
 
 **Operative remedy or transition:** The state supreme court’s facial overbreadth judgment was reversed. It must reconsider the censure without applying strict scrutiny to the vote and subject to its rules of preservation.
 

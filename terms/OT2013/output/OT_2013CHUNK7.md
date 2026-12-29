@@ -15,7 +15,7 @@
 | June 26, 2014 | McCullen v. Coakley | Judgment reversed and case remanded | The case returns for declaratory and injunctive relief against the fixed sidewalk exclusion. |
 | June 26, 2014 | National Labor Relations Board v. Noel Canning | Judgment affirmed | Enforcement is denied. The labor controversy returns for fresh adjudication. |
 | June 27, 2014 | Phelps-Roper v. City of Manchester | Judgment affirmed in part and reversed in part, case remanded | The case returns for a declaration and an injunction protecting the two plaintiffs’ peaceful picketing. The disruption prohibition survives. |
-| June 30, 2014 | Burwell v. Hobby Lobby Stores, Inc. and Conestoga Wood Specialties Corp. v. Burwell | Tenth Circuit judgment affirmed and Third Circuit judgment vacated, both cases remanded | Both cases return for prompt preliminary-relief proceedings. Coverage must continue while the courts consider separate payment. |
+| June 30, 2014 | Burwell v. Hobby Lobby Stores, Inc. and Conestoga Wood Specialties Corp. v. Burwell | Tenth Circuit judgment reversed and case remanded; Third Circuit judgment affirmed | Preliminary relief is denied. Interim restraints resting on the rejected determinations are dissolved, and coverage under the federal requirement resumes. |
 | June 30, 2014 | Harris v. Quinn | Judgment affirmed | Both dismissals stand. The dismissal of the Home Based Support Services Program claims is without prejudice. |
 | July 1, 2014 | Williams v. Johnson | Certiorari granted, judgment vacated and case remanded | The Ninth Circuit must review any properly remaining independent legal contention on the state record. The conviction and sentence remain in force. |
 
@@ -995,7 +995,7 @@ All nine Justices participated.
 |---|---|---|---|
 | No. 13-354, Hobby Lobby and Mardel | Reversed and remanded, 5–4 | Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan | Scalia, Kennedy, Thomas and Roberts would affirm. |
 | No. 13-356, Conestoga and the Hahns | Affirmed, 5–4 | Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan | Scalia, Kennedy, Thomas and Roberts would reverse and remand. |
-| Substantial burden under RFRA | Not established on the preliminary record, 5–4 | Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan | Scalia, Kennedy, Thomas and Roberts find a substantial burden. |
+| Substantial burden under RFRA | Established on the assumed eligibility and sincere objections, 5–4 | Stone-Zsela, Scalia, Kennedy, Thomas and Roberts | Ginsburg, Breyer, Sotomayor and Kagan do not join and would find none. |
 | Application-specific statutory justification | Government's justification sustained on the preliminary record, 5–4 | Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan | Scalia, Kennedy, Thomas and Roberts find the least restrictive means requirement unsatisfied. |
 | Independent constitutional exemption in No. 13-356 | Denied; five Justices reject the claim | Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan | Scalia, Kennedy, Thomas and Roberts do not reach the constitutional claim. |
 
@@ -1005,13 +1005,14 @@ The broader question whether an ordinary commercial corporation is capable of re
 
 #### Opinion Topology
 
-STONE-ZSELA, C. J., delivered the opinion of the Court and filed a concurring opinion, in which GINSBURG and SOTOMAYOR, JJ., joined. SCALIA, J., filed a dissenting opinion, in which KENNEDY, THOMAS and ROBERTS, JJ., joined. KENNEDY, J., filed a separate dissenting opinion. BREYER and KAGAN, JJ., filed a joint concurring opinion.
+STONE-ZSELA, C. J., delivered the opinion of the Court; filed an opinion on substantial burden, in which SCALIA, KENNEDY, THOMAS and ROBERTS, JJ., joined; and filed a concurring opinion, in which GINSBURG and SOTOMAYOR, JJ., joined. SCALIA, J., filed a dissenting opinion, in which KENNEDY, THOMAS and ROBERTS, JJ., joined. KENNEDY, J., filed a separate dissenting opinion. BREYER and KAGAN, JJ., filed a joint concurring opinion.
 
 | Writing | Author | Joined by | Scope joined |
 |---|---|---|---|
-| Opinion of the Court | Stone-Zsela | Ginsburg, Breyer, Sotomayor and Kagan | Substantial burden, alternative statutory justification, employee protection, neutrality and general applicability, rejection of the constitutional exemption and disposition. |
+| Opinion of the Court | Stone-Zsela | Ginsburg, Breyer, Sotomayor and Kagan | Statutory justification, employee protection, facial neutrality, rejection of the constitutional exemption and disposition. |
+| Separate writing, substantial burden | Stone-Zsela | Scalia, Kennedy, Thomas and Roberts | Substantial burden on the assumed-eligible claimants' own exercise. Controlling on that holding. |
 | Concurring opinion, corporate religious exercise | Stone-Zsela | Ginsburg and Sotomayor | Ordinary commercial corporations do not acquire independent religious conscience through their shareholders. |
-| Dissenting opinion | Scalia | Kennedy, Thomas and Roberts | Corporate eligibility, substantial burden and failure of the Government's least restrictive means showing. |
+| Dissenting opinion | Scalia | Kennedy, Thomas and Roberts | Corporate eligibility and failure of the Government's least restrictive means showing. |
 | Separate dissenting opinion | Kennedy | None | Religious exercise in commercial life and the availability of separate contraceptive payments. |
 | Joint concurring opinion | Breyer and Kagan | Joint authorship | Express reservation of corporate eligibility and the broader availability of shareholder RFRA claims; agreement with the Court's merits holdings. |
 
@@ -1027,37 +1028,21 @@ The Dictionary Act, 1 U.S.C. § 1, ordinarily includes corporations within the s
 
 Hobby Lobby, Mardel and Conestoga are commercial corporations engaged in employing workers and conducting business. Their shareholders and directors maintain sincere religious convictions and have adopted policies reflecting those convictions. Their corporate health plans, however, furnish compensation and benefits to employees and dependents whose own religious beliefs and medical decisions remain independent of those directing the corporations.
 
-The five-member majority assumes without deciding that the corporations may invoke RFRA. It likewise considers the Hahns' asserted personal religious burden without deciding the broader availability of shareholder claims concerning corporate obligations.
+The Court assumes without deciding that the corporations may invoke RFRA. It likewise considers the Hahns' asserted personal religious burden without deciding the broader availability of shareholder claims concerning corporate obligations.
 
 Neither the corporate form nor common ownership establishes a substantial burden on religious exercise. Each claim remains subject to RFRA's separate substantive requirements.
 
 ##### II. Substantial burden requires material interference with the claimant's own religious exercise
 
-Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan hold that a requirement to furnish comprehensive employee health insurance does not establish a substantial burden under RFRA merely because the employer or its owners religiously object to particular lawful medical services covered by that insurance.
+Stone-Zsela, joined on this holding by Scalia, Kennedy, Thomas and Roberts, holds as follows. Ginsburg, Breyer, Sotomayor and Kagan do not join.
 
-The claimant must establish material interference with the claimant's own religious exercise. Sincerity establishes the genuineness of a religious conviction; it does not conclusively establish the legal character or substantiality of the governmental burden.
+Assuming the claimant is a person capable of religious exercise under RFRA, government substantially burdens that exercise when it imposes substantial pressure, including serious financial penalties, on the claimant to perform an act the claimant sincerely understands to violate its religious obligations. Courts determine the obligation actually imposed, the sincerity of the claimed religious exercise and the degree of practical pressure, but do not decide whether independently chosen conduct of beneficiaries makes the claimant's own act religiously permissible. A mere objection to others' lawful conduct without a material interference with the claimant's own exercise is insufficient. On the assumed eligibility and sincere religious objections here, requiring these claimants to arrange the contested coverage under serious penalties substantially burdens their own exercise. Corporate eligibility, independent shareholder claims, and ultimate statutory justification are distinct questions.
 
-Under Thomas v. Review Board, courts may not determine the correctness, consistency or theological validity of a sincerely held religious belief. They remain responsible for determining what the challenged law requires, whose conduct it regulates and whether its practical operation substantially burdens protected exercise.
+The claimant must establish material interference with the claimant's own religious exercise. Sincerity establishes that a conviction is genuine; it does not conclusively establish the legal character or substantiality of the burden. Under Thomas v. Review Board, courts may not determine the theological validity of a sincere belief, but they do determine what the law requires and whose conduct it regulates.
 
-People of Guam v. Guerrero and Navajo Nation v. United States Forest Service recognize that interference with the practical means of religious exercise may constitute a substantial burden even where the affected conduct is neither doctrinally required nor central to a system of belief. Neither decision makes every governmental obligation to which a claimant objects a substantial religious burden.
+People of Guam v. Guerrero and Navajo Nation v. United States Forest Service recognize that interference with the practical means of exercise may be a substantial burden, without making every objected-to obligation one.
 
-Hobby Lobby and Mardel object to coverage of four of the twenty approved contraceptive methods, including two emergency contraceptives and two types of intrauterine device. Conestoga identifies objections to emergency contraceptives including Plan B and ella.
-
-The sincerity of these objections is accepted. The Court makes no theological determination concerning moral complicity and no independent medical finding that the disputed methods terminate pregnancy.
-
-The challenged regulations require the corporations to arrange compliant employee health coverage. They do not require the employers, shareholders or directors to:
-
-- Personally obtain or use contraceptives.
-- Prescribe or administer the disputed methods.
-- Recommend their use to employees.
-- Express approval of contraception.
-- Abandon religious teachings, worship or personal observance.
-
-Whether a covered employee or dependent uses a particular healthcare service is determined independently by that beneficiary, in consultation with a healthcare provider. The employer's compliance with the applicable insurance requirement does not constitute the employer's personal use, endorsement or administration of the covered service.
-
-The Court recognizes that arranging coverage specifically including disputed services involves more than the payment of unrestricted wages. Nevertheless, the legal obligation remains the provision of a regulated employment benefit, and the subsequent medical decision remains that of an independent beneficiary.
-
-An employer's religious objection to facilitating that decision does not, on this record, transform the provision of employee compensation into substantial governmental interference with the employer's own religious exercise.
+Hobby Lobby and Mardel object to four of the twenty approved contraceptive methods; Conestoga objects to emergency contraceptives including Plan B and ella. The sincerity of these objections is accepted. The Court makes no theological determination concerning moral complicity and no medical finding that the disputed methods terminate pregnancy. The regulations require the employers to arrange compliant coverage but not to use, prescribe, recommend or endorse contraception. A beneficiary decides independently whether to use a covered service, and that decision does not settle whether the employer's own act of arranging the coverage is religiously permissible.
 
 ##### III. Financial consequences of noncompliance do not independently establish a substantial religious burden
 
@@ -1067,17 +1052,13 @@ The magnitude of those consequences is relevant to determining governmental pres
 
 The existence of financial consequences, however, cannot substitute for establishing the required connection between the challenged obligation and the claimant's religious exercise.
 
-Otherwise, any enforceable commercial regulation could become presumptively subject to individualized exemption whenever a business owner sincerely considers compliance inconsistent with religious conviction.
+The Court therefore rejects the proposition that penalties joined to an objection to others' lawful conduct, without material interference with the claimant's own exercise, establish a substantial burden.
 
-The Court therefore rejects the proposition that substantial penalties for noncompliance, combined with a sincere religious objection, necessarily establish a substantial burden under RFRA.
-
-The applicants have not demonstrated that providing the challenged employee coverage materially impairs their practical ability to engage in protected religious exercise. Their objection concerns the terms on which they must furnish a regulated benefit to other persons.
-
-Neither the corporations nor their owners establish the substantial-burden predicate necessary for relief on the preliminary record.
+Here the penalties press the claimants to arrange the contested coverage, which is their own act. On the assumed eligibility and sincere religious objections, that pressure substantially burdens their own exercise.
 
 ##### IV. Independent statutory justification: employee healthcare and equal access to employment benefits
 
-Even assuming that the challenged requirement substantially burdens the religious exercise of the applicants, the same five Justices conclude that the Government has justified its application on the present preliminary record.
+The substantial burden does not decide the claim. Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan conclude that the Government has justified its application on the present preliminary record.
 
 The Government has a compelling interest in ensuring that employees and covered dependents obtain effective, continuous and cost-free access to the preventive healthcare services prescribed by federal law.
 
@@ -1097,33 +1078,15 @@ The Government's interest is not satisfied by the possibility that affected bene
 
 ##### V. Least restrictive means and the existing nonprofit accommodation
 
-Under Gonzales v. O Centro Espírita Beneficente União do Vegetal, once substantial burden is established, the Government bears production and persuasion on both compelling interest and least restrictive means. At the preliminary-injunction stage, evenly balanced evidence on that justification operates against the Government.
+Under Gonzales v. O Centro Espírita Beneficente União do Vegetal, once substantial burden is established, the Government bears production and persuasion on both compelling interest and least restrictive means. Evenly balanced evidence at the preliminary-injunction stage operates against it.
 
-The existence of alternative regulatory arrangements must receive substantive consideration. The Government cannot establish necessity merely by identifying an alternative as presently unauthorized, nor may courts presume that an existing exception can be extended without affecting the statutory interest.
+The Government has established on this preliminary record a compelling interest in effective, continuous, cost-free preventive coverage for these employees and dependents and that the requested exemptions would compromise that interest without an equally effective, less restrictive means shown to be feasible on this record. The Government bears both production and persuasion on that justification, including the burden of addressing genuinely feasible, less religiously burdensome means even where implementation would require a lawful regulatory change; an alternative need not already be in force. The inability of a court to create new spending obligations or impose unauthorized duties on nonparties, and demonstrated practical or legal barriers to an alternative, may establish the absence of a feasible solution. Neither beneficiaries' ability to pay, charity or alternative coverage nor the claimant's failure to devise a legally operative substitute independently satisfies the Government's burden. This preliminary ruling does not foreclose later proof of a lawful equally effective accommodation or require claimants to bear the risk of balanced evidence.
 
-The 2013 regulations establish distinct arrangements for qualifying religious nonprofit organizations.
+The 2013 regulations establish distinct arrangements for qualifying religious nonprofits: separate issuer payments for eligible insured organizations, without charge to the organization, plan or beneficiaries, and a separate mechanism involving third-party administrators for eligible self-insured ERISA plans. These show that accommodation and employee access may coexist in appropriate circumstances, not that an equivalent arrangement is available to every commercial employer. These corporations fall outside the eligibility provisions, and their counsel reserved whether they would accept the required certification.
 
-For eligible insured organizations, the issuer excludes the disputed coverage from the organization's plan and makes separate payments without imposing an additional charge upon the organization, plan or beneficiaries.
+Requiring beneficiaries to obtain additional coverage, seek reimbursement, establish separate eligibility or depend upon a new public program would alter the conditions under which the benefit is delivered. The Court does not hold that governmental expense categorically defeats a proposed accommodation or that extension of the nonprofit arrangement could never satisfy RFRA.
 
-For eligible self-insured ERISA plans, the regulations provide a separate mechanism involving participating third-party administrators and applicable financing arrangements.
-
-Those provisions demonstrate that religious accommodation and effective employee access may coexist in appropriate circumstances.
-
-They do not establish that an equivalent arrangement is presently available for every commercial employer or that every religious objection can be accommodated on identical terms.
-
-The applicant corporations fall outside the regulatory eligibility provisions. Their counsel also reserved whether they would accept the certification procedure necessary to implement the existing accommodation.
-
-The proposed alternatives therefore do not establish a legally operative mechanism preserving the same access for the employees and dependents affected by these particular claims.
-
-Requiring beneficiaries to obtain additional coverage, seek reimbursement, establish separate eligibility or depend upon a newly created public program would alter the conditions under which the statutory benefit is presently delivered.
-
-On the preliminary record, the Government has sufficiently established the relationship between the challenged coverage requirement and the actual access of these beneficiaries. The proposed alternatives do not provide an equally effective means of serving that interest under the circumstances presented.
-
-RFRA does not authorize courts to create new public spending obligations, compel nonparty insurers or administrators to undertake unauthorized payment duties, or presume the effectiveness of a financing arrangement not established in the record.
-
-The Court does not hold that governmental expense categorically defeats a proposed accommodation or that extension of the nonprofit arrangement could never satisfy RFRA. A materially different record involving a lawful and equally effective alternative would require its own consideration.
-
-The Government's justification supplies an independently sufficient ground for rejecting the requested preliminary relief.
+The Government's justification therefore requires rejecting the requested preliminary relief.
 
 ##### VI. Religious liberty and obligations undertaken in commercial activity
 
@@ -1143,23 +1106,15 @@ This principle does not exclude commercial claimants from RFRA. It requires that
 
 ##### VII. The independent Free Exercise Clause claim
 
-Conestoga and the Hahns additionally seek an exemption under the Free Exercise Clause.
+Conestoga and the Hahns additionally seek a Free Exercise exemption. Employment Division v. Smith permits enforcement of neutral and generally applicable laws despite incidental burdens, while Lukumi and Tenafly require heightened scrutiny where a law targets religious exercise or tolerates comparable conduct undermining its asserted interests.
 
-Employment Division v. Smith preserves governmental authority to enforce neutral and generally applicable laws notwithstanding incidental burdens on religious conduct.
+The requirement regulates the content of health plans and prescribes no religious observance. The church exemption reflects a distinct institutional relationship, the nonprofit accommodation changes only how the benefit is delivered, and the small-employer provision excuses no covered plan from preventive-service requirements.
 
-Church of the Lukumi Babalu Aye v. City of Hialeah and Tenafly Eruv Association v. Borough of Tenafly require heightened scrutiny where the law's operation targets religious exercise or tolerates substantial comparable conduct undermining the governmental interests asserted to justify its enforcement.
+Grandfathered plans leave some employees, including new entrants, outside the requirement. Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan hold as follows.
 
-The contraceptive coverage requirement regulates the content of applicable health plans. It does not identify a prohibited religion, prescribe religious observance or require adherence to a particular theological position.
+The grandfather provision's application on transitional terms without evaluating religious reasons does not establish religious targeting on its face. Facial neutrality is distinct from general applicability: an otherwise neutral exemption may undermine the interests asserted against religious exercise when it permits materially comparable conduct. The Court need not decide whether the grandfather provision creates such underinclusion on this record and assumes heightened scrutiny for the constitutional exemption claim. The provision's reach diminishes as plans change: enrollment in grandfathered plans fell from 56 percent in 2011 to 36 percent in 2013.
 
-The church exemption reflects the distinct institutional relationship between religious organizations and their religious functions.
-
-The nonprofit accommodation establishes a different method of delivering the benefit rather than a general authorization to deprive beneficiaries of coverage.
-
-The small-employer provision concerns liability for failing to offer a qualifying health plan. It does not categorically excuse an otherwise covered plan from applicable preventive-service requirements.
-
-Grandfathered plans present a distinct question because some employees may remain outside the challenged benefit requirement, including employees newly entering qualifying plans. Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan hold that this distinction does not require heightened scrutiny. The grandfather provision preserves existing plans that have not made specified changes, whether the sponsoring employer is religious or secular. Eligibility turns on the history and terms of the plan. It calls for no assessment of an employer's reasons and withholds from religious conduct no allowance given to comparable secular conduct. It is a transitional measure whose reach diminishes as plans change: enrollment in grandfathered plans fell from 56 percent in 2011 to 36 percent in 2013. The coverage requirement remains neutral and generally applicable under Smith. The selective treatment condemned in Lukumi and Tenafly is absent.
-
-Independently, even assuming heightened constitutional scrutiny applies, the Government's demonstrated interest in preserving effective healthcare access for the affected employees, together with the absence of an equally effective alternative on the present record, defeats the requested exemption.
+Assuming without deciding that heightened Free Exercise scrutiny governs Conestoga's and the Hahn family's claims, the Government has established on this preliminary record a compelling interest in effective, continuous, cost-free preventive coverage for the employees and dependents affected and the absence of a feasible, equally effective and less restrictive means of maintaining that coverage under the requested exemption. The exemption claims therefore fail at this stage on the justification ground, without deciding general applicability, corporate constitutional entitlement or a materially different later accommodation.
 
 The Free Exercise Clause does not entitle these applicants to withdraw the disputed benefits under the circumstances presented.
 
@@ -1167,7 +1122,7 @@ The Free Exercise Clause does not entitle these applicants to withdraw the dispu
 
 - **Employment Division v. Smith, 494 U.S. 872 (1990):** Preserved. Neutral and generally applicable regulation remains constitutionally permissible within its established limits. RFRA supplies an independent statutory inquiry.
 
-- **Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, 508 U.S. 520 (1993), and Tenafly Eruv Association v. Borough of Tenafly (2003):** Applied and distinguished. Targeting of religious conduct, or tolerance of comparable conduct in a law's actual administration, requires heightened scrutiny. A grandfather provision that operates without regard to religion presents neither.
+- **Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, 508 U.S. 520 (1993), and Tenafly Eruv Association v. Borough of Tenafly (2003):** Applied and distinguished. Targeting of religious conduct, or tolerance of comparable conduct in a law's actual administration, requires heightened scrutiny. A grandfather provision that operates without regard to religion does not establish targeting on its face; whether it leaves the requirement underinclusive is not decided.
 
 - **United States v. Lee, 455 U.S. 252 (1982):** Applied for the significance of independent employee interests and the consequences of allowing employers to impose religious restrictions upon statutory commercial relationships. Its taxation-specific holding is not converted into a categorical commercial exception to RFRA.
 
@@ -1201,17 +1156,17 @@ No prior Supreme Court decision is overruled.
 
 RFRA continues to protect individuals engaged in commercial, professional and public activity. Commercial participation does not categorically defeat statutory protection, but neither does sincere religious conviction establish an entitlement to exemptions from generally applicable federal obligations.
 
-A claimant must establish substantial interference with the claimant's own protected religious exercise. Courts may examine the legal character of the challenged obligation, its practical operation, the relationship between the claimant and the conduct regulated, and the independent decisions of affected third parties. Courts may not adjudicate theological correctness, religious centrality or the validity of sincere convictions.
+A claimant must establish substantial interference with the claimant's own protected religious exercise. Courts may examine the obligation actually imposed, the sincerity of the claimed exercise and the degree of practical pressure. Courts may not adjudicate theological correctness, religious centrality, the validity of sincere convictions or whether beneficiaries' independent choices make the claimant's own act religiously permissible.
 
-The provision of regulated employee health insurance does not establish a substantial religious burden merely because an employer or its owners object to medical services that covered beneficiaries may independently choose to obtain.
+Substantial pressure, including serious financial penalties, on a claimant to perform an act it sincerely understands to violate its religious obligations substantially burdens its exercise. A mere objection to others' lawful conduct, without material interference with the claimant's own exercise, is insufficient.
 
-Financial consequences of noncompliance remain relevant but cannot independently establish the requisite religious burden.
+Corporate eligibility, independent shareholder claims and ultimate statutory justification remain distinct questions.
 
-Where a substantial burden is established, the Government retains its obligation to demonstrate a compelling interest and the least restrictive means of furthering that interest as applied to the claimant. Effective healthcare access and the independent statutory interests of employees and dependents receive substantive consideration in that inquiry.
+Where a substantial burden is established, the Government retains its obligation to demonstrate a compelling interest and the least restrictive means of furthering that interest as applied to the claimant. Effective healthcare access and the independent statutory interests of employees and dependents receive substantive consideration in that inquiry. The Government must address genuinely feasible, less religiously burdensome means, even where they would require a lawful regulatory change.
 
-The possibility of a separate-payment arrangement does not establish entitlement to an exemption where the proposed arrangement has not been shown to preserve the relevant governmental interest equally effectively under the circumstances presented.
+The possibility of a separate-payment arrangement does not establish entitlement to an exemption where the Government has shown on the record that the arrangement is not a feasible, equally effective means of preserving its interest.
 
-A transitional provision that preserves existing health plans without regard to religion does not deprive the coverage requirement of neutrality or general applicability under the Free Exercise Clause.
+A transitional provision that preserves existing health plans without regard to religion does not by itself establish religious targeting on its face. General applicability is a distinct question that is not decided.
 
 No controlling holding establishes that ordinary commercial corporations possess independent religious-exercise rights. The broader corporate eligibility question remains unresolved.
 
@@ -1239,15 +1194,19 @@ The Chief Justice would therefore reject the corporate claims at the statutory e
 
 Ginsburg and Sotomayor join this analysis. Because Breyer and Kagan reserve the question, it does not constitute a controlling categorical construction of RFRA.
 
+**Stone-Zsela, with Scalia, Kennedy, Thomas and Roberts, on substantial burden.**
+
+Assuming the claimants may invoke RFRA, the Chief Justice concludes that requiring them to arrange the contested coverage under serious penalties substantially burdens their own exercise. Courts do not decide whether beneficiaries' independent choices make that act religiously permissible. Ginsburg, Breyer, Sotomayor and Kagan do not join and would find no substantial burden on this record.
+
 **Scalia, with Kennedy, Thomas and Roberts, dissenting.**
 
 The dissent concludes that closely held commercial corporations may invoke RFRA where their owners direct corporate activities in accordance with sincere religious commitments.
 
 The Dictionary Act includes corporations within the statutory meaning of person. The dissent finds insufficient textual or contextual grounds for excluding corporations engaged in commerce from RFRA's protection.
 
-The challenged regulations require the corporations to arrange coverage for services their owners sincerely believe they may not facilitate. Substantial statutory penalties attach to refusal. The dissent considers this governmental pressure sufficient to establish a substantial burden.
+The challenged regulations require the corporations to arrange coverage for services their owners sincerely believe they may not facilitate. Substantial statutory penalties attach to refusal. The dissent considers this governmental pressure sufficient to establish a substantial burden and joins the Chief Justice's writing on that holding.
 
-In its view, the Court's distinction between arranging coverage and independently using medical services improperly limits the claimant's understanding of religious complicity.
+In its view, a distinction between arranging coverage and independently using medical services improperly limits the claimant's understanding of religious complicity.
 
 The dissent assumes the Government's compelling interest in ensuring employee access but concludes that the existing nonprofit accommodation demonstrates a less restrictive means of delivering the disputed benefits.
 
@@ -1271,7 +1230,7 @@ His disagreement concerns the availability and adequacy of the alternative rathe
 
 **Breyer and Kagan, jointly concurring.**
 
-Breyer and Kagan agree that the applicants have failed to establish a substantial burden and that the Government's justification independently defeats their claims on the preliminary record.
+Breyer and Kagan would find that the applicants have failed to establish a substantial burden, and they agree that the Government's justification defeats their claims on the preliminary record.
 
 They expressly reserve whether ordinary for-profit corporations possess religious-exercise rights under RFRA and whether corporate owners may independently invoke RFRA against obligations imposed upon their corporations.
 

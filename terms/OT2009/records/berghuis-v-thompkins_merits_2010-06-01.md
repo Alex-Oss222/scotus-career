@@ -143,7 +143,7 @@ In Justice Kennedy’s view, a deliberate, uncoerced incriminating answer in tho
 
 ## Mandate and procedural continuity
 
-The Sixth Circuit’s remand directs the District Court to order Thompkins’s release from state custody unless Michigan commences a new trial within 180 days of the final federal-court judgment in this case. Commencement of the trial satisfies the condition. On the present record the prosecution may not use the jail answer in its case in chief. The separate denial of the prosecutorial-misconduct claim stands.
+The Sixth Circuit’s remand directs the District Court to order Thompkins’s release from state custody unless Michigan commences a new trial within 180 days of the final federal-court judgment in this case. Commencement within that period is not itself completed correction. The District Court retains jurisdiction to ensure the State completes lawful correction without unreasonable delay, may set a reasonable completion schedule and extend a deadline for demonstrated justification, and must give effect to the writ if the State fails to comply. Independent grounds of lawful custody remain unaffected. On the present record the prosecution may not use the jail answer in its case in chief. The separate denial of the prosecutorial-misconduct claim stands.
 
 ## Validation and durable location
 
@@ -247,7 +247,7 @@ In Justice Kennedy’s view, a deliberate, uncoerced incriminating answer in tho
 
 ## Procedure After Action
 
-The Sixth Circuit’s remand directs the District Court to order Thompkins’s release from state custody unless Michigan commences a new trial within 180 days of the final federal-court judgment in this case. Commencement of the trial satisfies the condition. On the present record the prosecution may not use the jail answer in its case in chief. The separate denial of the prosecutorial-misconduct claim stands.
+The Sixth Circuit’s remand directs the District Court to order Thompkins’s release from state custody unless Michigan commences a new trial within 180 days of the final federal-court judgment in this case. Commencement within that period is not itself completed correction. The District Court retains jurisdiction to ensure the State completes lawful correction without unreasonable delay, may set a reasonable completion schedule and extend a deadline for demonstrated justification, and must give effect to the writ if the State fails to comply. Independent grounds of lawful custody remain unaffected. On the present record the prosecution may not use the jail answer in its case in chief. The separate denial of the prosecutorial-misconduct claim stands.
 
 ## Source Notes
 

@@ -118,7 +118,7 @@ The three accept the correction to the judge’s recollection. In their view the
 
 ## Procedure After Action
 
-The District Court shall set and enforce a reasonable period for Kentucky to begin a new penalty proceeding before a properly selected jury or impose a lawful noncapital sentence. If Kentucky takes neither course in time, it may no longer enforce the death judgment or hold Wheeler under it. The District Court retains authority to enforce the writ.
+The District Court shall set and enforce a reasonable period for Kentucky to begin a new penalty proceeding before a properly selected jury or impose a lawful noncapital sentence. If Kentucky takes neither course in time, it may no longer enforce the death judgment or hold Wheeler under it. Timely commencement does not itself discharge the writ. The District Court retains jurisdiction to verify lawful completion within a reasonable time, and the death judgment may not be executed while the defect remains uncorrected. The District Court retains authority to enforce the writ.
 
 ## Source Notes
 

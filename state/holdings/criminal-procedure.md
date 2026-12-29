@@ -8194,7 +8194,7 @@ Bradshaw, No. 04-637, decided June 13, 2005, states the independent death-senten
 
 ##### What relief follows the state court’s findings on the probable completion of the misdemeanor plea?
 
-**Holding:** If any necessary link in the more favorable disposition is unproved, the felony judgment stands. If the loss is proved, relief must restore the opportunity to the extent needed to cure that loss. A lost charge concession may require a renewed offer and judicial consideration of an acceptance. A difference confined to punishment may be remedied at sentencing. A prosecutor’s sentencing recommendation carries only the force state law gives it.
+**Holding:** If any necessary link in the more favorable disposition is unproved, the felony judgment stands. If the loss is proved, relief must restore the opportunity to the extent needed to cure that loss. A lost charge concession may require a renewed offer and judicial consideration of an acceptance. That consideration must be in good faith and sufficient to restore the lost opportunity; a nominal reoffer cannot cure the injury, and the existing conviction alone does not justify rejecting the bargain. A difference confined to punishment may be remedied at sentencing. A prosecutor’s sentencing recommendation carries only the force state law gives it.
 
 **Proposition-level authority:** Roberts’s Part III for Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Stone-Zsela joins Parts I and II and the judgment but does not join this remedial holding.
 

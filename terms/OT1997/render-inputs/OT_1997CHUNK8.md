@@ -899,7 +899,7 @@ The statute supplies new conditions, not a legislative finding of compliance. Ju
 
 **Holding and operative rule:** A court that has rejected termination solely on constitutional grounds must determine the statutory predicate and preservation conditions before ending or retaining the disputed relief. Ordinary lawful procedure must permit the material proof needed for that inquiry, without a hearing requirement in every case or a presumed outcome.
 
-**Controlling explanation:** Benjamin corrects an actual legal refusal to consider necessary current proof; Gavin presents an inquiry never performed. No identical evidentiary refusal is found here. Immediate termination would bypass preservation, while indefinite continuation would bypass the enacted limits. Lewis v. Casey requires actual court-access injury and remedial fit for library relief; the library supplement proves neither injury nor its absence. Other obligations must rest on their own federal rights and the statutory findings.
+**Controlling explanation:** Benjamin corrects an actual legal refusal to consider necessary current proof; Gavin presents an inquiry never performed. No identical evidentiary refusal is found here. Immediate termination would bypass preservation, while indefinite continuation would bypass the enacted limits. Lewis v. Casey requires demonstrated court-access injury and remedial fit for library relief. Actual hindrance establishes a completed denial; evidence-supported imminent hindrance may justify preventive relief under ordinary equitable requirements, subject to the independently applicable statutory preservation conditions. The library supplement proves neither injury nor its absence. Other obligations must rest on their own federal rights and the statutory findings.
 
 The Rules Enabling Act argument was not renewed on appeal. Automatic stay, new-relief provisions, state-court application, prisoner release, present conditions, and independent contractual enforcement remain outside this decision.
 
@@ -908,7 +908,7 @@ The Rules Enabling Act argument was not renewed on appeal. Automatic stay, new-r
 - **Rouse; Benjamin:** Applied to amended conditions, constitutional objections, prospective duties, completed effects, and the assumed-contract ground; Benjamin's proof-refusal remedy is distinguished.
 - **Plyler:** Preserves the separate statutory route and its original-text limits.
 - **Rufo:** Retains its significant-change and tailored-modification requirements for the independent equitable route.
-- **Lewis v. Casey:** Requires actual access injury and fit for library remedies; its original statutory scope remains intact.
+- **Lewis v. Casey:** Requires demonstrated access injury and fit for library remedies; its original statutory scope remains intact.
 - **Kokkonen:** Preserves the judicial-command/private-agreement distinction and independent enforcement requirements.
 - **Plaut:** Preserves Article III finality for completed private judgments and its qualification permitting changed law to govern an injunction's future operation, with independent adjudication retained.
 - **Robertson; Wheeling Bridge; Klein:** Preserve genuine changed-law adjudication and forbid legislative substitution for the judicial task.

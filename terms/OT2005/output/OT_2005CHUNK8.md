@@ -788,7 +788,7 @@ The class admitted the descriptions of the policy and the professional explanati
 
 ##### Newspapers and magazines
 
-Justice Breyer, joined on this application by Justices Scalia, Kennedy, Souter, Thomas and Roberts, speaks for six Justices in sustaining the publication restriction. Level 2 houses an especially difficult group already deprived of most privileges. Advancement is possible after ninety days. At level 1 a prisoner may receive one newspaper and five magazines.
+Justice Breyer, joined on this application by Justices Scalia, Kennedy, Souter, Thomas and Roberts, speaks for six Justices in sustaining the publication restriction. A prison may reserve newspapers and magazines as a reward for advancement where supported evidence establishes a reasonable relationship between the restriction and improved conduct, assessed in light of the other *Turner* factors. A claimant’s demonstration of an obvious, low-cost accommodation can show an exaggerated response; failure to identify one does not independently establish constitutional validity. Level 2 houses an especially difficult group already deprived of most privileges. Advancement is possible after ninety days. At level 1 a prisoner may receive one newspaper and five magazines.
 
 The superintendent’s explanation connects giving up a scarce, valued privilege at level 2 to earning that defined benefit through better conduct. Religious and legal materials, two library books, correspondence and writing paper allow some reading and contact but cannot replace current news.
 

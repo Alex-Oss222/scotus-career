@@ -86,7 +86,7 @@ THOMAS, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and
 
 ### Generic funding identification does not establish the facial attribution claim
 
-**Holding and operative rule:** The statute's compulsory financing and generic identification of producers as the funding source do not establish that every objector must personally endorse the advertising. Because the statute does not require a named dissenter's endorsement, this facial attribution objection supplies no independent basis for the reviewed statutory bar; a properly presented individual-attribution claim requires its own facts and adjudication.
+**Holding and operative rule:** Compulsory financing and generic identification of producers as the funding source do not, on this record, establish a facially unconstitutional requirement of personal endorsement. The statute neither requires an identified dissenter to endorse the message nor establishes a substantial class of applications in which governmental promotional expression is objectively attributed to unwilling private speakers as their endorsement. A properly presented attribution claim remains distinct from the subsidy objection; its resolution turns on the actual words, presentation and context, not solely on the presence or absence of the objector's name.
 
 **Authority:** Part III, joined by the five-Justice Court coalition, supplies the limited facial holding and express reservation.
 
@@ -505,7 +505,7 @@ THOMAS, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and
 
 ### Generic funding identification does not establish the facial attribution claim
 
-**Holding and operative rule:** The statute's compulsory financing and generic identification of producers as the funding source do not establish that every objector must personally endorse the advertising. Because the statute does not require a named dissenter's endorsement, this facial attribution objection supplies no independent basis for the reviewed statutory bar; a properly presented individual-attribution claim requires its own facts and adjudication.
+**Holding and operative rule:** Compulsory financing and generic identification of producers as the funding source do not, on this record, establish a facially unconstitutional requirement of personal endorsement. The statute neither requires an identified dissenter to endorse the message nor establishes a substantial class of applications in which governmental promotional expression is objectively attributed to unwilling private speakers as their endorsement. A properly presented attribution claim remains distinct from the subsidy objection; its resolution turns on the actual words, presentation and context, not solely on the presence or absence of the objector's name.
 
 **Authority:** Part III, joined by the five-Justice Court coalition, supplies the limited facial holding and express reservation.
 

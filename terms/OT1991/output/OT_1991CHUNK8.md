@@ -68,7 +68,7 @@ The Court holds that permission to sue the United States does not by itself answ
 
 United States v. Mitchell, 445 U.S. 535, is applied to require unequivocal consent to the asserted federal liability.
 
-United States v. Nordic Village, Inc., decided February 25, 1992, is applied: a plausible narrower construction defeats asserted consent to the particular affirmative monetary remedy.
+United States v. Nordic Village, Inc., decided February 25, 1992, is applied: where genuine ambiguity remains after ordinary interpretive tools, a reasonably supported narrower construction defeats asserted consent to the particular affirmative monetary remedy.
 
 Engel v. Davenport, 271 U.S. 33, is applied because statutory incorporation includes the referenced provision’s limitations.
 

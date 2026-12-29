@@ -195,7 +195,7 @@ For any statutory-only conduct that remains, determine whether Congress validly 
 - *City of Boerne v. Flores* governs the fit of preventive obligations to the constitutional wrong they address.
 - *Tennessee v. Lane* sustains Title II’s preventive protection as applied to access to the courts.
 - *Popovich v. Cuyahoga County Court of Common Pleas* supplies the setting-specific inquiry into whether measures securing effective participation in judicial proceedings fit the constitutional injury.
-- *Board of Trustees of the University of Alabama v. Garrett* preserves independently supported Article I enforcement. Its §5 ruling concerned Title I employment duties at their full scope.
+- *Board of Trustees of the University of Alabama v. Garrett* preserves independently supported Article I enforcement. It reserved the independent §5 question for Title I employment duties.
 - *Barnes v. Gorman* excludes punitive damages from the private Title II remedy.
 
 #### Law After Decision

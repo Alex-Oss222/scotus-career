@@ -784,7 +784,7 @@ ROBERTS, J., delivered the opinion of the Court. STONE-ZSELA, C. J., filed an op
 
 | Writing | Author | Joined by | Relationship to judgment and scope of join |
 | --- | --- | --- | --- |
-| Opinion of the Court | Roberts | Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan in full. Stone-Zsela as to Part II. | Seven adopt Parts I and III. Eight adopt Part II on the overlapping state ground and its application to Williams. |
+| Opinion of the Court | Roberts | Kennedy, Ginsburg, Breyer, Sotomayor and Kagan in full. Thomas in all but the Part I statement on an earlier reasoned ruling. Stone-Zsela as to Part II. | Seven adopt Parts I and III; six adopt the statement in Part I on an earlier reasoned ruling. Eight adopt Part II on the overlapping state ground and its application to Williams. |
 | Concurrence in part and in the judgment | Stone-Zsela | Alone | Joins Part II and reversal and remand. Would leave the §2254(d) inquiry to the Ninth Circuit. |
 | Concurrence in the judgment | Scalia | Alone | Treats the unqualified state judgment as disposing of the presented claims. |
 
@@ -797,6 +797,8 @@ When a state court denies relief in a reasoned decision that discusses some clai
 An express reservation, state procedure, the way the claim was briefed or a state test that leaves a material federal requirement unaddressed may establish otherwise. A passing reference may fail at the earlier step of fair presentation. The State’s plain-statement proposal would extend deference even where the briefs, opinion and procedural history reliably establish that a properly presented claim was overlooked. Courts can decide that from the record without questioning the judges.
 
 If the presumption is rebutted, §2254(d) supplies no deference to an unmade merits decision. A prisoner seeking independent review and a State asserting procedural default must still satisfy the requirements applicable to that position.
+
+Justices Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan further state that when the same federal claim was addressed in a reasoned state merits ruling followed by unexplained rejection, a federal court applies the rebuttable inference that the later court adopted the earlier reasons, unless reliable indications establish otherwise. This concerns the reasons for a merits adjudication, not whether a claim was adjudicated. Where no earlier reasoned merits ruling resolves the federal claim, the presumption and the examination of legally reasonable grounds remain distinct. A court must not defer to a merits decision shown never to have occurred.
 
 ##### II. The state court adjudicated Williams’s claim
 

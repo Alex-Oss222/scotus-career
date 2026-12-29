@@ -82,7 +82,7 @@ The Court affirms the judgment granting penalty-phase habeas relief.
 
 ## Judgment & Remedy
 
-**Affirmed, 5–4. Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. **Opposing:** Scalia, Kennedy, Thomas and Roberts. The District Court shall issue a conditional writ and fix a reasonable period for Washington to begin a new penalty proceeding before a lawfully selected jury or substitute an authorized noncapital sentence. If the State does neither, the court shall enforce the writ against continued custody under the death judgment. Brown’s conviction stands.
+**Affirmed, 5–4. Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. **Opposing:** Scalia, Kennedy, Thomas and Roberts. The District Court shall issue a conditional writ. The District Court must set a definite reasonable time for Washington to begin a new penalty proceeding before a lawfully chosen jury or impose an authorized noncapital sentence. Timely commencement does not discharge the writ; the court shall retain jurisdiction to verify lawful completion within a reasonable time, subject to extension on demonstrated good cause after hearing the parties. Execution under the defective sentence remains barred throughout. If Washington fails to commence or complete lawful correction without an authorized extension, the conditional writ bars custody under the defective death judgment and requires implementation of the lawful noncapital consequence. Independently lawful custody survives. Brown’s conviction stands.
 
 ## Opinion Topology
 

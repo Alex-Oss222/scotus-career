@@ -240,7 +240,7 @@ Justice Scalia concurs in the judgment. The court of appeals stated the correct 
 
 ## 2014-05-05 — Town of Greece v. Galloway, No. 12-696.
 
-Chief Justice Stone-Zsela concurs. Forsyth County independently resolves this case because the Town organized an official devotional opening and invited residents to join it. He would also hold that a civil board may not convene collective worship addressed to residents who appear for recognition, petition it or transact public business, even if speakers change faith every time and no adverse action is threatened. The supervisor's introduction of a chaplain, the minutes and repeated invitations to stand, bow or join show whom the board assembled to pray. Marsh permits an invocation addressed to the lawmakers. Tanford and Chaudhuri distinguish private religious activity from a religious function assumed by government at official adult ceremonies, Lee identifies the significance of government sponsorship, and Santa Fe explains why a guest's choice of words cannot settle attribution. Officials and citizens retain their own freedom to pray. An invocation for legislators or a moment of silence remains available without controlling private speakers.
+Chief Justice Stone-Zsela concurs. Forsyth County independently resolves this case because the Town adopted one faith's devotion as its official opening and invited residents to join it. He would also hold that a civil board may not convene collective worship addressed to residents who appear for recognition, petition it or transact public business, even if speakers change faith every time and no adverse action is threatened. The supervisor's introduction of a chaplain, the minutes and repeated invitations to stand, bow or join show whom the board assembled to pray. Marsh permits an invocation addressed to the lawmakers. Tanford and Chaudhuri distinguish private religious activity from a religious function assumed by government at official adult ceremonies, Lee identifies the significance of government sponsorship, and Santa Fe explains why a guest's choice of words cannot settle attribution. Officials and citizens retain their own freedom to pray. An invocation for legislators or a moment of silence remains available without controlling private speakers.
 
 Justice Breyer concurs. The Town could reasonably begin with a local directory, and the four different invocations in 2008 count in its favor. But a network of clergy drawn from local congregations predictably missed residents of other faiths who lacked a house of worship in town. An invitation that was never publicized did little to reach them. Public notice or a broader invitation was practicable without a denominational quota or review of a guest's text. These circumstances bear on the message the board gave its residents. They do not prescribe a universal list of outreach duties.
 
@@ -496,15 +496,19 @@ The Chief Justice would therefore reject the corporate claims at the statutory e
 
 Ginsburg and Sotomayor join this analysis. Because Breyer and Kagan reserve the question, it does not constitute a controlling categorical construction of RFRA.
 
+**Stone-Zsela, with Scalia, Kennedy, Thomas and Roberts, on substantial burden.**
+
+Assuming the claimants may invoke RFRA, the Chief Justice concludes that requiring them to arrange the contested coverage under serious penalties substantially burdens their own exercise. Courts do not decide whether beneficiaries' independent choices make that act religiously permissible. Ginsburg, Breyer, Sotomayor and Kagan do not join and would find no substantial burden on this record.
+
 **Scalia, with Kennedy, Thomas and Roberts, dissenting.**
 
 The dissent concludes that closely held commercial corporations may invoke RFRA where their owners direct corporate activities in accordance with sincere religious commitments.
 
 The Dictionary Act includes corporations within the statutory meaning of person. The dissent finds insufficient textual or contextual grounds for excluding corporations engaged in commerce from RFRA's protection.
 
-The challenged regulations require the corporations to arrange coverage for services their owners sincerely believe they may not facilitate. Substantial statutory penalties attach to refusal. The dissent considers this governmental pressure sufficient to establish a substantial burden.
+The challenged regulations require the corporations to arrange coverage for services their owners sincerely believe they may not facilitate. Substantial statutory penalties attach to refusal. The dissent considers this governmental pressure sufficient to establish a substantial burden and joins the Chief Justice's writing on that holding.
 
-In its view, the Court's distinction between arranging coverage and independently using medical services improperly limits the claimant's understanding of religious complicity.
+In its view, a distinction between arranging coverage and independently using medical services improperly limits the claimant's understanding of religious complicity.
 
 The dissent assumes the Government's compelling interest in ensuring employee access but concludes that the existing nonprofit accommodation demonstrates a less restrictive means of delivering the disputed benefits.
 
@@ -528,7 +532,7 @@ His disagreement concerns the availability and adequacy of the alternative rathe
 
 **Breyer and Kagan, jointly concurring.**
 
-Breyer and Kagan agree that the applicants have failed to establish a substantial burden and that the Government's justification independently defeats their claims on the preliminary record.
+Breyer and Kagan would find that the applicants have failed to establish a substantial burden, and they agree that the Government's justification defeats their claims on the preliminary record.
 
 They expressly reserve whether ordinary for-profit corporations possess religious-exercise rights under RFRA and whether corporate owners may independently invoke RFRA against obligations imposed upon their corporations.
 

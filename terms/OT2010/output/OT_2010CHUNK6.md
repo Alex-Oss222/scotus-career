@@ -216,7 +216,7 @@ Carrigan's disclosure answered the obligation to disclose the relationship. It d
 
 ##### II. Participation in the legislative session
 
-When an officer is validly disqualified from voting on a particular matter, the legislative body may also bar him from advocating its passage or defeat in that decisional proceeding. That reasonable incident of recusal concerns the officer’s role in the session. Nevada otherwise permits him to participate in considering the matter. No party presented an independently sufficient challenge to that paired restriction. The distinct objections concerning private political association and vagueness were not preserved to sustain the judgment, and a broader restriction on speech outside the proceeding lies beyond the question decided.
+The separate restriction on advocacy of passage or defeat in the decisional proceeding affords no independent ground to sustain the judgment below because no independently sufficient challenge to that restriction is properly presented. The Court’s holding respecting a binding vote does not decide the constitutional validity of restrictions on actual speech; a properly presented challenge to a prohibition on participation through protected expression must be adjudicated under the applicable constitutional standard in light of the setting and the actual terms of the restriction. Nevada otherwise permits the officer to participate in considering the matter. Speech outside the proceeding and the unpreserved association and vagueness arguments remain undecided.
 
 #### Precedent Treatment
 
@@ -227,7 +227,7 @@ When an officer is validly disqualified from voting on a particular matter, the 
 
 #### Law After Decision
 
-States and municipalities may enforce neutral recusal requirements against officials exercising delegated voting authority. A disqualified member’s exclusion from advocacy for or against that measure in the legislative proceeding may accompany the voting exclusion. Restrictions on personal campaign speech or association require analysis of the particular constitutional interest they burden.
+States and municipalities may enforce neutral recusal requirements against officials exercising delegated voting authority. Whether a disqualified member may also be barred from advocating for or against that measure in the legislative proceeding is left to a properly presented challenge. Restrictions on personal campaign speech or association require analysis of the particular constitutional interest they burden.
 
 #### Separate Positions Relevant to the Decision
 

@@ -64,7 +64,7 @@ Holt is entitled to prospective protection against discipline for growing the re
 
 - *Cutter v. Wilkinson* supplies the statutory allocation of proof and the weight due substantiated custody concerns.
 - *Gonzales v. O Centro Espírita Beneficente União do Vegetal* requires the government to justify denying the particular accommodation.
-- *Burwell v. Hobby Lobby Stores* distinguishes a burden on another’s exercise and an accommodation that would compromise others’ coverage from a restriction on the claimant’s own observance.
+- *Burwell v. Hobby Lobby Stores* recognized a substantial burden on the assumed-eligible employers’ own exercise and separately upheld the challenged requirement on claimant-specific justification at the preliminary stage, considering lost coverage for affected employees and dependents and the absence of a feasible equally effective alternative on that record. The Government retains the burden of persuasion. Here workable alternatives meet the demonstrated security interests and no comparable loss of an independent benefit to nonclaimants was established.
 
 #### Law After Decision
 
@@ -72,7 +72,7 @@ Prison officials must substantiate the need to deny an individual religious acco
 
 #### Separate Writings
 
-Justice Ginsburg, joined by Justice Sotomayor, emphasizes Cutter’s protection of the interests of people who do not share the claimant’s beliefs. The corporate claim in Hobby Lobby raised employee coverage and lacked proof of an equally effective substitute. This personal accommodation entails no comparable deprivation.
+Justice Ginsburg, joined by Justice Sotomayor, emphasizes Cutter’s protection of the interests of people who do not share the claimant’s beliefs. The corporate claim in Hobby Lobby raised employee coverage, and the record showed no feasible and equally effective substitute. This personal accommodation entails no comparable deprivation.
 
 Justice Sotomayor also writes separately. Cutter calls for respect for a plausible security explanation supported by reasonably available evidence. Officials must answer identified alternatives, including relevant experience at comparable prisons, but need not disprove every imaginable method or have considered each one before adopting the rule. Resources matter to practicability, although §2000cc-3(c) contemplates that compliance can entail expense.
 

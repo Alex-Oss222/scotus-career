@@ -222,7 +222,7 @@ California may use a catchall instruction, but jurors must have an intelligible 
 
 ## Procedure After Action
 
-The district court shall set and monitor a reasonable compliance period. California must commence a lawful new penalty proceeding within it or impose the lawful noncapital sentence. If the period expires without a new proceeding, California may no longer enforce the death sentence.
+The district court shall set a definite reasonable time for California to initiate a lawful new penalty proceeding or impose a lawful noncapital sentence, bar execution under the defective death sentence and retain jurisdiction to verify correction. Timely initiation does not discharge the writ; the court shall require lawful completion within a reasonable time, extending time for demonstrated good cause after hearing the parties. If California fails to meet either condition without an authorized extension, it may no longer enforce the defective death sentence and must implement the lawful noncapital consequence. The conviction and independently lawful custody stand.
 
 ## Source Notes
 

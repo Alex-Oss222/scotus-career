@@ -102,7 +102,7 @@ Franklin permits compensation for proved intentional discrimination in the estab
 
 ## Precedent Treatment
 
-- **United States v. Nordic Village, Inc., 503 U.S. 30 (1992):** Applies the requirement of unequivocal enacted consent to the particular affirmative monetary remedy; a plausible narrower statutory operation defeats the asserted waiver. The original §106(c) holding and its limits remain unchanged.
+- **United States v. Nordic Village, Inc., 503 U.S. 30 (1992):** Applies the requirement of unequivocal enacted consent to the particular affirmative monetary remedy. After using ordinary interpretive tools, the Rehabilitation Act's assistance-recipient/provider, employment, fee and State-remedy provisions leave a reasonable narrower reading excluding this federal program operator's compensatory-damages claim; no particular waiver formula is required, but the narrower reading defeats unequivocal consent. The original §106(c) holding and its limits remain unchanged.
 - **United States Department of Energy v. Ohio, 503 U.S. 607 (1992):** Applies the distinction between federal substantive or adjudicatory coverage and the limits of incorporated monetary-remedy provisions; no pollution-remedy question is reopened.
 - **Franklin v. Gwinnett County Public Schools, 503 U.S. 60 (1992):** Preserves appropriate relief in the established Title IX action and distinguishes that remedial inquiry from federal sovereign consent. Compensation still requires proved intentional discrimination, recipient responsibility, causation and compensable loss; their satisfaction is not decided here.
 - **FDIC v. Meyer, 510 U.S. 471 (1994):** Preserves the separate inquiries into waiver, substantive cause and recovery, including the effect of a genuinely broad sue-and-be-sued clause. No such clause supplies this academy claim's waiver; no agency Bivens question is decided.
@@ -551,7 +551,7 @@ The evidence distinguishes findings from testimony and common practices from sta
 
 ### II. The access violation requires a real connection to a qualifying claim
 
-**Operative rule:** A Bounds access-liability claim requires actual or evidence-supported imminent hindrance of a qualifying, nonfrivolous legal claim, subject to the validity of restrictions reasonably related to legitimate penological interests. The prisoner need not win the obstructed case or complete an impossible filing, but a deficient inventory, preferred staffing arrangement or abstract wish for better research does not alone establish the violation.
+**Operative rule:** A completed denial of meaningful court access requires actual hindrance of a qualifying, nonfrivolous legal claim. For prospective relief, concrete evidence of an imminent hindrance of such a claim can establish the threatened denial, subject to ordinary standing and equitable requirements. In either setting, restrictions reasonably related to legitimate penological interests remain valid. The prisoner need not win the obstructed claim or complete an impossible filing; a deficient inventory, preferred staffing arrangement or abstract wish for improved legal research does not alone establish actual or threatened denial. Retrospective recovery requires a completed violation and its own remedial predicates.
 
 **Authority:** Part II of Kennedy's Opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia and Thomas; five Justices adopt this substantive access-liability rule. The additional preliminary Article III merits screen and categorical restrictions in Scalia's concurrence have only four votes.
 
@@ -632,7 +632,7 @@ No precedent is overruled. Gluth's earlier remedy supplies background and a prop
 
 ## Law After Decision
 
-The controlling access-liability rule requires actual or evidence-supported imminent obstruction of a qualifying nonfrivolous claim, without requiring ultimate success or an impossible completed filing. Five Justices adopt that rule; only four would additionally make preliminary arguable-merits proof a jurisdictional screen, impose their subgroup-standing rule, or categorically confine affirmative Bounds capability to sentence/conditions claims and initial presentation. Those additional propositions are not law.
+The controlling access rule requires actual obstruction of a qualifying nonfrivolous claim for a completed denial and permits concrete evidence of an imminent obstruction to establish a threatened denial supporting prospective relief, without requiring ultimate success or an impossible completed filing. Five Justices adopt that rule; only four would additionally make preliminary arguable-merits proof a jurisdictional screen, impose their subgroup-standing rule, or categorically confine affirmative Bounds capability to sentence/conditions claims and initial presentation. Those additional propositions are not law.
 
 Effective assistance, security, represented scope and violation-linked relief remain distinct. Supported common proof may justify corresponding common relief, but the existing findings do not sustain this unrestricted statewide decree. The demonstrated access wrong survives. The original PLRA independently controls prospective relief, termination procedures, conditional stays and masters at the exact scopes above; enactment creates no motion or automatic dissolution.
 

@@ -375,7 +375,7 @@ In Justice Kennedy’s view, a deliberate, uncoerced incriminating answer in tho
 
 #### Mandate, Remedy, and Stage
 
-The Sixth Circuit’s remand directs the District Court to order Thompkins’s release from state custody unless Michigan commences a new trial within 180 days of the final federal-court judgment in this case. Commencement of the trial satisfies the condition. On the present record the prosecution may not use the jail answer in its case in chief. The separate denial of the prosecutorial-misconduct claim stands.
+The Sixth Circuit’s remand directs the District Court to order Thompkins’s release from state custody unless Michigan commences a new trial within 180 days of the final federal-court judgment in this case. Commencement within that period is not itself completed correction. The District Court retains jurisdiction to ensure the State completes lawful correction without unreasonable delay, may set a reasonable completion schedule and extend a deadline for demonstrated justification, and must give effect to the writ if the State fails to comply. Independent grounds of lawful custody remain unaffected. On the present record the prosecution may not use the jail answer in its case in chief. The separate denial of the prosecutorial-misconduct claim stands.
 
 **Source Notes.** *People v. Thompkins*, No. 242478 (Mich. Ct. App., Feb. 3, 2004), pp. 1–5. *Thompkins v. Berghuis*, No. 05-70188 (E.D. Mich., Sept. 28, 2006), petition appendix 39a–72a. *Thompkins v. Berghuis*, 547 F.3d 572 (6th Cir. 2008), and judgment in No. 06-2435 (Nov. 19, 2008), appendix to brief in opposition 17a.
 

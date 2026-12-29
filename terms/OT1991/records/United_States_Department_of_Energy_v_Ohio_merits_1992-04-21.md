@@ -99,7 +99,7 @@ Judgment reversed and consolidated action remanded. In No. 90-1341 the found CWA
 **Precedent treatment.**
 
 - United States v. Mitchell, 445 U.S. 535 — applied: federal consent to the asserted liability must be unequivocal.
-- United States v. Nordic Village, Inc., decision of February 25, 1992 — applied: a plausible narrower construction defeats asserted consent to the particular affirmative monetary remedy.
+- United States v. Nordic Village, Inc., decision of February 25, 1992 — applied: where genuine ambiguity remains after ordinary interpretive tools, a reasonably supported narrower construction defeats asserted consent to the particular affirmative monetary remedy.
 - Engel v. Davenport, 271 U.S. 33 — applied: statutory incorporation includes the referenced provision’s limitations.
 - Ruckelshaus v. Sierra Club, 463 U.S. 680, and McMahon v. United States, 342 U.S. 25 — applied: waiver is not enlarged beyond what the enacted language requires.
 

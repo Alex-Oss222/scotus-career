@@ -1,6 +1,6 @@
 **Case and dockets:** Davis v. Ayala, No. 13-1428
 **Event and date:** Merits judgment, 2015-06-18
-**Result:** Ninth Circuit judgment directing a conditional writ affirmed, 5–4. California must commence a lawful retrial within a reasonable time fixed by the district court or release Ayala from custody under the convictions and resulting sentences. Execution under the affected death judgment is barred.
+**Result:** Ninth Circuit judgment directing a conditional writ affirmed, 5–4. California must commence a lawful retrial within a reasonable time fixed by the district court and complete the corrective proceeding within a reasonable schedule, or release Ayala from custody under the convictions and resulting sentences. Execution under the affected death judgment is barred.
 **Version / lineage:** Original decision.
 
 ## Record, stage and participation
@@ -44,7 +44,7 @@ If the prisoner overcomes that barrier and establishes a preserved constitutiona
 
 **Judgment.** Affirmed, 5–4. **Supporting:** Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. **Opposing:** Scalia, Kennedy, Thomas and Roberts. The conditional writ reaches the convictions and the resulting sentences. The affected death judgment may not be executed.
 
-The district court shall fix a reasonable time for California to commence a lawful retrial. If California does not commence that retrial in time, it must release Ayala from custody under the challenged judgments.
+California must commence a lawful retrial within a reasonable period set by the district court and complete the corrective proceeding within a reasonable schedule, or release Ayala from custody under the challenged judgments. The district court retains jurisdiction to verify compliance, may extend deadlines for demonstrated good cause consistent with timely correction, and shall not permit execution under the affected judgment. Timely commencement alone does not discharge the writ; any independent lawful custody remains unaffected.
 
 ## Published positions for continuity
 
@@ -120,7 +120,7 @@ Justice Roberts, joined by Justices Scalia, Kennedy and Thomas, agrees that Cali
 
 ## Procedure After Action
 
-The district court shall fix a reasonable time for California to commence a lawful retrial. If California does not commence that retrial in time, it must release Ayala from custody under the challenged judgments.
+California must commence a lawful retrial within a reasonable period set by the district court and complete the corrective proceeding within a reasonable schedule, or release Ayala from custody under the challenged judgments. The district court retains jurisdiction to verify compliance, may extend deadlines for demonstrated good cause consistent with timely correction, and shall not permit execution under the affected judgment. Timely commencement alone does not discharge the writ; any independent lawful custody remains unaffected.
 
 ## Source Notes
 

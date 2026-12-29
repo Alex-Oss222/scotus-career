@@ -56,7 +56,7 @@ The competing accounts of contact and Christeson’s knowledge, the scope of the
 
 ## 2015-01-20 — Holt v. Hobbs, No. 13-6827
 
-Justice Ginsburg, joined by Justice Sotomayor, emphasizes Cutter’s protection of the interests of people who do not share the claimant’s beliefs. The corporate claim in Hobby Lobby raised employee coverage and lacked proof of an equally effective substitute. This personal accommodation entails no comparable deprivation. Justice Sotomayor also writes separately. Cutter calls for respect for a plausible security explanation supported by reasonably available evidence. Officials must answer identified alternatives, including relevant experience at comparable prisons, but need not disprove every imaginable method or have considered each one before adopting the rule. Resources matter to practicability, although §2000cc-3(c) contemplates that compliance can entail expense.
+Justice Ginsburg, joined by Justice Sotomayor, emphasizes Cutter’s protection of the interests of people who do not share the claimant’s beliefs. The corporate claim in Hobby Lobby raised employee coverage, and the record showed no feasible and equally effective substitute. This personal accommodation entails no comparable deprivation. Justice Sotomayor also writes separately. Cutter calls for respect for a plausible security explanation supported by reasonably available evidence. Officials must answer identified alternatives, including relevant experience at comparable prisons, but need not disprove every imaginable method or have considered each one before adopting the rule. Resources matter to practicability, although §2000cc-3(c) contemplates that compliance can entail expense.
 
 ## 2015-01-20 — Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc., No. 13-854
 

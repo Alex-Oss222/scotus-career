@@ -445,11 +445,11 @@ The publisher must safeguard the identifying information and ordinarily needs ad
 
 ##### Comparative effectiveness
 
-When a content-based criminal restriction on protected adult Internet speech is defended as a means of protecting children, the Government must show that a practically available and materially less restrictive alternative would be less effective. The comparison must account for how each method works in actual use. On this trial record the Government failed to carry that burden.
+When a criminal content restriction burdens lawful adult Internet expression and a concrete, plausibly effective measure would materially reduce that speech burden, the Government must establish that the alternative’s practical inadequacy in serving the compelling child-protection interest is sufficient to justify the broader burden. A speculative alternative is insufficient, but a marginal advantage of the challenged law does not alone establish its necessity. The comparison must account for how each method works in actual use. On this completed trial record the Government has not made that showing for COPA in comparison with receiving-end filtering.
 
 *Reno v. ACLU* protects adults’ lawful access while government pursues the compelling interest in protecting children. *United States v. Playboy Entertainment Group* and the second *Ashcroft* decision place the comparative burden on the Government. The trial court found that receiver-side filters can be adjusted for the child and switched off by adults. They reach foreign and noncommercial sources outside COPA. The trial evidence placed the blocking rate for many tested filters at about 95 percent when used. A separate study on which the Government relied found that about 54 percent of parents used filters.
 
-Filters could miss material or block too much, and COPA could add protection in unfiltered homes. But a credential does not reliably establish who is at the keyboard, and COPA misses substantial foreign content. The affirmative defenses do not preserve anonymous access as filters do. The evidence of additional protection in some households did not establish that feasible filtering would be less effective overall. The court need not equate filter performance after installation with parental adoption to reach that conclusion.
+Filters could miss material or block too much, and COPA could add protection in unfiltered homes. But a credential does not reliably establish who is at the keyboard, and COPA misses substantial foreign content. The affirmative defenses do not preserve anonymous access as filters do. The evidence of additional protection in some households did not establish that the practical inadequacy of feasible filtering is sufficient to justify the broader burden. The court need not equate filter performance after installation with parental adoption to reach that conclusion.
 
 ##### Scope of final relief
 
@@ -462,7 +462,7 @@ The grant made independent vagueness and substantial overbreadth questions condi
 #### Precedent Treatment
 
 - *Reno v. ACLU* supplies the governing protection for adults’ access to lawful Internet expression when Congress seeks to shield minors.
-- *United States v. Playboy Entertainment Group* assigns the Government the burden of showing that the less restrictive receiver-side alternative would be less effective.
+- *United States v. Playboy Entertainment Group* assigns the Government the burden of showing that the less restrictive receiver-side alternative’s practical inadequacy justifies the broader burden.
 - *Ashcroft v. ACLU*, 535 U.S. 564, forecloses automatic facial invalidation from community standards alone.
 - *Ashcroft v. ACLU*, 542 U.S. 656, required an evidence-based comparison of filtering and COPA’s publisher obligations at the preliminary stage. The complete record now supports permanent relief.
 

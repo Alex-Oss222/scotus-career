@@ -592,7 +592,7 @@ On the first petition, the billing entries and psychiatric consultation show tha
 
 #### Mandate, Remedy, and Stage
 
-The Ninth Circuit’s judgment sustaining the conditional penalty writ stands. The District Court shall fix a reasonable period for California to begin a new penalty proceeding or impose a lawful noncapital sentence. If California takes neither step in time, it may no longer execute the existing death sentences. The murder convictions remain in force.
+The Ninth Circuit’s judgment sustaining the conditional penalty writ stands. The District Court shall give California a reasonable period either to commence a lawful new penalty proceeding or to impose a lawful noncapital sentence. Timely commencement preserves the opportunity to cure but does not itself complete correction. The District Court retains jurisdiction to supervise effective correction, set a reasonable completion schedule where needed and extend a deadline for demonstrated justification. California may not execute under the challenged sentences while their constitutional defect remains uncorrected. If timely correction fails, the existing death sentences may not be enforced. The murder convictions and independent lawful custody remain intact.
 
 **End of entry: Cullen v. Pinholster, Merits decision, April 4, 2011.**
 

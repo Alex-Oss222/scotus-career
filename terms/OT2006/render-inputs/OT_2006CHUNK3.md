@@ -708,7 +708,7 @@ Texas may use factual sentencing questions and leave the jury free to weigh each
 
 ## Procedure After Action
 
-The Fifth Circuit must remand for the district court to grant the conditional penalty writ. Execution under the defective judgment is barred. The district court shall fix and enforce a definite, reasonable period and require Texas to report its election. Texas must begin a constitutionally adequate new punishment proceeding within that period or impose the lawful noncapital sentence. If Texas fails to begin timely correction, the district court shall vacate the death sentence and enforce the lawful noncapital consequence. Cole’s conviction and custody under a lawful noncapital judgment remain intact.
+The Fifth Circuit must remand for the district court to grant the conditional penalty writ. Execution under the defective judgment is barred. The district court shall fix and enforce a definite, reasonable period and require Texas to report its election. Texas must begin a constitutionally adequate new punishment proceeding within that period or impose the lawful noncapital sentence. Timely commencement is not discharge of the writ. The district court shall retain jurisdiction, bar execution under the defective sentence until lawful replacement, and require completion within a reasonable period subject to extensions for demonstrated good cause after hearing the parties. If Texas fails to commence or complete timely correction without an authorized extension, the district court shall vacate the defective death sentence and enforce the lawful noncapital consequence. Cole’s conviction and custody under a lawful noncapital judgment remain intact.
 
 ## Source Notes
 

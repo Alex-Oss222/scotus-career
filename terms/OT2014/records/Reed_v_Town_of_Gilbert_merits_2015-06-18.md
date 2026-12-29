@@ -91,7 +91,7 @@ The trigger in Gilbert's code is what the sign tells the reader. Replace directi
 
 - *Turner Broadcasting System v. FCC* supplies the distinction between the operation of a rule and its professed purpose. Gilbert cannot neutralize a topic-based trigger by identifying a benign goal.
 - *Ward v. Rock Against Racism* continues to permit reasonable, narrowly tailored, message-independent time, place and manner rules serving significant interests and leaving ample alternative channels.
-- *Hill v. Colorado* addressed an approach to another person. Its physical trigger does not extend to a limit that turns on a sign's topic.
+- *Hill v. Colorado* sustained at its authoritative scope a specified knowing, nonconsensual physical approach rule and addressed the availability of stationary speech and consensual contact. It supplies no general authority to classify a restriction as content neutral merely because of its purpose, geographic scope or inclusion of a physical element when the restriction changes expressive rights according to the subject, idea or communicative function of the speech. The validity of *Hill*'s particular oral-purpose branch under the classification rule announced today is not presented or decided.
 - *McCullen v. Coakley* illustrates the separate inquiries into a physical rule's neutrality and its fit.
 - *City of Cincinnati v. Discovery Network* supplies the comparison between the physical harms of favored and disfavored displays. Its commercial-speech standard remains confined to that setting.
 

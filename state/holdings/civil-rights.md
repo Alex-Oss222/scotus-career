@@ -3359,9 +3359,9 @@ See also [classroom speech](../HOLDINGS.md#when-may-a-school-exclude-a-familys-c
 
 ##### How must the federal and Pennsylvania equality claims over the excluded classroom reading be tested?
 
-**Holding:** A judgment rejecting an equality challenge under ordinary rational-basis review cannot stand when its sole premise was a free-speech determination that has been set aside. The family must establish intentional differential treatment and show comparability within the actual classroom invitation. Deliberate exclusion of an eligible private contribution for its religious viewpoint requires the same heightened justification as on the speech claim. The Pennsylvania equality claim as litigated follows the federal analysis.
+**Holding:** A judgment rejecting an equality challenge under ordinary rational-basis review cannot stand when its sole premise was a free-speech determination that has been set aside. The family must establish intentional differential treatment and show comparability within the actual classroom invitation. Once the family proves intentional differential treatment of comparable eligible contributions, deliberate exclusion of an eligible private contribution for its religious viewpoint requires the same strict scrutiny as on the speech claim. The Pennsylvania equality claim as litigated follows the federal analysis.
 
-**Proposition-level authority:** Kennedy’s Part II, joined by Scalia, Thomas, Ginsburg, Roberts and Sotomayor. Stone-Zsela supports both equality judgments without joining the rationale.
+**Proposition-level authority:** Kennedy’s Part II, joined by Scalia, Thomas, Ginsburg, Roberts and Sotomayor; Ginsburg does not join the strict-scrutiny standard. Stone-Zsela supports both equality judgments without joining the rationale.
 
 **Operative remedy or transition:** Vacate both equality judgments and examine each cross-motion on its own terms, including whether other speakers were admitted on comparable terms and whether the school intentionally singled out this family.
 

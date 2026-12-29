@@ -25,7 +25,7 @@ The separate existing indictment-dismissal component is unaddressed expressly. T
 
 ### I. An intentional threatening method may be prohibited
 
-**Holding and operative rule.** Virginia may prohibit burning a cross on another's property, a highway, or another public place with intent to intimidate a person or group through a serious threat of unlawful violence, when the prohibition operates without regard to the speaker's viewpoint. The State must prove the threatening communication and the statutory intent beyond a reasonable doubt in the circumstances of the particular act; an intent actually to carry out the threatened violence is unnecessary.
+**Holding and operative rule.** Virginia may prohibit burning a cross on another's property, a highway, or another public place with intent to intimidate a person or group through a serious threat of unlawful violence. The State may select this defined threatening method because its historically demonstrated capacity for intimidation bears directly on the reason true threats may be proscribed, not because of any view the symbol conveys. The prohibition must operate without regard to viewpoint, and the State must establish the actual threatening communication and the statutory intent beyond a reasonable doubt in the particular context. Intent to execute the threatened violence is unnecessary. This holding does not authorize selection of a threatening method merely because the associated political, religious or ideological ideas are disliked.
 
 **Authority.** Part I of the lead opinion is an opinion of the Court: Stone-Zsela, Stevens, O'Connor, Scalia and Breyer directly join its rule and explanation. Thomas agrees that the confined offense is permissible on his distinct conduct and alternative First Amendment grounds.
 
@@ -62,7 +62,7 @@ Black's conviction vacatur and indictment dismissal are affirmed. Seven Justices
 
 Elliott's conspiracy acquittal remains effective. The constitutional instructions and state-law remand conditions appear in Holdings, Part IV.
 
-R. A. V. v. City of St. Paul, 505 U.S. 377, retains its substantial-overbreadth holding; this decision resolves its open content-selection question only for the defined viewpoint-independent method of intentional intimidation.
+R. A. V. v. City of St. Paul, 505 U.S. 377, retains its substantial-overbreadth holding; this decision resolves its open content-selection question only for the defined viewpoint-independent method of intentional intimidation, selected for a reason bearing directly on why true threats may be proscribed.
 
 American Life League v. Reno (November 13, 1995) supplies the distinction between defined harmful conduct and protected advocacy. Its service-purpose law is distinct from the selected threatening method here.
 
@@ -72,7 +72,7 @@ County Court of Ulster County v. Allen, 442 U.S. 140, and Carella v. California,
 
 Griffith v. Kentucky, 479 U.S. 314, supplies application to nonfinal criminal cases. Preservation, ordinary error rules and separate collateral-review law retain their respective functions.
 
-The State may prohibit this viewpoint-independent method of intentional threatening intimidation, with proof of an actual serious threat and the statutory intent in context. Black's particular by-itself charge is constitutionally inadequate despite its general burden instructions. The Court's direct majorities establish those rules and the Elliott/O'Mara remand. The facial question remains fractured at the level described in Part III; the affirmed dismissal of Black's indictment binds the parties. Further proceedings for Elliott and O'Mara apply the constitutional requirements to the state law that validly remains and their different adjudicative records.
+The State may prohibit this viewpoint-independent method of intentional threatening intimidation, with proof of an actual serious threat and the statutory intent in context. It may not select a threatening method merely because the associated ideas are disliked. Black's particular by-itself charge is constitutionally inadequate despite its general burden instructions. The Court's direct majorities establish those rules and the Elliott/O'Mara remand. The facial question remains fractured at the level described in Part III; the affirmed dismissal of Black's indictment binds the parties. Further proceedings for Elliott and O'Mara apply the constitutional requirements to the state law that validly remains and their different adjudicative records.
 
 On remand Virginia determines authoritative construction or severance and then the permitted consequences for Elliott's trial and O'Mara's plea. Black's affirmed dismissal concludes that indictment. 
 
@@ -170,7 +170,7 @@ O'Connor delivers the opinion of the Court as to Parts I, II and IV and announce
 
 ### I. An intentional threatening method may be prohibited
 
-**Holding and operative rule.** Virginia may prohibit burning a cross on another's property, a highway, or another public place with intent to intimidate a person or group through a serious threat of unlawful violence, when the prohibition operates without regard to the speaker's viewpoint. The State must prove the threatening communication and the statutory intent beyond a reasonable doubt in the circumstances of the particular act; an intent actually to carry out the threatened violence is unnecessary.
+**Holding and operative rule.** Virginia may prohibit burning a cross on another's property, a highway, or another public place with intent to intimidate a person or group through a serious threat of unlawful violence. The State may select this defined threatening method because its historically demonstrated capacity for intimidation bears directly on the reason true threats may be proscribed, not because of any view the symbol conveys. The prohibition must operate without regard to viewpoint, and the State must establish the actual threatening communication and the statutory intent beyond a reasonable doubt in the particular context. Intent to execute the threatened violence is unnecessary. This holding does not authorize selection of a threatening method merely because the associated political, religious or ideological ideas are disliked.
 
 **Authority.** Part I of the lead opinion is an opinion of the Court: Stone-Zsela, Stevens, O'Connor, Scalia and Breyer directly join its rule and explanation. Thomas agrees that the confined offense is permissible on his distinct conduct and alternative First Amendment grounds.
 
@@ -198,7 +198,7 @@ Black's conviction vacatur and indictment dismissal are affirmed. Seven Justices
 
 ## Precedent Treatment
 
-R. A. V. v. City of St. Paul, 505 U.S. 377, retains its substantial-overbreadth holding; this decision resolves its open content-selection question only for the defined viewpoint-independent method of intentional intimidation.
+R. A. V. v. City of St. Paul, 505 U.S. 377, retains its substantial-overbreadth holding; this decision resolves its open content-selection question only for the defined viewpoint-independent method of intentional intimidation, selected for a reason bearing directly on why true threats may be proscribed.
 
 American Life League v. Reno (November 13, 1995) supplies the distinction between defined harmful conduct and protected advocacy. Its service-purpose law is distinct from the selected threatening method here.
 
@@ -210,7 +210,7 @@ Griffith v. Kentucky, 479 U.S. 314, supplies application to nonfinal criminal ca
 
 ## Law After Decision
 
-The State may prohibit this viewpoint-independent method of intentional threatening intimidation, with proof of an actual serious threat and the statutory intent in context. Black's particular by-itself charge is constitutionally inadequate despite its general burden instructions. The Court's direct majorities establish those rules and the Elliott/O'Mara remand. The facial question remains fractured at the level described in Part III; the affirmed dismissal of Black's indictment binds the parties. Further proceedings for Elliott and O'Mara apply the constitutional requirements to the state law that validly remains and their different adjudicative records.
+The State may prohibit this viewpoint-independent method of intentional threatening intimidation, with proof of an actual serious threat and the statutory intent in context. It may not select a threatening method merely because the associated ideas are disliked. Black's particular by-itself charge is constitutionally inadequate despite its general burden instructions. The Court's direct majorities establish those rules and the Elliott/O'Mara remand. The facial question remains fractured at the level described in Part III; the affirmed dismissal of Black's indictment binds the parties. Further proceedings for Elliott and O'Mara apply the constitutional requirements to the state law that validly remains and their different adjudicative records.
 
 ## Separate Writings
 

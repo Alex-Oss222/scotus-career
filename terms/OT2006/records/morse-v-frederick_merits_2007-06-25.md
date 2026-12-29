@@ -11,7 +11,7 @@ Morse and the district seek reversal. Frederick seeks damages and alteration of 
 
 Tinker requires more than disapproval of personal student expression. Fraser addresses lewd speech and Hazelwood school-sponsored expression. Boroff and LaVine distinguish suppression of viewpoint from supported disruption or a genuine safety response.
 
-Harlow and Hope require conduct-date fair warning without an identical factual precedent. Saucier v. Katz permits courts to select the decisional order and separates reasonable factual judgment on the merits from uncertainty about governing law. Boroff and LaVine postdate the principal's January 2002 conduct.
+Harlow and Hope require conduct-date fair warning without an identical factual precedent. Saucier v. Katz permits courts to select the decisional order and separates reasonable factual judgment on the merits from uncertainty about governing law. The Court's decisions in Boroff and LaVine postdate the principal's January 2002 conduct; any earlier operative circuit authority must be assessed in its own terms and cannot be equated with those later holdings.
 
 The term-opening holdings and tests, the pre-June 18 neutral projection, and the date-specific entering-law supplement identify the applicable current-term authorities.
 

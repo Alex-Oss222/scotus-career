@@ -1165,7 +1165,7 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 
 **Limits and questions not reached:** Neither performance, penalty prejudice nor the force of rebuttal evidence concerning an earlier killing could affect the remedy. The Court reached none of those issues.
 
-**Operative remedy or transition:** The Ninth Circuit’s 2008 judgment was vacated only as to assistance at the original penalty proceeding, with directions to dismiss that claim. The conviction stands. The District Court continues to supervise the *Ayers* writ, which bars execution under the original sentence if California fails, within the time allowed, to begin a lawful penalty proceeding or impose a lawful noncapital sentence.
+**Operative remedy or transition:** The Ninth Circuit’s 2008 judgment was vacated only as to assistance at the original penalty proceeding, with directions to dismiss that claim. The conviction stands. The District Court continues to supervise the *Ayers* writ, which bars execution under the original sentence until it is lawfully replaced and requires California, within the time allowed, to begin a lawful penalty proceeding, to be completed within a reasonable time, or impose a lawful noncapital sentence.
 
 **Treatment of earlier authority:** *Ayers v. Belmontes*, 549 U.S. 7, independently binds California. *Church of Scientology of California v. United States* permits adjudication when even partial relief remains. In *Calderon v. Moore*, a successful appeal could lift the obligation to retry. *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* addresses loss of a controversy after judgment, whereas the defect here preceded the additional merits ruling.
 

@@ -47,7 +47,7 @@ Assignment: Stone assigns Scalia from the seven-Justice reversal coalition. Assi
 
 ### Original §106(c) does not clearly authorize this monetary recovery
 
-**Holding and operative rule:** Original Bankruptcy Code §106(c) does not unequivocally waive the United States’ immunity from an affirmative personal money judgment recovering an unauthorized transfer under §550. A plausible construction giving the clause binding nonmonetary or claim-determination effect defeats the required clear consent to this monetary remedy; §106(a) and (b) retain their express claim and offset operations.
+**Holding and operative rule:** Original Bankruptcy Code §106(c) does not waive the United States’ sovereign immunity from an affirmative personal money judgment recovering an unauthorized transfer under §550. Congress must express consent to that remedy unequivocally in the statute read in its full legal and textual context. The clear-waiver canon resolves a genuine ambiguity remaining over the scope of enacted consent; it neither imposes particular words of waiver nor manufactures ambiguity by disregarding ordinary tools of statutory interpretation. Here §106(c) reasonably permits a binding determination of governmental rights and estate liabilities without an affirmative payment order, and neither §106(a) nor §106(b) consents to this judgment.
 
 **Authority:** Scalia’s opinion, joined by Stone, White, O’Connor, Kennedy, Souter and Thomas; seven of nine Justices control the statutory threshold.
 
