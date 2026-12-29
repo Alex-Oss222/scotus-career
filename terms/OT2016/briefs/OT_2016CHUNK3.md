@@ -53,7 +53,8 @@ Manuel seeks reversal and reinstatement. Recognize a Fourth Amendment action for
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -146,7 +147,8 @@ SCA seeks vacatur of laches judgment. Apply Petrella's statutory allocation to d
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -239,7 +241,8 @@ Board seeks reinstatement. Affirm broad statutory coverage and vacatur of challe
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -332,7 +335,8 @@ Drivers seek reversal of approval. Disallow nonconsensual final priority violati
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -425,7 +429,8 @@ Star seeks reversal. Affirm separability where features qualify independently as
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -519,7 +524,8 @@ A minimum above trivial benefit could sustain the judgment. Either an equal-oppo
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -615,7 +621,8 @@ If no effective relief remains, the Court cannot decide the discharge question. 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** The Government’s request for reinstatement is reconstructed from the supplied posture. The district court’s intervening judgment and the separate appeal are part of the record.
 
@@ -708,7 +715,8 @@ Moore seeks vacatur of death-eligibility determination. Vacate and remand for re
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -803,7 +811,8 @@ If the rule limits the price independent of communication, affirm the speech dis
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -896,7 +905,8 @@ Adopt abuse-of-discretion review with independent correction of legal error. Vac
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -992,7 +1002,8 @@ Affirm if the exclusion was required or if it could have made no lawful differen
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the vote to vacate the affected appellate ruling. The availability of a lawful lesser term is for the appeals court on remand.
 
@@ -1087,7 +1098,8 @@ If the Compact guaranteed the option, examine impairment, justification and the 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 

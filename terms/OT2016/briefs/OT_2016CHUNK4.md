@@ -53,7 +53,8 @@ Goodyear seeks reversal of fee amount. Require causal calculation, remand, allow
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -146,7 +147,8 @@ Carrier seeks reversal. Hold that §8902(m)(1) reaches benefit-payment reimburse
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -239,7 +241,8 @@ Petitioners seek reversal and return of collected sums. Hold unconstitutional co
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -332,7 +335,8 @@ Manrique seeks review of restitution. Affirm dismissal of restitution challenge 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -425,7 +429,8 @@ If the Tribe is the legal defendant, affirm dismissal absent waiver or authoriza
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -518,7 +523,8 @@ Venezuela seeks reversal. Require resolution of legal jurisdictional predicate a
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -611,7 +617,8 @@ Banks seek reinstatement of dismissals in both dockets. Recognize eligible munic
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -720,7 +727,8 @@ The court could uphold either provision if the danger of institutional dependenc
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Adopted law through June 27, 2016.
 * **Conditions:** None for partial vacatur. Jurisdiction exists for the challenges to both rules by a nonsitting candidate. Particular personal exceptions and any broader facial remedy must remain within the established claims and their proof.
 
@@ -830,7 +838,8 @@ One path would reject the additional rule, reverse as to Clark’s surviving est
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -924,7 +933,8 @@ The later order may be viewed as protecting a previously acquired state-law prop
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 
@@ -1019,7 +1029,8 @@ Midland seeks reinstatement of dismissal. Permit the FDCPA unfairness claim if k
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** None on the supplied baseline.
 

@@ -78,7 +78,8 @@ If the conspiracy defense is reached, adequate notice of the right and its appli
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** The filing dates and five appellate docket numbers establish the identity of the judgment under review. Dismissal of the writs is discretionary, not jurisdictionally compelled; the separate §1985(3) question remains a possible but disfavored ground for retaining review.
 
@@ -181,7 +182,8 @@ The contemporaneous briefs/transcripts and any additional remand record not spec
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** No case-specific condition on the default issue.
 
@@ -280,7 +282,8 @@ Assess the evidence for each product at filing. A sufficient showing permits aff
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** Proposed on the supplied OT2015 law. Verify any earlier adopted OT2016 Bristol-Myers specific-jurisdiction holding before final adoption; its historical holding does not itself enter simulated law. No consent ground required.
 
@@ -385,7 +388,8 @@ The contemporaneous briefs/transcripts and any additional remand record not spec
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** The Government’s harmlessness argument and the full trial record remain for the Sixth Circuit. No eligibility finding assumed.
 
@@ -489,7 +493,8 @@ The disclosures could affect the general account, an individual identification o
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions. No later adopted holding is presumed.
 * **Conditions:** None. The assessment rests on the supported historical findings and the uses of the evidence identified below.
 
@@ -608,7 +613,8 @@ The contemporaneous briefs/transcripts and any additional remand record not spec
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** Assume both an unjustified closure and deficient representation as presented. No finding about professional standards in 2006 is needed.
 
@@ -709,7 +715,8 @@ The contemporaneous briefs/transcripts and any additional remand record not spec
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** No material earlier dependency identified.
 
@@ -808,7 +815,8 @@ Identify the property interest under ordinary parcel-as-a-whole doctrine indepen
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** Accept, for this review, the courts below’s treatment of the 1995 transfer as triggering the merger rule. This does not make disputed unity of use a finding or determine the federal parcel question. No opinion on a different merger date or unresolved timeliness defense.
 
@@ -911,7 +919,8 @@ Reverse if competent advice would reasonably probably have led Lee to make a rat
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** Proceed on the deficiency found below and conceded here. No retroactive application of Padilla’s duty to initiate advice is necessary.
 
@@ -1010,7 +1019,8 @@ The Court could retain the trial-only exception and affirm, or affirm independen
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015 holdings through June 27, 2016. No material intervening adopted decision identified.
 * **Conditions:** Recommend the defined extension of the initial-review exception to first appeals of right as a genuine change in existing simulated law. The underlying procedural default and the lack of preservation of the substantive charge objection are fixed; the reason for the collateral omission, actual earlier practical opportunity and reasonable debate on both grounds remain for the courts below.
 
@@ -1113,7 +1123,8 @@ Affirm if independent complaint is new action brought outside repose; reverse if
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** The three-year interval and inclusion in the timely class complaint are accepted for this legal question. No independent same-term dependency identified.
 
@@ -1216,7 +1227,8 @@ If moot, dismiss/vacate as proper; if live, reverse categorical bar and remand f
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** The announcement alone does not end the controversy. The current administration of the program bears on what prospective order is needed.
 
@@ -1349,7 +1361,8 @@ A clear lack of fair warning could sustain dismissal even if a right and remedy 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Adopted holdings through June 27, 2016. Turkmen controls within its scope. The proposed disposition of #69 supplies no new rule.
 * **Conditions:** Decide the legal sufficiency of the pleaded claim. The record does not resolve the disputed account of danger or establish liability.
 
@@ -1484,7 +1497,8 @@ Reverse the unequal marital incident and require equal administration; affirm on
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Completed OT2015; subject to verification of earlier effective OT2016 decisions.
 * **Conditions:** Verify the present form of each record on remand before directing any further paperwork. The parties’ dispute over legal recognition survived the trial order.
 
@@ -1608,7 +1622,8 @@ IRAP [opposition](https://media.scotusblog.com/sanity-files/production/41e20b662
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** Adopted holdings through June 27, 2016, applied to the June 26, 2017 record. No unapproved same-term position supplies precedent.
 * **Conditions:** Interim only. Assess continuing standing and likely irreparable harm separately for each provision and claimant. The current record does not establish a likely forthcoming Hawaii refugee placement, interruption of a specified resettlement arrangement, or injury from crossing the cap independently of the pause. Obtain prompt updates on Maryland exposure, the May 24 interview, current recruitment, resettlement commitments and executive reviews for any expedited application to change interim relief.
 

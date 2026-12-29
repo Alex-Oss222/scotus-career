@@ -54,7 +54,8 @@ Applying the surviving bar permits vacatur and a state harmless-error inquiry. A
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional condition on the stated record.
 
@@ -150,7 +151,8 @@ Dismiss the appeal if no appellant establishes standing when appellate jurisdict
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional approval condition. The simulation provides a merits grant, not a finding of appellate standing or continuing Article III jurisdiction. The jurisdictional questions not resolved by the historical findings are for the limited remand; no historical fact, party position or preservation status may be altered.
 
@@ -244,7 +246,8 @@ If only the acquittals may be considered, their other undisputed elements may es
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional condition on the stated record.
 
@@ -337,7 +340,8 @@ Affirm the finished-product measure if it is required by the sale language or if
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional approval condition. The instruction, evidence and preservation history are fixed; the Federal Circuit must determine the legal effect of that record on remand.
 
@@ -430,7 +434,8 @@ Affirm under the family-gift application of *Dirks* and *Whitman*; alternatively
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional condition on the stated record.
 
@@ -523,7 +528,8 @@ Affirm the refusal under lawful discretion, with or without addressing the dispu
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional condition on the stated record.
 
@@ -617,7 +623,8 @@ Affirm the Count II reversal if statutory entitlement concerns information-acces
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional condition on the reported record.
 
@@ -718,7 +725,8 @@ A specific-intent requirement that the bank bear financial loss could undermine 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** No additional approval condition. The distinct instructional challenge’s actual presentation and preservation are fixed by the historical trial and appellate record; their legal effect and any reviewable prejudice are assigned to the court of appeals on remand.
 
@@ -923,7 +931,8 @@ Affirm if the later conclusion alone supplies no new material evidence concernin
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, with later in-world decision texts unavailable.
 * **Conditions:** The claimant’s asserted new evidence is the later adjudicative result alone; no specific underlying evidence material to the first period has been offered.
 

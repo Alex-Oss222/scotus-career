@@ -55,7 +55,8 @@ Resolve district-specific standing and preclusion before liability. One path tre
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None. The record permits disposition of both districts.
 
@@ -156,7 +157,8 @@ If Article 10(a) encompasses service, the categorical ruling falls and the court
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 
@@ -251,7 +253,8 @@ If §1391(c) supplies the definition, specific jurisdiction may sustain the resi
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** Decide the corporate question on the admitted pleadings. The inconsistent description of Heartland’s legal form limits the mandate.
 
@@ -348,7 +351,8 @@ Affirm if the description establishes offers of independently unauthorized publi
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 
@@ -452,7 +456,8 @@ Reject the provocation rule as a separate route to excessive-force liability whe
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** The entry liability and knock-and-announce immunity determinations are outside the limited grant. The causal attribution of the shooting loss remains for remand; no independent earlier-tactical-conduct issue under Graham is resolved here.
 
@@ -573,7 +578,8 @@ Resolve the asserted §56 statutory authorization; construing it as federal venu
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 
@@ -683,7 +689,8 @@ An under-16 generic boundary in age-only statutory-rape cases would exclude the 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 
@@ -787,7 +794,8 @@ Exhaust both: reverse both infringement predicates; retain the ordinary distinct
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 
@@ -897,7 +905,8 @@ Affirm the vacatur and remand for possible civil proceedings, either by adopting
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 
@@ -992,7 +1001,8 @@ Contemporaneous appellate opinions: [Maria Stapleton v. Advocate Health Care Net
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 
@@ -1087,7 +1097,8 @@ Acquisition reading: reverse the forfeiture reversal and restore denial because 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** No additional case-specific dependency identified on the supplied baseline.
 

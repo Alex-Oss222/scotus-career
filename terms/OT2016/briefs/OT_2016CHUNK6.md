@@ -55,7 +55,8 @@ A categorical penalty classification would apply the five-year cutoff to the ful
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
@@ -150,7 +151,8 @@ Require standing for separate relief; vacate/remand to determine actual requeste
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
@@ -254,7 +256,8 @@ If the first appeal transferred this precise issue, vacate for lack of authority
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** The votes on both orders follow from the historical record. The Court’s disposition in No. 16-649 controls implementation of the remand in No. 16-1023.
 
@@ -375,7 +378,8 @@ Determine whether the posttrial rulings left a live request. Consider public acc
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
@@ -487,7 +491,8 @@ If present ownership controls, affirm dismissal on this prong. If origin control
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
@@ -582,7 +587,8 @@ Reject tactical route under §1291 without deciding Article III; reverse and rem
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
@@ -677,7 +683,8 @@ Invalidate and apply longer gender-neutral baseline where legislative structure 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
@@ -781,7 +788,8 @@ Reject federal disclosure injunction as outside specific remedy, hold marketing 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
@@ -891,7 +899,8 @@ Reverse habeas if reasonable jurist could find program meaningfully considers re
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** Use April 13, 2012 as the merits cutoff. No material change to Graham between the reasoned trial ruling and the summary appellate decision affects the analysis.
 
@@ -996,7 +1005,8 @@ Affirm if record only shows differential preference/usage and reasonable overall
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** The panel did not review the district court’s existing second-step causation findings. Remand addresses the remaining preserved appellate questions without reopening supported findings or reallocating plaintiffs’ burden.
 
@@ -1106,7 +1116,8 @@ A construction excluding group references could avoid the constitutional questio
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016. Walker and Summum supply the governing attribution principles.
 * **Conditions:** None. The result is independent of the proposed disposition in Mech.
 
@@ -1201,7 +1212,8 @@ Uphold specific jurisdiction only if the California conduct substantially connec
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None on specific jurisdiction. California must determine whether general jurisdiction remains procedurally available.
 
@@ -1323,7 +1335,8 @@ McWilliams reports that the federal filing lacked the prison records and most ho
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016. The state merits decisions are measured against the law in force when each was made.
 * **Conditions:** This disposition requires an express Court decision enlarging the limited grant to Question 2; Stone votes for enlargement. Relatedness, preservation and briefing alone do not enlarge the grant. No adjudication on Question 2 is represented as authorized if the limited grant remains unchanged.
 
@@ -1443,7 +1456,8 @@ Invalidate as applied or facially overbroad where extensive protected use and in
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 29, 2026 (user approval of all 72 proposed positions).
 * **Current-Through Baseline:** June 27, 2016, as supplied; conditional on any earlier effective same-term decisions.
 * **Conditions:** None beyond the stated baseline.
 
