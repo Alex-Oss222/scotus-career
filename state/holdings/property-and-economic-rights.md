@@ -808,7 +808,7 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 **Treatment of earlier authority:** *Nollan* requires an essential connection to a legitimate land-use objective when property is demanded as the price of a permit. *Dolan* requires rough proportionality to development impacts. *Koontz* reaches a refused demand and a qualifying monetary substitute. The owners’ actual option to retain their entitlements distinguished this transaction.
 
-For enforcement of the five covenants in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Business and Commercial Law](../HOLDINGS.md#could-the-united-states-enforce-the-five-owners-covenants-covering-the-high-line-trail-use-certificate). For the later purchaser’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#may-a-purchaser-recover-compensation-for-a-completed-federal-trail-use-taking-that-preceded-its-acquisition).
+For enforcement of the five covenants in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Business and Commercial Law](../HOLDINGS.md#could-the-united-states-enforce-the-five-owners-covenants-covering-the-high-line-trail-use-certificate). For the later purchaser’s claim, see [Federal Courts: Justiciability](../HOLDINGS.md#may-a-purchaser-recover-compensation-for-a-completed-federal-trail-use-taking-that-preceded-its-acquisition).
 
 ### Affordable home sales and alternative permit conditions
 

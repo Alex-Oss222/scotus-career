@@ -530,7 +530,7 @@ The Federal Circuit's judgment is reversed and the case remanded.
 ## Holdings
 **APA review of PTO factual findings.** Direct Federal Circuit review of PTO factual findings is governed by the applicable APA court-agency standard, not the clearly-erroneous standard used to review district-court findings. Section 559 preserves additional requirements imposed by statute or otherwise recognized by law, but the asserted pre-APA direct-review requirement has not been sufficiently established; the Federal Circuit must identify and apply the proper §706 category on the whole record.
 
-**Authority:** The Court's opinion, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas and Breyer.
+**Authority:** Scalia's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Souter, Thomas and Breyer; seven Justices.
 
 **Controlling explanation:** The PTO is an agency subject to the APA's review structure. Section 559 does preserve antecedent legal requirements; its expressness rule for later statutes is not a command that every pre-APA rule must have appeared in an express statute. The asserted exception nevertheless needs an identifiable legal foundation. The earlier decisions use varied standards in different settings, including interference suits, equity proceedings and direct appeals. Morgan v. Daniels addressed priority between contestants in a subsequent equity proceeding. Its requirement of a thorough conviction does not establish a general direct-appeal relationship equivalent to review of district-court facts. Neither the later specialized court's practice nor patent uniformity supplies the missing preserved requirement.
 

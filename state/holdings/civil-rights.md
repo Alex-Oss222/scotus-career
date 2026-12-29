@@ -711,7 +711,7 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 
 **Proposition-level authority:** Breyer’s Opinion of the Court and remedial disposition; Stone-Zsela, Stevens, Souter and Ginsburg join the bounded rule-and-remand ground. Four concurring Justices separately would find the interest already established.
 
-**Limits and questions not reached:** Substantial-evidence language is not rewritten as an express acquittal command; the whole misconduct, impartial-adjudication, evidence and sanction scheme matters. Punitive labels alone do not establish liberty; similarity to separately authorized administrative or protective custody alone does not defeat a punitive constraint. Later expungement supplies no retroactive process and discretionary parole consequences are not inevitable sentence extension. Wolff permits refusal of witnesses for irrelevance, lack of necessity or safety or correctional hazards. Neither the four concurring votes finding an established interest nor the dissent's four-vote replacement framework controls under Marks.
+**Limits and questions not reached:** Substantial-evidence language is not rewritten as an express acquittal command; the whole misconduct, impartial-adjudication, evidence and sanction scheme matters. Punitive labels alone do not establish liberty; similarity to separately authorized administrative or protective custody alone does not defeat a punitive constraint. Later expungement supplies no retroactive process and discretionary parole consequences are not inevitable sentence extension. Wolff permits refusal of witnesses for irrelevance, lack of necessity or safety or correctional hazards. The four concurring votes finding an established liberty interest do not displace the controlling five-Justice opinion, which remands the protected-interest and process questions for determination on the existing and properly developed record.
 
 **Operative remedy or transition:** Affirm the Ninth Circuit in the reviewed respect, leaving reversal of officials' summary judgment effective, and remand for genuine constraint, meaningful deprivation and due process determinations. The Court finds neither ultimate protected liberty nor liability; unrelated amended-complaint claims and defenses are not resolved.
 
@@ -908,7 +908,7 @@ Section 4247(d) supplies counsel, appointed when financially necessary, and oppo
 
 **Operative remedy or transition:** The judgment is vacated and the case remanded. The remand court must specify any supported dispute over material historical facts and decide immunity promptly under the correct standard.
 
-**Material judgment:** Vacatur and remand are supported by Stone, White, Blackmun, O'Connor, Kennedy, and Souter, 6–2. White would direct immunity; Stevens would affirm, and Scalia would reverse and direct immunity. These differing remedial positions do not enlarge the five-Justice controlling rationale.
+**Material judgment:** Stone, Blackmun, O'Connor, Kennedy, and Souter (five) vote to vacate and remand for open determination under the foregoing legal standard. White agrees with vacatur but would direct immunity, as separately stated; Scalia would reverse and direct immunity, and Stevens would affirm. The vacatur disposition is 6–2; only the five direct joins control the open-remand rationale. No immunity or liability determination is entered by the Court.
 
 **Treatment of earlier authority:** Harlow, Anderson v. Creighton, and Malley supply protection for reasonable mistakes and early judicial resolution when supported facts permit it. Watts supplies the contextual distinction between a true threat and protected expression. Mitchell, Beck, and Liberty Lobby are applied and preserved. No qualified-immunity rule is revised.
 
@@ -1966,7 +1966,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Holding:** A state prisoner may seek prospective declaratory and injunctive relief under §1983 against responsible officials to restore the legally required frequency of discretionary parole consideration when the judgment neither orders release nor establishes an entitlement to release or a shorter period of custody. Habeas is not the exclusive channel for this claim, and no general state-remedy exhaustion requirement attaches to the properly brought §1983 action.
 
-**Proposition-level authority:** Part II of O'Connor's opinion, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, and Souter; six Justices adopt the same rule and affirm this remedial channel.
+**Proposition-level authority:** O'Connor's Part II is joined by Stone-Zsela, Blackmun, Stevens, Kennedy, and Souter: six Justices including the author adopt this rule and affirm this remedial channel.
 
 **Limits and questions not reached:** Habeas remains exclusive for release-determining relief within Preiser's scope and is not declared unavailable here. This judgment restores consideration, not an entitlement to release or credits that themselves shorten custody. Independent due-process and state constitutional claims and the unappealed damages rulings are not decided.
 
@@ -2922,11 +2922,11 @@ The ultimate due-process dismissal binds the parties without a common sufficient
 
 ##### May a defendant contest continued disarmament under §922(g)(1) on evidence of rehabilitation?
 
-**Holding:** A defendant may raise an individual Second Amendment defense to a §922(g)(1) prosecution even though the conviction still qualifies under the statute. A defendant relying on a remote, nonviolent conviction must identify concrete circumstances bearing on the present risk, including the nature of the offense, elapsed time and sustained lawful conduct or rehabilitation. The Government must justify the substantial restriction by its substantial relationship to public safety and prove the statutory elements beyond a reasonable doubt.
+**Holding:** A defendant may raise an individual Second Amendment defense to a §922(g)(1) prosecution even though the conviction still qualifies under the statute. A defendant relying on a remote, nonviolent conviction must produce concrete circumstances calling continuing risk into question, including the nature of the offense, elapsed time and sustained lawful conduct or rehabilitation. Once that showing is made, the Government bears the burden of persuasion on constitutional justification: it must establish that the conduct-based disability remains substantially related to preventing armed harm in the circumstances and does not unnecessarily eliminate the protected activity. The Government separately must prove the statutory elements beyond a reasonable doubt. This holding does not create a further criminal element, shift ordinary proof rules for disputed historical facts or require a present-danger trial for every qualifying conviction.
 
-**Proposition-level authority:** Breyer’s opinion for a unanimous Court.
+**Proposition-level authority:** Breyer’s opinion for the Court, joined in full by Scalia, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor and Kagan. Stone-Zsela joins except as to the allocation of constitutional persuasion, which has eight votes.
 
-**Limits and questions not reached:** The Court leaves open who bears the ultimate burden of persuasion on the claimed constitutional exception. Statutory relief remains distinct. The law of the convicting jurisdiction governs whether there is a conviction. Section 921(a)(20) excludes antitrust, unfair-trade, restraint-of-trade and similar business-regulation offenses and state misdemeanors punishable by no more than two years from §922(g)(1)’s class of crimes punishable by more than one year. A conviction may cease to count after expungement, setting aside, pardon or restoration of civil rights. The proviso preserves the disability if the pardon, expungement or restoration expressly restricts the shipping, transport, possession or receipt of firearms. Barton claimed no such relief.
+**Limits and questions not reached:** The allocation of constitutional persuasion does not determine ordinary proof rules for disputed historical events, or create a new statutory element. The statutory classification and statutory restoration rules remain distinct. The law of the convicting jurisdiction governs whether there is a conviction. Section 921(a)(20) excludes antitrust, unfair-trade, restraint-of-trade and similar business-regulation offenses and state misdemeanors punishable by no more than two years from §922(g)(1)’s class of crimes punishable by more than one year. A conviction may cease to count after expungement, setting aside, pardon or restoration of civil rights. The proviso preserves the disability if the pardon, expungement or restoration expressly restricts the shipping, transport, possession or receipt of firearms. Barton claimed no such relief.
 
 **Treatment of earlier authority:** *Wright* requires justification proportionate to the actual restriction. *Skoien* upheld a disability after recent violence during supervision and left prolonged rehabilitation open. Its inquiry into the danger actually presented extends to a felony defendant who offers evidence of rehabilitation. *Fraternal Order of Police* concerned an official-use distinction and *Napier* a qualifying protective order. *Bean* requires an agency denial for statutory review under §925(c), a condition inapplicable to the constitutional defense in this prosecution.
 
@@ -2955,7 +2955,7 @@ The ultimate due-process dismissal binds the parties without a common sufficient
 
 **Limits and questions not reached:** Neither the label nor the available sentence establishes lifelong danger in each individual case.
 
-The statutory predicate is addressed in [Criminal Procedure](../HOLDINGS.md#does-a-fine-for-maryland-common-law-assault-and-battery-bring-the-conviction-within-the-two-year-misdemeanor-exception). The forfeited individual claim and the reservation of ultimate persuasion are addressed in [Federal Courts](../HOLDINGS.md#did-the-categorical-challenge-and-personal-prayer-for-relief-preserve-an-individual-challenge-based-on-current-risk) (*Schrader*, March 28, 2014, D.C. Circuit No. 11-5352).
+The statutory predicate is addressed in [Criminal Procedure](../HOLDINGS.md#does-a-fine-for-maryland-common-law-assault-and-battery-bring-the-conviction-within-the-two-year-misdemeanor-exception). The forfeited individual claim and the allocation of constitutional persuasion are addressed in [Federal Courts](../HOLDINGS.md#did-the-categorical-challenge-and-personal-prayer-for-relief-preserve-an-individual-challenge-based-on-current-risk) (*Schrader*, March 28, 2014, D.C. Circuit No. 11-5352).
 
 **Treatment of earlier authority:** *Heller* protects ordinary possession in the home. *Wright* connects the justification required to the restriction’s practical burden. *Skoien* recognizes the safety significance of demonstrated violence and retains its application to recent domestic batteries and possession during probation.
 
@@ -3677,7 +3677,7 @@ For the other questions in Walmer v. Department of Defense, Tenth Circuit No. 93
 
 **Proposition-level authority:** O'Connor's Part I, joined by Scalia, Kennedy, Thomas and Breyer; five Justices.
 
-**Current-force modification:** Shahar v. Bowers, March 2, 1998, Part III-B: to the extent a military personnel rule classifies by sexual orientation or operates as a deliberate status proxy, Shahar's intermediate scrutiny, not the ordinary review applied here, governs. This preliminary judgment stands, and the rule is reassessed under that standard when it materially affects it.
+**Current-force modification:** Shahar v. Bowers, March 2, 1998, Part III-B: Shahar's intermediate scrutiny, not the ordinary review applied here, governs this same-sex-conduct rule if it singles out conduct because of its same-sex character; neutral, independently duty-related conduct restrictions remain distinct. This preliminary judgment stands, and the rule is reassessed under that standard when it materially affects it.
 
 **Limits and questions not reached:** This is preliminary review of admitted conduct with stipulated exception ineligibility. The full retention-exception criteria, their validity and application to other claimants are not adjudicated. No final validity declaration, orientation-only inference rule, later-statute ruling, Government actual-purpose burden, individualized-impairment requirement or universal scrutiny tier follows. The other equitable factors were assumed below, not found satisfied.
 
@@ -3700,7 +3700,7 @@ For the speech question in Thomasson v. Perry, Fourth Circuit No. 95-2185, decid
 
 **Proposition-level authority:** O'Connor's opinion, joined by Scalia, Kennedy, Thomas and Breyer; five direct joins.
 
-**Current-force modification:** Shahar v. Bowers, March 2, 1998, Part III-B: to the extent a military personnel rule classifies by sexual orientation or operates as a deliberate status proxy, Shahar's intermediate scrutiny, not the ordinary review applied here, governs. This judgment stands, and the statement rule is reassessed under that standard when it materially affects it; its conduct-likelihood and genuine-rebuttal requirements remain minimum conditions.
+**Current-force modification:** Shahar v. Bowers, March 2, 1998, Part III-B: Section 654(b)(2)'s explicit identity-triggered rebuttable inference is a sexual-orientation classification, and Shahar's intermediate scrutiny governs any subsequent application. Its conduct-likelihood and genuine-rebuttal requirements remain minimum protections; the historic final judgment stands.
 
 **Material application:** The Board considered service history, supporting accounts and expert evidence and found the inference unrebutted. No exclusion of evidence or compelled denial of identity was established. Service excellence and absence of completed prohibited conduct do not automatically negate the predictive premise.
 
@@ -4735,7 +4735,7 @@ See [associational standing and the age bar to application](../HOLDINGS.md#may-t
 **Docket or dockets:** Third Circuit No. 95-5414; no separate Supreme Court docket stated.
 **Decided:** February 2, 1998.
 
-For the actual denied-letter controversy and bounded review, see Alexander v. Whitman, Third Circuit No. 95-5414; no separate Supreme Court docket stated, decided 1998-02-02, Federal Courts — Standing and controlled merits.
+For the actual denied-letter controversy and bounded review, see Alexander v. Whitman, Third Circuit No. 95-5414; no separate Supreme Court docket stated, decided 1998-02-02, Federal Courts — Standing and review within an established controversy.
 
 ##### Roe's constitutional-personhood rule governs the stillbirth claim
 
@@ -4777,7 +4777,7 @@ For the actual denied-letter controversy and bounded review, see Alexander v. Wh
 - Heller's controlling unequal-proof holding requires a reason related to the actual disadvantage; its separately sustained family-party rule preserves relevant generalizations and rejects automatic invalidity from narrower alternatives. The contrary formulation used below is not adopted.
 - Romer preserves review of the challenged additional disability notwithstanding remaining general protection; it creates no universal duty to enact a particular remedy.
 - Lujan, Lee and Yankton are applied to stage-appropriate personal injury and a concrete continuing legal obstacle. No summary-judgment burden or standing from unfavorable precedent alone is imposed.
-- Steel Co. preserves its rule against assumed constitutional power over contested merits and the confined Norton/Avrech settings. The Court creates no general weak-claim exception or lawyer-specific jurisdictional holding.
+- Steel Co.'s rule against deciding merits on assumed constitutional power is applied; review proceeds only within the mother's established controversy. The Court creates no general weak-claim exception or lawyer-specific jurisdictional holding.
 - Giardina controls the reported New Jersey wrongful-death exclusion and parental tort route, without deciding survival. Carey v. Lovett retains its severity requirement for parental distress; neither authority establishes an award here.
 - Levy, Glona, Weber and Parham v. Hughes preserve review of discriminatory conditions on existing remedies. Their distinct claimant and legitimacy classifications do not settle this live-birth boundary.
 - Allentown and McCardle retain the distinction between resolving an authorized question and leaving independent components undisturbed. Neither establishes a waiver or default in this case.
@@ -4871,7 +4871,7 @@ For the legal-immunity appeal boundary, see Danahy v. Buscaglia, Second Circuit 
 
 **Proposition-level authority:** Opinion of the Court (O'Connor), joined by Scalia, Kennedy, Thomas and Breyer; five Justices.
 
-**Current-force modification:** Shahar v. Bowers, March 2, 1998, Part III-B: to the extent a military personnel rule classifies by sexual orientation or operates as a deliberate status proxy, Shahar's intermediate scrutiny, not the ordinary review applied here, governs. This judgment stands, and the statement-based discharge rule is reassessed under that standard when it materially affects it.
+**Current-force modification:** Shahar v. Bowers, March 2, 1998, Part III-B: Section 654(b)(2)'s identity-triggered inference is an orientation classification despite genuine consideration of rebuttal; Shahar's intermediate scrutiny governs subsequent applications. The historical final discharge judgment stands.
 
 **Material application:** Two hearings considered Richenberg's denial and substantial service, character and discipline evidence, together with equivocal cross-examination answers about future conduct. The existing reasons and evidence permit a conduct-related assessment rather than conclusive reliance on orientation. Discounting general character testimony can reflect its limited bearing on propensity. A competing inference or sparse explanation alone does not establish constitutional invalidity or compel additional findings; no new demeanor finding or hypothetical agency reason supports the result.
 
@@ -4900,7 +4900,7 @@ For the legal-immunity appeal boundary, see Danahy v. Buscaglia, Second Circuit 
 
 ##### Sexual-orientation classifications receive intermediate scrutiny
 
-**Holding:** Sexual-orientation classifications receive intermediate scrutiny. Once government is shown to have disadvantaged an individual because of sexual orientation, including through a deliberate status proxy, it must demonstrate a genuine, important objective and a substantial relationship between that objective and the actual classification; it bears that burden, and moral disapproval, private bias, stereotype and post hoc or merely conceivable reasons do not carry it. Supported professional judgment and reasonable contemporaneous predictions receive substantial but nonconclusive weight, and the standard requires neither least restrictive means, an individual exception in every case nor an entitlement to a particular position. The standard adopted here does not itself establish fair notice in July 1991; prospective constitutional validity and personal damages liability remain separate on remand.
+**Holding:** Sexual-orientation classifications receive intermediate scrutiny. Once government is shown to have disadvantaged an individual because of sexual orientation, including through a deliberate status proxy, it must demonstrate a genuine, important objective and a substantial relationship between that objective and the actual classification; it bears that burden, and moral disapproval, private bias, stereotype and post hoc or merely conceivable reasons do not carry it. A rule expressly conditioning an adverse action on a statement of homosexual or bisexual identity classifies by sexual orientation even if the statement creates a rebuttable conduct inference. A rule singling out same-sex intimate conduct because of its same-sex character likewise cannot be treated as a neutral professional conduct restriction. Genuine opportunity to rebut is relevant to justification but does not change the tier. Supported professional judgment and reasonable contemporaneous predictions receive substantial but nonconclusive weight, and the standard requires neither least restrictive means, an individual exception in every case nor an entitlement to a particular position. The standard adopted here does not itself establish fair notice in July 1991; prospective constitutional validity and personal damages liability remain separate on remand.
 
 **Proposition-level authority:** Opinion of the Court (Souter), Part III-B: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer; five Justices. Kennedy joins Part III-A and the equality vacatur but not Part III-B. O’Connor, Scalia and Thomas reject Part III-B and would sustain the equality judgment under ordinary rationality.
 
@@ -5110,7 +5110,7 @@ For this case’s other questions, see Criminal Procedure (The challenged notifi
 
 ##### Postviability prohibition must preserve the presented necessary mental-health care
 
-**Holding:** A State may prohibit abortion after viability, but it must permit abortion necessary in competent individualized medical judgment to avert grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury. The patient need not await catastrophe; transient distress, unsupported assertion or mere preference does not establish the protected necessity.
+**Holding:** A State may prohibit abortion after viability only if it permits abortion when competent individualized medical judgment establishes that the procedure is necessary in time to avert a material risk of serious physical or mental health injury. The grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury presented here is sufficient; neither expected permanence nor catastrophic deterioration is a necessary condition. Transient distress, unsupported assertion or mere preference, without a supported material risk of serious harm, does not establish protected necessity.
 
 **Proposition-level authority:** Part III.A; Souter, joined by Stone-Zsela, Stevens, O’Connor, Kennedy, Ginsburg and Breyer: seven direct joins. Part III.B’s particular construction and relief directions receive the same joins except Stone-Zsela’s: six direct joins.
 
@@ -5830,7 +5830,7 @@ For the other questions decided in this same case, docket and date, see Federal 
 
 ##### Authority materially enabling discrimination, combined with the recipient's causal fault, supplies a narrower attribution route
 
-**Holding:** A recipient may be held responsible when school-conferred authority materially enables a teacher's intentional discrimination and the recipient's own actual knowledge or willfully blind, deliberately indifferent reporting failure causes that discrimination to continue. This is a sufficient route for attributing the discrimination beyond the actual-corrective-official-notice route; it establishes neither the underlying discrimination nor causal loss, damages or the defeat of a supported defense.
+**Holding:** A recipient may be held responsible when school-conferred authority materially enables a teacher's intentional discrimination and the recipient's own deliberate and unreasonable disregard of that known discrimination or its willfully blind, deliberately indifferent reporting failure causes the discrimination to continue. This is a sufficient route for attributing discrimination beyond actual notice to an official empowered to correct it; it establishes neither the underlying discrimination nor causal loss, damages or the defeat of a supported defense. Actual knowledge without a culpable response, or a reasonable corrective response that proves unsuccessful, is not enough by that branch.
 
 **Proposition-level authority:** Part II of Stone-Zsela's opinion has no other formal joins. Its stated attribution component supplies the narrower controlling ground under Marks v. United States and Cipollone's component-specific application. Stevens, Souter, Ginsburg and Breyer independently support attribution whenever actual delegated educational power materially aids intentional harassment, without Stone-Zsela's additional recipient-fault requirement. School-conferred authority must actually and materially enable the wrong; title or opportunity alone is insufficient under either ground. Every case meeting the narrower conjunction therefore meets that independently sufficient broader attribution route. Those judgment-supporting positions total five, without converting the four Justices into joins in Stone-Zsela's opinion.
 
@@ -5847,7 +5847,7 @@ For the other questions decided in this same case, docket and date, see Federal 
 
 **Authority of the judgment:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer support this formal reversal and ordinary remand. Stone-Zsela alone adopts Part III's application of his recipient-fault reasoning to the disputed warning and reporting evidence; the other four support further proceedings on their separately stated grounds. Their judgment agreement is not a five-Justice finding of actual knowledge, deliberate disregard, willful blindness, negligence, material aid, causation or liability. The Court orders neither compensation nor a compulsory trial. The unappealed constitutional, personal and state-law claims are not reopened.
 
-**Operative remedy or transition:** The Fifth Circuit's judgment is reversed only insofar as it affirms summary judgment for the district on the appealed Title IX claim, and the case is remanded. The lower courts must determine whether school-conferred authority materially enabled the discrimination and whether the recipient's own actual knowledge or willfully blind, deliberately indifferent reporting failure caused it to continue, while preserving the actual-notice route and the remaining elements, ordinary procedures and defenses.
+**Operative remedy or transition:** The Fifth Circuit's judgment is reversed only insofar as it affirmed summary judgment for the district on the appealed Title IX claim, and the case is remanded. The lower courts must determine whether school-conferred authority materially enabled the discrimination, and whether the recipient's deliberate and unreasonable disregard of that known discrimination or its willfully blind, deliberately indifferent reporting failure caused the discrimination to continue. The actual-corrective-official-notice and culpable-disregard route and all remaining elements, ordinary procedures and defenses remain available. No liability or compensation is found and no other claim is reopened.
 
 ### The experimental waiver did not require the employer to abandon the ordinary federal vision standard
 
@@ -8858,7 +8858,7 @@ For prospective officer relief and the conditions of the child-service remand in
 
 **Holding:** Ordinary passage along public streets, sidewalks and public ways for lawful purposes is fundamental liberty. When a claimant establishes a personal exclusion substantially barring that passage throughout neighborhoods for months, the government must show a compelling justification and a close, individualized fit between the restriction's necessity and scope and the danger addressed; a past arrest or conviction alone does not discharge that burden.
 
-**Proposition-level authority:** Breyer's opinion of the Court, joined on this proposition by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg; seven Justices.
+**Proposition-level authority:** Breyer's opinion of the Court, joined on this proposition by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg; seven Justices. Under Part I of the Court's opinion, by Scalia for five Justices, the rule is a merits adjudication of the plaintiffs' claims only if an independently live damages or prospective controversy is established on remand; no judgment on it rests on the appeal from the fee award. That condition appears under Federal Courts: Justiciability, Johnson v. City of Cincinnati, January 14, 2003, judgment below 310 F.3d 484.
 
 **Material application:** Both arrest-based and conviction-based exclusions from all public routes in designated zones for lawful purposes fail. An offense finding does not establish necessity for future exclusion. Resident, worker and limited social-service variances omit ordinary passage, caregiving and consultation; the 1998 termination amendment does not cure the remaining lack of fit.
 
@@ -8870,11 +8870,11 @@ For prospective officer relief and the conditions of the child-service remand in
 
 **Holding:** Government may not substantially interrupt an established parent-authorized family caregiving relationship through a categorical neighborhood exclusion without a compelling justification closely fitted to that interference. The claimant must establish the actual caregiving relationship and substantial disruption; an asserted past offense does not itself justify that disruption.
 
-**Proposition-level authority:** Breyer's opinion of the Court, joined on this proposition by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg; seven Justices.
+**Proposition-level authority:** Breyer's opinion of the Court, joined on this proposition by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg; seven Justices. The rule is subject to the same jurisdictional condition as the public-passage rule.
 
 **Material application:** Johnson's regular, mother-authorized care of five grandchildren, including school trips, is an established protected relationship. The offense predicate and variance system do not justify or accommodate the demonstrated interference.
 
-**Limits and questions not reached:** This ground independently sustains Johnson's constitutional success. It creates no automatic grandparent entitlement, power to override a fit parent's refusal, exemption from criminal law or rule equating ordinary indirect inconvenience with substantial disruption.
+**Limits and questions not reached:** On a live claim this ground independently sustains Johnson's constitutional success. It creates no automatic grandparent entitlement, power to override a fit parent's refusal, exemption from criminal law or rule equating ordinary indirect inconvenience with substantial disruption.
 
 **Treatment of earlier authority:** Moore protects extended-family life, Roberts distinguishes intimacy from professional association, and Troxel's parental-direction protection extends to substantial interruption of the care the parent selected.
 
@@ -8882,9 +8882,9 @@ For prospective officer relief and the conditions of the child-service remand in
 
 **Holding:** An attorney-client relationship is not constitutionally protected intimate association merely because professional representation is important and confidential. Those features alone do not establish the close personal relationship required by the intimate-association doctrine, so the alternative attorney-association rationale cannot support Au France's judgment.
 
-**Proposition-level authority:** Breyer's Part IV, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; eight Justices. Stone-Zsela does not join.
+**Proposition-level authority:** Breyer's Part IV, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; eight Justices. Stone-Zsela does not join. The proposition is subject to the same jurisdictional condition as the public-passage and caregiving rules.
 
-**Limits and questions not reached:** Au France's movement ground independently supports his success. No equally convenient meeting site is presumed, and distinct counsel, petitioning and access-to-courts claims are not adjudicated. The separate district-court double-jeopardy ground remains outside the grant.
+**Limits and questions not reached:** On a live claim Au France's movement ground independently supports his success. No equally convenient meeting site is presumed, and distinct counsel, petitioning and access-to-courts claims are not adjudicated. The separate district-court double-jeopardy ground remains outside the grant.
 
 **Treatment of earlier authority:** Roberts requires examination of the relationship's actual nature and function; important confidential professional service alone is not family-like intimacy.
 
@@ -9010,7 +9010,7 @@ See also [the scope of reconsideration under Article I, §10](../HOLDINGS.md#ret
 
 **Operative remedy or transition:** Dismissal of the substantive due process claim affirmed.
 
-**Treatment of earlier authority:** *Johnson v. City of Cincinnati* protects against substantial exclusion from public ways. *Foucha* and *Crane* require present grounds for confinement, a restraint distinct from reporting after release.
+**Treatment of earlier authority:** *Johnson v. City of Cincinnati* addressed substantial exclusion from public ways. *Foucha* and *Crane* require present grounds for confinement, a restraint distinct from reporting after release.
 
 ##### May California require this group to report more often than registrants who verify annually?
 
@@ -10087,7 +10087,7 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 
 ##### Whether consciously deceptive invalid process establishes provider authorization
 
-**Holding:** A requesting party cannot establish the provider-authorization exception in §2701(c)(1) merely by showing physical disclosure when that party consciously procured it through a materially deceptive invocation of patently invalid compulsory process going to the essential nature of the access. This rule requires knowing procurement, not a merely negligent misunderstanding, ordinary process irregularity or collateral deception; the claimant retains the burden of proving unauthorized access and the statutory mental state, subject to supported authorization and good-faith defenses.
+**Holding:** A requesting party cannot establish the provider-authorization exception in §2701(c)(1) merely by showing physical disclosure when that party consciously procured it through a materially deceptive invocation of patently invalid compulsory process going to the essential nature of the access. This rule requires knowing procurement, not a merely negligent misunderstanding, ordinary process irregularity or collateral deception. A claimant must establish the access prohibited by §2701(a), electronic storage, the applicable statutory mental state and the conditions of §2707. Section 2701(c)(1) is a distinct exception: a party seeking dismissal or summary judgment on that ground must establish the statutory permission on the applicable record under ordinary procedural rules. The claimant need not negate a speculative exception in the complaint. This decision does not decide the ultimate trial burden on a disputed exception or displace an independently supported good-faith defense.
 
 **Proposition-level authority:** Stone-Zsela’s opinion of the Court, unanimous.
 
@@ -10209,7 +10209,7 @@ For the independent prospective-relief holding in this case, Sixth Circuit No. 0
 
 ##### Whether serious comparative risk and grave mental-health danger require usable necessary-care protection
 
-**Holding:** A State may not enforce an abortion-method prohibition when competent individualized medical judgment establishes that substitution creates a material risk of death or serious health harm and the prohibited method is necessary for timely, safe and suitable care. Challengers must establish supported necessary-care applications, including grave medically established danger of severe, lasting and potentially irreversible mental or emotional injury; unsupported preference is insufficient, professional disagreement alone does not defeat supported necessity, and usable protection must operate before catastrophic deterioration.
+**Holding:** A State may not enforce an abortion-method prohibition when competent individualized medical judgment establishes that substitution creates a material risk of death or serious physical or mental health harm and the prohibited method is necessary for timely, safe and suitable care. Challengers must establish supported necessary-care applications. Grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury is sufficient, not an indispensable condition; imminent catastrophe or anticipated permanent injury is not required. Unsupported preference is insufficient, professional disagreement alone does not defeat supported necessity, and usable protection must operate before catastrophic deterioration.
 
 **Proposition-level authority:** Ginsburg's Part II and the necessary-care portions of Part IV are joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Breyer; seven Justices control this rule and its health-remand application.
 
@@ -10698,7 +10698,7 @@ For preliminary protection of the enrolled families and the limits on its reach,
 
 ##### When a life-only exception fails to protect medically necessary care
 
-**Holding:** The Fifth Amendment bars federal enforcement before or after viability when competent medical judgment specific to the patient establishes that a substitute creates a material risk of death or serious health injury and that timely, safe, suitable care requires a method the Act covers. Serious injury includes physical harm and a grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury from continuing the pregnancy when safe treatment requires the method. Preference, a marginal advantage and transient distress do not suffice. Neither Congress’s general finding about medical necessity nor professional disagreement forecloses proof of necessity for an individual patient.
+**Holding:** The Fifth Amendment bars federal enforcement before or after viability when competent medical judgment specific to the patient establishes that a substitute creates a material risk of death or serious physical or mental health injury and that timely, safe, suitable care requires a method the Act covers. Grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury from continuing pregnancy when safe treatment requires the method is sufficient, not an indispensable condition; the medical harm need not be expected to be permanent. Preference, a marginal advantage and transient distress without a supported material risk of serious harm do not suffice. Neither Congress’s general finding about medical necessity nor professional disagreement forecloses proof of necessity for an individual patient.
 
 **Proposition-level authority:** Part II.A of the Chief Justice’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
 
@@ -10844,7 +10844,7 @@ For the importer’s standing and the trade court’s jurisdiction in *Totes-Iso
 
 ##### When may a court order coercive confinement for unpaid child support without appointing counsel for an indigent respondent?
 
-**Holding:** When the parent or custodian seeking support is unrepresented and the financial question is straightforward, due process permits a hearing without appointed counsel only if safeguards can fairly establish the respondent’s present ability to pay the amount required for release. The respondent must receive notice that present ability is decisive, a form or equivalent way to supply financial information, and a meaningful opportunity at the hearing to discuss that information and answer questions and adverse statements. The judge must expressly find ability to pay before ordering confinement.
+**Holding:** When the parent or custodian seeking support is unrepresented and the financial question is straightforward, due process permits a hearing without appointed counsel only if safeguards can fairly establish the respondent’s present ability to pay the amount required for release. The respondent must receive notice that present ability is decisive, a form or equivalent way to supply financial information, and a meaningful opportunity at the hearing to discuss that information and answer questions and adverse statements. Before ordering confinement the judge must expressly find, on evidence at the hearing, the respondent’s present ability to comply with the actual purge condition. Past default, a finding of willfulness, a prior promise to pay, or failure to establish inability cannot alone supply that affirmative finding. Ordinary reasonable inferences from the financial evidence remain permissible. This decision does not prescribe a universal burden of persuasion for every civil contempt proceeding.
 
 **Proposition-level authority:** Breyer’s opinion, joined by Kennedy, Ginsburg, Sotomayor and Kagan.
 

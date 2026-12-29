@@ -50,7 +50,7 @@ The following internal reading copy is copied mechanically from the authorized e
 
 **Present operation effective:** Steel Co., 1997-06-02.
 
-**Exceptions and limits:** This rule does not prescribe an exhaustive order among all nonmerits thresholds. Norton and Avrech retain their already-controlled-merits and distinct jurisdictional settings. EPCRA citizen-suit coverage of fully corrected reporting defaults remains undecided.
+**Exceptions and limits:** This rule does not prescribe an exhaustive order among all nonmerits thresholds. Norton and Avrech remain undisturbed in their distinct jurisdictional settings and supply no general authority to decide settled merits when Article III jurisdiction has not been established. EPCRA citizen-suit coverage of fully corrected reporting defaults remains undecided.
 
 **Holdings navigation:** Citizens for a Better Environment v. Steel Co. (1997-06-02) — Constitutional jurisdiction before a disputed EPCRA merits question.
 

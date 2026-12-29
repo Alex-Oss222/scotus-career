@@ -112,7 +112,7 @@ Stone assigns Thomas from the seven-Justice majority. Both propositions fit Ston
 
 #### The replacement continues the controversy
 
-**Holding and operative rule:** Repeal does not moot this dispute because the successor’s sheltered-market method continues to exclude the association’s members from particular competitions on the challenged basis. Changes in groups, percentages and methods do not remove that injury; a replacement actually ending it could produce a different result.
+**Holding and operative rule:** A defendant’s voluntary repeal, amendment or other cessation of challenged conduct does not moot an otherwise live claim for relief from that conduct unless the defendant demonstrates that the challenged injurious conduct has ended and that it cannot reasonably be expected to recur; the burden is a heavy one. The defendant’s actual continuation of substantially the same injury through a successor measure defeats mootness, whether the form, beneficiaries, percentages or methods change. A genuinely different and durable replacement, with no effectual relief left for a prior application, may satisfy that burden; retained legal authority to reenact is relevant but not conclusive. Here the successor’s sheltered-market mechanism continues to exclude members from competitions on the challenged basis, so the claim remains live. Where a genuinely independent event ends the challenged conduct, the claimant invoking the capable-of-repetition exception must establish both short duration and reasonable expectation of recurrence as to that claimant.
 
 **Authority:** Thomas’s Opinion of the Court, The replacement continues the controversy portion; Stone-Zsela, White, Stevens, Scalia, Kennedy, Souter, Thomas (7 Justices). Direct proposition-level majority; no Marks aggregation.
 
@@ -125,7 +125,7 @@ Stone assigns Thomas from the seven-Justice majority. Both propositions fit Ston
 
 ## Law after decision and reserved questions
 
-Adds an unequal-opportunity application of Article III and a case-specific continuing-controversy holding. No equal-protection merits standard changes.
+Adds an unequal-opportunity application of Article III and a voluntary-cessation holding that places on the defendant the burden of showing that repealed or replaced conduct has ended and cannot reasonably be expected to recur. No equal-protection merits standard changes.
 
 All operative qualifications and independent grounds appear above. A dissent or concurrence in the judgment is not silently counted as an opinion join; direct majorities support every stated controlling rule, so no Marks subset is needed.
 

@@ -83,7 +83,7 @@ The postviability provisions identify outcomes, good faith and reasonable medica
 
 ### 3. Postviability prohibition must preserve the presented necessary mental-health care
 
-**Holding and operative rule.** A State may prohibit abortion after viability, but it must permit abortion necessary in competent individualized medical judgment to avert grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury. The patient need not await catastrophe; transient distress, unsupported assertion or mere preference does not establish the protected necessity.
+**Holding and operative rule.** A State may prohibit abortion after viability only if it permits abortion when competent individualized medical judgment establishes that the procedure is necessary in time to avert a material risk of serious physical or mental health injury. The grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury presented here is sufficient; neither expected permanence nor catastrophic deterioration is a necessary condition. Transient distress, unsupported assertion or mere preference, without a supported material risk of serious harm, does not establish protected necessity.
 
 **Authority.** Part III.A; Souter, joined by Stone-Zsela, Stevens, O’Connor, Kennedy, Ginsburg and Breyer: seven direct joins. Part III.B’s particular construction and relief directions receive the same joins except Stone-Zsela’s: six direct joins.
 
@@ -1050,7 +1050,7 @@ The adverse summary judgment on the preserved custody-reasonableness claim is se
 
 ### Probable cause does not automatically justify additional station-house custody
 
-**Holding and operative rule:** Probable cause and state or local authority to enforce a fine-only civil licensing ordinance do not, by themselves, establish that transporting an identified operator to a station and confining him is reasonable. The added restraint must reasonably serve the actual enforcement function; nonexclusive possible justifications include securing identification or appearance, ending an actual continuing violation, protecting persons or evidence, or necessary processing in the circumstances. The rule imposes neither least restrictive means nor a duty to issue a citation whenever one is conceivable.
+**Holding and operative rule:** Probable cause and state or local authority to enforce a fine-only civil licensing ordinance do not by themselves establish that transporting an identified operator to a station and confining him is reasonable. The added restraint must reasonably serve an actual, supported enforcement function, including as circumstances warrant securing identification or appearance, ending an actual continuing violation, protecting persons or evidence, or necessary processing. Processing that becomes necessary only because officers have already elected station custody cannot itself justify that custody; the government must identify the supported antecedent enforcement need that the additional restraint serves. These examples are nonexclusive, and the rule requires neither least restrictive means nor citation whenever one is conceivable.
 
 **Authority:** Ginsburg’s Part I is joined by Stone-Zsela, Stevens, O'Connor and Breyer. Those five, including the author, directly adopt this rule and the targeted reversal; Stone-Zsela does not join Part II’s affirmative reservation of actual reasonableness.
 

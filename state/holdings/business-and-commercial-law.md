@@ -3056,7 +3056,7 @@ For the decision to retain federal jurisdiction in *Smith*, No. 03-16962, decide
 
 **Operative remedy or transition:** The covenants bar recovery on these claims by West Chelsea Buildings, 22-23 Corp., 26-10 Corp., Tenth Avenue Realty Associates and Somatic Realty.
 
-For the voluntary character of the exchange in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Property and Economic Rights](../HOLDINGS.md#did-the-city-exact-the-five-owners-releases-as-a-condition-of-keeping-their-existing-land-use-entitlements). For the later purchaser’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#may-a-purchaser-recover-compensation-for-a-completed-federal-trail-use-taking-that-preceded-its-acquisition).
+For the voluntary character of the exchange in *West Chelsea*, No. 14-102, decided June 4, 2015, see [Property and Economic Rights](../HOLDINGS.md#did-the-city-exact-the-five-owners-releases-as-a-condition-of-keeping-their-existing-land-use-entitlements). For the later purchaser’s claim, see [Federal Courts: Justiciability](../HOLDINGS.md#may-a-purchaser-recover-compensation-for-a-completed-federal-trail-use-taking-that-preceded-its-acquisition).
 
 ### Effective financial access to arbitration
 

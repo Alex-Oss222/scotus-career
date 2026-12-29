@@ -2988,13 +2988,13 @@ For the other questions in this decision, see First Amendment — Government-cre
 
 **Proposition-level authority:** Breyer’s unanimous opinion of the Court.
 
-**Limits and questions not reached:** Forfeiture leaves undecided Schrader’s personal entitlement and who loses if the evidence is evenly balanced on an individualized exemption.
+**Limits and questions not reached:** Forfeiture leaves Schrader’s personal entitlement undecided; an actually preserved individual challenge would use *Barton*’s defendant-production and Government constitutional-persuasion allocation.
 
 The statutory and categorical constitutional issues are treated under [Criminal Procedure](../HOLDINGS.md#does-a-fine-for-maryland-common-law-assault-and-battery-bring-the-conviction-within-the-two-year-misdemeanor-exception) and [Civil Rights](../HOLDINGS.md#does-the-second-amendment-exempt-everyone-convicted-of-a-maryland-common-law-misdemeanor-from--922g1) in *Schrader*, March 28, 2014, D.C. Circuit No. 11-5352.
 
 **Operative remedy or transition:** The Court affirmed dismissal and denied deletion of the disqualification. Any subsequent individual claim is subject to ordinary procedural and preclusion rules.
 
-**Treatment of earlier authority:** *Maine Green Party* allows a refined argument on a preserved claim. A new claim requiring different evidence must itself be presented. Under *Barton*, the claimant must identify concrete facts supporting rehabilitation and the Government must justify a substantial restriction. The allocation of ultimate persuasion remains open.
+**Treatment of earlier authority:** *Maine Green Party* allows a refined argument on a preserved claim. A new claim requiring different evidence must itself be presented. Under *Barton*, the claimant must identify concrete facts supporting rehabilitation and the Government must justify a substantial restriction. *Barton* assigns the Government persuasion on continued fit after the defendant produces the requisite concrete circumstances; forfeiture precludes applying that allocation here.
 
 ### Direct review of three-judge merits judgments
 

@@ -797,7 +797,7 @@ For Illinois's separate ground in *MeadWestvaco*, No. 06-1413, April 15, 2008, s
 
 ##### Whether a seller with substantial nexus may challenge excessive collection burdens
 
-**Holding:** A seller with substantial nexus may still challenge a collection obligation as an excessive burden on interstate commerce. The seller must first make a prima facie showing of substantial compliance costs, overlapping jurisdictional requirements, materially inconsistent rules or other genuine obstacles arising from the obligation as it actually operates; ordinary bookkeeping expense does not suffice. The State must then show that its requirements reasonably serve legitimate revenue and enforcement interests and that substantially less burdensome, reasonably available mechanisms would not adequately serve those interests. Courts examine actual burdens rather than hypothetical ones.
+**Holding:** A seller with substantial nexus may challenge a collection obligation as an excessive burden on interstate commerce. The seller must make a prima facie showing that the collection requirements, considered as they actually operate, create a substantial obstacle to interstate collection or market participation. Substantial compliance costs, overlapping jurisdictional requirements and materially inconsistent rules are relevant evidence of that obstacle; ordinary bookkeeping expense alone does not suffice. The seller may demonstrate a substantial and sufficiently imminent burden before incurring a penalty or withdrawing from the market. If the seller makes that showing, the State must establish that its requirements reasonably serve legitimate revenue and enforcement interests and that substantially less burdensome, reasonably available mechanisms would not adequately serve those interests. Neither speculative future requirements nor conjectural costs establish the threshold.
 
 **Proposition-level authority:** Part III of Stevens’s opinion for the Court, joined by Stone-Zsela, White, Blackmun and Souter; five direct joins. O’Connor, Scalia, Kennedy and Thomas dissent.
 
@@ -810,7 +810,7 @@ For Illinois's separate ground in *MeadWestvaco*, No. 06-1413, April 15, 2008, s
 **Treatment of earlier authority:**
 
 - Pike v. Bruce Church, Inc., 397 U.S. 137 — its burden and lesser-alternative inquiry is applied to collection obligations through the stated allocation of showings.
-- National Bellas Hess v. Department of Revenue, 386 U.S. 753 — its concern with multiple and inconsistent collection obligations is carried into an actual-burden inquiry rather than a physical-presence rule.
+- National Bellas Hess v. Department of Revenue, 386 U.S. 753 — its concern with multiple and inconsistent collection obligations is carried into an excessive-burden inquiry rather than a physical-presence rule.
 - Wyoming v. Oklahoma, January 22, 1992 — its requirement that a State justify discrimination by the absence of adequate reasonable alternatives informs the State’s showing; a collection duty is not thereby treated as discriminatory.
 - Complete Auto Transit v. Brady, 430 U.S. 274 — fair apportionment, nondiscrimination and fair relation remain separate requirements.
 
@@ -1230,7 +1230,7 @@ For the other questions in Northwest Airlines, Inc. v. County of Kent, 1994-01-2
 - Philadelphia v. New Jersey, 437 U.S. 617 (1978): applied to the Commerce Clause's protection of waste commerce despite valid environmental objectives.
 - Pike v. Bruce Church, Inc., 397 U.S. 137 (1970): reserved for genuinely evenhanded incidental burdens; it supplies O'Connor's separate ground, not an independent holding of the Court.
 
-**Later-authority backlinks:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County, May 27, 1998, holdings 1-4: resolves the genuine-public-facility question, preserves the private-service and government-purchase limits, and requires independent diversion-cost and remaining Commerce Clause scrutiny.
+**Later-authority backlinks:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County, May 27, 1998, holdings 1-4: resolves the genuine-public-facility question, preserves the private-service and government-purchase limits, and requires independent classification and evaluation of the diversion charge and remaining Commerce Clause scrutiny.
 
 ### Legislative reopening of final judgments
 
@@ -1394,13 +1394,9 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 
 **Proposition-level authority:** Part II of Ginsburg’s opinion, joined by all nine Justices.
 
-**Independent alternative holding:** Ginsberg conceded that Minnesota would impose the asserted covenant even if the carrier and passenger agreed to disclaim it. That nonwaivability independently identifies a state-imposed obligation.
+**Independent alternative holding:** Ginsberg conceded that Minnesota would impose the asserted covenant even if the carrier and passenger agreed to disclaim it. That nonwaivability independently identifies a state-imposed obligation. Minnesota’s policy-based exemption for employment contracts may corroborate the conclusion that the asserted covenant imposes an external obligation. The fact that a State applies or withholds an implied contractual obligation from a class of contracts for policy reasons does not independently establish preemption. The court must determine whether the obligation enforced gives effect to the parties’ undertaking or adds a standard imposed regardless of that undertaking.
 
 **Proposition-level authority for alternative holding:** Part III of Ginsburg’s opinion, joined by all eight Associate Justices. Stone-Zsela joined Parts I and II only.
-
-**Independent alternative holding:** Minnesota exempts employment agreements from this covenant as a matter of public policy. The State’s policy choice about which classes of contracts carry the duty independently shows that enforcing it here would enforce state policy.
-
-**Proposition-level authority for alternative holding:** Part III of Ginsburg’s opinion, joined by the same eight Associate Justices.
 
 **Limits and questions not reached:** Dismissal of an express-contract count does not foreclose every implied promise. The terms of a particular agreement and the source of the asserted duty control.
 
@@ -2243,7 +2239,7 @@ For the separate questions in General Motors Corp. v. Tracy, No. 95-1232 decided
 
 **Treatment of earlier authority:** Carbone's private-processing rule and justification requirement are applied without change, with Oregon Waste's distinction between discrimination and justification intact. West Lynn's scrutiny of linked arrangements does not make the Town's genuine purchases identical to the ordinance's compulsion. Pike remains available for genuinely evenhanded incidental burdens; no separate Pike holding is made here.
 
-**Later-authority backlinks:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County, May 27, 1998, holdings 1-4: resolves the genuine-public-facility question, preserves the private-service and government-purchase limits, and requires independent diversion-cost and remaining Commerce Clause scrutiny.
+**Later-authority backlinks:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County, May 27, 1998, holdings 1-4: resolves the genuine-public-facility question, preserves the private-service and government-purchase limits, and requires independent classification and evaluation of the diversion charge and remaining Commerce Clause scrutiny.
 
 ### Census enumeration
 
@@ -2383,7 +2379,7 @@ For the individual-standing and APA presentation questions in Wisconsin, March 2
 
 ##### Whether §360k(a) displaces a patient warning duty that a required federal report would discharge
 
-**Holding:** Section 360k(a) preempts a state device-safety or effectiveness requirement that adds to or differs from an applicable federal requirement. State damages may remedy breach of an independent warning duty when making the report already required under federal law would fully satisfy that duty. Courts must compare the report’s trigger, recipient, timing and content. Premarket approval leaves applicable postapproval reporting obligations in force.
+**Holding:** Section 360k(a) preempts a state device-safety or effectiveness duty that adds to or differs from a binding federal requirement applicable to the device. A damages claim may proceed for breach of an independently existing state warning duty only if making the required federal report would have discharged the asserted state duty without additional or different conduct. Courts must compare the federal and state triggers, recipients, timing and content. Premarket approval does not eliminate otherwise applicable reporting obligations. The allegations identify an omitted report and a plausible means of transmission to the physician. Whether Arizona law independently recognizes that means of discharge remains for determination.
 
 **Proposition-level authority:** Breyer’s unanimous opinion of the Court.
 
@@ -2393,13 +2389,13 @@ For the individual-standing and APA presentation questions in Wisconsin, March 2
 
 ##### Whether §337(a) bars a patient’s independent state claim and what the patient must prove
 
-**Holding:** A patient may sue for breach of an independently existing state warning duty even when an omitted FDA report was the means of discharge. Section 337(a) reserves enforcement of the federal statute to the government. To recover the patient must prove the state duty, an actual federal report due and omitted, that a timely report would have conveyed a useful warning to the treating physician in time, and that the physician would have changed treatment so as to avoid the injury. Speculation about federal sanctions or withdrawal of approval cannot establish that chain.
+**Holding:** A patient may sue for breach of an independently existing state warning duty even when an omitted FDA report was the means of discharge. Section 337(a) reserves enforcement of the federal reporting duty itself to the United States. Recovery requires proof of a recognized state-law warning duty independent of the federal statute, an actually due federal report whose making would satisfy that duty, breach, and causation under applicable state law, including proof that a timely report would have conveyed a useful warning to the treating physician and that changed treatment would have prevented the injury. A claim based merely on speculative agency enforcement does not qualify. Where the existence or scope of the independent state duty determines the disposition, and authoritative state law leaves that question genuinely unresolved, the federal court should certify the question to the State’s highest court if certification is available. If certification is declined, it must decide the state-law question using ordinary rules for determining state law, without creating a duty from the federal reporting obligation.
 
 **Proposition-level authority:** Breyer’s unanimous opinion of the Court.
 
 **Limits and questions not reached:** The pleading does not establish the content of Arizona’s duty on the facts, a reporting breach, causation or injury attributable to the omission.
 
-**Operative remedy or transition:** The Ninth Circuit’s judgment permitting amendment is affirmed. Dismissal of the original claims as pleaded stands. The district court must determine Arizona law as applied to the alleged means of warning. If a determinative question lacks controlling state precedent, it may certify that question to the Arizona Supreme Court under Ariz. Rev. Stat. §12-1861.
+**Operative remedy or transition:** The Ninth Circuit’s judgment permitting amendment is affirmed. Dismissal of the original claims as pleaded stands. The district court must determine Arizona law as applied to the alleged means of warning. If the existence or scope of the independent Arizona duty determines the disposition and authoritative Arizona law leaves that question genuinely unresolved, it should certify the question to the Arizona Supreme Court under Ariz. Rev. Stat. §12-1861. If certification is declined, it must decide the question under ordinary rules for determining state law, without creating a duty from the federal reporting obligation.
 
 **Treatment of earlier authority:** Buckman Co. v. Plaintiffs’ Legal Committee bars a claim dependent on a privately supplied fraud finding and a hypothetical exercise of agency authority. The Stengels’ proposed claim depends instead on dissemination of a warning and the physician’s response.
 
@@ -2541,7 +2537,7 @@ For the other questions in Walmer v. Department of Defense, Tenth Circuit No. 93
 
 **Treatment of earlier authority:** Fulton separates invalidity from lawful state remedial choices. McKesson requires backward correction when payment preceded meaningful review; Reich independently protects a clearly held-out postpayment route even after voluntary payment, subject to reasonable preannounced conditions and fair prospective change.
 
-**Later-authority backlinks:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County, May 27, 1998, holdings 1-4: resolves the genuine-public-facility question, preserves the private-service and government-purchase limits, and requires independent diversion-cost and remaining Commerce Clause scrutiny.
+**Later-authority backlinks:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County, May 27, 1998, holdings 1-4: resolves the genuine-public-facility question, preserves the private-service and government-purchase limits, and requires independent classification and evaluation of the diversion charge and remaining Commerce Clause scrutiny.
 
 ### Interstate lottery procurement
 
@@ -2819,7 +2815,7 @@ For the domestic-relations limitation in Mussari/Schroeder, June 30, 1997, Ninth
 
 **Operative remedy or transition:** Dismissal affirmed. The proposed business receives neither the declaration nor the injunction exempting it from federal law.
 
-**Treatment of earlier authority:** Gonzales v. Raich requires an independently valid interstate scheme, an enacted class and a genuine functional connection. United States v. Hale recognizes impairment from an exempt local supply. National Association of Home Builders v. Babbitt, Gibbs and Rancho Viejo require examination of the actual regulatory function. Lopez and Morrison reject remote effects of noneconomic conduct. Alderman distinguishes past movement from a current commercial sale. Comstock requires an identified federal end, NFIB v. Sebelius distinguishes regulating from compelling commerce, and Printz bars compulsory state administration.
+**Treatment of earlier authority:** Gonzales v. Raich requires an independently valid interstate scheme, an enacted class and a genuine functional connection. United States v. Hale recognizes impairment from an exempt local supply. National Association of Home Builders v. Babbitt, Gibbs and Rancho Viejo require examination of the actual regulatory function. Lopez and Morrison reject remote effects of noneconomic conduct. Alderman distinguishes past movement from a current commercial sale. Comstock requires an identified federal end, and Printz bars compulsory state administration. NFIB v. Sebelius sustains the shared-responsibility payment under the taxing power and reserves the constitutionality of a legally compulsory acquisition under the commerce and incidental powers; this case regulates an existing commercial business and does not require acquisition.
 
 See also [Marbut’s pre-enforcement standing](../HOLDINGS.md#may-a-manufacturer-with-prospective-customers-contest-the-asserted-federal-license-requirement-before-selling) in Federal Courts: Justiciability.
 
@@ -3023,9 +3019,9 @@ See also [the jury’s task, sufficiency on each count and local cultivation evi
 
 **Proposition-level authority:** Chief Justice Stone-Zsela's Opinion of the Court, joined in full by O'Connor, Souter, Ginsburg and Breyer, controls this holding by five direct votes.
 
-##### 2. A diversion fee must correspond to diversion-related costs, independently of the routing rule
+##### 2. A diversion charge is evaluated by its actual incidence, operation and justification, separately from the routing rule
 
-**Holding:** A diversion fee survives only insofar as its actual incidence and amount are genuinely tied to diversion-related costs rather than interstate origin or protection of local commerce. A permissible public routing distinction does not establish that connection, and a compensatory-tax defense separately requires an identified actual intrastate burden, rough approximation without excess, and substantially equivalent taxable events reasonably treated as mutually exclusive proxies.
+**Holding:** A charge imposed upon diversion must be evaluated by its actual incidence, operation and justification, separately from the routing requirement. A charge defended as recompense for diversion-related costs or public facilities must fairly approximate the costs or benefits that justify it, may not be excessive in relation to them, and may not discriminate against interstate commerce. A generally applicable nondiscriminatory tax or regulatory levy is not invalid merely because its proceeds exceed diversion-related costs; it remains subject to the constitutional rules applicable to that levy. If the charge discriminates, the government must establish the distinct justification required for discrimination, including, when invoked, an actual identified intrastate burden, rough nonexcessive approximation and substantially equivalent mutually exclusive taxable events for a compensatory-tax defense.
 
 **Proposition-level authority:** Chief Justice Stone-Zsela's Opinion of the Court, joined in full by O'Connor, Souter, Ginsburg and Breyer, controls this holding by five direct votes.
 
@@ -3037,13 +3033,13 @@ See also [the jury’s task, sufficiency on each count and local cultivation evi
 
 ##### 4. Both claims return for application of the rule and the appropriate remaining scrutiny
 
-**Holding:** The lower courts must separately reconsider routing and the diversion fee under the public-facility and diversion-cost rules. A genuinely evenhanded measure remains subject to Pike's inquiry whether its supported interstate burden is clearly excessive in relation to local benefits; where discrimination is established, the government must show a legitimate local purpose that reasonable nondiscriminatory alternatives cannot adequately serve, rather than rely on Pike balancing.
+**Holding:** The lower courts must independently classify and evaluate routing and the diversion charge. An evenhanded routing measure or regulatory levy remains subject to Pike's inquiry whether its supported interstate burden is clearly excessive in relation to local benefits; a tax remains subject to applicable tax rules, and a purported user charge must satisfy the reasonable-recompense requirements stated above. If discrimination is established, the government must show a legitimate local purpose that reasonable nondiscriminatory alternatives cannot adequately serve, or establish the requirements of any compensatory-tax defense.
 
 **Proposition-level authority:** Chief Justice Stone-Zsela's Opinion of the Court, joined in full by O'Connor, Souter, Ginsburg and Breyer, controls this holding by five direct votes.
 
 **Limits and questions not reached:** The Court determines neither measure's ultimate validity and grants no blanket public-system immunity. The excluded takings and ripeness rulings remain undisturbed.
 
-**Operative remedy or transition:** Both reviewed determinations are vacated and remanded, 5–4, for separate application of the public-facility and diversion-cost rules and the appropriate remaining scrutiny.
+**Operative remedy or transition:** Both reviewed determinations are vacated and remanded, 5–4, for separate application of the public-facility rule, independent classification and evaluation of the diversion charge, and the appropriate remaining scrutiny.
 
 **Treatment of earlier authority:**
 
@@ -3051,8 +3047,8 @@ See also [the jury’s task, sufficiency on each count and local cultivation evi
 - SSC Corp.: preserves protection for performance actually purchased by government; municipal ownership, financing and operator contracts do not establish purchase of independent transactions. Its private-service rule remains distinct from the genuine-public classification adopted here.
 - Tracy: applies its comparison of actual offerings and supported obligations to the genuine-public inquiry; institutional title alone and physical similarity alone are insufficient. Its record-specific holding remains, without general utility immunity.
 - Camps: preserves scrutiny of discriminatory private-service restrictions dressed as public benefits and gives effect to its reservation of genuinely different public systems. The actual public arrangement, not the challenged preference's label, must establish the distinction.
-- Oregon Waste: preserves the rule for established discrimination and the cumulative compensation requirements; a diversion-cost charge is not presumed valid merely because a public system receives its proceeds.
-- Fulton: applies the identified-burden, rough nonexcessive equivalence and substantially equivalent taxable-event requirements; the existing compensation defense fails without the identified burden, independently of possible lawful diversion-cost treatment.
+- Oregon Waste: preserves the rule for established discrimination and the cumulative compensation requirements; a diversion charge is not presumed valid merely because a public system receives its proceeds.
+- Fulton: applies the identified-burden, rough nonexcessive equivalence and substantially equivalent taxable-event requirements; the existing compensation defense fails without the identified burden, independently of how the charge is otherwise classified and evaluated.
 - Pike: preserves review of genuinely evenhanded measures for interstate burdens clearly excessive in relation to local benefits; it does not replace the rule governing established discrimination.
 
 No precedent is overruled. The genuine-public question reserved in the earlier waste-service decisions is resolved at the stated scope.
@@ -3598,7 +3594,7 @@ Section 4.01-3 excludes vessels subject to 33 CFR 173.51 from subpart 4.05; pres
 
 ##### May a State require a manufacturer to warn of an intrinsic asbestos hazard through instructions delivered separately from the equipment?
 
-**Holding:** A state duty to warn of a locomotive part’s intrinsic danger as a condition of supplying it regulates equipment within the federally occupied field. Preemption reaches the pleaded warning duty whether the warning is affixed to the part, printed in a manual, posted in a repair shop or delivered directly to a worker.
+**Holding:** A state product-warning duty imposed on a manufacturer as a condition of supplying a locomotive part on account of the part’s intrinsic danger falls within the equipment field occupied by the Locomotive Inspection Act. The method by which the manufacturer would communicate that product warning does not alter the source and subject of the duty. A separate duty arising from operation of a workplace, an independent undertaking, or actual conduct outside the equipment field is not displaced merely because its performance might warn a worker about a locomotive part. The claims here assert the manufacturer’s product-warning duty, not such an independent obligation, and are preempted.
 
 **Proposition-level authority:** Scalia, Kennedy, Thomas, Roberts and Kagan joined the warning holding, 5–4.
 
@@ -5022,7 +5018,7 @@ For the scope of federal permission in Corey, see [Environmental Law](../HOLDING
 
 **Proposition-level authority:** Part IV of Roberts’s opinion, unanimous.
 
-**Treatment of earlier authority:** National Electrical Manufacturers Association v. Sorrell and Pharmaceutical Research and Manufacturers v. Walsh distinguish a local sales condition with outside repercussions from a rule binding an external market. Mills v. Midwest Title Loans bars legal control of a transaction concluded elsewhere.
+**Treatment of earlier authority:** National Electrical Manufacturers Association v. Sorrell and Pharmaceutical Research and Manufacturers v. Walsh distinguish a local sales condition with outside repercussions from a rule binding an external market. Mills v. Midwest Title Loans bars a State’s legal control of the price or enforceability of an independent out-of-state credit transaction merely because of local solicitation, residence or later recovery; formal place of closing is not conclusive, and a local-sale rule’s upstream effects do not themselves make it an out-of-state command.
 
 ##### What must challengers establish about incidental interstate burdens from the fuel standard?
 
@@ -5179,7 +5175,7 @@ For FAIR’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#wheth
 
 ##### What access the Solomon Amendment conditions funding on and whether Congress may attach that condition
 
-**Holding:** For funds available in fiscal year 2005 and later, 10 U.S.C. §983(b)(1) makes covered contracts and grants unavailable to an institution and its subelements upon the Secretary of Defense’s determination that any of them has a policy or practice prohibiting or effectively preventing the Secretary of a military department or Homeland Security from obtaining recruiting access to campus, or to students aged seventeen or older on campus, equal in quality and scope to the best access actually offered any other employer. Formally applying a common policy does not suffice if it denies equivalent access in practice. Congress may condition the specified funds on access that it could constitutionally require directly.
+**Holding:** For funds available in fiscal year 2005 and later, 10 U.S.C. §983(b)(1) makes covered contracts and grants unavailable to an institution and its subelements upon the Secretary of Defense’s determination that any of them has a policy or practice prohibiting or effectively preventing the Secretary of a military department or Homeland Security from obtaining recruiting access to campus, or to students aged seventeen or older on campus, equal in quality and scope to the best access actually offered any other employer. Formally applying a common policy does not suffice if it denies equivalent access in practice. Congress may use its spending as well as its military recruiting authority to pursue the stated access condition; the fact that it could constitutionally require this access directly answers the asserted substantive-authority and First Amendment objections, not every independent limitation on conditional federal spending. The requirements of *South Dakota v. Dole* and *Kansas v. United States* remain applicable to properly presented spending challenges, including whether threatened funding losses leave genuine practical choice; no such independent coercion claim is decided here.
 
 **Proposition-level authority:** Ginsburg’s Parts I and IV, all eight participating Justices.
 
@@ -5630,7 +5626,7 @@ For the unpreserved objections to the arsenic rule’s implementation, see Admin
 
 **Material application:** Latent toxic harm and delayed causal discovery can otherwise erase liability before a claim can meaningfully be brought, undermining cost allocation and preventive and remedial incentives within commercial waste regulation.
 
-**Limits and questions not reached:** Section 9658 covers state-law personal-injury or property-damage actions caused or contributed to by exposure to a hazardous substance, pollutant or contaminant released from a facility into the environment; §9607 actions are excluded. It replaces only an earlier state commencement date, leaving the otherwise applicable limitations period and tort elements intact. Ordinarily the federal date is when the claimant knew or reasonably should have known of the causal contribution. For a minor, it is the later of that causal-discovery date and the date of reaching state-law majority or appointment of a legal representative. For an incompetent plaintiff, it is the later of causal discovery and becoming competent or having a legal representative appointed. The invoking party must establish all applicable predicates under ordinary civil rules.
+**Limits and questions not reached:** Section 9658 covers state-law personal-injury or property-damage actions caused or contributed to by exposure to a hazardous substance, pollutant or contaminant released from a facility into the environment; §9607 actions are excluded. It replaces only an earlier state commencement date, leaving the otherwise applicable limitations period and tort elements intact. No independent statute of repose, as distinct from the commencement of a limitations period, is adjudicated or displaced by this holding. Ordinarily the federal date is when the claimant knew or reasonably should have known of the causal contribution. For a minor, it is the later of that causal-discovery date and the date of reaching state-law majority or appointment of a legal representative. For an incompetent plaintiff, it is the later of causal discovery and becoming competent or having a legal representative appointed. The invoking party must establish all applicable predicates under ordinary civil rules.
 
 **Operative remedy or transition:** The constitutional objection cannot restore limitations summary judgment. The existing remand for disputed causal-discovery facts remains in force.
 
@@ -5957,7 +5953,7 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 
 ##### When does federal labeling approval make compliance with a stronger state warning duty impossible?
 
-**Holding:** If federal law allows a manufacturer to strengthen its label upon filing a supplement, the manufacturer invoking impossibility must show clear evidence that the FDA would have rejected an adequate stronger warning. Approval of the existing label alone cannot carry that burden. Under 21 C.F.R. § 314.70(c)(6)(iii)(A) and (C), qualifying changes include stronger warnings or contraindications and safer administration instructions. Newly acquired safety information can include a new analysis of existing reports that reveals a different kind of risk or greater severity or frequency.
+**Holding:** If the governing federal labeling rules authorize a manufacturer to strengthen a warning upon filing a qualifying supplement, approval of the existing label does not establish impossibility. The manufacturer claiming impossibility must identify the state-required warning and establish either that federal law did not permit the relevant change at the time or that an authoritative FDA determination, made on an adequate disclosure of the material safety basis, foreclosed that warning. Clear evidence means evidence of that prohibition or determination, not speculation about a likely agency response. Under 21 C.F.R. § 314.70(c)(6)(iii)(A) and (C), a qualifying change may strengthen warnings, contraindications or safe-administration instructions; newly acquired information includes a new analysis of existing data revealing a new risk or a material difference in its severity or frequency.
 
 **Proposition-level authority:** Justice Stevens’s opinion for the Court, joined on both holdings by Chief Justice Stone-Zsela and Justices Kennedy, Souter, Ginsburg and Breyer. Justice Thomas joined the judgment only.
 
@@ -5995,7 +5991,7 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 
 **Operative remedy or transition:** The Court reversed both appellate judgments. On remand the Eighth Circuit must apply the defense to Mensing’s claims in Nos. 09-993 and 09-1039 and the Fifth Circuit to Demahy’s claim in No. 09-1501, insofar as each required a warning stronger than the approved reference warning.
 
-**Treatment of earlier authority:** *Wyeth v. Levine* places the burden on the manufacturer and requires clear evidence of federal rejection when the manufacturer already has authority to strengthen its label. Its rejection inquiry does not govern a change requiring prior coordinated action. *Williamson v. Mazda Motor of America* concerned a federally permitted design choice. *Bruesewitz v. Wyeth* construed an express vaccine-injury defense. Here the operative conflict is between the two warning duties.
+**Treatment of earlier authority:** *Wyeth v. Levine* places the burden on the manufacturer and requires clear evidence of a federal prohibition or an authoritative FDA determination foreclosing the warning when the manufacturer already has authority to strengthen its label. That inquiry does not govern a change requiring prior coordinated action. *Williamson v. Mazda Motor of America* concerned a federally permitted design choice. *Bruesewitz v. Wyeth* construed an express vaccine-injury defense. Here the operative conflict is between the two warning duties.
 
 **Later-authority backlinks:** [Mutual Pharmaceutical Co. v. Bartlett, June 24, 2013](../HOLDINGS.md#when-do-federal-generic-drug-requirements-displace-a-state-design-defect-verdict) — design verdict requiring a different generic drug or warning.
 
@@ -6018,7 +6014,7 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 
 **Operative remedy or transition:** Reverse the First Circuit and remand for judgment for Mutual on the design claim. The physician’s failure to read the warning had already defeated causation on the separate warning count. Its dismissal stands.
 
-**Treatment of earlier authority:** The Court extends *PLIVA, Inc. v. Mensing*’s test of independent compliance at exposure to a design verdict with these operative requirements. *Wyeth v. Levine* requires clear evidence of federal rejection where the manufacturer already can strengthen the warning independently. *Bates v. Dow Agrosciences* requires identification of the duty enforced by the verdict.
+**Treatment of earlier authority:** The Court extends *PLIVA, Inc. v. Mensing*’s test of independent compliance at exposure to a design verdict with these operative requirements. *Wyeth v. Levine* requires clear evidence of a federal prohibition or an authoritative FDA determination foreclosing the warning where the manufacturer already can strengthen the warning independently. *Bates v. Dow Agrosciences* requires identification of the duty enforced by the verdict.
 
 ### Pesticide duties and clause-specific federal preemption
 
@@ -6143,7 +6139,7 @@ For this decision’s other questions, see [What relief follows when the Commerc
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), unanimous.
 
-**Current-force modification:** National Federation of Independent Business v. Sebelius extends the necessary-inclusion principle to the financing of health care. Congress could reach delayed insurance enrollment because the rules for emergency care, guaranteed issue and community rating made delay shift costs within the regulated market and thereby materially impair the insurance rules. Anticipated demand for a product alone does not establish that connection.
+**Current-force modification:** National Federation of Independent Business v. Sebelius sustains §5000A under the taxing power as a lawful choice between qualifying coverage and payment. Its discussion of the connection between delayed enrollment and the integrated insurance rules does not establish a controlling Necessary and Proper Clause extension to compulsory acquisition. The scope of incidental authority over a genuinely compulsory purchase requirement remains open. Raich’s holding governing actual production, supply and possession remains unchanged.
 
 **Material application:** Cultivation creates, caregiver delivery transfers and possession retains the same fungible substance controlled through the CSA’s supply-and-authorization system. Local supply and substitution for market acquisition directly concern that system’s objects and enforceability. Section 801’s supply and differentiation findings support this mechanism.
 
@@ -6151,7 +6147,7 @@ For this decision’s other questions, see [What relief follows when the Commerc
 
 **Treatment of earlier authority:** Lopez requires an eligible connection before aggregation. Home Builders supplies reasonably adapted and integral inclusion; Gibbs permits genuinely connected local class members without individual border crossing or commercial motive. Rancho Viejo retains independent scrutiny of regime, class and genuine relationship; GDF rejects a routine member-specific effects hearing after that relationship is established. Their wildlife applications do not establish the distinct drug mechanism.
 
-**Later-authority backlinks:** [National Federation of Independent Business v. Sebelius](../HOLDINGS.md#may-congress-sustain-the-minimum-coverage-provision-as-a-means-of-implementing-insurance-regulation-or-as-a-tax), June 28, 2012, on minimum coverage as a means of implementing insurance regulation.
+**Later-authority backlinks:** [National Federation of Independent Business v. Sebelius](../HOLDINGS.md#may-congress-sustain-the-minimum-coverage-provision-as-a-means-of-implementing-insurance-regulation-or-as-a-tax), June 28, 2012, sustaining minimum coverage under the taxing power; the incidental-power analysis there is the view of four Justices and is not controlling.
 
 ##### Whether medical purpose, no payment or state authorization removes these activities from federal inclusion
 
@@ -6180,21 +6176,17 @@ For the other questions in these cases, see [statutory bar to review](../HOLDING
 
 ##### May Congress sustain the minimum-coverage provision as a means of implementing insurance regulation or as a tax?
 
-**Holding:** The Necessary and Proper Clause permits Congress to require minimum coverage as an integral means of implementing valid interstate insurance regulation. The Government must identify the valid regulation, the class reached and a genuine functional relationship between them. It must show how the class’s market conduct would materially frustrate that regulation in the provision’s absence. Separate proof of each person’s interstate activity and selection of the least restrictive means are unnecessary.
+**Holding:** Congress may enact the shared-responsibility payment under the taxing power without apportionment. Payment is a lawful economic choice. The exaction raises revenue through the income-tax return, varies with household and income circumstances, is bounded and ordinarily costs less than coverage. It requires no culpable intent, brings no criminal or additional sanction and restricts liens and levies. Liability contingent on income and lack of coverage is neither a tax on property as such nor a head tax due for mere existence. This construction gives Congress no independent taxing power to compel a purchase.
 
-**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan. These five adopt the incidental-power ground as independently sufficient. Roberts concurs in the judgment on Part III alone.
+**Proposition-level authority:** Part III of Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor and Kagan. These six sustain the provision on this ground. Part II, joined by Ginsburg, Breyer, Sotomayor and Kagan, leaves the commerce and incidental-power question undecided.
 
-**Material application:** Guaranteed issue and community rating govern the insurance market. Participating hospitals must screen and stabilize emergency patients regardless of advance payment. Delaying enrollment until care is needed can thus shift costs to providers and insured patients while removing healthier people from the risk pool. Section 5000A addresses the class whose decisions would impair the two insurance rules.
+**Material application:** Under the construction adopted, an individual may lawfully decline minimum coverage and make the specified payment. Section 5000A imposes a tax, not an enforceable order requiring the individual to acquire insurance, and the taxing power sustains that obligation.
 
-**Limits and questions not reached:** Anticipated demand for a product or the usefulness of additional purchasers to an insurance pool, by itself, does not justify a purchase requirement. No Part of the Court’s opinion sustains §5000A as a direct exercise of the commerce power.
-
-**Independent alternative holding:** Congress may enact the shared-responsibility payment under the taxing power without apportionment. Payment is a lawful economic choice. The exaction raises revenue through the income-tax return, varies with household and income circumstances, is bounded and ordinarily costs less than coverage. It requires no culpable intent, brings no criminal or additional sanction and restricts liens and levies. Liability contingent on income and lack of coverage is neither a tax on property as such nor a head tax due for mere existence. This construction gives Congress no independent taxing power to compel a purchase.
-
-**Proposition-level authority for alternative holding:** Part III of Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor and Kagan. These six independently sustain the provision on this ground.
+**Limits and questions not reached:** The Court does not decide whether Congress could, without a lawful alternative of payment, compel persons to acquire insurance under the Commerce and Necessary and Proper Clauses. Regulation of an existing commercial class and a general command to acquire a product present distinct questions; the usefulness of additional demand to a regulatory scheme alone does not determine the latter. No new rule concerning compulsory acquisition is adopted. Ginsburg, Breyer, Sotomayor and Kagan would also sustain §5000A as an integral means of implementing the insurance rules and under the commerce power; that view commands four votes and is not a holding of the Court.
 
 **Operative remedy or transition:** In No. 11-398 the invalidation of §5000A is reversed, 6–3. The individual challengers receive no relief against the coverage provision.
 
-**Treatment of earlier authority:** McCulloch permits means adapted to an enumerated end. Lopez and Alderman require an interstate connection before aggregation. Home Builders, Parts II-A and III, Gibbs, Part II, and Raich require a genuine connection to an independently valid scheme. Raich’s necessary-inclusion principle extends from control of a fungible commodity to the financing of care under the linked health-market rules. Bailey v. Drexel Furniture Co. concerned punishment for a culpable violation, while Hylton distinguishes direct taxes on property or persons from contingent exactions.
+**Treatment of earlier authority:** McCulloch, Lopez, Home Builders, Gibbs, Raich and Alderman continue to govern the inclusion of a class in an independently valid regulatory scheme; none is extended to compulsory acquisition. Bailey v. Drexel Furniture Co. concerned punishment for a culpable violation, while Hylton distinguishes direct taxes on property or persons from contingent exactions.
 
 ##### When does a condition on federal grants leave a State no genuine choice?
 
@@ -6314,7 +6306,7 @@ For [the Oregon statements](../HOLDINGS.md#whether-a-failure-to-give-consular-ad
 
 ##### What force domestic courts must give the ICJ’s Article 36 decisions in these prosecutions
 
-**Holding:** Domestic courts must give respectful consideration to the International Court of Justice’s interpretation in LaGrand and Avena, including its account of meaningful review and reconsideration. The judgments operate for the parties and cases they cover. Neither claimant showed a judgment applicable to his case, so the domestic court had to interpret the Convention and apply domestic procedures consistent with Article 36(2).
+**Holding:** Domestic courts must give respectful consideration to the International Court of Justice’s interpretation in LaGrand and Avena, including its account of meaningful review and reconsideration. Under Article 59 of the Statute of the International Court of Justice, an ICJ judgment’s binding force as a matter of international law is confined to the parties and the particular case. Whether an international judgment supplies a directly enforceable domestic rule is a separate question. Neither claimant establishes an ICJ judgment governing his case, so the domestic court must interpret the Convention and apply its procedures consistently with Article 36(2).
 
 **Proposition-level authority:** Ginsburg’s Part II, unanimous.
 
@@ -6494,7 +6486,7 @@ For the treaty's domestic effect and the disposition of the state application in
 
 ##### Whether Indiana may require its license and impose its price ceiling on title loans made in person in Illinois to Indiana residents
 
-**Holding:** When a borrower travels to another State and the lender makes and funds the loan there in person, the Commerce Clause bars the borrower’s State from fixing the price of that transaction or conditioning the loan’s enforceability on its own license. Solicitation and collateral recovery in the borrower’s State do not give that State authority over the terms of the out-of-state closing.
+**Holding:** A State may not command the price of an independent credit transaction made and funded in another State or condition that transaction’s enforceability on obtaining its license merely because the borrower is its resident and the lender advertises there or later enforces collateral there. A court must identify the conduct the challenged provision makes unlawful. The State may regulate lending, solicitation, lien enforcement or collateral recovery actually undertaken within its borders, and otherwise valid local regulation is not invalid merely because it influences out-of-state prices or business practices. The location of a formal closing is not conclusive if the challenged law regulates credit actually extended within the State. Indiana’s price ceiling and licensing requirements, as applied to the specified Illinois loans, regulate the terms of the independent out-of-state transaction and are invalid.
 
 **Proposition-level authority:** Opinion of the Court (Roberts), joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan.
 

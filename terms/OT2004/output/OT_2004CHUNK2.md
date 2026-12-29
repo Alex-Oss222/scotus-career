@@ -769,7 +769,7 @@ The Illinois Supreme Court therefore erred in requiring separate drug suspicion 
 
 - *United States v. Place*, 462 U.S. 696: Applied to contraband-confined detection while retaining its independent limits on detention.
 - *United States v. Jacobsen*, 466 U.S. 109: Applied for the distinction between contraband-only information and lawful private contents; constitutional classification remains separate from a later physical search.
-- *Whren v. United States*, 517 U.S. 806: Applied to the independently justified traffic stop, preserving separate manner, scope and duration limits.
+- *Whren v. United States*, 517 U.S. 806: Applied to the independently justified traffic stop, preserving separate manner, scope and duration limits. Its unrebutted presumption supplies this accepted lawful traffic detention; a properly supported challenge to instrumental use in another case requires independent lawful investigative grounds or an actual independent objectively reasonable same-stop reason under *Whren*.
 - *Ohio v. Robinette*: Preserved for the requirement of independent authority when traffic justification ends; lawful initial detention supplies no continuing authority by itself.
 - *Knowles v. Iowa*, 525 U.S. 113: Preserved for the independent justification required for a physical search following a traffic citation.
 - *City of Indianapolis v. Edmond*, 531 U.S. 32: Distinguished because the present traffic offense supplies the seizure authority absent from the narcotics checkpoint; the canine-classification question reserved there is resolved here for this defined setting.

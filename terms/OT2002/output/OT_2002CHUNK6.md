@@ -801,7 +801,7 @@ KENNEDY, J., delivered the opinion of the Court. STONE-ZSELA, C. J., filed an op
 
 ##### Complete abandonment of the statutory claim
 
-**Controlling proposition:** Complete abandonment of the Fair Housing Act claim requires vacatur of the appellate adjudication of that claim and remand for dismissal with prejudice. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
+**Controlling proposition:** The prevailing respondents' complete and permanent abandonment of the Fair Housing Act claim ends the controversy on that component. Because their unilateral surrender prevents review of the appellate adjudication adverse to petitioners, equity warrants vacating that adjudication and remanding with instructions to dismiss the abandoned claim with prejudice in implementation of the respondents' permanent withdrawal. Mootness alone neither mandates vacatur nor permits dismissal with prejudice; ordinary jurisdictional dismissals remain without prejudice. The distinct constitutional damages claims retain their separate merits dispositions. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
 
 **Authority:** All nine Justices join this holding and disposition.
 
@@ -1043,7 +1043,7 @@ KENNEDY, J., delivered the opinion of the Court. O'CONNOR, J., filed an opinion 
 
 **Authority:** All nine Justices join this holding, the own-injury standing holding and the separate notice-claim holding.
 
-**Controlling explanation:** Steel Co. requires jurisdiction before contested merits, and Henderson applies that requirement to an actual constitutional dispute. The confined Norton and Avrech settings do not turn circuit precedent into a controlling determination by this Court or create a general foreordained-merits exception. The lower court's reliance on its earlier Planned Parenthood Federation decision therefore does not resolve the Article III question. The merits here remain genuinely disputed under the intervening expression and funding decisions.
+**Controlling explanation:** Steel Co. requires jurisdiction before contested merits, and Henderson applies that requirement to an actual constitutional dispute. Norton and Avrech, confined to their distinct jurisdictional settings, create no foreordained-merits exception, and circuit precedent supplies none. The lower court's reliance on its earlier Planned Parenthood Federation decision therefore does not resolve the Article III question. The merits here remain genuinely disputed under the intervening expression and funding decisions.
 
 ##### The concrete domestic injuries are adequately alleged
 
@@ -1100,7 +1100,7 @@ Stone-Zsela would leave a further compelling-justification opportunity on remand
 
 #### Precedent Treatment
 
-- Steel Co. and Henderson v. Stalder require Article III determination before these contested constitutional merits; Norton v. Mathews and Secretary of the Navy v. Avrech retain their confined controlled settings.
+- Steel Co. and Henderson v. Stalder require Article III determination before these contested constitutional merits; Norton v. Mathews and Secretary of the Navy v. Avrech retain their distinct jurisdictional settings.
 - Lujan v. Defenders of Wildlife supplies concrete personal injury and stage-appropriate proof; Bennett v. Spear supplies an actual determinative or coercive third-party causal link.
 - Northeastern Florida Chapter of Associated General Contractors and Henderson distinguish a personal unequal opportunity from an entitlement to the final benefit.
 - Rust v. Sullivan and Regan v. Taxation With Representation retain lawful funded-program definition and subsidy choice; their force does not extend to categorical justification of the proved independent collaborative burden held unlawful here.

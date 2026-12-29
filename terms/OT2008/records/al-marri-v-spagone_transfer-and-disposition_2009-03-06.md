@@ -1,6 +1,6 @@
 **Case and dockets:** al-Marri v. Spagone, Nos. 08-368 and 08A755
 **Event and date:** Custody-transfer application and threshold disposition, 2009-03-06
-**Result:** Transfer granted, 9–0. Fourth Circuit judgment vacated and case remanded for dismissal of the appeal as moot upon transfer, 9–0.
+**Result:** Transfer granted, 9–0. Fourth Circuit judgment vacated and appeal dismissed as moot upon actual transfer and a sufficient return; otherwise the petition is retained for threshold findings, 9–0.
 **Version / lineage:** Original decision.
 
 ## Event, participation and entering law
@@ -51,7 +51,7 @@ As Fourth Circuit Justice, Stone-Zsela refers No. 08A755 and signs the reasons a
 
 ## Judgment, opinions and remedy
 
-Both components are unanimous, 9–0. Supporting each: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. The military custodian is authorized to relinquish al-Marri to the Attorney General on the civilian indictment. The Fourth Circuit must dismiss the appeal when the authorized transfer ends the challenged military restraint.
+Both components are unanimous, 9–0. Supporting each: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. The military custodian is authorized to relinquish al-Marri to the Attorney General on the civilian indictment. Upon actual transfer and a return sufficient to establish that the military designation and restraint have ended, that no effective relief from that restraint remains and that renewed military detention cannot reasonably be expected to recur, the Fourth Circuit’s judgment is vacated and its appeal dismissed as moot. Otherwise the petition is retained only for the necessary threshold findings and, if a controversy persists, ordinary review.
 
 | Writing | Author | Joins and scope |
 |---|---|---|
@@ -59,11 +59,11 @@ Both components are unanimous, 9–0. Supporting each: Stone-Zsela, Stevens, Sca
 
 ## Controlling holdings
 
-**Transfer and effective habeas relief.** Rule 36 permits the Court to authorize transfer of a prisoner during review of a habeas decision. A change of custodian leaves the writ available while the challenged restraint continues. When military custody and its underlying designation end, independent civilian process alone supplies the basis of custody, and there is no continuing military restraint or concrete prospect that it will resume, a petition seeking release from that military custody presents no live controversy. All nine Justices join.
+**Transfer and effective habeas relief.** Rule 36 permits the Court to authorize transfer of a prisoner during review of a habeas decision. A change of custodian leaves the writ available while the challenged restraint continues. When the Government voluntarily terminates the military designation and the challenged military restraint, a petition seeking release from that restraint becomes moot only if the Government establishes that actual custody rests exclusively on independent civilian process, that no effective relief from the challenged restraint otherwise remains available, and that renewed military detention under the challenged designation cannot reasonably be expected to recur. All nine Justices join.
 
-The order ending the designation and the pending criminal case provide a lawful basis for supervised delivery to the Attorney General. The indictment confers no power on the military to continue holding al-Marri. Conversely, a decision about the prior military authority will not release him from independent civilian process. Al-Marri stresses that the Government changed course voluntarily after review was granted and had defended the power to detain him. A bare change in the name of the custodian or a temporary interruption with a realistic prospect of renewed restraint would leave effective relief possible. Here the Government relinquishes military control, subjects continued custody to the criminal court, and identifies no subsisting military order. Mootness attaches upon that change. Article III then forecloses an answer to the granted question about the AUMF’s domestic reach.
+The order ending the designation and the pending criminal case provide a lawful basis for supervised delivery to the Attorney General. The indictment authorizes neither continued military custody nor a presumption that the military designation will not recur. Conversely, a decision about the prior military authority will not release him from independent civilian process. Al-Marri stresses that the Government changed course voluntarily after review was granted and had defended the power to detain him. A transfer that merely changes the custodian or temporarily suspends the challenged restraint cannot discharge the Government’s burden. Here the Government relinquishes military control, subjects continued custody to the criminal court, and identifies no subsisting military order. Authorization to transfer does not itself establish that the change has occurred. If actual transfer, termination, effective relief or recurrence remains materially uncertain, the Court obtains a current return, permits the petitioner to respond, and resolves disputed jurisdictional facts before dismissing. Mootness attaches when those matters are established. Article III then forecloses an answer to the granted question about the AUMF’s domestic reach.
 
-**Vacatur of the judgment that has become unreviewable.** Under 28 U.S.C. §2106, when the Government ends the challenged restraint and thereby prevents review sought by the person it held, equity permits vacatur of the adverse appellate judgment. All nine Justices join. *Munsingwear* protects a party from the continuing legal effect of a judgment it lost the opportunity to challenge. *U.S. Bancorp* directs attention to who caused that loss. Al-Marri continued to seek review. The Government’s change in custody made it unavailable. Simply dismissing the writ would leave the Government the benefit of the unreviewed judgment about its military authority. The Court therefore vacates the judgment in the order authorizing transfer. Dismissal of the appeal follows when civilian process becomes the sole basis of custody.
+**Vacatur of the judgment that has become unreviewable.** Under 28 U.S.C. §2106, when the Government ends the challenged restraint and thereby prevents review sought by the person it held, equity permits vacatur of the adverse appellate judgment. All nine Justices join. *Munsingwear* protects a party from the continuing legal effect of a judgment it lost the opportunity to challenge. *U.S. Bancorp* directs attention to who caused that loss. Al-Marri continued to seek review. The Government’s change in custody, once established, makes it unavailable. Simply dismissing the writ would leave the Government the benefit of the unreviewed judgment about its military authority. Vacatur depends on that loss of review, which authorization to transfer does not alone establish. Upon actual transfer and a sufficient return, the Court vacates the judgment and the appeal is dismissed. Otherwise the petition is retained for the necessary threshold findings and, if a controversy persists, ordinary review.
 
 ## Precedent and resulting law
 
@@ -71,11 +71,11 @@ The order ending the designation and the pending criminal case provide a lawful 
 - *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* makes responsibility for the loss of review material to vacatur. Al-Marri sought a decision and did not surrender that opportunity.
 - *Hamdi v. Rumsfeld* addressed detention of a fighter captured in the Afghanistan hostilities. Its battlefield holding remains in force.
 
-A transfer during habeas review requires attention to the legal source of custody and to what relief the writ can still afford. An independently supported civilian detention can bring a military-release claim to an end. When the Government itself prevents review in that way, the reviewing court may remove the unreviewed judgment.
+A transfer during habeas review requires attention to the legal source of custody and to what relief the writ can still afford. An independently supported civilian detention can bring a military-release claim to an end, but the Government must establish that the military restraint has actually ended and cannot reasonably be expected to recur, and material uncertainty is resolved on a current return before dismissal. When the Government itself prevents review in that way, the reviewing court may remove the unreviewed judgment.
 
 ## Continuity
 
-Military officials are to relinquish custody under the transfer order. Any continued detention under the indictment is reviewable in the civilian proceedings. Upon transfer, the Fourth Circuit dismisses the appeal as moot under the mandate.
+Military officials are to relinquish custody under the transfer order. Any continued detention under the indictment is reviewable in the civilian proceedings. Upon actual transfer and a sufficient return, the Fourth Circuit’s judgment is vacated and its appeal dismissed as moot. Otherwise the petition in No. 08-368 is retained for the necessary threshold findings and, if a controversy persists, ordinary review.
 
 None.
 
@@ -155,11 +155,11 @@ Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas,
 
 ## Public Action
 
-The Court grants No. 08A755. It now vacates the Fourth Circuit’s judgment in No. 08-368 and remands. The Fourth Circuit is to dismiss the appeal as moot once the transfer ends military custody.
+The Court grants No. 08A755. In No. 08-368 it orders the Fourth Circuit’s judgment vacated and the appeal dismissed as moot upon actual transfer and a sufficient return. Otherwise it retains the petition for the necessary threshold findings.
 
 ## Judgment & Remedy
 
-Both components are unanimous, 9–0. Supporting each: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. The military custodian is authorized to relinquish al-Marri to the Attorney General on the civilian indictment. The Fourth Circuit must dismiss the appeal when the authorized transfer ends the challenged military restraint.
+Both components are unanimous, 9–0. Supporting each: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. The military custodian is authorized to relinquish al-Marri to the Attorney General on the civilian indictment. Upon actual transfer and a return sufficient to establish that the military designation and restraint have ended, that no effective relief from that restraint remains and that renewed military detention cannot reasonably be expected to recur, the Fourth Circuit’s judgment is vacated and its appeal dismissed as moot. Otherwise the petition is retained only for the necessary threshold findings and, if a controversy persists, ordinary review.
 
 ## Opinion Topology
 
@@ -169,11 +169,11 @@ Both components are unanimous, 9–0. Supporting each: Stone-Zsela, Stevens, Sca
 
 ## Holdings
 
-**Transfer and effective habeas relief.** Rule 36 permits the Court to authorize transfer of a prisoner during review of a habeas decision. A change of custodian leaves the writ available while the challenged restraint continues. When military custody and its underlying designation end, independent civilian process alone supplies the basis of custody, and there is no continuing military restraint or concrete prospect that it will resume, a petition seeking release from that military custody presents no live controversy. All nine Justices join.
+**Transfer and effective habeas relief.** Rule 36 permits the Court to authorize transfer of a prisoner during review of a habeas decision. A change of custodian leaves the writ available while the challenged restraint continues. When the Government voluntarily terminates the military designation and the challenged military restraint, a petition seeking release from that restraint becomes moot only if the Government establishes that actual custody rests exclusively on independent civilian process, that no effective relief from the challenged restraint otherwise remains available, and that renewed military detention under the challenged designation cannot reasonably be expected to recur. All nine Justices join.
 
-The order ending the designation and the pending criminal case provide a lawful basis for supervised delivery to the Attorney General. The indictment confers no power on the military to continue holding al-Marri. Conversely, a decision about the prior military authority will not release him from independent civilian process. Al-Marri stresses that the Government changed course voluntarily after review was granted and had defended the power to detain him. A bare change in the name of the custodian or a temporary interruption with a realistic prospect of renewed restraint would leave effective relief possible. Here the Government relinquishes military control, subjects continued custody to the criminal court, and identifies no subsisting military order. Mootness attaches upon that change. Article III then forecloses an answer to the granted question about the AUMF’s domestic reach.
+The order ending the designation and the pending criminal case provide a lawful basis for supervised delivery to the Attorney General. The indictment authorizes neither continued military custody nor a presumption that the military designation will not recur. Conversely, a decision about the prior military authority will not release him from independent civilian process. Al-Marri stresses that the Government changed course voluntarily after review was granted and had defended the power to detain him. A transfer that merely changes the custodian or temporarily suspends the challenged restraint cannot discharge the Government’s burden. Here the Government relinquishes military control, subjects continued custody to the criminal court, and identifies no subsisting military order. Authorization to transfer does not itself establish that the change has occurred. If actual transfer, termination, effective relief or recurrence remains materially uncertain, the Court obtains a current return, permits the petitioner to respond, and resolves disputed jurisdictional facts before dismissing. Mootness attaches when those matters are established. Article III then forecloses an answer to the granted question about the AUMF’s domestic reach.
 
-**Vacatur of the judgment that has become unreviewable.** Under 28 U.S.C. §2106, when the Government ends the challenged restraint and thereby prevents review sought by the person it held, equity permits vacatur of the adverse appellate judgment. All nine Justices join. *Munsingwear* protects a party from the continuing legal effect of a judgment it lost the opportunity to challenge. *U.S. Bancorp* directs attention to who caused that loss. Al-Marri continued to seek review. The Government’s change in custody made it unavailable. Simply dismissing the writ would leave the Government the benefit of the unreviewed judgment about its military authority. The Court therefore vacates the judgment in the order authorizing transfer. Dismissal of the appeal follows when civilian process becomes the sole basis of custody.
+**Vacatur of the judgment that has become unreviewable.** Under 28 U.S.C. §2106, when the Government ends the challenged restraint and thereby prevents review sought by the person it held, equity permits vacatur of the adverse appellate judgment. All nine Justices join. *Munsingwear* protects a party from the continuing legal effect of a judgment it lost the opportunity to challenge. *U.S. Bancorp* directs attention to who caused that loss. Al-Marri continued to seek review. The Government’s change in custody, once established, makes it unavailable. Simply dismissing the writ would leave the Government the benefit of the unreviewed judgment about its military authority. Vacatur depends on that loss of review, which authorization to transfer does not alone establish. Upon actual transfer and a sufficient return, the Court vacates the judgment and the appeal is dismissed. Otherwise the petition is retained for the necessary threshold findings and, if a controversy persists, ordinary review.
 
 ## Precedent Treatment
 
@@ -183,7 +183,7 @@ The order ending the designation and the pending criminal case provide a lawful 
 
 ## Law After Decision
 
-A transfer during habeas review requires attention to the legal source of custody and to what relief the writ can still afford. An independently supported civilian detention can bring a military-release claim to an end. When the Government itself prevents review in that way, the reviewing court may remove the unreviewed judgment.
+A transfer during habeas review requires attention to the legal source of custody and to what relief the writ can still afford. An independently supported civilian detention can bring a military-release claim to an end, but the Government must establish that the military restraint has actually ended and cannot reasonably be expected to recur, and material uncertainty is resolved on a current return before dismissal. When the Government itself prevents review in that way, the reviewing court may remove the unreviewed judgment.
 
 ## Separate Writings
 
@@ -191,7 +191,7 @@ None.
 
 ## Procedure After Action
 
-Military officials are to relinquish custody under the transfer order. Any continued detention under the indictment is reviewable in the civilian proceedings. Upon transfer, the Fourth Circuit dismisses the appeal as moot under the mandate.
+Military officials are to relinquish custody under the transfer order. Any continued detention under the indictment is reviewable in the civilian proceedings. Upon actual transfer and a sufficient return, the Fourth Circuit’s judgment is vacated and its appeal dismissed as moot. Otherwise the petition in No. 08-368 is retained for the necessary threshold findings and, if a controversy persists, ordinary review.
 
 ## Source Notes
 

@@ -5,7 +5,7 @@
 
 ### Entering law, participation and posture
 
-The scheduled merits review concerns 727 F.3d 975. June 5 is the assigned decision date; no separate argument date is established. Research cutoff June 5, 2014. All nine sat at submission and decision; quorum six, threshold five. Marbut pleaded a specific commercial plan and lost sales. The constitutional merits are before the Court on dismissal on the pleadings. Lopez, Morrison, Hale, Home Builders, Gibbs, Rancho Viejo, Raich, Alderman and the NFIB existing-activity rule supply the pertinent commerce boundaries. The June 2 Bond decision addressed the construction of the chemical-weapons statute; the May 1 firearm judgments addressed access and the individual right to arms. Neither disposes of Congress's power over entry into commercial distribution in this case.
+The scheduled merits review concerns 727 F.3d 975. June 5 is the assigned decision date; no separate argument date is established. Research cutoff June 5, 2014. All nine sat at submission and decision; quorum six, threshold five. Marbut pleaded a specific commercial plan and lost sales. The constitutional merits are before the Court on dismissal on the pleadings. Lopez, Morrison, Hale, Home Builders, Gibbs, Rancho Viejo, Raich and Alderman supply the pertinent commerce boundaries; NFIB sustains the shared-responsibility payment under the taxing power and reserves the question of compulsory acquisition. The June 2 Bond decision addressed the construction of the chemical-weapons statute; the May 1 firearm judgments addressed access and the individual right to arms. Neither disposes of Congress's power over entry into commercial distribution in this case.
 
 ### Chief Justice’s position and joins
 
@@ -76,7 +76,7 @@ Marbut's geographic limits are accepted in full. What matters is where his rifle
 - *United States v. Hale* recognized that excluding a local source of the regulated article can impair an interstate firearms regime. That reasoning applies to the proposed business.
 - *National Association of Home Builders v. Babbitt* requires a court to identify the actual work a local prohibition performs in an interstate scheme. *Gibbs v. Babbitt* and *Rancho Viejo v. Norton* likewise look to the statutory activity and its connection to the undertaking Congress regulates.
 - *United States v. Lopez* and *United States v. Morrison* retain their limits on aggregating remote effects of noneconomic conduct. *Alderman v. United States* distinguishes a present commercial transaction from possession tied only to past movement.
-- *United States v. Comstock* requires an incidental power to serve an identified federal end. *National Federation of Independent Business v. Sebelius* distinguishes regulating existing commercial activity from compelling market participation.
+- *United States v. Comstock* requires an incidental power to serve an identified federal end. *National Federation of Independent Business v. Sebelius* sustains the shared-responsibility payment under the taxing power and reserves the constitutionality of a legally compulsory acquisition under the commerce and incidental powers; this case regulates an existing commercial business and does not require acquisition.
 - *Printz v. United States* bars compulsory state administration. The federal duties here run to the business. The Ninth Circuit’s *United States v. Stewart* concerned locally made machineguns; today's judgment rests on the federal role of Marbut’s commercial sales.
 
 ## Law After Decision

@@ -126,7 +126,7 @@ Division (F) expressly excludes ordinary D&E and the two suction methods. Divisi
 
 ### II. Necessary care includes serious comparative risk and grave mental-health danger
 
-**Holding and operative rule:** A State may not enforce an abortion-method prohibition when competent individualized medical judgment establishes that substitution creates a material risk of death or serious health harm and the prohibited method is necessary for timely, safe and suitable care. Challengers must establish supported necessary-care applications, including grave medically established danger of severe, lasting and potentially irreversible mental or emotional injury; unsupported preference is insufficient, professional disagreement alone does not defeat supported necessity, and usable protection must operate before catastrophic deterioration.
+**Holding and operative rule:** A State may not enforce an abortion-method prohibition when competent individualized medical judgment establishes that substitution creates a material risk of death or serious physical or mental health harm and the prohibited method is necessary for timely, safe and suitable care. Challengers must establish supported necessary-care applications. Grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury is sufficient, not an indispensable condition; imminent catastrophe or anticipated permanent injury is not required. Unsupported preference is insufficient, professional disagreement alone does not defeat supported necessity, and usable protection must operate before catastrophic deterioration.
 
 **Authority:** Part II and its necessary-care mandate have seven direct joins: Ginsburg, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Breyer.
 

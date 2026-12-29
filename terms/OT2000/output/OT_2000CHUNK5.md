@@ -148,7 +148,7 @@ The categorical judgment on the additional-custody claim is set aside. The share
 
 ##### Additional custody for a known fine-only criminal offense
 
-**Controlling proposition:** Probable cause for an observed fine-only criminal misdemeanor does not, by itself, justify additional station-house transport and confinement. That added custody must reasonably serve an actual enforcement function, considering supported identification, appearance, safety, continuing-violation, evidence-protection or necessary-processing needs; the examples are nonexclusive, are not presumed, and require neither the least intrusive imaginable alternative nor citation whenever conceivable.
+**Controlling proposition:** Probable cause for an observed fine-only criminal misdemeanor does not, by itself, justify additional station-house transport and confinement. That added custody must reasonably serve an actual enforcement function, considering supported identification, appearance, safety, continuing-violation, evidence-protection or necessary-processing needs; the examples are nonexclusive, are not presumed, and require neither the least intrusive imaginable alternative nor citation whenever conceivable. Processing necessitated only by an officer's election to impose station transport or confinement does not by itself justify that election. Processing that is reasonably necessary to perform a supported enforcement function independent of that election may justify the additional custody.
 
 **Authority:** The five Justices joining Part I of Ginsburg's opinion directly adopt this rule, the rejection of categorical summary judgment and the common mandate. The rule extends Ricci's civil-licensing holding to the fine-only criminal enforcement presented here.
 

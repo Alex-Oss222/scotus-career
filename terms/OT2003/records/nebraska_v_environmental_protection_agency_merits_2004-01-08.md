@@ -179,7 +179,7 @@ SCALIA, J., delivered the opinion of the Court, in which STEVENS, O'CONNOR, KENN
 
 ## Holdings
 
-**Authority for Holdings 1 and 2:** Parts I and II of Scalia's opinion, joined by every other participating Justice. **Authority for Holding 3:** Part III of the same opinion, joined by all eight Associate Justices; Stone-Zsela concurs in that component's judgment.
+**Authority for Holdings 1 and 2:** Parts I and II of Scalia's opinion, joined by every other participating Justice. **Authority for Holding 3:** All eight Associate Justices, including author Scalia, join Part III of the same opinion; Stone-Zsela concurs in that component's judgment.
 
 **1. Congress may regulate the safety of drinking water sold in interstate utility commerce.** The sale and interstate supply of drinking water provide a direct commercial connection for federal contaminant standards, and noncommunicability of the contaminant does not remove that connection. Because the challenged statute validly reaches these interstate utility transactions, petitioners' facial claim that Congress lacks authority to regulate noncommunicable contaminants fails.
 

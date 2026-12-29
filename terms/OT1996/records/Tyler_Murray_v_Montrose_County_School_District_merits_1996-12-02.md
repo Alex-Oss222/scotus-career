@@ -1,6 +1,6 @@
 **Case and dockets:** Tyler Murray v. Montrose County School District RE-1J; Tenth Circuit Nos. 93-1466 and 93-1474; no Supreme Court docket assigned.
 **Event and date:** Threshold disposition after merits argument; 1996-12-02; October Term 1996, chunk 1.
-**Result:** Vacate merits affirmance and remand for limited vacatur and mootness dismissal, 8–1; cross-appeal dismissal undisturbed.
+**Result:** Vacate merits affirmance and remand for determination of the threshold placement controversy, 8–1; cross-appeal dismissal undisturbed.
 **Version / lineage:** Original decision.
 
 ## Event and chronology
@@ -15,58 +15,58 @@ All nine Justices participate at argument and decision: Stone-Zsela, Stevens, O'
 
 Internally all nine are seated, participating and eligible; the statutory quorum is satisfied and a five-Justice majority controls the adjudicative components. The matter follows its Court-directed appellate or original filing channel, not a new Circuit Justice application or certiorari poll. No case-specific recusal, absence or separate companion is invented.
 
-**Law-Entering Snapshot:** Honig supplies the recurrence/evasion exception. The current Northeastern Florida holding requires a maintained concrete barrier; Bancorp governs section 2106 and equitable vacatur. Carter is limited to its reimbursement setting and supplies no geography rule. Rowley and the statutory evidence channel would matter only to a live merits controversy.
+**Law-Entering Snapshot:** Honig supplies the recurrence/evasion exception. The current Northeastern Florida holding places on a defendant relying on its own change the burden of demonstrating that the challenged injury has ended and cannot reasonably be expected to recur; Bancorp governs section 2106 and equitable vacatur. Carter is limited to its reimbursement setting and supplies no geography rule. Rowley and the statutory evidence channel would matter only to a live merits controversy.
 
 **Authority map:** The relevant exact law is copied in [the B entering-law slice](../entering-law/OT_1996CHUNK1_B.md); the slice links its authoritative sources. The bounded [validated B packet](../freeze/OT_1996CHUNK1_NEUTRAL_VALIDATED_B.md) and [fresh isolated reconciled commitments](../freeze/OT_1996CHUNK1_RECONCILED_B_REPAIRS_VALIDATED.md) preserve the factual scope and each Associate's basis. Statutory and surviving predivergence authorities are applied within those inputs. Historical current-case outcomes are comparison evidence only.
 
 ## Stone
 
-The approved supplement fixes affirmance and a merits answer to the enduring geographic legal dispute while recognizing that the old placement and progress remedies are moot. Assembly preserves that position as a dissent. It does not silently make Stone join the eight Associates' conclusion that the whole placement controversy, including its abstract legal formulation, is moot. Nor does it invent a same-child recurrence finding or an approved Honig exception for him. He supports leaving the cross-appeal dismissal in place as part of his express affirmance. His proposed geography and evidence positions are recorded in full substance in the separate-writing summary and continuity; no missing Stone vote or fallback is required.
+The approved supplement fixes affirmance and a merits answer to the enduring geographic legal dispute while recognizing that the old placement and progress remedies are moot. Assembly preserves that position as a dissent. It does not silently make Stone join the eight Associates' threshold remand of the whole placement controversy, including its abstract legal formulation. Nor does it invent a same-child recurrence finding or an approved Honig exception for him. He supports leaving the cross-appeal dismissal in place as part of his express affirmance. His proposed geography and evidence positions are recorded in full substance in the separate-writing summary and continuity; no missing Stone vote or fallback is required.
 
 ## Public action, judgment, and opinions
 
-The Court resolves review on mootness and the proper disposition of the judgments, without deciding the granted IDEA merits questions.
+The Court resolves review on the threshold question of mootness and the proper disposition of the judgments, without deciding the granted IDEA merits questions.
 
 | Component | Disposition and vote | Supporting | Opposing | Remedy |
 |---|---|---|---|---|
-| Merits affirmance concerning the superseded placement | Vacated, 8–1 | Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | Stone-Zsela | Remand to vacate the district-court merits judgment on that claim and dismiss it as moot |
-| Separate cross-appeal dismissal | Undisturbed, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | | No live additional relief remains on the obsolete placement controversy |
+| Merits affirmance concerning the superseded placement | Vacated, 8–1 | Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | Stone-Zsela | Remand to determine the threshold controversy on the actual terms and operation of the IEP and any redressable consequences; if the claim is moot, vacate the district-court merits judgment on it and dismiss without prejudice; if it remains live, decide it under the applicable IDEA law |
+| Separate cross-appeal dismissal | Undisturbed, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | | No separate relief is available on a dead placement claim; if a live controversy remains, the distinct relief actually sought is evaluated before that appeal is treated as moot |
 
 Scalia delivers the opinion of the Court, Parts I and II, joined by Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer. Chief Justice Stone-Zsela dissents; no Justice joins his writing.
 
 ## Controlling holdings
 
-### No live geographic placement controversy
+### The replacement placement does not by itself establish mootness
 
-**Holding and operative rule:** The superseded placement claim is moot because the November 1993 individualized education program supplies the Olathe placement sought and no redressable residue or reasonable expectation of the same challenged transfer recurring as to Tyler is established. Recurring annual IEP reviews and an enduring disagreement about statutory meaning do not alone satisfy the exception for an injury capable of repetition yet too short for full review.
+**Holding and operative rule:** A replacement individualized education program supplying the placement a claimant requested may terminate that particular prospective dispute, but it does not establish mootness by itself. If the school district relies on its own reversal of the challenged placement, it must demonstrate that the complained-of injury has ended and cannot reasonably be expected to recur. The claimant must establish the separate short-duration and same-claimant recurrence conditions when an independently expired placement is the basis for the exception. The record establishes that the November 1993 IEP places Tyler at Olathe, but does not establish the governing duration, the basis of any independent expiration or sufficient facts to decide the district's cessation burden. The case is remanded to determine whether this placement controversy remains capable of effectual relief, without treating annual reviews or continuing disagreement about the law as sufficient by themselves.
 
 **Authority:** Part I of Scalia's opinion of the Court, adopted by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight Justices adopt this threshold ground. The Chief Justice dissents.
 
-**Controlling explanation:** The later IEP affirmatively places Tyler at Olathe. No continuing transfer directive, damages, reimbursement demand or other remedial interest in the old placement is supplied. Honig requires a reasonable expectation of recurrence as to the same claimant as well as a duration too short for complete litigation. An annual placement process may present the latter concern, but cannot establish the former. Honig's surviving claimant faced a supported prospect of repeated exclusion; this record supplies no comparable renewed geographic threat. Northeastern Florida preserved review because the successor rule maintained the concrete challenged barrier. Here the subsequent placement removed it. The Court cannot decide the proposed neighborhood-school presumption in the abstract or revive an obsolete remedy by receiving more evidence. Granting review does not dispense with a live controversy.
+**Controlling explanation:** The later IEP affirmatively places Tyler at Olathe. No continuing transfer directive, damages, reimbursement demand or other remedial interest in the old placement is supplied. Honig requires a reasonable expectation of recurrence as to the same claimant as well as a duration too short for complete litigation. An annual placement process may present the latter concern, but cannot establish the former. Honig's surviving claimant faced a supported prospect of repeated exclusion; this record supplies no comparable renewed geographic threat. Honig's conditions are the claimant's to establish when an independently expired placement is the basis for the exception. Northeastern Florida places a different burden on a defendant relying on its own change: the district must demonstrate that the injury has ended and cannot reasonably be expected to recur. The record does not show whether the Olathe placement was the district's own reversal or followed an independent expiration, how long it governs, or facts sufficient to decide that burden. The Court cannot decide the proposed neighborhood-school presumption in the abstract or revive an obsolete remedy by receiving more evidence. Granting review does not dispense with a live controversy.
 
 **Limits and questions not reached:** The Court establishes no categorical rule that every replacement IEP moots every IDEA case. It decides no neighborhood-school presumption, specialized-school legality, educational adequacy, supplementary-aid exhaustion, or general additional-evidence rule.
 
-### Equitable disposition of the obsolete merits judgments
+### Limited vacatur and threshold remand
 
-**Holding and operative rule:** The Tenth Circuit's merits affirmance is vacated, and the case is remanded with instructions to vacate the district court's merits judgment on the superseded placement claim and dismiss that claim as moot. The separate cross-appeal dismissal remains undisturbed because no live additional relief is available on the obsolete placement controversy, independently of the now-vacated district-court merits victory.
+**Holding and operative rule:** The Tenth Circuit's merits affirmance of the contested placement is vacated, and the case is remanded to determine the threshold controversy on the actual terms and operation of the IEP and any redressable consequences. If the claim is moot, the equitable circumstances of the district's own change during the plaintiffs' pursuit of review warrant vacatur of the district court's merits judgment on the now obsolete claim and dismissal without prejudice. If it remains live, it is to be decided under the applicable IDEA law rather than by automatic reinstatement of the lower merits result. The district's cross-appeal cannot yield separate relief on a dead placement claim; if a live controversy remains, the actual distinct relief sought is to be evaluated before that appeal is treated as moot. No present placement, transfer or substantive educational order issues.
 
 **Authority:** Part II of Scalia's opinion, adopted by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight Justices adopt this equitable remedy under 28 U.S.C. §2106.
 
-**Controlling explanation:** Bancorp distinguishes the loss of authority to decide the merits from the authority to dispose appropriately of the judgments under review. Vacatur is equitable, not automatic. Here an ordinary later educational reassessment supplied the requested placement after the district judgment while the parents continued to seek review. No settlement or voluntary abandonment of review by the losing parties is shown. The unreviewable merits judgments concern that superseded placement. Munsingwear therefore supports removing them within the stated bounds, rather than preserving an abstract merits adjudication or merely dismissing this Court's review. The district's cross-appeal sought an earlier summary-judgment victory, but the obsolete placement controversy now supplies no live additional relief. Its dismissal therefore survives independently of the vacated merits judgment.
+**Controlling explanation:** Bancorp distinguishes the loss of authority to decide the merits from the authority to dispose appropriately of the judgments under review. Vacatur is equitable, not automatic. The merits affirmance cannot stand while the threshold controversy remains to be determined on the actual terms and operation of the IEP. Here the district's later IEP supplied the requested placement after the district judgment while the parents continued to seek review. No settlement or voluntary abandonment of review by the losing parties is shown. If the claim is moot, the district-court merits judgment is unreviewable and concerns an obsolete placement; Munsingwear then supports removing it within the stated bounds, rather than leaving an abstract merits adjudication in place. If the claim is live, vacatur of the affirmance reinstates no merits result, and the claim is decided under the applicable IDEA law. The district's cross-appeal sought an earlier summary-judgment victory. A dead placement claim can give it no separate relief, and a live one requires evaluation of the distinct relief actually sought before that appeal is treated as moot.
 
 **Limits and questions not reached:** No unrelated administrative decision is erased. No new IEP, transfer, evidence hearing or exhaustion process is commanded, and neither side receives a merits victory.
 
 ## Precedent treatment and present force
 
 - Honig v. Doe, 484 U.S. 305: applies the separate requirements of reasonable same-claimant recurrence and duration too short for full review; the recurrence record is distinguished.
-- Northeastern Florida Chapter, AGC v. Jacksonville (June 14, 1993): distinguishes a replacement that maintains the actual barrier from this IEP's removal of the challenged placement.
+- Northeastern Florida Chapter, AGC v. Jacksonville (June 14, 1993): applies the burden of a defendant relying on its own change to demonstrate that the injury has ended and cannot reasonably be expected to recur; whether this IEP carries that burden is for the remand.
 - U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership (November 8, 1994): applies the bar on moot merits adjudication and the separate equitable authority under section 2106; its voluntary-settlement setting is distinguished.
 - United States v. Munsingwear, Inc., 340 U.S. 36: applies equitable disposition when ordinary review becomes unavailable; no automatic vacatur rule is adopted.
 - Rowley and Florence County v. Carter supply no decision of the geographic or evidence questions because the Court does not reach those merits.
 
 ## Law after the decision
 
-The mootness and equitable-vacatur rules are applied to a superseded school-placement dispute. This decision creates no controlling IDEA geography, mainstreaming, additional-evidence or exhaustion rule. The vacated merits judgments supply no operative merits disposition of the superseded placement claim.
+The mootness, voluntary-cessation and equitable-vacatur rules are applied to a superseded school-placement dispute. This decision creates no controlling IDEA geography, mainstreaming, additional-evidence or exhaustion rule. The vacated appellate affirmance supplies no operative merits disposition of that placement claim, and the district-court merits judgment awaits the threshold determination.
 
 Every controlling proposition has an express majority at its stated level. No Marks aggregation or inferred narrowest rationale is necessary. The limits and unreached questions are part of the holdings above.
 
@@ -74,17 +74,17 @@ Every controlling proposition has an express majority at its stated level. No Ma
 
 ### 1. Procedural state
 
-The Tenth Circuit must implement the limited vacatur and remand for dismissal of the superseded placement claim as moot. Its cross-appeal dismissal remains because that obsolete controversy offers no live additional relief, not because a district-court merits victory remains affirmed. The later IEP is not altered and no new placement adjudication is ordered.
+The case returns to the Tenth Circuit for determination of the threshold controversy on the actual terms and operation of the IEP and any redressable consequences. If the claim is moot, the district-court merits judgment on it is vacated and the claim dismissed without prejudice; if it remains live, it is decided under the applicable IDEA law. The cross-appeal yields no separate relief on a dead placement claim; on a live one the distinct relief actually sought is evaluated before that appeal is treated as moot. The later IEP is not altered and no present placement, transfer or substantive educational order issues.
 
 ### 2. Controlling doctrine
 
-The mootness and equitable-vacatur rules are applied to a superseded school-placement dispute. This decision creates no controlling IDEA geography, mainstreaming, additional-evidence or exhaustion rule. The vacated merits judgments supply no operative merits disposition of the superseded placement claim.
+The mootness, voluntary-cessation and equitable-vacatur rules are applied to a superseded school-placement dispute. This decision creates no controlling IDEA geography, mainstreaming, additional-evidence or exhaustion rule. The vacated appellate affirmance supplies no operative merits disposition of that placement claim, and the district-court merits judgment awaits the threshold determination.
 
 ### 3. Published noncontrolling positions
 
 Chief Justice Stone-Zsela dissents. He would affirm the Tenth Circuit and reach the preserved geographic legal question while treating the individualized former-placement and later-progress disputes as moot. In his view, IDEA's preference for education with nondisabled children is distinct from geographic proximity: the regulations make proximity and the neighborhood school mandatory considerations, but permit another arrangement when the individualized IEP requires it. He would reject an independent burden-shifting neighborhood-school presumption without approving convenience-based transfers, diminishing the duty to use supplementary aids, or declaring distance irrelevant. A district's assertion that its specialized program is better would not establish compliance.
 
-He would recognize section 1415(e)(2)'s additional-evidence channel in a live dispute, including relevant subsequent progress with its temporal relevance explained, while giving due weight to the administrative proceedings without surrendering independent legal judgment. He would order no new evidence here: the aids proffer does not establish the geographic-presumption theory, the independent unexhausted aids issue is not reached, and the later IEP removes the placement/progress remedy. He declines the wider evidentiary disagreement and any ruling on Northside's factual adequacy. His proposed legal answer and affirmance do not command a majority; the Court holds the controversy moot.
+He would recognize section 1415(e)(2)'s additional-evidence channel in a live dispute, including relevant subsequent progress with its temporal relevance explained, while giving due weight to the administrative proceedings without surrendering independent legal judgment. He would order no new evidence here: the aids proffer does not establish the geographic-presumption theory, the independent unexhausted aids issue is not reached, and the later IEP removes the placement/progress remedy. He declines the wider evidentiary disagreement and any ruling on Northside's factual adequacy. His proposed legal answer and affirmance do not command a majority; the Court remands the threshold controversy without deciding the merits.
 
 ### 4. Institutional setting and participation
 
@@ -100,7 +100,7 @@ No date-eligible external consequence beyond the sourced record and specified ma
 
 ### 7. Limits and carry-forward conditions
 
-No live post-1993 transfer or residual monetary claim is supplied. The current merits entry and October 7 argument are adopted scheduling premises. The case is resolved on the actual later placement without inventing a subsequent settlement or abandonment.
+No live post-1993 transfer or residual monetary claim is supplied. The current merits entry and October 7 argument are adopted scheduling premises. The case is remanded on the actual later placement without inventing a subsequent settlement or abandonment.
 
 No unresolved substantive choice remains in the selected path. The fresh isolated transfer confirms all eight commitments with the incorporated Murray and Jose precision requirements; final chronology remains an operator validation condition, not a public legal qualification.
 
@@ -110,7 +110,7 @@ No unresolved substantive choice remains in the selected path. The fresh isolate
 
 **Source-to-fact support:** [The Tenth Circuit opinion, 51 F.3d 921](https://openjurist.org/51/f3d/921), including its separate evidence and mootness discussions, supplies the procedural record. No later threatened transfer, damages or reimbursement claim is established. The Court relies on the affirmative later IEP and relief actually presented, not an inference that unlocated records cannot exist.
 
-**Record limitations:** No live post-1993 transfer or residual monetary claim is supplied. The current merits entry and October 7 argument are adopted scheduling premises. The case is resolved on the actual later placement without inventing a subsequent settlement or abandonment.
+**Record limitations:** No live post-1993 transfer or residual monetary claim is supplied. The current merits entry and October 7 argument are adopted scheduling premises. The case is remanded on the actual later placement without inventing a subsequent settlement or abandonment.
 
 **Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
@@ -202,14 +202,14 @@ All nine Justices participate at argument and decision: Stone-Zsela, Stevens, O'
 
 ## Public Action
 
-The Court resolves review on mootness and the proper disposition of the judgments, without deciding the granted IDEA merits questions.
+The Court resolves review on the threshold question of mootness and the proper disposition of the judgments, without deciding the granted IDEA merits questions.
 
 ## Judgment & Remedy
 
 | Component | Disposition and vote | Supporting | Opposing | Remedy |
 |---|---|---|---|---|
-| Merits affirmance concerning the superseded placement | Vacated, 8–1 | Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | Stone-Zsela | Remand to vacate the district-court merits judgment on that claim and dismiss it as moot |
-| Separate cross-appeal dismissal | Undisturbed, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | | No live additional relief remains on the obsolete placement controversy |
+| Merits affirmance concerning the superseded placement | Vacated, 8–1 | Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | Stone-Zsela | Remand to determine the threshold controversy on the actual terms and operation of the IEP and any redressable consequences; if the claim is moot, vacate the district-court merits judgment on it and dismiss without prejudice; if it remains live, decide it under the applicable IDEA law |
+| Separate cross-appeal dismissal | Undisturbed, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | | No separate relief is available on a dead placement claim; if a live controversy remains, the distinct relief actually sought is evaluated before that appeal is treated as moot |
 
 ## Opinion Topology
 
@@ -217,47 +217,47 @@ Scalia delivers the opinion of the Court, Parts I and II, joined by Stevens, O'C
 
 ## Holdings
 
-### No live geographic placement controversy
+### The replacement placement does not by itself establish mootness
 
-**Holding and operative rule:** The superseded placement claim is moot because the November 1993 individualized education program supplies the Olathe placement sought and no redressable residue or reasonable expectation of the same challenged transfer recurring as to Tyler is established. Recurring annual IEP reviews and an enduring disagreement about statutory meaning do not alone satisfy the exception for an injury capable of repetition yet too short for full review.
+**Holding and operative rule:** A replacement individualized education program supplying the placement a claimant requested may terminate that particular prospective dispute, but it does not establish mootness by itself. If the school district relies on its own reversal of the challenged placement, it must demonstrate that the complained-of injury has ended and cannot reasonably be expected to recur. The claimant must establish the separate short-duration and same-claimant recurrence conditions when an independently expired placement is the basis for the exception. The record establishes that the November 1993 IEP places Tyler at Olathe, but does not establish the governing duration, the basis of any independent expiration or sufficient facts to decide the district's cessation burden. The case is remanded to determine whether this placement controversy remains capable of effectual relief, without treating annual reviews or continuing disagreement about the law as sufficient by themselves.
 
 **Authority:** Part I of Scalia's opinion of the Court, adopted by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight Justices adopt this threshold ground. The Chief Justice dissents.
 
-**Controlling explanation:** The later IEP affirmatively places Tyler at Olathe. No continuing transfer directive, damages, reimbursement demand or other remedial interest in the old placement is supplied. Honig requires a reasonable expectation of recurrence as to the same claimant as well as a duration too short for complete litigation. An annual placement process may present the latter concern, but cannot establish the former. Honig's surviving claimant faced a supported prospect of repeated exclusion; this record supplies no comparable renewed geographic threat. Northeastern Florida preserved review because the successor rule maintained the concrete challenged barrier. Here the subsequent placement removed it. The Court cannot decide the proposed neighborhood-school presumption in the abstract or revive an obsolete remedy by receiving more evidence. Granting review does not dispense with a live controversy.
+**Controlling explanation:** The later IEP affirmatively places Tyler at Olathe. No continuing transfer directive, damages, reimbursement demand or other remedial interest in the old placement is supplied. Honig requires a reasonable expectation of recurrence as to the same claimant as well as a duration too short for complete litigation. An annual placement process may present the latter concern, but cannot establish the former. Honig's surviving claimant faced a supported prospect of repeated exclusion; this record supplies no comparable renewed geographic threat. Honig's conditions are the claimant's to establish when an independently expired placement is the basis for the exception. Northeastern Florida places a different burden on a defendant relying on its own change: the district must demonstrate that the injury has ended and cannot reasonably be expected to recur. The record does not show whether the Olathe placement was the district's own reversal or followed an independent expiration, how long it governs, or facts sufficient to decide that burden. The Court cannot decide the proposed neighborhood-school presumption in the abstract or revive an obsolete remedy by receiving more evidence. Granting review does not dispense with a live controversy.
 
 **Limits and questions not reached:** The Court establishes no categorical rule that every replacement IEP moots every IDEA case. It decides no neighborhood-school presumption, specialized-school legality, educational adequacy, supplementary-aid exhaustion, or general additional-evidence rule.
 
-### Equitable disposition of the obsolete merits judgments
+### Limited vacatur and threshold remand
 
-**Holding and operative rule:** The Tenth Circuit's merits affirmance is vacated, and the case is remanded with instructions to vacate the district court's merits judgment on the superseded placement claim and dismiss that claim as moot. The separate cross-appeal dismissal remains undisturbed because no live additional relief is available on the obsolete placement controversy, independently of the now-vacated district-court merits victory.
+**Holding and operative rule:** The Tenth Circuit's merits affirmance of the contested placement is vacated, and the case is remanded to determine the threshold controversy on the actual terms and operation of the IEP and any redressable consequences. If the claim is moot, the equitable circumstances of the district's own change during the plaintiffs' pursuit of review warrant vacatur of the district court's merits judgment on the now obsolete claim and dismissal without prejudice. If it remains live, it is to be decided under the applicable IDEA law rather than by automatic reinstatement of the lower merits result. The district's cross-appeal cannot yield separate relief on a dead placement claim; if a live controversy remains, the actual distinct relief sought is to be evaluated before that appeal is treated as moot. No present placement, transfer or substantive educational order issues.
 
 **Authority:** Part II of Scalia's opinion, adopted by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight Justices adopt this equitable remedy under 28 U.S.C. §2106.
 
-**Controlling explanation:** Bancorp distinguishes the loss of authority to decide the merits from the authority to dispose appropriately of the judgments under review. Vacatur is equitable, not automatic. Here an ordinary later educational reassessment supplied the requested placement after the district judgment while the parents continued to seek review. No settlement or voluntary abandonment of review by the losing parties is shown. The unreviewable merits judgments concern that superseded placement. Munsingwear therefore supports removing them within the stated bounds, rather than preserving an abstract merits adjudication or merely dismissing this Court's review. The district's cross-appeal sought an earlier summary-judgment victory, but the obsolete placement controversy now supplies no live additional relief. Its dismissal therefore survives independently of the vacated merits judgment.
+**Controlling explanation:** Bancorp distinguishes the loss of authority to decide the merits from the authority to dispose appropriately of the judgments under review. Vacatur is equitable, not automatic. The merits affirmance cannot stand while the threshold controversy remains to be determined on the actual terms and operation of the IEP. Here the district's later IEP supplied the requested placement after the district judgment while the parents continued to seek review. No settlement or voluntary abandonment of review by the losing parties is shown. If the claim is moot, the district-court merits judgment is unreviewable and concerns an obsolete placement; Munsingwear then supports removing it within the stated bounds, rather than leaving an abstract merits adjudication in place. If the claim is live, vacatur of the affirmance reinstates no merits result, and the claim is decided under the applicable IDEA law. The district's cross-appeal sought an earlier summary-judgment victory. A dead placement claim can give it no separate relief, and a live one requires evaluation of the distinct relief actually sought before that appeal is treated as moot.
 
 **Limits and questions not reached:** No unrelated administrative decision is erased. No new IEP, transfer, evidence hearing or exhaustion process is commanded, and neither side receives a merits victory.
 
 ## Precedent Treatment
 
 - Honig v. Doe, 484 U.S. 305: applies the separate requirements of reasonable same-claimant recurrence and duration too short for full review; the recurrence record is distinguished.
-- Northeastern Florida Chapter, AGC v. Jacksonville (June 14, 1993): distinguishes a replacement that maintains the actual barrier from this IEP's removal of the challenged placement.
+- Northeastern Florida Chapter, AGC v. Jacksonville (June 14, 1993): applies the burden of a defendant relying on its own change to demonstrate that the injury has ended and cannot reasonably be expected to recur; whether this IEP carries that burden is for the remand.
 - U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership (November 8, 1994): applies the bar on moot merits adjudication and the separate equitable authority under section 2106; its voluntary-settlement setting is distinguished.
 - United States v. Munsingwear, Inc., 340 U.S. 36: applies equitable disposition when ordinary review becomes unavailable; no automatic vacatur rule is adopted.
 - Rowley and Florence County v. Carter supply no decision of the geographic or evidence questions because the Court does not reach those merits.
 
 ## Law After Decision
 
-The mootness and equitable-vacatur rules are applied to a superseded school-placement dispute. This decision creates no controlling IDEA geography, mainstreaming, additional-evidence or exhaustion rule. The vacated merits judgments supply no operative merits disposition of the superseded placement claim.
+The mootness, voluntary-cessation and equitable-vacatur rules are applied to a superseded school-placement dispute. This decision creates no controlling IDEA geography, mainstreaming, additional-evidence or exhaustion rule. The vacated appellate affirmance supplies no operative merits disposition of that placement claim, and the district-court merits judgment awaits the threshold determination.
 
 ## Separate Writings
 
 Chief Justice Stone-Zsela dissents. He would affirm the Tenth Circuit and reach the preserved geographic legal question while treating the individualized former-placement and later-progress disputes as moot. In his view, IDEA's preference for education with nondisabled children is distinct from geographic proximity: the regulations make proximity and the neighborhood school mandatory considerations, but permit another arrangement when the individualized IEP requires it. He would reject an independent burden-shifting neighborhood-school presumption without approving convenience-based transfers, diminishing the duty to use supplementary aids, or declaring distance irrelevant. A district's assertion that its specialized program is better would not establish compliance.
 
-He would recognize section 1415(e)(2)'s additional-evidence channel in a live dispute, including relevant subsequent progress with its temporal relevance explained, while giving due weight to the administrative proceedings without surrendering independent legal judgment. He would order no new evidence here: the aids proffer does not establish the geographic-presumption theory, the independent unexhausted aids issue is not reached, and the later IEP removes the placement/progress remedy. He declines the wider evidentiary disagreement and any ruling on Northside's factual adequacy. His proposed legal answer and affirmance do not command a majority; the Court holds the controversy moot.
+He would recognize section 1415(e)(2)'s additional-evidence channel in a live dispute, including relevant subsequent progress with its temporal relevance explained, while giving due weight to the administrative proceedings without surrendering independent legal judgment. He would order no new evidence here: the aids proffer does not establish the geographic-presumption theory, the independent unexhausted aids issue is not reached, and the later IEP removes the placement/progress remedy. He declines the wider evidentiary disagreement and any ruling on Northside's factual adequacy. His proposed legal answer and affirmance do not command a majority; the Court remands the threshold controversy without deciding the merits.
 
 ## Procedure After Action
 
-The Tenth Circuit must implement the limited vacatur and remand for dismissal of the superseded placement claim as moot. Its cross-appeal dismissal remains because that obsolete controversy offers no live additional relief, not because a district-court merits victory remains affirmed. The later IEP is not altered and no new placement adjudication is ordered.
+The case returns to the Tenth Circuit for determination of the threshold controversy on the actual terms and operation of the IEP and any redressable consequences. If the claim is moot, the district-court merits judgment on it is vacated and the claim dismissed without prejudice; if it remains live, it is decided under the applicable IDEA law. The cross-appeal yields no separate relief on a dead placement claim; on a live one the distinct relief actually sought is evaluated before that appeal is treated as moot. The later IEP is not altered and no present placement, transfer or substantive educational order issues.
 
 ## Source Notes
 

@@ -964,9 +964,9 @@ Even assuming the exclusion qualifies as expressive conduct, the equivalent-acce
 
 ##### IV. Conditioning federal funds
 
-Congress may condition the specified funds on providing the same access it could constitutionally require directly. The schools’ disagreement with the military’s policy does not make this condition a surrender of their right to speak or associate.
+Congress may use its spending as well as its military recruiting authority to pursue the stated access condition; the fact that it could constitutionally require this access directly answers the asserted substantive-authority and First Amendment objections, not every independent limitation on conditional federal spending. The schools’ disagreement with the military’s policy does not make this condition a surrender of their right to speak or associate.
 
-*Legal Services Corp. v. Velazquez* bars a restriction that distorts independent advocacy within the funded activity. Schools here remain free to express their views both within the recruiting service and in their instruction. *Kansas v. United States* requires a separate inquiry where the practical operation of a threatened loss leaves no genuine choice. No independent coercion claim is developed here, and no challenge to a personnel classification or a particular discharge is presented.
+*Legal Services Corp. v. Velazquez* bars a restriction that distorts independent advocacy within the funded activity. Schools here remain free to express their views both within the recruiting service and in their instruction. The requirements of *South Dakota v. Dole* and *Kansas v. United States* remain applicable to properly presented spending challenges, including whether threatened funding losses leave genuine practical choice. No independent coercion claim is developed here, and no challenge to a personnel classification or a particular discharge is presented.
 
 #### Precedent Treatment
 
@@ -980,9 +980,10 @@ Congress may condition the specified funds on providing the same access it could
 - *United States v. O’Brien*. Its four conditions govern the incidental restriction even if the schools’ exclusion carries an expressive message.
 - *United States v. Albertini*. An alternative means of pursuing the governmental objective does not itself defeat a properly tailored regulation under *O’Brien*.
 - *Legal Services Corp. v. Velazquez*. The restriction on arguments within independent legal representation impermissibly distorted the funded activity. Access here leaves institutional advocacy intact.
+- *South Dakota v. Dole*. Its requirements for conditional federal spending remain applicable to a properly presented spending challenge. The power to require the access directly does not displace them.
 - *Kansas v. United States*. The formal option to decline a grant does not settle a developed claim of actual compulsion. Its inquiry into genuine choice survives.
 - *Shahar v. Bowers*. Intermediate scrutiny governs actual sexual-orientation classifications and deliberate proxies. That rule remains distinct from review of recruiting access.
-- *Thomasson v. Perry*. The judgment on the military’s use of a statement as a genuinely rebuttable inference of conduct stands subject to *Shahar* where an orientation classification or deliberate proxy is involved.
+- *Thomasson v. Perry*. The judgment on the military’s use of a statement as a genuinely rebuttable inference of conduct stands. *Shahar*’s intermediate scrutiny governs the identity-triggered inference in any later application.
 - *Richenberg v. Cohen*. Its disposition turned on genuine consideration of rebuttal in the individual discharge. It remains subject to the same classification rule.
 
 #### Law After Decision

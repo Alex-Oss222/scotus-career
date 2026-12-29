@@ -550,7 +550,7 @@ All Justices except Thomas join the reasons. A source supplying at least 2 perce
 
 ##### IV. A condition on California sales does not directly regulate a separate transaction elsewhere.
 
-All nine Justices join. The scores apply to a supplier’s California sales average. They may induce changes in production or shipment elsewhere, but no price, purchase or sale in an independent outside market depends legally on compliance. *National Electrical Manufacturers Association v. Sorrell* and *Pharmaceutical Research and Manufacturers v. Walsh* permit local sales conditions with practical repercussions elsewhere. *Mills v. Midwest Title Loans* invalidates direct regulation of a transaction concluded elsewhere. The interstate movement of fuel and incentives to alter an upstream practice do not convert this standard into such a command.
+All nine Justices join. The scores apply to a supplier’s California sales average. They may induce changes in production or shipment elsewhere, but no price, purchase or sale in an independent outside market depends legally on compliance. *National Electrical Manufacturers Association v. Sorrell* and *Pharmaceutical Research and Manufacturers v. Walsh* permit local sales conditions with practical repercussions elsewhere. *Mills v. Midwest Title Loans* bars a State’s legal control of the price or enforceability of an independent out-of-state credit transaction merely because of local solicitation, residence or later recovery; formal place of closing is not conclusive, and a local-sale rule’s upstream effects do not themselves make it an out-of-state command. The interstate movement of fuel and incentives to alter an upstream practice do not convert this standard into such a command.
 
 ##### V. Federal permission to regulate fuels does not give blanket consent to discriminate.
 
@@ -572,7 +572,7 @@ All nine Justices join. The grounds on which the district court restrained the s
 - *Maine v. Taylor* places on the State the burden to establish a legitimate local purpose and the inadequacy of nondiscriminatory alternatives once challengers establish discrimination.
 - *National Electrical Manufacturers Association v. Sorrell* permits an in-state condition with upstream effects where independent out-of-state transactions remain free.
 - *Pharmaceutical Research and Manufacturers v. Walsh* distinguishes influence on an outside market from binding outside prices or terms.
-- *Mills v. Midwest Title Loans* bars legal control of an independently completed outside transaction.
+- *Mills v. Midwest Title Loans* bars a State’s legal control of the price or enforceability of an independent out-of-state credit transaction merely because of local solicitation, residence or later recovery; formal place of closing is not conclusive.
 - *Hillside Dairy v. Lyons* requires clear congressional authorization before a State may impose a burden otherwise forbidden by the Commerce Clause.
 - *Pike v. Bruce Church* governs the comparison of evenhanded interstate burdens with putative local benefits.
 - *Winter v. Natural Resources Defense Council* requires findings on likelihood of success, irreparable harm, equities and public interest before preliminary relief.

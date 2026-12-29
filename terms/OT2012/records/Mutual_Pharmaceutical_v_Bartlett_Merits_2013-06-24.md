@@ -75,7 +75,7 @@ Bartlett and the dissenters stress that the verdict awarded compensation and tha
 ## Precedent Treatment
 
 - PLIVA, Inc. v. Mensing supplies the manufacturer's burden and the test of independent compliance at exposure. It extends to a design verdict when the only available changes require departure from the federally fixed molecule or warning.
-- Wyeth v. Levine requires clear evidence that the FDA would have rejected an adequate warning when the manufacturer could independently give it. Mutual lacked that authority here.
+- Wyeth v. Levine requires clear evidence of a federal prohibition or an authoritative FDA determination foreclosing an adequate warning when the manufacturer could otherwise independently give it. Mutual lacked that authority here.
 - Bates v. Dow Agrosciences requires identification of the substance of the state duty. Warning evidence in a design trial does not convert the verdict into a verdict on a separate warning count.
 
 ## Law After Decision

@@ -231,7 +231,7 @@ STONE-ZSELA, C. J., delivered the opinion of the Court, joined by Stevens, O'Con
 
 ### Compulsory investigative DNA collection during supervised release
 
-**Holding and operative rule:** A qualifying conviction and a supervised-release condition do not by themselves authorize compulsory biological sampling and protected examination for a general criminal-investigation database. The government must establish individualized suspicion together with lawful search authority, valid consent, or a constitutionally sufficient exception whose purpose and scope fit the search; it has established none for Kincade's demand.
+**Holding and operative rule:** A qualifying conviction and a condition of supervised release do not by themselves authorize compulsory biological sampling and protected examination for a general criminal-investigation database. To obtain and examine the sample, the government must establish a warrant supported by probable cause, valid voluntary consent to the search, or a recognized exception to the warrant requirement applicable to the bodily intrusion and its investigative purpose and scope. Suspicion or the compulsory condition alone does not establish such an exception. A lawful supervision measure justified by its actual supervisory purpose is distinct; the government has established no adequate authority for Kincade's demand.
 
 **Authority:** The entire opinion of the Court is joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter and Ginsburg; that coalition controls both holdings and their operative remedy.
 

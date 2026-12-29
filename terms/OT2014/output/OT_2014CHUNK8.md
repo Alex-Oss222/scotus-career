@@ -126,7 +126,7 @@ Section 36B(f)(3) directs exchanges, including persons carrying out the federal 
 
 #### Precedent Treatment
 
-- *National Federation of Independent Business v. Sebelius* supplies the Anti-Injunction Act treatment of the coverage payment and the link between broad participation and the insurance reforms. Today's decision applies those holdings to a challenge concerning premium assistance.
+- *National Federation of Independent Business v. Sebelius* supplies the Anti-Injunction Act treatment of the coverage payment, and its opinions describe the link between broad participation and the insurance reforms. Today's decision applies that holding and that account to a challenge concerning premium assistance.
 
 - *United States v. Mead Corp.* requires a grant covering the asserted agency choice. *Mayo Foundation v. United States* applies the ordinary delegation inquiry to binding Treasury regulations.
 

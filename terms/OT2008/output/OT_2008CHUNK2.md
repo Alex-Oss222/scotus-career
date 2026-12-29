@@ -258,6 +258,7 @@ Johnson’s proposed separate-offense requirement would make two independent inq
 - *Maryland v. Wilson* authorizes passenger-exit directions during a lawful stop. The further physical intrusion involved in a frisk requires separate justification.
 - *Ohio v. Robinette* supplies the objective, circumstances-based inquiry into whether police have released the person detained.
 - *Muehler v. Mena* distinguishes a change of subject from an additional restraint, and *Illinois v. Caballes* requires that the traffic seizure remain lawful in duration. Both principles apply to the gang-related exchange.
+- The lawful initial stop must satisfy *Whren v. United States*, including its actual independent same-stop justification or independent investigative grounds after a properly supported rebuttal; no additional time for unrelated questioning is justified by changed subject matter alone.
 - *Terry v. Ohio* supplies the individualized armed-and-dangerous standard and confines the physical search to the protective purpose.
 
 #### Law After Decision

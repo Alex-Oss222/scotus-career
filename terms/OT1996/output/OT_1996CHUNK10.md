@@ -56,7 +56,7 @@ No declaration, civil penalty, monitoring decree, future-report order, compensat
 
 ##### 1. Constitutional power before this disputed statutory merits question
 
-**Rule and authority.** A federal court may not assume disputed Article III power merely to decide the contested merits of this EPCRA reporting claim; §11046(c)'s enforcement-and-penalty language does not turn every element of statutory liability into a jurisdictional fact. Part I controls by the agreement of Stone-Zsela, O'Connor, Scalia, Kennedy and Thomas, with O'Connor and Kennedy expressly reserving additional legitimate exceptional threshold sequences.
+**Rule and authority.** A federal court may not assume disputed Article III jurisdiction in order to adjudicate the merits of an EPCRA claim. Section 11046(c) identifies enforcement and available relief; it does not make every element of the statutory cause of action jurisdictional. The prohibition applies even when the answer on the merits appears controlled by precedent; the court may identify whether a claim presents a substantial federal question without resolving its ultimate merits. Norton and Avrech remain undisturbed in their distinct jurisdictional settings, but do not authorize merits adjudication of a claim for which Article III jurisdiction has not been established. This holding prescribes no comprehensive hierarchy among legitimate nonmerits threshold dispositions. Part I controls by the agreement of Stone-Zsela, O'Connor, Scalia, Kennedy and Thomas, with O'Connor and Kennedy expressly reserving additional legitimate exceptional threshold sequences.
 
 **Controlling explanation.** Bell v. Hood separates a substantial federal claim from success on that claim; Young applies that distinction to a constitutional defense within established statutory jurisdiction. Section 11046(c) specifies relief in actions brought under subsection (a). Whether that action reaches reports filed late but before suit is a substantial dispute about statutory liability, not authority to render a binding merits judgment while constitutional power is assumed. CBE's reliance on the express jurisdictional wording does not erase this distinction.
 
@@ -85,7 +85,7 @@ The Court does not reject informational injury generally, decide associational r
 - **United Food & Commercial Workers v. Brown Group:** Congress's representative-enforcement choice does not eliminate personal injury and likely redress.
 - **Bennett v. Spear:** Supported pleading-stage causal and remedial links remain sufficient; its ongoing constraint differs from the completed reporting deprivation here.
 - **Arizonans for Official English v. Arizona:** Applied for the live-controversy requirement and limited corrective authority to vacate without reaching merits.
-- **Norton v. Mathews; Secretary of the Navy v. Avrech:** Their already-controlled merits and distinct jurisdictional settings remain intact; neither decides this unresolved EPCRA dispute.
+- **Norton v. Mathews; Secretary of the Navy v. Avrech:** They remain undisturbed in their distinct jurisdictional settings; neither authorizes merits adjudication of a claim for which Article III jurisdiction has not been established, and neither decides this unresolved EPCRA dispute.
 - **Gwaltney of Smithfield v. Chesapeake Bay Foundation:** Its different statutory wording and enforcement scheme do not settle the merits question the Court leaves open.
 - **Meghrig v. KFC Western:** Its RCRA cause-and-remedy limits remain statute-specific; it supplies no automatic EPCRA current-violation rule.
 

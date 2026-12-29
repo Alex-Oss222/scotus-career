@@ -277,6 +277,8 @@ See also [monopoly power and exclusion by conditional supply](../HOLDINGS.md#mon
 
 **Treatment of earlier authority:** *Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc.*, 467 U.S. 837, applies to this authorized construction. *Bowles v. Seminole Rock & Sand Co.*, 325 U.S. 410, supplies the received regulatory-interpretation principle within valid delegated authority. *INS v. National Center for Immigrants’ Rights, Inc.*, decided December 16, 1991, supports consistent source-specific regulatory construction without importing immigration rules.
 
+**Later-authority backlinks:** *Auer v. Robbins*, No. 95-897, February 19, 1997, Part III, supplies the later general limitations on controlling weight under *Seminole Rock*; this entry does not authorize automatic controlling weight for any agency construction. Its statutory permit authority, source-specific construction and judgments sustaining the supported permit are unchanged.
+
 ##### Whether supported EPA findings sustain this permit despite competing findings and the court of appeals’ policy objection
 
 **Holding:** A reviewing court must accept agency adjudicative findings supported by substantial evidence on the record as a whole and may not replace them merely because competing findings also could be supported. Here EPA’s supported finding that Fayetteville carried the administrative preponderance burden of no actual detectable violation sustains the permit; the court’s contrary policy does not establish arbitrary agency action.
@@ -365,7 +367,7 @@ For the permitting authority and new-source standard, see [Environmental Law](..
 
 ##### Whether FOIA Exemption 6 permits withholding returnee identifiers after segregable interview content has been released
 
-**Holding:** Under FOIA Exemption 6, identifying information may be withheld when linking names to sensitive personal interviews would cause a substantial privacy invasion and the identifiers add little demonstrated value to public understanding of agency conduct after reasonably segregable substantive material has been released. A confidentiality assurance informs the privacy interest but does not itself create an exemption.
+**Holding:** Under FOIA Exemption 6 the Government must establish that the disclosure of identifying information would constitute a clearly unwarranted invasion of personal privacy. Courts weigh the concrete privacy invasion against the incremental public understanding of agency conduct that disclosure would provide after reasonably segregable substantive material is released. The Government satisfies that burden on this record: linking these names to sensitive interviews creates a substantial privacy invasion and the incremental demonstrated transparency value is slight. A confidentiality assurance is relevant to the privacy interest, not a separate exemption.
 
 **Proposition-level authority:** Stevens's opinion; Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter support this operative rule. Scalia and Kennedy do not join Part III's broader discussion of possible derivative public benefits. The operative rule has the support of all eight participants.
 
@@ -1324,7 +1326,7 @@ For the employer’s reliance defense, see [Perez v. Mortgage Bankers Associatio
 
 ##### What explanation does a change of agency interpretation require?
 
-**Holding:** An agency must identify the change and explain its reasons. Where the new position rests on findings inconsistent with earlier ones, or earlier policy produced serious reliance interests, the explanation must address the conflict or reliance. These obligations apply even though the change qualifies for the interpretive-rule exemption.
+**Holding:** When an agency action changing an interpretation is otherwise subject to review under §706(2)(A), the agency must acknowledge the change and give reasons related to its statutory task. If it departs from material prior factual findings or a policy that produced serious reliance interests, the explanation must address the conflict or reliance. The exemption for genuine interpretive rules does not relieve reviewable action of these obligations, nor does this explanation rule itself make nonfinal or otherwise unreviewable guidance reviewable. The Court expresses no judgment on the unappealed §706 claim here.
 
 **Proposition-level authority:** Part II of Breyer’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan (seven).
 
@@ -1595,7 +1597,7 @@ For the outside-sales exemption itself, see [Labor and Employment](../HOLDINGS.m
 
 ##### What weight does the Secretary’s interpretation of the outside-sales regulations receive?
 
-**Holding:** A court must first interpret the governing statute and regulations for itself. Such weight requires genuine remaining ambiguity within the agency’s delegated authority and an authoritative, consistent, considered interpretation that affords fair warning. The Secretary’s changing litigation positions failed those conditions. Their reasoning could receive weight to the extent persuasive.
+**Holding:** A court must first use the ordinary tools of construction to determine the meaning of the governing statute and regulation. An agency interpretation has controlling weight only when genuine uncertainty remains within a choice actually delegated to the agency, the interpretation is its authoritative position consistent with the regulation, statute and binding judicial construction, and it represents fair, considered, adequately explained judgment without unfair surprise. A change from a prior agency interpretation is not categorically disqualifying; the agency must acknowledge and adequately explain a material change and address serious reliance or conflicting factual premises where relevant. The Secretary’s shifting litigation positions here fail those conditions and can receive only the weight their reasoning earns.
 
 **Proposition-level authority:** Breyer’s Part I, unanimous.
 
@@ -1684,7 +1686,7 @@ For the outside-sales exemption itself, see [Labor and Employment](../HOLDINGS.m
 
 **Material application:** Belle pursued its administrative delineation appeal. The division engineer directed additional investigation and the district reaffirmed its classification in the February 2012 approved determination.
 
-**Treatment of earlier authority:** *Bennett v. Spear* requires completion of the agency’s decisionmaking on the matter challenged. *Franklin v. Massachusetts* distinguishes that decision from later implementation. The Court adopts *Hawkes*’s distinction between approved delineation and permitting.
+**Treatment of earlier authority:** *Bennett v. Spear* requires completion of the agency’s decisionmaking on the matter challenged. *Franklin v. Massachusetts* distinguishes that decision from later implementation. The Court adopts the distinction between approved delineation and permitting drawn in *Hawkes Co. v. United States Army Corps of Engineers*, 782 F.3d 994 (8th Cir. 2015).
 
 ##### Does the approved determination have legal consequences even though the Clean Water Act supplies the discharge prohibition?
 
@@ -1760,7 +1762,7 @@ See also [division of capacity, dates and assurances](../HOLDINGS.md#allocation-
 
 ##### May a court review completed source allocations before any enforcement action, and who decides the extent of EPA’s authority?
 
-**Holding:** EPA’s completed allocations are reviewable because they settle how much capacity the plan assigns each source and bear on subsequent permits. The court independently determines which choices Congress delegated, their limits and the means authorized to make them binding. A reasonable choice within that delegation made by those means governs.
+**Holding:** EPA’s completed load determination is final agency action because it consummates the allocation decision and fixes the applicable pollution capacity on which implementing permits must be based consistently with the governing permitting requirements. A completed allocation that legally constrains later permitting is reviewable even before a particular permit or enforcement action; a prediction, provisional draft or nonbinding recommendation that merely bears on a future decision is not final for that reason alone. The reviewing court independently determines which choices Congress delegated, their limits and the authorized means of giving them binding force. A reasonable choice within that delegation, made by those means and supported by the agency’s reasoned explanation, governs.
 
 **Proposition-level authority:** Justice Ginsburg’s opinion of the Court, Part I, unanimous.
 
@@ -1973,43 +1975,17 @@ For statutory Article III standing, the authorized agency action and sovereign c
 
 **Limits and questions not reached:** The personal adverse effect is not a finding of distress or actual damages, nor is every statutory violation sufficient. No actual nonpertinence is found.
 
-##### Continued retention must satisfy the complete Continuing Pertinence Test
+##### Continued maintenance and statutory exceptions
 
-**Holding:** Section 552a(e)(7) regulates continued maintenance as well as original collection. Unless retention is expressly authorized by statute or by the individual, the information must remain pertinent to and within the scope of an authorized law-enforcement activity; lawful original collection is not conclusive permission to retain it after every qualifying connection has ceased. The Court adopts the following complete rule:
+**Holding:** Section 552a(e)(7) forbids an agency to retain a record describing an individual's exercise of First Amendment rights unless retention is expressly authorized by statute or by that individual, or the record, as maintained, remains pertinent to and within the scope of an authorized law-enforcement activity. The plaintiff must establish maintenance of such a record and each independent predicate of the cause of action asserted. The agency must establish by a preponderance of the evidence the facts supporting any statutory or individual authorization or law-enforcement exception on which it relies; the court independently determines the existence and scope of legal authority. The agency must identify an actual authorized activity and explain the record's present connection to it. Original lawful collection is relevant evidence but not conclusive. The nature and reason of collection, subsequent developments, continuing evidentiary context and the scope of ongoing use or indexing may assist that inquiry; no particular fact or combination is invariably controlling. A record from a closed inquiry may remain pertinent through genuine historical intelligence value, evidentiary context or a related authorized inquiry, even without an active investigation of the individual; general mission, conjectural future usefulness or maintenance for its own sake cannot. Courts may use appropriate protective procedures for legally protected evidence. No periodic audit, least-restrictive-recordkeeping requirement, deadline or automatic expungement follows. A violation and the appropriate remedy remain distinct; courts must separately honor legally binding evidence-preservation and records-management obligations and the conditions governing the relief requested.
 
-1. **Does the challenged record fall within the statutory protection?**
-
-   The plaintiff identifies records describing their First Amendment activities and establishes that the government continues to maintain them. The court first checks whether retention is independently authorized by statute or by the individual.
-
-2. **Can the government identify an authorized law-enforcement activity?**
-
-   The agency must establish the legal authority for that activity. It need not prove the plaintiff committed a crime. Intelligence investigations, criminal investigations, and authorized civil enforcement may qualify.
-
-3. **Does the information remain pertinent to that activity?**
-
-   The court examines the actual relationship, not a hypothetical future possibility. Relevant considerations include:
-
-   - Why the information was collected.
-   - What investigative purpose it still serves.
-   - Whether it preserves necessary context or evidence.
-   - Whether subsequent events have changed its relevance.
-   - Whether continued use or indexing exceeds the justified investigative scope.
-
-   No single consideration automatically decides the case.
-
-4. **What disposition and remedy does the law authorize?**
-
-   If a qualifying connection remains, the agency may retain the information under the statutory exception. If no qualifying connection remains, the court determines the violation and available relief under the Privacy Act.
-
-   The court separately accounts for lawful evidence-preservation and federal records-management duties.
-
-**Proposition-level authority:** Part III, joined by Breyer, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Each joins the entire four-step rule, including every listed consideration and the separate preservation/relief requirements. Scalia and Thomas reject the complete rule.
+**Proposition-level authority:** Part III, joined by Breyer, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Each joins the entire rule, including the allocation of proof and the separate preservation/relief requirements. Scalia and Thomas reject the complete rule.
 
 **Limits and questions not reached:** Authorized activity may include genuine historical intelligence value, connected or later inquiries and necessary evidentiary context; no active investigation of the plaintiff is required. General agency mission or hypothetical future usefulness is insufficient by itself. Age, closure, innocence and name retrieval do not control. The considerations are nonexclusive and impose no necessity or least-restrictive-recordkeeping test, periodic audit, deadline, universal consultation or disclosure of classified reasons.
 
 ##### The statutory judgment requires record-specific further proceedings
 
-**Holding:** The conclusive original-collection rule cannot sustain summary judgment on Lindblom's retention claim. That component is vacated and remanded for the complete test's application to the actual records, with any independent statutory or individual authorization and lawful preservation obligation considered separately; the Court awards neither expungement nor damages.
+**Holding:** The conclusive original-collection rule cannot sustain summary judgment on Lindblom's retention claim. That component is vacated and remanded for application of Part III's retention rule to the actual records, with any independent statutory or individual authorization and lawful preservation obligation considered separately; the Court awards neither expungement nor damages.
 
 **Proposition-level authority:** Part V-A has Breyer, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Scalia and Thomas oppose statutory remand.
 
@@ -2021,7 +1997,7 @@ For statutory Article III standing, the authorized agency action and sovereign c
 
 **Limits and questions not reached:** Money retains intentional/willful noncompliance, causally compensable actual damages and statutory-minimum questions. Amendment relief retains request, refusal, review and exemption predicates; exhausted access requests do not establish amendment exhaustion. Sections (j)/(k) cannot exempt (e)(7), though a valid (d) exemption may defeat derivative amendment relief. Prospective equity retains a lawful action, preclusion and ordinary limits; no separate APA claim is created. If authorized, a mandatory §702 decree must identify the responsible officer or successor by name or title.
 
-**Operative remedy or transition:** Vacate Lindblom’s statutory summary judgment and remand, 7–2, under the complete test; sustain both constitutional standing rejections and remove their with-prejudice effect unanimously. No damages, expungement, discovery reversal, new hearing, agency audit or destruction is ordered. Original collection and unreviewed components remain untouched.
+**Operative remedy or transition:** Vacate Lindblom’s statutory summary judgment and remand, 7–2, under Part III’s retention rule; sustain both constitutional standing rejections and remove their with-prejudice effect unanimously. No damages, expungement, discovery reversal, new hearing, agency audit or destruction is ordered. Original collection and unreviewed components remain untouched.
 
 **Treatment of earlier authority:**
 
@@ -2303,7 +2279,7 @@ For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-2
 
 **Holding:** Direct Federal Circuit review of PTO factual findings is governed by the applicable APA court-agency standard, not the clearly-erroneous standard used to review district-court findings. Section 559 preserves additional requirements imposed by statute or otherwise recognized by law, but the asserted pre-APA direct-review requirement has not been sufficiently established; the Federal Circuit must identify and apply the proper §706 category on the whole record.
 
-**Proposition-level authority:** Scalia's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas and Breyer.
+**Proposition-level authority:** Scalia's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Souter, Thomas and Breyer; seven Justices.
 
 **Current-force modification:** *Kappos v. Hyatt* carries administrative-record review into a §145 civil action for Office findings whose evidentiary basis remains unchanged. When admissible new evidence bears on a disputed material fact, the district judge must find that fact independently on the combined record. Direct review under §141 continues on the agency record.
 
@@ -2604,7 +2580,7 @@ For *Noel Canning*, No. 12-1281, June 26, 2014, see [the President’s recess-ap
 
 ##### I. The ordinary permit rule requires current control; former control has separate statutory conditions
 
-**Holding:** Section 510(c), 30 U.S.C. §1260(c), ordinarily bars issuance when the schedule or other information shows a currently violating surface coal mining operation currently owned or controlled by the applicant, including actual downstream control through intermediary entities. After ordinary control ends, the separate former-control provision requires a demonstrated pattern of willful violations of the chapter, of such nature and duration, and with such resulting irreparable environmental damage, as to indicate an intent not to comply; mere former ownership or control cannot substitute for those cumulative conditions.
+**Holding:** Section 510(c), 30 U.S.C. §1260(c), bars issuance when the schedule or other information shows a currently violating surface coal mining operation owned or controlled by the applicant, including actual downstream control through intermediaries, unless the applicant proves correction or correction in progress to the satisfaction of the authority having jurisdiction; the three-year notice schedule does not exclude other proof of a current violation. After ordinary control ends, the separate former-control provision requires a demonstrated pattern of willful violations of the chapter, of such nature and duration, and with such resulting irreparable environmental damage, as to indicate an intent not to comply; mere former ownership or control cannot substitute for those cumulative conditions.
 
 **Proposition-level authority:** Part I of Stevens's opinion, joined by all eight other Justices. Nine Justices adopt this holding and its stated limits.
 
@@ -2959,7 +2935,7 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 
 ##### What contract-specific findings must FERC make on manipulation and the burden on customers?
 
-**Holding:** For each contract, FERC must determine whether a contracting party’s unlawful market activity directly and materially distorted negotiations and explain whether the presumption attaches. For a qualifying contract it must evaluate the burden over the entire term, including alternative prices after the crisis, who bore the costs and the protection the forward purchase bought. Neither a comparison confined to the crisis nor a later fall in market prices settles excessive public harm.
+**Holding:** For each challenged contract, the Commission must evaluate material evidence that unlawful market activity or another formation defect directly and materially impaired the particular negotiation and explain whether the contract-rate presumption attaches. The presumption does not attach when the challenger establishes such impairment; the identity of the person responsible for the defect is not independently dispositive. General market disorder, a high contract price, or unlawful activity without the requisite causal impairment does not suffice. For a qualifying contract, the Commission must evaluate the burden over the entire term, including alternative prices after the crisis, who bore the costs and the protection the forward purchase bought. Neither a comparison confined to the crisis nor a later fall in market prices settles excessive public harm.
 
 **Proposition-level authority:** Thomas’s Part III, joined by Stone-Zsela, Scalia, Kennedy and Ginsburg.
 
@@ -3813,6 +3789,8 @@ For the prospective judicial route, see Federal Courts: Immunities and Remedies;
 
 **Proposition-level authority:** Part III of the opinion of the Court (Scalia), unanimous.
 
+**Current-force modification:** Bryant fixes the statutory endpoint. A later contrary administrative construction, if established as operative, cannot displace this holding merely by receiving delegated interpretive weight; the validity, temporal application and relief concerning any particular later regulation require a properly presented case.
+
 **Limits and questions not reached:** Stabilization is treatment necessary to assure within reasonable medical probability that material deterioration is unlikely from or during transfer. The obligation concerns the detected emergency and available capability; it guarantees neither cure nor indefinite federal regulation of later inpatient care. A transfer is hospital-directed movement outside its facilities, including discharge; movement after declaration of death and departure without permission of a hospital-affiliated person are excluded. Internal movement to intensive care is not a statutory transfer. For unstabilized transfer, §1395dd(c) requires either the individual's or legally responsible person's written request after explanation of the hospital's obligations and transfer risks, or a physician-signed certification, based on information then available, that expected medical benefits of treatment elsewhere outweigh increased transfer risks. If no physician is physically present in the emergency department, a qualified medical person may certify only after consulting a physician who makes that determination and later countersigns. Every certification must summarize supporting risks and benefits. Every route also requires available treatment minimizing risk; receiving space, qualified personnel and agreement to accept the transfer and provide appropriate treatment; all available emergency records, including the condition, observed signs or symptoms, preliminary diagnosis, treatment, test results, request or certification and the name and address of any required on-call physician who refused or failed timely to appear; qualified transport personnel and equipment with necessary appropriate life support; and applicable additional regulatory conditions. The transfer alternative is permissive, not a command to move every patient.
 
 Section (b)(2) separately deems treatment compliance when the hospital offers the required examination and treatment, explains risks and benefits, the patient or representative refuses, and the hospital takes all reasonable steps to obtain written informed refusal. Section (b)(3) separately requires an offered transfer satisfying subsection (c), the risk-and-benefit explanation, refusal and all reasonable steps to obtain written informed refusal. These distinct alternatives retain their conditions. State medical law remains effective except to the extent it directly conflicts with an applicable federal duty under §1395dd(f).
@@ -3973,7 +3951,7 @@ For this case's medical and patient-information questions, see Civil Rights — 
 
 **Material application:** The published prediction of irreversible disclosures concerned investigative methods, sources, witnesses, investigative scope, intimidation, harm, retaliation and impaired cooperation. Advance procedure would permit disclosure before federal release controls operated; an additional thirty-day delay would independently defeat that protective function. The demand concerns future release after promulgation, with the stated April 17, 2002 effective date distinguished from April 22 publication.
 
-**Limits and questions not reached:** The ruling supplies no general emergency or litigation exception and makes no finding that every detainee has sensitive information. Satisfying one good-cause provision does not satisfy the other. Unchanged final adoption in January 2003 is not an independent procedural holding or cure for a defective interim rule.
+**Limits and questions not reached:** The ruling supplies no general emergency or litigation exception and makes no finding that every detainee has sensitive information. Satisfying one good-cause provision does not satisfy the other. Unchanged final adoption in January 2003 is not an independent procedural holding or cure for a defective interim rule. Dispensing with the thirty-day waiting period does not excuse publication or the independent protection against adverse application of unpublished requirements under 5 U.S.C. §552(a)(1), or determine the effect of filing and public inspection under 44 U.S.C. §1507. No liability, sanction, or legally operative compulsion for conduct in the prepublication interval is established; the case decides the demand for future release.
 
 For ACLU of New Jersey v. County of Hudson, No. A-4100-01, April 13, 2004, on voluntary custody operations and conflict with state disclosure law, see Constitutional Structure - ACLU of New Jersey v. County of Hudson.
 
@@ -4036,7 +4014,7 @@ For the independent constitutional compilation-access claim, see First Amendment
 
 **Holding:** EPA's inability to invalidate its governing statute permits judicial consideration of the facial constitutional claim, but does not excuse nonpresentation of objections to the agency's own implementation that it could meaningfully address. On petitioners' actual nonpresentation and waiver concession, the rule-specific objections remain unpreserved.
 
-**Proposition-level authority:** Part III of Scalia’s opinion, joined by all eight Associate Justices; Stone-Zsela concurs in the judgment on this component.
+**Proposition-level authority:** All eight Associate Justices, including author Scalia, join Part III; Stone-Zsela concurs in the judgment on this component.
 
 **Limits and questions not reached:** EPA could interpret its mandate, consider implementation and develop scientific facts even though it could not invalidate Congress’s statute. The ruling follows the actual nonpresentation and waiver concession; it creates no universal agency-presentation rule for every constitutional claim.
 
@@ -4068,7 +4046,7 @@ For the independent constitutional compilation-access claim, see First Amendment
 
 ##### Statutory notice and opportunity for hearing
 
-**Holding:** An expedited approval under Federal Power Act section 203 can satisfy the statutory notice and hearing requirements through informative notice and written proceedings when the agency genuinely considers the material submissions while retaining effective authority to alter its decision, and the issues require no additional fact hearing. The abbreviated periods here, followed by substantive reconsideration, furnished that opportunity; an objector seeking further process must identify a material factual issue or a lost opportunity that the actual process failed to address.
+**Holding:** An expedited approval under Federal Power Act section 203 may satisfy the statutory notice and hearing requirements through informative notice and meaningful written proceedings, supplemented where actually effective by substantive reconsideration while the agency retains authority and practical capacity to alter its decision. A subsequent opportunity is not by itself compliance with an independently applicable statutory or constitutional requirement of process before action. The abbreviated periods here, followed by substantive reconsideration, furnished the required opportunity; an objector seeking further process must identify a material factual issue or a lost opportunity that the actual process failed to address.
 
 **Proposition-level authority:** Ginsburg's unanimous opinion of the Court controls all three questions in this entry.
 

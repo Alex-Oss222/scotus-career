@@ -303,7 +303,7 @@ California may require personal verification every 90 days for life after an ind
 
 California Penal Code §290.012(b) requires Litmon to appear to verify his address and employment. His original complaint alleged that the risk of being on the road when he had to report cost him truck-driving work. He was allowed to amend only the equality claim. We credit the work allegation. The compulsory trip, time lost and conflict with particular driving schedules recur for life.
 
-In *Johnson v. City of Cincinnati*, months of exclusion from public ways across neighborhoods demanded a compelling reason closely fitted to the individual danger. Even measured against that protection, Litmon remains free to travel, change residence and work as a driver. The law closes no route and puts no restriction on a driver’s license. Having to plan for a return can cost a job without excluding a person from the occupation. *Foucha* and *Crane* require present grounds for confinement. A scheduled appearance after release is a different restraint. The account of waits of up to six hours at a local station first arose at argument in the Court of Appeals. It supplies no pleaded basis for attributing local detention to the statewide rule enforced by the Attorney General. Any challenge to that practice lies outside the statewide claim.
+*Johnson v. City of Cincinnati* stated that months of exclusion from public ways across neighborhoods demand a compelling reason closely fitted to the individual danger. Even measured against that rule, Litmon remains free to travel, change residence and work as a driver. The law closes no route and puts no restriction on a driver’s license. Having to plan for a return can cost a job without excluding a person from the occupation. *Foucha* and *Crane* require present grounds for confinement. A scheduled appearance after release is a different restraint. The account of waits of up to six hours at a local station first arose at argument in the Court of Appeals. It supplies no pleaded basis for attributing local detention to the statewide rule enforced by the Attorney General. Any challenge to that practice lies outside the statewide claim.
 
 ##### The difference in frequency
 
@@ -323,7 +323,7 @@ Under *Smith*, *Hendricks* and *Seling*, assess the supported operation as a who
 
 #### Precedent Treatment
 
-- *Johnson v. City of Cincinnati* retains its protection against substantial personal exclusion from ordinary public passage. Litmon’s schedule leaves those ways open.
+- *Johnson v. City of Cincinnati* addressed substantial personal exclusion from ordinary public passage. Litmon’s schedule leaves those ways open.
 - *Foucha v. Louisiana* requires an independent lawful basis to continue psychiatric confinement after the illness predicate ends.
 - *Kansas v. Crane* requires serious present difficulty controlling dangerous conduct linked to the qualifying condition for the commitment at issue there. The present duty follows release.
 - *Heller v. Doe* requires a rational connection to the particular disadvantage, here the frequency and duration of verification.

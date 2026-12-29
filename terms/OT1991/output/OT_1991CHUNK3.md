@@ -27,7 +27,7 @@ The Court reverses the Eleventh Circuit's judgment, 8–0. Stone, White, Blackmu
 
 Stevens delivered the opinion of the Court, joined in full by Stone, White, Blackmun, O'Connor, and Souter. Scalia and Kennedy joined except as to Part III. Scalia, joined by Kennedy, concurred in part and in the judgment.
 
-The Court holds that, under FOIA Exemption 6, identifying information may be withheld when linking names to sensitive personal interviews would cause a substantial privacy invasion and the identifiers add little demonstrated value to public understanding of agency conduct after reasonably segregable substantive material has been released. A confidentiality assurance informs the privacy interest but does not itself create an exemption.
+The Court holds that, under FOIA Exemption 6, the Government must establish that the disclosure of identifying information would constitute a clearly unwarranted invasion of personal privacy. Courts weigh the concrete privacy invasion against the incremental public understanding of agency conduct that disclosure would provide after reasonably segregable substantive material is released. The Government satisfies that burden on this record: linking these names to sensitive interviews creates a substantial privacy invasion and the incremental demonstrated transparency value is slight. A confidentiality assurance is relevant to the privacy interest, not a separate exemption.
 
 Stevens's opinion supplies the Court's operative rule. All eight participating Justices support that rule and the judgment; Scalia and Kennedy do not join the broader discussion of possible public benefits from further investigation.
 

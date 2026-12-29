@@ -970,7 +970,7 @@ Under *Riley* and *Wurie*, lawful custody permits a physical safety inspection a
 
 ##### Arrest and emergency
 
-Neither the arrest nor an emergency justified this access. A search of the passenger compartment incident to a recent occupant’s lawful custodial arrest must be contemporaneous and must rest on actual reach at the time of search or an objectively reasonable belief that the compartment holds evidence of the arrest offense. Emergency access to digital information requires a specific imminent threat of serious harm or loss of evidence before a warrant can reasonably be obtained and must stay within that need.
+Neither the arrest nor an emergency justified this access. A search of the passenger compartment incident to a recent occupant’s lawful custodial arrest must be contemporaneous and must rest on actual reach at the time of search or particularized reasonable suspicion, on facts known before the search, that the compartment holds evidence of the arrest offense. Emergency access to digital information requires a specific imminent threat of serious harm or loss of evidence before a warrant can reasonably be obtained and must stay within that need.
 
 Under *Gant* the secured occupants lacked access. About eighty minutes had passed before the agent searched the phone. That investigation was no longer contemporaneous with the arrest. Even a timely search for offense evidence in the cab could have justified securing the handset under *Flores-Lopez* without authorizing its operation.
 

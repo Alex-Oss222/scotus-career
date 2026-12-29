@@ -831,13 +831,13 @@ Stone-Zsela agrees in the maternal-liberty dismissal without joining its separat
 
 ##### The actual denied-letter controversy permits bounded review
 
-**Controlling proposition:** At the pleading stage, Alexander's alleged actual denial of letters needed for her identified state action supplies a concrete personal obstacle traceable to the responsible surrogate and capable of meaningful partial redress. That controversy permits review of her own constitutional challenge; the exact child-personhood question is already controlled by Roe and falls within the confined controlled-merits setting preserved in Steel Co., without a finding that every proposed estate or class capacity exists.
+**Controlling proposition:** At the pleading stage, Alexander's alleged actual denial of letters needed to pursue her identified state action supplies a concrete personal obstacle traceable to the responsible surrogate and capable of meaningful partial redress. The Court may adjudicate her own constitutional challenge within that established controversy, including rejecting a legal premise of that challenge controlled by Roe. The decision does not adjudicate a child, putative estate or class claim lacking its own established jurisdiction and lawful representation, nor decide that every proposed estate or class capacity exists.
 
 **Authority:** Part I of Souter's opinion has all eight Associate Justices. Stone-Zsela agrees in reaching the authorized claims without joining that threshold rationale.
 
 **Controlling explanation:** Lujan requires the claimant's own injury and stage-appropriate support. The alleged refusal is a present obstacle, not speculation about another pregnancy; removing it could matter even though malpractice and recovery remain uncertain. Its summary-judgment evidence requirement does not become a pleading-stage affidavit rule. Lee requires claim-specific injury and relief, while Yankton distinguishes a continuing legal relationship from merely unfavorable precedent. No later settlement, expiration or mootness is established.
 
-The responsible surrogate's actual refusal supplies the pleaded connection. Office titles and other surrogates' consent orders do not establish every defendant's role, and no relief is ordered against any defendant. The mother has her own controversy; neither lawyers nor an uncertified class can supply a missing one. Steel Co. preserves Norton and Avrech's confined already-controlled settings, permitting application of Roe's exact personhood holding without a general license to assume constitutional power over unsettled merits. The lawyers' independent and representative claims are unnecessary to that resolution and outside review. The Court enters no new ruling on their standing or entitlement and orders no lawyer-specific remand.
+The responsible surrogate's actual refusal supplies the pleaded connection. Office titles and other surrogates' consent orders do not establish every defendant's role, and no relief is ordered against any defendant. The mother has her own controversy; neither lawyers nor an uncertified class can supply a missing one. Steel Co. forbids deciding merits on assumed constitutional power; Roe's exact personhood holding is applied as a controlled legal premise of the mother's own challenge within her established controversy. The lawyers' independent and representative claims are unnecessary to that resolution and outside review. The Court enters no new ruling on their standing or entitlement and orders no lawyer-specific remand.
 
 ##### Roe's constitutional-personhood rule governs the stillbirth claim
 
@@ -891,7 +891,7 @@ Giardina did not decide survival. The parallel exclusion was assumed in the fede
 - Heller's controlling unequal-proof holding requires a reason related to the actual disadvantage; its separately sustained family-party rule preserves relevant generalizations and rejects automatic invalidity from narrower alternatives. The contrary formulation used below is not adopted.
 - Romer preserves review of the challenged additional disability notwithstanding remaining general protection; it creates no universal duty to enact a particular remedy.
 - Lujan, Lee and Yankton are applied to stage-appropriate personal injury and a concrete continuing legal obstacle. No summary-judgment burden or standing from unfavorable precedent alone is imposed.
-- Steel Co. preserves its rule against assumed constitutional power over contested merits and the confined Norton/Avrech settings. The Court creates no general weak-claim exception or lawyer-specific jurisdictional holding.
+- Steel Co.'s rule against deciding merits on assumed constitutional power is applied; review proceeds only within the mother's established controversy. The Court creates no general weak-claim exception or lawyer-specific jurisdictional holding.
 - Giardina controls the reported New Jersey wrongful-death exclusion and parental tort route, without deciding survival. Carey v. Lovett retains its severity requirement for parental distress; neither authority establishes an award here.
 - Levy, Glona, Weber and Parham v. Hughes preserve review of discriminatory conditions on existing remedies. Their distinct claimant and legitimacy classifications do not settle this live-birth boundary.
 - Allentown and McCardle retain the distinction between resolving an authorized question and leaving independent components undisturbed. Neither establishes a waiver or default in this case.
@@ -1143,7 +1143,7 @@ Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Soute
 
 | Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
 |---|---|---|---|---|
-| Lindblom's Privacy Act retention claim | Vacate statutory summary judgment and remand, 7–2 | Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg, Breyer | Scalia, Thomas | Apply the complete test and resolve remaining lawful liability and relief questions; no finding that the actual records lack pertinence and no final award. |
+| Lindblom's Privacy Act retention claim | Vacate statutory summary judgment and remand, 7–2 | Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg, Breyer | Scalia, Thomas | Apply Part III's retention rule and resolve remaining lawful liability and relief questions; no finding that the actual records lack pertinence and no final award. |
 | Foundation's constitutional standing | Sustain rejection, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | — | No constitutional merits decision or restored relief. |
 | Lindblom's separate constitutional standing | Sustain rejection, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | — | No constitutional merits decision; the distinct statutory claim proceeds. |
 | Preclusive form of both constitutional dismissals | Vacate the with-prejudice effect and direct dismissal without prejudice, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | — | Conform the dismissal to its jurisdictional basis only; Stone-Zsela agrees in this disposition without joining its rationale. |
@@ -1152,12 +1152,12 @@ Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Soute
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
-| Opinion of the Court | Breyer | Stevens, O'Connor, Kennedy, Souter, Ginsburg in full | Supports every component | I: statutory Article III/action/consent; II: adverse effect; III: retention and complete test; IV-A: constitutional standing; IV-B: without-prejudice form; V-A: statutory remand; V-B: separate remedy limits. |
+| Opinion of the Court | Breyer | Stevens, O'Connor, Kennedy, Souter, Ginsburg in full | Supports every component | I: statutory Article III/action/consent; II: adverse effect; III: retention rule and exception proof; IV-A: constitutional standing; IV-B: without-prejudice form; V-A: statutory remand; V-B: separate remedy limits. |
 | Same opinion, partial joins | Breyer | Stone-Zsela | Supports every disposition; agrees in reaching statutory merits and in the constitutional form correction without additional rationale joins | III, IV-A and V-A. Does not join I, II, IV-B or V-B's additional grounds; agrees that no final monetary or expungement relief is awarded. |
 | Same opinion, partial joins | Breyer | Scalia, Thomas | Support statutory merits reach and constitutional dispositions; would affirm statutory summary judgment | I, IV-A, IV-B and V-B. Reserve II; reject III and V-A. |
 | Concurrence in part and dissent in part | Scalia | Thomas in full | Would affirm the statutory judgment; supports constitutional dismissals without prejudice | Lawful historical-activity construction; additional record-specific constitutional injury/imminence ground; independent remedy limits. |
 
-Parts I, IV-B and V-B have all eight Associates. Part II has Breyer, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Part III's complete test and V-A's statutory mandate have those six plus Stone-Zsela. IV-A has all nine. Scalia and Thomas's agreement with particular protection, lawful-authority and remedy propositions is not a join in the complete test. Every controlling rule rests on direct majority agreement; no combined fractured-decision rationale is asserted.
+Parts I, IV-B and V-B have all eight Associates. Part II has Breyer, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Part III's retention rule and V-A's statutory mandate have those six plus Stone-Zsela. IV-A has all nine. Scalia and Thomas's agreement with particular protection, lawful-authority and remedy propositions is not a join in Part III's retention rule. Every controlling rule rests on direct majority agreement; no combined fractured-decision rationale is asserted.
 
 #### Controlling Propositions and Authority
 
@@ -1183,43 +1183,17 @@ Section 1331 and the review statute provide jurisdictional channels, not consent
 
 Havens illustrates a direct personal statutory invasion but does not decide this additional Privacy Act language. Albright distinguishes adverse effect, causation, intentional or willful conduct and monetary recovery; its recognition of emotional trauma does not make such trauma exclusive or settle the damages minimum. Doe v. FBI enforced a no-adverse-effect finding unchallenged in that case, where money was not pursued on appeal. Neither finding nor abandonment is established here. The Court does not find distress, declare these records unlawful, equate every violation with adverse effect or treat adverse effect as actual damages under (g)(4).
 
-##### III. Continued retention must satisfy the complete Continuing Pertinence Test
+##### III. Continued maintenance and statutory exceptions
 
-**Controlling proposition:** Section 552a(e)(7) regulates continued maintenance as well as original collection. Unless retention is expressly authorized by statute or by the individual, the information must remain pertinent to and within the scope of an authorized law-enforcement activity; lawful original collection is not conclusive permission to retain it after every qualifying connection has ceased. The Court adopts the following complete rule:
+**Controlling proposition:** Section 552a(e)(7) forbids an agency to retain a record describing an individual's exercise of First Amendment rights unless retention is expressly authorized by statute or by that individual, or the record, as maintained, remains pertinent to and within the scope of an authorized law-enforcement activity. The plaintiff must establish maintenance of such a record and each independent predicate of the cause of action asserted. The agency must establish by a preponderance of the evidence the facts supporting any statutory or individual authorization or law-enforcement exception on which it relies; the court independently determines the existence and scope of legal authority. The agency must identify an actual authorized activity and explain the record's present connection to it. Original lawful collection is relevant evidence but not conclusive. The nature and reason of collection, subsequent developments, continuing evidentiary context and the scope of ongoing use or indexing may assist that inquiry; no particular fact or combination is invariably controlling. A record from a closed inquiry may remain pertinent through genuine historical intelligence value, evidentiary context or a related authorized inquiry, even without an active investigation of the individual; general mission, conjectural future usefulness or maintenance for its own sake cannot. Courts may use appropriate protective procedures for legally protected evidence. No periodic audit, least-restrictive-recordkeeping requirement, deadline or automatic expungement follows. A violation and the appropriate remedy remain distinct; courts must separately honor legally binding evidence-preservation and records-management obligations and the conditions governing the relief requested.
 
-1. **Does the challenged record fall within the statutory protection?**
-
-   The plaintiff identifies records describing their First Amendment activities and establishes that the government continues to maintain them. The court first checks whether retention is independently authorized by statute or by the individual.
-
-2. **Can the government identify an authorized law-enforcement activity?**
-
-   The agency must establish the legal authority for that activity. It need not prove the plaintiff committed a crime. Intelligence investigations, criminal investigations, and authorized civil enforcement may qualify.
-
-3. **Does the information remain pertinent to that activity?**
-
-   The court examines the actual relationship, not a hypothetical future possibility. Relevant considerations include:
-
-   - Why the information was collected.
-   - What investigative purpose it still serves.
-   - Whether it preserves necessary context or evidence.
-   - Whether subsequent events have changed its relevance.
-   - Whether continued use or indexing exceeds the justified investigative scope.
-
-   No single consideration automatically decides the case.
-
-4. **What disposition and remedy does the law authorize?**
-
-   If a qualifying connection remains, the agency may retain the information under the statutory exception. If no qualifying connection remains, the court determines the violation and available relief under the Privacy Act.
-
-   The court separately accounts for lawful evidence-preservation and federal records-management duties.
-
-**Authority:** Part III, joined by Breyer, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Each joins the entire four-step rule, including every listed consideration and the separate preservation/relief requirements. Scalia and Thomas reject the complete rule.
+**Authority:** Part III, joined by Breyer, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Each joins the entire rule, including the allocation of proof and the separate preservation/relief requirements. Scalia and Thomas reject the complete rule.
 
 **Controlling explanation:** The Act defines maintenance to include keeping, collection, use and dissemination, while (e)(7) attaches its prohibition and alternatives to that continuing conduct. Congress's different acquisition-based terms elsewhere do not make initial lawfulness permanently dispositive. The three alternatives remain distinct: express statutory authorization, individual authorization and authorized-law-enforcement pertinence.
 
 Authorized activity is broader than an active investigation or a current investigation of this plaintiff. Genuine historical intelligence value, connected or later inquiries, necessary evidentiary context and legitimate preservation of a law-enforcement record may supply an actual continuing relationship. Age, closure, innocence and name retrieval alone decide nothing. Conversely, the agency's general mission or the possibility that any datum might someday prove useful cannot conclusively establish every record's pertinence indefinitely. The Government's identified continuing-interest contention remains available for record-specific assessment.
 
-Step 2 requires the agency to establish the activity's legal authority, without proof that the plaintiff committed a crime. Step 3's considerations illuminate actual pertinence and scope; they are nonexclusive, none is automatically decisive, and they create no current-necessity or least-restrictive-recordkeeping standard. The rule imposes no periodic audit, automatic request-response duty, deadline, universal consultation, prescribed explanation format or public disclosure of classified reasons, and no general shift of the independent burdens concerning injury, fault or damages. Ordinary judicial procedure and appropriate confidential review remain available.
+The agency must prove the facts supporting the exception on which it relies, without proof that the plaintiff committed a crime; the court itself determines the existence and scope of the legal authority. The listed considerations illuminate actual pertinence and scope; they are nonexclusive, none is automatically decisive, and they create no current-necessity or least-restrictive-recordkeeping standard. The rule imposes no periodic audit, automatic request-response duty, deadline, universal consultation, prescribed explanation format or public disclosure of classified reasons, and no general shift of the independent burdens concerning injury, fault or damages. Ordinary judicial procedure and appropriate confidential review remain available.
 
 The contrary historical-activity construction properly recognizes preservation value but improperly makes that value conclusive solely from acquisition. Department of Defense v. FLRA keeps disclosure protections and their exceptions distinct; confidentiality does not replace Congress's separate retention restriction. No dissemination claim, automatic purge on closure or present finding of nonpertinence is decided.
 
@@ -1243,7 +1217,7 @@ Lindblom supplied no separate constitutional-standing argument or evidentiary sh
 
 ##### V-A. The statutory judgment requires record-specific further proceedings
 
-**Controlling proposition:** The conclusive original-collection rule cannot sustain summary judgment on Lindblom's retention claim. That component is vacated and remanded for the complete test's application to the actual records, with any independent statutory or individual authorization and lawful preservation obligation considered separately; the Court awards neither expungement nor damages.
+**Controlling proposition:** The conclusive original-collection rule cannot sustain summary judgment on Lindblom's retention claim. That component is vacated and remanded for application of Part III's retention rule to the actual records, with any independent statutory or individual authorization and lawful preservation obligation considered separately; the Court awards neither expungement nor damages.
 
 **Authority:** Part V-A has Breyer, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg. Scalia and Thomas oppose statutory remand.
 
@@ -1277,7 +1251,7 @@ Reich and §702 preserve possible nonmonetary restraint subject to an existing l
 
 The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distinct statutory elements and remedial routes at their actual scope. Albright's damages questions and Doe's case-specific adverse-effect finding are not imported as findings here. No Supreme Court precedent is overruled.
 
-Courts reviewing maintained First Amendment records must apply the complete Continuing Pertinence Test. Original lawful collection remains relevant but cannot conclusively excuse all later retention. Genuine historical law-enforcement value remains permissible; closure, age, innocence and name indexing do not automatically require deletion. The distinct statutory, individual-authorization, remedy and preservation requirements remain operative.
+Courts reviewing maintained First Amendment records must apply Part III's retention rule and its allocation of proof. Original lawful collection remains relevant but cannot conclusively excuse all later retention. Genuine historical law-enforcement value remains permissible; closure, age, innocence and name indexing do not automatically require deletion. The distinct statutory, individual-authorization, remedy and preservation requirements remain operative.
 
 The six-Justice adverse-effect holding recognizes the actual unlawful personal information invasion as potentially sufficient under (g)(1)(D), without establishing actual damages. The eight-Associate threshold/action rulings permit merits review of this existing personal monetary controversy without assuming ultimate recovery. The constitutional dismissals rest on the actual causal and claim-specific defects, with no new categorical restriction on reputational injury. No periodic review program, unrestricted disclosure, automatic damages or unconditional expungement rule is created.
 
@@ -1285,7 +1259,7 @@ The six-Justice adverse-effect holding recognizes the actual unlawful personal i
 
 **Scalia, joined by Thomas, concurring in part and dissenting in part.** They agree that the actual personal statutory controversy permits review, that the constitutional claims fail on the Court's stated grounds, and that their dismissals must be without prejudice. They reserve whether the direct retention invasion alone satisfies statutory adverse effect because statutory nonviolation suffices on their view.
 
-For them, a record pertinent to a lawful investigation remains pertinent to that authorized activity even after it is completed. The continuing maintenance prohibition still forbids keeping records never within a lawful statutory category; it need not require a renewed present-use justification for the conceded lawful historical record. Legitimate intelligence preservation reinforces that reading. They would affirm statutory summary judgment and reject the complete test's continuing-connection requirement, while accepting its severable protected-record, legal-authority and independent-remedy principles. They do not find the information unlawfully collected, endorse unrestricted disclosure or regard closure and innocent contact as automatic violations.
+For them, a record pertinent to a lawful investigation remains pertinent to that authorized activity even after it is completed. The continuing maintenance prohibition still forbids keeping records never within a lawful statutory category; it need not require a renewed present-use justification for the conceded lawful historical record. Legitimate intelligence preservation reinforces that reading. They would affirm statutory summary judgment and reject Part III's continuing-connection requirement, while accepting its severable protected-record, legal-authority and independent-remedy principles. They do not find the information unlawfully collected, endorse unrestricted disclosure or regard closure and innocent contact as automatic violations.
 
 They also conclude that the reported constitutional predictions lack sufficiently concrete or imminent personal consequences on this record, independently of traceability. They impose no named-lost-grantee rule, particular affidavit form or numerical probability requirement. That additional ground has two votes and is not the Court's holding. No final monetary or expungement entitlement follows under their position.
 
@@ -1297,7 +1271,7 @@ The operative provisions are the 1997 text of 5 U.S.C. §§552a(a), (b), (d), (e
 
 #### Mandate, Remedy, and Stage
 
-The statutory summary judgment is vacated and the case returns through the Court of Appeals for lawful further proceedings under the complete test. Present pertinence, independent authorization, remaining monetary liability, lawful amendment or equitable relief, confidentiality and any concrete preservation obligation remain for their proper determination. The constitutional-standing rejections remain in place; the lower judgment must be conformed to dismissal of those claims without prejudice. No constitutional declaration or injunction revives, and no final damages or expungement award issues.
+The statutory summary judgment is vacated and the case returns through the Court of Appeals for lawful further proceedings under Part III's retention rule. Present pertinence, independent authorization, remaining monetary liability, lawful amendment or equitable relief, confidentiality and any concrete preservation obligation remain for their proper determination. The constitutional-standing rejections remain in place; the lower judgment must be conformed to dismissal of those claims without prejudice. No constitutional declaration or injunction revives, and no final damages or expungement award issues.
 
 Original collection, abandoned claims and other unreviewed components remain undisturbed without adoption of their reasoning. The earlier discovery refusal is not independently reversed. Further procedure must follow the corrected issues and ordinary standards, with confidentiality protected; no hearing, discovery, amended pleading, agency audit or destruction is automatically ordered.
 

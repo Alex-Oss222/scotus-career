@@ -85,7 +85,7 @@ The Court affirms the injunction in a signed opinion.
 
 ## Holdings
 
-**Indiana may regulate what the lender does in Indiana. It may not license the making of these Illinois loans or set their price.** The six Justices who join the opinion of the Court, including Roberts, hold that, under the Commerce Clause, solicitation in the borrower’s State does not permit that State to prescribe the price of credit contracted for and extended in a face-to-face transaction in another State. A licensing requirement that makes the validity of that same loan depend on permission from the borrower’s State also operates on the extension of credit itself.
+**Indiana may regulate what the lender does in Indiana. It may not license the making of these Illinois loans or set their price.** The six Justices who join the opinion of the Court, including Roberts, hold that, under the Commerce Clause, a State may not command the price of an independent credit transaction made and funded in another State or condition that transaction’s enforceability on obtaining its license merely because the borrower is its resident and the lender advertises there or later enforces collateral there. A licensing requirement that makes the validity of that same loan depend on permission from the borrower’s State also operates on the extension of credit itself. A court must identify the conduct the challenged provision makes unlawful. The State may regulate lending, solicitation, lien enforcement or collateral recovery actually undertaken within its borders, and otherwise valid local regulation is not invalid merely because it influences out-of-state prices or business practices. The location of a formal closing is not conclusive if the challenged law regulates credit actually extended within the State. Indiana’s price ceiling and licensing requirements, as applied to the specified Illinois loans, regulate the terms of the independent out-of-state transaction and are invalid.
 
 Midwest sought out Indiana customers. It registered liens there and used Indiana repossession and auction services. Those acts give Indiana a real consumer-protection interest. But the borrowers traveled to Illinois, signed and delivered their title documents and spare keys there, and took Illinois checks. Payments went back to Illinois. Indiana’s law reached the bargain at closing. Midwest faced loss of the loan’s enforceability for failure to obtain a license and refund of charges above Indiana’s ceiling. Those consequences differ from local regulation of advertisements or recovery of collateral.
 
@@ -104,7 +104,7 @@ Midwest sought out Indiana customers. It registered liens there and used Indiana
 
 ## Law After Decision
 
-A borrower’s State may address local solicitation and recovery of local collateral. A command that fixes the price of an out-of-state closing, or makes the right to extend credit there turn on the borrower’s State license, exceeds that authority on the facts of these transactions.
+A borrower’s State may address local solicitation and recovery of local collateral. A command that fixes the price of an independent credit transaction made and funded in another State, or makes its enforceability turn on the borrower’s State license, exceeds that authority on the facts of these transactions. The location of a formal closing is not conclusive if the challenged law regulates credit actually extended within the State.
 
 ## Separate Writings
 

@@ -64,7 +64,7 @@ Kennedy delivers the opinion of the Court, joined by Stevens, O'Connor, Scalia, 
 
 ### Complete abandonment of the statutory claim
 
-**Controlling proposition:** Complete abandonment of the Fair Housing Act claim requires vacatur of the appellate adjudication of that claim and remand for dismissal with prejudice. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
+**Controlling proposition:** The prevailing respondents' complete and permanent abandonment of the Fair Housing Act claim ends the controversy on that component. Because their unilateral surrender prevents review of the appellate adjudication adverse to petitioners, equity warrants vacating that adjudication and remanding with instructions to dismiss the abandoned claim with prejudice in implementation of the respondents' permanent withdrawal. Mootness alone neither mandates vacatur nor permits dismissal with prejudice; ordinary jurisdictional dismissals remain without prejudice. The distinct constitutional damages claims retain their separate merits dispositions. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
 
 **Authority:** All nine Justices join this holding and disposition.
 
@@ -197,7 +197,7 @@ Kennedy delivers the opinion of the Court, joined by Stevens, O'Connor, Scalia, 
 
 ### Complete abandonment of the statutory claim
 
-**Controlling proposition:** Complete abandonment of the Fair Housing Act claim requires vacatur of the appellate adjudication of that claim and remand for dismissal with prejudice. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
+**Controlling proposition:** The prevailing respondents' complete and permanent abandonment of the Fair Housing Act claim ends the controversy on that component. Because their unilateral surrender prevents review of the appellate adjudication adverse to petitioners, equity warrants vacating that adjudication and remanding with instructions to dismiss the abandoned claim with prejudice in implementation of the respondents' permanent withdrawal. Mootness alone neither mandates vacatur nor permits dismissal with prejudice; ordinary jurisdictional dismissals remain without prejudice. The distinct constitutional damages claims retain their separate merits dispositions. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
 
 **Authority:** All nine Justices join this holding and disposition.
 

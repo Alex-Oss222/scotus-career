@@ -21,7 +21,7 @@
 
 ## Law of the decision
 
-**Holding and operative rule:** Under FOIA Exemption 6, identifying information may be withheld when linking names to sensitive personal interviews would cause a substantial privacy invasion and the identifiers add little demonstrated value to public understanding of agency conduct after reasonably segregable substantive material has been released. A confidentiality assurance informs the privacy interest but does not itself create an exemption.
+**Holding and operative rule:** Under FOIA Exemption 6 the Government must establish that the disclosure of identifying information would constitute a clearly unwarranted invasion of personal privacy. Courts weigh the concrete privacy invasion against the incremental public understanding of agency conduct that disclosure would provide after reasonably segregable substantive material is released. The Government satisfies that burden on this record: linking these names to sensitive interviews creates a substantial privacy invasion and the incremental demonstrated transparency value is slight. A confidentiality assurance is relevant to the privacy interest, not a separate exemption.
 
 **Authority:** Stevens's Court opinion; all eight participating Justices support the operative rule and judgment, while Scalia and Kennedy do not join the broader discussion of possible derivative public benefits.
 

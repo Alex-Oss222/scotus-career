@@ -41,7 +41,7 @@ All eight reconciled Associates and Stone-Zsela support the complete affirmance 
 
 ### Statutory notice and opportunity for hearing
 
-**Holding and operative rule:** An expedited approval under Federal Power Act section 203 can satisfy the statutory notice and hearing requirements through informative notice and written proceedings when the agency genuinely considers the material submissions while retaining effective authority to alter its decision, and the issues require no additional fact hearing. The abbreviated periods here, followed by substantive reconsideration, furnished that opportunity; an objector seeking further process must identify a material factual issue or a lost opportunity that the actual process failed to address.
+**Holding and operative rule:** An expedited approval under Federal Power Act section 203 may satisfy the statutory notice and hearing requirements through informative notice and meaningful written proceedings, supplemented where actually effective by substantive reconsideration while the agency retains authority and practical capacity to alter its decision. A subsequent opportunity is not by itself compliance with an independently applicable statutory or constitutional requirement of process before action. The abbreviated periods here, followed by substantive reconsideration, furnished the required opportunity; an objector seeking further process must identify a material factual issue or a lost opportunity that the actual process failed to address.
 
 **Authority:** The unanimous Opinion of the Court controls this holding, the constitutional holding and the record-review holding below; all nine Justices join each proposition and its application.
 
@@ -168,7 +168,7 @@ Ginsburg, J., delivered the opinion of the Court, in which Stone-Zsela, C. J., a
 
 ### Statutory notice and opportunity for hearing
 
-**Holding and operative rule:** An expedited approval under Federal Power Act section 203 can satisfy the statutory notice and hearing requirements through informative notice and written proceedings when the agency genuinely considers the material submissions while retaining effective authority to alter its decision, and the issues require no additional fact hearing. The abbreviated periods here, followed by substantive reconsideration, furnished that opportunity; an objector seeking further process must identify a material factual issue or a lost opportunity that the actual process failed to address.
+**Holding and operative rule:** An expedited approval under Federal Power Act section 203 may satisfy the statutory notice and hearing requirements through informative notice and meaningful written proceedings, supplemented where actually effective by substantive reconsideration while the agency retains authority and practical capacity to alter its decision. A subsequent opportunity is not by itself compliance with an independently applicable statutory or constitutional requirement of process before action. The abbreviated periods here, followed by substantive reconsideration, furnished the required opportunity; an objector seeking further process must identify a material factual issue or a lost opportunity that the actual process failed to address.
 
 **Authority:** The unanimous Opinion of the Court controls this holding, the constitutional holding and the record-review holding below; all nine Justices join each proposition and its application.
 

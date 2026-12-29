@@ -730,7 +730,7 @@ The trial findings establish increased drug use and discipline difficulties, ath
 
 ##### Did the prison interview subject Fields to custody requiring Miranda warnings?
 
-**Holding:** When officials question a sentenced prisoner, the court must determine from the objective circumstances whether a reasonable prisoner could end the interview and return to ordinary confinement and whether the interview added pressures comparable to formal arrest. Separation from other inmates and questioning about an outside offense do not establish custody by themselves. The circumstances as a whole allowed Fields to end this interview, and Miranda warnings were not required.
+**Holding:** When officials question a sentenced prisoner, custody exists if the objective circumstances would make a reasonable prisoner perceive that the interview could not be ended and ordinary confinement resumed, and the added restraint is of the degree associated with formal arrest. An assurance of return counts only insofar as official conduct makes that choice genuinely available. A request to end the encounter need not use the words “return to my cell”; a refusal to answer a particular question is not necessarily such a request. Separation and the subject matter alone do not establish custody. On the established facts here, the assurance of return was not defeated by the ordinary escort requirement, the prisoner was unrestrained, and the accepted findings do not establish that officials denied a request to return; the interview was not custodial.
 
 **Proposition-level authority:** Kagan’s opinion on constitutional custody, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Roberts. All nine joined the [federal habeas ruling](../HOLDINGS.md#could-michigan-reasonably-reject-fieldss-miranda-claim-under-the-law-established-at-its-merits-decision) in *Howes*, No. 10-680, February 21, 2012.
 
@@ -1003,7 +1003,7 @@ No prior decision is overruled. The Court applies the inherited automobile excep
 
 ##### Presumptive reasonableness of a probable-cause stop and objective rebuttal of instrumental use
 
-**Holding:** An initial traffic stop supported by probable cause to believe that an observed traffic violation occurred is presumptively reasonable under the Fourth Amendment; the officer need not show the absence of an additional investigative motive, and an unrelated investigative aim alone does not make the stop unreasonable. The presumption is rebutted only by specific, articulable, objective evidence supporting a reasonable inference that traffic authority was used as an instrument for an unrelated investigation lacking its own sufficient grounds, judged on material deviation from established enforcement practices, the nature and seriousness of the violation, departure from the officer's ordinary assignment or authority, comparable enforcement patterns, contemporaneous conduct and statements, and deliberate selection on an impermissible criterion. No factor is conclusive; motive alone, ordinary enforcement discretion or an internal policy violation alone is insufficient; and the threshold showing must be made before the Government bears any burden of justification and creates no entitlement to unrestricted discovery. Once it is made, the Government must prove by a preponderance either independent lawful investigative grounds or that an objectively reasonable traffic-enforcement decision would have produced materially the same stop without the unsupported objective. That inquiry is not controlled by departmental custom; courts independently examine whether the traffic purpose is genuine and sufficient, and a department cannot constitutionalize arbitrary enforcement. Limits on scope, duration and search apply under either branch.
+**Holding:** An initial traffic stop supported by probable cause of an observed traffic violation is presumptively reasonable. An additional investigative purpose alone does not invalidate it. The presumption may be rebutted only by specific, objective facts supporting a reasonable inference that traffic authority was used to conduct an unrelated investigation that lacked independent lawful grounds. The court shall consider the actual circumstances, including the nature of the violation, contemporaneous conduct and statements, assignment and established lawful enforcement practices or relevant comparable events, and objective evidence of deliberately impermissible selection. No listed circumstance is indispensable or conclusive, and an internal policy departure, ordinary discretion or additional motive alone is insufficient. If that showing is made, the Government must establish by a preponderance either independent lawful grounds for the investigation or that the observed violation was an actual, independent and objectively reasonable enforcement reason that would have occasioned materially the same stop in the absence of the unsupported investigative objective. The abstract possibility that a reasonable officer could have made that stop, or that department policy allowed it, is insufficient. Courts independently assess the justification. This rule creates no right to unrestricted discovery and imposes no excuse from independent limits on the stop's scope, duration or ensuing search.
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stone-Zsela, Stevens, O'Connor and Breyer; five Justices. Thomas, joined by Scalia, Kennedy and Souter, dissents.
 
@@ -1050,7 +1050,7 @@ For the other questions in Ohio v. Robinette, No. 95-891, decided November 18, 1
 
 ##### Objective legality during and after a traffic stop
 
-**Holding:** An officer's uncommunicated investigative motive or private decision to issue only a warning does not by itself invalidate a traffic stop lawful at its inception under Whren's presumption-and-rebuttal framework or an exit order while lawful traffic business is being completed. Once that justification ends, further detention requires independent legal grounds; the court must examine the objective circumstances to determine whether the person could terminate the encounter, and return of a license is neither an automatic end of seizure nor an automatic license to continue it.
+**Holding:** An officer's uncommunicated investigative motive or private decision to issue only a warning does not by itself invalidate a traffic stop lawful under Whren, including its requirement, once rebuttal is established, of independent investigative grounds or an actual, independent and objectively reasonable traffic-enforcement reason that would have occasioned materially the same stop absent the unsupported objective; an exit direction while lawful traffic business is being completed needs no separate investigation ground. Once that justification ends, further detention requires independent legal grounds; the court must examine the objective circumstances to determine whether the person could terminate the encounter, and return of a license is neither an automatic end of seizure nor an automatic license to continue it.
 
 **Proposition-level authority:** O'Connor's Part II.A concerning motive and the exit order has six joins: O'Connor, Scalia, Kennedy, Souter, Thomas and Breyer. Part II.B concerning continued detention has those six plus Stone-Zsela.
 
@@ -1089,7 +1089,7 @@ For the other questions in Ohio v. Robinette, No. 95-891, decided November 18, 1
 
 ##### May an objectively reasonable mistake about the substantive offense supply reasonable suspicion for a stop?
 
-**Holding:** A brief investigative stop can rest on particular facts that suggest an offense under an objectively reasonable though mistaken interpretation of the substantive law. The reviewing court must independently examine the governing legal materials. Honest belief, poor training or ignorance cannot sustain a reading those materials do not support.
+**Holding:** A brief investigative stop can rest on particular facts that suggest an offense under an objectively reasonable though mistaken interpretation of the substantive law. The reviewing court must independently examine the governing legal materials. Honest belief, poor training or ignorance cannot sustain a reading those materials do not support. An objectively reasonable mistake of substantive law must rest on a genuinely supportable interpretation of the governing legal texts and authorities after ordinary legal interpretation; unaddressed statutory language alone, ambiguity invented by ignoring it, or failure to learn a settled rule does not qualify. The court determines that legal question without deference to police understanding. This limited rule addresses the grounds for a brief stop, not conviction under the mistaken interpretation, a mistake about the Fourth Amendment, or a general exception to exclusion.
 
 **Proposition-level authority:** Roberts’s opinion of the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer and Kagan (seven).
 
@@ -1229,7 +1229,7 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 
 **Material application:** The officer’s request that Johnson step out to discuss gangs neither prolonged the traffic inquiry nor conveyed that he could leave the scene.
 
-**Treatment of earlier authority:** *Brendlin* establishes the passenger’s seizure on submission. *Robinette* supplies the objective inquiry into release. *Muehler v. Mena* distinguishes a question from a further restraint, and *Caballes* limits the seizure to a lawful duration.
+**Treatment of earlier authority:** *Brendlin* establishes the passenger’s seizure on submission. *Robinette* supplies the objective inquiry into release. *Muehler v. Mena* distinguishes a question from a further restraint, and *Caballes* limits the seizure to a lawful duration. The lawful initial stop must satisfy *Whren*, including its actual independent same-stop justification or independent investigative grounds after a properly supported rebuttal; no additional time for unrelated questioning is justified by changed subject matter alone.
 
 ##### What justifies a protective frisk of a passenger who remains lawfully detained
 
@@ -1377,13 +1377,13 @@ For Hurtado's distinct sentence and guideline holding, see Criminal Procedure �
 
 ##### Could Flores-Lopez suppress either carrier return derived from a phone found in his truck?
 
-**Holding:** The role of the identified truck in arranging and making the drug delivery gave officers reasonable grounds to believe the passenger compartment still contained evidence of the arrest offense. They could search the compartment and secure a phone there reasonably identifiable as transaction evidence. That authority did not extend to operating a device. A defendant challenging the use of data must show infringement of his own rights.
+**Holding:** The role of the identified truck in arranging and making the drug delivery gave officers particularized reasonable suspicion that the passenger compartment still contained evidence of the arrest offense. They could search the compartment and secure a phone there reasonably identifiable as transaction evidence. That authority did not extend to operating a device. A defendant challenging the use of data must show infringement of his own rights.
 
 **Proposition-level authority:** Kennedy’s Part III, joined by Scalia, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan, controlled both returns, 8–1 on each.
 
 **Material application:** Flores-Lopez could challenge entry into his truck. For the first phone, the record did not establish its exact position or a separate objection showing reversible error in its recovery. He disclaimed ownership and use and showed no privacy interest in its data. The second phone’s exact position was likewise unproved and no separate objection showed reversible physical intrusion, and his separate disclaimer left him without a personal claim against that lookup. Each carrier return was admissible against him on that basis.
 
-**Treatment of earlier authority:** *Arizona v. Gant* permits a passenger-compartment search when the arrestee can reach the compartment or officers reasonably believe it contains evidence of the arrest offense. The Court relied on the evidence ground for physical recovery alone.
+**Treatment of earlier authority:** *Arizona v. Gant* permits a passenger-compartment search when the arrestee can reach the compartment or facts known before the search support particularized reasonable suspicion that it contains evidence of the arrest offense. The Court relied on the evidence ground for physical recovery alone.
 
 ### Officer-directed retrieval of files after a private laptop search
 
@@ -1433,7 +1433,7 @@ For Hurtado's distinct sentence and guideline holding, see Criminal Procedure �
 
 ##### Did the arrest or a risk of remote erasure justify opening the files?
 
-**Holding:** A compartment search incident to a recent occupant’s lawful custodial arrest must be contemporaneous and supported by the arrestee’s ability to reach the compartment at the time of the search or objectively reasonable belief that the compartment contains evidence of the arrest offense. Emergency access to digital records requires a specific imminent risk of serious harm or evidence loss before a warrant can reasonably issue and must stay within that need.
+**Holding:** A compartment search incident to a recent occupant’s lawful custodial arrest must be contemporaneous and supported by the arrestee’s ability to reach the compartment at the time of the search or particularized reasonable suspicion, on facts known before the search, that the compartment contains evidence of the arrest offense. Emergency access to digital records requires a specific imminent risk of serious harm or evidence loss before a warrant can reasonably issue and must stay within that need.
 
 **Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
 
@@ -1497,7 +1497,7 @@ For Hurtado's distinct sentence and guideline holding, see Criminal Procedure �
 
 **Material application:** In Riley, California’s *People v. Diaz* postdated the searches, and no binding precedent then shown authorized them. In Wurie, officers could see the unsolicited caller label on the closed handset. Opening it and pressing its controls disclosed the stored number, which led through a directory to the apartment, the observations there and the residential warrant. Repeated calls established no emergency. The prosecution showed no independent source, inevitable lawful discovery or intervening event breaking that chain. Its late good-faith argument identified no precedent permitting this search.
 
-**Limits and questions not reached:** *Davis v. United States* left open the effect of objectively reasonable reliance on a binding precedent specifically authorizing the search and displaced afterward. Neither case resolves that question.
+**Limits and questions not reached:** *Davis v. United States* reserved the effect of objectively reasonable reliance on binding precedent specifically authorizing the act when undertaken and displaced only afterward. *United States v. Pineda-Moreno* resolves that question; the Government must identify the binding authority, the particular evidence-producing act it authorized and the evidence traceable to that act. This record establishes no such basis for either search.
 
 **Operative remedy or transition:** In No. 13-132, the Court reversed and remanded. California must exclude the direct phone evidence, trace the fruits and show beyond a reasonable doubt that the error did not contribute to each affected verdict or enhancement it seeks to sustain. An affected determination must otherwise be set aside, with retrial available on admissible evidence. In No. 13-212, the Court affirmed suppression of the apartment evidence and vacatur of the possession-with-intent-to-distribute and felon-in-possession convictions. The distribution conviction stands. Further proceedings on the vacated counts may use independent admissible evidence.
 
@@ -1792,7 +1792,7 @@ For the officers’ personal immunity for the March 19, 2002 entry, see *Pearson
 
 ##### Probable cause does not automatically justify additional station-house custody
 
-**Holding:** Probable cause and state or local authority to enforce a fine-only civil licensing ordinance do not, by themselves, establish that transporting an identified operator to a station and confining him is reasonable. The added restraint must reasonably serve the actual enforcement function; nonexclusive possible justifications include securing identification or appearance, ending an actual continuing violation, protecting persons or evidence, or necessary processing in the circumstances. The rule imposes neither least restrictive means nor a duty to issue a citation whenever one is conceivable.
+**Holding:** Probable cause and state or local authority to enforce a fine-only civil licensing ordinance do not by themselves establish that transporting an identified operator to a station and confining him is reasonable. The added restraint must reasonably serve an actual, supported enforcement function, including as circumstances warrant securing identification or appearance, ending an actual continuing violation, protecting persons or evidence, or necessary processing. Processing that becomes necessary only because officers have already elected station custody cannot itself justify that custody; the government must identify the supported antecedent enforcement need that the additional restraint serves. These examples are nonexclusive, and the rule requires neither least restrictive means nor citation whenever one is conceivable.
 
 **Proposition-level authority:** Ginsburg’s Part I is joined by Stone-Zsela, Stevens, O'Connor and Breyer. Those five, including the author, directly adopt this rule and the targeted reversal; Stone-Zsela does not join Part II’s affirmative reservation of actual reasonableness.
 
@@ -1977,7 +1977,7 @@ For the other questions decided in this same case, docket and date, see Civil Ri
 
 **Proposition-level authority:** Opinion of the Court (Scalia). The eight Associates join the complete Court opinion. Stone-Zsela additionally joins this precise unlawful-initiation conclusion and its preservation of genuinely new violations and distinct later restraints, without adopting every supporting formulation.
 
-**Limits and questions not reached:** Stops 1, 2 and 11 retain their independent observed grounds, which make them presumptively reasonable under Whren; no pretext challenge to them was preserved, and their 1991–1992 conduct predates Whren's rebuttal framework. Later restraint and insurance citations remain separate. A valid sticker is relevant but not conclusive. Post-initiation refusal or observation cannot repair an initially unsupported stop. No fixed staleness period, motive-only test, universal silence rule or probable-cause requirement for every investigative stop is adopted.
+**Limits and questions not reached:** Stops 1, 2 and 11 retain their independent observed grounds, making them presumptively reasonable under Whren; its same-decision inquiry arises only upon a properly supported and preserved rebuttal challenge, which was not made here, and the 1991–1992 conduct predates Whren's rebuttal framework. Later restraint and insurance citations remain separate. A valid sticker is relevant but not conclusive. Post-initiation refusal or observation cannot repair an initially unsupported stop. No fixed staleness period, motive-only test, universal silence rule or probable-cause requirement for every investigative stop is adopted.
 
 **Treatment of earlier authority:** Prouse and Bostick supply the antecedent-seizure distinction; Ornelas supplies legal review with protected facts; Whren preserves independent objective predicates and separate execution questions.
 
@@ -2136,7 +2136,7 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 
 ##### When does a recent occupant’s lawful arrest authorize a passenger-compartment search?
 
-**Holding:** Officers may search the passenger compartment incident to a recent occupant’s lawful arrest if the arrestee could reach into the compartment when the search occurs or the officers have an objectively reasonable basis then to believe it contains evidence of the offense of arrest. Once the arrestee is secured beyond reach, a warrantless search requires the offense-evidence ground or a separate exception to the warrant requirement.
+**Holding:** Officers may contemporaneously search a recent occupant’s passenger compartment incident to a lawful custodial arrest if the arrestee could reach the compartment at the time of the search, or if facts known before the search, including the nature of the offense of arrest and its relationship to that vehicle, support particularized reasonable suspicion that evidence of the offense lies within the passenger compartment. The search may reach only places within its authorized scope capable of containing the relevant evidence. Arrest alone, or a theory that the compartment might generally contain evidence of unrelated wrongdoing, does not satisfy the evidentiary ground. When neither ground exists, the police must obtain a warrant or establish an independent recognized exception. Neither ground is established here.
 
 **Proposition-level authority:** Stevens’s opinion, joined by Stone-Zsela, Scalia, Souter, Thomas, Ginsburg and Breyer.
 
@@ -2155,7 +2155,7 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 
 ##### May police search a secured driver’s passenger compartment for evidence of driving on a suspended license?
 
-**Holding:** An arrest of a recent occupant justifies a passenger-compartment search if the arrestee can reach it when searched or the officer has an objectively reasonable basis to believe it contains evidence of the arrest offense. With McCane and his passenger secured in a patrol car and the suspension independently confirmed, neither ground justified the search that disclosed the pistol.
+**Holding:** An arrest of a recent occupant justifies a passenger-compartment search if the arrestee can reach it when searched or facts known before the search, including the nature of the offense and its relationship to the vehicle, support particularized reasonable suspicion that the passenger compartment contains evidence of the arrest offense. With McCane and his passenger secured in a patrol car and the suspension independently confirmed, neither ground justified the search that disclosed the pistol.
 
 **Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
 
@@ -2192,7 +2192,7 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 
 ##### Did a circuit rule allowing a passenger-compartment search incident to arrest authorize the search of Davis’s jacket?
 
-**Holding:** After the lawful arrest of a recent vehicle occupant, officers may search the passenger compartment incident to arrest when the arrestee can reach it at the time of the search or there is an objectively reasonable basis then to expect evidence of the arrest offense in the vehicle. A circuit decision permitting a categorical search ceased to govern once controlling Supreme Court law required that connection.
+**Holding:** After the lawful arrest of a recent vehicle occupant, officers may search the passenger compartment incident to arrest when the arrestee can reach it at the time of the search or facts known before the search, including the nature of the offense and its relationship to the vehicle, support particularized reasonable suspicion that evidence of the arrest offense is within the passenger compartment. A circuit decision permitting a categorical search ceased to govern once controlling Supreme Court law required that connection.
 
 **Proposition-level authority:** Roberts’s unanimous opinion of the Court.
 
@@ -2758,7 +2758,7 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 ##### When does compulsory acquisition of a carrier’s location records search a subscriber’s private movement history?
 
-**Holding:** The subscriber must establish that the records actually obtained, taken together, materially reconstruct an otherwise private history of the subscriber’s movements. Examine their duration, frequency, precision, continuity, gaps, and the locations and patterns they reveal. Such an acquisition requires a particularized warrant issued by a neutral judge on probable cause supported by oath unless an established exception applies. Carrier custody and the automatic generation of network records do not establish voluntary disclosure of a travel history.
+**Holding:** A person challenging compulsory acquisition of carrier location records must show that the acquisition concerns that person’s own movements and, taken together, materially reconstructs an otherwise private movement history. Subscription in that person’s name is neither necessary nor sufficient. Consider duration, frequency, precision, continuity, gaps, and the locations and patterns disclosed by the actual return. Where the person identifies a specific compulsory acquisition and makes a supported showing that it may disclose such a personal history, the Government must produce the process and return or competent evidence of their contents for adjudication, subject to ordinary protective procedures. This production obligation does not itself establish a search or displace the claimant’s ultimate burden of establishing the protected interest. A qualifying acquisition requires a particularized warrant by a neutral judge on probable cause supported by oath, unless the Government establishes a recognized exception. Carrier custody or automated network generation does not by itself establish voluntary public disclosure.
 
 **Proposition-level authority:** Sotomayor, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five).
 
@@ -2774,7 +2774,7 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Material application:** The sectors could corroborate testimony about the 2006 Mendez killing, departure and disposal of clothing, relevant also to the larger conspiracy. Evidence sufficient to convict could not alone prove beyond a reasonable doubt that this corroboration did not affect this jury.
 
-**Operative remedy or transition:** By five votes the Court vacated the affirmance on counts 1–3. The lower court must obtain the subpoena and return or competent evidence of their contents, determine whether there was an unauthorized search and trace the resulting evidence. Reinstate the affected convictions if the evidence was lawfully obtained or independently admissible. A count set aside for constitutional error may be retried, and the racketeering sentence must reflect the convictions that stand. All nine affirmed the independently supported 2008 Garza convictions on counts 5 and 6 and the separate assault judgment on the guilty plea.
+**Operative remedy or transition:** By five votes the Court vacated the affirmance on counts 1–3. The lower court must obtain the subpoena and return or competent evidence of their contents, determine whether there was an unauthorized search and trace the resulting evidence. Reinstate the affected convictions if the evidence was lawfully obtained or independently admissible. Affected evidence obtained through an unconstitutional search and not otherwise admissible must be excluded with its direct fruits. A count set aside for constitutional error may be retried on admissible proof, and the racketeering sentence must reflect the convictions that stand. All nine affirmed the independently supported 2008 Garza convictions on counts 5 and 6 and the separate assault judgment on the guilty plea. Neither is revisited merely because other counts fall; any independently available sentencing claim remains subject to its own procedural rules.
 
 **Limits and questions not reached:** No majority prescribed a further prejudice inquiry after the affected evidence is identified or decided whether to revisit the assault sentence if a sentencing predicate falls.
 
@@ -3044,7 +3044,7 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 **Proposition-level authority:** Kennedy for a unanimous Court.
 
-**Current-force modification:** *Hilliard v. United States* resolves the reservation about opening files without particularized grounds. At actual entry an officer may manually inspect locally carried files for prohibited imports without individualized suspicion. The examination must still be reasonable in purpose, manner and scope. *Hilliard* leaves forensic examination, access to remote data and prolonged detention open.
+**Current-force modification:** *Hilliard v. United States* permits a limited routine manual inspection of locally carried files at actual entry without individualized suspicion for the customs purpose of identifying prohibited imports. Scope, duration and manner must remain reasonable; manual methods alone do not confer routine status on comprehensive examinations. Comprehensive, forensic, remote and prolonged examinations require their own authority and are not resolved.
 
 **Material application:** The videotape and photographic albums discovered before digital access connected the suspected import to the media in the van. The files recovered and Ickes’s subsequent statements could not retrospectively justify opening them.
 
@@ -3065,7 +3065,7 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 ##### Whether reasonable suspicion is required to open local files during a routine manual border inspection
 
-**Holding:** At an actual international border crossing, an officer conducting a routine customs inspection for prohibited imports may manually open files stored on a computer the traveler is bringing into the country without a warrant or individualized suspicion. The manner and extent of inspection must remain reasonable for the customs purpose. The volume and privacy of the information matter to that inquiry even when the officer uses only manual methods.
+**Holding:** At an actual international border crossing, an officer undertaking a routine customs inspection for prohibited imports may conduct a limited manual inspection of locally stored files being carried into the country without a warrant or individualized suspicion. The inspection must remain reasonable for that customs purpose in duration, manner and informational scope. Use of manual methods alone does not make a comprehensive examination of private digital papers routine. The Government must establish the scope of the inspection on which it relies; this routine-inspection holding does not authorize comprehensive examination, wholesale copying, forensic analysis, remote account access, prolonged detention or ordinary investigation untethered to the import purpose. Those distinct examinations require adjudication on their own facts and asserted authority.
 
 **Proposition-level authority:** Justice Kennedy’s opinion for the Court, joined by Justices Scalia, Thomas, Breyer and Roberts.
 
@@ -3316,7 +3316,7 @@ For the appellate question, see [Federal Courts](../HOLDINGS.md#could-kansas-obt
 
 ##### Whether probable cause alone justifies station transport and confinement for an observed fine-only misdemeanor
 
-**Holding:** Probable cause for an observed fine-only criminal misdemeanor does not alone justify added station transport and confinement. The additional restraint must reasonably serve a supported actual enforcement function, which may include identification, appearance, safety, stopping a continuing violation, protecting evidence or necessary processing; those possibilities are neither presumed nor exhaustive, and the rule requires neither the least intrusive imaginable alternative nor citation whenever possible.
+**Holding:** Probable cause for an observed fine-only criminal misdemeanor does not alone justify added station transport and confinement. The additional restraint must reasonably serve a supported actual enforcement function, which may include identification, appearance, safety, stopping a continuing violation, protecting evidence or necessary processing; those possibilities are neither presumed nor exhaustive, and the rule requires neither the least intrusive imaginable alternative nor citation whenever possible. Processing necessitated only by an officer's election to impose station transport or confinement does not by itself justify that election. Processing that is reasonably necessary to perform a supported enforcement function independent of that election may justify the additional custody.
 
 **Proposition-level authority:** Part I of Ginsburg's opinion, joined by Stone-Zsela, Stevens, O'Connor and Breyer, controls the functional rule and removal of the categorical summary judgment.
 
@@ -3374,7 +3374,7 @@ For the appellate question, see [Federal Courts](../HOLDINGS.md#could-kansas-obt
 
 ##### Whether investigative motive invalidates a supported stop or establishes later custody and search authority
 
-**Holding:** An ordinary traffic stop supported by objective probable cause is presumptively reasonable and is not unconstitutional solely because the officer also investigates another offense; an objectively supported pretext challenge proceeds under Whren's rebuttal framework. The stop does not itself authorize later custody, impoundment or search, each of which must satisfy its own legal requirements.
+**Holding:** An ordinary traffic stop supported by objective probable cause is presumptively reasonable and is not unconstitutional solely because the officer also investigates another offense. If the defendant makes the objective threshold showing under Whren, the Government must prove by a preponderance independent lawful grounds for the investigation or that the observed violation was an actual, independent and objectively reasonable enforcement reason that would have occasioned materially the same stop in the absence of the unsupported investigative objective. The abstract possibility that a reasonable officer could have made that stop, or that department policy allowed it, is insufficient. The stop does not itself authorize later custody, impoundment or search, each of which must satisfy its own legal requirements.
 
 **Proposition-level authority:** The unanimous reasoned per curiam merits opinion controls all three criminal-procedure propositions in this entry.
 
@@ -3382,7 +3382,7 @@ For the appellate question, see [Federal Courts](../HOLDINGS.md#could-kansas-obt
 
 ##### Whether added custody for a known fine-only offense requires an actual enforcement function
 
-**Holding:** Added station transport and confinement for a known fine-only criminal offense must reasonably serve a supported actual enforcement function; probable cause alone is insufficient. Identification, appearance, safety, a continuing violation, evidence protection and necessary processing are possible, nonexclusive functions, not facts presumed from the arrest.
+**Holding:** Added station transport and confinement for a known fine-only criminal offense must reasonably serve a supported actual enforcement function; probable cause alone is insufficient. Identification, appearance, safety, a continuing violation, evidence protection and necessary processing are possible, nonexclusive functions, not facts presumed from the arrest. Processing necessitated only by the election to impose station transport or confinement does not itself justify that election; processing reasonably necessary for an independent supported enforcement function may justify it.
 
 **Proposition-level authority:** Unanimous per curiam opinion applying Atwater.
 
@@ -4124,7 +4124,7 @@ For the facial judgment and the scope of relief in *Patel*, No. 13-1175, June 22
 
 ##### Did verification of the pickup and its progress substantiate the caller’s attribution of dangerous driving to its driver?
 
-**Holding:** The prompt eyewitness report, potential traceability of the call, and confirmation of the plate, location, description and direction of travel supported the caller’s opportunity to see the pickup. The relayed statement that the pickup had forced her off the highway gave no account of what its driver did. Taken together, the facts known before the stop did not adequately corroborate that accusation.
+**Holding:** The prompt asserted eyewitness report, potential traceability of the call, and confirmation of plate, location, description and direction of travel supported the caller’s opportunity to observe the pickup. The information relayed about the cause of the incident was sparse and the facts taken together did not sufficiently establish the reliability of the asserted attribution to this driver on this record. Independent police corroboration of unlawful conduct is not indispensable, and no prescribed description or corroborating fact is invariably required; a sufficiently reliable firsthand report can itself establish the relevant facts.
 
 **Proposition-level authority:** Part II of Scalia’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan (five Justices).
 
@@ -4567,7 +4567,7 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 
 ##### When offense evidence justifies a contemporaneous search after the recent occupant is secured
 
-**Holding:** After lawful custodial arrest of a genuine recent vehicle occupant secured away from the vehicle, police may contemporaneously search its passenger compartment within the vehicle-search scope when an objective reasonable belief connects it to evidence of the arrest offense. The supported drug arrest and immediate vehicle association justify Thornton's search on that bounded ground.
+**Holding:** After a lawful custodial arrest of a genuine recent occupant secured beyond reaching distance of a vehicle, officers may contemporaneously search its passenger compartment, including containers capable of holding the evidence sought, only when facts known before the search support particularized reasonable suspicion that evidence of the offense of arrest is within that compartment. The nature of the arrest offense and its relationship to the vehicle are relevant facts and can suffice together when they establish the connection; the fact of arrest alone does not suffice. A separate justification, including automobile probable cause, a lawful inventory, consent or the immediate-control exception, retains its own predicates. Thornton's production of drugs immediately after leaving the car supports reasonable suspicion that evidence of that drug offense remained there; the subsequent discovery cannot supply antecedent grounds.
 
 **Proposition-level authority:** Scalia's concurrence, joined by Ginsburg, supplies the controlling affirmative permission under Marks. O'Connor, Kennedy, Thomas and Breyer would permit every search in the same lawful-arrest, genuine-recent-occupancy, contemporaneous passenger-compartment category without the offense-evidence condition. The concurrence retains each common predicate and adds that condition, so every search it permits falls within the broader permission; a secured occupant arrested for an offense yielding no reasonable expectation of vehicle evidence falls only within the broader category. These are two express joins plus four broader positions, not six express adoptions of the concurrence.
 
@@ -4816,11 +4816,11 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Material application:** The actual impersonation and obstruction alternatives require assessment under their elements and facts known at arrest. A merely conceivable offense or later discovery supplies no justification.
 
-**Limits and questions not reached:** For observed fine-only misdemeanors or civil licensing violations, added transport and confinement require a supported enforcement function. Identification, appearance, safety, cessation of a continuing violation, evidence protection and necessary processing are nonexclusive possibilities, not presumptions. No universal citation duty or least-intrusive-means requirement follows.
+**Limits and questions not reached:** For observed fine-only misdemeanors or civil licensing violations, added transport and confinement require a supported enforcement function. Identification, appearance, safety, cessation of a continuing violation, evidence protection and necessary processing are nonexclusive possibilities, not presumptions. No universal citation duty or least-intrusive-means requirement follows. Processing necessitated only by the election to impose station transport or confinement does not support that election; an objectively supported independent processing need may justify it.
 
 **Operative remedy or transition:** The relation requirement is set aside and the case remanded; present judgment on the officers’ defenses is denied. Necessary fact questions return to the district court. Properly presented detention-scope issues and personal immunity remain distinct adjudications; immunity’s notice date is November 22, 1997.
 
-**Treatment of earlier authority:** Whren v. United States applies objective authority while preserving manner, scope and duration limits. Maryland v. Pringle requires grounded inferences from contemporaneous facts. Atwater v. City of Lago Vista and Ricci v. Village of Arlington Heights retain their actual-enforcement requirement for greater custody. Harlow v. Fitzgerald and Anderson v. Creighton retain conduct-date personal immunity as a separate inquiry.
+**Treatment of earlier authority:** Whren v. United States applies objective authority while preserving manner, scope and duration limits. Whren’s rebuttable traffic presumption requires an actual independent and objectively reasonable same-stop reason or independent investigative authority if the rebuttal threshold is met; contemporaneously known facts supporting an alternative arrest offense do not retrospectively validate an independently unlawful initial stop. Maryland v. Pringle requires grounded inferences from contemporaneous facts. Atwater v. City of Lago Vista and Ricci v. Village of Arlington Heights retain their actual-enforcement requirement for greater custody. Harlow v. Fitzgerald and Anderson v. Creighton retain conduct-date personal immunity as a separate inquiry.
 
 ### Contraband-confined canine examination during traffic detention
 
@@ -4841,7 +4841,7 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Operative remedy or transition:** The Illinois Supreme Court judgment is vacated and remanded. The state courts must apply the confined nonsearch rule and decide genuinely preserved independent grounds. If no independent defect remains, lack of separate drug suspicion supplies no basis for exclusion.
 
-**Treatment of earlier authority:** Place and Jacobsen supply the contraband-only informational distinction while retaining independent detention and physical-search limits. The rule requires an independently lawful initial detention; Whren's unrebutted presumption makes the unchallenged traffic stop reasonable and supplies that initial traffic authority; Robinette governs continued restraint after that authority ends; Knowles requires separate authority for a physical search. Edmond is distinguished by the actual traffic justification and its canine-classification reservation is answered for this setting. Kyllo's protection of concealed lawful domestic information and its separate warrant rule remain intact.
+**Treatment of earlier authority:** Place and Jacobsen supply the contraband-only informational distinction while retaining independent detention and physical-search limits. The rule requires an independently lawful initial detention; Whren's unrebutted presumption supplies this accepted lawful traffic detention; a properly supported challenge to instrumental use in another case requires independent lawful investigative grounds or an actual independent objectively reasonable same-stop reason under Whren; Robinette governs continued restraint after the traffic authority ends; Knowles requires separate authority for a physical search. Edmond is distinguished by the actual traffic justification and its canine-classification reservation is answered for this setting. Kyllo's protection of concealed lawful domestic information and its separate warrant rule remain intact.
 
 ### Duration of traffic stops and independent grounds for a dog sniff
 
@@ -4887,7 +4887,7 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 ##### How must a court evaluate a defense challenge to a dog’s reliability or the circumstances of its alert?
 
-**Holding:** The State must substantiate probable cause at the suppression hearing and the defense must have a fair opportunity to challenge both team proficiency and the particular alert. An uncontested credible showing of reliability with no challenge to the circumstances should establish probable cause. If challenged, the judge weighs the entire showing, including testing, field experience, handler cues and conditions at the scene. Objections to training methods must be raised at the hearing so the State can respond.
+**Holding:** The State must substantiate probable cause at the suppression hearing and the defense must have a fair opportunity to challenge both team proficiency and the particular alert. An uncontested credible showing of reliability with no challenge to the circumstances should establish probable cause. If challenged, the judge weighs the entire showing, including testing, field experience, handler cues and conditions at the scene. Objections to training methods must be raised at the hearing so the State can respond. A court may not treat certification as conclusive or shift the ultimate burden to the defendant; evidence of cueing, unreliable controls, or an unusual alert is relevant even if the certificate is current.
 
 **Proposition-level authority:** Breyer’s unanimous opinion of the Court.
 
@@ -4989,7 +4989,7 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 
 ##### Compulsory investigative DNA collection during supervised release
 
-**Holding:** A qualifying conviction and a supervised-release condition do not by themselves authorize compulsory biological sampling and protected examination for a general criminal-investigation database. The government must establish individualized suspicion together with lawful search authority, valid consent, or a constitutionally sufficient exception whose purpose and scope fit the search; it has established none for Kincade's demand.
+**Holding:** A qualifying conviction and a condition of supervised release do not by themselves authorize compulsory biological sampling and protected examination for a general criminal-investigation database. To obtain and examine the sample, the government must establish a warrant supported by probable cause, valid voluntary consent to the search, or a recognized exception to the warrant requirement applicable to the bodily intrusion and its investigative purpose and scope. Suspicion or the compulsory condition alone does not establish such an exception. A lawful supervision measure justified by its actual supervisory purpose is distinct; the government has established no adequate authority for Kincade's demand.
 
 **Proposition-level authority:** Opinion of the Court (Stone-Zsela), joined by Stevens, O’Connor, Scalia, Souter and Ginsburg; six Justices join the entire acquisition rule and corrective remedy.
 
@@ -5058,7 +5058,7 @@ For the directing official’s immunity and the district’s responsibility, see
 
 ##### When may a school official escalate a search for prohibited medication to intimate exposure?
 
-**Holding:** Before requiring a student to expose intimate areas, a school official must have grounds proportionate to the invasion, taking into account the pupil’s age and sex and the nature of the suspected infraction. Evidence identifying the place of concealment or a sufficiently serious danger can justify escalation. Suspicion of distributing pills alone does not support an underwear search.
+**Holding:** A school official may direct exposure of a student’s intimate areas only when particularized reasonable suspicion of the student’s possession of prohibited material, considered with the suspected item’s nature, the pupil’s age and sex, and the circumstances of concealment and danger, makes that severe additional intrusion proportionate. Information specifically linking material to intimate concealment or a sufficiently serious and particular danger associated with the material reasonably suspected in that student’s possession can justify escalation. Seriousness alone does not dispense with individualized grounds, and a suspicion of distributing ordinary medication, unsuccessful initial search and mere capacity to conceal it under clothing cannot justify this search.
 
 **Proposition-level authority:** Stevens’s Part I, joined by every Justice except Thomas.
 

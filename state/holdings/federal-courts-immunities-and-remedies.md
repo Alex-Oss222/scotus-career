@@ -7128,13 +7128,13 @@ For threat meaning, purpose or knowledge, monetary-verdict review and private po
 **Docket or dockets:** No Supreme Court docket supplied; reported judgment below, 310 F.3d 484.
 **Decided:** January 14, 2003.
 
-##### Whether rejection of an alternative theory defeats the existing fee award
+##### How the appeal from the existing fee award must be decided
 
-**Holding:** The $38,500 fee award survives the presented challenge to its constitutional basis because both plaintiffs retain successful public-passage claims and Johnson also succeeds on caregiving. Rejection of the alternative attorney-intimacy theory does not require recalculation where no independent amount or allocation challenge remains.
+**Holding:** The unconditional affirmance of the $38,500 fee award is vacated. Fee entitlement is decided under §1988, Farrar and Ino Ino after the lower court determines whether any damages or prospective claim remained live: if one did, the constitutional merits are decided on that claim; if the underlying controversy had ended, the fee appeal is decided on the judicial relief actually obtained while jurisdiction existed, the effect of any vacatur, eligibility and properly preserved objections. A constitutional merits judgment may not be entered merely to establish or defeat prevailing-party status.
 
-**Proposition-level authority:** Breyer's opinion of the Court, joined on this proposition by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg; seven Justices. Part V governs the fee disposition.
+**Proposition-level authority:** Scalia's Part I, joined by Stone-Zsela, O'Connor, Kennedy and Thomas; five Justices. Stevens, Souter, Ginsburg and Breyer would affirm the award on the constitutional grounds stated in Parts II and III.
 
-**Operative remedy or transition:** Affirm the entered fee award. The Court does not decide the district court's independent double-jeopardy ground outside the grant. Constitutional rules appear under Civil Rights, Johnson v. City of Cincinnati, January 14, 2003, judgment below 310 F.3d 484.
+**Operative remedy or transition:** Vacate the unconditional fee affirmance and remand. Independently valid judicial relief remains; no new fee-amount challenge, injunction, damages award or immediate repayment follows. The Court does not decide the district court's independent double-jeopardy ground outside the grant. Constitutional rules appear under Civil Rights, Johnson v. City of Cincinnati, January 14, 2003, judgment below 310 F.3d 484.
 
 ##### How the unascertained damages request must be treated
 
@@ -7840,11 +7840,11 @@ For the named owners’ continuing stake in a forfeiture hearing, see [Federal C
 
 ##### Whether the end of the separate state forfeiture proceedings warranted vacatur of the federal appellate judgment
 
-**Holding:** Equitable vacatur under 28 U.S.C. § 2106 turns in part on whether the party seeking it voluntarily surrendered federal review. Disposition of a distinct property proceeding, including by agreement, bears on that question according to its connection with the loss of federal review. Here the separate dispositions eliminated review without a bargain to foreclose it. Illinois’s participation in some dispositions and its late notice of mootness did not outweigh that showing or require preservation of the appellate judgment in the public interest.
+**Holding:** Equitable vacatur under 28 U.S.C. § 2106 turns in part on whether the party seeking it voluntarily surrendered federal review. Disposition of a distinct property proceeding, including by agreement, bears on that question according to its connection with the loss of federal review. If no live class claim remains, the separate dispositions will have eliminated review without a bargain to foreclose it. Illinois’s participation in some dispositions and its late notice of mootness did not outweigh that showing or require preservation of the appellate judgment in the public interest. The vacatur ruling cannot itself dispose of a surviving class claim.
 
 **Proposition-level authority:** Scalia’s opinion joined on vacatur and the mandate by Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
 
-**Operative remedy or transition:** The federal appellate judgment was vacated and the case remanded for dismissal of the prospective claims. The state property dispositions stand.
+**Operative remedy or transition:** Vacatur of the federal appellate judgment and dismissal of the remaining prospective claims take effect only if the limited remand on the class and certification record shows no valid, continuing class claim. If such a claim exists, only that controversy proceeds and this ground does not vacate the judgment. The state property dispositions stand.
 
 **Treatment of earlier authority:** *United States v. Munsingwear, Inc.* permits vacatur when events overtake review. *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* ordinarily preserves the judgment when the losing party bargains away review. The separate forfeiture dispositions did not surrender review of the federal judgment.
 
@@ -7966,11 +7966,11 @@ For the prevailing officer’s ability to seek review and the loss of the child�
 
 ##### May the Court vacate the detention judgment when the government brings review to an end?
 
-**Holding:** Under 28 U.S.C. § 2106, a court may vacate an adverse appellate judgment when the government ends the challenged detention and thereby prevents review the detainee continued to seek. Equity weighs the responsibility for that loss of review and the benefit the government would retain if the judgment stood.
+**Holding:** Under 28 U.S.C. § 2106, a court may vacate an adverse appellate judgment when the government ends the challenged detention and thereby prevents review the detainee continued to seek. Equity weighs the responsibility for that loss of review and the benefit the government would retain if the judgment stood. Vacatur depends on the loss of review, which authorization to transfer the detainee does not alone establish.
 
 **Proposition-level authority:** Chief Justice Stone-Zsela’s explanation on both dockets, adopted in full by the unanimous Court.
 
-**Operative remedy or transition:** The Court vacated the Fourth Circuit judgment in No. 08-368 in the order authorizing transfer, before dismissal of the appeal upon the end of military custody. See [the transfer authorization](../HOLDINGS.md#may-the-court-authorize-transfer-on-a-civilian-indictment-during-review-of-a-military-custody-habeas-challenge) under Federal Courts: Habeas and Collateral Review and [mootness upon transfer](../HOLDINGS.md#when-does-replacement-of-military-custody-by-civilian-process-moot-the-petition-for-release) under Federal Courts: Justiciability.
+**Operative remedy or transition:** The Court ordered the Fourth Circuit judgment in No. 08-368 vacated and the appeal dismissed upon actual transfer and a sufficient return establishing that review had been lost. Otherwise the petition is retained for the necessary threshold findings and this ground does not vacate the judgment. See [the transfer authorization](../HOLDINGS.md#may-the-court-authorize-transfer-on-a-civilian-indictment-during-review-of-a-military-custody-habeas-challenge) under Federal Courts: Habeas and Collateral Review and [when the transfer moots the petition](../HOLDINGS.md#when-does-replacement-of-military-custody-by-civilian-process-moot-the-petition-for-release) under Federal Courts: Justiciability.
 
 **Treatment of earlier authority:** *Munsingwear* permits relief from a judgment that becomes unreviewable during review. *U.S. Bancorp* makes the parties’ responsibility for loss of review material to that equitable decision.
 
@@ -12961,7 +12961,7 @@ For the required connection between these subscribers and collection, see [Klaym
 
 **Proposition-level authority:** Kagan’s unanimous opinion of the Court.
 
-**Operative remedy or transition:** The Court vacated the entire stayed preliminary injunction, 9–0, and denied the pending motion as to acquisition, use and destruction. A renewed motion requires materially developed evidence of personal exposure and an independent showing for each requested remedy.
+**Operative remedy or transition:** The Court vacated the entire stayed preliminary injunction, 9–0, and denied the pending motion as to acquisition, use and destruction. That denial does not alone resolve the complaint or constitute a final determination of jurisdiction. A renewed motion requires materially developed evidence of personal exposure and an independent showing for each requested remedy.
 
 **Treatment of earlier authority:** Winter requires the proponent to establish the equitable grounds for the specific preliminary order.
 

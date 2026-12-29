@@ -969,7 +969,7 @@ A litigant seeking relief from a class-wide rule must present a distinct challen
 
 Under *Maine Green Party*, a refined legal argument can support the same preserved claim. Here the second amended complaint and argument challenged a category. Schrader cited a 1968 fistfight, a fine, honorable service and decades without a further serious infraction. He used that history to illustrate the class and sought deletion of his entry as a consequence of the class theory. Counsel acknowledged that an individual challenge had not been specifically pleaded.
 
-A claim based on his present risk would have required notice and an opportunity to offer and contest evidence about the offense, rehabilitation and current circumstances. Neither the appeal nor the grant supplies that proceeding. Forfeiture leaves his personal entitlement and the ultimate burden when proof on an individual exception is evenly balanced undecided. *Barton* continues to require a claimant relying on rehabilitation to identify concrete circumstances bearing on present risk and the Government to justify the substantial restriction.
+A claim based on his present risk would have required notice and an opportunity to offer and contest evidence about the offense, rehabilitation and current circumstances. Neither the appeal nor the grant supplies that proceeding. Forfeiture leaves his personal entitlement undecided; an actually preserved individual challenge would use *Barton*'s defendant-production and Government constitutional-persuasion allocation. *Barton* continues to require a claimant relying on rehabilitation to identify concrete circumstances bearing on present risk and the Government to justify the substantial restriction.
 
 #### Precedent Treatment
 
@@ -977,7 +977,7 @@ A claim based on his present risk would have required notice and an opportunity 
 - *District of Columbia v. Heller* identifies lawful home possession as constitutionally protected activity.
 - *United States v. Wright* supplies the inquiry into coverage, actual burden and the corresponding governmental justification.
 - *Skoien v. United States* establishes the relevance of demonstrated violent conduct to an ongoing safety risk. Its decision on recent domestic batteries and possession during probation continues to govern that setting.
-- *United States v. Barton* preserves the individualized challenge, the claimant's duty to identify concrete facts and the Government's duty to justify a substantial restriction. Its reservation of ultimate persuasion stands.
+- *United States v. Barton* preserves the individualized challenge, the claimant's duty to identify concrete facts and the Government's duty to justify a substantial restriction. It assigns the Government persuasion on continued fit after the defendant produces the requisite concrete circumstances; forfeiture precludes applying that allocation here.
 - *Maine Green Party v. Maine* distinguishes further argument on a preserved claim from a new claim requiring different facts to be litigated.
 
 #### Law After Decision
@@ -1144,7 +1144,7 @@ GINSBURG, J., delivered the opinion of the Court.
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
 | Opinion of the Court, Parts I and II | Ginsburg | All other Justices | Unanimous grounds for reversal | The connection to travel benefits and the obligation asserted by this passenger |
-| Opinion of the Court, Part III | Ginsburg | Scalia, Kennedy, Thomas, Breyer, Roberts, Sotomayor and Kagan | Eight Justices join each ground independently | The covenant binds without assent, and state policy selects the contracts it governs |
+| Opinion of the Court, Part III | Ginsburg | Scalia, Kennedy, Thomas, Breyer, Roberts, Sotomayor and Kagan | Eight Justices join the whole Part | The covenant binds without assent, and the State's policy choice of the contracts it governs may corroborate that conclusion |
 
 #### Controlling Propositions and Authority
 
@@ -1166,10 +1166,10 @@ Here the unappealed construction of the rules gave Northwest sole judgment about
 
 ##### Part III. The independent sources of the Minnesota duty
 
-The eight Justices joining Part III adopt each of the following grounds independently for concluding that the covenant asserted here is imposed by state law.
+The eight Justices joining Part III adopt the following grounds for concluding that the covenant asserted here is imposed by state law.
 
 1. **The obligation binds without assent.** Ginsberg concedes that Minnesota would prevent the parties from disclaiming the covenant he invokes. If the State requires a particular standard even where the carrier and member agree otherwise, enforcing that standard enforces the State's command. The claim falls outside *Wolens*' protection for an airline's self-imposed obligations.
-2. **State policy selects the contracts subject to the obligation.** Minnesota exempts employment contracts from its covenant on grounds of public policy. The State's own policy thus determines which classes of agreements carry this duty. That choice independently shows why applying the covenant asserted here would enforce an external policy. It does not prevent a court from finding a contractual limit in what the parties actually agreed.
+2. **State policy selects the contracts subject to the obligation.** Minnesota exempts employment contracts from its covenant on grounds of public policy. The State's own policy thus determines which classes of agreements carry this duty. That policy-based exemption may corroborate the conclusion that the asserted covenant imposes an external obligation. It does not prevent a court from finding a contractual limit in what the parties actually agreed. The fact that a State applies or withholds an implied contractual obligation from a class of contracts for policy reasons does not independently establish preemption. The court must determine whether the obligation enforced gives effect to the parties' undertaking or adds a standard imposed regardless of that undertaking.
 
 #### Precedent Treatment
 

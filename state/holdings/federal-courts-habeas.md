@@ -5362,11 +5362,11 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 
 ##### May the Court authorize transfer on a civilian indictment during review of a military-custody habeas challenge?
 
-**Holding:** Supreme Court Rule 36 permits the Court to authorize a transfer while it reviews a habeas decision. A change of custodian leaves the writ available so long as the challenged restraint continues. The end of the military designation and the pending civilian indictment permitted supervised delivery to the Attorney General. The indictment supplied no authority for further military detention.
+**Holding:** Supreme Court Rule 36 permits the Court to authorize a transfer while it reviews a habeas decision. A change of custodian leaves the writ available so long as the challenged restraint continues. The end of the military designation and the pending civilian indictment permitted supervised delivery to the Attorney General. The indictment supplied no authority for further military detention and no presumption that the military designation would not recur.
 
 **Proposition-level authority:** Chief Justice Stone-Zsela’s explanation on both dockets, adopted in full by the unanimous Court.
 
-**Operative remedy or transition:** The Court granted the transfer application, No. 08A755. For No. 08-368, see [when civilian custody moots the habeas claim](../HOLDINGS.md#when-does-replacement-of-military-custody-by-civilian-process-moot-the-petition-for-release) under Federal Courts: Justiciability and [vacatur of the unreviewed judgment](../HOLDINGS.md#may-the-court-vacate-the-detention-judgment-when-the-government-brings-review-to-an-end) under Federal Courts: Immunities and Remedies.
+**Operative remedy or transition:** The Court granted the transfer application, No. 08A755. Authorization did not itself establish that military custody had ended, and the disposition of No. 08-368 depends on actual transfer and a sufficient return. For No. 08-368, see [when civilian custody moots the habeas claim](../HOLDINGS.md#when-does-replacement-of-military-custody-by-civilian-process-moot-the-petition-for-release) under Federal Courts: Justiciability and [vacatur of the unreviewed judgment](../HOLDINGS.md#may-the-court-vacate-the-detention-judgment-when-the-government-brings-review-to-an-end) under Federal Courts: Immunities and Remedies.
 
 ### Custody and effective relief during review of an extradition
 

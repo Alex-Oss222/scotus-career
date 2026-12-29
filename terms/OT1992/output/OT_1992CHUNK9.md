@@ -45,7 +45,7 @@ The Court holds that the injury is denial of equal treatment in competition, not
 
 Turner v. Fouche, 396 U.S.346 — equal eligibility applied. Bakke, 438 U.S.265 — opportunity injury distinguished from guaranteed selection. Warth, 422 U.S.490 — concrete causal connection retained. Hunt, 432 U.S.333 — association requirements retained. Lujan, June 12, 1992 — concrete injury and stage-specific proof preserved.
 
-Repeal does not moot this dispute because the successor’s sheltered-market method continues to exclude the association’s members from particular competitions on the challenged basis. Changes in groups, percentages and methods do not remove that injury; a replacement actually ending it could produce a different result.
+A defendant’s voluntary repeal, amendment or other cessation of challenged conduct does not moot an otherwise live claim for relief from that conduct unless the defendant demonstrates that the challenged injurious conduct has ended and that it cannot reasonably be expected to recur; the burden is a heavy one. The defendant’s actual continuation of substantially the same injury through a successor measure defeats mootness, whether the form, beneficiaries, percentages or methods change. A genuinely different and durable replacement, with no effectual relief left for a prior application, may satisfy that burden; retained legal authority to reenact is relevant but not conclusive. Here the successor’s sheltered-market mechanism continues to exclude members from competitions on the challenged basis, so the claim remains live. Where a genuinely independent event ends the challenged conduct, the claimant invoking the capable-of-repetition exception must establish both short duration and reasonable expectation of recurrence as to that claimant.
 
 Thomas’s Opinion of the Court, supported on this holding by Stone-Zsela, White, Stevens, Scalia, Kennedy, Souter, Thomas, controls by a majority of 7 Justices.
 
@@ -53,7 +53,7 @@ The Court holds that the operative program must be examined for the injury actua
 
 City of Mesquite, 455 U.S.283 — voluntary cessation applied. Diffenderfer, 404 U.S.412 — distinguished because the challenged injury continues.
 
-The decision adds an unequal-opportunity application of Article III and a case-specific continuing-controversy holding. No equal-protection merits standard changes.
+The decision adds an unequal-opportunity application of Article III and a voluntary-cessation holding that places on the defendant the burden of showing that repealed or replaced conduct has ended and cannot reasonably be expected to recur. No equal-protection merits standard changes.
 
 O’Connor, joined by Blackmun, would treat the substantially revised ordinance as a new controversy. The changed eligibility categories, goals and mechanisms require their own record; similarity in a general preference is not enough. They would vacate the old judgment and permit litigation over the new program. Their objection concerns mootness and the proper vehicle, not a holding that a ready competitor must prove a winning bid.
 

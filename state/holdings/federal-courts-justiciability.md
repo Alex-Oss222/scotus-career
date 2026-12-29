@@ -94,11 +94,11 @@ For appointment of counsel and the safeguards required before coercive confineme
 
 ##### Can a ruling on eligibility for discretionary early release redress a restraint after imprisonment has ended?
 
-**Holding:** A prisoner serving the challenged sentence satisfies the custody requirement of 28 U.S.C. § 2241 when he files. After release from prison, Article III requires a concrete prospect that a favorable decision could alleviate a continuing restraint. Indirect relief through the sentencing court can suffice if the record connects the habeas ruling to a likely occasion for that court to change supervision. The bare possibility that a favorable opinion might persuade another court to exercise its discretion is insufficient.
+**Holding:** A prisoner serving the challenged sentence satisfies the custody requirement of 28 U.S.C. § 2241 when he files. After release from prison, Article III requires a concrete continuing consequence of the challenged action and a non-speculative legally available route by which a favorable adjudication can alleviate it, at least in part. Relief through the sentencing court may suffice where the record connects a ruling correcting the challenged imprisonment decision to that court’s existing authority to alter an operative restraint. The claimant need not prove that the sentencing court will probably exercise its discretion favorably. But the abstract possibility that a judicial opinion about an expired eligibility restriction might influence the sentencing court, without a demonstrated connection to a live restraint that a favorable ruling would help alleviate, is insufficient.
 
 **Proposition-level authority:** Breyer’s unanimous opinion of the Court.
 
-**Material application:** Setting aside the Bureau of Prisons’ once-only treatment policy could establish Burkey’s eligibility for consideration under § 3621(e)(2)(B). For a prisoner convicted of a nonviolent offense who successfully completes treatment, the Bureau may still deny a reduction or grant up to one year. Supervision began on actual release. The Pennsylvania habeas court could neither shorten a completed prison term nor change the Ohio judgment. The record identified no reason a ruling on eligibility would affect the Ohio court’s supervision decision.
+**Material application:** Setting aside the Bureau of Prisons’ once-only treatment policy could establish Burkey’s eligibility for consideration under § 3621(e)(2)(B). For a prisoner convicted of a nonviolent offense who successfully completes treatment, the Bureau may still deny a reduction or grant up to one year. Supervision began on actual release. The Pennsylvania habeas court could neither shorten a completed prison term nor change the Ohio judgment. The record identified no connection between a ruling on eligibility and a live restraint that the ruling would help the Ohio court alleviate.
 
 **Operative remedy or transition:** Dismissal for mootness was affirmed without deciding the policy’s validity. The Ohio sentencing court may already consider Burkey’s confinement history. After consideration of the applicable § 3553(a) factors, it may change conditions before supervision ends under § 3583(e)(2), or end supervision after one year under § 3583(e)(1) if his conduct and the interest of justice warrant it.
 
@@ -159,7 +159,7 @@ For appointment of counsel and the safeguards required before coercive confineme
 
 ##### How may the Court determine whether an American respondent can still afford relief from extradition when present custody and control are uncertain?
 
-**Holding:** Article III requires a judicially enforceable form of relief at the time of decision. Preventive relief may still be effective if an American respondent controls the surrender. A completed surrender would foreclose prevention, but continuing authority over the restraint could support other effective relief, even if partial. On this record the Court retained jurisdiction and deferred judgment to determine those facts.
+**Holding:** Article III requires a concrete prospect of relief the court can provide at the time of decision, including effective partial relief. Preventive relief may remain available if an American respondent controls surrender; completed surrender forecloses prevention but does not foreclose other effective relief where an American respondent retains concrete legal authority over the restraint. Diplomatic persuasion alone supplies no such authority. When present custody and remedial control are unresolved, the Court may retain the petition solely to determine jurisdiction and require a current factual return before deciding it. The respondent must disclose material facts of custody, transfer and continuing authority peculiarly within its control; the claimant must establish a concrete, legally available avenue of redress under the stage-appropriate rule, subject to the Government’s independent burden if it relies on voluntary cessation to establish mootness of an initially live controversy.
 
 **Proposition-level authority:** Per curiam interlocutory order. All nine Justices agreed to retain the case and defer judgment pending current jurisdictional facts. Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor adopted the procedure requiring a return in this Court first.
 
@@ -167,7 +167,7 @@ For appointment of counsel and the safeguards required before coercive confineme
 
 **Limits and questions not reached:** The Court made no finding whether surrender had occurred or American control continued. It reserved mootness, the ultimate treatment of the Eleventh Circuit’s judgment, the scope of §5(a) of the Military Commissions Act of 2006 and the questions under the Third Geneva Convention. It did not decide the merits of extradition or repatriation.
 
-**Operative remedy or transition:** The respondent must identify the custodian, place and legal basis of detention, the date and authority for any transfer, any stay or authorization under Supreme Court Rule 36, and any continuing American restraint, joint control, undertaking or other concrete power to afford relief. The return must identify an effective order and explain how it would work. Noriega may respond. If a material fact is disputed, the Court may order a limited remand for findings after hearing both parties and require a report back. The order left the judgment below in place and issued no stay.
+**Operative remedy or transition:** The respondent must identify the custodian, place and legal basis of detention, the date and authority for any transfer, any stay or authorization under Supreme Court Rule 36, and any continuing American restraint, joint control, undertaking or other concrete power to afford relief. The return must identify an effective order and explain how it would work. The respondent must disclose the material facts of custody, transfer and continuing authority peculiarly within its control. Noriega may respond and must establish a concrete, legally available avenue of redress. If a material fact is disputed, the Court may order a limited remand for findings after hearing both parties and require a report back. The order left the judgment below in place and issued no stay.
 
 **Treatment of earlier authority:** *Church of Scientology of California v. United States* recognizes effective partial relief as sufficient. *Al-Marri v. Spagone* distinguishes a change of custodian during the same restraint from custody under independent process. *United States v. Juvenile Male* permits retention while the Court obtains facts needed to determine redressability.
 
@@ -836,7 +836,7 @@ For the separate showing for an injunction or destruction order on this appeal, 
 
 ##### What evidence connects a subscriber to bulk acquisition of call records for purposes of preliminary relief?
 
-**Holding:** A subscriber must show objective grounds for a substantial risk that the Government acquires that subscriber’s call records. Circumstantial evidence of carrier coverage or call routing can establish exposure without a secret selector, an official admission or proof of a completed query. The burden remains with the subscriber even when the Government holds better evidence.
+**Holding:** For preliminary injunctive relief against bulk acquisition, a subscriber must establish on the record a likelihood of satisfying Article III, including objective grounds for a substantial risk that the Government acquires the subscriber’s own call records. Circumstantial evidence of provider coverage, call routing, or collection practices connected to the subscriber may suffice without an identified secret selector, official admission or completed query. The burden remains with the subscriber even when the Government holds better evidence. Failure to establish that likelihood defeats the preliminary motion; it does not alone resolve a plausibly pleaded complaint or constitute a final determination of jurisdiction.
 
 **Proposition-level authority:** Kagan’s unanimous opinion of the Court.
 
@@ -844,7 +844,7 @@ For the separate showing for an injunction or destruction order on this appeal, 
 
 **Limits and questions not reached:** The Court did not decide final standing, whether §215 authorizes the program or provides a way to challenge it, or whether bulk acquisition of historical call records is a Fourth Amendment search.
 
-**Operative remedy or transition:** On remand through the D.C. Circuit, the district court may receive evidence confined to the connection with a covered provider or order, resolve particular claims of privilege and consider lawful substitutes for privileged evidence. Failure to establish standing requires dismissal without prejudice.
+**Operative remedy or transition:** On remand through the D.C. Circuit, the district court may receive evidence confined to the connection with a covered provider or order, resolve particular claims of privilege and consider lawful substitutes for privileged evidence. If a concrete factual lead makes limited inquiry into personal exposure reasonably capable of resolving a disputed jurisdictional fact, the court may permit proportionate jurisdictional discovery, subject to specific privilege claims and lawful substitutes. It must dismiss without prejudice if Article III is not established at the procedural stage governing disposition of the complaint.
 
 **Treatment of earlier authority:** Lujan requires injury, traceability and redressability for the requested relief. Summers requires a connection to an identifiable plaintiff. Clapper permits an inference of impending exposure supported by evidence of particular communications and collection practices.
 
@@ -1417,7 +1417,7 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 ##### The replacement continues the controversy
 
-**Holding:** Repeal does not moot this dispute because the successor’s sheltered-market method continues to exclude the association’s members from particular competitions on the challenged basis. Changes in groups, percentages and methods do not remove that injury; a replacement actually ending it could produce a different result.
+**Holding:** A defendant’s voluntary repeal, amendment or other cessation of challenged conduct does not moot an otherwise live claim for relief from that conduct unless the defendant demonstrates that the challenged injurious conduct has ended and that it cannot reasonably be expected to recur; the burden is a heavy one. The defendant’s actual continuation of substantially the same injury through a successor measure defeats mootness, whether the form, beneficiaries, percentages or methods change. A genuinely different and durable replacement, with no effectual relief left for a prior application, may satisfy that burden; retained legal authority to reenact is relevant but not conclusive. Here the successor’s sheltered-market mechanism continues to exclude members from competitions on the challenged basis, so the claim remains live. Where a genuinely independent event ends the challenged conduct, the claimant invoking the capable-of-repetition exception must establish both short duration and reasonable expectation of recurrence as to that claimant.
 
 **Proposition-level authority:** Thomas’s Opinion of the Court, The replacement continues the controversy portion; Stone-Zsela, White, Stevens, Scalia, Kennedy, Souter, Thomas (7 Justices). Direct proposition-level majority; no Marks aggregation.
 
@@ -1610,13 +1610,13 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Civ
 
 ##### When does replacement of military custody by civilian process moot the petition for release?
 
-**Holding:** A petition seeking release from military custody becomes moot when the designation and military restraint have ended, independent civilian process alone supports custody and there is no concrete prospect of renewed military detention. A transfer that merely renames the custodian, or a temporary end to the restraint with a realistic prospect of recurrence, leaves effective habeas relief possible.
+**Holding:** When the Government voluntarily terminates the military designation and challenged military restraint, a petition seeking release from that restraint becomes moot only if the Government establishes that actual custody rests exclusively on independent civilian process, that no effective relief from the challenged restraint otherwise remains available, and that renewed military detention under the challenged designation cannot reasonably be expected to recur. A transfer that merely changes the custodian or temporarily suspends the challenged restraint cannot discharge this burden. An indictment authorizes neither continued military custody nor a presumption that the military designation will not recur. If actual transfer, termination, effective relief or recurrence remains materially uncertain, obtain a current return, permit the petitioner to respond, and resolve disputed jurisdictional facts before dismissing.
 
 **Proposition-level authority:** Chief Justice Stone-Zsela’s explanation on both dockets, adopted in full by the unanimous Court.
 
-**Limits and questions not reached:** Article III foreclosed decision on the Authorization for Use of Military Force’s reach over the domestic arrest. *Hamdi* continues to govern the defined category of fighters captured in the Afghanistan hostilities.
+**Limits and questions not reached:** The Court did not decide the Authorization for Use of Military Force’s reach over the domestic arrest. Article III forecloses that decision once mootness is established. *Hamdi* continues to govern the defined category of fighters captured in the Afghanistan hostilities.
 
-**Operative remedy or transition:** The Fourth Circuit must dismiss the appeal when the transfer ends military custody. For the linked decisions, see [the Rule 36 transfer](../HOLDINGS.md#may-the-court-authorize-transfer-on-a-civilian-indictment-during-review-of-a-military-custody-habeas-challenge) under Federal Courts: Habeas and Collateral Review and [vacatur of the unreviewed judgment](../HOLDINGS.md#may-the-court-vacate-the-detention-judgment-when-the-government-brings-review-to-an-end) under Federal Courts: Immunities and Remedies.
+**Operative remedy or transition:** Transfer under Rule 36 was authorized. Upon actual transfer and a sufficient return showing that the designation and military restraint have ended, that no effective relief from them remains and that renewed military detention cannot reasonably be expected to recur, the Fourth Circuit’s adverse judgment is vacated and its appeal dismissed. Otherwise the petition is retained only for the necessary threshold findings and, if a controversy persists, ordinary review. For the linked decisions, see [the Rule 36 transfer](../HOLDINGS.md#may-the-court-authorize-transfer-on-a-civilian-indictment-during-review-of-a-military-custody-habeas-challenge) under Federal Courts: Habeas and Collateral Review and [vacatur of the unreviewed judgment](../HOLDINGS.md#may-the-court-vacate-the-detention-judgment-when-the-government-brings-review-to-an-end) under Federal Courts: Immunities and Remedies.
 
 ### Ripeness and vacatur after loss of federal approval
 
@@ -1897,19 +1897,19 @@ See also [preexisting title, accretion and access](../HOLDINGS.md#what-property-
 **Docket or dockets:** Tenth Circuit Nos. 93-1466 and 93-1474.
 **Decided:** December 2, 1996.
 
-##### No live geographic placement controversy
+##### The replacement placement does not by itself establish mootness
 
-**Holding:** The superseded placement claim is moot because the November 1993 individualized education program supplies the Olathe placement sought and no redressable residue or reasonable expectation of the same challenged transfer recurring as to Tyler is established. Recurring annual IEP reviews and an enduring disagreement about statutory meaning do not alone satisfy the exception for an injury capable of repetition yet too short for full review.
+**Holding:** A replacement individualized education program supplying the placement a claimant requested may terminate that particular prospective dispute, but it does not establish mootness by itself. If the school district relies on its own reversal of the challenged placement, it must demonstrate that the complained-of injury has ended and cannot reasonably be expected to recur. The claimant must establish the separate short-duration and same-claimant recurrence conditions when an independently expired placement is the basis for the exception. The record establishes that the November 1993 IEP places Tyler at Olathe, but does not establish the governing duration, the basis of any independent expiration or sufficient facts to decide the district's cessation burden. The case is remanded to determine whether this placement controversy remains capable of effectual relief, without treating annual reviews or continuing disagreement about the law as sufficient by themselves.
 
 **Proposition-level authority:** Scalia's Parts I-II, joined by Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight Justices.
 
 **Limits and questions not reached:** The Court establishes no categorical rule that every replacement IEP moots every IDEA case. It decides no neighborhood-school presumption, specialized-school legality, educational adequacy, supplementary-aid exhaustion, or general additional-evidence rule.
 
-**Treatment of earlier authority:** Honig requires both same-claimant recurrence and insufficient litigation duration; Northeastern Florida's successor barrier is distinguished from the replacement IEP that removed this dispute.
+**Treatment of earlier authority:** Honig requires both same-claimant recurrence and insufficient litigation duration, which the claimant must establish for an independently expired placement; Northeastern Florida places on a district relying on its own change the burden of demonstrating that the injury has ended and cannot reasonably be expected to recur.
 
-##### Equitable disposition of the obsolete merits judgments
+##### Limited vacatur and threshold remand
 
-**Holding:** The Tenth Circuit's merits affirmance is vacated, and the case is remanded with instructions to vacate the district court's merits judgment on the superseded placement claim and dismiss that claim as moot. The separate cross-appeal dismissal remains undisturbed because no live additional relief is available on the obsolete placement controversy, independently of the now-vacated district-court merits victory.
+**Holding:** The Tenth Circuit's merits affirmance of the contested placement is vacated, and the case is remanded to determine the threshold controversy on the actual terms and operation of the IEP and any redressable consequences. If the claim is moot, the equitable circumstances of the district's own change during the plaintiffs' pursuit of review warrant vacatur of the district court's merits judgment on the now obsolete claim and dismissal without prejudice. If it remains live, it is to be decided under the applicable IDEA law rather than by automatic reinstatement of the lower merits result. The district's cross-appeal cannot yield separate relief on a dead placement claim; if a live controversy remains, the actual distinct relief sought is to be evaluated before that appeal is treated as moot. No present placement, transfer or substantive educational order issues.
 
 **Proposition-level authority:** Scalia's Parts I-II, joined by Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight Justices.
 
@@ -1967,15 +1967,17 @@ For the equitable disposition in this case, see [Federal Courts: Immunities and 
 
 ##### Whether named claimants may seek prospective forfeiture hearings after all their property disputes have ended
 
-**Holding:** An action seeking only prospective hearings under state forfeiture law becomes moot once no hearing can alter any named claimant’s possession, no certified class retains a stake and no named claimant shows a reasonable expectation of suffering the same deprivation again. A possible repetition involving other owners supplies no individual stake.
+**Holding:** An action seeking only prospective forfeiture hearings is individually moot once no hearing can alter any named claimant’s possession and no named claimant reasonably expects the same deprivation to recur. An ungranted damages amendment or a reference to money relief in a certification motion supplies no pleaded claim. Lack of already completed certification does not alone end a timely, preserved class claim: determine whether certification was sought while a named claimant had a live claim, whether certification or its review remains properly before the court, whether the claim is so inherently transitory that the named claimant’s interest reasonably may expire before certification can be resolved, whether diligent litigation warrants relation back, and whether a class satisfying Rule 23 would include members with a continuing stake. Relation back cannot cure absence of standing at the outset. No class merits may be adjudicated absent valid certification and continuing class controversy.
 
-**Proposition-level authority:** Opinion of the Court (Scalia), unanimous on mootness.
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous on individual mootness and the limited remand.
 
-**Material application:** All three vehicles had been returned. Two cash claimants defaulted and another settled for a partial return. A pending certification motion mentioning damages and restitution did not change the operative complaint or establish a class.
+**Material application:** All three vehicles had been returned. Two cash claimants defaulted and another settled for a partial return. A pending certification motion mentioning damages and restitution did not change the operative complaint or establish a class. Nothing in the record determined whether the class request or a basis for relation back had been preserved or supported.
 
-**Limits and questions not reached:** The Court did not decide what process Illinois owed for retaining cash or vehicles. Dismissal of these prospective claims creates no independent bar to a later damages action.
+**Limits and questions not reached:** The Court did not decide what process Illinois owed for retaining cash or vehicles. Dismissal of the individual prospective demands creates no independent bar to a later damages action. The Court neither decided whether a class claim survived nor ordered certification.
 
-**Treatment of earlier authority:** *Arizonans for Official English v. Arizona* requires a continuing claim for effective relief. *Krimstock v. Kelly* continues to govern a live challenge to prolonged retention of an instrumentality vehicle without equivalent prompt neutral review.
+**Operative remedy or transition:** The individual prospective demands were dismissed. A limited remand was ordered for the actual class and certification record, with review retained only to resolve jurisdiction. If a valid, continuing class claim exists, only that controversy proceeds in the ordinary course. If none exists, the remaining prospective claims are dismissed and the equitable-vacatur ruling applies to the appellate judgment, which is then unreviewable. The state property dispositions stand. No damages award or constitutional-merits ruling was made.
+
+**Treatment of earlier authority:** *Arizonans for Official English v. Arizona* requires a continuing claim for effective relief. *Krimstock v. Kelly* continues to govern a live challenge to prolonged retention of an instrumentality vehicle without equivalent prompt neutral review. Its directions to determine the class request and any supported relation-back basis apply before a class claim is treated as ended.
 
 ### Appellate standing of state initiative proponents
 
@@ -2014,7 +2016,7 @@ For the scope of partial vacatur, see [Federal Courts: Immunities and Remedies](
 
 ##### When may an officer who prevailed on qualified immunity seek review of the adverse constitutional ruling?
 
-**Holding:** Under 28 U.S.C. §1254(1), an officer may seek discretionary review of a court of appeals’ constitutional ruling despite prevailing on damages if the ruling binds the officer’s own continuing performance of the same duties and a decision can still affect the opposing party. The usual certiorari criteria govern.
+**Holding:** Under 28 U.S.C. §1254(1), a prevailing officer may seek discretionary review of a court of appeals’ adverse constitutional determination when its precedential legal consequences sufficiently and concretely affect the officer’s own continuing performance of the same duties or expose that officer to a credible risk of liability upon repetition, and the original opposing party still possesses a concrete, adverse interest that the requested decision can affect. A precedent’s abstract effect on future cases, a desire to correct the reasoning of a favorable judgment or an officer’s objection to a rule governing others supplies no appellate case or controversy. The usual certiorari criteria remain, and no rule governing appeals from district courts is established.
 
 **Proposition-level authority:** Kagan’s opinion for the Court, joined by Stone-Zsela, Scalia, Ginsburg and Roberts. Breyer and Sotomayor reserved this question.
 
@@ -2127,11 +2129,11 @@ For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Environmental Law,
 
 ##### Constitutional jurisdiction before a disputed EPCRA merits question
 
-**Holding:** A federal court cannot assume disputed Article III jurisdiction to decide the contested merits of this EPCRA reporting claim. Section 11046(c) describes enforcement and relief without making every statutory liability element jurisdictional; the holding preserves legitimate exceptional threshold sequences and does not prescribe an exhaustive order for all nonmerits issues.
+**Holding:** A federal court may not assume disputed Article III jurisdiction in order to adjudicate the merits of an EPCRA claim. Section 11046(c) identifies enforcement and available relief; it does not make every element of the statutory cause of action jurisdictional. The prohibition applies even when the answer on the merits appears controlled by precedent; the court may identify whether a claim presents a substantial federal question without resolving its ultimate merits. Norton and Avrech remain undisturbed in their distinct jurisdictional settings, but do not authorize merits adjudication of a claim for which Article III jurisdiction has not been established. This holding prescribes no comprehensive hierarchy among legitimate nonmerits threshold dispositions.
 
 **Proposition-level authority:** Scalia's Part I, joined by Stone-Zsela, O'Connor, Kennedy and Thomas; five direct joins, including O'Connor and Kennedy's nonexhaustive sequencing reservation.
 
-**Limits and questions not reached:** Whether EPCRA authorizes suit over reporting violations cured before filing remains undecided. Norton and Avrech retain their distinct settings involving already-controlled merits.
+**Limits and questions not reached:** Whether EPCRA authorizes suit over reporting violations cured before filing remains undecided. Norton and Avrech retain their distinct jurisdictional settings.
 
 **Later-authority backlinks:** Ruhrgas AG v. Marathon Oil Co., No. 98-470, May 17, 1999: resolves the bounded nonmerits sequencing question by permitting straightforward personal-jurisdiction dismissal before a difficult subject-matter inquiry, subject to the stated state-law and statutory limits; the contested-merits prohibition remains unchanged. *Sinochem International Co. v. Malaysia International Shipping Corp.*, 549 U.S. 422, March 5, 2007 (a supported inconvenient-forum dismissal may precede a difficult jurisdictional inquiry when it decides no disputed merits).
 
@@ -2154,7 +2156,7 @@ For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Environmental Law,
 - **United Food & Commercial Workers v. Brown Group:** Congress's representative-enforcement choice does not eliminate personal injury and likely redress.
 - **Bennett v. Spear:** Supported pleading-stage causal and remedial links remain sufficient; its ongoing constraint differs from the completed reporting deprivation here.
 - **Arizonans for Official English v. Arizona:** Applied for the live-controversy requirement and limited corrective authority to vacate without reaching merits.
-- **Norton v. Mathews; Secretary of the Navy v. Avrech:** Their already-controlled merits and distinct jurisdictional settings remain intact; neither decides this unresolved EPCRA dispute.
+- **Norton v. Mathews; Secretary of the Navy v. Avrech:** They remain undisturbed in their distinct jurisdictional settings; neither authorizes merits adjudication of a claim for which Article III jurisdiction has not been established, and neither decides this unresolved EPCRA dispute.
 - **Gwaltney of Smithfield v. Chesapeake Bay Foundation:** Its different statutory wording and enforcement scheme do not settle the merits question the Court leaves open.
 - **Meghrig v. KFC Western:** Its RCRA cause-and-remedy limits remain statute-specific; it supplies no automatic EPCRA current-violation rule.
 
@@ -2284,7 +2286,7 @@ For the inspection and closely regulated industry questions in *Patel*, No. 13-1
 
 ##### What present injuries support the Arizona plaintiffs’ challenge to the threatened prosecutions?
 
-**Holding:** The pastor’s regular work transporting and sheltering congregants was presently burdened by threatened prosecution, and the organizations showed interference with their transportation and shelter programs and diversion of resources. These injuries support their action for interim protection.
+**Holding:** The pastor shows a present injury from a credible threat of prosecution for her regular work transporting and sheltering congregants. An organization may establish injury in its own right by showing that the threatened enforcement concretely disrupts its existing transportation or shelter services. Resources reasonably diverted to deal with that disruption may evidence or measure the injury; expenditures undertaken merely to oppose a policy or advance an organizational mission do not themselves create standing. These demonstrated personal and operational injuries support the request for interim protection to the extent the relief sought would redress them.
 
 **Proposition-level authority:** Scalia for the Court, joined throughout by all eight Associate Justices including the author.
 
@@ -2345,7 +2347,7 @@ For [the capacity in which the marketing order binds the handlers](../HOLDINGS.m
 
 **Treatment of earlier authority:** Forseth v. Village of Sussex requires a definitive governmental decision and rejects a compulsory prior state compensation suit. Elgin v. Department of the Treasury gives effect to a specialized scheme that affords judicial review of a constitutional objection.
 
-### A subsequent purchaser’s standing to recover for a completed taking
+### A subsequent purchaser’s claim to compensation for a completed taking
 
 #### West Chelsea Buildings, LLC v. United States — ownership of the accrued compensation claim
 
@@ -2354,7 +2356,7 @@ For [the capacity in which the marketing order binds the handlers](../HOLDINGS.m
 
 ##### May a purchaser recover compensation for a completed federal trail-use taking that preceded its acquisition?
 
-**Holding:** To seek compensation under the Fifth Amendment and the Tucker Act, the claimant must show that it owned the affected interest when the taking occurred or that the accrued claim was effectively transferred to it. Later acquisition of the parcel alone does not transfer the former owner’s accrued claim.
+**Holding:** To seek compensation under the Fifth Amendment and the Tucker Act, the claimant must show that it owned the affected interest when the taking occurred or that the accrued claim was effectively transferred to it. Later acquisition of the parcel alone does not transfer the former owner’s accrued claim. This is a rule allocating the substantive entitlement to compensation for an accrued taking, not a jurisdictional requirement to prevail on disputed title or assignment. A claimant who plausibly alleges its own affected interest or an effective assignment has a concrete claim for adjudication, subject to the ordinary Article III requirements and proof of entitlement at the appropriate stage. A claimant alleging no personal injury, no affected interest, and no assignment cannot invoke another person’s injury merely by purchasing the parcel.
 
 **Proposition-level authority:** Kennedy’s opinion, unanimous.
 
@@ -2617,7 +2619,7 @@ See First Amendment on [whether federal divestiture ends governmental presentati
 
 **Treatment of earlier authority:** Lujan and Valley Forge distinguish redressable personal injury from disagreement. Robinson v. City of Edmond and Adland v. Russ recognize the personal interest in avoiding a concrete or sufficiently definite recurring encounter with official religious identification. Alvarez v. Smith requires that stake to persist. Frew v. Hawkins recognizes judicial authority to enforce the obligation in a final decree.
 
-### Standing and controlled merits
+### Standing and review within an established controversy
 
 #### Alexander v. Whitman
 
@@ -2628,13 +2630,13 @@ For personhood, maternal liberty and the separate tort-remedy equality rules and
 
 ##### The actual denied-letter controversy permits bounded review
 
-**Holding:** At the pleading stage, Alexander's alleged actual denial of letters needed for her identified state action supplies a concrete personal obstacle traceable to the responsible surrogate and capable of meaningful partial redress. That controversy permits review of her own constitutional challenge; the exact child-personhood question is already controlled by Roe and falls within the confined controlled-merits setting preserved in Steel Co., without a finding that every proposed estate or class capacity exists.
+**Holding:** At the pleading stage, Alexander's alleged actual denial of letters needed to pursue her identified state action supplies a concrete personal obstacle traceable to the responsible surrogate and capable of meaningful partial redress. The Court may adjudicate her own constitutional challenge within that established controversy, including rejecting a legal premise of that challenge controlled by Roe. The decision does not adjudicate a child, putative estate or class claim lacking its own established jurisdiction and lawful representation, nor decide that every proposed estate or class capacity exists.
 
 **Proposition-level authority:** Part I of Souter's opinion has all eight Associate Justices. Stone-Zsela agrees in reaching the authorized claims without joining that threshold rationale.
 
 **Limits and questions not reached:** The mother’s own denied-letter injury supports her challenge; no general weak-merits exception to constitutional jurisdiction, blanket estate capacity, lawyer standing or class status is recognized.
 
-**Treatment of earlier authority:** Lujan, Lee and Yankton require a concrete personal obstacle, stage-appropriate support and meaningful redress. Steel Co. preserves the confined Norton/Avrech already-controlled settings without permitting assumed constitutional power over contested merits. No independent lawyer or class jurisdiction is adjudicated.
+**Treatment of earlier authority:** Lujan, Lee and Yankton require a concrete personal obstacle, stage-appropriate support and meaningful redress. Steel Co. forbids deciding merits on assumed constitutional power; review proceeds only within the mother's established controversy. No independent lawyer or class jurisdiction is adjudicated.
 
 ### Privacy Act standing and jurisdictional dismissal
 
@@ -2826,6 +2828,8 @@ For this case’s other questions, see Criminal Procedure (The challenged notifi
 **Holding:** In this citizenship-transmission challenge, Miller may assert her citizen father's equality claim under the existing third-party-standing precedents despite his dismissal and failure to pursue an appeal, while her own claimed citizenship remains at stake. This permission does not establish constitutional invalidity, entitlement to citizenship or a general right to litigate every parent's constitutional interests.
 
 **Proposition-level authority:** Stevens's express permission, Scalia's concurrence joined by Thomas, and Ginsburg's dissent joined by Souter and Breyer supply six direct positions at this precise scope. They do not share a complete merits or remedial rationale; no combination under Marks is needed for their express agreement on this separate proposition.
+
+**Current-force modification:** Miller's case-specific permission does not waive the independent hindrance requirement for a parent's separate claim. A child who challenges the classification determining the child's own nationality asserts the child's own injury, as Pierre v. Holder, February 24, 2015, holds, and does not require third-party permission.
 
 **Limits and questions not reached:** The six agreeing Justices do not establish a general parent-child exemption from the separate impediment inquiry. The daughter’s independent extraterritorial rights, scrutiny, constitutional validity and citizenship remedy remain outside this shared proposition. See this case under Immigration for the fractured affirmance.
 
@@ -3193,13 +3197,13 @@ For [vacatur of the preliminary-injunction judgment](../HOLDINGS.md#should-the-f
 
 ##### The removed applications no longer present a live constitutional dispute
 
-**Holding:** The obsolete §121.180(6)(a) definition-based reporting and §121.035(2) corporate-employee claims, §121.025 corporate independent/issue-spending claim, §121.190(1) issue-only identification claim, and KRL/Zoeller and independent-spending branches of the §121A.030(4) gubernatorial claim are moot because the amendments removed the challenged applications and no surviving injury or supported recurrence remains. The theoretical power to reenact does not preserve those disputes; a credible threat, continuing enforcement or legally available retrospective relief would require separate analysis.
+**Holding:** The defendants relying on the Kentucky amendments to establish mootness bear the burden of demonstrating that the challenged applications have ceased and cannot reasonably be expected to recur. The materially changed enacted definitions and operative provisions, removed applications and established enforcement history satisfy that burden on this record for the former §121.180(6)(a) definition-based reporting and §121.035(2) corporate-employee claims, §121.025 corporate independent/issue-spending claim, §121.190(1) issue-only identification claim, and the KRL/Zoeller and independent-spending branches of the §121A.030(4) gubernatorial claim. No surviving retrospective claim or current application is established on those branches. Bare power to reenact does not preserve a dispute, but announced intent is not the exclusive means of showing credible recurrence. Other applications, successor barriers and legally available retrospective relief require independent analysis.
 
 **Proposition-level authority:** Opinion of the Court (O'Connor). Part I of O'Connor's Opinion of the Court, joined by all eight other Justices.
 
 **Material application:** The Court holds that the claims must be assessed individually against the law that now operates. The revised permanent-committee definition requires a primary purpose of expressly advocating election or defeat of identified candidates, slates or political parties and regular operation throughout the year; it excludes campaign committees, political issues committees, inaugural committees and party executive committees. Independent expenditures no longer fall within contributions. Section 121.035(3)'s permission for contributions concerning constitutional amendments, ballot public questions and issues of public importance is distinct from its nonprofit independent-expenditure permission, which requires that the nonprofit not derive a substantial portion of its revenue from for-profit corporations. Nothing here decides every nonprofit's eligibility under that condition. The changed text, removed applications and reported enforcement history support mootness, without a surviving damages claim or adverse current application. Arizonans requires a live claim throughout review. The mere possibility of reenactment is insufficient, but an express announcement is not the exclusive way a recurrence concern could be established. No merits conclusion about an obsolete restriction follows from dismissing its challenge.
 
-**Treatment of earlier authority:** Arizonans applies the requirement of a continuing controversy and the separation of live relief from dead constitutional questions. City of Mesquite's voluntary-cessation principle remains available on supported recurrence facts; it does not make bare legislative power sufficient or announced reenactment indispensable.
+**Treatment of earlier authority:** Arizonans applies the requirement of a continuing controversy and the separation of live relief from dead constitutional questions. City of Mesquite's voluntary-cessation principle places the burden on the defendants who rely on the amendments; it does not make bare legislative power sufficient or announced reenactment indispensable.
 
 ##### Mootness requires only the appropriate nonmerits treatment of the affected judgments
 
@@ -3513,8 +3517,8 @@ Neither standing nor its absence is found. No hearing, discovery, production or 
 - *Citizens for a Better Environment v. Steel Co.*, June 2, 1997: applied to prohibit assumed disputed Article III standing as a basis for these contested constitutional merits; its nonexhaustive treatment of threshold sequencing remains intact. Its direction to dismiss on the different completed-injury record is not transferred here.
 - *Lujan v. Defenders of Wildlife*, 504 U.S. 555 (1992): applied for personal injury, traceability, redressability and support appropriate to the litigation stage; its summary-judgment evidentiary demand is not imposed on these pleadings, and its noncontrolling absent-agency application is not enlarged.
 - *Bennett v. Spear*, March 19, 1997: applied for stage-appropriate pleading of causal and remedial links; its supported ongoing injury does not establish injury in this different complaint.
-- *Norton v. Mathews*, 427 U.S. 524 (1976): preserved at its already-controlled-merits setting; it supplies no permission to assume standing for this unresolved constitutional dispute.
-- *Secretary of the Navy v. Avrech*, 418 U.S. 676 (1974): likewise preserved at its distinct already-controlled-merits setting; the Court does not extend that exception to perceived merits simplicity.
+- *Norton v. Mathews*, 427 U.S. 524 (1976): undisturbed in its distinct jurisdictional setting; it supplies no permission to assume standing for this unresolved constitutional dispute.
+- *Secretary of the Navy v. Avrech*, 418 U.S. 676 (1974): likewise undisturbed in its distinct jurisdictional setting; neither decision authorizes merits adjudication before Article III jurisdiction is established, whether the merits appear controlled or simple.
 - *Libertarian Party of Florida v. Smith*, September 21, 1998: distinguished because its actual-burden review of a different subsidy resolves neither this standing question nor the optional-statement merits. Its election-law limits remain unchanged.
 
 ### III. Invalidating this affiliation maximum would not redress the asserted representation injury
@@ -3674,7 +3678,7 @@ See also [the scope of environmental review of the crossings](../HOLDINGS.md#env
 
 ##### When may a court reach the merits of a private plaintiff’s atmospheric-trust claim?
 
-**Holding:** Before deciding whether federal officers owe the asserted trust duty, the court must identify at least one plaintiff for each form of relief with a concrete, particular injury fairly traceable to those officers’ conduct that relief within the court’s power would likely reduce to a meaningful extent. Well-pleaded facts are taken as true at the pleading stage. The scale of the alleged injury neither establishes a personal stake nor forecloses meaningful incremental relief.
+**Holding:** Before deciding whether federal officers owe the asserted trust duty, the court must identify at least one plaintiff for each claim and form of relief with a concrete, particular injury fairly traceable to the challenged conduct of the named officers that relief within the court’s power would likely alleviate at least in part. Well-pleaded facts are taken as true at the pleading stage. Neither the scale of the alleged injury nor contributions by absent actors dispense with personal injury and causation or foreclose standing when the requested relief is likely to provide partial redress. No minimum amount of avoided injury or quantified estimate is required for jurisdiction.
 
 **Proposition-level authority:** Part II of Kennedy’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan. Eight voted to vacate the judgment sustaining dismissal with prejudice. These five ordered the standing determination on remand.
 
@@ -4060,7 +4064,7 @@ For the political-committee and expenditure coverage holdings in North Carolina 
 
 ##### Did §1021 create a redressable risk of detention for the citizen plaintiffs’ reporting and organizing?
 
-**Holding:** To obtain final relief before detention, a plaintiff must show by evidence that the challenged provision creates or materially increases a substantial risk of detention for the plaintiff’s intended conduct and that the requested relief would materially reduce that risk. The plaintiff may show a risk of mistaken enforcement without establishing that detention would be lawful or waiting to be taken into custody.
+**Holding:** To obtain final prospective relief before detention, a plaintiff must establish with evidence a substantial, objectively supported risk of detention for the plaintiff’s intended conduct attributable to the challenged provision, and show that the requested relief would likely reduce that personal risk at least in part. The plaintiff may show a risk of mistaken enforcement without establishing that detention would be lawful or waiting to be taken into custody. An injunction need not eliminate risks independently arising under other authority.
 
 **Proposition-level authority:** Breyer for a unanimous Court.
 
@@ -4727,13 +4731,15 @@ For Old Person’s corrected totality holding, June 26, 2003, Ninth Circuit No. 
 
 ##### Whether an entered attorney-fee judgment remains a live collateral controversy
 
-**Holding:** An appeal from an existing attorney-fee judgment remains a live monetary controversy requiring decision of the granted federal-right predicates necessary to review that award, even when prospective relief requires separate jurisdictional examination. That collateral jurisdiction does not establish a continuing basis for an injunction or decide the status of requested damages.
+**Holding:** An appeal from an entered attorney-fee judgment presents a live collateral monetary controversy, but neither an entered award nor an anticipated fee authorizes adjudication of an otherwise moot underlying claim. The existence and temporal scope of any live damages or prospective controversy must be determined before disputed merits are resolved. If the underlying controversy has ended, the court determines the equitable disposition of the merits judgment and decides the fee appeal under the governing fee statute, including the actual relief obtained while jurisdiction existed, the effect of any vacatur, eligibility and properly preserved objections. A fee-specific legal question that must be decided to resolve the award remains reviewable as such; an independent constitutional merits judgment may not be entered merely to establish or defeat prevailing-party status. The rule applies claim by claim, and survival of a damages request is not presumed.
 
-**Proposition-level authority:** Breyer's Part I, unanimous.
+**Proposition-level authority:** Scalia's Part I, joined by Stone-Zsela, O'Connor, Kennedy and Thomas; five Justices. Stevens, Souter, Ginsburg and Breyer do not join; they would decide the granted constitutional predicates on the appeal from the entered award.
 
-**Limits and questions not reached:** The existing $38,500 award requires adjudication of its granted constitutional predicates. It supplies no prospective jurisdiction and does not establish the actual status of the damages request.
+**Limits and questions not reached:** The existing $38,500 award supplies no jurisdiction to adjudicate an otherwise moot underlying claim and no prospective jurisdiction, and it does not establish the actual status of the damages request. Independently valid judicial relief is not disturbed; no new fee-amount challenge or immediate repayment follows.
 
-**Treatment of earlier authority:** Laidlaw's rule that fees alone do not preserve the underlying controversy does not eliminate an appeal from an entered monetary award. Arizonans permits component-specific correction and equitable vacatur; its no-surviving-claim premise is not presumed here.
+**Operative remedy or transition:** Vacate the unconditional fee affirmance and the constitutional merits adjudication under review insofar as it rested solely on collateral fee jurisdiction; remand for the threshold determination. The fee treatment appears under Federal Courts: Immunities and Remedies, Johnson v. City of Cincinnati, January 14, 2003, judgment below 310 F.3d 484.
+
+**Treatment of earlier authority:** Laidlaw's rule that fees alone do not preserve the underlying controversy applies to an entered award as to an anticipated one; the appeal from the award itself remains live. Arizonans permits component-specific correction and equitable vacatur; its no-surviving-claim premise is not presumed here.
 
 ##### How cessation and remaining exposure govern the prospective components
 
@@ -4823,7 +4829,7 @@ For Cuyahoga Falls v. Buckeye Community Hope Foundation, March 25, 2003, No. 01-
 
 ##### Complete abandonment of the statutory claim
 
-**Holding:** Complete abandonment of the Fair Housing Act claim requires vacatur of the appellate adjudication of that claim and remand for dismissal with prejudice. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
+**Holding:** The prevailing respondents' complete and permanent abandonment of the Fair Housing Act claim ends the controversy on that component. Because their unilateral surrender prevents review of the appellate adjudication adverse to petitioners, equity warrants vacating that adjudication and remanding with instructions to dismiss the abandoned claim with prejudice in implementation of the respondents' permanent withdrawal. Mootness alone neither mandates vacatur nor permits dismissal with prejudice; ordinary jurisdictional dismissals remain without prejudice. The distinct constitutional damages claims retain their separate merits dispositions. The dismissal implements permanent withdrawal rather than deciding the statutory merits.
 
 **Proposition-level authority:** Kennedy's opinion on abandonment, unanimous.
 
@@ -5199,7 +5205,7 @@ For the constitutional access requirement and the terms of interim relief, see *
 
 ##### May a defendant who never sought a handgun permit contest the duty to apply or challenge a barrier to obtaining one?
 
-**Holding:** A defendant prosecuted for carrying without a permit may challenge the application requirement in defense of his liberty. Maryland may enforce a reasonable requirement to apply when the defendant neither applied nor showed that a denial, categorical exclusion, futility or comparable practical barrier deprived him of a meaningful opportunity to obtain a permit. Proof of such a barrier permits a challenge without a useless application.
+**Holding:** A defendant prosecuted for carrying without a permit has a concrete stake in challenging the application requirement and any asserted barrier on which his conviction depends. An actual application is not a jurisdictional prerequisite. On the merits, Maryland may enforce an otherwise reasonable application requirement when the defendant neither applied nor established that a denial, categorical exclusion, futility or comparable practical barrier deprived him of a meaningful opportunity to obtain a permit. A defendant who proves such a barrier may challenge it without filing a useless application.
 
 **Proposition-level authority:** Part I of Stone-Zsela’s opinion of the Court, unanimous.
 
@@ -5383,6 +5389,8 @@ For the showing required for a replacement injunction in Korab, see [Federal Cou
 **Proposition-level authority:** All nine Justices agreed that the controversy remained live. Scalia, Thomas and Roberts agreed with Ginsburg’s opinion on jurisdiction alone.
 
 For the due process limit on categorical detention in this case, see [Criminal Procedure](../HOLDINGS.md#may-arizona-deny-bail-to-the-entire-proposition-100-class-without-considering-release-conditions).
+
+For a class claim not yet certified when the named claims end, see *Alvarez v. Smith*, No. 08-351, December 8, 2009, [the class and certification inquiry](../HOLDINGS.md#whether-named-claimants-may-seek-prospective-forfeiture-hearings-after-all-their-property-disputes-have-ended), and the class request and relation-back findings directed in *Krimstock v. Kelly*, June 23, 2003, under Federal Courts: Immunities and Remedies.
 
 ### Causal standing to contest a tobacco settlement
 
@@ -6503,7 +6511,7 @@ The constitutional ruling on the combined presidential-year requirements appears
 
 ##### What further weight does the State’s territorial interest receive?
 
-**Holding:** A State protecting its own threatened territory receives special solicitude in the standing inquiry where it has surrendered sovereign means of addressing cross-border pollution and Congress has given it a right to seek judicial review, here under Clean Air Act § 307(b). Those interests reinforce the State’s evidentiary showing. State status alone cannot establish standing.
+**Holding:** In a statutory procedural-review action brought to protect a State’s own threatened territory, the State’s surrender of sovereign means of addressing cross-border pollution and Congress’s provision of judicial review warrant special solicitude in recognizing the protected territorial and procedural interests. Special solicitude supplies neither a substitute for evidence of a concrete injury fairly traceable to the challenged conduct nor a State-specific exception to the requirement of effective relief. Where a specified procedure protects a concrete interest, ordinary procedural-right principles permit review without proof that the agency will ultimately decide favorably; an achievable partial reduction of a cumulative injury can provide redress. State status alone establishes none of these requirements.
 
 **Proposition-level authority:** Stevens, Part II, joined by Kennedy, Souter, Ginsburg and Breyer.
 
