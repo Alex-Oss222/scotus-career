@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Antitrust
 
@@ -19,7 +19,7 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Holding:** Private parties claiming state-action antitrust immunity for collectively fixed rates must establish both a clearly articulated state policy and actual state supervision of the particular restraint. When private rates take effect unless vetoed, the claimant must show that state officials exercised sufficient independent judgment and control to make the rate scheme a product of deliberate state intervention; an available veto, operating regulatory machinery or nominal approval alone is insufficient.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by White, Blackmun, Stevens, Scalia and Souter; six Justices adopt this proposition. Stone concurs in the judgment without a formal opinion join; O'Connor and Thomas dissent from the 7–2 reversal.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by White, Blackmun, Stevens, Scalia and Souter; six Justices adopt this proposition. Stone-Zsela concurs in the judgment without a formal opinion join; O'Connor and Thomas dissent from the 7–2 reversal.
 
 **Material application:** State officials must exercise substantive control over the particular private restraint. Staffed agencies, veto power, enforceable duties and the legal effect of silence establish capacity or nominal approval, not necessarily its exercise.
 
@@ -40,7 +40,7 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Holding:** The supported findings that Wisconsin and Montana performed at most arithmetic checks, left some filings unchecked and allowed rates to remain effective despite missing requested information establish no actual substantive state supervision of these challenged private rate agreements. The agreements therefore receive no state-action antitrust immunity in those two States, notwithstanding the legal effect that state law assigns to official inaction.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by White, Blackmun, Stevens, Scalia and Souter; six Justices adopt this proposition. Stone concurs in the judgment without a formal opinion join; O'Connor and Thomas dissent from the 7–2 reversal.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by White, Blackmun, Stevens, Scalia and Souter; six Justices adopt this proposition. Stone-Zsela concurs in the judgment without a formal opinion join; O'Connor and Thomas dissent from the 7–2 reversal.
 
 **Material application:** Commission findings show arithmetic-only or absent review, rates effective despite missing requested information in Montana, and an information request seven years after a Wisconsin filing became effective. The findings establish absent substantive control, not economically mistaken state judgment; limited judicial review cannot cure that absence.
 
@@ -170,7 +170,7 @@ See also [the continuing controversy after closing](../HOLDINGS.md#effective-rel
 
 **Holding:** For a Sherman Act §1 tying claim, functionally related products are distinct when sufficient separate consumer demand makes separate provision efficient. Evidence that Kodak parts and service meet that test, and that Kodak conditions parts sales on buying its service or forgoing independent service, creates genuine disputes about distinct products and conditioning; respondents must still prove all remaining tying elements.
 
-**Proposition-level authority:** Blackmun's opinion of the Court, joined by Stone, White, Stevens, Kennedy and Souter; six Justices.
+**Proposition-level authority:** Blackmun's opinion of the Court, joined by Stone-Zsela, White, Stevens, Kennedy and Souter; six Justices.
 
 **Material application:** Independent service providers, customer preference for their services and self-servicing customers permit a finding of efficient separate provision. Restrictions on parts sales and use of independent service permit a finding of conditioning; installation of parts during service does not conclusively merge the products. The tied-commerce volume is undisputed here.
 
@@ -184,7 +184,7 @@ See also [the continuing controversy after closing](../HOLDINGS.md#effective-rel
 
 **Holding:** Competition in an equipment market does not as a matter of law preclude power in its parts or service markets. Rule 56 does not permit summary judgment solely through an economic prediction contradicted by evidence allowing a rational inference of power, including material information and switching costs and actual price or exclusion effects; unsupported speculation remains insufficient.
 
-**Proposition-level authority:** Blackmun's opinion, joined by Stone, White, Stevens, Kennedy and Souter; six Justices reject the categorical defense.
+**Proposition-level authority:** Blackmun's opinion, joined by Stone-Zsela, White, Stevens, Kennedy and Souter; six Justices reject the categorical defense.
 
 **Material application:** Costly equipment replacement and difficulty predicting lifetime service prices permit a finding that installed customers cannot readily escape adverse terms. Evidence of price and exclusion effects supports further proceedings. Kodak may establish that informed new customers and equipment competition adequately constrain its policies, but the conclusion is not inevitable as a matter of law.
 
@@ -200,7 +200,7 @@ Equipment competition remains relevant evidence.
 
 **Holding:** A relevant product market may consist of one brand's parts or service when actual commercial alternatives and competitive constraints support that definition; brand identity alone neither establishes nor defeats it. Kodak-specific compatibility, very high parts and service shares, and entry and switching barriers create a genuine dispute about monopoly power sufficient to resist summary judgment under §2.
 
-**Proposition-level authority:** Blackmun's opinion, joined by Stone, White, Stevens, Kennedy and Souter; six Justices permit a market and power finding without conclusively establishing either.
+**Proposition-level authority:** Blackmun's opinion, joined by Stone-Zsela, White, Stevens, Kennedy and Souter; six Justices permit a market and power finding without conclusively establishing either.
 
 **Material application:** Owners cannot necessarily substitute another brand's parts, and replacing the equipment may cost much more than the service at issue. Evidence supports nearly complete control of compatible parts and an eighty-to-ninety-five-percent service share, together with impediments to independent supply. Equipment competitors remain relevant to whether lifetime prices are constrained.
 
@@ -214,7 +214,7 @@ Equipment competition remains relevant evidence.
 
 **Holding:** Monopolization under §2 requires monopoly power plus willful acquisition or maintenance, distinguished from success through a superior product, business acumen or accident. Parts-access restrictions that may exclude service rivals create a genuine issue of unlawful maintenance, and Kodak's quality, inventory and free-riding explanations do not conclusively eliminate that issue here; no general duty to supply rivals or final pretext finding is imposed.
 
-**Proposition-level authority:** Blackmun's opinion, joined by Stone, White, Stevens, Kennedy and Souter; six Justices.
+**Proposition-level authority:** Blackmun's opinion, joined by Stone-Zsela, White, Stevens, Kennedy and Souter; six Justices.
 
 **Current-force modification:** Eastman Kodak Co. v. Image Technical Services, Inc., 125 F.3d 1195 (judgment below), April 27, 1999, states how the statutory rights of a patent or copyright owner bear on a supported monopoly-maintenance claim tried to a jury: when the challenged conduct involves both protected and unprotected inputs, the jury is instructed to account for the owner's statutory right to exclude in deciding which conduct is unlawful and which losses it caused, once the owner identifies the protected work or invention and the acts within its rights. Protected exclusion gives no general immunity from a proved Sherman Act violation, and fraud in procurement, sham litigation and tying are distinct wrongs that need not be proved to challenge independent commercial exclusion. Kodak's distinct power, unlawful-conduct and injury requirements remain; no duty to supply rivals or finding of liability follows.
 

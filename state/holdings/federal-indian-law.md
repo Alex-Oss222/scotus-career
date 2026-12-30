@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Federal Indian Law
 
@@ -17,7 +17,7 @@
 
 **Holding:** The General Allotment Act's established fee-land rule and the Burke Act proviso authorize state ad valorem taxation of reservation land validly patented in fee under that Act, including qualifying land later held by the Nation. The tax follows the land, but patent source and independently applicable federal protection must be determined parcel by parcel.
 
-**Proposition-level authority:** Scalia's opinion, joined by Stone, White, Stevens, O'Connor, Kennedy, Souter, and Thomas; these eight Justices support the ad valorem holding. Blackmun dissents on this component.
+**Proposition-level authority:** Scalia's opinion, joined by Stone-Zsela, White, Stevens, O'Connor, Kennedy, Souter, and Thomas; these eight Justices support the ad valorem holding. Blackmun dissents on this component.
 
 **Material application:** The stipulated record did not establish every parcel's patent source. The Indian Reorganization Act did not automatically restore every existing fee parcel to tax-protected status, and the specific land-tax authority did not create general personal taxing jurisdiction over reservation Indians.
 
@@ -562,6 +562,39 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 - **Montana v. Crow Tribe of Indians, May 18, 1998:** Its requirement of an independently grounded restitutionary remedy is preserved; it establishes neither automatic tribal recovery nor an automatic private contract action.
 
 **Later-authority backlinks:** [Michigan v. Bay Mills Indian Community — immunity from a direct state regulatory injunction](../HOLDINGS.md#may-michigan-sue-the-tribe-itself-to-close-a-commercial-gaming-operation-alleged-to-be-outside-indian-lands), No. 12-515, May 27, 2014.
+
+### Tribal immunity and personal liability of an indemnified employee
+
+#### Lewis v. Clarke
+
+**Docket or dockets:** No. 15-1500.
+**Decided:** April 25, 2017.
+
+##### Does tribal immunity protect an employee sued personally for a tort within the scope of employment?
+
+**Holding:** On independent review of federal immunity, look to whom the judgment would bind. An employee alone answerable in damages for his own tort cannot invoke tribal sovereign immunity by showing that he acted within his employment. A suit naming an individual remains subject to tribal immunity if the decree would in substance compel the Tribe to act, discharge its own obligation or relinquish control of property.
+
+**Proposition-level authority:** Justice Breyer’s Part I, joined by Stone-Zsela, Kennedy, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The Lewises seek damages collectible solely from Clarke for his driving on a Connecticut interstate while transporting casino patrons. The judgment would bind neither the Mohegan Tribe nor its Gaming Authority. No waiver is needed.
+
+**Limits and questions not reached:** The scope of the tribal forum waiver and a direct claim by an involuntary claimant unable to bargain and without other recourse remain outside this suit.
+
+**Treatment of earlier authority:** *Puyallup* separates jurisdiction over individuals from power to bind a tribe. *Kiowa* protects tribes in direct contract suits and *Bay Mills* in direct suits by States to enjoin off-reservation commerce, absent unequivocal congressional authorization or clear tribal consent to the forum, claim and relief. *Bay Mills* preserves individual recourse. *Hafer* and *Samantar* distinguish official conduct from the capacity in which the defendant faces liability.
+
+##### Does mandatory indemnification make the sovereign the defendant?
+
+**Holding:** Even a duty to reimburse the employee in full leaves the claim personal when the employer owes that duty to the employee and the plaintiffs can enforce judgment only against the employee.
+
+**Proposition-level authority:** Justice Breyer’s Part II, joined by Stone-Zsela, Kennedy, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The trial court rejected this alternative ground, making it reviewable even though the state supreme court relied on employment alone. The Mohegan Code covers qualifying negligence within employment and excludes wanton, reckless or malicious conduct. The Court assumes full coverage without deciding entitlement.
+
+**Limits and questions not reached:** Any immunity personal to an official needs an independent basis. Clarke first raised that defense here.
+
+**Operative remedy or transition:** All nine reversed the direction to dismiss both claims and remanded for tort proceedings. Thomas and Ginsburg joined only the judgment. Responsibility for the collision was assumed for review. The Lewises must prove liability and loss subject to independent defenses still available under applicable procedure and preservation rules.
+
+**Treatment of earlier authority:** *Regents v. Doe* distinguishes judgment liability from reimbursement whichever party has immunity. *Hess* addresses the separate question whether an entity is an arm of a State.
 
 ### Nelson Act disposal and tribal reacquisition
 

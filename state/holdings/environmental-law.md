@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Environmental Law
 
@@ -237,7 +237,7 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Holding:** The ESA permits the Secretary to define harm to include significant habitat modification or degradation that actually kills or injures protected wildlife by significantly impairing essential behavioral patterns, including breeding, feeding, or sheltering. Habitat change without the required animal injury is outside this clause.
 
-**Proposition-level authority:** Souter's Opinion of the Court, Part I; Stone, Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join this statutory proposition. Seven votes make it controlling independently of Part II's deference rationale.
+**Proposition-level authority:** Souter's Opinion of the Court, Part I; Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join this statutory proposition. Seven votes make it controlling independently of Part II's deference rationale.
 
 **Limits and questions not reached:** Section 9's individual-animal protection remains distinct from section 7's jeopardy and critical-habitat duties; environmental purpose alone supplies no authority.
 
@@ -248,7 +248,7 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Independent alternative holding:** Where this ESA definition leaves room concerning indirect injury, the Secretary's actual-injury construction is reasonable and receives Chevron deference. This rationale neither dispenses with statutory authority nor establishes that the regulation is the only permissible construction.
 
-**Proposition-level authority for alternative holding:** Souter's Opinion of the Court, Part II; Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join. Six votes independently control this rationale; Stone does not join it.
+**Proposition-level authority for alternative holding:** Souter's Opinion of the Court, Part II; Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join. Six votes independently control this rationale; Stone-Zsela does not join it.
 
 **Limits and questions not reached:** The six-Justice deference rationale is independently sufficient and does not make the regulation the only permissible construction or create a criminal knowledge requirement.
 
@@ -262,7 +262,7 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Holding:** The habitat clause requires actual death or injury proximately caused, with ordinary foreseeability, by significant habitat modification through significant impairment of essential behavior; bare but-for connection or speculative future harm is insufficient. An omission can be considered only where an independently existing legal duty supplies the obligation, and this decision creates no general duty to maintain habitat.
 
-**Proposition-level authority:** Souter's Opinion of the Court, Part III; Stone, Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join the common rule. O'Connor's concrete reproduction example and Palila reservations are her concurrence, not additional majority applications.
+**Proposition-level authority:** Souter's Opinion of the Court, Part III; Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join the common rule. O'Connor's concrete reproduction example and Palila reservations are her concurrence, not additional majority applications.
 
 **Limits and questions not reached:** A carcass is not indispensable evidence: appropriate proof may establish injury or support prevention of injury that will actually occur. Speculative population effects are insufficient. Specific causal applications and the separate civil/criminal scienter requirements remain open; O'Connor's reproduction example and Palila reservations are not additional majority applications.
 
@@ -274,7 +274,7 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Holding:** Facial validity preserves the separate triggers of endangered-species section 9, threatened-species rules under section 4(d), federal-agency section 7, and statutory exceptions and conditional permits under section 10. Neither a no-jeopardy opinion nor otherwise lawful land use alone exempts a taking.
 
-**Proposition-level authority:** Souter's Opinion of the Court, Part IV; Stone, Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join. The statutory qualifications below are integral limits, not new adjudications of applications.
+**Proposition-level authority:** Souter's Opinion of the Court, Part IV; Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg, and Breyer join. The statutory qualifications below are integral limits, not new adjudications of applications.
 
 **Limits and questions not reached:** The integral statutory qualifications below remain distinct. The Court does not construe or apply section 6(g)(2); its exact terms and application require the official provision and applicable State-agreement record, which the opinion does not set out.
 

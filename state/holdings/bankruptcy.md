@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Bankruptcy
 
@@ -17,7 +17,7 @@
 
 **Holding:** Section 541(c)(2) preserves a restriction on transfer of a debtor's beneficial interest in a trust when that restriction is enforceable under applicable nonbankruptcy law, including federal law. This established ERISA-qualified trust contains an enforceable antialienation restriction, so Shumate's interest is excluded from the bankruptcy estate and cannot be turned over to its trustee as estate property.
 
-**Proposition-level authority:** Blackmun's opinion of the Court, joined by White, Stevens, O'Connor, Scalia, Kennedy, Souter and Thomas; eight Justices adopt the statutory exclusion. Scalia's separate concurrence does not limit his full join; Stone concurs in the judgment without a formal opinion join.
+**Proposition-level authority:** Blackmun's opinion of the Court, joined by White, Stevens, O'Connor, Scalia, Kennedy, Souter and Thomas; eight Justices adopt the statutory exclusion. Scalia's separate concurrence does not limit his full join; Stone-Zsela concurs in the judgment without a formal opinion join.
 
 **Material application:** Plan trust status, ERISA qualification and federal enforceability are established. Shumate's control, which defeated the lower state-spendthrift analysis, cannot impose a state-law limitation absent from §541(c)(2). Section 522 retains work for interests not already excluded; policy observations supply no independent alternative holding.
 
@@ -44,7 +44,7 @@
 
 **Holding:** Under 11 U.S.C. §522(l) and the applicable Bankruptcy Rule 4003(b), property claimed as exempt becomes exempt when no party in interest objects within 30 days after the creditors' meeting concludes or a relevant amendment to the exemption list is filed, whichever is later, and the court grants no further time within that period. The trustee cannot later contest the claimed exemption merely because it lacked a colorable statutory basis; this holding concerns the scheduled proceeds claimed here and does not decide a different claim's scope, an unscheduled asset, or an unpreserved fraud or §105(a) theory.
 
-**Proposition-level authority:** Thomas's opinion for the Court, joined in full by Stone, White, Blackmun, O'Connor, Scalia, Kennedy and Souter. Eight participating Justices adopt the rule and its explanation at the same level of generality; no fractured-opinion analysis is needed.
+**Proposition-level authority:** Thomas's opinion for the Court, joined in full by Stone-Zsela, White, Blackmun, O'Connor, Scalia, Kennedy and Souter. Eight participating Justices adopt the rule and its explanation at the same level of generality; no fractured-opinion analysis is needed.
 
 **Material application:** Taylor knew of the lawsuit and its potentially substantial proceeds. Uncertainty about value allowed timely inquiry, objection or a request for extension; it did not suspend the deadline until collection. Rule 9006(b)(3) confines enlargement to Rule 4003(b)’s conditions; the August 1, 1991 supplemental-schedule wording does not reopen the expired period.
 
@@ -112,6 +112,39 @@
 
 **Treatment of earlier authority:** *Taylor v. Freeland & Kronz* gives effect to expiration of the objection period. Its open misconduct question is resolved here for collection of administrative expenses barred by §522(k). *Schwab v. Reilly* identifies the fixed-dollar exemption. *Marrama* permits immediate denial for abuse only after the court establishes that it could and would immediately reconvert under §1307(c). It supplies no independent power to charge exempt property. *Latman v. Burdette* is disapproved to the extent it allowed exempt property to pay expenses barred by §522(k).
 
+### Priority of final distributions on dismissal of a Chapter 11 case
+
+#### Czyzewski v. Jevic Holding Corp. — payment of junior creditors on final dismissal
+
+**Docket or dockets:** No. 15-649.
+**Decided:** March 22, 2017.
+
+See also [the loss of a real opportunity for payment](../HOLDINGS.md#standing-to-challenge-loss-of-a-chance-of-payment-in-bankruptcy) under Federal Courts: Justiciability and [the scope of review of the integrated exchange](../HOLDINGS.md#review-of-dismissal-terms-included-in-a-bankruptcy-settlement) under Federal Courts, *Czyzewski v. Jevic Holding Corp.*, No. 15-649, March 22, 2017.
+
+##### May a final Chapter 11 dismissal distribute estate value to junior creditors ahead of unpaid statutory priorities?
+
+**Holding:** On dismissal a Chapter 11 court may pay junior creditors from estate value ahead of unpaid statutory priorities only with the adversely affected creditors’ consent or independent statutory authority for the departure. A reviewing court determines the extent of statutory power independently before reviewing the exercise of discretion.
+
+**Proposition-level authority:** Justice Kennedy’s opinion for eight Justices, all except Thomas.
+
+**Material application:** Under 11 U.S.C. §541, Jevic’s cash belonged to the estate subject to the lien. CIT’s proposed payment toward expenses and Sun’s proposed lien assignment to a trust were the price of release of the estate’s action with prejudice. Payment through the trust of ordinary unsecured claims after expenses and taxes would bypass the drivers’ qualifying claims with estate value.
+
+**Limits and questions not reached:** Section 507(a)(4) gives allowed unsecured wages priority up to the applicable individual cap for earnings in the 180 days before the earlier of petition or cessation of business. Under paragraph (5), qualifying benefit contributions for services in that period have a separate ceiling for each plan. Multiply the covered employee count by the cap and deduct wage-priority payments to those employees and estate payments to other plans for them. The drivers’ $12.4 million total and $8.3 million priority figures were estimates. *Howard Delivery* requires proof under the law governing this petition.
+
+**Treatment of earlier authority:** *203 North LaSalle* concerns a separate restriction on old owners’ exclusive opportunity under a plan. The Code protects rank in liquidation under §726 subject to statutory adjustments and in plans under §1129(a)(9)(B) and (b). Unless a holder agrees otherwise, an accepting wage or benefit class must receive deferred cash worth the allowed claims on the effective date. A nonaccepting class must receive equivalent cash that day. Dismissal remains distinct from either procedure.
+
+##### Does the absence of any other feasible payment to junior creditors justify changing rank?
+
+**Holding:** The finding that a settlement offers junior creditors their only feasible payment cannot justify reordering final payments. Section 1112 authorizes conversion or dismissal. Section 349(b) permits varying the usual restoration of proceedings, transfers and liens, vacatur of orders and revesting of property for cause, including protection of reliance. Bankruptcy Rule 9019 allows lawful compromise. None creates a power to set new priorities.
+
+**Proposition-level authority:** Justice Kennedy’s opinion for eight Justices, all except Thomas.
+
+**Limits and questions not reached:** The Court accepts for decision that no plan or better distribution was feasible. The payments supported no continuing reorganization. Interim payments for reorganization, consensual arrangements, independent uses of a secured creditor’s own property and the general validity of structured dismissals remain outside the decision.
+
+**Operative remedy or transition:** Reversed the Third Circuit and remanded. The Bankruptcy Court must set aside its order authorizing the linked settlement, distribution and dismissal and reconsider the estate action. Determine allowed amounts and priority shares as necessary. A lawful compromise, conversion or ordinary dismissal under §1112 when available, or another independently authorized disposition remains possible. The lenders need not make a new offer. The drivers acquire no independent right to the lenders’ property.
+
+**Treatment of earlier authority:** The Court extends *Law v. Siegel*’s limits on §105(a) and inherent equity and *Noland*’s protection of statutory rank to final dismissal. *Marrama* permits dispensing with unnecessary steps toward an authorized result. Under *Noland* and *Reorganized CF&I*, §510(c) permits subordinating all or part of one allowed claim to another after notice and a hearing on a sufficient claim-specific ground. Recurring losses to other creditors do not qualify.
+
 ### Liens and claim valuation
 
 #### Dewsnup v. Timm, 502 U.S. 410 (1992)
@@ -123,7 +156,7 @@
 
 **Holding:** Section 506(d) voids a lien to the extent that it secures a claim against the debtor that is not an allowed secured claim, and "allowed secured claim" in subsection (d) carries the meaning subsection (a) gives it. Where §506(a) properly applies to an allowed claim secured by a lien on property in which the estate has an interest, the claim is secured to the extent of the value of the creditor's interest and unsecured for the remainder; that secured status governs §506(d), so the lien is void to the extent it secures the unsecured remainder, subject to the exceptions in §506(d)(1) and (2) and other applicable Code restrictions. Allowance, the extent of secured status under the applicable valuation provision and the Code's authorization of avoidance remain distinct questions; the creditor's acquisition of a valid lien before bankruptcy does not answer the last.
 
-**Proposition-level authority:** Scalia's opinion, joined by Stone, White, Blackmun and Souter; five of eight participating Justices control the statutory construction, the reservation of the antecedent estate-interest questions, and the vacatur and remand. O'Connor, joined by Stevens and Kennedy, dissents; Thomas took no part.
+**Proposition-level authority:** Scalia's opinion, joined by Stone-Zsela, White, Blackmun and Souter; five of eight participating Justices control the statutory construction, the reservation of the antecedent estate-interest questions, and the vacatur and remand. O'Connor, joined by Stevens and Kennedy, dissents; Thomas took no part.
 
 **Material application:** The debtor sought to reduce the lien securing an allowed debt of approximately $120,000 to the established property value of $39,000. The bankruptcy court dismissed on an assumed abandonment, and the Tenth Circuit affirmed on the premise that the property was no longer an estate interest for §506(a), without any court determining whether, when, or with what effect the property left the estate, or when §506(a)'s estate-interest condition is measured for §506(d). The dismissal cannot rest on that undetermined premise.
 
@@ -217,7 +250,7 @@
 
 **Holding:** For §547(b), an ordinary check transfers the debtor’s relevant bank-account interest when the drawee honors it, because delivery gives the payee no assigned interest in that account. The November 20 honor date therefore satisfies the ninety-day timing element here, without deciding other preference elements or defenses.
 
-**Proposition-level authority:** Stone's opinion of the Court, joined by White, O'Connor, Scalia, Kennedy, Souter and Thomas; seven Justices adopt this proposition.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by White, O'Connor, Scalia, Kennedy, Souter and Thomas; seven Justices adopt this proposition.
 
 **Limits and questions not reached:** The trustee must establish every other preference element; properly presented §547(c) defenses remain available. Neither timing under §547(c) nor nonordinary payment instruments is decided. Section 547(e) does not relate the transfer back before an interest in the account passed.
 
@@ -1975,6 +2008,25 @@ For the reserved objection under § 506(b) and the bounds of the question grante
 **Operative remedy or transition:** The disallowance was vacated. The lower courts must determine coverage of work on the plan and disclosure statement, enforceability, the amount proved and any independent objection properly open on remand. The stipulation preserved a right to seek allowance subject to objection, without guaranteeing payment.
 
 **Treatment of earlier authority:** Butner and Security Mortgage preserve contractual fee rights enforceable under applicable law unless bankruptcy law displaces them. Raleigh preserves the substantive incidents of the underlying claim. The Ninth Circuit’s Fobian rule is rejected to the extent it made the legal subject of counsel’s work dispositive.
+
+### Filing and allowance of a time-barred debt in Chapter 13
+
+#### Midland Funding, LLC v. Johnson — filing and disallowance of a surviving debt
+
+**Docket or dockets:** No. 16-348.
+**Decided:** May 15, 2017.
+
+See also [the burden of defeating a demand against the estate](../HOLDINGS.md#injury-from-opposing-a-demand-against-a-bankruptcy-estate) under Federal Courts: Justiciability and [deception, unfair collection and the independent civil remedy](../HOLDINGS.md#unfair-collection-and-an-accurate-proof-of-a-time-barred-claim) under Business and Commercial Law, *Midland Funding, LLC v. Johnson*, No. 16-348, May 15, 2017.
+
+##### May a creditor file on a surviving debt plainly barred by limitations in Chapter 13?
+
+**Holding:** When state law leaves a right to payment but bars enforcement, the holder of that prepetition debt is a creditor with a claim under 11 U.S.C. §101(5) and (10) and may file under §501(a) even knowing the defense is complete. Section 502(a) allows the claim absent objection by a party in interest. A successful limitations objection requires disallowance under §502(b)(1).
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, unanimous.
+
+**Material application:** Alabama’s six-year period under §6-2-34 left the account debt intact. Section 558 preserves defenses for the estate. Bankruptcy Rule 3007 governs objections. Under §§1302(b)(1) and 704(a)(5) the trustee must examine claims and object to improper ones if doing so serves a purpose. Johnson objected and Midland did not respond. Disallowance of $1,879.71 stands outside review.
+
+**Treatment of earlier authority:** *Travelers* preserves allowance without objection and application of underlying law and statutory grounds on objection. Contingency or immaturity alone does not warrant disallowance under §502(b)(1).
 
 ### Professional compensation for fee applications and their defense
 

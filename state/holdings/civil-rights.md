@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Civil Rights
 
@@ -19,7 +19,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3203 survives this facial challenge under the prospective construction that compliance with the Act cannot create a significant threat to the patient's life or health. Its good-faith clinical standard permits prompt treatment of preeclampsia, inevitable abortion and prematurely ruptured membranes at onset, without waiting for catastrophic deterioration; the ruling does not adjudicate every other postviability restriction or every degree of clinical risk.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** Section 3203 defines medical emergency through the physician's good-faith clinical judgment: a condition necessitating immediate abortion to avert death, or one in which delay creates serious risk of substantial and irreversible impairment of a major bodily function. The significant-threat interpretation and application to the three obstetric conditions are the Third Circuit's construction, not additional statutory words or a binding Pennsylvania Supreme Court interpretation. Section 3205(c)'s separate disclosure defense is not an emergency-delay exception. A materially different authoritative construction or enforcement remains challengeable.
 
@@ -34,7 +34,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3205(b) requires an explanation of the medical indications supporting emergency abortion before the procedure only if possible. It does not condition necessary immediate care on completing an explanation or obtaining advance permission, and it survives the facial challenge on that limited operation.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** When medical emergency compels an abortion, the physician shall inform the woman, prior to abortion if possible, of the medical indications supporting the judgment that abortion is necessary to avert death or substantial and irreversible impairment of a major bodily function. The statutory text appears in the appendix at 505 U.S. 903–904.
 
@@ -48,7 +48,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** A physician is protected from liability for failing to furnish §3205(a)'s information if the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would have a severely adverse effect on the patient's physical or mental health. This statutory disclosure defense does not supply a general waiting-period waiver, authorize delay of necessary emergency treatment or replace §3203's emergency protection.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** The paragraph identified by the District Court and Third Circuit as §3205(c) protects a physician from liability for failure to furnish subsection (a)'s information when the physician proves, by a preponderance of the evidence, a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. The defense concerns the physician's reasonable belief, not proof that feared injury actually occurred. Its enacted preponderance burden does not displace the constitutional justification allocation. It does not excuse every unfavorable reaction or inconvenience.
 
@@ -71,9 +71,9 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3205(a)(1)(i)–(iii)'s accurate, medically material information concerning the procedure, material risks and alternatives, probable gestational age and childbirth risks may be required for informed consent. Content is sustained independently of the separately invalidated exclusive routine-delivery and fixed waiting requirements, with the statutory disclosure-health defense preserved.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
-**Material application:** Stone, Blackmun, Stevens, O'Connor and Souter additionally apply the complete framework: separated from the invalid interval and exclusive routine-speaker condition, the bounded medical information supplied during the existing encounter establishes no demonstrated meaningful additional access burden on this record. Accuracy alone would not answer a concrete burden from materially different delivery, timing or implementation. The other four Justices join the bounded medical-content permission without adopting the complete framework.
+**Material application:** Stone-Zsela, Blackmun, Stevens, O'Connor and Souter additionally apply the complete framework: separated from the invalid interval and exclusive routine-speaker condition, the bounded medical information supplied during the existing encounter establishes no demonstrated meaningful additional access burden on this record. Accuracy alone would not answer a concrete burden from materially different delivery, timing or implementation. The other four Justices join the bounded medical-content permission without adopting the complete framework.
 
 **Limits and questions not reached:** Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception. False or exaggerated risk descriptions and ideological assent are outside the sustained content. Concrete misleading implementation remains challengeable.
 
@@ -88,7 +88,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3205(a)(2)(i) may require truthful notice that state materials describing fetal development and alternatives exist, that the patient has a right to review them, and that a copy will be supplied free if she chooses. The duty requires notice, not acceptance, reading or endorsement of the materials or listed agencies.
 
-**Proposition-level authority:** Stone's opinion, joined by Stevens, O'Connor, Kennedy, Souter: 5 direct rationale joins including the author. The judgment is 8–1: White, Scalia and Thomas concur in the judgment on their broader reasonable-regulation grounds; Blackmun dissents from the mandatory notice.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Stevens, O'Connor, Kennedy, Souter: 5 direct rationale joins including the author. The judgment is 8–1: White, Scalia and Thomas concur in the judgment on their broader reasonable-regulation grounds; Blackmun dissents from the mandatory notice.
 
 **Material application:** Separated from the invalid interval and exclusive routine-speaker condition, the bounded information supplied during the existing encounter establishes no demonstrated meaningful additional access burden on this record. Accuracy alone would not answer a concrete burden from materially different delivery, timing or implementation.
 
@@ -105,7 +105,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3205(a)(2)(ii) may require concise accurate notice that medical assistance benefits may be available for prenatal care, childbirth and neonatal care, with more information in state materials. It does not promise eligibility or payment, and remains subject to the disclosure-health defense.
 
-**Proposition-level authority:** Stone's opinion, joined by Stevens, O'Connor, Kennedy, Souter: 5 direct rationale joins including the author. The judgment is 8–1: White, Scalia and Thomas concur in the judgment on their broader reasonable-regulation grounds; Blackmun dissents from the mandatory notice.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Stevens, O'Connor, Kennedy, Souter: 5 direct rationale joins including the author. The judgment is 8–1: White, Scalia and Thomas concur in the judgment on their broader reasonable-regulation grounds; Blackmun dissents from the mandatory notice.
 
 **Material application:** Separated from the invalid interval and exclusive routine-speaker condition, the bounded information supplied during the existing encounter establishes no demonstrated meaningful additional access burden on this record. Accuracy alone would not answer a concrete burden from materially different delivery, timing or implementation.
 
@@ -122,7 +122,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3205(a)(2)(iii) may require accurate notice that the father is liable to assist in supporting the child even if he offered to pay for an abortion; the statute provides, “In the case of rape, this information may be omitted.” No police report is required. Legal liability cannot be represented as guaranteed payment, and the omission permission changes no support obligation. This holding governs the disclosure alone; a married patient's separate question of notifying her spouse of the pregnancy is governed by the spousal-notice holding below, not by this provision.
 
-**Proposition-level authority:** Stone's opinion, joined by Stevens, O'Connor, Kennedy, Souter: 5 direct rationale joins including the author. The judgment is 8–1: White, Scalia and Thomas concur in the judgment on their broader reasonable-regulation grounds; Blackmun dissents from the mandatory notice.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Stevens, O'Connor, Kennedy, Souter: 5 direct rationale joins including the author. The judgment is 8–1: White, Scalia and Thomas concur in the judgment on their broader reasonable-regulation grounds; Blackmun dissents from the mandatory notice.
 
 **Material application:** Separated from the invalid interval and exclusive routine-speaker condition, the bounded information supplied during the existing encounter establishes no demonstrated meaningful additional access burden on this record. Accuracy alone would not answer a concrete burden from materially different delivery, timing or implementation.
 
@@ -139,7 +139,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3208's publication duties and section 3205(a)(3)'s provision of a copy when the patient chooses to review it are sustained at their objective, accurate and nonjudgmental statutory scope. The patient need not accept, read or endorse the materials, and the ruling does not establish that every publication or listed agency actually complies.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** Section 3208 requires easily comprehensible English, Spanish and Vietnamese materials within sixty days after the chapter becomes law, annual updates and legible type. A geographically indexed directory identifies public and private pregnancy, childbirth, dependent-child and adoption services and contacts, including phone numbers; the Department may instead provide a toll-free twenty-four-hour number supplying that list and local service information. Fetal information covers probable anatomy and physiology in two-week increments from fertilization to full term and relevant survival information; realistic pictures state dimensions and match the patient's stage. Information must be objective, nonjudgmental and scientifically accurate, including common abortion methods and risks, possible detrimental psychological effects and childbirth risks. Free copies in appropriate numbers are available to any person, facility or hospital requesting them. The materials state that coercion is unlawful, that abortion without informed consent or a private medical consultation may expose the physician to civil damages, that paternal support liability remains despite an offer to pay for abortion, and that adoptive parents may pay prenatal, childbirth and neonatal costs. Financial statements do not guarantee availability or collection. Findings of directory defects and misinformation by some organizations do not establish universal falsity or compliance.
 
@@ -154,7 +154,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3205(a)(4) may document actual receipt of lawful information without ideological assent or certification of unchosen reading. Its particular mandatory ancillary, timing and physician-delivery links stand or fall with the separately counted duties; a nine-Justice agreement on basic documentation is not a nine-Justice vote for every retained prerequisite.
 
-**Proposition-level authority:** Stone's opinion, joined by the other eight Justices: 9 direct rationale joins including the author. The basic receipt principle is unanimous. Ancillary dependencies survive 8–1, with Blackmun dissenting; Stone, Stevens, O'Connor, Kennedy and Souter join the five-Justice ancillary rationale, while White, Scalia and Thomas concur in those judgments. Stone, Blackmun, Stevens, O'Connor and Souter sever both timing and exclusive-delivery dependencies, each 5–4.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by the other eight Justices: 9 direct rationale joins including the author. The basic receipt principle is unanimous. Ancillary dependencies survive 8–1, with Blackmun dissenting; Stone-Zsela, Stevens, O'Connor, Kennedy and Souter join the five-Justice ancillary rationale, while White, Scalia and Thomas concur in those judgments. Stone-Zsela, Blackmun, Stevens, O'Connor and Souter sever both timing and exclusive-delivery dependencies, each 5–4.
 
 **Limits and questions not reached:** The patient certifies in writing before the procedure that required lawful information was supplied. Receipt is not agreement; no certificate may demand unchosen reading, compliance with invalid timing or an exclusive routine speaker. Particular duty coalitions remain distinct.
 
@@ -168,7 +168,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3205(a)(1) is invalid insofar as it excludes qualified personnel from communicating routine consent information under appropriate physician responsibility. Accurate content remains required; individualized diagnosis, clinical assessment and professional responsibility are not eliminated.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent from invalidation. The judgment is 5–4.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent from invalidation. The judgment is 5–4.
 
 **Material application:** The record establishes meaningful added demands from physician-only delivery of information trained personnel can competently communicate. Qualified communication with physician availability and responsibility secures the same informed-consent function, so the challengers carry the ultimate burden: a material part of the added demand is substantially excessive in relation to what exclusive physician delivery adds, and the practicable alternative is relevant evidence of that excess.
 
@@ -184,7 +184,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** The compulsory twenty-four-hour interval in §3205(a)(1)–(2) is invalid on two separately sufficient grounds, each of which alone invalidates it; no categorical rule against every waiting period follows. First, the State may ensure that consent is informed and voluntary but may not compel delay merely to induce reconsideration of an already informed decision, and a uniform interval serves no purpose beyond that; second, under the meaningful-interference branch the challengers carry the ultimate burden: on the findings of second trips, delay often lasting from forty-eight hours to two weeks, added lodging, wage and child-care costs and later-procedure risk, a material part of the burden is substantially excessive in relation to any informed-consent function the interval serves. Timing-dependent certification and enforcement are severed.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent. The judgment is 5–4; no finding that every application is a substantial obstacle is required for this distinct ground.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent. The judgment is 5–4; no finding that every application is a substantial obstacle is required for this distinct ground.
 
 **Material application:** The demonstrated additional delay, travel, expense and scheduling burdens are meaningful interference. Individual counseling, questions and additional time when needed or requested secure informed and voluntary consent without compulsion and are relevant evidence that the uniform interval is substantially excessive. An emergency exception does not justify burdens on patients outside its terms, and voluntary waiting does not justify universal compulsion.
 
@@ -198,7 +198,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Independent alternative holding:** Where the compulsory twenty-four-hour interval creates a substantial obstacle to the practical opportunity for timely, clinically appropriate protected care in the affected population, it is independently invalid. No compelling-interest assertion can rescue an established obstacle.
 
-**Proposition-level authority for alternative holding:** Stone's opinion, joined by Blackmun, Stevens, O'Connor and Souter; the same five directly adopt this obstacle ground and the complete framework. White, Scalia, Kennedy and Thomas dissent from invalidating the interval.
+**Proposition-level authority for alternative holding:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor and Souter; the same five directly adopt this obstacle ground and the complete framework. White, Scalia, Kennedy and Thomas dissent from invalidating the interval.
 
 **Limits, remedy, transition, or precedent treatment:** The Court does not find that every application of the interval creates a substantial obstacle. Invalidation of the compulsory interval as a whole rests independently on the meaningful-interference ground above; this ground applies where the additional obstacle condition is established. It requires no further or different relief beyond removal of the interval and dependent certification and enforcement. Roe and Doe preserve the protected decision and timely necessary care; Akron's fixed-waiting protection remains applied.
 
@@ -234,7 +234,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** The referring-source component of §3214(a)(1) is invalid insofar as it demands identification solely because a physician, agency or service made a referral. The remaining identification duties and otherwise lawful inquiries based on actual clinical responsibility are preserved.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent. The judgment is 5–4.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent. The judgment is 5–4.
 
 **Material application:** Evidence shows referrers would stop providing referral information if identified even under accepted confidentiality. The challengers carry the ultimate burden: a material part of the burden of blanket identification is substantially excessive in relation to the State's follow-up objective, which performing-provider records and targeted inquiry tied to actual clinical responsibility or suspected misconduct serve.
 
@@ -250,7 +250,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3214(a)(8) may require a confidential account of the physician's basis for invoking §3211(b)(1)'s medical-necessity predicate. Recording that judgment does not establish a new substantive necessity test, require advance approval, adjudicate every other postviability restriction or create an offense merely because another physician later disagrees.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** Section 3214(a)(8) requests the basis for the judgment that an abortion under §3211(b)(1) was necessary to prevent death or substantial and irreversible impairment of a major bodily function. That predicate concerns the referenced rule for abortion at twenty-four or more weeks, not merely a viability/gestational-age result. The individual report excludes patient names; actual confidentiality safeguards are accepted in this litigation. These terms appear in §§3214(a) and (a)(8); the confidentiality findings are stated in the lower-court reporting discussions. The accepted §3214(e)(1)–(2) safeguards make them nonpublic, require a common pleas court good-cause order for law-enforcement access, and bar statistical publication identifying any physician, facility or patient. Concrete materially different administration remains challengeable.
 
@@ -263,7 +263,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Independent alternative holding:** Even assuming meaningful interference from this documentation, the State has identified review of the particular medical-necessity judgment invoked under §3211(b)(1) as its actual justification and given reasonable evidentiary support, the bounded report is substantially related to that review, and the challengers have not carried the ultimate burden to show that a material part of the burden does not substantially advance the State's permissible objective or is substantially excessive in relation to it. The field concerns clinical work already performed, preserves confidentiality and requires no additional testing or advance permission.
 
-**Proposition-level authority for alternative holding:** Stone's opinion, joined by Blackmun, Stevens, O'Connor and Souter; these five directly adopt the complete-framework application. White, Scalia, Kennedy and Thomas join the bounded reporting permission without joining this additional ground.
+**Proposition-level authority for alternative holding:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor and Souter; these five directly adopt the complete-framework application. White, Scalia, Kennedy and Thomas join the bounded reporting permission without joining this additional ground.
 
 **Limits, remedy, transition, or precedent treatment:** Bare totals or an unexplained checkbox do not adequately perform this function. The inference that written reasons necessarily chill lawful clinical judgment does not establish invalidity here; confidentiality alone is not decisive. This ground sustains the same bounded reporting duty and changes neither the underlying treatment rule nor its culpability requirements.
 
@@ -271,7 +271,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3214(a)(10) may require a confidential after-the-fact account of the medical judgment that an emergency excused compliance with the Act. It does not require permission or reporting before treatment, narrow the prospective good-faith emergency construction, or make professional disagreement alone a newly punishable violation.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** The field requires the basis for any medical judgment that a medical emergency existed which excused compliance with a provision of the Act. Section 3203 supplies the physician's good-faith clinical judgment of immediate need to avert death or delay creating serious risk of substantial and irreversible impairment of a major bodily function, prospectively construed to prevent a significant threat to life or health. Section 3205(c)'s information-omission defense remains a different provision. Individual reports exclude patient names and retain accepted confidentiality protections. The accepted §3214(e)(1)–(2) safeguards make them nonpublic, require a common pleas court good-cause order for law-enforcement access, and bar statistical publication identifying any physician, facility or patient. Concrete materially different administration remains challengeable.
 
@@ -284,7 +284,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Independent alternative holding:** Even assuming meaningful interference from this documentation, the State has identified review of the emergency basis for excusing otherwise applicable duties as its actual justification and given reasonable evidentiary support, the bounded report is substantially related to that review, and the challengers have not carried the ultimate burden to show that a material part of the burden does not substantially advance the State's permissible objective or is substantially excessive in relation to it. The field concerns clinical work already performed, preserves confidentiality and requires no additional testing or advance permission.
 
-**Proposition-level authority for alternative holding:** Stone's opinion, joined by Blackmun, Stevens, O'Connor and Souter; these five directly adopt the complete-framework application. White, Scalia, Kennedy and Thomas join the bounded reporting permission without joining this additional ground.
+**Proposition-level authority for alternative holding:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor and Souter; these five directly adopt the complete-framework application. White, Scalia, Kennedy and Thomas join the bounded reporting permission without joining this additional ground.
 
 **Limits, remedy, transition, or precedent treatment:** Bare totals or an unexplained checkbox do not adequately perform this function. The inference that written reasons necessarily chill lawful clinical judgment does not establish invalidity here; confidentiality alone is not decisive. This ground sustains the same bounded reporting duty and changes neither the underlying treatment rule nor its culpability requirements.
 
@@ -292,7 +292,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3214(a)(11), incorporating §3210(a), may require reporting the actual inquiries, examinations, tests and diagnostic basis used to determine probable gestational age under the prudent-physician standard. It does not prescribe additional medically unnecessary tests; §3210(a)'s exception remains when medical emergency prevents compliance, and the separate age-result field is not newly adjudicated.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** Section 3210(a), quoted in district finding 309, excuses compliance when medical emergency prevents it. Otherwise the referring or performing physician first determines probable gestational age through inquiries and examinations/tests a prudent physician considers necessary for accurate diagnosis. The performing physician reports types of inquiries, examinations and tests used and the diagnostic basis. Section 3214(a)(11) incorporates that information; §3214(a)(5) separately records gestational age. Accepted report confidentiality excludes patient identification by name. The accepted §3214(e)(1)–(2) safeguards make them nonpublic, require a common pleas court good-cause order for law-enforcement access, and bar statistical publication identifying any physician, facility or patient. Concrete materially different administration remains challengeable.
 
@@ -305,7 +305,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Independent alternative holding:** Even assuming meaningful interference from this documentation, the State has identified review of the clinical process supporting gestational assessment as its actual justification and given reasonable evidentiary support, the bounded report is substantially related to that review, and the challengers have not carried the ultimate burden to show that a material part of the burden does not substantially advance the State's permissible objective or is substantially excessive in relation to it. The field concerns clinical work already performed, preserves confidentiality and requires no additional testing or advance permission.
 
-**Proposition-level authority for alternative holding:** Stone's opinion, joined by Blackmun, Stevens, O'Connor and Souter; these five directly adopt the complete-framework application. White, Scalia, Kennedy and Thomas join the bounded reporting permission without joining this additional ground.
+**Proposition-level authority for alternative holding:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor and Souter; these five directly adopt the complete-framework application. White, Scalia, Kennedy and Thomas join the bounded reporting permission without joining this additional ground.
 
 **Limits, remedy, transition, or precedent treatment:** Bare totals or an unexplained checkbox do not adequately perform this function. The inference that written reasons necessarily chill lawful clinical judgment does not establish invalidity here; confidentiality alone is not decisive. This ground sustains the same bounded reporting duty and changes neither the underlying treatment rule nor its culpability requirements.
 
@@ -313,7 +313,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** The notice-given and reasons-for-nonnotification components of section 3214(a)(12) are invalid and severed because they enforce or reproduce section 3209's unconstitutional disclosure condition. The independent confidential marital-status question remains, and no report or certification may restore the invalid notice obligation.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
 
 **Operative remedy or transition:** Reverse approval of both notice-compliance and nonnotification-reason fields in No. 91-744; sever them and dependent enforcement under Act 64 and Pennsylvania law, preserving independent confidential marital status.
 
@@ -326,7 +326,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3214(a)(12)'s confidential inquiry whether the patient was married is sustained and severed from its invalid notice-compliance and nonnotification-reason questions. The field supplies demographic information without requiring spousal disclosure or an explanation for withholding it.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** The accepted §3214(e)(1)–(2) safeguards make them nonpublic, require a common pleas court good-cause order for law-enforcement access, and bar statistical publication identifying any physician, facility or patient. Concrete materially different administration remains challengeable. No general governmental entitlement to intimate information is created.
 
@@ -341,7 +341,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3207(b)'s compulsory public-release condition is unconstitutional as applied to the plaintiff facilities and their covered reports. Confidential collection and otherwise lawful official access and public-expenditure disclosure remain. The cause is remanded to identify the protected reports and conform the injunction.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas would sustain public release. The 5–4 holding supplies plaintiff-specific relief, not automatic statewide facial invalidation.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas would sustain public release. The 5–4 holding supplies plaintiff-specific relief, not automatic statewide facial invalidation.
 
 **Material application:** Supported risks of harassment and withdrawal from medical-assistance participation establish meaningful interference for these plaintiffs. Receipt of funds, including for other services, does not support exposing the broader affiliation reports, so the challengers carry the ultimate burden: a material part of that burden is substantially excessive in relation to the State's accountability objective. Public expenditure and funded-service disclosure together with confidential examination are relevant evidence on that showing.
 
@@ -359,7 +359,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3214(f)'s compulsory public-release condition is unconstitutional as applied to the plaintiff facilities' covered quarterly reports on this record. Confidential submission of quarterly and trimester totals remains. Public reporting of actual State expenditures is not invalidated.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent. The judgment is 5–4.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. White, Scalia, Kennedy and Thomas dissent. The judgment is 5–4.
 
 **Material application:** Harassment and medical-assistance withdrawal risks establish meaningful interference for the plaintiffs. The challengers carry the ultimate burden: a material part of the burden of disclosing complete abortion totals is substantially excessive in relation to the State's accountability objective, which public expenditure/funded-service information combined with confidential examination serves.
 
@@ -514,7 +514,7 @@ For enforcement under §1983, see [Federal Courts: Immunities and Remedies](../H
 
 **Holding:** Montana's venue distinction satisfies equal protection as applied to Burlington, which is incorporated outside Montana and has its actual headquarters in Texas: the State may give greater weight to a resident corporation's home-county convenience while allowing plaintiffs to choose a county against this nonresident corporation. Ordinary rational-basis review permits incorporation to approximate headquarters location when the challenger has not shown that the resulting overinclusion or underinclusion makes the venue rule irrational.
 
-**Proposition-level authority:** Souter's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas; eight Justices adopt this ground. Stone concurs separately in the unanimous judgment without a formal opinion join.
+**Proposition-level authority:** Souter's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas; eight Justices adopt this ground. Stone-Zsela concurs separately in the unanimous judgment without a formal opinion join.
 
 **Material application:** Burlington is incorporated in Delaware and actually headquartered in Texas. Its principal Montana office does not have the same relationship to corporate litigation convenience as an actual home county. Incorporation provides an administrable, imperfect headquarters approximation whose mismatch Burlington has not shown irrational.
 
@@ -535,7 +535,7 @@ For enforcement under §1983, see [Federal Courts: Immunities and Remedies](../H
 
 **Independent alternative holding:** Independently, Burlington cannot obtain relief on the objection that incorporation imperfectly substitutes for actual corporate headquarters, because a rule using actual headquarters would still treat this Texas-headquartered defendant as a nonresident. The Court does not decide the equal-protection claim of a foreign corporation whose actual headquarters is in Montana.
 
-**Proposition-level authority for alternative holding:** Souter's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas; eight Justices adopt this ground. Stone concurs separately in the unanimous judgment without a formal opinion join.
+**Proposition-level authority for alternative holding:** Souter's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas; eight Justices adopt this ground. Stone-Zsela concurs separately in the unanimous judgment without a formal opinion join.
 
 **Limits, remedy, transition, or precedent treatment:** The alternative addresses this asserted defect and this Texas-headquartered challenger; it does not create a categorical rule insulating incorporation classifications or govern every facial challenge. The Montana-headquartered foreign-corporation application remains open. Correcting the alleged incorporation/headquarters mismatch would still leave Burlington a nonresident and supplies no right to transfer either action.
 
@@ -553,7 +553,7 @@ For enforcement under §1983, see [Federal Courts: Immunities and Remedies](../H
 
 **Holding:** A state officer sued in an individual capacity is a person under 42 U.S.C. §1983 even when the challenged act was undertaken through official authority, and state sovereign immunity does not independently bar a judgment payable by that officer personally. The plaintiff must still prove the officer's own violation under color of law, and the officer retains applicable personal immunities.
 
-**Proposition-level authority:** O'Connor's opinion for the Court, joined by Stone, White, Blackmun, Stevens, Scalia, Kennedy, and Souter; all eight participants.
+**Proposition-level authority:** O'Connor's opinion for the Court, joined by Stone-Zsela, White, Blackmun, Stevens, Scalia, Kennedy, and Souter; all eight participants.
 
 **Material application:** The Court of Appeals construed the damages claims as personal claims against Hafer. Her authority to discharge employees supplies the state-law connection without converting the claims into claims against Pennsylvania.
 
@@ -576,7 +576,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3206's one-parent informed-consent structure survives this facial challenge with its emergency and family-substitution provisions and an effective independent judicial route. A minor may seek court authorization without first approaching a parent; maturity, capacity and actual informed consent, or alternatively her best interests, support authorization through confidential, expedited proceedings with counsel.
 
-**Proposition-level authority:** Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas: 9 direct rationale joins including the author.
 
 **Limits and questions not reached:** Unemancipated minors under eighteen ordinarily need their own informed consent plus one parent's. Only the mother is required where the father participated in incest. If both parents are deceased or unavailable within reasonable time and manner, a guardian may consent; after divorce the custodial parent's consent suffices; if neither parent nor guardian is available within reasonable time and manner, an adult standing in place of a parent may consent. Parent/guardian considers only the child's or ward's best interests. Medical emergency excuses compliance. A minor may elect court without first requesting parental consent. Maturity/capacity plus actual consent and best interests are alternative judicial routes. Counsel is provided absent private counsel or a knowing intelligent waiver. Trial ruling is due within three business days of application; appeal ruling within five business days of filing. Proceedings and records are confidential. The separate adult-incompetence text presents no developed independent challenge here. These are the terms of §3206(a)–(f) and (h), including the provisions quoted by the Third Circuit. The statutory safeguards sustained here are not all declared constitutionally indispensable. No developed adult-incapacity claim or present failure to supply the bypass's required operation is decided. Emergency care cannot await parental or judicial proceedings.
 
@@ -596,7 +596,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Limits and questions not reached:** The district court used §3205 to interpret informed parental consent at 744 F. Supp. 1382–1384. That is a lower-court construction, not an express §3206 incorporation of every §3205 timing/delivery mechanism. Assistance may be available, not guaranteed. Paternal liability includes the father who offered to pay for abortion; “In the case of rape, this information may be omitted.” This permission has no law-enforcement reporting condition and does not guarantee collection. Materials are furnished if chosen, without required acceptance, reading or ideological assent. The §3206 emergency, incest, unavailability, custody and bypass terms remain as stated in the preceding holding.
 
-Under the Court's separately counted five-Justice waiting and exclusive-delivery holdings, those invalid requirements cannot survive through incorporation into parental consent. This conforming consequence does not add the dissenters from those judgments to their rationale coalitions. The parental-content holding creates no additional parental timing, speaker or attendance obligation. Stone concurs in the judgment only; Blackmun opposes mandatory ancillary content. The seven-Justice rationale does not import the separate waiting or exclusive-delivery conditions into §3206. Materials remain optional; assistance and collection are not guaranteed. Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception.
+Under the Court's separately counted five-Justice waiting and exclusive-delivery holdings, those invalid requirements cannot survive through incorporation into parental consent. This conforming consequence does not add the dissenters from those judgments to their rationale coalitions. The parental-content holding creates no additional parental timing, speaker or attendance obligation. Stone-Zsela concurs in the judgment only; Blackmun opposes mandatory ancillary content. The seven-Justice rationale does not import the separate waiting or exclusive-delivery conditions into §3206. Materials remain optional; assistance and collection are not guaranteed. Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception.
 
 **Operative remedy or transition:** The incorporated accurate ancillary content is sustained. Invalid waiting and exclusive-speaker conditions cannot survive through incorporation, on their separately counted five-Justice judgments; no additional parent-specific visit is created.
 
@@ -642,7 +642,7 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 
 **Independent alternative holding:** The pleaded municipal failures to train, warn and equip sewer workers against known hazards do not constitute arbitrary or conscience-shocking deprivation under substantive due process in this voluntary-employment setting. Even assuming the Texas safety statute creates the asserted duties and a protected liberty interest, breach alone does not establish that distinct substantive constitutional wrong.
 
-**Proposition-level authority for alternative holding:** Part C of Stevens’s opinion, joined by White, Blackmun, O’Connor, Scalia, Kennedy, Souter and Thomas; eight Justices control this alternative rejection. Stone’s agreement in the judgment does not join Part C.
+**Proposition-level authority for alternative holding:** Part C of Stevens’s opinion, joined by White, Blackmun, O’Connor, Scalia, Kennedy, Souter and Thomas; eight Justices control this alternative rejection. Stone-Zsela’s agreement in the judgment does not join Part C.
 
 **Limits, remedy, transition, or precedent treatment:** No deliberate bodily injury or direction knowingly sending Collins into a dangerous sewer is alleged. The public-program rationale recognizes competing social, political and economic choices as a legal presumption; it is not a finding that the city acted responsibly or that its budget justified these omissions. The alternative independently supports affirmance without deciding state remedies or a different affirmative-injury claim. *Rochin v. California*, 342 U.S. 165, is distinguished from these protective omissions. *Bishop*, 426 U.S. 341, and *Daniels*, 474 U.S. 327, preserve the distinction between state employment or tort duties and substantive constitutional arbitrariness. *Harrah Independent School District v. Martin*, 440 U.S. 194, distinguishes an assumed state-created interest from arbitrary deprivation.
 
@@ -657,7 +657,7 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 
 **Holding:** A nontrivial beating inflicted maliciously and without disciplinary justification on a restrained convicted prisoner violates the Eighth Amendment even when the resulting physical injuries are limited, where the established conduct satisfies even *Whitley*’s demanding malicious-and-sadistic inquiry. Injury remains relevant evidence and bears on compensation; accidental harm or a merely technical battery is not enough.
 
-**Proposition-level authority:** Part A of O’Connor’s opinion, joined by Stone, White, Stevens, Kennedy and Souter; six Justices adopt this rule and its application. Blackmun’s concurrence in the judgment is not counted as a join. O’Connor’s Part B, joined by White, Kennedy and Souter, has only four votes for extending *Whitley* to every prison excessive-force claim. No *Marks* aggregation supplies that universal rule.
+**Proposition-level authority:** Part A of O’Connor’s opinion, joined by Stone-Zsela, White, Stevens, Kennedy and Souter; six Justices adopt this rule and its application. Blackmun’s concurrence in the judgment is not counted as a join. O’Connor’s Part B, joined by White, Kennedy and Souter, has only four votes for extending *Whitley* to every prison excessive-force claim. No *Marks* aggregation supplies that universal rule.
 
 **Current-force modification:** *Wilkins v. Gaddy* extends the injury rule to screening an unrestrained prisoner’s specific allegations of a gratuitous, nontrivial beating. Modest injury alone cannot defeat that pleading. Injury remains evidence of force, purpose and damages. The mental-state standard for every use of prison force and the general treatment of isolated, unauthorized abuse remain open.
 
@@ -667,7 +667,7 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 
 **Operative remedy or transition:** Reverse and remand to the Fifth Circuit for further disposition consistent with the undisturbed findings and without its significant-injury bar. No increase above the existing $800 award, immunity ruling or prison-management injunction is ordered.
 
-**Material judgment:** Reversal and remand, 7–2: Stone, White, Blackmun, Stevens, O’Connor, Kennedy and Souter; Scalia and Thomas dissent.
+**Material judgment:** Reversal and remand, 7–2: Stone-Zsela, White, Blackmun, Stevens, O’Connor, Kennedy and Souter; Scalia and Thomas dissent.
 
 **Treatment of earlier authority:** *Whitley v. Albers*, 475 U.S. 312, is applied as a sufficient ground on these findings; its disturbance rule is not extended universally. *Wilson v. Seiter*, 501 U.S. 294, is distinguished: its objective-deprivation requirement does not become a significant-injury floor for this beating. *Estelle v. Gamble*, 429 U.S. 97, supplies the prohibition of unnecessary and wanton pain while retaining the distinct serious-medical-need and deliberate-indifference requirements.
 
@@ -677,7 +677,7 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 
 **Holding:** The undisturbed finding of supervisory condonation and the limits of the granted question prevent affirmance on an assumed characterization of this beating as an isolated, unauthorized assault.
 
-**Proposition-level authority:** Part C of O’Connor’s opinion, joined by Stone, White, Stevens, Kennedy and Souter; six-Justice case-specific rejection of the alternative ground.
+**Proposition-level authority:** Part C of O’Connor’s opinion, joined by Stone-Zsela, White, Stevens, Kennedy and Souter; six-Justice case-specific rejection of the alternative ground.
 
 **Limits and questions not reached:** The Court announces no general definition of punishment or general rule governing isolated, unauthorized conduct.
 
@@ -778,7 +778,7 @@ For the scope of the injunction, see [Federal Courts: Immunities and Remedies](.
 
 **Holding:** When the State concedes that an insanity acquittee is no longer mentally ill, it may not continue his psychiatric confinement under the existing insanity-acquittee authority solely because he cannot prove that he will be harmless. The original acquittal supports neither a suspended criminal sentence nor indefinite psychiatric custody after its illness predicate disappears.
 
-**Proposition-level authority:** White's Part II-A, joined by Stone, Blackmun, Stevens, O'Connor and Souter: six of nine participating Justices adopt this proposition and application.
+**Proposition-level authority:** White's Part II-A, joined by Stone-Zsela, Blackmun, Stevens, O'Connor and Souter: six of nine participating Justices adopt this proposition and application.
 
 **Material application:** The conceded absence of present mental illness is not cured by antisocial personality or a doctor’s inability to guarantee safety. An insanity acquittal is not a conviction authorizing punishment.
 
@@ -796,7 +796,7 @@ For the scope of the injunction, see [Federal Courts: Immunities and Remedies](.
 
 **Holding:** Once the insanity-acquittal basis for holding Foucha as a mental patient has ended, Louisiana cannot preserve that psychiatric custody without constitutionally adequate proceedings establishing the grounds required for it. If the State invokes ordinary civil commitment, it must establish current mental illness and dangerousness by clear and convincing evidence; additional procedure cannot supply an absent substantive ground.
 
-**Proposition-level authority:** White's Part II-B, joined by Blackmun, Stevens, O'Connor and Souter: five of nine participating Justices adopt this independently sufficient ground. Stone does not join this section's separate Vitek-based procedural characterization.
+**Proposition-level authority:** White's Part II-B, joined by Blackmun, Stevens, O'Connor and Souter: five of nine participating Justices adopt this independently sufficient ground. Stone-Zsela does not join this section's separate Vitek-based procedural characterization.
 
 **Material application:** A counseled hearing about danger alone cannot supply the absent illness predicate. Ordinary civil commitment requires clear and convincing proof of present illness and dangerousness.
 
@@ -815,7 +815,7 @@ For the scope of the injunction, see [Federal Courts: Immunities and Remedies](.
 
 **Holding:** Louisiana's scheme permitting indefinite psychiatric confinement of a no-longer-mentally-ill acquittee because he has not proved nondangerousness violates due process. A legitimate preventive purpose and periodic review do not cure the absence of a carefully limited substantive authority; the Court leaves materially narrower preventive regimes undecided.
 
-**Proposition-level authority:** White's Part II-C, joined by Stone, Blackmun, Stevens, O'Connor and Souter: six of nine participating Justices adopt this independently sufficient rejection of Louisiana's asserted alternative preventive justification. The holding adopts no new general scrutiny tier or universal dangerousness proof standard.
+**Proposition-level authority:** White's Part II-C, joined by Stone-Zsela, Blackmun, Stevens, O'Connor and Souter: six of nine participating Justices adopt this independently sufficient rejection of Louisiana's asserted alternative preventive justification. The holding adopts no new general scrutiny tier or universal dangerousness proof standard.
 
 **Material application:** Periodic review does not cure an indefinite scheme without carefully limited substantive authority. Salerno’s focused pretrial regime does not justify this post-acquittal confinement.
 
@@ -900,7 +900,7 @@ Section 4247(d) supplies counsel, appointed when financially necessary, and oppo
 
 **Holding:** Qualified immunity from a claim of arrest without probable cause is a legal question for the judge under ordinary summary-judgment constraints. The court must determine whether a reasonable officer could believe the arrest lawful on the supported nonmovant version of the complete contemporaneous record; choosing the “more reasonable” interpretation is not the test, and a generalized security concern alone does not establish a reasonable belief that the offense's elements were satisfied.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, O'Connor, Kennedy, and Souter; these five Justices supply the controlling majority of the eight participants.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, O'Connor, Kennedy, and Souter; these five Justices supply the controlling majority of the eight participants.
 
 **Material application:** The agents could consider assassination references, a reported gesture, oral statements, the confusing interview, and refusal to elaborate. They also had the letter's repeated attribution of the supposed plot to an outside group, bearing on whether Bryant communicated a serious threat under §871 or reported an imagined danger. The Ninth Circuit's comparison of the relative reasonableness of interpretations and its general assignment of legal immunity to a jury were erroneous.
 
@@ -908,7 +908,7 @@ Section 4247(d) supplies counsel, appointed when financially necessary, and oppo
 
 **Operative remedy or transition:** The judgment is vacated and the case remanded. The remand court must specify any supported dispute over material historical facts and decide immunity promptly under the correct standard.
 
-**Material judgment:** Stone, Blackmun, O'Connor, Kennedy, and Souter (five) vote to vacate and remand for open determination under the foregoing legal standard. White agrees with vacatur but would direct immunity, as separately stated; Scalia would reverse and direct immunity, and Stevens would affirm. The vacatur disposition is 6–2; only the five direct joins control the open-remand rationale. No immunity or liability determination is entered by the Court.
+**Material judgment:** Stone-Zsela, Blackmun, O'Connor, Kennedy, and Souter (five) vote to vacate and remand for open determination under the foregoing legal standard. White agrees with vacatur but would direct immunity, as separately stated; Scalia would reverse and direct immunity, and Stevens would affirm. The vacatur disposition is 6–2; only the five direct joins control the open-remand rationale. No immunity or liability determination is entered by the Court.
 
 **Treatment of earlier authority:** Harlow, Anderson v. Creighton, and Malley supply protection for reasonable mistakes and early judicial resolution when supported facts permit it. Watts supplies the contextual distinction between a true threat and protected expression. Mitchell, Beck, and Liberty Lobby are applied and preserved. No qualified-immunity rule is revised.
 
@@ -971,7 +971,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Before viability, the patient retains the right to decide whether to continue a pregnancy without proving medical necessity or obtaining official approval of her reasons; the State may not prohibit that protected choice, give another person effective control over it, or prevent timely care necessary for life or health. After viability the State may prohibit abortion only with the required life-and-health protection, while competent practice, genuinely informed consent, safety and lawful administration remain regulable within these boundaries.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
 
 **Limits and questions not reached:** Viability is individualized and medically supported; no fixed week or conclusive calendar presumption is adopted. Necessary care includes relevant physical and mental health and cannot await imminent death or catastrophic deterioration. Clinical appropriateness concerns safe and suitable treatment, not official approval of the patient's reasons. The holding does not decide constitutional fetal personhood, general public funding, conscience claims, every postviability restriction or admission of a particular drug.
 
@@ -1000,7 +1000,7 @@ The adopted inquiry has the following complete operative scope:
 5. Protect clinical judgment and truthful communication. Assess medical reasons against competent evidence, accepted standards, individual circumstances and substantial contrary evidence. Substantial professional agreement has serious evidentiary weight but no association holds a veto; neither a bare clinical assertion nor unsupported official preference is conclusive. Necessary care must remain timely, without an unnecessary committee veto or documentation used as prior permission. Duties must be definite and applicable culpability requirements respected; reasonable later professional disagreement alone does not establish every element of an offense. Fraud, malpractice and misconduct remain enforceable. Required medical information must be accurate, nonmisleading and material. Concise factual assistance notices need not entail ideological assent; clinicians may explain limitations and correct misinformation. Accurate content does not itself justify burdensome timing, delivery or certification. Analyze useful confidential records separately from public disclosure and enforcement of invalid conditions.
 6. Identify the particular violation and tailor relief. Preserve independently lawful requirements under severability law and address dependent certifications, reports and sanctions expressly. Another patient's ability to comply does not defeat an individual claim. Broader relief requires a corresponding showing. An indivisible mandatory condition may be invalidated when its ordinary operation causes demonstrated meaningful interference that fails the applicable protection; voluntary compliance in some cases alone does not justify compulsion. Otherwise limit relief to proved applications or groups. This qualification of a strict no-valid-applications approach does not dispense with causation, scope or justification analysis. Cumulative-burden relief addresses the challenged contribution, not all existing regulation. Replacement of the timetable neither dissolves injunctions nor authorizes every challenged duty.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author.
 
 **Limits and questions not reached:** This is a direct five-Justice rule; no Marks synthesis or addition of Kennedy's separate approach is required. An independent numerical facial-review threshold is not adopted. The spousal-notice holding supplies its distinct provision-specific affected-group analysis.
 
@@ -1017,7 +1017,7 @@ The adopted inquiry has the following complete operative scope:
 
 **Holding:** Roe's protected reproductive liberty, viability boundary and necessary life-and-health protection are retained because renewed disagreement with the constitutional judgment supplies no sufficient justification for withdrawing that settled protection. The Court may distinguish or alter a separable regulatory rule for a demonstrated legal reason, but such treatment does not silently overrule the liberty that the rule implements.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
 
 **Limits and questions not reached:** The constitutional foundation, each regulatory proposition and each coalition remain distinct. Changed membership, continuing disagreement or criticism of one regulatory implementation does not silently withdraw the protected liberty. No wholesale overruling of Akron or Thornburgh follows; their actual treatment appears with the affected duties.
 
@@ -1034,7 +1034,7 @@ The adopted inquiry has the following complete operative scope:
 
 **Holding:** The independent trimester timetable is displaced together with adoption of the complete six-step replacement. Five Justices adopt that integrated holding. All nine reject continuation of the former timetable in result, but the other four do not join the replacement standard.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. The separate result of rejecting the former timetable has nine supporters; only these five adopt its integrated replacement.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Souter: 5 direct rationale joins including the author. The separate result of rejecting the former timetable has nine supporters; only these five adopt its integrated replacement.
 
 **Material application:** The former first-trimester reservation of decision and effectuation to patient and physician and the later health-regulation timing rule are displaced. The viability boundary and necessary-care protection remain. Gestational age may substantiate a particular safety duty when evidence links it to medical risk, but crossing a trimester boundary does not independently change the previability standard.
 
@@ -1057,7 +1057,7 @@ The adopted inquiry has the following complete operative scope:
 
 **Holding:** A court may withdraw supervision from a completed part of a school-desegregation decree while retaining jurisdiction and supervision elsewhere only after the district shows full and satisfactory compliance and elimination of the relevant vestiges to the extent practicable. The court must assess demonstrated good faith toward the whole decree and whether retaining control is necessary or practicable to achieve compliance elsewhere; release may not obstruct the remaining remedy.
 
-**Proposition-level authority:** Stone, joined by White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter: all eight participating Justices support this limited rule.
+**Proposition-level authority:** Stone-Zsela, joined by White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter: all eight participating Justices support this limited rule.
 
 **Limits and questions not reached:** The district bears the release showing; good faith must be demonstrated through conduct toward the whole decree. Whether retained control is necessary or practicable to achieve compliance elsewhere is part of the inquiry, beyond a bare no-obstruction test. Jurisdiction and active authority over remaining violations continue.
 
@@ -1075,7 +1075,7 @@ The adopted inquiry has the following complete operative scope:
 
 **Holding:** The district bears the burden of showing that imbalance for which it disclaims remedial responsibility is not traceable to the constitutional violation; genuinely independent demographic change does not require perpetual racial balancing. Existing factual findings receive clear-error review, but findings on one question do not decide unexamined causal or remedial connections; the remand must resolve properly open issues and define the obligations released and retained.
 
-**Proposition-level authority:** Stone, joined by White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter: eight votes; the separate opinions’ disputed factual applications are outside this holding.
+**Proposition-level authority:** Stone-Zsela, joined by White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter: eight votes; the separate opinions’ disputed factual applications are outside this holding.
 
 **Limits and questions not reached:** Neither racial imbalance alone nor demographic movement automatically establishes a violation or completed remedy. Properly settled factual findings receive clear-error review; unexamined causal or remedial links remain open. No majority adopts the separate writings’ disputed factual applications or a revised causation presumption.
 
@@ -1127,7 +1127,7 @@ The State and district’s respective responsibilities must be assessed separate
 
 **Holding:** Private litigants who invoke state replevin, garnishment, or attachment procedures do not receive the objective immunity from suit recognized in Harlow merely because their qualifying joint action may be attributable to the State under §1983. Whether such defendants have a distinct good-faith or probable-cause defense, whether the plaintiff bears additional elements, and the allocation of any such burden remain undecided.
 
-**Proposition-level authority:** O'Connor's opinion for the Court, joined in full by White, Blackmun, Stevens, Scalia and Kennedy: six of nine participating Justices adopt the proposition covering replevin, garnishment and attachment. Stone joins the opinion only as applied to private litigants invoking state replevin machinery, including its stated reservations; seven adopt that narrower proposition. He takes no position on its extension to the other procedures. Souter and Thomas dissent. The six full joins suffice for the broader rule; no fractured-decision analysis is required.
+**Proposition-level authority:** O'Connor's opinion for the Court, joined in full by White, Blackmun, Stevens, Scalia and Kennedy: six of nine participating Justices adopt the proposition covering replevin, garnishment and attachment. Stone-Zsela joins the opinion only as applied to private litigants invoking state replevin machinery, including its stated reservations; seven adopt that narrower proposition. He takes no position on its extension to the other procedures. Souter and Thomas dissent. The six full joins suffice for the broader rule; no fractured-decision analysis is required.
 
 **Material application:** Private commercial use of compulsory process and representation in that use do not establish a public office whose discretionary performance needs immunity from litigation. Attribution under Lugar and eligibility for Harlow immunity remain separate.
 
@@ -1181,7 +1181,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** Section 3209 is invalid because its compulsory notice and certification condition gives spouses practical control over protected previability decisions for a large fraction of the independently defined women whom it requires to disclose against their wishes; voluntary consultation does not cure that operation. Its exceptions do not adequately protect that group, so the notice requirement and dependent enforcement are severed and enjoined; no general numerical facial-review formula is adopted.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, O'Connor, Kennedy, Souter: 6 direct rationale joins including the author.
 
 **Material application:** For the five framework Justices an established substantial obstacle independently ends justification. Kennedy joins the notice-specific effective-control and affected-group rationale but not the complete framework. No compelling-interest assertion rescues that obstacle and no universal numerical facial formula follows.
 
@@ -1207,7 +1207,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** When a cognizable federal statutory cause of action exists, courts may award appropriate relief absent clear congressional direction limiting it; recognizing that remedy does not create a new cause of action. In Title IX’s established private action, compensatory damages are available for proved intentional discrimination, subject to proof of recipient responsibility, causation and compensable loss.
 
-**Proposition-level authority:** White’s opinion, joined by Stone, Blackmun, Stevens, O’Connor, Kennedy and Souter; seven Justices control the remedial rule and application. Scalia and Thomas concur only in the judgment on a narrower statutory ground.
+**Proposition-level authority:** White’s opinion, joined by Stone-Zsela, Blackmun, Stevens, O’Connor, Kennedy and Souter; seven Justices control the remedial rule and application. Scalia and Thomas concur only in the judgment on a narrower statutory ground.
 
 **Material application:** Franklin’s allegations concern completed sexual harassment and abuse while attending a federally funded school, with alleged official knowledge and inaction. After her departure, backpay and prospective student relief could not compensate the pleaded injury. Congress’s 1986 reference to legal and equitable remedies and subsequent preservation of private enforcement supply no direction barring compensation.
 
@@ -1223,7 +1223,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Holding:** The Spending Clause notice principle does not categorically bar compensatory relief for an intentional violation of Title IX’s express prohibition of sex discrimination within its established private action. Ambiguous funding conditions, unintentional effects and the separate requirements for attributing misconduct to a recipient are not resolved.
 
-**Proposition-level authority:** White’s opinion, joined by Stone, Blackmun, Stevens, O’Connor, Kennedy and Souter; seven Justices reject the separate funding-notice ground for dismissal.
+**Proposition-level authority:** White’s opinion, joined by Stone-Zsela, Blackmun, Stevens, O’Connor, Kennedy and Souter; seven Justices reject the separate funding-notice ground for dismissal.
 
 **Material application:** The enacted nondiscrimination condition and established private action defeat a categorical notice objection to compensation for the pleaded intentional discrimination. This conclusion does not establish when the school is responsible for the teacher’s conduct.
 
@@ -1244,7 +1244,7 @@ For the school-supervision holding applied here, see Freeman v. Pitts, March 31,
 
 **Holding:** A State that maintained a legally segregated university system does not discharge its affirmative dismantlement duty merely by adopting good-faith, facially neutral policies. It must eliminate policies traceable to that system that continue to foster segregation when their effects can practicably be removed consistently with sound educational practices; the established duty does not require fresh discriminatory intent for each such remnant, and current racial imbalance alone is insufficient.
 
-**Proposition-level authority:** White's opinion of the Court, joined by Stone, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia does not join the system-wide rule.
+**Proposition-level authority:** White's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia does not join the system-wide rule.
 
 **Limits and questions not reached:** Current racial imbalance alone is insufficient. New policies unconnected to the established dual system remain subject to ordinary equal-protection analysis. No general Title VI disparate-impact cause or heightened proof quantum is created.
 
@@ -1263,7 +1263,7 @@ For the school-supervision holding applied here, see Freeman v. Pitts, March 31,
 
 **Holding:** The State bears the burden of demonstrating that it has dismantled its established dual system; a court may not shift that burden to plaintiffs by demanding that they disprove discharge. The court must examine the current effects and practical alternatives of challenged inherited policies, including their interaction, and must tie any remedy to the violation rather than infer liability or relief from racial identifiability alone.
 
-**Proposition-level authority:** White's opinion of the Court, joined by Stone, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia does not join the system-wide rule.
+**Proposition-level authority:** White's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia does not join the system-wide rule.
 
 **Treatment of earlier authority:**
 
@@ -1277,7 +1277,7 @@ For the school-supervision holding applied here, see Freeman v. Pitts, March 31,
 
 **Holding:** Where present admissions requirements derive from deliberately exclusionary criteria and continue segregative effects, the State cannot establish dismantlement merely by attributing their later retention to neutral educational purposes. On this record it must adequately justify the differential thresholds and ACT-only method under the continuing-duty standard or replace the unjustified, practicably removable remnants; the Court does not invalidate every use of the ACT or prescribe a substitute score.
 
-**Proposition-level authority:** White's opinion of the Court, joined by Stone, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia agrees only with further admissions review on a distinct ground and does not supply a ninth rationale join.
+**Proposition-level authority:** White's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia agrees only with further admissions review on a distinct ground and does not supply a ninth rationale join.
 
 **Treatment of earlier authority:**
 
@@ -1289,7 +1289,7 @@ For the school-supervision holding applied here, see Freeman v. Pitts, March 31,
 
 **Holding:** The corrected inquiry must examine unnecessary program duplication, inherited mission assignments, continued institutional organization, and other properly challenged features including affected funding, with their combined segregative effects and educational justifications. Neither racial identifiability nor fiscal inefficiency alone requires closing or merging a university, and improved funding alone cannot establish dismantlement while unlawful barriers remain.
 
-**Proposition-level authority:** White's opinion of the Court, joined by Stone, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia does not join the system-wide rule.
+**Proposition-level authority:** White's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices adopt this proposition. Scalia does not join the system-wide rule.
 
 **Limits and questions not reached:** Additional funding merely to preserve publicly financed separate enclaves is not an entitlement; funding required for actual dismantlement remains for remedial findings. Racial identifiability and fiscal inefficiency alone do not require closure or merger.
 
@@ -1927,7 +1927,7 @@ For the effect of the evidentiary tie on the parents’ tuition claim in this ca
 
 **Holding:** The State may not strike a prospective juror because of sex or the assumption that sex itself predicts competence or impartiality. Under the equal-protection requirement that a sex classification substantially serve an important governmental objective, a generalized prediction that men will favor the alleged father does not justify this exclusion; genuine individual, sex-neutral reasons remain available.
 
-**Proposition-level authority:** Blackmun’s Opinion of the Court, joined by Stone, Stevens, O’Connor, Souter and Ginsburg; six Justices adopt the rule and explanation. Kennedy concurs in the judgment and independently supports the operative prohibition on individual-right grounds.
+**Proposition-level authority:** Blackmun’s Opinion of the Court, joined by Stone-Zsela, Stevens, O’Connor, Souter and Ginsburg; six Justices adopt the rule and explanation. Kennedy concurs in the judgment and independently supports the operative prohibition on individual-right grounds.
 
 **Treatment of earlier authority:**
 
@@ -2513,6 +2513,46 @@ For the appellate prejudice inquiry in *Kingsley*, No. 14-6368, June 22, 2015, s
 **Operative remedy or transition:** Affirmed, 6–3, leaving the Fifth Circuit’s reversal of the liability judgment and its remand in force. Under the 2013 HUD rule applicable there, ICP must first prove that Texas’s identified practice caused or predictably will cause a discriminatory effect. Texas must then prove the practice necessary to a substantial, legitimate, nondiscriminatory interest. ICP can still prevail by proving a less discriminatory alternative that serves that interest. The district court must decide liability and any relief on that record.
 
 **Treatment of earlier authority:** *Griggs* and *Smith* support reading consequences-oriented language to reach the effect of a particular practice. *Meacham* allocates proof on an age-statute defense specific to that law. *Ricci* distinguishes removing an identified barrier from adjusting outcomes by race. *Cuyahoga Falls* requires intent for the constitutional claim and did not decide the withdrawn statutory claim.
+
+### Municipal injuries and directness of loss under the Fair Housing Act
+
+#### Bank of America Corp. v. City of Miami — municipal eligibility in both cases and proximate cause in Bank of America
+
+**Docket or dockets:** Nos. 15-1111 and 15-1112.
+**Decided:** May 1, 2017.
+**Companion or consolidated matters:** *Wells Fargo & Co. v. City of Miami*, No. 15-1112, consolidated for argument. Both grants cover statutory eligibility. Only No. 15-1111 presents proximate cause.
+
+See also [standing and the separate statutory inquiries in both cases](../HOLDINGS.md#municipal-standing-to-recover-losses-from-discriminatory-lending) under Federal Courts: Justiciability and [the separate basis for remand in Wells Fargo](../HOLDINGS.md#reconsideration-of-a-companion-judgment-resting-on-foreseeability) under Federal Courts, *Bank of America Corp. v. City of Miami* and *Wells Fargo & Co. v. City of Miami*, Nos. 15-1111 and 15-1112, May 1, 2017.
+
+##### Which municipal interests does the Fair Housing Act protect?
+
+**Holding:** Under 42 U.S.C. §§3602(d), (f) and (i) and 3613(a)(1)(A), a municipality qualifies as an aggrieved person when it alleges that discriminatory housing practices disrupted the integrated neighborhoods it works to maintain, eroding its tax base and increasing its service costs. An incidental budget effect without that connection to fair housing is insufficient.
+
+**Proposition-level authority:** Justice Kruger’s Part II, joined in both cases by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** The Act includes municipal corporations among persons and covers claimed injury from a discriminatory housing practice or a belief that such injury is imminent. Miami invokes §§3604 and 3605 for its own losses although the alleged discrimination fell on borrowers.
+
+**Treatment of earlier authority:** *Trafficante* recognizes loss of the benefits of integration through discrimination against others. *Gladstone* recognized neighborhood and revenue injury for standing but reserved municipal suit under the former private-person provision. Congress expressly authorized aggrieved persons to sue in 1988.
+
+##### How closely must each compensable loss follow from a discriminatory practice in No. 15-1111?
+
+**Holding:** Recovery under §3613(c)(1) requires actual causation and a sufficiently direct relation between the practice and each loss. Foreseeability alone is insufficient. An intermediary may transmit the harm directly or independently produce further harm. Counting intervening steps cannot decide which occurred.
+
+**Proposition-level authority:** Justice Kruger’s Part III, unanimous.
+
+**Treatment of earlier authority:** *Meyer* supplies the common-law background while retaining its agency rule. *Lexmark* illustrates direct loss through a linked transaction. *Holmes* identifies problems of attribution, overlapping recovery and more immediate claimants without imposing extra pleading elements. *Anza* illustrates independent intervening choices, *Bridge* direct injury through another’s response and *Hemi Group* direct impairment of a specific means of tax collection. Their statutory elements do not govern here.
+
+##### How must the Bank of America allegations and proposed amendments be assessed?
+
+**Holding:** Apply directness separately to each permissible theory of loss. A statistical estimate of excess harm may aid attribution but cannot establish the required legal connection by itself. A claim based on discriminatory effects must independently connect the housing effect to an identified practice under the bank’s control.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** For taxes, examine defaults, borrower choices, foreclosures, market changes and assessments through to receipts. Miami alleges erosion of the tax base rather than impaired collection of debts already due as in *Hemi Group*. For services, trace vacancies to incidents and additional costs of policing, fire protection or code enforcement, separating ordinary spending and discretionary allocations. Neither Miami’s exclusive ownership of the losses nor the presence of intervening decisions resolves directness.
+
+**Treatment of earlier authority:** Under *Inclusive Communities*, an unjustified practice must make housing unavailable because of race, including by perpetuating segregation under §3604(a), or cause racial discrimination in the availability, terms or conditions of a covered transaction under §3605(a). Imbalance alone fails. Whether liability rests on effects or intent, damages require their own causal showing.
+
+**Operative remedy or transition:** Vacate the Eleventh Circuit’s decisions reviving the federal claim and allowing amendment. Remand for application of the directness requirement under ordinary pleading rules. Proof of any model and attributable loss comes later if the claim survives.
 
 ### Governmental racial classifications
 
@@ -5000,6 +5040,41 @@ See also relief for denial of marriage licenses and recognition in [Federal Cour
 
 **Treatment of earlier authority:** *Hicks v. Miranda* accords summary merits dismissals precedential force subject to doctrinal developments. *Mandel v. Bradley* limits their reach to issues necessarily decided. The intervening marriage decisions and *Shahar* displaced the premises for retaining *Baker* on licensing.
 
+### Recognition of a marriage on birth records after donor insemination
+
+#### Pavan v. Smith — equal spousal entries and relief for the two couples
+
+**Docket or dockets:** No. 16-992.
+**Decided:** June 26, 2017.
+
+See [review of the dispute over the continuing legal effect of the entries](../HOLDINGS.md#review-of-a-state-judgment-withdrawing-recognition-on-birth-records) under Federal Courts: Justiciability, *Pavan v. Smith*, No. 16-992, June 26, 2017.
+
+##### Must Arkansas give the birth mother’s wife the same right to a second-parent entry as a husband on equivalent facts?
+
+**Holding:** When marriage entitles a husband to a birth entry even without biological parentage, equal protection requires the same treatment for a wife on equivalent facts. Denial because the spouses are of the same sex expressly classifies by sexual orientation. The State must show that the distinction substantially advances a genuine, important objective even without proof of hostility. Independently justified neutral conditions, including any otherwise applicable written-consent requirement, remain enforceable equally.
+
+**Proposition-level authority:** Part II of the Court’s per curiam opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Independent alternative holding:** Fourteenth Amendment liberty independently bars categorical denial of a civil incident of a lawful out-of-state marriage because the spouses are of the same sex. The spousal birth entry is such an incident.
+
+**Proposition-level authority for alternative holding:** Part III of the Court’s per curiam opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Both marriages were lawful where celebrated. Arkansas lists a husband under §20-18-401 after anonymous donor insemination because §9-10-201(a) recognizes him as a legal parent upon written consent. He lacks a genetic connection just as the wife does. Refusing the wife an entry on equivalent facts cannot improve genetic accuracy.
+
+**Limits and questions not reached:** No trial-court decision preserved a challenge to the constitutionality of §9-10-201. Independent parentage disputes lay outside the registration question.
+
+**Treatment of earlier authority:** Part II of *Obergefell* governs equal recognition and Part IV separately protects continued marital status and its incidents. *Shahar* requires intermediate scrutiny of the actual distinction.
+
+##### What relief must the Arkansas courts provide for the Jacobses and Pavans?
+
+**Holding:** Relief must secure legally effective spousal entries for the two couples on the same terms as for husbands. The responsible official must make, correct or maintain the entries within his authority, preserving effective amendments already made.
+
+**Proposition-level authority:** Part IV of the Court’s per curiam opinion, joined by the same eight Justices as Part II.
+
+**Operative remedy or transition:** The Court summarily reversed in part and remanded, 8–1. The Arkansas courts must declare the couples’ right to equal treatment, verify each record’s current form and legal effect before requiring further paperwork and direct the Director to cure any remaining omission. The broader decree concerning §§20-18-401 and 20-18-406 is not reinstated. The dismissals of the children’s claims and the judgment as to Kassel and Scott stand.
+
+**Treatment of earlier authority:** Part V of *Obergefell* supplies the rule of relief through the officials responsible for the plaintiffs’ records.
+
 ### Arrest force and qualified immunity
 
 #### Smith v. Mattox
@@ -5128,7 +5203,7 @@ For this case’s other questions, see Criminal Procedure (The challenged notifi
 
 **Holding:** Independently operable provisions and applications must receive Ohio’s state-law severability analysis; invalidity of one command does not itself eliminate the Act. The lower court must conform relief to the affirmed necessary-care protection, determine the unresolved applications and dependent duties separately, and promptly decide interim protection under ordinary equitable standards without automatic blanket enforcement or permanent blanket invalidation.
 
-**Proposition-level authority:** Part V.A’s ordinary severability principles receive all eight Associates’ direct joins. Part V.B’s full remaining mandate receives Souter, Stevens, O’Connor, Ginsburg and Breyer; Part III.B separately supplies the six-Justice health-linked construction directions. Stone’s decision to leave precise relief and severability below does not add a join in these particular analyses.
+**Proposition-level authority:** Part V.A’s ordinary severability principles receive all eight Associates’ direct joins. Part V.B’s full remaining mandate receives Souter, Stevens, O’Connor, Ginsburg and Breyer; Part III.B separately supplies the six-Justice health-linked construction directions. Stone-Zsela’s decision to leave precise relief and severability below does not add a join in these particular analyses.
 
 **Limits and questions not reached:** Ohio §1.50, Geiger and Maurer require independent operation, fidelity to legislative intent and no judicial insertion or fundamental disruption. Viability testing begins at week twenty-two subject to its emergency exception; the week-twenty-four presumption is rebuttable and is no fixed constitutional boundary. Certifications, facility requirements, method selection, second-physician presence and dependent sanctions require their own treatment; no whole-Act validation or invalidation follows.
 
@@ -8287,6 +8362,25 @@ For Tuan Anh Nguyen v. INS, June 11, 2001, No. 99-2071, on severance, the former
 
 **Treatment of earlier authority:** *United States v. Virginia* and *Tuan Anh Nguyen v. INS* require a substantial fit between a sex classification and its actual objective. *Clark v. Jeter* requires substantial fit for a classification burdening children of unmarried parents. *Fiallo v. Bell* concerned admission preferences rather than recognition of existing citizenship.
 
+### Unequal years of presence for citizenship at birth
+
+#### Sessions v. Morales-Santana — the equal protection limit on parental presence periods
+
+**Docket or dockets:** No. 15-1191.
+**Decided:** June 12, 2017.
+
+See [the son’s right to assert both equality claims](../HOLDINGS.md#standing-to-challenge-unequal-presence-periods-for-citizenship) under Federal Courts: Justiciability and [the surviving presence periods and disposition of the nationality claim](../HOLDINGS.md#citizenship-after-severance-of-the-maternal-presence-exception) under Immigration, *Sessions v. Morales-Santana*, No. 15-1191, June 12, 2017.
+
+##### May Congress require longer prebirth presence of an unmarried citizen father than of an unmarried citizen mother?
+
+**Holding:** The Fifth Amendment requires an exceedingly persuasive showing that a sex distinction in the period of prebirth physical presence substantially serves a genuine important objective. The preference in 8 U.S.C. §1409(c) for one continuous year for an unmarried citizen mother over the longer general period for an unmarried citizen father fails demanding intermediate scrutiny.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger. These eight affirmed the equality determination, 8–0. Thomas declined the issue.
+
+**Material application:** Certainty of maternity bears on proof of parentage. It cannot explain why a mother transmits attachment in one year while a father needed ten, including five after fourteen. Paternity was settled. Assumptions about child care or competing allegiance could not support the distinction. The exception reaches children able to acquire another nationality while omitting children of fathers exposed to statelessness.
+
+**Treatment of earlier authority:** *United States v. Virginia* supplies the level of scrutiny and *Nguyen* applies it to citizenship transmission. *Fiallo* concerns preferences in admission of aliens. The equal division in *Flores-Villar* supplied no controlling rule.
+
 ### Deliberate deprivation of meaningful exercise in prison
 
 #### Delaney v. DeTella
@@ -10623,6 +10717,40 @@ For the availability of the civil action while the conviction remains in force, 
 
 **Treatment of earlier authority:** DeShaney is preserved and does not address a state-created entitlement. Pinder and Saenz's affirmative-deprivation rules are preserved, and Saenz's separation of municipal attribution from individual defenses is applied. Doe v. District of Columbia's investigative-procedure holding is preserved and its reservation of independently created entitlements is developed. Sandin is preserved and applied for its sufficient, nonexclusive substantive-constraint principle without transplanting its prison application; Wilkinson v. Austin is applied for safeguards that function meaningfully. Roth, Mathews and Monell are applied; Parratt and Hudson are preserved for random, unauthorized deprivations; Zinermon and Carey are applied. Connecticut DPS v. Doe's materiality requirement is retained. Gonzaga University v. Doe is distinguished: statutory rights under §1983 and constitutional property remain distinct.
 
+### Return of fees, costs and restitution after a prosecution ends without a conviction
+
+#### Nelson v. Colorado — the property interest and process required for restoration
+
+**Docket or dockets:** No. 15-1256.
+**Decided:** April 19, 2017.
+**Companion or consolidated matters:** The same writ presents *People v. Nelson*, 2015 CO 68, and *People v. Madden*, 2015 CO 69.
+
+See also [review despite nonuse of the civil procedure and a partial refund](../HOLDINGS.md#review-of-state-judgments-requiring-a-separate-refund-action) under Federal Courts, *Nelson v. Colorado*, No. 15-1256, April 19, 2017.
+
+##### What property interest survives collection on a conviction later set aside?
+
+**Holding:** When the prosecution is over and the invalidated conviction alone supported collection, prior ownership gives the payer a Fourteenth Amendment property interest in recovery of the value taken. Even if title passed on collection, the State cannot make its entitlement permanent by prescribing an exclusive refund procedure. The interest extends to restitution already distributed to others.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, joined by all except Thomas.
+
+**Material application:** Nelson was acquitted on retrial of two felonies and three misdemeanors. Madden faced no retrial after reversal and postconviction vacatur. Both prosecutions ended without any independent debt supporting the charges. Neither outcome establishes factual innocence.
+
+**Treatment of earlier authority:** *Castle Rock* requires an interest apart from the recovery procedure. *Gilbert* distinguishes the grounds for the initial deprivation from authority to continue it.
+
+##### What process must Colorado provide to recover fees, costs and restitution?
+
+**Holding:** Courts independently assess refund procedures under *Mathews v. Eldridge*, weighing the private loss, risk of error and likely benefit of safeguards against public interests and costs. Colorado must afford prompt, accessible restoration with at most minimal verification of invalidation, termination of prosecution, amounts collected and refunds retained. It may choose the procedure and funding source but cannot demand proof of innocence at any level, exclude misdemeanor-only claims or require collection from recipients.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Parts II and III, joined by all except Thomas.
+
+**Material application:** A new civil suit could consume much of either recovery. Clear and convincing proof of innocence would test a question irrelevant to continued retention. A motion in the original case or comparable simple procedure can address error and duplicate payments at modest cost.
+
+**Limits and questions not reached:** The Court orders restoration on direct review and leaves open the conditions for additional compensation and the obligations of nonparty recipients.
+
+**Operative remedy or transition:** The Court reversed both judgments and remanded for accounting and payment under a lawful state procedure. Colorado must restore Nelson’s $287.50 in fees and costs and $414.60 in restitution, totaling $702.10. Madden is entitled to $1,977.75 less only the portion of the $1,220 fees-and-costs refund he retained. Colorado owes the $757.75 paid to a counseling provider plus any refund it recouped.
+
+**Treatment of earlier authority:** *James Daniel Good Real Property* supports ordinary property protections. *Medina* permits requiring a defendant to prove incompetence by a preponderance at an adequate hearing with counsel and access to psychiatric evidence. *Cooper* bars a clear-and-convincing burden there. Neither displaces *Mathews* here. *Osborne* concerns evidence to attack a conviction still in force. *Reich* illustrates the need for an effective remedy without extending its rule against withdrawal of a promised tax remedy.
+
 ### Equal access to legislation for nonmarital civil protections
 
 #### Citizens for Equal Protection v. Bruning, 455 F.3d 859 (judgment below)
@@ -10736,6 +10864,78 @@ For the parents’ procedural and tuition claims in *Winkelman*, see [Federal Co
 **Operative remedy or transition:** The Sixth Circuit must lift the counsel requirement and hear the parents’ own challenge to their son’s program. The adequacy of the offer remains for the lower courts.
 
 **Treatment of earlier authority:** *Cavanaugh v. Cardinal Local School District* can no longer support a counsel requirement based on the premise that the child alone may challenge the offer. *Arlington Central School District Board of Education v. Murphy* addressed whether the State had notice of a separate financial obligation to pay expert fees. Parental enforcement here imposes the educational obligation the State undertook.
+
+### Exhaustion of special-education remedies in school discrimination suits
+
+#### Fry v. Napoleon Community Schools
+
+**Docket or dockets:** No. 15-497.
+**Decided:** February 22, 2017.
+
+##### When must a claimant complete special-education proceedings before suing under another federal law?
+
+**Holding:** When the action actually seeks relief also available under the Individuals with Disabilities Education Act (IDEA), 20 U.S.C. §1415(l) requires completion of the due-process hearing under §1415(f) and any applicable state administrative review under §1415(g) before suit to the same extent as an IDEA action. Read the facts and requests together. An independent claim for equal access under Title II of the Americans with Disabilities Act or §504 of the Rehabilitation Act may proceed without exhaustion if the injury would remain despite full educational compliance.
+
+**Proposition-level authority:** Justice Breyer’s Parts I and II, unanimous.
+
+**Material application:** For substantive educational relief, the question is whether the claimant seeks redress for denial of a free appropriate public education. A school setting, an education team discussion or an effect on learning or independence alone cannot establish that demand. Calling an educational service or reimbursement claim discrimination or damages cannot avoid exhaustion.
+
+**Limits and questions not reached:** Under §1415(f)(3)(E)(ii), a procedural violation supports a finding of educational denial only if it impeded the child’s right to an appropriate education, significantly impeded parental participation in educational decisions or deprived the child of educational benefits. Clause (iii) separately permits an order compelling procedural compliance.
+
+**Treatment of earlier authority:** Congress displaced *Smith v. Robinson*’s preclusion rule in 1986. *McCarthy* requires enforcing the statutory condition. *Cedar Rapids* includes necessary nonphysician health assistance within educational services. *Winkelman* protects parental enforcement of educational and procedural rights. *Forest Grove* permits equitable reimbursement of reasonable educational expense for appropriate private placement after an inadequate public offer. *Olmstead* protects integration subject to the fundamental-alteration defense and *Lane* requires reasonable access to judicial proceedings, illustrating distinct Title II duties.
+
+##### How may comparisons and earlier IDEA proceedings clarify the relief sought?
+
+**Holding:** A court may ask whether substantially the same complaint could arise at another public facility or be brought by an adult visiting the school. Neither comparison is required or conclusive. A school-specific barrier may deny equal access and a shared barrier may also deny educational services. A court may consider what the family sought in prior IDEA proceedings and why it changed course insofar as that clarifies the present demand. Resort to a procedure alone cannot establish identity of rights or compel exhaustion of an independent claim.
+
+**Proposition-level authority:** Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan join Justice Breyer’s Part III A on comparisons. Those six, Stone-Zsela and Kruger join Part III B on prior requests.
+
+##### How must the declaration and damages for exclusion of a service dog be assessed?
+
+**Holding:** Identify separately what the declaration would establish and what injury compensation would redress. Damages beyond IDEA’s authority cannot excuse exhaustion of an accompanying demand for available educational relief. Independent access claims retain their character even when the same events support an educational grievance.
+
+**Proposition-level authority:** Justice Breyer’s Parts IV and V, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor and Kagan.
+
+**Material application:** Even accepting the classroom aide’s educational adequacy, loss of the dog’s assistance with balance, doors and transfers could impair independence and cause humiliation. The family sought no program change and accepted the school’s account of educational adequacy for this litigation. If both demands concern that independent injury as pleaded and explained, neither requires exhaustion. The program meeting was distinct from a statutory hearing. Whether the family invoked separate IDEA procedures and what it requested there remain uncertain. The civil-rights investigation establishes neither exhaustion nor liability.
+
+**Limits and questions not reached:** Because the object of the mixed demands remains uncertain, the Court leaves open whether a genuine educational denial requires exhaustion when the only remedy sought is unavailable under IDEA.
+
+**Operative remedy or transition:** The Court vacated the Sixth Circuit’s affirmance of dismissal as to both requests, 8–1. On remand the Sixth Circuit must resolve material uncertainty about each demand and any IDEA proceedings on properly received evidence, without a presumption or extra pleading requirement. Enforce required prefiling exhaustion before reaching a covered demand. Independent or exhausted claims may proceed subject to ordinary defenses. Damages keep the controversy live after transfer. The continuing basis for declaratory relief requires separate examination.
+
+**Treatment of earlier authority:** *Booth*, *Woodford* and *Ross* govern availability of and compliance with responsive prison grievance procedures. Section 1415(l) instead turns on overlapping relief. *Twombly* and *Iqbal* require crediting concrete allegations and reasonable inferences at dismissal despite plausible competing accounts.
+
+### Educational progress under an individualized education program and tuition reimbursement
+
+#### Endrew F. v. Douglas County School District RE-1
+
+**Docket or dockets:** No. 15-827.
+**Decided:** March 22, 2017.
+
+##### What progress must an individualized education program aim to achieve?
+
+**Holding:** To provide a free appropriate public education under the Individuals with Disabilities Education Act, a school district must offer a program reasonably calculated at the time of the offer to enable progress appropriate to the child’s present academic and functional performance, capacities and disability-related needs. A uniform threshold of any gain beyond the trivial fails that standard.
+
+**Proposition-level authority:** Justice Breyer’s opinion for a unanimous Court.
+
+**Material application:** Under 20 U.S.C. §§1401(9), (29), 1412(a)(1) and 1414(d), the district must provide specially designed instruction and related services suited to the child. The program team must consider strengths, parental concerns, evaluations and educational needs. It must identify present performance, set measurable academic and functional goals, specify services directed to advancement, measure and report progress, review at least annually and revise as appropriate for a lack of expected progress. These obligations give districts fair notice. When behavior impedes the child’s learning or that of others, the team must consider positive behavioral interventions and supports and other responsive strategies. That duty alone prescribes no particular assessment or formal behavior plan.
+
+**Limits and questions not reached:** The Act requires no uniform rate of progress, equality of opportunity with peers, maximization of potential or guaranteed outcome. Independent procedural objections were outside the grant.
+
+**Treatment of earlier authority:** *Rowley* supplies prospective review. For a child fully integrated in the regular classroom and reasonably able to advance, passing and promotion are the usual objectives. Promotion alone is inconclusive. Where advancement by grade is unrealistic, the Court answers the question *Rowley* reserved. The program must still offer a chance to meet appropriately challenging academic and functional goals, even if the gains would be modest.
+
+##### How must courts review the district’s forecast and the denial of reimbursement?
+
+**Holding:** Courts determine the governing standard independently, give due weight to administrative findings and assess professional judgments in light of the reasons supporting them. An explanation responsive to the child’s needs informs review without adding a formal requirement, shifting the burden of proof or allowing courts to choose educational methods.
+
+**Proposition-level authority:** Justice Breyer’s opinion for a unanimous Court.
+
+**Material application:** Supported findings of academic and functional gains and parental participation stand. Assess the April 2010 offer on information then available, weighing incomplete reporting, unfinished skills, increasingly demanding objectives, repeated goals and mounting behavioral obstacles. The May draft behavior plan cannot supply services missing from the April offer. Assess November’s offer with the behavior plan separately for any relevant period. Improvement at Firefly bears on private suitability. It cannot by itself establish an unreasonable public forecast.
+
+**Limits and questions not reached:** Reimbursement may be reduced or denied if the parents neither notified the team at the last program meeting they attended before removal nor gave written notice to the agency at least ten business days before removal, counting holidays on business days. Either notice must convey rejection of the proposed placement, concerns and intent to enroll privately at public expense. Omission cannot count against parents if the school prevented notice, they lacked statutory notice of the obligation or compliance would likely cause physical harm to the child. The court or hearing officer may excuse omission for parental illiteracy or inability to write in English or likely serious emotional harm to the child from compliance. Independent grounds for reduction or denial are a judicial finding of unreasonable parental conduct or failure to produce the child for evaluation after proper pre-removal agency notice of intent stating a reasonable and appropriate purpose.
+
+**Operative remedy or transition:** The Court vacated the Tenth Circuit’s judgment sustaining the denial of tuition reimbursement and remanded. Under §1415(i)(2)(C) the reviewing court receives the administrative record, hears additional evidence on request and decides by a preponderance of the evidence with due weight to administrative findings. For each period the parents must establish that the district failed to offer a timely appropriate public education and that the private placement was appropriate. For a previously served child placed privately without agency consent or referral, §1412(a)(10)(C)(ii)–(iv) permits equitable reimbursement by a court or hearing officer.
+
+**Treatment of earlier authority:** *Rowley* and *Cedar Rapids* preserve professional and administrative weight. Under *Schaffer*’s federal default, the party seeking relief bears ultimate persuasion at the hearing. A tie defeats these parents’ challenge without proving adequacy. *Burlington* places the initial financial risk on parents. *Carter* permits reimbursement even if the school lacks state recognition or the placement falls short of some public program requirements. Equity may reduce or defeat recovery and unreasonable costs bar full reimbursement.
 
 ### Municipal policy or custom in actions for prospective relief
 

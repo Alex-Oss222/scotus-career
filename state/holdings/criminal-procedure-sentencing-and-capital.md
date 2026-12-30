@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -19,7 +19,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** A sentencing judge may apply an otherwise vague heinousness aggravator through an authoritative and sufficiently specific state narrowing construction. Florida's consistently recognized conscious-victim strangulation construction supplies adequate guidance here; inconsistent applications in other factual settings do not establish that this judge lacked guidance.
 
-**Proposition-level authority:** Part II-B of Souter's opinion, joined by Stone, White, O'Connor, Scalia, Kennedy and Thomas; seven Justices. Blackmun and Stevens do not join this disposition because they would require correction of the separate jury defect.
+**Proposition-level authority:** Part II-B of Souter's opinion, joined by Stone-Zsela, White, O'Connor, Scalia, Kennedy and Thomas; seven Justices. Blackmun and Stevens do not join this disposition because they would require correction of the separate jury defect.
 
 **Material application:** Florida's identified narrowing decisions address the fear and conscious suffering of strangulation. The victim's resistance, fear and strangulation support that concrete construction; the judge did not merely repeat the statutory adjectives.
 
@@ -33,7 +33,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** Submitting a legally available aggravating circumstance without evidentiary support does not itself establish that a Florida advisory jury relied on it in a general death recommendation that identifies no aggravator findings. The asserted inference of jury-coldness error is rejected without a finding that the jury actually rejected the factor or resolution of a legally invalid instruction.
 
-**Proposition-level authority:** Part III-A of Souter's opinion, joined by White, O'Connor, Kennedy and Thomas; five Justices. Stone reserves this independent question, Blackmun and Stevens would include the submission in correction, and Scalia does not join this holding.
+**Proposition-level authority:** Part III-A of Souter's opinion, joined by White, O'Connor, Kennedy and Thomas; five Justices. Stone-Zsela reserves this independent question, Blackmun and Stevens would include the submission in correction, and Scalia does not join this holding.
 
 **Material application:** Cold, calculated and premeditated murder was a lawful aggravator, but proof of its heightened premeditation requirement failed. The jury identified no aggravator findings, so submission alone cannot establish its reliance. The judge's express coldness finding establishes a separate error.
 
@@ -45,7 +45,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** When a Florida capital sentencing judge expressly weighs an aggravator that the state supreme court holds unsupported by the evidence, that invalid factor creates Eighth Amendment error in the weighing decision. Lawful reweighing, constitutional harmless-error review or resentencing is required; other valid aggravators do not themselves cure the error.
 
-**Proposition-level authority:** Part III-B-1 of Souter's opinion, joined by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices. Scalia rejects the constitutional weighing-error premise.
+**Proposition-level authority:** Part III-B-1 of Souter's opinion, joined by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices. Scalia rejects the constitutional weighing-error premise.
 
 **Material application:** The judge expressly found and weighed heightened coldness, which Florida held unproved. Proof of ordinary murder premeditation does not establish this additional aggravating requirement. Surviving death eligibility therefore does not eliminate the actual weighing error.
 
@@ -59,7 +59,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** A state appellate court affirming this sentence must substantively establish beyond a reasonable doubt that the invalid aggravator did not contribute to the sentence, or provide another authorized constitutional cure. Florida's existing proportionality discussion, count of surviving factors and mixed citations do not establish that inquiry; no verbal formula is either required or sufficient.
 
-**Proposition-level authority:** Parts III-B-2 and IV of Souter's opinion, joined by Stone, Blackmun, Stevens, O'Connor and Kennedy; six Justices. White and Thomas accept the error framework but find the existing review sufficient; Scalia would affirm on a separate ground.
+**Proposition-level authority:** Parts III-B-2 and IV of Souter's opinion, joined by Stone-Zsela, Blackmun, Stevens, O'Connor and Kennedy; six Justices. White and Thomas accept the error framework but find the existing review sufficient; Scalia would affirm on a separate ground.
 
 **Material application:** Proportionality compares sentences across cases; it does not itself determine whether this invalid factor influenced this sentencing balance. Three valid factors and no found mitigation may bear on harmlessness but do not establish the missing inquiry. The State bears the beyond-a-reasonable-doubt burden.
 
@@ -78,7 +78,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** When a State provides a jury to decide a capital sentence, due process requires an impartial jury. A juror who would automatically impose death upon conviction regardless of the facts and required consideration of mitigation is subject to challenge for cause; if such a juror serves and death is imposed, that sentence cannot be executed.
 
-**Proposition-level authority:** White's opinion of the Court, joined by Blackmun, Stevens, O'Connor, Kennedy and Souter; six Justices adopt this proposition. Stone concurs in the judgment without a formal opinion join; Scalia and Thomas dissent.
+**Proposition-level authority:** White's opinion of the Court, joined by Blackmun, Stevens, O'Connor, Kennedy and Souter; six Justices adopt this proposition. Stone-Zsela concurs in the judgment without a formal opinion join; Scalia and Thomas dissent.
 
 **Material application:** Illinois requires consideration of aggravation and mitigation. A juror who fixes death in advance regardless of the evidence refuses that task; the conclusion a qualified juror reaches after genuine consideration is different.
 
@@ -97,7 +97,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** On a capital defendant’s request, voir dire must adequately inquire into whether prospective sentencing jurors would automatically impose death regardless of lawful consideration of the facts and mitigation. General promises of fairness and obedience to instructions did not cover that subject here; the denied inquiry requires reversal of the death-sentence affirmance and remand, without disturbing the conviction.
 
-**Proposition-level authority:** White's opinion of the Court, joined by Blackmun, Stevens, O'Connor, Kennedy and Souter; six Justices adopt this proposition. Stone concurs in the judgment without a formal opinion join; Scalia and Thomas dissent.
+**Proposition-level authority:** White's opinion of the Court, joined by Blackmun, Stevens, O'Connor, Kennedy and Souter; six Justices adopt this proposition. Stone-Zsela concurs in the judgment without a formal opinion join; Scalia and Thomas dissent.
 
 **Material application:** Generic assurances can conceal a prospective juror's belief that automatic death is fair. One juror's volunteered disqualifying answer and removal do not show adequate subject coverage for the others. The defendant need not prove answers to an inquiry he was forbidden to make.
 
@@ -121,7 +121,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** When a weighing State requires its sentencing judge to give great weight to a jury's recommendation, an inadequately narrowed aggravating instruction to that jury can infect the final sentence even if the judge directly finds only valid aggravators. The especially wicked, evil, atrocious or cruel instruction given here lacks the guidance the Eighth Amendment requires; the judge's separate findings do not by themselves cure the recommendation's legal influence.
 
-**Proposition-level authority:** The per curiam opinion, joined by Stone, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; seven Justices adopt the defect and corrective requirements. White favors argument and casts no present merits vote; Scalia dissents.
+**Proposition-level authority:** The per curiam opinion, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; seven Justices adopt the defect and corrective requirements. White favors argument and casts no present merits vote; Scalia dissents.
 
 **Material application:** The jury returned an 11–1 general death recommendation under the unelaborated instruction. The judge gave operative weight to four aggravators and found two mitigators. No factor-specific jury finding is inferred; the required legal weight of the recommendation supplies the indirect channel of error.
 
@@ -140,7 +140,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Holding:** Reversal of the rejection of this sentencing claim requires further proceedings that remove the influence of the invalid jury recommendation through lawful reweighing or harmless-error review satisfying Chapman beyond a reasonable doubt. If no lawful cure is available, a new sentencing proceeding is required; valid remaining aggravators alone do not establish a cure, and neither an automatic life sentence nor disturbance of the guilt judgment follows.
 
-**Proposition-level authority:** The per curiam opinion, joined by Stone, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; seven Justices adopt the defect and corrective requirements. White favors argument and casts no present merits vote; Scalia dissents.
+**Proposition-level authority:** The per curiam opinion, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, Souter and Thomas; seven Justices adopt the defect and corrective requirements. White favors argument and casts no present merits vote; Scalia dissents.
 
 **Limits and questions not reached:** No automatic reduction to life, retrial of guilt, adjudication of unrelated aggravators, factor-by-factor jury finding, or collateral-review gateway rule follows. The petition's severance and mitigation/time/funding/proportionality questions are not granted or adjudicated in this limited summary action; no separate denial of them is invented. No prior Supreme Court decision is overruled.
 
@@ -185,7 +185,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Holding:** For a sentence final on February 19, 1985, Godfrey already prohibited the unguided heinousness aggravation later addressed in Maynard, and applying that protection to Mississippi’s weighing system does not create a new rule. Teague therefore does not bar consideration of this claim on the ground that Maynard or the corrective principles discussed in Clemons postdated finality.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, White, Blackmun, Stevens and O'Connor; six Justices adopt this proposition.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, White, Blackmun, Stevens and O'Connor; six Justices adopt this proposition.
 
 **Limits and questions not reached:** The holding is confined to the old-rule application established by Godfrey for this finality date. No Teague exception or unresolved procedural-default defense is decided.
 
@@ -203,7 +203,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Holding:** When a capital sentencer weighs a constitutionally invalid aggravating factor against mitigation, remaining valid aggravators do not by themselves cure the error. The state judicial system must supply genuine reweighing without the invalid factor, where authorized, or constitutional harmless-error review establishing that the invalid factor did not affect the sentence; the adequacy of any cure here remains for further proceedings.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, White, Blackmun, Stevens and O'Connor; six Justices adopt this proposition.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, White, Blackmun, Stevens and O'Connor; six Justices adopt this proposition.
 
 **Limits and questions not reached:** Genuine authorized reweighing and constitutional harmlessness are distinct corrective routes. The latter places on the State the burden of proving harmlessness beyond a reasonable doubt. Remaining valid aggravators or bare proportionality review alone do not cure the error; death eligibility is not automatically negated.
 
@@ -349,7 +349,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Holding:** Section 3585(b) does not authorize a district court to compute detention credit at sentencing; the Attorney General through BOP must make the initial computation after the federal sentence commences. Administrative review and proper subsequent judicial review remain available, so the calculation is not unreviewable discretion.
 
-**Proposition-level authority:** Thomas's opinion of the Court, joined by Stone, Blackmun, O'Connor, Scalia, Kennedy and Souter; seven Justices adopt this proposition.
+**Proposition-level authority:** Thomas's opinion of the Court, joined by Stone-Zsela, Blackmun, O'Connor, Scalia, Kennedy and Souter; seven Justices adopt this proposition.
 
 **Limits and questions not reached:** A process capable of granting detention credit is distinct from McCarthy’s damages-only claim and compensation-incapable grievance procedure. The decision leaves proper administrative and judicial review available.
 
@@ -367,7 +367,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Holding:** Section 3585(b) forbids federal detention credit for time already credited against another sentence when the federal sentence begins. A defendant cannot avoid that condition merely because the federal sentencing hearing occurred before the other court awarded its credit.
 
-**Proposition-level authority:** Thomas's opinion of the Court, joined by Stone, Blackmun, O'Connor, Scalia, Kennedy and Souter; seven Justices adopt this proposition.
+**Proposition-level authority:** Thomas's opinion of the Court, joined by Stone-Zsela, Blackmun, O'Connor, Scalia, Kennedy and Souter; seven Justices adopt this proposition.
 
 **Limits and questions not reached:** Tennessee credited 429 days before the federal term began, although after the federal sentencing hearing. The Court does not fix a numerical federal credit, define every form of official detention, or decide a challenge to a completed BOP calculation.
 
@@ -497,7 +497,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Holding:** A departure based on a factor that the Commission has forbidden, or has already fully considered in the applicable range, rests on an incorrect application of the Guidelines under §3742(f)(1). A policy statement expressly prohibiting a sentencing action is authoritative guidance in applying the relevant Guideline, and an arrest record itself is not a permissible departure ground here.
 
-**Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone, Blackmun, Stevens, Scalia, Souter and Thomas; seven Justices support the proposition.
+**Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, Scalia, Souter and Thomas; seven Justices support the proposition.
 
 **Limits and questions not reached:** The policy-statement holding concerns an express prohibition guiding the relevant Guideline, not every policy statement for every purpose. Whether nonsimilar old convictions justify departure is not decided.
 
@@ -512,7 +512,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Holding:** Once the challenger establishes reliance on an invalid departure factor, remand is required unless the reviewing court determines from the whole record that the district court would have imposed the same sentence without that factor. The challenger need not additionally prove that the error determined the sentence; the party defending the sentence must persuade the reviewing court that the error was harmless.
 
-**Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone, Blackmun, Stevens, Scalia, Souter and Thomas; seven Justices support the proposition.
+**Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, Scalia, Souter and Thomas; seven Justices support the proposition.
 
 **Limits and questions not reached:** The inquiry asks whether this judge would have imposed the same sentence, not whether that sentence could lawfully have been imposed. Chapman’s constitutional proof standard is not adopted.
 
@@ -527,7 +527,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Holding:** Even when an invalid departure ground was harmless under §3742(f)(1), a reviewing court must separately determine under §3742(f)(2) that the departure’s extent is reasonable in light of the valid grounds actually identified by the sentencing court. A reasonable sentence that the district court could have imposed does not establish that the erroneous factor was harmless.
 
-**Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone, Blackmun, Stevens, Scalia, Souter and Thomas; seven Justices support the proposition.
+**Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, Scalia, Souter and Thomas; seven Justices support the proposition.
 
 **Limits and questions not reached:** Review concerns valid grounds actually identified by the sentencing court; comments used to select a sentence after departure do not become new departure grounds. The lawful use of nonsimilar old convictions and the ultimate reasonable magnitude remain unresolved.
 
@@ -607,7 +607,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Holding:** For juvenile detention governed by §5037(c)(1)(B), the maximum authorized adult sentence includes the applicable Guidelines ceiling for the comparable offender and offense, subject to a properly supported lawful departure. The Guidelines determine that upper limit only; they do not impose a Guidelines minimum or otherwise require plenary adult Guidelines sentencing for the juvenile.
 
-**Proposition-level authority:** Parts I, II-A and III of Souter’s opinion, joined by Stone, White, Stevens, Scalia, Kennedy and Thomas; seven Justices. The legislative-history and competing lenity explanations do not command five votes.
+**Proposition-level authority:** Parts I, II-A and III of Souter’s opinion, joined by Stone-Zsela, White, Stevens, Scalia, Kennedy and Thomas; seven Justices. The legislative-history and competing lenity explanations do not command five votes.
 
 **Limits and questions not reached:** The comparable adult range is 15–21 months absent a supported lawful departure; none is established here. Other juvenile statutory limits remain. No common new lenity or legislative-history methodology commands a majority; no Marks synthesis is supplied.
 
@@ -662,7 +662,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Holding:** A defendant is entitled to relief if the prosecutor's refusal to file a substantial-assistance motion is not rationally related to any legitimate governmental end. Useful assistance alone does not establish that defect, because the Government may rationally assess the costs and benefits of moving; no particular corrective remedy is selected here.
 
-**Proposition-level authority:** Part B of Souter's Opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas. Eight Justices adopt this independent constitutional ground; Stone does not join the separate formulation and resolves only the unsupported proffer under his stated ground.
+**Proposition-level authority:** Part B of Souter's Opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas. Eight Justices adopt this independent constitutional ground; Stone-Zsela does not join the separate formulation and resolves only the unsupported proffer under his stated ground.
 
 **Material application:** Useful assistance may coexist with a rational assessment that the costs and benefits do not justify moving.
 
@@ -678,7 +678,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Holding:** A defendant seeking discovery or an evidentiary hearing about a refused substantial-assistance motion must make a substantial threshold showing, through specific facts, of an unconstitutional purpose or a refusal without rational relation to any legitimate governmental end; useful assistance alone, with or without generalized accusations, is insufficient. Wade's assistance-only proffer does not justify discovery, a hearing, a remand to develop an unspecified claim, or a sentence reduction.
 
-**Proposition-level authority:** Part B of Souter's Opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas: eight Justices adopt the discovery threshold and its application. Stone agrees that this proffer fails but does not join the general threshold; his separate concurrence is not a limit on the eight-Justice rule.
+**Proposition-level authority:** Part B of Souter's Opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Thomas: eight Justices adopt the discovery threshold and its application. Stone-Zsela agrees that this proffer fails but does not join the general threshold; his separate concurrence is not a limit on the eight-Justice rule.
 
 **Material application:** When invited to identify evidence supporting inquiry, counsel offered only Wade’s assistance. No suspect reason was identified; useful cooperation with generalized accusations cannot justify inquiry.
 
@@ -984,6 +984,8 @@ Mere admission or some future-danger relevance is insufficient when supported cu
 
 **Proposition-level authority:** Scalia’s Opinion of the Court; Stone-Zsela, White, Blackmun, Scalia, Souter (5 Justices). Direct majority agreement at this level of generality; no Marks inference. All nine Justices join the vacatur and remand.
 
+**Current-force modification:** The rejection of automatic classification stands. For the binding 2006 version of §4B1.2(a)(2), no comparison of ordinary risk with listed offenses can support an increase. The residual clause is invalid and cannot support the commentary’s firearm example. Independent force and enumerated-offense grounds remain available.
+
 **Limits and questions not reached:** Interpretation cannot amend contrary guideline text. Because the categorical construction below is erroneous, it is not a binding construction that forecloses the Commission’s exclusion. The Court does not decide what effect Amendment 433 has on this sentence: which guideline version governs, whether the exclusion implements a choice that version lawfully leaves open and what persuasive weight it otherwise carries are for the Eleventh Circuit in the first instance. Temporal applicability remains open; other convictions are not automatically independent sentencing predicates. Williams’ treatment of prohibitory departure policy and §3742(f) review is unaltered.
 
 **Operative remedy or transition:** Vacate and remand for the governing version, the exclusion’s effect, temporal applicability, lawful independent sentencing grounds and consequences of any guideline error. No specified replacement sentence or reopening of final cases.
@@ -991,6 +993,8 @@ Mere admission or some future-danger relevance is insufficient when supported cu
 **Treatment of earlier authority:**
 
 - Williams, March 9, 1992: preserves statutory error and remand analysis; no automatic replacement sentence.
+
+**Later-authority backlinks:** *Beckles v. United States*, No. 15-8544, March 6, 2017, on [the former residual criterion and the limits of commentary](../HOLDINGS.md#vagueness-of-the-former-binding-career-offender-guideline).
 
 ### Discharge of a firearm and the ten-year consecutive minimum
 
@@ -2233,6 +2237,35 @@ If the Government pursues death, the new penalty proceeding must accurately stat
 - Neder: retains its qualified actual-verdict inquiry; the divided factor applications supply no new universal capital harmlessness rule.
 - Strickler: preserves distinct initial Brady materiality for guilt and selection; its burden and record do not decide this preserved instruction issue.
 
+### Family recommendations about punishment at capital sentencing
+
+#### Bosse v. Oklahoma
+
+**Docket or dockets:** No. 15-9173.
+**Decided:** October 11, 2016.
+
+##### May a capital jury hear the victim’s relatives recommend a sentence after judicial screening?
+
+**Holding:** The Eighth Amendment, applied to the States through the Fourteenth, bars the victim’s relatives from recommending punishment to a capital sentencing jury. Judicial screening, brevity and oral presentation cannot make such a recommendation admissible.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court on summary review.
+
+**Material application:** Each of three relatives urged death in response to the prosecutor’s question about punishment. Each answer invited the jury to substitute the family’s judgment for its own.
+
+**Limits and questions not reached:** Reconsidering *Booth* lay outside the question presented.
+
+**Treatment of earlier authority:** *Payne* lifted the categorical restriction on evidence about the victim and the harm to survivors, including personal loss of the kind recognized in *Jones v. United States*. It left *Booth* binding on family characterizations and opinions about the crime, the defendant and punishment. Under *Rodriguez de Quijas* and Part III of *Agostini*, lower courts must follow directly controlling precedent until this Court changes it, even when later reasoning casts doubt on it.
+
+##### What showing permits Oklahoma to retain each death sentence?
+
+**Holding:** For each sentence the State seeks to retain, it must prove beyond a reasonable doubt on the full penalty record that the three recommendations together made no contribution to the jury’s choice of death. Mandatory review suffices only if it resolves that question. Eligibility for death and comparison with other penalties alone cannot do so.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court.
+
+**Operative remedy or transition:** Judgment vacated as to all three sentences and remanded to the Oklahoma Court of Criminal Appeals. The convictions stand. The court must examine the use of the recommendations, their brevity and screening, the instructions, lawful evidence and findings. Failure of proof requires setting aside the affected sentence. Oklahoma may instead seek a lawful replacement. Renewed pursuit of death requires a new penalty proceeding excluding the recommendations. Otherwise the replacement must be a lawful lesser sentence.
+
+**Treatment of earlier authority:** *Chapman* places the burden on the State for preserved constitutional trial error on direct review. Parts III-B and IV of *Sochor* support by analogy the inquiry into the sentence actually selected.
+
 ### I. The particular renewed method election defeats this gas objection
 
 #### Stewart v. LaGrand
@@ -3003,7 +3036,7 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Breyer; seven Justices adopt the complete rule and remand.
 
-**Current-force modification:** Hall v. Florida limits the State’s choice of procedure under Atkins. A court cannot treat an observed IQ score above a cutoff as conclusive when reliable evidence of that instrument’s measurement uncertainty puts significantly impaired functioning in issue. The prisoner must then have an opportunity to establish the condition on the combined intellectual, adaptive and developmental evidence. The measurement range alone does not establish disability.
+**Current-force modification:** Hall v. Florida limits the State’s choice of procedure under Atkins. A court cannot treat an observed IQ score above a cutoff as conclusive when reliable evidence of that instrument’s measurement uncertainty puts significantly impaired functioning in issue. The prisoner must then have an opportunity to establish the condition on the combined intellectual, adaptive and developmental evidence. The measurement range alone does not establish disability. *Moore v. Texas* further requires reliable current clinical assessment. A State must resolve measurement uncertainty on evidence and assess adaptive limitations in context. It cannot use the seven lay factors in *Ex parte Briseno* to narrow eligibility. A substantial limitation in one adaptive domain may suffice, with intellectual impairment and developmental onset still required.
 
 **Material application:** Atkins’s defense psychologist reported an IQ of 59 and diagnosed disability, while the State expert disputed that diagnosis. The Court does not resolve this conflict or treat the reported score as conclusive.
 
@@ -3013,7 +3046,7 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 **Treatment of earlier authority:** Trop supplies the evolving-standards inquiry using objective domestic evidence. Coker and Enmund supply categorical proportionality grounded in culpability and legitimate punishment purposes. Ford supports lawful procedures implementing a constitutional death restriction without equating incompetence and intellectual disability. Penry v. Lynaugh, 492 U.S. 302 (1989), is overruled only insofar as it permits execution of persons with established intellectual disability. Penry v. Johnson retains its requirement of effective mitigation where death remains lawful.
 
-**Later-authority backlinks:** [Hall v. Florida — measurement uncertainty and the opportunity to prove disability](../HOLDINGS.md#when-does-uncertainty-in-an-iq-measurement-require-consideration-of-other-evidence-of-intellectual-disability), No. 12-10882, May 27, 2014.
+**Later-authority backlinks:** [Hall v. Florida — measurement uncertainty and the opportunity to prove disability](../HOLDINGS.md#when-does-uncertainty-in-an-iq-measurement-require-consideration-of-other-evidence-of-intellectual-disability), No. 12-10882, May 27, 2014. [Moore v. Texas — clinical reliability and assessment of adaptive limitations](../HOLDINGS.md#clinical-assessment-of-intellectual-and-adaptive-limitations-in-capital-cases), No. 15-797, March 28, 2017.
 
 #### United States v. Angle, 254 F.3d 514 (judgment below)
 
@@ -3821,6 +3854,37 @@ For review of Florida’s prejudice adjudication and the terms of the conditiona
 
 **Treatment of earlier authority:** *Strickland* requires a reasonable probability sufficient to undermine confidence in the particular verdict, independently of deficient performance.
 
+### Expert help in answering psychiatric evidence at capital sentencing
+
+#### McWilliams v. Dunn — professional independence and a practical opportunity to use expert help
+
+**Docket or dockets:** No. 16-5294.
+**Decided:** June 19, 2017.
+
+See also [preservation and enlargement of the limited grant](../HOLDINGS.md#enlarging-an-expressly-limited-grant-in-a-capital-case) under Federal Courts and [review of the state grounds, contribution and sentence relief](../HOLDINGS.md#habeas-relief-for-loss-of-expert-assistance-at-sentencing) under Federal Courts: Habeas and Collateral Review, *McWilliams v. Dunn*, No. 16-5294, June 19, 2017.
+
+##### What independence did due process clearly require of the expert?
+
+**Holding:** Where *Ake* applies, the defense must have access to a competent expert able to exercise professional judgment free from prosecutorial control and to assist in evaluation, preparation and presentation. At the relevant state adjudications, court appointment, availability to both parties or shared examination results alone could not establish a violation under §2254(d)(1).
+
+**Proposition-level authority:** Justice Breyer’s Part II, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Nothing showed prosecutorial control of Dr. Goff. The Court accepted Alabama’s account of the arrangement and left open whether the Constitution separately requires exclusive service beyond the clearly established minimum.
+
+**Treatment of earlier authority:** *Ake* leaves the means of delivering assistance to the State. *Buchanan* permits limited rebuttal use of a requested examination. Sharing results does not imply access to defense strategy.
+
+##### Did testing and delivery of the report afford the required assistance before the judge selected punishment?
+
+**Holding:** When an indigent capital defendant’s mental condition at the offense is seriously disputed and bears on punishment, and the prosecution offers psychiatric evidence against that account, due process requires a practical opportunity to obtain expert help answering the evidence while the defense can still shape its presentation. McWilliams lacked that opportunity, independently establishing a violation under §2254(a).
+
+**Proposition-level authority:** Justice Breyer’s Part III, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan.
+
+**Material application:** State experts disputed psychosis and described exaggeration. Dr. Goff’s October 7 report indicated both exaggeration and possible genuine behavioral deficits. Hospital and prison records reached counsel October 8 and 9, the latter on the morning of sentencing. Counsel sought time and interpretation twice and asked about funding. Even with no recorded call to Goff or separate appointment motion, the readable report, permission to call Goff, a recess until two and an invitation to apply again gave counsel no practical chance to assess reliability, significance or whether to call him before the judge imposed death.
+
+**Limits and questions not reached:** Neither a fixed time nor a number of examinations determines adequacy. A bare request to explore mitigation presents a different issue.
+
+**Treatment of earlier authority:** *Ake*’s duty of preparation applies to answering psychiatric rebuttal of mitigation just as it does to answering evidence of future danger.
+
 ### Counsel’s investigation and prejudice at capital sentencing
 
 #### Cullen v. Pinholster, 563 U.S. 170 (2011) — counsel’s investigation and penalty prejudice
@@ -4141,6 +4205,57 @@ For the independent federal habeas ground, see [review of Ohio’s mitigation fi
 **Material application:** Even accepting 71 as the lowest valid score, the imprecision of that test mattered. Repeated scores may bear on weight in light of their instruments, dates, norms and independence. Distance from the test population’s mean is distinct from measurement error for this individual.
 
 **Limits and questions not reached:** The State may demand reliable evidence, weigh competing tests and require proof of each element. The Court decides neither Hall’s disability nor the validity of Florida’s ultimate clear-and-convincing burden.
+
+### Clinical assessment of intellectual and adaptive limitations in capital cases
+
+#### Moore v. Texas
+
+**Docket or dockets:** No. 15-797.
+**Decided:** March 28, 2017.
+
+##### What measures may a State use to determine whether intellectual disability bars execution?
+
+**Holding:** The Eighth and Fourteenth Amendments require a reliable determination of significant intellectual impairment, substantial adaptive limitations and developmental onset. Outdated criteria cannot displace reliable current clinical understanding of those elements. On direct review of the state collateral judgment the Court independently assesses the constitutional adequacy of the method.
+
+**Proposition-level authority:** Justice Kagan’s opinion, joined on this question by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Limits and questions not reached:** No manual binds the State by its own force. Neither a measure’s age nor disagreement among experts by itself establishes a defect. The Court of Criminal Appeals may disagree with the hearing judge and require Moore to prove disability by a preponderance. Delay before execution lies outside the grant.
+
+**Treatment of earlier authority:** *Atkins* protects even mild disability meeting all three elements regardless of its weight in mitigation. *Schriro* leaves the State a choice of adequate procedures and factfinder. *Bies* and Part I of *Hall* require explained resolution of material conflicts on the combined evidence.
+
+##### May Texas discount the qualifying part of an IQ range after receiving other evidence?
+
+**Holding:** When reliable evidence of a particular test’s uncertainty reaches the range of significant impairment, the State must allow proof on the combined intellectual, adaptive and developmental evidence and resolve the uncertainty without speculation. Circumstances affecting performance may influence weight without narrowing the instrument’s measurement error. A range prescribes neither a fixed deduction nor a probability of disability.
+
+**Proposition-level authority:** Justice Kagan’s opinion, joined on this question by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** Assuming proper selection of the tests, 78 with a range of 73–83 supported Texas. But possible depression and school failure did not justify disregarding the lower reach of 74 with a range of 69–79. School failure might reflect impairment. The factfinder may weigh validity, instruments, dates, norms, independence and testing conditions. Neither the six-score average of 70.66 nor separate discussion of adaptive abilities resolves the conflict.
+
+**Treatment of earlier authority:** Part II of *Hall* secures the opportunity to offer proof. Under *Hall* and *Bies*, admitting that proof cannot cure unreliable reasons for rejecting it.
+
+##### What evidence bears on adaptive limitations in ordinary community life?
+
+**Holding:** Assess limitations in light of setting, support and opportunities to learn. A strength bears against a claimed limitation only so far as the evidence connects them. The State may test relatedness and competing explanations but cannot require intellectual impairment to be the sole cause. The seven lay factors in *Ex parte Briseno* cannot measure eligibility or disprove that connection.
+
+**Proposition-level authority:** Justice Kagan’s opinion, joined on this question by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** Texas could question failures on unfamiliar tasks. Street survival, offense planning and skills learned in prison did not by themselves answer Moore’s difficulty at thirteen with time and calendar concepts. Reliance on unconnected strengths and stereotypes undermined the adaptive finding despite the court’s preference for the State’s expert.
+
+**Treatment of earlier authority:** *Brumfield v. Cain* illustrates how practical skills and psychiatric difficulties may coexist with disability. Its federal habeas standard for developing evidence does not resolve this dispute.
+
+##### Can a single adaptive domain suffice and what may adversity show?
+
+**Holding:** A substantial limitation in one conceptual, social or practical domain may satisfy the adaptive element. Adversity can signal increased risk of disability. All three elements still require proof.
+
+**Proposition-level authority:** Justice Kagan’s opinion, joined on both points by Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+##### What further proceedings must Texas provide before it may execute Moore?
+
+**Holding:** Errors in both grounds for denying relief and conflicting evidence require a new state determination. Texas must afford adversarial testing, any necessary further development, access on both sides to material adverse evidence, meaningful opportunity to contest it, explained findings resolving material conflicts on all three elements and an opportunity for review.
+
+**Proposition-level authority:** Justice Kagan’s opinion and mandate, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Operative remedy or transition:** Vacate the rejection of the disability claim and remand. No execution may occur before the determination and any review sought are complete. If Moore carries his burden, Texas must set aside the death sentence and resentence him to a lawful noncapital punishment. If he fails, this claim does not bar execution. The conviction, lawful custody and unrelated dispositions stand.
 
 ### Relevant capital mitigation and intellectual functioning
 
@@ -5213,6 +5328,37 @@ Rompilla, No. 04-5462, decided June 20, 2005, states the distinct §2254(d)(1) g
 
 **Operative remedy or transition:** Affirm statutory coverage and vacate the amount judgment. Reenter the full amount if Betancourt fails to prove gross disproportionality. If he succeeds, order the constitutionally permissible sum and return or release the excess. The conviction and prison sentence stand.
 
+### Drug proceeds acquired by a different conspirator
+
+#### Honeycutt v. United States
+
+**Docket or dockets:** No. 16-142.
+**Decided:** June 5, 2017.
+
+##### Is a conspirator jointly and severally liable for foreseeable proceeds obtained solely by another?
+
+**Holding:** Under 21 U.S.C. §853(a)(1), a person convicted of a covered drug offense must forfeit property consisting of or derived from proceeds that person actually obtained from the offense. Indirect acquisition through another or actual joint acquisition suffices without personal handling or retention. Neither participation nor reasonable foreseeability attributes another’s sole acquisition to the defendant.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous.
+
+**Material application:** The Government must prove acquisition by a preponderance before valuing the interest. Section 853(d)’s rebuttable presumption at trial requires proof by that standard that the defendant acquired the property during the violation or within a reasonable time afterward and that no other source was likely. Title to qualifying property relates back to the offense under §853(c), permitting recovery after transfer. Under §853(n)(6), the court must amend the order on a third party’s proof by a preponderance of ownership or priority at the offense, or of good-faith purchase for value with reasonable lack of cause at purchase to believe the property forfeitable.
+
+**Limits and questions not reached:** Allocation among actual recipients and the racketeering statute fall outside this case.
+
+**Treatment of earlier authority:** *Libretti*, Part I-B, permits admissions of fact but bars forfeiture beyond statutory limits even by consent. *Betancourt*, Part I, permits tracing the defendant’s interest to its entire return despite a change in form. The Sixth Circuit’s analogy to *Corrado* cannot establish acquisition under §853(a)(1).
+
+##### Can the Government collect a shortfall from a nonrecipient’s other assets?
+
+**Holding:** Section 853(p) requires forfeiture of other property of the same defendant up to the qualifying property’s value only when that defendant’s act or omission causes one of five conditions. The property cannot be found despite due diligence, has been transferred, sold or deposited with a third party, is beyond the court’s jurisdiction, has lost substantial value or has been mixed with other property so that separation is difficult. A shortfall on a demand against someone else does not authorize substitution.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II and mandate, unanimous.
+
+**Material application:** The Court reviewed statutory meaning and legal sufficiency independently and factual findings for clear error. The Government conceded that Terry had no store interest and received no benefit from the sales. Subtracting Tony’s $200,000 agreement from $269,751.98 in claimed profits showed no acquisition by Terry. Even an exact allocation between lawful and unlawful sales could not cure the deficiency.
+
+**Operative remedy or transition:** The Court reversed the Sixth Circuit on the Government’s cross-appeal and restored the denial of the $69,751.98 money judgment without further accounting. Terry’s conviction and remaining sentence and Tony’s separate agreement stand.
+
+**Treatment of earlier authority:** *Bollin*, Parts I–II, distinguishes substitutes from §853(a) property and bars using liberal construction under §853(o) to create power. *Luis* depended on express authority over equivalent assets in 18 U.S.C. §1345.
+
 ### A capital jury’s use of evidence of future adjustment to prison
 
 #### Ayers v. Belmontes, 549 U.S. 7 (2006) — the jury’s use of mitigation
@@ -5458,6 +5604,49 @@ See also [presentation, collateral effect and the certificate of appealability](
 **Treatment of earlier authority:** *James v. United States* is overruled as to its residual classification of Florida attempted burglary. Its distinction between classifying an offense and identifying a conviction survives. *Begay* and *Chambers* continue to exclude the impaired-driving and failure-to-report offenses they addressed. Their residual comparisons no longer determine eligibility, while legally distinct offenses must still be distinguished. *Sykes*’s judgment excluding Indiana simple flight stands, while its residual methodologies are superseded. *Taylor*’s elements-based classification and *Shepard*’s limits on conviction records remain applicable. *Gatewood*, *Alleyne* and *Descamps* require proper charging and unanimous jury proof beyond a reasonable doubt of every indispensable historical predicate fact, subject to valid element admission and lawful waiver. A lawful jury waiver preserves the charge and proof standard.
 
 **Later-authority backlinks:** *Welch v. United States*, No. 15-6418, April 18, 2016, on [retroactivity and the certificate of appealability](../HOLDINGS.md#collateral-effect-of-invalidating-the-armed-career-criminal-act-residual-clause).
+
+### Vagueness of the former binding career-offender guideline
+
+#### Beckles v. United States — eligibility and the remaining range
+
+**Docket or dockets:** No. 15-8544, Eleventh Circuit No. 13-13569.
+**Decided:** March 6, 2017.
+
+See [presentation, retroactivity and relief from the resulting custody](../HOLDINGS.md#collateral-relief-from-an-invalid-binding-career-offender-increase) under Federal Courts: Habeas and Collateral Review, *Beckles*, No. 15-8544, March 6, 2017.
+
+##### Can the ordinary-case residual clause of former §4B1.2(a)(2) increase a binding sentencing range?
+
+**Holding:** The Fifth Amendment forbids every use of the 2006 guideline’s residual clause to raise a binding range. The clause provides no standard for selecting an imagined ordinary case of an offense or measuring how much risk suffices. Neither a seemingly clear example nor proof of actual conduct cures the combined uncertainty.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
+
+**Material application:** The judge’s treatment of the range as advice did not alter its binding legal effect. Specifying burglary of a dwelling left both uncertainties intact. The force and enumerated-offense provisions survive independently.
+
+**Limits and questions not reached:** Wholly advisory recommendations lay outside the question.
+
+**Treatment of earlier authority:** *Booker* retains §3553(b)(1) on lawfully established facts. *Peugh* recognizes a binding range as prescribed punishment despite a wider statutory range and possible departures. *Johnson* (2015) extends to the same two defects here. Its treatment of the Armed Career Criminal Act leaves serious drug predicates intact.
+
+##### Can the firearm example in the commentary independently make possession a crime of violence?
+
+**Holding:** Commentary can implement only a lawful interpretive choice left by the governing text. Even if the weapon fell within 26 U.S.C. §5845(a), mere felon possession under 18 U.S.C. §922(g)(1) requires no use, attempted use or threatened use of physical force against another and is unlisted. The invalid clause was the example’s only possible support.
+
+**Proposition-level authority:** Justice Kruger, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** Section 4B1.1(a) requires adulthood at the offense, a qualifying current felony and two qualifying prior felonies. The current offense failed. Amendment 798 removed the residual language and placed specified firearm offenses in the text on August 1, 2016. It cannot authorize the 2007 calculation. Its independent operation was outside review.
+
+**Treatment of earlier authority:** *Stinson* requires independent construction with due regard to the Commission’s delegated power under §994 and congressional review of amendments. It rejects automatic treatment of felon possession as violent. The Court rejects *United States v. Hall* insofar as it gives the example independent force.
+
+##### How must the court determine the remaining binding range and give effect to assistance?
+
+**Holding:** On the existing record compare the Chapters Two and Three offense level under §4B1.4(b) with level 34 if the firearm was of a kind specified in §5845(a) or if the firearm or ammunition was used or possessed in connection with a crime of violence or controlled substance offense, otherwise with level 33. Use the greatest lawfully supported level and determine the lawful criminal history category.
+
+**Proposition-level authority:** Justice Kruger, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** A fact indispensable to increasing a binding minimum or maximum, including necessary recidivism, requires applicable federal charging protection and a unanimous jury finding beyond a reasonable doubt, a valid element admission or proof beyond a reasonable doubt to the judge after lawful jury waiver. The verdict established no weapon dimensions. Silence about a report is no admission. Facts usable within a range cannot enlarge it on that basis. New aggravated proceedings require independent authority consistent with finality.
+
+**Operative remedy or transition:** Compare complete manuals on the same lawful facts and use the offense-period manual if the later one increases the binding range. Select and explain any new sentence under §3553. An ordinary §3553(b)(1) departure requires a circumstance warranting a different term that the Commission inadequately considered in kind or degree as shown by the Guidelines, policy statements and official commentary. Respect the fifteen-year minimum subject to authorized assistance relief. Give separate effect to the successful Rule 35(b) motion, leaving the degree of credit to the sentencing court.
+
+**Treatment of earlier authority:** *Booker* controls indispensable findings and departure authority. *Rita* distinguishes forfeiture from admission and requires explanation. *Peugh* bars retrospective increases.
 
 ### Violent force under the Armed Career Criminal Act
 
@@ -5735,6 +5924,57 @@ For the federal collateral-review and conditional-writ rulings in No. 05-11287, 
 **Operative remedy or transition:** The Court unanimously affirmed rejection of an independent rehabilitation-based departure or variance and of a binding forty-percent reduction. Seven Justices vacated the 65-month sentence for resentencing. The judge may select the same term after considering the evidence within lawful discretion.
 
 **Treatment of earlier authority:** *Williams* makes the actual effect of error decisive. *Moore* and *Rita* require attention to the authority the judge understood and the reasons given.
+
+### Mandatory consecutive firearm terms and discretion on other counts
+
+#### Dean v. United States
+
+**Docket or dockets:** No. 15-9260.
+**Decided:** April 3, 2017.
+
+##### May the judge consider mandatory consecutive firearm terms when sentencing on other counts?
+
+**Holding:** Under 18 U.S.C. §§3553(a) and 3584(b) the judge may consider the entire punishment in choosing among lawful sentences on other counts and must consider a material argument about the total bearing on that choice. The judge decides its weight. Section 924(c)(1)(D)(ii) requires adding each mandatory term in full, consecutive to every other term, without dictating the length of the underlying sentence.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, unanimous.
+
+**Material application:** Under the statute governing Dean, the second distinct firearm conviction in the same prosecution carried the higher minimum. The five-year and twenty-five-year terms must both be added. Congress expressly barred compensating for aggravated identity theft punishment in §1028A(b)(3) but imposed no corresponding restriction here.
+
+**Treatment of earlier authority:** *Deal* governs the higher term. *Gonzales* and *Abbott* preserve lawful choices on other counts while requiring full consecutive punishment here. *Pepper* requires consideration of material information within those choices. The Court rejects *Hatcher*’s categorical exclusion of the total and preserves its rejection of a variance without independent authority.
+
+##### Can the mandatory firearm term support a departure below the binding range on another count?
+
+**Holding:** Neither §924(c) nor §3553(a) independently authorizes a sentence outside the binding Guidelines range. Section 3553(b)(1) requires a circumstance warranting different punishment that the Commission inadequately considered in kind or degree. The ordinary firearm addition cannot support or enlarge a departure. Consider the total only within discretion the range or an independent departure ground allows.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, unanimous.
+
+**Material application:** Guideline §5G1.2(a) requires independent imposition and the commentary to §2K2.4 guards against duplicate weapon increases. As *Working* recognizes, the Commission accounted for the ordinary addition. Disagreement with accumulating the terms supplies no ground.
+
+**Treatment of earlier authority:** *Booker* and *Fanfan* keep constitutionally supported ranges binding. *Gall* requires an authorized departure on reasons actually given. Under *Koon*, consult the Guidelines, policy statements and lawful commentary. Exclude forbidden grounds. Discouraged or already considered circumstances must distinguish the case exceptionally in kind or degree. An encouraged ground may qualify if the Commission did not account for it. Test unmentioned grounds against the Guidelines’ structure and theory. *Stinson* gives effect to commentary within lawful choices left open by the independently construed Guideline.
+
+##### What follows from categorical exclusion of Dean’s argument?
+
+**Holding:** Dean’s request for one day on each other count preserved his objection to excluding the total from every lawful choice even if that particular variance was unavailable. For this preserved error, Criminal Rule 52(a) requires the Government to show on the whole record that no lawful lower sentence was available or that the judge would have imposed the same lawful sentence under the correct rule.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III and mandate, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The judge treated 84–105 months as advisory and chose 40 months in isolation. His preference for 360 months plus one day strongly weighs against harmlessness if even a smaller reduction was possible. Neither the preference nor observations about Dean’s follower role and limited violence establish a lawful written departure ground. The six verdicts do not establish every fact needed to fix the range. Accepting a calculation does not admit its supporting facts as elements.
+
+**Operative remedy or transition:** Vacate the Eighth Circuit’s affirmance of the four concurrent 40-month terms and remand to that court. The 400 months remain effective during appellate review. All six convictions and both firearm terms stand. The robbery challenge was outside the grant. If the Government meets its burden, affirm without increase or a remand for its benefit. Otherwise resentence only on the four affected counts.
+
+**Treatment of earlier authority:** *Nelson v. United States* requires the actual range and reasons. *Williams* and *Pepper* require proof that the same lawful term would have been chosen, beyond showing it was possible. Under *Greenlaw*, without a Government cross-appeal a failed defense challenge permits no increase.
+
+##### How must the Eighth Circuit ascertain lawful choices and limit any resentencing?
+
+**Holding:** Examine the existing indictment, verdicts, admissions, waivers, criminal history and original reasons, including the sealed writing. Each fact necessary to raise a binding floor or ceiling, including recidivism, requires the applicable federal charge and a unanimous jury finding beyond reasonable doubt, valid admission as an element or judicial finding beyond reasonable doubt after lawful jury waiver. Omit unsupported increases. The judge may find mitigation.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III and mandate, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Under §3742(e) review departure authority and sufficiency independently, historical findings for clear error and extent for reasonableness on actual lawful grounds. Intentional waiver of a separate objection forecloses relief on it. Under Rule 52(b) a forfeited error may be remedied only if it is plain, affects substantial rights and seriously affects the fairness, integrity or public reputation of judicial proceedings.
+
+**Operative remedy or transition:** Under §3742(f)–(g) apply the original sentencing Guidelines and then-effective congressional amendments unless comparing complete manuals on identical lawful facts shows a retrospective range increase. Then use the offense-period manual. A departure requires a ground specifically and affirmatively given in the original written reasons, held permissible by the circuit and found warranted by the judge. Respect statutory limits, consider the total within lawful discretion, explain the sentence in open court including the point chosen in a range spanning more than 24 months and state specific departure reasons orally and in writing.
+
+**Treatment of earlier authority:** *Peugh* governs retrospective increases. *Molina-Martinez* directs attention to lost choices and recalculation, reserving its plain-error burden for forfeiture. *Pepper* preserves the statutory limits on departure grounds at resentencing.
 
 ### Imprisonment to promote rehabilitation
 

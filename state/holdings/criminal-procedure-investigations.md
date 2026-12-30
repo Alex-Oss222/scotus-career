@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -423,6 +423,25 @@ For jurisdiction to review Florida’s judgment, see [Federal Courts](../HOLDING
 - New York v. Harris, 495 U.S. 14 (1990): retained as a distinct protected-interest and remedial analogy; its home-entry facts do not settle this statement's causal source.
 - Segura v. United States, 468 U.S. 796 (1984), and United States v. Crews, 445 U.S. 463 (1980): causal-product principles remain available without a new application finding here.
 - Illinois v. Krull, 480 U.S. 340 (1987): its separate statutory-reliance defense remains available for lawful consideration, without a merits ruling on its predicates.
+
+### Pretrial imprisonment after a judicial finding of probable cause
+
+#### Manuel v. City of Joliet — the Fourth Amendment basis for custody under legal process
+
+**Docket or dockets:** No. 14-9496.
+**Decided:** March 21, 2017.
+
+See also [responsibility for each period of detention and the unresolved accrual question](../HOLDINGS.md#civil-liability-and-accrual-for-detention-under-legal-process) under Federal Courts: Immunities and Remedies, *Manuel v. City of Joliet*, No. 14-9496, March 21, 2017.
+
+##### Does judicial authorization end the Fourth Amendment’s protection against pretrial imprisonment without probable cause?
+
+**Holding:** Actual pretrial imprisonment remains a seizure requiring probable cause after legal process begins. A plausible allegation that officials fabricated the only material evidence supporting the custody order states a Fourth Amendment claim against state officials through the Fourteenth Amendment. An available state remedy cannot justify the seizure.
+
+**Proposition-level authority:** Justice Kagan’s opinion for eight Justices, all except Thomas.
+
+**Material application:** On independent review under Rule 12(b)(6), allegations of two negative tests supported an inference that the technician’s report and the officer’s identification of the pills were false. Removing those accounts left the sworn complaint without a basis for detention. The later laboratory result alone would not establish fabrication. The grand-jury minutes fell outside the pleadings and the indictment date alone established no independent justification.
+
+**Treatment of earlier authority:** *Gerstein* and *Powell* require reliable, prompt judicial review of extended detention. *Franks* supplies the inquiry after removing the falsehood. Under *Malley* and *Clanton*, the resulting order does not insulate the official who procured it by deception. *Albright* settled only the substantive due process judgment there. *Zahrey* addresses a distinct due process injury from deliberate corruption of proceedings.
 
 ### Court-employee warrant-record errors
 
@@ -4389,6 +4408,68 @@ See also [personal liability, the divided judgment on Ashcroft and fair warning]
 **Treatment of earlier authority:** Graham requires reassessment as justification changes and control is obtained. Brower v. County of Inyo supplies intentional control as the relevant seizure characteristic; Summers does not authorize unjustified continuing force.
 
 For Holland, June 30, 2003, Tenth Circuit No. 99-1373, on interlocutory review, individual damages proof and the separate deployment and continued-restraint immunity dispositions, see Federal Courts: Immunities and Remedies — Holland ex rel. Overdorff v. Harrington — individual immunity and appellate scope.
+
+### Fourth Amendment protection against gunfire across the border
+
+#### Hernandez v. Mesa — seizure, deadly force and due process
+
+**Docket or dockets:** No. 15-118.
+**Decided:** June 26, 2017.
+
+See [the personal action, notice and reinstatement of the Fourth Amendment claim](../HOLDINGS.md#personal-liability-for-a-federal-officers-cross-border-arrest-by-gunfire) under Federal Courts: Immunities and Remedies, *Hernandez v. Mesa*, No. 15-118, June 26, 2017.
+
+##### Does the Fourth Amendment protect a person stopped by a shot immediately across the border?
+
+**Holding:** The Fourth Amendment covers a federal officer’s intentional shooting from the United States that stops a person immediately across the line to apprehend him for suspected entry during the same encounter begun on American soil. Neither substantial lasting ties to the United States nor continuing American control over the foreign bank is required.
+
+**Proposition-level authority:** Justice Kruger’s Part II, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Hernández voluntarily came onto the American bank. Mesa allegedly exercised arrest power from Texas and directly accomplished the intended restraint by gunfire after Hernández returned to Mexico. That encounter supplies the connection even if Mexico alone controlled its bank. A domestic decision with eventual foreign effects alone would not.
+
+**Treatment of earlier authority:** *Brower* and *Scott* require restraint by the means intentionally applied. *Garner* includes fatal restraint. *Verdugo-Urquidez*, preserved by *Chavez*, gave weight to national membership or sufficient voluntary connections in rejecting a nonresident’s challenge to a search of his property in Mexico. This arrest required no authority to search or govern foreign premises. *Boumediene* informs the practical inquiry in its habeas setting. *Rasul v. Myers* and *Ali* address duties arising from settled control of foreign custody.
+
+##### Did the parents plausibly allege unreasonable deadly force?
+
+**Holding:** Each shot requires objectively reasonable grounds to anticipate death or serious injury and force reasonably necessary in light of that danger. Assess each shot from the officer’s position at the time, accounting for reasonably apparent material changes in danger. An officer using deadly force to prevent escape must warn if feasible.
+
+**Proposition-level authority:** Justice Kruger’s Part III, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** On independent review under Rule 12(b)(6), the well-pleaded account and favorable reasonable inferences describe an unarmed boy standing still by a pillar, offering no resistance and posing no threat. Suspected unlawful entry and retreat alone could justify neither shot. The contrary report of close-range rock throwing could affect the assessment of danger reasonably attributable to Hernández, but it cannot resolve the dispute at dismissal.
+
+**Treatment of earlier authority:** *Graham* requires attention to the offense, resistance, flight and immediate danger. *Garner* requires serious danger beyond escape and warning where feasible. *Scott* considers those exposed, time to act and realistic safer alternatives without requiring their exhaustion. *Plumhoff* requires reassessment as the apparent danger changes.
+
+##### Can the same shooting support a separate substantive due process claim?
+
+**Holding:** When the Fourth Amendment governs the force used to accomplish a seizure, that same force and injury cannot support an additional Fifth Amendment substantive due process claim.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The District Court considered this ground and the Government renewed it. Describing the shooting as deliberate indifference identified no separate act or injury.
+
+**Material judgment:** The Court affirmed the Fifth Amendment dismissal, 9–0. Seven relied on the Fourth Amendment as the specific measure of force. The Court did not adopt the Fifth Circuit’s immunity ground.
+
+**Treatment of earlier authority:** *Graham* supplies the specific constitutional measure. *Lewis* involved an unintended pursuit injury. *X-Citement Video* permits defense of the same dismissal on a supported alternative ground that changes neither party’s rights under the judgment.
+
+### Reasonable force after an unlawful entry
+
+#### County of Los Angeles v. Mendez — provocation and excessive force
+
+**Docket or dockets:** No. 16-369.
+**Decided:** May 30, 2017.
+
+See also [causation and damages for a shooting after an unlawful entry](../HOLDINGS.md#damages-for-a-shooting-after-an-unlawful-entry) under Federal Courts: Immunities and Remedies, *County of Los Angeles v. Mendez*, No. 16-369, May 30, 2017.
+
+##### Can a separate Fourth Amendment violation make otherwise reasonable force excessive?
+
+**Holding:** Once force is found objectively reasonable in all the circumstances, a distinct Fourth Amendment violation cannot by itself make it excessive, even if officers intentionally or recklessly provoked a violent response through that violation. A deliberate choice of force immediately and materially shaping the seizure may itself require review.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Material application:** As Mendez lifted a realistic BB gun to rise, the deputies reasonably perceived a grave threat. On the premise that the defensive fire was reasonable, the unlawful entry could not support the Ninth Circuit’s provocation theory.
+
+**Limits and questions not reached:** The lower court did not decide whether the deputies’ earlier tactics independently made the force unreasonable under *Graham*. The grant excluded that distinct issue and the question of immunity if the provocation rule survived.
+
+**Treatment of earlier authority:** *Graham v. Connor* and *Plakas* require review of the full circumstances from each officer’s position. *Holland* reaches deliberate force choices shaping the seizure and *White v. Pauly*, Part II, requires personal assessment. *Garner* preserves necessity and serious danger for deadly force, including feasible warning to prevent escape. *Scott* considers realistic safer alternatives without requiring exhaustion. *Saucier* accounts for reasonable factual mistakes once on the merits and reserves legal notice for immunity.
 
 ### Whether the announced cocaine-warrant entry required a longer wait or a higher threshold for property damage
 

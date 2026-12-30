@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## First Amendment
 
@@ -23,7 +23,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Current-force modification:** Rounds sets the limit when the prescribed words themselves misstate what the medical evidence shows. Where a required list of known procedure risks conveys an unsupported causal claim, the providers may challenge that command on its face even if they can immediately correct it and no patient loses access to care. Casey’s permission to require accurate, material medical information remains in force.
 
-**Limits and questions not reached:** Required content is the procedure, material risks and alternatives, probable gestational age and childbirth risks, not an ideological script. Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception. Stone concurs in the judgment only and adds no rationale vote. The separately invalidated timing and exclusive-speaker conditions do not acquire approval through this speech holding.
+**Limits and questions not reached:** Required content is the procedure, material risks and alternatives, probable gestational age and childbirth risks, not an ideological script. Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception. Stone-Zsela concurs in the judgment only and adds no rationale vote. The separately invalidated timing and exclusive-speaker conditions do not acquire approval through this speech holding.
 
 **Operative remedy or transition:** Deny the independent facial medical-content speech claim at this bounded scope; materially false, irrelevant or ideological implementation is not approved.
 
@@ -41,7 +41,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Proposition-level authority:** Souter's opinion, joined by White, Stevens, O'Connor, Scalia, Kennedy, Thomas: 7 direct rationale joins including the author.
 
-**Limits and questions not reached:** Availability means a right to review and obtain free materials if chosen, without acceptance, reading or endorsement. Assistance may be available for prenatal, childbirth and neonatal care, without eligibility or payment guarantees. Paternal liability remains despite an offer to pay for abortion and is not guaranteed collection; rape-related omission is permitted without a police report, including spousal rape. Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception. Clinicians may correct or criticize information. Stone concurs in the judgments only; Blackmun does not reach these independent speech grounds.
+**Limits and questions not reached:** Availability means a right to review and obtain free materials if chosen, without acceptance, reading or endorsement. Assistance may be available for prenatal, childbirth and neonatal care, without eligibility or payment guarantees. Paternal liability remains despite an offer to pay for abortion and is not guaranteed collection; rape-related omission is permitted without a police report, including spousal rape. Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception. Clinicians may correct or criticize information. Stone-Zsela concurs in the judgments only; Blackmun does not reach these independent speech grounds.
 
 **Operative remedy or transition:** Deny facial relief on each of the three independent speech claims at its bounded factual scope. Concrete falsehood, coercive distribution or materially different enforcement remains open.
 
@@ -57,7 +57,7 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Proposition-level authority:** Souter's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Thomas: 8 direct rationale joins including the author.
 
-**Limits and questions not reached:** Receipt of a copy occurs only if the patient chooses to review it; no reading or ideological assent is compelled. A written certificate documents actual lawful receipt, not personal agreement. Stone concurs in judgment only. The independent speech ruling does not add votes to any disputed prerequisite or certification dependency.
+**Limits and questions not reached:** Receipt of a copy occurs only if the patient chooses to review it; no reading or ideological assent is compelled. A written certificate documents actual lawful receipt, not personal agreement. Stone-Zsela concurs in judgment only. The independent speech ruling does not add votes to any disputed prerequisite or certification dependency.
 
 **Operative remedy or transition:** Deny the independent speech challenge to chosen materials and basic receipt certification. False distribution, forced reading or a certificate demanding ideological agreement remains challengeable.
 
@@ -95,7 +95,7 @@ For the separate distribution judgment, see Lee v. International Society for Kri
 
 ##### Whether continuous or repetitive solicitation and immediate personal receipt may be prohibited in the controlled terminal interiors
 
-**Authority of the judgment:** The per curiam judgment affirms denial of relief, 6–3, with Stone, White, O'Connor, Scalia, Kennedy and Thomas supporting. White's nonpublic-forum opinion has four supporters: White, O'Connor, Scalia and Thomas. Stone assumes public-forum protection and Kennedy applies it after classifying the common areas as public; their separate Ward applications do not join White's classification or reasonableness test. No controlling validity rationale or airport classification exists under Marks: different classification predicates and rules are not demonstrated logical subsets merely because one is more demanding.
+**Authority of the judgment:** The per curiam judgment affirms denial of relief, 6–3, with Stone-Zsela, White, O'Connor, Scalia, Kennedy and Thomas supporting. White's nonpublic-forum opinion has four supporters: White, O'Connor, Scalia and Thomas. Stone-Zsela assumes public-forum protection and Kennedy applies it after classifying the common areas as public; their separate Ward applications do not join White's classification or reasonableness test. No controlling validity rationale or airport classification exists under Marks: different classification predicates and rules are not demonstrated logical subsets merely because one is more demanding.
 
 **Limits and questions not reached:** The judgment binds the parties only within the immediate-payment construction. Requests for later support, general donation appeals, distribution, literature sales, airline-leased areas and secure operational areas are not resolved by a controlling rationale. No exception to viewpoint neutrality or new category of unprotected solicitation is established.
 
@@ -112,7 +112,7 @@ For the distinct limited collection judgment, see International Society for Kris
 
 ##### Whether the complete literature-distribution prohibition is valid in the controlled common terminal interiors
 
-**Authority of the judgment:** The per curiam judgment affirms invalidation, 6–3, supported by Stone, Blackmun, Stevens, O'Connor, Kennedy and Souter. Stone assumes nonpublic status and finds the ban unreasonable; O'Connor classifies the terminals as nonpublic and also finds it unreasonable. Kennedy, Blackmun, Stevens and Souter apply public-forum protection. No rationale or classification commands five votes. No controlling rationale exists under Marks: the forum predicates differ, and failing the more protective public-forum test does not entail unreasonableness in nonpublic property. The record establishes no adopted logical subset.
+**Authority of the judgment:** The per curiam judgment affirms invalidation, 6–3, supported by Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy and Souter. Stone-Zsela assumes nonpublic status and finds the ban unreasonable; O'Connor classifies the terminals as nonpublic and also finds it unreasonable. Kennedy, Blackmun, Stevens and Souter apply public-forum protection. No rationale or classification commands five votes. No controlling rationale exists under Marks: the forum predicates differ, and failing the more protective public-forum test does not entail unreasonableness in nonpublic property. The record establishes no adopted logical subset.
 
 **Limits and questions not reached:** The judgment supplies no categorical right to immediate collections, merchandise sales, obstruction or entry into private or secure operational areas. Particular viewpoint-neutral anti-obstruction, litter and location rules are not adjudicated. Neither an airport classification nor a literature-sales rule is established.
 
@@ -131,7 +131,7 @@ For the distinct limited collection judgment, see International Society for Kris
 
 **Holding:** The State may not use protected association to aggravate a capital sentence when the evidence establishes only abstract beliefs and supplies no supported connection to the crime, future danger, another legitimate sentencing issue, or the mitigation actually offered. The stipulated association evidence here lacks that connection and its admission violates the First and Fourteenth Amendments.
 
-**Proposition-level authority:** Part A of White’s opinion; Stone, Blackmun, Stevens, O’Connor, Scalia, Kennedy and Souter join White at this level of generality.
+**Proposition-level authority:** Part A of White’s opinion; Stone-Zsela, Blackmun, Stevens, O’Connor, Scalia, Kennedy and Souter join White at this level of generality.
 
 **Limits and questions not reached:** No universal bar excludes association evidence tied to witness bias, demonstrated racial motive, future danger, another legitimate sentencing issue, or actual mitigation. A white victim does not categorically exclude racial motive in another case.
 
@@ -172,7 +172,7 @@ For the distinct limited collection judgment, see International Society for Kris
 
 **Holding:** Once a compulsory-bar member makes a continuing objection to financing nongermane ideological activity, the bar may not require repeated objections to each announced position or leave the reasonably disputed share available for use until each new objection arrives. The bar must provide adequate advance explanation and protect the disputed share before use through a reasonable reduction or adequate interest-bearing escrow; it retains the burden to justify chargeability.
 
-**Proposition-level authority:** Stone's opinion joined by White, Blackmun, Stevens, O'Connor, Kennedy, Souter, and Thomas; eight of nine participants.
+**Proposition-level authority:** Stone-Zsela's opinion joined by White, Blackmun, Stevens, O'Connor, Kennedy, Souter, and Thomas; eight of nine participants.
 
 **Current-force modification:** *Friedrichs* extends the protection for continuing objections to ordinary annual collections from public employees. The union must honor an objection to nonchargeable speech according to its terms across annual cycles unless withdrawn or replaced. Silence at a renewal deadline cannot end it.
 
@@ -190,7 +190,7 @@ For the distinct limited collection judgment, see International Society for Kris
 
 **Holding:** Membership in the compulsory bar alone does not establish constitutional bias in every arbitrator selected through a procedure giving the bar and objector one selection each and requiring a mutually selected or judicially appointed chair. Actual bias, a direct stake, or obstructive delay remains subject to review.
 
-**Proposition-level authority:** Stone's opinion joined on this proposition by the other eight Justices; all nine Justices.
+**Proposition-level authority:** Stone-Zsela's opinion joined on this proposition by the other eight Justices; all nine Justices.
 
 **Material application:** Neither party controls the chair, and judicial appointment is available if agreement fails. The shared indirect incidence of bar dues does not itself establish a direct stake in a particular award.
 
@@ -421,7 +421,7 @@ For the other program’s separate ripeness holding, see [Federal Courts: Justic
 
 **Holding:** A law selecting crime-related expression for a special financial escrow is content based and must be necessary and narrowly drawn to serve a compelling interest. Section 632-a fails because it burdens an entire covered contract, including incidental discussion and unprosecuted admissions, while leaving other assets outside its special reach; it therefore may not be enforced against this publishing contract.
 
-**Proposition-level authority:** O'Connor's opinion joined by Stone, White, Stevens, Scalia, and Souter; six of eight participants. Blackmun's and Kennedy's judgment-only concurrences are not counted as joins in this rationale.
+**Proposition-level authority:** O'Connor's opinion joined by Stone-Zsela, White, Stevens, Scalia, and Souter; six of eight participants. Blackmun's and Kennedy's judgment-only concurrences are not counted as joins in this rationale.
 
 **Material application:** The payment restraint depends on the work's content and affects access to protected expression without requiring a purpose to suppress ideas. Excluding victimless crimes and releasing limited production or legal expenses do not cure the statute's breadth.
 
@@ -474,7 +474,7 @@ For the other program’s separate ripeness holding, see [Federal Courts: Justic
 
 **Holding:** The First Amendment does not make a demonstration fee invalid merely because it exceeds a nominal amount, or valid merely because it is small. Cox's allowance for lawful, nondiscriminatory regulatory cost recovery survives; a fee's lawful purpose, content neutrality, and bounded administration govern the defects presented here.
 
-**Proposition-level authority:** Blackmun's opinion of the Court, joined by Stevens, O'Connor, Kennedy and Souter, independently controls both rejections of numerical shortcuts. White's dissent, joined by Scalia and Thomas, and Stone's separate concurrence also reject a universal nominal ceiling; no judgment-only position is converted into a full-opinion join.
+**Proposition-level authority:** Blackmun's opinion of the Court, joined by Stevens, O'Connor, Kennedy and Souter, independently controls both rejections of numerical shortcuts. White's dissent, joined by Scalia and Thomas, and Stone-Zsela's separate concurrence also reject a universal nominal ceiling; no judgment-only position is converted into a full-opinion join.
 
 **Limits and questions not reached:** No permissible dollar amount or comprehensive schedule of recoverable costs is fixed. A fee exceeding a nominal amount must still have a lawful purpose, neutral criteria and bounded administration.
 
@@ -496,13 +496,13 @@ For the other program’s separate ripeness holding, see [Federal Courts: Justic
 
 **Holding:** Tennessee's campaign-specific prohibition is a content-based restriction on political speech, and ordinary public sidewalks and streets within the 100-foot boundary remain public forums. The State must show that this restriction is necessary to serve a compelling interest and narrowly drawn to achieve that end; viewpoint neutrality and the availability of speech beyond the boundary do not by themselves lower that scrutiny.
 
-**Proposition-level authority:** Seven participating Justices expressly adopt this governing proposition at the same level of generality: Blackmun's plurality, joined by Stone, White and Kennedy, and Stevens's dissent, joined by O'Connor and Souter. It is an independently majority-supported proposition, not a seven-Justice judgment coalition or an Opinion of the Court. Scalia rejects the forum classification and applies a different standard.
+**Proposition-level authority:** Seven participating Justices expressly adopt this governing proposition at the same level of generality: Blackmun's plurality, joined by Stone-Zsela, White and Kennedy, and Stevens's dissent, joined by O'Connor and Souter. It is an independently majority-supported proposition, not a seven-Justice judgment coalition or an Opinion of the Court. Scalia rejects the forum classification and applies a different standard.
 
 **Material application:** Viewpoint neutrality and opportunities to speak beyond the boundary do not make campaign-specific content discrimination neutral. The Justices applying strict scrutiny disagree about necessity and tailoring in this facial challenge.
 
 **Limits and questions not reached:** The majority-supported scrutiny rule supplies no shared validity rationale or numerical safe harbor. The separate 300-foot provisions, larger zones, periods outside voting, unrelated political speech, discriminatory enforcement, incidental bumper stickers, unusual highway applications and unreviewed state constitutional grounds remain undecided.
 
-**Operative remedy or transition:** The judgment invalidating the 100-foot restriction is reversed and remanded, 5–3, by Stone, White, Blackmun, Scalia and Kennedy. The governing scrutiny proposition has a different, seven-Justice coalition; Thomas takes no part.
+**Operative remedy or transition:** The judgment invalidating the 100-foot restriction is reversed and remanded, 5–3, by Stone-Zsela, White, Blackmun, Scalia and Kennedy. The governing scrutiny proposition has a different, seven-Justice coalition; Thomas takes no part.
 
 **Treatment of earlier authority:**
 
@@ -515,7 +515,7 @@ For the other program’s separate ripeness holding, see [Federal Courts: Justic
 
 ##### Whether this 100-foot restriction survives the facial challenge
 
-**Authority of the judgment:** The judgment invalidating the restriction is reversed and remanded, 5–3: Stone, White, Blackmun, Scalia and Kennedy support reversal; Stevens, O’Connor and Souter oppose it. Thomas takes no part. No controlling validity rationale exists under *Marks*: Blackmun’s plurality, joined by Stone, White and Kennedy, treats the place as a public forum and finds strict scrutiny satisfied; Scalia treats the polling environs during voting as a nonpublic forum subject to reasonableness and viewpoint neutrality. The different forum predicates are not established logical subsets, and Scalia does not adopt the plurality’s necessity or tailoring conclusion.
+**Authority of the judgment:** The judgment invalidating the restriction is reversed and remanded, 5–3: Stone-Zsela, White, Blackmun, Scalia and Kennedy support reversal; Stevens, O’Connor and Souter oppose it. Thomas takes no part. No controlling validity rationale exists under *Marks*: Blackmun’s plurality, joined by Stone-Zsela, White and Kennedy, treats the place as a public forum and finds strict scrutiny satisfied; Scalia treats the polling environs during voting as a nonpublic forum subject to reasonableness and viewpoint neutrality. The different forum predicates are not established logical subsets, and Scalia does not adopt the plurality’s necessity or tailoring conclusion.
 
 **Limits and questions not reached:** The judgment binds this facial challenge to the 100-foot boundary during voting. Neither the four-Justice application nor Scalia’s nonpublic-forum theory becomes a controlling exception. The separately majority-supported scrutiny rule appears above. The separate 300-foot provisions, larger zones, periods outside voting, unrelated speech, discriminatory enforcement, incidental bumper stickers, unusual highway applications and unreviewed state constitutional grounds remain undecided.
 
@@ -532,7 +532,7 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Holding:** Public secondary-school officials violate the Establishment Clause when they select clergy, request invocations and benedictions, guide the prayers' religious content and incorporate that worship into the official graduation program. Neither nonsectarian language nor formally optional attendance cures that sponsorship; no separate showing of punishment or quantified social pressure is required to invalidate this practice.
 
-**Proposition-level authority:** Part II of Blackmun's opinion, joined by Stone, Stevens, O'Connor and Souter; five Justices adopt this independently sufficient sponsorship ground. Kennedy does not join Part II.
+**Proposition-level authority:** Part II of Blackmun's opinion, joined by Stone-Zsela, Stevens, O'Connor and Souter; five Justices adopt this independently sufficient sponsorship ground. Kennedy does not join Part II.
 
 **Material application:** The principal selected the rabbi, requested prayer, supplied civic-prayer guidance and placed the exercise in the program. A desire for solemnity does not authorize the State to undertake religious presentation; the record does not establish that officials wrote or edited a complete prayer script.
 
@@ -544,7 +544,7 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Independent alternative holding:** School-directed clergy prayer at a public secondary-school graduation independently violates the Establishment Clause when school control and the ceremony's importance place objecting students under substantial pressure to participate, appear to participate or forgo the occasion. Formally optional attendance and the opportunity to stand or remain silent do not remove that pressure here; mere offense alone is insufficient.
 
-**Proposition-level authority for alternative holding:** Kennedy's concurrence in part and in the judgment, joined by Blackmun, Stevens, O'Connor and Souter; five Justices expressly adopt this independently sufficient ground. It controls through direct majority support, not Marks. Stone does not join this writing.
+**Proposition-level authority for alternative holding:** Kennedy's concurrence in part and in the judgment, joined by Blackmun, Stevens, O'Connor and Souter; five Justices expressly adopt this independently sufficient ground. It controls through direct majority support, not Marks. Stone-Zsela does not join this writing.
 
 **Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's independent majority holdings on school-organized worship and on school-created pressure remain controlling in their setting.
 
@@ -563,7 +563,7 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Holding:** A criminal prohibition is facially invalid when, even under its authoritative state-law construction, it reaches substantial protected expression relative to its legitimate sweep and cannot be cured by permissible limiting construction or partial invalidation. St. Paul's injury-and-resentment coverage extends beyond personally abusive provocation of an immediate breach of the peace and is therefore substantially overbroad.
 
-**Proposition-level authority:** Stone's opinion of the Court, joined by White, Blackmun, Stevens and O'Connor; five Justices adopt this rule and application. Scalia, Kennedy, Souter and Thomas support the same judgment on a distinct content-discrimination ground. Those paths are not combined into a broader nine-Justice rule, and no Marks synthesis enlarges the actual majority holding.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by White, Blackmun, Stevens and O'Connor; five Justices adopt this rule and application. Scalia, Kennedy, Souter and Thomas support the same judgment on a distinct content-discrimination ground. Those paths are not combined into a broader nine-Justice rule, and no Marks synthesis enlarges the actual majority holding.
 
 **Material application:** Religious criticism and hostile debate about race or gender can cause resentment without personally provoking immediate violence. The authoritative state construction binds on state law, but its repeated injury branch still reaches protected speech; calling it fighting words, or adding an incitement branch, does not cure that coverage. The serious cross-burning allegation does not validate the ordinance's ordinary unconstitutional applications.
 
@@ -682,6 +682,25 @@ The Court does not invalidate supported rules against in-person coercion, false 
 - Richmond Newspapers, Inc. v. Virginia, 448 U.S. 555: access’s public oversight function applied.
 - Globe Newspaper Co. v. Superior Court, 457 U.S. 596: categorical closure rejected in favor of a particularized justification.
 - Press-Enterprise Co. v. Superior Court (II), 478 U.S. 1: trial-like preliminary-hearing access and the fair-trial closure requirements applied.
+
+### Press access to a voluntary list of suspected coconspirators
+
+#### North Jersey Media Group Inc. v. United States — the function of a private discovery exchange
+
+**Docket or dockets:** Third Circuit No. 16-2431, 836 F.3d 421 (judgment below).
+**Decided:** June 8, 2017.
+
+See also [whether disclosure remains a live dispute after trial](../HOLDINGS.md#a-continuing-request-to-inspect-a-withheld-letter-after-trial) under Federal Courts: Justiciability and [common-law inspection of the chambers copy and the remedy](../HOLDINGS.md#common-law-inspection-of-discovery-copied-to-chambers) under Federal Courts, *North Jersey Media Group Inc. v. United States*, Third Circuit No. 16-2431, 836 F.3d 421 (judgment below), June 8, 2017.
+
+##### Does the First Amendment open a voluntary response to a request for particulars?
+
+**Holding:** No qualified right of access attaches to a private identification of possible coconspirators that serves defense investigation without binding the prosecution or adjudicating the accusations. The inquiry examines the history of access to the activity actually performed and the contribution public observation makes to that activity. A change in delivery cannot strip binding particulars of their function.
+
+**Proposition-level authority:** Justice Kruger’s opinion, unanimous.
+
+**Material application:** Although the defense had requested a bill of particulars under Criminal Rule 7(f), the court neither ordered one nor confined the proof to the list. The motions ended on counsel’s representations. The private exchange functioned as discovery, with no tradition of public inspection. Reporting untested suspicions would not amount to observing a trial or scrutinizing an evidentiary decision.
+
+**Treatment of earlier authority:** *El Vocero* and *North Jersey Media Group v. Ashcroft* look past labels to history and function. *Woodford* protects observation of integral stages of open proceedings. *Miami University* and *Center for National Security Studies* distinguish related internal files and investigative lists. The Third Circuit’s *Smith* concerned particulars that defined the accusation.
 
 ### Religious viewpoints in a school forum
 
@@ -1952,7 +1971,7 @@ For the other questions in Capitol Square Review and Advisory Board v. Pinette, 
 
 **Holding:** Ohio may not exclude this genuinely private religious display from Capitol Square’s actual, generally available forum on the categorical ground that its religious message and proximity to the Statehouse necessarily establish religion. The judgment concerns the proposal presented, including its offered private-attribution safeguard; it neither finds the later sign adequate nor creates an unconditional right to every unattended display.
 
-**Proposition-level authority:** Stone, Parts II–III, joined by O’Connor, Scalia, Kennedy, Souter, Thomas and Breyer: seven votes for this bounded speech and access holding. Those seven do not adopt one comprehensive Establishment Clause test.
+**Proposition-level authority:** Stone-Zsela, Parts II–III, joined by O’Connor, Scalia, Kennedy, Souter, Thomas and Breyer: seven votes for this bounded speech and access holding. Those seven do not adopt one comprehensive Establishment Clause test.
 
 **Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. Under this decision's own holding, no categorical Establishment Clause prohibition excludes a private religious display from an open forum, and no universal disclaimer is required. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location.
 
@@ -1979,7 +1998,7 @@ For the other questions in Chabad-Lubavitch of Georgia v. Miller, decided June 2
 
 **Holding:** A State that actually opens a designated forum to comparable private unattended expression may not exclude an otherwise eligible religious viewpoint merely by asserting that its Capitol location necessarily establishes religion. On this record that categorical defense does not justify judgment for Georgia; lawful access must be provided on the neutral terms governing comparable private expression, with the actual form of relief left for proceedings below.
 
-**Proposition-level authority:** Souter, Part II, joined by Stone, O’Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer: eight votes for this bounded judgment and speech holding; Stevens dissents from its application.
+**Proposition-level authority:** Souter, Part II, joined by Stone-Zsela, O’Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer: eight votes for this bounded judgment and speech holding; Stevens dissents from its application.
 
 **Limits and questions not reached:** The indoor designated forum actually admits comparable sizeable unattended exhibits for several days. The Court does not endorse all the en banc reasoning or guarantee an unconditional display, and comparable secular access cannot be retained while excluding the otherwise eligible religious viewpoint.
 
@@ -1993,7 +2012,7 @@ For the other questions in Chabad-Lubavitch of Georgia v. Miller, decided June 2
 
 **Holding:** Neutral access does not establish religion merely because a genuine private-expression forum lies inside a state capitol, when the actual context makes clear that the religious expression remains private rather than governmental. Actual selection, financing, control, adoption, preferential treatment or obscured private sponsorship can change that conclusion; neither a forum label nor any unspecified sign automatically resolves attribution.
 
-**Proposition-level authority:** Souter, Part III, joined by Stone, O’Connor, Ginsburg and Breyer: five votes for this contextual rule. The additional decree-specific inquiry proposed in Part IV has only O’Connor, Souter, Ginsburg and Breyer; it is not a five-Justice mandate.
+**Proposition-level authority:** Souter, Part III, joined by Stone-Zsela, O’Connor, Ginsburg and Breyer: five votes for this contextual rule. The additional decree-specific inquiry proposed in Part IV has only O’Connor, Souter, Ginsburg and Breyer; it is not a five-Justice mandate.
 
 **Current-force modification:** Effective June 23, 1997, Agostini v. Felton rejects compulsory application of Lemon's purpose, effect and entanglement considerations as a universal test and resolves the supplementary public secular-instruction question. This decision's own holding remains controlling in its setting: it fixes no disclaimer and creates no new coercive remedy. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship.
 
@@ -3142,6 +3161,33 @@ For Congress's congruent-and-proportional enforcement authority and its limits, 
 **Operative remedy or transition:** The clarified preliminary injunction is affirmed against indecency under §223(a)(1)(B) and corresponding §223(a)(2) liability, and against §223(d)(1)–(2). Section (a)(2) remains enforceable for (a)(1)(A), (C), (D), (E), and obscenity or child pornography under (a)(1)(B). Section (d) has no separate textual obscenity branch and receives no such carve-out. The relief remains preliminary; no permanent decree or new monetary award is entered.
 
 **Material judgment:** Transmission and corresponding facility relief: 8–1, O'Connor opposing only the minor-only transmission applications. Display relief and preservation of severable independent law: unanimous.
+
+### Criminal prohibition on registered persons using social networks
+
+#### Packingham v. North Carolina
+
+**Docket or dockets:** No. 15-1194.
+**Decided:** June 19, 2017.
+
+##### Can North Carolina punish Packingham’s access to Facebook under its general registration law?
+
+**Holding:** The First Amendment, applied through the Fourteenth, bars punishment of Packingham’s lawful Facebook use under N.C. Gen. Stat. §14-202.5. Even assuming content neutrality, the ban burdens substantially more speech than the State showed necessary to protect children and leaves inadequate channels for the displaced exchanges.
+
+**Proposition-level authority:** Justice Kruger’s opinion on the application to Packingham, unanimous.
+
+**Material application:** Section 14-202.5 makes access a Class I felony for an Article 27A registrant who knows minors may join or create or maintain personal pages on the site. Registration suffices after supervision ends. Transmission originating or received in North Carolina supplies territorial jurisdiction. Packingham’s prior conviction, notice and alias bore on status or knowledge. His post celebrated dismissal of a traffic citation and involved no approach to a child. Protecting children from exploitation is important and the State may act before injury. Ease of enforcement alone cannot carry the added burden. The State failed to explain why measures targeting solicitation, harmful contact or purposeful collection of information about children for exploitation would be inadequate, or how email, blogs or separate pages would afford comparable exchanges with the same willing audience.
+
+**Treatment of earlier authority:** *Reno* protects online expression and receipt of information. On independent review, *Ward* and *McCullen* require practical narrow tailoring to a significant interest and ample usable alternatives on the assumed standard. The State need neither test every alternative nor select the least restrictive conceivable means. The Court did not classify the private service as a public forum or decide content neutrality.
+
+**Independent alternative holding:** Section 14-202.5 is facially invalid for substantial overbreadth. Its realistic applications to protected uses are substantial even relative to its full legitimate reach in preventing exploitation before contact. Access itself is the offense. No separable provision permits confinement to targeting, contact or improper purpose without adding a missing element.
+
+**Proposition-level authority for alternative holding:** Justice Kruger’s opinion on facial invalidity, unanimous.
+
+**Material application:** Four features define a covered site. Its operator must derive revenue related to the site. The site must facilitate social introductions for friendship, meeting people or information exchange, permit personal pages or profiles with features such as names, photographs, personal information and links to other pages, and let users communicate. A site offering just one service is excluded if that service is photo sharing, email, instant messaging or a chat room or a message board platform. A second exception covers sites primarily facilitating commercial transactions in goods or services among members or visitors. North Carolina acknowledged that Facebook, LinkedIn and Twitter are covered. The prohibition thus reaches ordinary adult conversation, job searches and reading news, even a President’s public posts. Those uses suffice without classifying other sites.
+
+**Operative remedy or transition:** Both grounds independently require reversal. The state courts must vacate the conviction and suspended sentence and dismiss the charge. Section 14-202.5 cannot support retrial. Registration and independent obligations remain effective. Separate contact offenses and individualized supervision conditions depend on their own terms.
+
+**Treatment of earlier authority:** *Hicks* and *Stevens* compare protected applications to the prohibition’s legitimate sweep. *Stevens* and *Reno* limit narrowing constructions and distinguish severance from adding an element.
 
 ### Public-employee speech and personal causation
 
@@ -5227,6 +5273,29 @@ See also [the prohibited course and fault as to its consequences](../HOLDINGS.md
 
 For the taxpayers' standing, see [Federal Courts: Justiciability](../HOLDINGS.md#could-detroit-taxpayers-challenge-the-unpaid-grants-or-obtain-relief-against-the-city-for-grants-it-had-already-paid). For retrospective relief and the fee award, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-the-taxpayers-obtain-repayment-or-another-tracing-proceeding-against-st-johns).
 
+### Religious ownership and reimbursement for secular playground work
+
+#### Trinity Lutheran Church of Columbia, Inc. v. Comer — equal eligibility and prospective relief
+
+**Docket or dockets:** No. 15-577.
+**Decided:** June 26, 2017.
+
+See [injury from exclusion and the effect of the Governor’s directive](../HOLDINGS.md#equal-competition-for-playground-grants-after-a-change-of-policy) under Federal Courts: Justiciability, *Trinity Lutheran Church of Columbia, Inc. v. Comer*, No. 15-577, June 26, 2017.
+
+##### May Missouri deny a church the chance to compete for reimbursement of secular playground resurfacing?
+
+**Holding:** The Free Exercise Clause forbids excluding an otherwise eligible owner solely because of its religious character when the secular playground work can be identified separately and verification and enforceable restrictions can confine payment to that work. The applicant must establish eligibility, costs and compliance. An actual connection between the expenditure and direct or indirect financing of devotional work can defeat reimbursement.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, unanimous.
+
+**Material application:** The proposed recycled-tire surface served safety and recycling purposes. Improving church property and saving the Church money did not establish a devotional purchase. Even assuming a compelling interest in preventing such financing, the exclusion swept too broadly. Missouri could verify eligible costs, inspect installation and enforce lawful use restrictions. Its no-aid provision did not show those measures inadequate. Neither separate incorporation nor a universal audit was essential.
+
+**Limits and questions not reached:** Equal eligibility gave the Church no right to a 2012 award. Free exercise supplied the relief sought without an independent equal protection decision. Allegations of selective awards in the proposed amendment lay outside the operative complaint.
+
+**Operative remedy or transition:** The Court reversed the affirmance of dismissal of the Free Exercise claim and remanded. The denial of leave to amend falls insofar as it depended on dismissal. Determine whether a declaration suffices or the Church establishes the need for a prospective injunction against the Director, considering present practice, likely irreparable injury, adequacy of legal remedies, relative hardships and the public interest. Confine relief to removing the affiliation barrier to this applicant’s equal consideration.
+
+**Treatment of earlier authority:** *Lukumi* requires strict scrutiny of an express religious disability. *Columbia Union College* requires a fair opportunity to establish eligibility for controlled payment for separable secular work. *American Atheists* permits such reimbursement for a secular fixture on religious property. *Locke* permits withholding public financing for devotional ministry training on grounds that do not reach this improvement.
+
 ### Official religious assurances in science instruction
 
 #### Freiler v. Tangipahoa Parish Board of Education
@@ -5761,6 +5830,37 @@ The interstate alternatives are compounding in a State that has entered a memora
 
 See also [the effect of the invalid ground on the verdict and retrial](../HOLDINGS.md#did-the-special-verdict-establish-that-punishing-promotion-alone-played-no-part-in-caronias-conviction) in Criminal Procedure.
 
+### Public invitations to share flight expenses
+
+#### Flytenow, Inc. v. FAA — proof of public carriage and prohibition of an unauthorized offer
+
+**Docket or dockets:** D.C. Circuit No. 14-1168 (judgment below).
+**Decided:** May 25, 2017.
+
+See also [review of the agency letter before enforcement](../HOLDINGS.md#review-before-enforcement-of-an-aviation-licensing-interpretation) under Federal Courts: Justiciability, *Flytenow, Inc. v. FAA*, D.C. Circuit No. 14-1168 (judgment below), May 25, 2017.
+
+##### May the FAA use the words and audience of a flight invitation to establish common carriage?
+
+**Holding:** On independent constitutional review, the First Amendment permits the FAA to determine from the exchange proposed and the people invited that a pilot is offering transportation to the public for compensation. Choosing the itinerary in advance and retaining discretion over individual requests do not close an invitation open to anyone who registers.
+
+**Proposition-level authority:** Justice Roberts’s opinion on proof, unanimous.
+
+**Material application:** Even assuming a genuine common purpose, a pilot paying at least a proportionate share and contributions confined to fuel, oil, airport expenses or rental fees, reimbursement reduces the pilot’s costs and counts as compensation without profit. Sections 61.113(a) and (c) of Title 14 permit that sharing on a private trip. Sharing costs on a private trip does not authorize public carriage. Any registrant could request a seat and open registration created no private relationship. Merely publishing an itinerary or explaining private sharing would not make the same offer. The audience matters regardless of the medium.
+
+**Treatment of earlier authority:** *Wisconsin v. Mitchell* permits use of words to prove independently regulated conduct. *Caronia* distinguishes evidence of an unlawful exchange from a truthful recommendation of lawful activity.
+
+##### When may the FAA prohibit the invitation itself before a flight takes place?
+
+**Holding:** The Federal Aviation Administration may enforce 14 C.F.R. §119.5(k) against an offer made directly or through an intermediary when the proposed compensated public operation independently requires authority under Part 119 and the pilot lacks it. The ban on advertising cannot itself make the underlying transaction unlawful.
+
+**Proposition-level authority:** Justice Roberts’s opinion on prohibition and the judgment, unanimous.
+
+**Material application:** Section 119.1(a)(1) reaches a person who operates or intends to operate as an air carrier. Changing the invited public to a private group changes the service itself. The letter imposes no prior clearance of messages or restraint on discussion of lawful sharing, including electronic arrangements.
+
+**Operative remedy or transition:** The Court affirmed denial of the petition to set aside the interpretation as applied to Flytenow’s proposed service.
+
+**Treatment of earlier authority:** *Expressions Hair Design* concerned different descriptions of the same exchange. *Central Hudson* requires lawful activity for protection of a commercial offer. Under *Caronia* and *Sorrell*, restraints on truthful, nonmisleading promotion of lawful activity still require justification. *Edenfield* requires evidence of real harm and direct, material advancement of a substantial interest. Under *Fox*, fit must be reasonable in light of direct controls available, without a least restrictive means requirement. An assertion of safety alone would fall short.
+
 ### Adult-business concentration evidence and preserved targeting objections
 
 #### City of Los Angeles v. Alameda Books, Inc., 535 U.S. 425
@@ -6032,6 +6132,47 @@ See also [the injury before enforcement](../HOLDINGS.md#preenforcement-review-of
 **Operative remedy or transition:** Florida’s public reprimand and $1,860.30 assessment of costs were affirmed, 6–3.
 
 **Treatment of earlier authority:** *White* distinguished a candidate’s views about issues from bias toward a party. A signed request for money creates a personal relationship with the recipient. *Caperton v. A. T. Massey Coal Co.* addresses recusal in a particular proceeding on account of extraordinary electoral support.
+
+### Public endorsements and outside campaign work by judicial candidates
+
+#### Wolfson v. Concannon — the validity of the endorsement and participation restrictions
+
+**Docket or dockets:** Ninth Circuit No. 11-17634, 811 F.3d 1176.
+**Decided:** May 8, 2017.
+
+See also [review against each official and the limits of personal relief](../HOLDINGS.md#prospective-review-of-professional-and-judicial-discipline-for-campaign-conduct) under Federal Courts: Justiciability, *Wolfson v. Concannon*, Ninth Circuit No. 11-17634, 811 F.3d 1176, May 8, 2017.
+
+##### What scrutiny and facial showing govern limits on outside electoral activity by nonsitting judicial candidates?
+
+**Holding:** Under the First and Fourteenth Amendments, Arizona must show that each restriction on private political speech and association is narrowly tailored to a compelling interest. Impartial adjudication and public confidence in it qualify. The State must account for comparable permitted conduct and explain why concrete, plausibly effective alternatives that burden less speech fall short. Separately the challenger must show substantial unconstitutional applications relative to each rule’s legitimate reach to obtain facial relief for overbreadth.
+
+**Proposition-level authority:** Justice Ginsburg’s Part II, unanimous.
+
+**Limits and questions not reached:** Compare realistic applications at the rules’ actual scope. Courts may not supply a narrowing construction limited to bargains or campaign leaders. Other speech opportunities alone cannot justify either restriction. The grant concerns only candidates who are not sitting judges.
+
+**Treatment of earlier authority:** *Mech* distinguishes regulation from selection of the State’s own message. *White* protects nonpromissory issue views and requires strict scrutiny. *Williams-Yulee* addressed the pressure of a personal appeal for funds. Each different restraint needs its own justification. *Playboy* governs less restrictive alternatives. *Stevens* and *Heller* govern facial comparison and relief. *Caperton* and *Rippo* require withdrawal for intolerable objective risks of bias in particular proceedings and leave room for constitutionally permissible preventive rules.
+
+##### May Arizona prohibit public endorsement of or opposition to another candidate for public office?
+
+**Holding:** Arizona may bar nonsitting judicial candidates from publicly endorsing or opposing candidates for public office. Rule 4.1(A)(3) of the Arizona Code of Judicial Conduct survives strict scrutiny for Wolfson’s planned endorsements and withstands the facial challenge. Public intervention for or against another candidate can create lasting political loyalties and expectations among supporters and lawyers without coordination, exchange or a likely court appearance. The same justification supports discipline for that conduct after election.
+
+**Proposition-level authority:** Justice Ginsburg’s Parts III.A and IV.A, joined by Breyer, Roberts, Sotomayor and Kagan. Roberts dissented on jurisdiction but accepted that determination in joining judgment for each commissioner.
+
+**Material application:** Private preferences, publicizing endorsements received, accepting help, discussing issues and endorsing noncandidates do not entail the same intervention. Even a remote national endorsement can enlist local loyalties. Predicting appearances misses those ties. Disclosure, limits on exchanges or misuse of office and later recusal cannot undo public alignment. Repeated substitutions also burden small courts. The remote examples do not show substantial overbreadth.
+
+**Operative remedy or transition:** Affirm summary judgment denying declaratory and injunctive relief to Wolfson on both live challenges to (3) against Chief Bar Counsel and each remaining commissioner.
+
+##### May Arizona prohibit active work in outside campaigns?
+
+**Holding:** Rule 4.1(A)(5) survives strict scrutiny for Wolfson’s planned help and withstands the facial challenge. Arizona may prohibit nonsitting judicial candidates from working in other candidates’ campaigns and organized ballot campaigns, including as ordinary volunteers. Working relationships with organizers can create continuing obligations even without a title or a reciprocal bargain. Discipline for that service after election rests on the same ground.
+
+**Proposition-level authority:** Justice Ginsburg’s Parts III.B and IV.B, joined by Breyer, Roberts, Sotomayor, Kagan and Kruger. Roberts dissented on jurisdiction but accepted that determination in joining judgment for each commissioner.
+
+**Limits and questions not reached:** The candidate’s own election, reelection or retention campaign is excluded. Rules 4.1(A)(4) and (C) preserve limited contributions, permitted activity concerning the legal system and attendance short of public endorsement. Personal discussion of initiatives remains open subject to impartiality and commitment restrictions. Speaking for oneself differs from serving a campaign and cannot replace the interest in acting with others.
+
+**Material application:** Organizers of a ballot campaign can reciprocate even though the measure cannot. Restrictions on formal office, exchanges or misuse of office miss informal obligations. Disclosure and later withdrawal leave the relationship intact.
+
+**Operative remedy or transition:** Affirm denial of declaratory and injunctive relief on both live challenges to (5) against Chief Bar Counsel and each remaining commissioner. The judgments on speaking, financing and solicitation under (2), (4) and (6) stand outside the grant. The pledges dispute and the dismissed Disciplinary Commission defendants remain outside the case.
 
 ### Public project bonds and actual financed function
 
@@ -7142,6 +7283,62 @@ For the command required to establish territorial coverage, see *Apel*, No. 12-1
 
 **Treatment of earlier authority:** *Central Hudson* supplies the substantial-interest, advancement and fit requirements. *Fox* allows a reasonable choice among effective measures. *Discovery Network* and *Edenfield* require a supported connection between the selected uses and the claimed harm in the professional setting. *U.S. West* and the two *Trans Union* decisions preserve genuinely fitted protections against disclosure for a distinct secondary use. *Western States Medical Center* requires attention to direct regulation of the underlying conduct when the State seeks to change the effects of truthful persuasion.
 
+### Posted cash prices and simultaneous disclosure of a credit surcharge
+
+#### Expressions Hair Design v. Schneiderman
+
+**Docket or dockets:** No. 15-1391.
+**Decided:** March 29, 2017.
+
+##### Does New York’s rule for a single posted price regulate commercial speech?
+
+**Holding:** On the Second Circuit’s reading, New York General Business Law §518 regulates the merchant’s speech by forbidding one posted cash price accompanied by a simultaneous, prominent dollar or percentage addition for credit while permitting the same prices expressed as a higher price and a cash discount. That reading suffices to classify the restraint even if the treatment of two posted totals remains unsettled.
+
+**Proposition-level authority:** Justice Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Kagan and Kruger. Breyer and Sotomayor joined only the judgment.
+
+**Material application:** A merchant may offer 20 cents off $10.20 for cash but may not post $10 and announce a 2% card charge beside it. Only the form of the offer changes. The case excludes charges first disclosed at checkout.
+
+**Treatment of earlier authority:** *Rumsfeld v. FAIR* governs speech incidental to providing access for another speaker. This law directly controls the seller’s own message.
+
+##### How must the court distinguish required disclosure from suppression of truthful pricing information?
+
+**Holding:** For a purely factual, uncontroversial requirement to state the total card price to prevent deception, the State must justify the disclosure, establish a reasonable relation to preventing deception and avoid undue burdens. A further restraint on truthful, nonmisleading descriptions of lawful prices requires proof of real harm, direct and material advancement of a substantial interest and reasonable fit. Full disclosure as an alternative bears on fit without imposing a least-restrictive-means requirement.
+
+**Proposition-level authority:** Justice Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Kagan and Kruger.
+
+**Limits and questions not reached:** New York indicated it would not prosecute a merchant who posts both totals merely for calling the difference a surcharge. Whether §518 permits free explanation of that difference remains open. The Court decides neither which standard ultimately applies nor whether the law satisfies it. Shared facts and briefing supply no exceptional reason to reach the independent due process notice claim outside the question presented.
+
+**Operative remedy or transition:** All nine voted to vacate only the direction to dismiss the single-price speech claim and remand. On remand the Second Circuit must determine the law’s reach as needed, certifying to the New York Court of Appeals if authoritative clarification is necessary. Apply the appropriate standard to a developed record before deciding whether to grant declaratory or injunctive relief. The dispositions of the notice claim, facial challenges and claims concerning other displays stand.
+
+**Treatment of earlier authority:** *Zauderer* and *Milavetz* permit justified factual disclosure on a real risk of deception without proof a buyer was misled. A bare assertion of confusion is insufficient. *Central Hudson* and *Sorrell* govern selective restraints on protected commercial messages. *Fiore* permits certification while the federal court retains the constitutional issue. *Izumi* and *Madsen* limit review of independent claims outside the petition.
+
+### Viewpoint discrimination in federal trademark registration
+
+#### Matal v. Tam — private trademark expression and the two grounds for invalidating the condition
+
+**Docket or dockets:** No. 15-1293.
+**Decided:** June 19, 2017.
+
+See [the scope of review and the exception for the statutory defense](../HOLDINGS.md#exceptional-review-of-a-statutory-defense-to-trademark-refusal) under Federal Courts and [the meaning of persons in the disparagement clause](../HOLDINGS.md#people-identified-by-group-in-the-trademark-disparagement-clause) under Business and Commercial Law, *Matal v. Tam*, No. 15-1293, June 19, 2017.
+
+##### Whose expression is a registered mark and why is the disparagement criterion facially invalid?
+
+**Holding:** A trademark the applicant selects and uses remains private speech after registration. Conditioning otherwise available registration on the viewpoint expressed violates the First Amendment even in commercial use. Every application of the disparagement criterion in §2(a) of the Lanham Act discriminates by viewpoint because the Office may register praise but must reject disparagement, whether the subject is a person, institution, belief or national symbol.
+
+**Proposition-level authority:** Justice Roberts’s Part III, unanimous.
+
+**Material application:** Tam chose The Slants to reclaim an epithet. Listeners’ offense could defeat even that use. The Office certifies legal status for conflicting views. The applicant selects the message, uses it independently and pays for registration. Continued freedom to use the name leaves the loss of legal protections a real burden. Avoiding offense cannot justify that exclusion.
+
+**Treatment of earlier authority:** *Walker* looks to actual choice, control and public attribution. The applicant need not identify a registered mark expressing the opposite view. *Johanns* involved official direction, *Summum* selection for public display and *Mech* a school’s own partnership announcement. *Rosenberger* protects independent expression within an opened benefit. *Finley* concerned competitive arts funding and *Ysursa* viewpoint-neutral limits on payroll assistance. Under *United Reporting*, Tam could challenge his own exclusion without invoking the rights of absent commercial speakers.
+
+**Independent alternative holding:** Even assuming ordinary commercial-speech review, the condition fails for want of a reasonable fit. For truthful, nonmisleading speech about lawful activity the Government must show direct and material advancement of a substantial interest and a reasonable fit. Preventing deception and protecting orderly trade are substantial interests, but disparagement requires no confusion, deception or disruption and reaches unmistakable truthful identifiers even assuming some disruption could be reduced.
+
+**Proposition-level authority for alternative holding:** Justice Roberts’s Part IV, joined by Stone-Zsela, Thomas, Breyer and Kruger. Part V’s separate conclusion on proof of material advancement drew only Roberts, Thomas, Breyer and Kruger and supplies no holding.
+
+**Limits and questions not reached:** *Central Hudson* supplies the commercial standard. *Fox* requires reasonable fit without demanding the least restrictive means. *Sorrell* requires attention to the uses left open. The Court did not classify trademarks generally as commercial speech.
+
+**Operative remedy or transition:** The Court unanimously affirmed the Federal Circuit’s vacatur and remand. Sever only disparagement. The Trademark Trial and Appeal Board must reconsider the application under neutral source-identification requirements and any other surviving criteria. Registration is not automatic.
+
 ### Clinical recommendations and purposeful unlawful assistance
 
 #### Conant v. Walters — independent advice and unlawful participation
@@ -7380,6 +7577,27 @@ For taxpayer standing, see [Federal Courts: Justiciability](../HOLDINGS.md#wheth
 **Operative remedy or transition:** The Court affirmed the Fifth Circuit and directed prospective relief requiring Board officials to reconsider the design on the same lawful terms as other submissions. Virginia’s severability and issuance remedy depended on Virginia law.
 
 **Treatment of earlier authority:** *Rosenberger* requires viewpoint neutrality within a government opportunity for private expression. A lack of approved opposing messages does not excuse exclusion because of this applicant’s view.
+
+### School sponsorship banners and the identity of the speaker
+
+#### Mech v. School Board of Palm Beach County
+
+**Docket or dockets:** Eleventh Circuit No. 15-10778, 806 F.3d 1070.
+**Decided:** February 27, 2017.
+
+##### Whose speech was the announcement of an educational partnership, including the sponsor’s name, logo and contact information?
+
+**Holding:** A school’s endorsement alone cannot convert private advertising into government speech. When a school chooses its educational partners, prescribes and displays its own acknowledgment and uses the sponsor’s information solely to identify its chosen partner, it may withdraw that announcement without violating the Free Speech Clause.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion of the Court.
+
+**Material application:** The schools selected partners for their educational mission and required school initials and a specific announcement on school fences. Principals controlled the displays. Even crediting the publicity’s value to a paying sponsor and the complaints prompting removal, a viewer would understand the identifying material as part of the school’s statement. Mech had no separate opportunity to advertise there.
+
+**Limits and questions not reached:** The sponsor’s own use of its mark and independent advertising remain private. The alternative defense of a common-ownership restriction in a private forum assumed private expression and was not reached.
+
+**Operative remedy or transition:** Summary judgment for the Board on the §1983 free-speech claim affirmed. The schools may leave the banners down.
+
+**Treatment of earlier authority:** *Walker* places the burden of showing private expression on the claimant and looks to message selection, reasonable attribution and actual control. There the motorist chose the affiliation. *Johanns* distinguishes actual direction from a reserved veto, and *Summum* permits the government to adopt privately supplied material. *Rosenberger* preserves viewpoint neutrality in a forum opened to private speech. *White v. Pauly*, Part I, requires independent review on the nonmovant’s supported account.
 
 ### Library filtering, lawful disabling and facial adult-access challenges
 

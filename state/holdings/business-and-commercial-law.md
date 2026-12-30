@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Business and Commercial Law
 
@@ -17,9 +17,9 @@
 
 **Holding:** A plaintiff seeking damages under 18 U.S.C. §1964(c) must establish both factual causation and proximate cause, including some direct relation between the injury asserted and the alleged §1962 violation. Injury that merely follows harm to another person is insufficient on the causal chain presented here; directness is a contextual requirement informed by attribution, overlapping recovery and the availability of directly injured plaintiffs, not a mechanical rule resolving every third-party injury.
 
-**Proposition-level authority:** Souter's Opinion of the Court, Part II, joined by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices adopt this rule. Scalia agrees that proximate cause is required but joins no part of the Court's opinion; his distinct reasoning is not added to the opinion's support.
+**Proposition-level authority:** Souter's Opinion of the Court, Part II, joined by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices adopt this rule. Scalia agrees that proximate cause is required but joins no part of the Court's opinion; his distinct reasoning is not added to the opinion's support.
 
-**Limits and questions not reached:** No purchaser-seller requirement is decided: Souter, Stone, Blackmun, Kennedy and Thomas join Part IV’s reservation. No special racketeering injury, antitrust-injury requirement, universal third-party-injury bar, or general zone-of-interests rule is adopted.
+**Limits and questions not reached:** No purchaser-seller requirement is decided: Souter, Stone-Zsela, Blackmun, Kennedy and Thomas join Part IV’s reservation. No special racketeering injury, antitrust-injury requirement, universal third-party-injury bar, or general zone-of-interests rule is adopted.
 
 **Operative remedy or transition:** The Ninth Circuit’s judgment is reversed on both asserted SIPC claims and remanded with directions to enter judgment for Holmes on the derivative customer RICO claim and the asserted independent §78eee(d) administration-advance claim. Trustees’ distinct claims remain, and SIPC may share in any estate recovery only under lawful liquidation priorities; no recovery or distribution is predetermined.
 
@@ -34,7 +34,7 @@
 
 **Holding:** Even assuming SIPC may be subrogated to the nonpurchasing customers' rights against Holmes, it cannot recover under §1964(c) on the asserted stock-manipulation theory because their unpaid claims depend on the broker-dealers' prior losses and intervening insolvency. The trustees' distinct claims remain undisturbed, and SIPC may share in any estate recovery according to the priority SIPA lawfully gives its claim.
 
-**Proposition-level authority:** Souter's Opinion of the Court, Part III-A, joined by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices adopt the application and its limits. The validity and source of the asserted common-law subrogation are assumed, not established.
+**Proposition-level authority:** Souter's Opinion of the Court, Part III-A, joined by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices adopt the application and its limits. The validity and source of the asserted common-law subrogation are assumed, not established.
 
 **Limits and questions not reached:** Customer subrogation and responsibility for coconspirators’ conduct are assumed without decision. Purchasing-customer claims, separately grounded parking claims, directly aimed injury to SIPC, fraud merits, actual causation and damages remain unadjudicated; the unappealed Rule 10b-5 judgment is not reopened.
 
@@ -51,7 +51,7 @@
 
 **Holding:** Section 78eee(d) of SIPA gives SIPC party-in-interest status, a right to be heard and deemed intervention in liquidation matters; it does not itself create an independent right to recover administration advances as damages from Holmes. Neither that participation provision alone nor its combination with §1964(c) supplies a missing substantive recovery right or dispenses with RICO's own conditions.
 
-**Proposition-level authority:** Souter's Opinion of the Court, Part III-B, joined by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices adopt this independently sufficient statutory ground for rejecting SIPC's own §78eee(d) claim. This is distinct from the customer-subrogation causation holding.
+**Proposition-level authority:** Souter's Opinion of the Court, Part III-B, joined by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices adopt this independently sufficient statutory ground for rejecting SIPC's own §78eee(d) claim. This is distinct from the customer-subrogation causation holding.
 
 **Limits and questions not reached:** The Court does not decide every other-law claim or the unbriefed theory of subrogation to trustees for expense advances. The statute’s participation rights and administration-advance duties remain; a separate RICO-causation ground for SIPC’s own advances is not a controlling alternative holding.
 
@@ -136,7 +136,7 @@
 
 **Holding:** Liability under § 1962(c) requires participation in the operation or management of the enterprise itself: some part in directing its affairs through the prohibited racketeering pattern, not merely conducting the defendant's own affairs or rendering services to the enterprise. Primary responsibility or a formal executive position is unnecessary; an associated outsider can qualify by actually directing enterprise affairs, and lower-level participants operating under upper management can qualify, while the exact downward reach is reserved.
 
-**Proposition-level authority:** The statutory-construction portion of Blackmun's Opinion of the Court is joined by Stone, Stevens, O'Connor, Scalia, Kennedy and Thomas: seven Justices adopt the stated rule at the same level of generality. Souter and White reject the directional requirement.
+**Proposition-level authority:** The statutory-construction portion of Blackmun's Opinion of the Court is joined by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy and Thomas: seven Justices adopt the stated rule at the same level of generality. Souter and White reject the directional requirement.
 
 **Treatment of earlier authority:**
 
@@ -152,7 +152,7 @@
 
 **Holding:** The accounting firm's preparation and explanation of the cooperative's audit reports, using the financial records and disclosing an investment-based plant valuation, do not establish participation in directing the cooperative merely because the firm failed to require or communicate a fair-market valuation. On the RICO component reviewed here, that failure is insufficient under § 1962(c), and the firm's summary judgment is affirmed.
 
-**Proposition-level authority:** The application portion of Blackmun's Opinion of the Court, joined by Stevens, O'Connor, Scalia, Kennedy and Thomas, controls by six votes. Stone, White and Souter reject this application; their judgments cannot be counted as joins.
+**Proposition-level authority:** The application portion of Blackmun's Opinion of the Court, joined by Stevens, O'Connor, Scalia, Kennedy and Thomas, controls by six votes. Stone-Zsela, White and Souter reject this application; their judgments cannot be counted as joins.
 
 **Limits and questions not reached:** The exact lowest operational level, general aiding-and-abetting or conspiracy liability, predicate acts, injury and causation remain unresolved. No professional immunity, significant-control requirement, lenity alternative holding or displacement of Holmes causation follows. Sections 1962(a), (b) and (d) remain distinct.
 
@@ -567,7 +567,7 @@ For review of the district court’s exceptionality finding, fee decision and am
 
 **Holding:** The established private action under §10(b) and Rule 10b-5 permits recovery from a person who knowingly or with severe recklessness substantially assists an underlying securities fraud through affirmative conduct, subject to proof of that fraud, the defendant’s qualifying participation, legally sufficient reliance, causation and recoverable loss. This is accessory responsibility within the received investor action, not a finding that the assistant made a primary misrepresentation or a rule imposing liability through professional status or control alone.
 
-**Proposition-level authority:** Stevens’s Opinion of the Court, joined in full by Stone, Blackmun, Souter and Ginsburg; five Justices adopt the existence of the confined action and its received-remedy rationale. No fractured-decision synthesis is necessary.
+**Proposition-level authority:** Stevens’s Opinion of the Court, joined in full by Stone-Zsela, Blackmun, Souter and Ginsburg; five Justices adopt the existence of the confined action and its received-remedy rationale. No fractured-decision synthesis is necessary.
 
 **Treatment of earlier authority:**
 
@@ -583,7 +583,7 @@ For review of the district court’s exceptionality finding, fee decision and am
 
 **Holding:** For affirmative substantial assistance, the defendant must know or severely recklessly disregard both the fraudulent character of the activity and the assisting role of its conduct; severe recklessness means an extreme departure from ordinary care presenting a specific danger of deception known to the defendant or so obvious that the defendant must have appreciated it. No independent disclosure duty is required for that affirmative participation, but negligence, valuation concerns alone, professional status, ordinary services without qualifying culpability and assistance, or mere silence without a relevant duty do not suffice.
 
-**Proposition-level authority:** Stevens’s Opinion of the Court, joined by Stone, Blackmun, Souter and Ginsburg; all five adopt this confined mental-state and affirmative-assistance rule, not a universal recklessness rule for every securities claim.
+**Proposition-level authority:** Stevens’s Opinion of the Court, joined by Stone-Zsela, Blackmun, Souter and Ginsburg; all five adopt this confined mental-state and affirmative-assistance rule, not a universal recklessness rule for every securities claim.
 
 **Treatment of earlier authority:**
 
@@ -595,9 +595,9 @@ For review of the district court’s exceptionality finding, fee decision and am
 
 **Holding:** Viewed favorably to the purchasers at summary judgment, the appraisal warnings, internal concerns and agreement postponing an already demanded independent review until after the offering permit a genuine dispute over severe recklessness and substantial affirmative assistance; the Tenth Circuit’s reinstatement of the pleaded bank claim is affirmed and the case remanded. The purchasers must still prove the underlying violation, the bank’s qualifying assistance and culpability, legally sufficient reliance on the underlying fraud, causation and recoverable loss under the ordinary civil burden; neither the default nor the bonds’ face value establishes fraud damages.
 
-**Proposition-level authority:** Stevens’s Opinion of the Court, joined by Stone, Blackmun, Souter and Ginsburg; five Justices adopt the record application, preserved proof requirements and limited affirmance and remand.
+**Proposition-level authority:** Stevens’s Opinion of the Court, joined by Stone-Zsela, Blackmun, Souter and Ginsburg; five Justices adopt the record application, preserved proof requirements and limited affirmance and remand.
 
-**Limits and questions not reached:** The Court does not decide the full rules for duty-based omissions, duty-free inaction, agency attribution, a universal securities recklessness rule, other enforcement or statutory settings, or Stone's additional concurrence formulations. The §20(a) defense for a controller acting in good faith without directly or indirectly inducing the violation remains distinct. Reliance on the underlying fraud is required; investors need not personally rely on concealed assistance, and no reliance presumption is established for these bonds.
+**Limits and questions not reached:** The Court does not decide the full rules for duty-based omissions, duty-free inaction, agency attribution, a universal securities recklessness rule, other enforcement or statutory settings, or Stone-Zsela's additional concurrence formulations. The §20(a) defense for a controller acting in good faith without directly or indirectly inducing the violation remains distinct. Reliance on the underlying fraud is required; investors need not personally rely on concealed assistance, and no reliance presumption is established for these bonds.
 
 **Operative remedy or transition:** Affirm the Tenth Circuit insofar as it reinstated the pleaded bank claim and remand, 5–4. The bank's summary judgment cannot rest on the rejected categorical grounds or the disputed assistance and culpability record. No liability, damages, automatic indemnity, unpleaded primary claim or adjudication of another defendant's claim is supplied.
 
@@ -744,6 +744,80 @@ The communication and defense provisions invoked in the objection retain their e
 
 **Operative remedy or transition:** Sixth Circuit reversed and case remanded. Reinstate summary judgment for the collectors on both letterhead claims alone, defeating the related damages and class relief.
 
+### Unfair collection and an accurate proof of a time-barred claim
+
+#### Midland Funding, LLC v. Johnson — deception, unfair collection and the independent civil remedy
+
+**Docket or dockets:** No. 16-348.
+**Decided:** May 15, 2017.
+
+See also [the burden of defeating a demand against the estate](../HOLDINGS.md#injury-from-opposing-a-demand-against-a-bankruptcy-estate) under Federal Courts: Justiciability and [filing and disallowance of a surviving debt](../HOLDINGS.md#filing-and-allowance-of-a-time-barred-debt-in-chapter-13) under Bankruptcy, *Midland Funding, LLC v. Johnson*, No. 16-348, May 15, 2017.
+
+##### Does an accurate proof disclosing the limitations bar mislead under 15 U.S.C. §1692e?
+
+**Holding:** Seeking a distribution on a covered consumer debt is an attempt to collect it under the Fair Debt Collection Practices Act. In this Chapter 13 process an accurate proof identifying a surviving debt and disclosing the facts establishing a complete limitations defense is not false, deceptive or misleading merely because enforcement is barred.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, unanimous.
+
+**Material application:** The proof disclosed the last charge in May 2003, eleven years before filing. The account information contemplated by Bankruptcy Rule 3001(c)(3) made timing apparent. With trustee review and a represented debtor, the filing conveyed a request subject to defenses, without assuring timeliness or threatening unavailable action. No general measure of reader sophistication was necessary.
+
+**Treatment of earlier authority:** *Heintz* forecloses categorical exemption of judicial collection. *Sheriff* requires assessment of the whole communication, including implications of accurate statements.
+
+##### When does knowingly seeking distribution on a stale debt use unfair means?
+
+**Holding:** A covered collector violates 15 U.S.C. §1692f by seeking a Chapter 13 distribution knowing the claim is plainly time-barred with no tenable answer to the defense, so that payment depends entirely on the absence of an effective objection. One attempt suffices despite accurate disclosure, trustee review, counsel and a successful objection. No separate exploitative purpose or repeated practice is required.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part IV, joined by Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** The age of the debt, Midland’s business of buying overdue accounts and its failure to respond together support an inference of knowledge. The demand imposes the cost of defeating it or risks diverting distributions.
+
+**Limits and questions not reached:** Knowledge remains disputed. This holding supplies no general mental-state requirement for §1692f and leaves mistakes and genuine limitations disputes open.
+
+**Treatment of earlier authority:** *Crawford* supports reinstatement on this unfairness ground. The transparent filing supplies no deception ground.
+
+##### Does the Bankruptcy Code preclude the unfair-collection action?
+
+**Holding:** No. Section 501(a) permits filing without requiring this means of seeking payment. Both federal duties apply. The collector faces a separate civil remedy without changing allowance rules, defenses, trustee duties or control of distributions. Disallowance alone establishes no violation.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part V, joined by Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *POM Wonderful* permits independent federal duties to coexist where one law allows a choice without requiring the challenged conduct.
+
+##### What must the parties establish and what relief is available?
+
+**Holding:** Johnson must prove the knowing demand, an actual or alleged monetary obligation from a primarily personal, family or household transaction and Midland’s status as a collector under §1692a(6). For a preserved §1692k(c) defense Midland must prove by a preponderance that the violation was unintended and resulted from genuine error despite procedures reasonably adapted to prevent it.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part VI, joined by Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Whether purchasing defaulted accounts alone establishes collector status falls outside the grant. Brock’s separate appeal is outside review.
+
+**Operative remedy or transition:** Affirm reinstatement and remand through the Eleventh Circuit for district court proceedings under §1692f alone. Actual damages require proof of loss caused by the violation. Additional individual damages up to $1,000 depend on considerations including frequency, persistence, nature and intent. A successful enforcement action carries costs and a reasonable attorney’s fee set by the court.
+
+**Treatment of earlier authority:** Under *Jerman*, a deliberate act may produce an unintended violation but a misreading of the collection statute itself cannot support the defense.
+
+### Collection of purchased debts after default
+
+#### Henson v. Santander Consumer USA Inc.
+
+**Docket or dockets:** No. 16-349.
+**Decided:** June 12, 2017.
+
+##### Does regularly collecting defaulted consumer debts purchased outright qualify as collection for another?
+
+**Holding:** The Fair Debt Collection Practices Act’s regular-collection clause, 15 U.S.C. §1692a(6), covers regular direct or indirect collection or attempted collection of consumer debts owed or due, or asserted to be owed or due, to another when payment is sought. A buyer collecting for its own benefit falls outside that clause as to debts bought outright, even after default.
+
+**Proposition-level authority:** Justice Kagan’s opinion for a unanimous Court.
+
+**Material application:** On independent review under Rule 12(b)(6), the pleaded sale transferred both the right to payment and the benefit of the proceeds to Santander on December 1, 2011. The borrowers challenged only collection after that purchase. Neither Santander’s earlier servicing after default nor the buyer’s incentive to press for payment changed whose claim payment would satisfy.
+
+**Limits and questions not reached:** Section 1692a(6)(F)(iii) excludes otherwise covered collection for another to the extent the debt was not in default when obtained, as with a servicer taking over before default. Losing that exclusion cannot establish coverage. Section 1692a(4) excludes from creditor status a transferee receiving a defaulted debt solely to facilitate collection for another. Failure to qualify as a creditor does not itself make a person a debt collector.
+
+Neither collection as the business’s principal purpose nor separate regular collection for others was developed or within the grant. A creditor’s use of another name suggesting third-party collection falls under a distinct provision with no pleaded basis here.
+
+**Operative remedy or transition:** The Court affirmed the Fourth Circuit’s judgment. Dismissal ends the federal claims presented without adjudicating the collection methods.
+
+**Treatment of earlier authority:** *Heintz* still covers attorneys regularly collecting qualifying debts for clients, even in litigation, subject to the statutory exceptions. *Midland Funding* assumed coverage, left collector status for proof and continues to govern conduct by covered collectors.
+
 ### Color trademarks and functionality
 
 #### Qualitex Co. v. Jacobson Products Co.
@@ -772,7 +846,7 @@ The communication and defense provisions invoked in the objection retain their e
 
 **Treatment of earlier authority:**
 
-- Inwood Laboratories, Inc. v. Ives Laboratories, Inc., 456 U.S. 844, 850 n.10: applies the essential-use-or-purpose and cost-or-quality functionality boundary to the asserted color feature; functionality remains independent of source significance.
+- Inwood Laboratories, Inc. v. Ives Laboratories, Inc., 456 U.S. 844, 850: applies the essential-use-or-purpose and cost-or-quality functionality boundary to the asserted color feature; functionality remains independent of source significance.
 - Two Pesos, Inc. v. Taco Cabana, Inc., June 26, 1992: preserves the separate nonfunctionality requirement; neither its holding nor this decision confers rights in useful designs or generic subject matter.
 
 ### Trademark priority and continuing commercial impression
@@ -1179,6 +1253,46 @@ See also [competitive injury and recurrence after performance](../HOLDINGS.md#bi
 **Operative remedy or transition:** Both petitions granted, both judgments vacated and both cases remanded, 9–0. In No. 11-391 the state court must reconsider unconscionability separately for Brown and Taylor. It may consider one-sided collection rights, fees and the circumstances of admission to the extent evenhanded contract law gives them weight. No. 11-394 presented only the certified statutory objection. In No. 11-394, on remand the state court shall answer the certified question that the Federal Arbitration Act displaces W. Va. Code §16-5C-15(c) insofar as that provision bars enforcement of the covered agreement. The vacatur leaves no prior judgment in force and directs no order compelling arbitration. Other contract defenses must be properly presented before they may be decided. The Court ordered no claim to arbitration.
 
 **Treatment of earlier authority:** *AT&T Mobility LLC v. Concepcion* allows review of a term’s practical effect on access to relief where the same state-law objection would apply to an equivalent waiver in court. Any order compelling arbitration must respect the terms left enforceable.
+
+### Authority to agree to arbitration for a nursing home resident
+
+#### Kindred Nursing Centers Limited Partnership v. Clark — the agents’ authority and the claims subject to arbitration
+
+**Docket or dockets:** No. 16-32.
+**Decided:** May 15, 2017.
+**Companion or consolidated matters:** Clark and Wellner, two of the three matters decided together in *Extendicare Homes, Inc. v. Whisman*, 478 S.W.3d 306 (Ky. 2015).
+
+See also [review of both refusals before trial](../HOLDINGS.md#review-before-trial-of-refusals-to-enforce-arbitration-agreements-signed-by-agents) under Federal Courts, *Kindred Nursing Centers Limited Partnership v. Clark*, No. 16-32, May 15, 2017.
+
+##### May a State require express authority to arbitrate because the agreement displaces a judge or jury?
+
+**Holding:** Section 2 of the Federal Arbitration Act binds state courts and requires equal treatment of covered written arbitration agreements at formation, including formation through an agent. States may insist on actual authority and enforce strict limits applicable to comparable agreements. They cannot demand additional express permission solely because the agent chose arbitration over trial. Unequal treatment suffices without proof of hostility.
+
+**Proposition-level authority:** Justice Kagan’s Part II, joined by all except Thomas.
+
+**Material application:** Kentucky showed no comparable use of its fundamental-rights requirement in ordinary contracting. Coverage of these transactions involving commerce was undisputed. Generally applicable grounds for revocation remain available.
+
+**Treatment of earlier authority:** *Southland* and *Allied-Bruce* give §2 substantive force in state court independently of federal procedures in §§3 and 4. *Casarotto* bars special formalities and *DIRECTV* requires equal interpretation and application. *Concepcion* preserves California’s defense to a waiver in a nonnegotiable consumer agreement that effectively shields an alleged deliberate scheme involving predictably small individual losses when an equivalent waiver in court would also fail. *Marmet* permits vulnerability to bear on a properly raised and proved general defense without creating special nursing-home rules.
+
+##### How must courts decide authority under the Clark and Wellner powers of attorney?
+
+**Holding:** Absent clear and unmistakable delegation, the court must independently determine the agent’s authority for the particular agreement under evenhanded law. Enforce an otherwise valid agreement where the special requirement alone defeated established authority. A separate construction denying authority sustains refusal only if independent of that requirement.
+
+**Proposition-level authority:** Justice Kagan’s Part III, joined by all except Thomas.
+
+**Material application:** Neither agreement was required for admission or continued care. Power to secure admission alone therefore settles neither case. Kentucky found that Olive Clark’s grant to Janis to handle all matters and sign contracts extended to this agreement. Joe Wellner’s authorization to bring litigation need not extend to choosing a forum in advance. A possible financial effect alone need not bring the agreement within Beverly’s power to contract about real or personal property.
+
+**Treatment of earlier authority:** *First Options* requires an independent judicial decision absent clear and unmistakable delegation. No such delegation was established here. *Marmet* preserves the inquiry into each agent’s power.
+
+##### Which claims must proceed to arbitration?
+
+**Holding:** Each covered claim belonging to a bound claimant follows the arbitration agreement even when other claims remain in court. The residents’ personal-injury and statutory residents’ rights claims survive under Ky. Rev. Stat. §411.140 with their forum obligations. Coverage and enforceability upon valid formation were undisputed.
+
+**Proposition-level authority:** Justice Kagan’s Parts III and IV, joined by all except Thomas.
+
+**Operative remedy or transition:** Reverse in Clark and remand to compel arbitration of both claims. Vacate in Wellner and remand to determine whether the narrower reading independently supports refusal. If so, the refusal stands. Otherwise construe the grant afresh, compelling arbitration of both claims if authorized and denying it if unauthorized. Ordinary preservation rules apply in both cases. Kentucky separately held that the §411.130 wrongful-death claims belong to beneficiaries whom neither residents nor agents bound. Those unchallenged denials of arbitration stand.
+
+**Treatment of earlier authority:** *KPMG* requires separate consideration of covered claims. *Marmet* requires authority to bind each claimant.
 
 ### Arbitration and generally applicable contract law
 
@@ -1655,6 +1769,37 @@ See also [appeals from cancellation and the bar to review of the preliminary sho
 
 **Treatment of earlier authority:** Nautilus, Inc. v. Biosig Instruments supplies the legal requirement of reasonable certainty as to the scope of the claims.
 
+### Design patent profits on a component of a finished product
+
+#### Samsung Electronics Co. v. Apple Inc. — the article of manufacture and its profit
+
+**Docket or dockets:** No. 15-777.
+**Decided:** December 6, 2016.
+
+See also [review of the jury instructions on the profit award](../HOLDINGS.md#review-of-instructions-on-design-patent-profit-awards) under Federal Courts, *Samsung Electronics Co. v. Apple Inc.*, No. 15-777, December 6, 2016.
+
+##### Which article supplies the measure of profit under 35 U.S.C. §289?
+
+**Holding:** During the patent term, §289 reaches unlicensed application of a patented design or colorable imitation to an article for sale, and unlicensed sale or exposure for sale of an article bearing either. For each design the article may be the finished product or a manufactured component, even if permanently installed and never sold separately. Recovery includes the infringer’s entire profit on that article from all its features, subject to a $250 minimum. Other patent remedies remain available without double recovery of the same infringement profit.
+
+**Proposition-level authority:** Justice Breyer’s Part I for a unanimous Court.
+
+**Material application:** A casing can bear the design before any retail sale. Section 171(a) likewise recognizes components as articles. Neither a partial design nor sale as a unit decides the choice of article.
+
+**Limits and questions not reached:** The grant excluded whether to remove unprotected nonornamental features from the scope of protection.
+
+**Treatment of earlier authority:** The 1887 legislation displaced *Dobson*’s apportionment to the ornament within the article while preserving the distinction between different articles. *Bush & Lane Piano Co.* offers persuasive support for treating a component separately. *Halo* governs discretionary enhancement under §284, a distinct remedy.
+
+##### How are the article and its profit established when several articles sell together?
+
+**Holding:** The claimant must prove the article and total profit on it by a preponderance of the evidence, separating other articles’ profits with supported revenue and cost evidence. The judge construes the patent, states the law and screens alternatives for evidentiary support. In this damages action the jury resolves disputed product and profit facts. A party seeking a narrower instruction must identify enough evidence from either side for a reasonable jury to apply it. Persuasion stays with the claimant and no presumption favors the retail product.
+
+**Proposition-level authority:** Justice Breyer’s Part II, joined by Kennedy, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger. Stone-Zsela joined Parts I and III only.
+
+**Material application:** Compare the construed claim and drawings with actual construction and appearance. Visual prominence, separate recognizable identity, manufacture and physical integration may inform the comparison without fixed weights or mandatory conditions. The ornament itself and an arbitrary surface area are not manufactured objects. Compare the phone with the front or housing bearing the rounded rectangular face for D618,677 and with the front or housing including the raised rim for D593,087. For D604,305 compare the phone with the manufactured display bearing the icon grid. A common answer needs support for each design.
+
+**Treatment of earlier authority:** *Markman* distinguishes construction by the judge from comparison with the actual product. *Teva* preserves the distinction between claim meaning and subsidiary facts.
+
 ### Notice of patent claim boundaries and proof of indefiniteness
 
 #### Nautilus, Inc. v. Biosig Instruments, Inc., 572 U.S. 898 (2014)
@@ -2062,6 +2207,39 @@ For exclusion of the unavailable insider’s regulatory deposition, see [Crimina
 
 **Treatment of earlier authority:** *Dirks* requires a personal benefit and makes the tippee’s duty derivative. *Chiarella* requires an actual duty beyond unequal access to information. *O’Hagan* continues to govern misappropriation from a source, a distinct theory.
 
+### Personal benefit from a gift of inside information to a trading relative
+
+#### Salman v. United States
+
+**Docket or dockets:** No. 15-628.
+**Decided:** December 6, 2016.
+
+##### May the jury find personal benefit from a family trading gift without a valuable return?
+
+**Holding:** Under §10(b) and Rule 10b-5, a jury may infer personal benefit when an insider deliberately gives a relative material nonpublic information to confer the advantage of trading on it and expects the relative to trade. No reciprocal benefit is necessary. Kinship alone cannot establish the gift.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion of the Court.
+
+**Material application:** The challenge was raised at trial and fully heard on supplemental briefing without prejudice despite omission from the opening appellate brief. Maher Kara’s testimony that he gave his brother information about the Biosite acquisition in place of money and expected him to trade supported the finding despite his later warning. Giving the opportunity served the same personal purpose as trading and giving away the proceeds.
+
+**Limits and questions not reached:** The transaction presented no occasion to extend the rule to every gift for a noncorporate purpose.
+
+**Treatment of earlier authority:** *Dirks* makes the recipient’s duty derivative and gave fair warning through its illustration of a gift to a trading relative or friend. The Court rejects the Second Circuit’s *Newman* to the extent it requires a further valuable exchange for this family gift. Disputed purpose creates neither legal indefiniteness under *Johnson* nor residual ambiguity calling for lenity under *Ratzlaf*.
+
+##### What must the Government separately prove against the downstream trader?
+
+**Holding:** The Government must prove beyond a reasonable doubt that the insider breached an actual duty of confidence by giving material nonpublic information for personal benefit and that the trader knew of that breach and knowingly and willfully exploited it. The trader must know of the personal benefit but need not know its precise form. Materiality turns on the reasonable investor. Under an actual-use instruction the tip must genuinely influence this trade to some degree even if other motives predominate.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion of the Court on all five counts.
+
+**Material application:** Michael identified Maher as the repeated source. Salman’s undertaking to protect Maher, trades concealed through another person’s account and shared profits supported separate findings of knowledge and willful use. On independent review of the law and supported inferences favoring the verdict, a rational jury could find both benefit and knowing exploitation beyond a reasonable doubt.
+
+**Limits and questions not reached:** Awareness alone and deliberate avoidance were outside the grant. Under §78ff(a) proof by the defendant of ignorance of the violated rule or regulation bars imprisonment for its violation. Conspiracy under 18 U.S.C. §371 separately requires knowing agreement and an overt act by a conspirator to advance it.
+
+**Material judgment:** The common benefit objection fails as to each of four securities-fraud convictions and the object of the conspiracy. All five convictions affirmed.
+
+**Treatment of earlier authority:** *Whitman* controls the separate inquiries into breach, knowledge and use. The evidence of complicity distinguishes *Newman*’s finding of inadequate proof of knowledge. *O’Hagan* continues to govern the distinct misappropriation theory involving deception of the source.
+
 ### Credit-union membership
 
 #### National Credit Union Administration v. First National Bank & Trust Co.; AT&T Family Federal Credit Union v. First National Bank & Trust Co.
@@ -2327,6 +2505,27 @@ For AT&T v. Central Office Telephone, Inc., decided June 15, 1998, No. 97-679, o
 - FEC v. Williams is applied to independent preventive support, preserving its limits on automatic prospective relief.
 
 Related questions in Securities and Exchange Commission v. First Jersey Securities, Inc., 1998-09-28, dockets 96-1862, appear under Federal Courts — Claim preclusion and later distinct securities transactions.
+
+### Attributable gains and interest in securities enforcement
+
+#### Kokesh v. Securities and Exchange Commission — proof of shared gains and recalculation of principal and interest
+
+**Docket or dockets:** No. 16-529.
+**Decided:** June 5, 2017.
+
+See also [classification of disgorgement and the five-year limit](../HOLDINGS.md#the-civil-penalty-period-for-sec-disgorgement) under Federal Courts, *Kokesh v. Securities and Exchange Commission*, No. 16-529, June 5, 2017.
+
+##### What principal and prejudgment interest may the Commission recover for money the defendant directed to himself or others?
+
+**Holding:** An accounting ancillary to injunctive enforcement under Securities Act §20(b) and Exchange Act §21(d)(1) requires a reasonable approximation by the Commission of the gains from the proved fraud. The Commission must allow offsets and credit payments to avoid double recovery. Charging one participant with the whole shared gain requires proof of collaboration and benefit. Prejudgment interest may reflect the fair value of retaining recoverable gains for the period of use. It ends on each credited amount at payment. No rate is mandatory.
+
+**Proposition-level authority:** Justice Kennedy’s opinion for a unanimous Court.
+
+**Material application:** Kokesh directed $34.9 million in transfers. He controlled the investment advisers and took over 90 percent of $6.1 million in purported tax distributions. Salaries and bonuses of $23.8 million, including his own, and rent of $5 million could include expenses saved for his benefit. The amount he caused to be paid did not establish his own or shared gains. Without that allocation the court could neither include all transfers nor discard all $29.9 million tied to older violations.
+
+**Operative remedy or transition:** The Court vacated the Tenth Circuit’s affirmance of disgorgement and the related $18.1 million prejudgment interest award and remanded to separate recovery from punishment, apply the October 27, 2004 cutoff to punishment and recalculate principal and interest. The verdict, separate $2,354,593 civil penalty and prospective injunction stand.
+
+**Treatment of earlier authority:** *First Jersey*, Parts IV–V, permits recovery from a participating controller who shared enterprise gains without requiring a personal deposit. It preserves the requirements of actual benefit, credit for payments and equitable valuation of retained use. Control and direction of payments alone cannot establish benefit.
 
 ### Patent property and unconstitutional deprivation remain distinct
 
@@ -4058,6 +4257,37 @@ For the interlocutory appeal and the distinct Fifth Amendment damages claim, see
 
 For the single-work statutory-damages unit and the injunction, jury and fee conditions, see Boisson, decided April 7, 2003, judgment below 273 F.3d 262, under Federal Courts: Immunities and Remedies.
 
+### Separating graphic designs from useful articles
+
+#### Star Athletica, LLC v. Varsity Brands, Inc.
+
+**Docket or dockets:** No. 15-866.
+**Decided:** March 22, 2017.
+
+##### When is a design feature of a useful article separable for copyright purposes?
+
+**Holding:** Under 17 U.S.C. §101, the feature must be perceptible as two- or three-dimensional art apart from the article’s useful aspects. Imagined separately, that same feature must be capable of existing alone or in another tangible medium as pictorial, graphic or sculptural work without itself being a useful article or an ordinary component of one.
+
+**Proposition-level authority:** Justice Thomas’s opinion, joined by Stone-Zsela, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** A useful article has an intrinsic function beyond portraying its own appearance or conveying information. Surface decoration receives the same inquiry as sculpture. A feature may contribute to the article’s utility. Separation requires no physical removal, functioning remainder, particular design process, prior fixation in another medium or separate market.
+
+**Treatment of earlier authority:** *Mazer v. Stein* preserves the eligibility of art incorporated into useful articles. Section 113(a) permits control over reproduction of protected art on those articles regardless of the medium of first fixation.
+
+##### Are the five uniform graphics eligible separately from the garments?
+
+**Holding:** Designs 299A, 299B, 074, 078 and 0815 each qualify as graphic subject matter. Any protection extends only to original graphic expression. The cut, shape, dimensions and construction of the garment remain available for use.
+
+**Proposition-level authority:** Justice Thomas’s opinion, joined by Stone-Zsela, Roberts, Sotomayor, Kagan and Kruger. Ginsburg joined only the judgment on all five designs.
+
+**Material application:** Each arrangement of stripes, chevrons, curves and color can be perceived without claiming fabric or seams and transferred intact to a flat surface. Following a neckline, sleeve or skirt suggests the garment without making a wearable object or one of its usual parts. Team identification merely communicates information.
+
+**Limits and questions not reached:** Section 113(b) preserves pre-1978 limits on rights in an article depicted in a work. Portrayal alone gives no manufacturing right. Whether the deposits claim already independent works was disputed. The grant excluded registration weight under §410(c), originality, the exact scope of protection and infringement.
+
+**Operative remedy or transition:** The Court affirmed the Sixth Circuit, 7–2. Star’s summary judgment falls, Varsity receives partial judgment on subject matter alone and dismissal of the state claims is vacated. On remand reconsider those claims. Varsity must establish ownership of valid copyrights and prove by a preponderance of the evidence that Star copied protected expression in each design for which it seeks recovery.
+
+**Treatment of earlier authority:** *Feist* requires independent creation and minimal creativity under §102. *Boisson* requires comparison of original relationships as a whole. Similarity attributable only to common elements or ideas is insufficient.
+
 ### Electronic assent, integrated scope and nonsignatory arbitration
 
 #### Specht v. Netscape Communications Corp.
@@ -4450,7 +4680,11 @@ See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Court
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
+**Current-force modification:** *Impression Products v. Lexmark* extends the authorized-sale rule to a voluntary sale abroad by the United States patentee or with its authority. The owner loses patent control over importation as well as use and resale of that article despite an express reservation. Authorization under foreign law alone does not suffice. The test for substantial embodiment remains unchanged.
+
 **Treatment of earlier authority:** *Adams v. Burke* protects use of the article following an authorized sale. *Ethyl Gasoline* applied exhaustion to patented uses of treated fuel. *United States v. Univis Lens Co.* applied it to articles embodying a method completed after sale.
+
+**Later-authority backlinks:** [Impression Products, Inc. v. Lexmark International, Inc., No. 15-1189, May 30, 2017](../HOLDINGS.md#patent-exhaustion-after-restricted-and-foreign-sales) — effect of an authorized foreign sale.
 
 ##### When does a component substantially embody the patented invention?
 
@@ -4530,6 +4764,39 @@ See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Court
 
 **Treatment of earlier authority:** *Monsanto v. McFarling* distinguished the purchased seed from the later crop under a one-season agreement. The statutory right to exclude others from making a new crop also operates without that agreement. *J. E. M. Ag Supply* preserves the distinct protection that a utility patent gives a plant variety.
 
+### Patent exhaustion after restricted and foreign sales
+
+#### Impression Products, Inc. v. Lexmark International, Inc.
+
+**Docket or dockets:** No. 15-1189.
+**Decided:** May 30, 2017.
+
+##### Does a buyer’s promise to limit use or resale preserve patent remedies after an authorized sale?
+
+**Holding:** Once an authorized sale transfers ownership, the patent holder can no longer control use or resale of that article under the claims it substantially embodies. This exhaustion of patent rights under 35 U.S.C. §§154(a)(1) and 271(a) applies even when the buyer expressly accepts an otherwise lawful restriction for a discount and later purchasers know of it.
+
+**Proposition-level authority:** Justice Thomas’s Part I, unanimous.
+
+**Material application:** Lexmark itself sold the domestic cartridges. Violation of the Return Program’s single-use and no-resale terms left those sales intact. Preparation for reuse and resale concerned the very cartridges sold.
+
+**Limits and questions not reached:** Contract law governs any enforceable promise for those bound by it. Making additional patented articles still requires authority. Neither contract enforcement nor an independent claim of new manufacture was before the Court.
+
+**Operative remedy or transition:** On the domestic units the Court reversed, 9–0. The Federal Circuit must withdraw its direction to enter judgment for Lexmark and restore the judgment of noninfringement.
+
+**Treatment of earlier authority:** *Adams* protects use after sale. *Univis* and *Quanta* preserve exhaustion where only conventional steps remain to complete the embodied invention. Under *Quanta* the seller’s actual authority controls. *General Talking Pictures* concerns a licensee selling beyond that authority. *Motion Picture Patents* rejected enforcement through patent law of a use notice involving other matter. *Mallinckrodt* can no longer support patent enforcement even of an agreed restriction on the patented item itself.
+
+##### Does a voluntary sale abroad exhaust the American right to exclude importation?
+
+**Holding:** A voluntary foreign sale made or authorized by the United States patentee exhausts its American patent control over use, resale and importation of that article. An express reservation, lack of a separate import license or a price reflecting none of the American patent’s value does not preserve that control. Foreign law alone cannot supply the American owner’s authorization.
+
+**Proposition-level authority:** Justice Thomas’s Part II and the foreign mandate, joined by Stone-Zsela, Kennedy, Breyer, Roberts, Sotomayor, Kagan and Kruger. Ginsburg joined only Part I and the domestic mandate.
+
+**Material application:** Lexmark sold the restricted and unrestricted foreign units itself. Although §271(a) separately protects against importation, enforcement depends on a patent right surviving in the article.
+
+**Operative remedy or transition:** The Court reversed on both groups of foreign cartridges, 8–1. On remand the Federal Circuit must set aside the infringement judgment and direct judgment for Impression on importation and resale. Both mandates reach only the theories in the stipulated judgment.
+
+**Treatment of earlier authority:** The Court extends *Quanta*’s authorized-sale rule abroad and applies *Bowman*’s distinction between use of the article sold and manufacture of new articles to goods sold abroad. *Boesch* governs a sale authorized solely by foreign law. *Jazz Photo* cannot defeat exhaustion on geographic grounds. *Microsoft v. AT&T* and *Life Technologies* continue to govern domestic supply for foreign assembly. *Costco* and *Kirtsaeng* illustrate the effect of foreign manufacture and sale authorized by the same copyright proprietor despite different markets and prices. Patent exhaustion rests independently on the limit on restraints after sale.
+
 ### Descriptive trademark fair use and the confusion burden
 
 #### KP Permanent Make-Up, Inc. v. Lasting Impression I, Inc., 543 U.S. 111
@@ -4589,9 +4856,13 @@ See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Court
 
 **Proposition-level authority:** Part I of Scalia’s opinion for a unanimous Court.
 
+**Current-force modification:** *Matal v. Tam* severed the disparagement criterion in §2(a) as facially invalid. The opportunity to petition under §14(3) supplies no independent basis for enforcing that criterion. The analysis of delay and prejudice under §19 and the judgments on these registrations remain undisturbed.
+
 **Limits and questions not reached:** The defense bars only the particular petitioner. Other eligible claimants may seek cancellation. The Court does not decide whether any mark was disparaging when registered.
 
 **Treatment of earlier authority:** *Kansas v. Colorado* requires prejudice attributable to delay. *eBay v. MercExchange* requires an assessment of the particular equities, including the public interest. *City of Sherrill* recognizes reliance on changed economic commitments when delay bears on affirmative relief.
+
+**Later-authority backlinks:** [Matal v. Tam, No. 15-1293, June 19, 2017](../HOLDINGS.md#viewpoint-discrimination-in-federal-trademark-registration) — invalidity of the underlying registration condition.
 
 ##### Did the delay after Romero reached majority prejudice the owner of the five earlier registrations?
 
@@ -4608,6 +4879,23 @@ See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Court
 **Proposition-level authority:** Part III of Scalia’s opinion, joined by Kennedy, Thomas, Breyer and Roberts.
 
 **Operative remedy or transition:** The judgment barring these petitioners’ challenge to the 1990 registration is affirmed.
+
+### People identified by group in the trademark disparagement clause
+
+#### Matal v. Tam — the meaning of persons in the disparagement clause
+
+**Docket or dockets:** No. 15-1293.
+**Decided:** June 19, 2017.
+
+See [the scope of review and the exception for the statutory defense](../HOLDINGS.md#exceptional-review-of-a-statutory-defense-to-trademark-refusal) under Federal Courts and [private trademark expression and the two grounds for invalidating the condition](../HOLDINGS.md#viewpoint-discrimination-in-federal-trademark-registration) under First Amendment, *Matal v. Tam*, No. 15-1293, June 19, 2017.
+
+##### Does disparaging a racial or ethnic group disparage persons under §2(a) of the Lanham Act?
+
+**Holding:** Section 2(a), 15 U.S.C. §1052(a), reaches people identified collectively by race or ethnicity. Disparaging them through a shared description does not require naming each member. Constitutional avoidance cannot support excluding them from the text.
+
+**Proposition-level authority:** Justice Roberts’s Part II, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The construction establishes the scope of the clause that the Court held facially invalid. It supplies no surviving ground to refuse registration.
 
 ### Copyright accrual and laches
 
@@ -4627,6 +4915,35 @@ See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Court
 **Treatment of earlier authority:** *Stewart v. Abend* permits the author’s successor to hold the renewal right despite an earlier grant. *Harjo v. Pro-Football* involved the Lanham Act’s express provision for equitable defenses in cancellation proceedings.
 
 See also [the effect of delay on monetary and equitable relief](../HOLDINGS.md#how-does-a-copyright-owners-delay-affect-the-damages-and-profits-recoverable-for-a-timely-infringement) in Federal Courts: Immunities and Remedies.
+
+### Laches and the six-year limit on patent damages
+
+#### SCA Hygiene Products Aktiebolag v. First Quality Baby Products, LLC
+
+**Docket or dockets:** No. 15-927.
+**Decided:** March 21, 2017.
+
+##### Can laches defeat patent damages for infringement within the six years before filing?
+
+**Holding:** Laches, unreasonable delay causing material prejudice, cannot defeat legal compensation under 35 U.S.C. §284 for each proved act of infringement within six years before filing the complaint or counterclaim. Unless another law provides otherwise, §286 excludes older acts even if their effects continue into that period.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for eight Justices, all except Breyer.
+
+**Material application:** Count back from the August 2010 complaint. SCA’s accusation in 2003 did not begin a single filing period cutting off recovery for later infringements. Even assuming prejudicial delay, equity cannot shorten the statutory period.
+
+**Treatment of earlier authority:** The Court extends *Petrella*’s protection of timely legal relief to patent damages. Copyright’s separate accrual and recovery rules remain confined to that setting.
+
+##### Does the Patent Act’s defense of unenforceability provide an exception for prejudicial delay?
+
+**Holding:** Section 282’s defenses of noninfringement, absence of liability and unenforceability, now in §282(b)(1), do not permit laches to bar timely patent damages. Even if laches applies in equity, the practice of withholding injunctions or accountings of the infringer’s gains did not establish a settled defense to legal damages when Congress enacted §282 in 1952.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for eight Justices, all except Breyer.
+
+**Limits and questions not reached:** The grant excluded other uses of laches and prospective relief. Equitable estoppel remains available if misleading conduct induced reasonable detrimental reliance. Investment or lost evidence from delay alone cannot substitute for that showing.
+
+**Operative remedy or transition:** Vacated the Federal Circuit’s judgment only as to the laches bar to timely damages. Its reversal of summary judgment on estoppel and its disposition of prospective relief, including ongoing royalties, stand. On remand resolve preserved infringement and validity issues and whether SCA’s conduct, including silence, induced reliance or First Quality relied on its own assessment of invalidity. Determine compensation for timely acts if SCA proves liability and defeats the remaining defenses.
+
+**Treatment of earlier authority:** *A. C. Aukerman* no longer supports the damages bar. *Harjo* involved express authorization of equitable defenses to trademark cancellation. *Microsoft v. i4i* preserves the settled burden of proving invalidity. The history of laches against legal damages shows no comparable consensus. *Halo* concerns discretionary punishment for aggravated infringement. *eBay* requires irreparable injury, inadequate legal remedies, a favorable balance of hardships and consistency with the public interest for a permanent injunction. Delay may affect that showing.
 
 ### Foreign arbitral annulment and recognition authority
 
@@ -4974,6 +5291,33 @@ See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-h
 
 **Operative remedy or transition:** Both certified judgments refusing dismissal on the asserted repose ground were affirmed. On remand the district court must determine survival at succession by institution, offering and sale, apply appointment, accrual and state-period facts to each claim, and adjudicate any surviving claims and preserved defenses.
 
+### Class complaints and repose for a purchaser’s separate Securities Act action
+
+#### California Public Employees’ Retirement System v. ANZ Securities, Inc.
+
+**Docket or dockets:** No. 16-373.
+**Decided:** June 26, 2017.
+
+##### Does a timely class complaint suspend the three-year period for a private purchaser’s separate §11 action?
+
+**Holding:** Under §13 of the Securities Act, a private purchaser must bring an independent §11 action within one year after the purchaser discovered or with reasonable diligence should have discovered the untrue statement or omission. In all events the action must begin within three years of the bona fide public offering. The three-year period protects against new litigation even before discovery is possible. A timely class complaint cannot extend that period by equitable tolling or under Civil Rule 23. The Rules Enabling Act, 28 U.S.C. §2072(b), bars a procedural rule from altering that substantive protection.
+
+**Proposition-level authority:** Justice Thomas’s Part I, joined by Stone-Zsela, Kennedy, Roberts and Kruger.
+
+**Treatment of earlier authority:** *CTS v. Waldburger* distinguishes discovery-based limitations from repose. *Nomura* applies both periods under §13 absent statutory displacement. The special filing period for the federal successor there does not cover a private purchaser. *American Pipe* protects intervention and *Crown, Cork* extends that protection to separate complaints under ordinary limitations periods. Neither displaces §13’s independent repose period.
+
+##### Does the representative’s timely assertion of the identical demand count as filing the purchaser’s own action?
+
+**Holding:** A class member’s separate complaint for independent relief starts a new action under §13 upon filing under Civil Rule 3, even if the representative already asserted identical liability on that member’s behalf. The timely class filing remains effective in its own proceeding. Notice to defendants and the member’s right to opt out supply no extra time for a separately controlled suit.
+
+**Proposition-level authority:** Justice Thomas’s Part II, joined by Stone-Zsela, Kennedy, Roberts and Kruger.
+
+**Material application:** Even assuming the New York complaint covered CalPERS’s purchases, registration statements, defendants and grounds of liability, CalPERS commenced its own California action in February 2011 after three years had passed for the claims at issue. Transfer into the same multidistrict litigation and subsequent exclusion from the settlement did not combine the two filings.
+
+**Limits and questions not reached:** The general question of filing before class certification lay outside the grant.
+
+**Operative remedy or transition:** The Court affirmed dismissal of the challenged individual §11 claims. The rest of the litigation and the consequences of exclusion from the settlement remain undisturbed.
+
 ### Private securities-fraud claims against suppliers to an issuer
 
 #### Stoneridge Investment Partners, LLC v. Scientific-Atlanta, Inc., 552 U.S. 148 (2008)
@@ -5185,6 +5529,48 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 
 **Operative remedy or transition:** The Federal Circuit’s judgment is reversed and the counterclaim reinstated. The court must determine what change to order Novo to make to its description of the patented combination. FDA compares the proposed labeling with the submitted description and retains authority over marketing approval. That comparison does not call on FDA to decide what the patent covers.
 
+### Biosimilar patent disclosures and notice of commercial marketing
+
+#### Sandoz Inc. v. Amgen Inc. — disclosure, remedies and the timing of marketing notice
+
+**Docket or dockets:** Nos. 15-1039 and 15-1195.
+**Decided:** June 12, 2017.
+**Companion or consolidated matters:** Sandoz challenged the notice requirement in No. 15-1039. Amgen sought disclosure in its cross-petition, No. 15-1195.
+
+See also [the continuing controversy over Zarxio](../HOLDINGS.md#review-after-expiration-of-a-restraint-on-biosimilar-marketing) under Federal Courts: Justiciability, *Sandoz Inc. v. Amgen Inc.*, Nos. 15-1039 and 15-1195, June 12, 2017.
+
+##### In No. 15-1195, what must a biosimilar applicant disclose, and may the sponsor compel disclosure under federal law?
+
+**Holding:** Under 42 U.S.C. §262(l)(2)(A) the applicant must deliver the application and information describing its manufacturing processes to the reference product sponsor within twenty days after receiving notice that the Food and Drug Administration accepted the application for review. If it fails to do so, §262(l)(9)(C) gives the sponsor alone the right to sue immediately for a declaration on infringement, validity or enforceability of a patent claiming the product or a use of it. Federal law gives the sponsor no action to compel disclosure.
+
+**Proposition-level authority:** Justice Thomas’s opinion for a unanimous Court.
+
+**Material application:** Sandoz withheld both items. An injunction would restore the exchange and patent selection process that Congress allowed Amgen to bypass. Under 35 U.S.C. §271(e)(2)(C)(ii), submission in these circumstances infringes a patent eligible for listing under paragraph (3)(A) if the applicant seeks permission to engage in commercial manufacture, use or sale of the patented product or its patented use before the patent expires. Nondisclosure triggers that treatment but is a distinct act. Section 271(e)(4) governs remedies for infringement by submission of the application. It neither authorizes nor forecloses compelled disclosure. The sponsor’s right to sue immediately under 42 U.S.C. §262(l)(9)(C) forecloses a federal action to compel the exchange.
+
+**Operative remedy or transition:** The refusal of a federal disclosure injunction is affirmed.
+
+**Treatment of earlier authority:** *Armstrong* preserves traditional prospective relief against a state officer enforcing a conflicting measure. It supplies no action to compel this private exchange. *eBay* requires irreparable injury, inadequate legal remedies, a favorable balance of hardships and consistency with the public interest once a permanent injunction under §283 is legally available.
+
+##### Does the federal limit on compulsion dispose of Amgen’s California unfair-competition claim in No. 15-1195?
+
+**Holding:** The federal remedy leaves the duty intact. Its limits do not determine whether California treats breach as an unlawful practice or affords a remedy. Any available federal preemption defense must address the state obligation actually identified or assumed.
+
+**Proposition-level authority:** Justice Thomas’s opinion for a unanimous Court.
+
+**Operative remedy or transition:** Dismissal of the nondisclosure theory is vacated. On remand the Federal Circuit must examine California liability and relief subject to preemption. It may assume state relief would otherwise be available and take up preemption first. It must resolve any material forfeiture issue before reaching that defense.
+
+##### In No. 15-1039, may notice of commercial marketing precede licensure?
+
+**Holding:** Section 262(l)(8)(A) of Title 42 permits otherwise adequate notice before or after licensure at least 180 days before the first commercial marketing of the licensed product. Marketing requires licensure. Licensure starts no further waiting period.
+
+**Proposition-level authority:** Justice Thomas’s opinion for a unanimous Court.
+
+**Material application:** Sandoz’s first notice for Zarxio satisfied the interval. The first notice preceded licensure, and Sandoz did not have to wait another 180 days after its second notice. Paragraph (8)(B) separately permits the sponsor to seek a preliminary injunction after notice and before marketing on qualifying listed patents omitted from the initial litigation.
+
+**Limits and questions not reached:** The timing question assumed a duty to notify and left open whether nondisclosing applicants are exempt. Timely notice removed the premise for deciding independent enforcement or injunctive relief for a notice violation.
+
+**Operative remedy or transition:** The Court reversed the postlicensure requirement and resulting marketing injunction and sustained dismissal of the California theory of premature notice. Both petitions return to the Federal Circuit to implement the judgments and conform its directions on the federal counterclaims. The conversion judgment stands and the patent merits remain for the lower courts.
+
 ### Copyright inducement and independent secondary-liability rules
 
 #### Metro-Goldwyn-Mayer Studios Inc. v. Grokster, Ltd., 545 U.S. 913 (2005) — copyright responsibility
@@ -5246,6 +5632,27 @@ For Grokster's current-version evidence and cross-motion ruling, No. 04-480, dec
 **Operative remedy or transition:** The Federal Circuit’s judgment is reversed. The foreign installations are excluded from recovery. The parties’ settlement of domestic infringement stands.
 
 **Treatment of earlier authority:** *Deepsouth Packing Co. v. Laitram Corp.* identified the territorial limit under the former infringement statute. Section 271(f) reaches the domestic supply Congress specified while preserving that limit for conduct outside its terms.
+
+### Domestic supply of a single component for a patented combination abroad
+
+#### Life Technologies Corp. v. Promega Corp.
+
+**Docket or dockets:** No. 14-1538.
+**Decided:** February 22, 2017.
+
+##### Can one essential component of a multicomponent invention constitute a substantial portion under 35 U.S.C. §271(f)(1)?
+
+**Holding:** Section 271(f)(1) measures quantity. Liability requires unauthorized supply or causing supply in or from the United States of all or a substantial portion of the components, still wholly or partly uncombined, so as actively to induce combination abroad in a manner that would infringe here. More than one domestically supplied component of each combination is necessary and may still be insufficient. Indispensability, value, ingenuity, inducement and repeated shipments of the same constituent for multiple units cannot satisfy the numerical requirement.
+
+**Proposition-level authority:** Justice Thomas for all eight deciding Justices. Roberts heard argument but took no part in the decision.
+
+**Material application:** The American-made Taq polymerase itself entered the kit, but the other four constituents were made in Britain. The enzyme’s importance could not turn one of five into a substantial portion.
+
+**Limits and questions not reached:** Section 271(f)(2) separately reaches anyone who without authority supplies or causes the supply in or from this country of even one wholly or partly uncombined component specially made or adapted for the invention and neither a staple article nor a commodity suitable for substantial noninfringing use. The supplier must know of the special manufacture or adaptation and intend foreign combination that would infringe here. The limited grant and agreed count leave open the sufficient share above one, disputed component identification and whether a company can induce itself.
+
+**Operative remedy or transition:** The Court reversed only the single-component ruling and remanded. The separate §271(a) ruling, invalidity judgments on four other patents and vacatur of the worldwide award stand. On remand the Federal Circuit must reconsider damages on supported liability and preserved proof. The aggregate verdict makes no separate finding for any subset. Give effect to the finding that Promega conceded inability to rely on a subset when opposing judgment as a matter of law. Determine its legal effect and any remaining use of domestic primer evidence covering only some Identifiler kits. Distinguish grounds raised and renewed under Rule 50, timely Rule 59 requests and separately preserved legal errors. A new trial is not automatic.
+
+**Treatment of earlier authority:** *Deepsouth* retains its territorial limit beyond Congress’s extension. *Microsoft* requires actual domestic supply of the components used abroad. *Unitherm* governs preservation and relief on sufficiency challenges. *Samsung* illustrates the importance of the actual submission and preserved grounds for an undivided award.
 
 ### Obvious combinations of known mechanical components
 

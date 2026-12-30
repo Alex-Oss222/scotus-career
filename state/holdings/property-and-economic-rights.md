@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Property and Economic Rights
 
@@ -130,6 +130,35 @@ For reviewability of the original categorical-prohibition period, see Lucas v. S
 
 **Treatment of earlier authority:** *Brand* governs independent federal review. *Romein* requires assent to the precise term in dispute. *United States Trust* retains independent review of necessity, reasonableness and realistic less impairing alternatives upon substantial impairment of a State’s own obligation.
 
+### The Contract Clause and the Multistate Tax Compact election
+
+#### The Gillette Co. v. Franchise Tax Board
+
+**Docket or dockets:** California No. S206587, 62 Cal. 4th 468.
+**Decided:** April 17, 2017.
+
+##### When does the Contract Clause protect continued use of a statutory tax formula?
+
+**Holding:** Under Article I, §10, clause 1, the terms and exchange must show a clear commitment, express or necessarily implied, to maintain that formula throughout the claimed period. On review under 28 U.S.C. §1257(a), the Court gives weight to the state court’s construction but decides independently whether the parties contracted. A state-law determination that a later statute supersedes an election leaves the federal question open.
+
+**Proposition-level authority:** Justice Ginsburg for all eight participating Justices. Kruger took no part.
+
+**Treatment of earlier authority:** *Brand* requires independent review. *Romein* and *Justus* require the precise obligation and duration even for a definite formula. Under *Winstar* a bargain may protect treatment also supplied by regulation. *United States Steel* and *Star Scientific* address congressional consent and federal supremacy. *Northeast Bancorp* offers indicators of interstate commitment without prescribing contractual prerequisites.
+
+##### Did California promise other Multistate Tax Compact members to preserve the equal-weight election until withdrawal?
+
+**Holding:** California undertook no such obligation. California Revenue and Taxation Code §25128 could require double weighting of sales during membership without impairing a contract to preserve the election.
+
+**Proposition-level authority:** Justice Ginsburg for all eight participating Justices. Kruger took no part.
+
+**Material application:** Article III §1 allowed taxpayers subject to apportionment in two or more member States, regardless of origin, to elect Article IV’s equal weights for property, payroll and sales. Members exchanged no promises to maintain matching options. Information sharing, nonbinding recommendations and locally authorized audits under Articles VI–VIII remained workable with different formulas. Florida retained good standing in 1972 after dropping Articles III and IV, before California joined in 1974. Later differences corroborate that understanding but alone might equally reflect breach.
+
+**Limits and questions not reached:** Article X allows entry without other members’ assent and withdrawal by repeal subject to accrued liabilities. It neither requires withdrawal to change this election nor excuses breach during membership. Even a limited promise benefiting taxpayers could bind without compulsory Commission enforcement. The Commission could not release an actual covenant. Failure at formation leaves substantial impairment, justification and refund proof unaddressed.
+
+**Operative remedy or transition:** Affirm the California Supreme Court. Section 25128 governs 1993 through 2005. No refund proceedings follow on this theory. The six companies’ claim of about $34 million remains an allegation.
+
+**Treatment of earlier authority:** *Alabama v. North Carolina* measures a particular duty by compact terms and performance. *New Jersey v. Delaware* protects rights actually reserved while preserving sovereign authority outside the bargain.
+
 ### Physical takings and voluntary tenancies
 
 #### Yee v. City of Escondido, 503 U.S. 519 (1992)
@@ -143,7 +172,7 @@ For this case’s other questions, see *Yee v. City of Escondido*, April 1, 1992
 
 **Holding:** Regulating rents and continuation of voluntarily created pad tenancies does not impose a permanent physical occupation where the law permits the owner to change the land’s use and no contrary application is established. A tenant’s resale premium and the owner’s reduced ability to select incoming tenants do not themselves convert that regulation into a compelled occupation.
 
-**Proposition-level authority:** O’Connor, I, joined by Stone, White, Stevens, Scalia, Kennedy, Thomas: seven votes control. Blackmun and Souter separately agree with rejection of the physical-taking claim.
+**Proposition-level authority:** O’Connor, I, joined by Stone-Zsela, White, Stevens, Scalia, Kennedy, Thomas: seven votes control. Blackmun and Souter separately agree with rejection of the physical-taking claim.
 
 **Limits and questions not reached:** The owners did not attempt the change-of-use procedure; no unsuccessful withdrawal attempt or actual law forbidding withdrawal is adjudicated. A separate regulatory-taking claim and other applications remain open.
 
@@ -272,7 +301,7 @@ For the absent-traveler standing holding in *Nordlinger v. Hahn*, June 18, 1992,
 
 **Independent alternative holding:** California may rationally distinguish an owner already committed to property from a purchaser who can evaluate acquisition-based taxes before buying, protecting the former against unanticipated appreciation-driven tax burdens. That reliance interest independently sustains the general acquisition-value classification without requiring an immutable contractual right or proof that the policy is optimal.
 
-**Proposition-level authority for alternative holding:** Blackmun’s Opinion of the Court, joined by White, O’Connor, Scalia, Kennedy and Souter; six Justices adopt this independently sufficient ground. Stone’s compatible separate explanation is not counted as a formal join.
+**Proposition-level authority for alternative holding:** Blackmun’s Opinion of the Court, joined by White, O’Connor, Scalia, Kennedy and Souter; six Justices adopt this independently sufficient ground. Stone-Zsela’s compatible separate explanation is not counted as a formal join.
 
 **Limits, remedy, transition, or precedent treatment:** Existing owners' commitments differ from prospective purchasers' ability to examine acquisition-based liability before buying. This is permissible protection of reliance, not an immutable contractual guarantee. The same affirmance follows independently; ability-to-pay and revenue-stability grounds remain undecided. The following earlier-authority treatment applies to this alternative:
 
@@ -345,7 +374,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Holding:** A compensated condemnation serving a rationally supported public passenger-service purpose satisfies the Fifth Amendment’s public-use requirement even when title is reconveyed to another private railroad. The ICC’s determination that this transaction facilitates Amtrak service meets that requirement.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
 
 **Limits and questions not reached:** The condemnation power belongs to the ICC and remains subject to compensation. The decision does not authorize naked private favoritism or determine the proper valuation.
 
@@ -368,7 +397,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Holding:** An actual owner is not excluded from §881(a)(6)'s innocent-owner defense merely because the owner acquired the interest by gift rather than purchase for value. To prevent forfeiture to the extent of that interest, the owner must establish that the relevant act or omission occurred without the owner's knowledge or consent as the statute requires; eligibility does not establish that showing or decide its precise temporal measure.
 
-**Proposition-level authority:** Stevens's opinion, joined by Stone, Blackmun, O’Connor and Souter, supplies five votes for this proposition; Scalia and Thomas also accept donee eligibility in their judgment concurrence. The Court opinion independently controls.
+**Proposition-level authority:** Stevens's opinion, joined by Stone-Zsela, Blackmun, O’Connor and Souter, supplies five votes for this proposition; Scalia and Thomas also accept donee eligibility in their judgment concurrence. The Court opinion independently controls.
 
 **Treatment of earlier authority:**
 
@@ -379,7 +408,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Holding:** Section 881(h) is not a self-executing adjudication that eliminates an asserted §881(a)(6) innocent-owner defense before forfeiture is determined. The claimant may establish that defense first; if the property or the relevant interest is lawfully forfeitable, the resulting governmental title relates back to the act giving rise to forfeiture, subject to the statutory protection of any interest for which the defense succeeds.
 
-**Proposition-level authority:** Stevens's opinion, joined by Stone, Blackmun, O’Connor and Souter, controls with five votes. Scalia and Thomas concur in this practical result on their separately stated relation-back analysis; no narrower-ground inference is needed.
+**Proposition-level authority:** Stevens's opinion, joined by Stone-Zsela, Blackmun, O’Connor and Souter, controls with five votes. Scalia and Thomas concur in this practical result on their separately stated relation-back analysis; no narrower-ground inference is needed.
 
 **Limits and questions not reached:** The precise knowledge date, general knowledge-versus-consent construction, tracing, actual innocence, unpresented estoppel and a constitutional guarantee remain undecided. Section 881(a)(7)’s separate defense is not construed. Traditional relation back independently preserves the defense opportunity, so no retroactivity holding for §881(h)’s 1984 enactment is necessary.
 
@@ -495,7 +524,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Limits and questions not reached:** Enforcement and modification burdens remain distinct; Rule 56 is a guide under Rule 17.2. The Grayrocks settlement binds its parties but incorporation is undecided; no present interference with its minimum releases is shown. Paragraph XIII already permits warranted new protection. The exact scope of Paragraph X, project injury, excessive calls and remaining downstream factual questions are not resolved.
 
-**Operative remedy or transition:** Grant the Inland Lakes and limited no-canal-cap partial judgments; deny the remaining summary-judgment motions and overrule all exceptions. No new final river decree or injunction issues. Necessary temporary delivery storage preserves the recognized quantity without altering other Guernsey or Glendo rights; the acquiescence alternative has eight votes and no Stone join.
+**Operative remedy or transition:** Grant the Inland Lakes and limited no-canal-cap partial judgments; deny the remaining summary-judgment motions and overrule all exceptions. No new final river decree or injunction issues. Necessary temporary delivery storage preserves the recognized quantity without altering other Guernsey or Glendo rights; the acquiescence alternative has eight votes and no Stone-Zsela join.
 
 For Nebraska v. Wyoming, April 20, 1993, No. 108, Original, concerning enforcement, modification and summary judgment in original actions, see **Federal Courts — Enforcement, modification and summary judgment in original actions**.
 
@@ -690,7 +719,7 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 **Holding:** Before seizing real property for civil forfeiture, the Government must ordinarily give the owner notice and a meaningful opportunity to be heard; a Fourth Amendment warrant does not itself satisfy this independent Fifth Amendment requirement. To bypass prior process for exigent circumstances, the Government must show that less restrictive measures, such as notice of the pending claim recorded against the property, a restraining order, or a bond, would not prevent sale, destruction, or continued unlawful use; emergency seizure remains possible on that showing with appropriate subsequent process.
 
-**Proposition-level authority:** Kennedy's opinion for the Court, Pre-seizure process portion, joined by Stone, Blackmun, Stevens, Souter, and Ginsburg. These six adopt the same rule, its exigency qualification, and its application.
+**Proposition-level authority:** Kennedy's opinion for the Court, Pre-seizure process portion, joined by Stone-Zsela, Blackmun, Stevens, Souter, and Ginsburg. These six adopt the same rule, its exigency qualification, and its application.
 
 **Treatment of earlier authority:**
 
@@ -704,7 +733,7 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 **Holding:** Noncompliance with the distinct reporting and commencement duties in 19 U.S.C. §§1602–1604 does not require dismissal of a forfeiture action filed within §1621's five-year limitations period. Section 1602 requires immediate reporting by customs agents to customs officers; §1603(b) requires prompt reporting to the United States attorney when the specified seizure or discovery requires proceedings by that office; and §1604, for recovery requiring district-court or Court of International Trade proceedings, requires those proceedings to be commenced forthwith when the prescribed probable basis for a fine, penalty, or forfeiture appears, subject to the Attorney General's preserved determination, after inquiry, that such proceedings probably cannot be sustained or that public justice does not require institution or prosecution, in which event the facts are instead reported to the Treasury Secretary for direction. These remain mandatory duties within their stated conditions, and the ruling does not extinguish an independently supported constitutional-delay claim or other source-authorized relief.
 
-**Proposition-level authority:** Kennedy's opinion for the Court, Statutory timing portion, joined by Stone, Blackmun, Stevens, O'Connor, Scalia, Souter, Thomas, and Ginsburg. All nine adopt this construction and reversal of the contrary ground below.
+**Proposition-level authority:** Kennedy's opinion for the Court, Statutory timing portion, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Souter, Thomas, and Ginsburg. All nine adopt this construction and reversal of the contrary ground below.
 
 **Limits and questions not reached:** The notice holding concerns civil real-property forfeiture, not criminal forfeiture or ultimate forfeiture liability. Statutory promptness remains mandatory; an independently supported constitutional-delay claim or otherwise authorized relief is not extinguished.
 
@@ -2623,6 +2652,45 @@ Determine the date of each notice and the lease, statute and regulations governi
 - **Administrative route and documents:** Eviction without court action under section 966.4(l)(4) requires local authorization, a due-process administrative hearing and the opportunity for a pre-eviction agency grievance hearing. The judicial exception cannot erase those safeguards. Section 966.4(m) requires a reasonable opportunity, upon the tenant's request before the hearing or trial, to inspect directly relevant documents held by the agency and copy them at the tenant's expense. Failure to provide that required access bars proceeding with eviction.
 
 **Operative remedy or transition:** Reverse both dockets, 8–0, and remove the preliminary injunction insofar as it rests on a categorical tenant-knowledge requirement or the assertions that absence of that requirement itself establishes an expressive-association, intimate-association or Excessive Fines violation. Any continuing preliminary relief needs an independently supported ground and the ordinary preliminary-relief showing. Actual removability remains for authorized proceedings.
+
+### The relevant property and regulatory loss on adjoining lots subject to merger
+
+#### Murr v. Wisconsin
+
+**Docket or dockets:** No. 15-214.
+**Decided:** June 23, 2017.
+
+##### What property counts as a whole when a merger rule applies to distinct adjoining lots?
+
+**Holding:** Before measuring regulatory loss under the Takings Clause, a court identifies the unit a reasonable owner would understand the land to form. Consider state and local law, the history of ownership, the physical relationship of the lots and their prospective value, including how each benefits use of the other. Neither common ownership of adjoining lots nor separate recorded boundaries settle the question. A government cannot settle the question simply by forbidding a separate sale.
+
+**Proposition-level authority:** Justice Kennedy’s Part I, joined by Ginsburg, Breyer, Sotomayor, Kagan and Kruger. Kruger joined this inquiry alone.
+
+**Treatment of earlier authority:** *Penn Central* requires assessment of the whole property, here identified for adjoining lots. *Tahoe-Sierra* rejects artificial division of a continuing interest in time. Its reasoning informs the inquiry without fixing any boundary on the ground.
+
+##### Could the court treat Lots E and F as one residential site on summary judgment?
+
+**Holding:** A court may identify the parcel on summary judgment when the undisputed circumstances establish one holding even on the owners’ account of their separate investments and past use. The variance denial definitively fixed the restriction on separate sale, and the two lots formed one property on this record.
+
+**Proposition-level authority:** Justice Kennedy’s Part II, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** On independent review the Court credited separate investment in E and assumed no prior joint use. The 1976 rules preserved separate treatment for qualifying undersized lots separately owned on January 1, 1976, until ownership united. Those rules had stood for nearly two decades when the children acquired F in 1994 and E in 1995. A shared bluff left only 0.98 developable acre in all. The owners could keep the cabin on F or rebuild on either lot or across the line. That practical advantage, the terrain and the settled treatment of undersized lots outweighed separate purchases, titles and use. The challenged one-house limit alone could not establish the unit.
+
+**Limits and questions not reached:** The Court assumed the 1995 transfer triggered the restriction and the action was timely. Disposition of the federal claim made decision of the outstanding time defense unnecessary.
+
+**Treatment of earlier authority:** *Suitum* separates finality from valuation. Under *Palazzolo*, no equivalent application is necessary once prohibited and remaining uses are sufficiently clear.
+
+##### Did loss of the right to build on and sell E separately require compensation on the combined parcel?
+
+**Holding:** The restriction caused neither total deprivation nor a compensable partial taking. The existing residence and the choice of sites for rebuilding preserved substantial economic use. The economic impact on the whole property, the limited objective support for an expectation of two sites and the reciprocal character of the density restriction together defeated the partial claim.
+
+**Proposition-level authority:** Justice Kennedy’s Part III, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** A valuation of E alone as a separately salable but unbuildable lot assumed a prohibited transaction and omitted its contribution to the homesite. The retained choices had substantial worth without resolution of disputed prices. The earlier purchases supported an expectation of separate development, but physical constraints and longstanding rules when ownership united weakened it. The same riverfront limits restricted neighboring development for these owners’ benefit.
+
+**Operative remedy or transition:** The Court affirmed summary judgment for Wisconsin and St. Croix County on the entire compensation claim, 5–4, without adopting the state court’s automatic combination rule. The variance denial and restrictions stand.
+
+**Treatment of earlier authority:** *Lucas* requires compensation for loss of all economically beneficial use unless the government proves an independent restriction inherent in state property or nuisance law. *Lost Tree Village* distinguishes residual price from realizable use. *Palazzolo* recognizes residential potential and permits later acquisition to inform expectations without barring the claim or making the regulation a background limit on title. *Penn Central* governs partial loss through economic impact, reasonable investment-backed expectations and the character of government action. *Lingle* directs attention to the burden on the land. Environmental purpose alone cannot resolve the claim.
 
 ### Temporary development restraints and the property denominator
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Criminal Procedure
 
@@ -17,7 +17,7 @@
 
 **Holding:** A single timely motion asking a district court to alter a suppression ruling renders that ruling nonfinal for appeal purposes until the motion is decided, even when the motion renews a ground the Government earlier abandoned. The full appeal period begins upon disposition of the motion; the rule does not decide whether the renewed ground remains waived on the merits.
 
-**Proposition-level authority:** Per curiam opinion joined by Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; unanimous eight-Justice participating Court.
+**Proposition-level authority:** Per curiam opinion joined by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; unanimous eight-Justice participating Court.
 
 **Material application:** The Government's January 30 notice of appeal was filed within thirty days after the January 3 denial of reconsideration.
 
@@ -38,11 +38,11 @@
 
 **Holding:** Once a pretrial detainee objects to continued antipsychotic medication, the State must establish medical appropriateness and a need sufficient to override the protected refusal interest, considering reasonable less intrusive means. The unexplained order here supplies neither an essential justification nor findings about alternatives and cannot authorize the compelled treatment through trial.
 
-**Proposition-level authority:** O'Connor's Part II, joined by Stone, White, Blackmun, Stevens and Souter: six of nine participating Justices adopt this rule and application.
+**Proposition-level authority:** O'Connor's Part II, joined by Stone-Zsela, White, Blackmun, Stevens and Souter: six of nine participating Justices adopt this rule and application.
 
 **Material application:** Continued medication became involuntary after objection. Medical appropriateness was accepted, but the unexplained order established neither essential safety need nor the insufficiency of less intrusive means; testimony indicated that competence might continue without Mellaril.
 
-**Limits and questions not reached:** No incompetency finding, fixed treatment instruction, categorical medication prohibition, universal proof quantum, strict-scrutiny formula or rule making every medication error structural is adopted. The complete conditions for competency-restoration medication, competency waiver, the Fifth Amendment demeanor theory and an unpreserved Eighth Amendment theory remain undecided. Chapman’s harmless-beyond-a-reasonable-doubt formulation appears only in Stone’s concurrence.
+**Limits and questions not reached:** No incompetency finding, fixed treatment instruction, categorical medication prohibition, universal proof quantum, strict-scrutiny formula or rule making every medication error structural is adopted. The complete conditions for competency-restoration medication, competency waiver, the Fifth Amendment demeanor theory and an unpreserved Eighth Amendment theory remain undecided. Chapman’s harmless-beyond-a-reasonable-doubt formulation appears only in Stone-Zsela’s concurrence.
 
 **Operative remedy or transition:** The murder and robbery convictions and dependent death sentence are reversed and vacated, 7–2; the case is remanded for a new trial if the State proceeds. Renewed compelled treatment requires constitutionally adequate contemporaneous justification.
 
@@ -57,11 +57,11 @@
 
 **Holding:** When unjustified compelled antipsychotic medication through trial creates a supported, substantial risk of impairing the defense that the record cannot reliably reconstruct, the defendant need not demonstrate exactly how an unmedicated trial would have differed. The risk here extends beyond visible demeanor to testimony, comprehension and communication with counsel; explanatory expert testimony does not cure it, and the convictions and dependent sentence must be vacated for a new trial.
 
-**Proposition-level authority:** O'Connor's Part III, joined by Stone, White, Blackmun, Stevens and Souter: six of nine participating Justices adopt this record-specific rule and remedy. Kennedy concurs in the reversal and new-trial judgment on a distinct trial-integrity ground.
+**Proposition-level authority:** O'Connor's Part III, joined by Stone-Zsela, White, Blackmun, Stevens and Souter: six of nine participating Justices adopt this record-specific rule and remedy. Kennedy concurs in the reversal and new-trial judgment on a distinct trial-integrity ground.
 
 **Material application:** The supported risk concerned attention, testimony, comprehension and communication with counsel as well as demeanor. Expert explanation cannot restore an altered conversation or response, and an unmedicated trial cannot reliably be reconstructed.
 
-**Limits and questions not reached:** No incompetency finding, fixed treatment instruction, categorical medication prohibition, universal proof quantum, strict-scrutiny formula or rule making every medication error structural is adopted. The complete conditions for competency-restoration medication, competency waiver, the Fifth Amendment demeanor theory and an unpreserved Eighth Amendment theory remain undecided. Chapman’s harmless-beyond-a-reasonable-doubt formulation appears only in Stone’s concurrence.
+**Limits and questions not reached:** No incompetency finding, fixed treatment instruction, categorical medication prohibition, universal proof quantum, strict-scrutiny formula or rule making every medication error structural is adopted. The complete conditions for competency-restoration medication, competency waiver, the Fifth Amendment demeanor theory and an unpreserved Eighth Amendment theory remain undecided. Chapman’s harmless-beyond-a-reasonable-doubt formulation appears only in Stone-Zsela’s concurrence.
 
 **Operative remedy or transition:** The murder and robbery convictions and dependent death sentence are reversed and vacated, 7–2; the case is remanded for a new trial if the State proceeds. Renewed compelled treatment requires constitutionally adequate contemporaneous justification.
 
@@ -122,7 +122,7 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Holding:** A guilty plea under Federal Rule of Criminal Procedure 11(a)(2), with the Government's express consent to reservation of the adverse speedy-trial ruling, preserves the claim and its defense-impairment argument for appellate review. Doggett's admission of guilt does not waive the claimed consequence of unconstitutional delay that his plea expressly reserved.
 
-**Proposition-level authority:** Part I of Souter's opinion, joined by Stone, White, Blackmun, Stevens and Kennedy; six Justices adopt this threshold application.
+**Proposition-level authority:** Part I of Souter's opinion, joined by Stone-Zsela, White, Blackmun, Stevens and Kennedy; six Justices adopt this threshold application.
 
 **Limits and questions not reached:** Unreserved objections and the factual admissions establishing guilt are not reopened. No new general exception to plea waiver is created.
 
@@ -154,7 +154,7 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Holding:** Where the granted review assumes that statements were properly admitted under the firmly rooted spontaneous-declaration and medical-treatment exceptions, the Confrontation Clause does not require the prosecution first to produce the declarant or establish unavailability. The accepted exception foundations remain necessary; the ruling does not validate a disputed foundation or every police interview.
 
-**Proposition-level authority:** Part I of Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter and Thomas; nine Justices endorse this rule.
+**Proposition-level authority:** Part I of Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter and Thomas; nine Justices endorse this rule.
 
 **Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, limits this holding for testimonial statements. A statement is testimonial when, objectively considered in the circumstances of its creation, its principal evidentiary character is that of a substitute for testimony about facts to be proved in a criminal case. When such a statement is offered for its truth, the declarant must appear for constitutionally adequate cross-examination at trial, or the prosecution must establish both unavailability and a prior adequate opportunity for cross-examination, subject only to historically recognized exceptions such as forfeiture by wrongdoing; a hearsay exception cannot replace that opportunity. White's accepted spontaneous-declaration and medical-treatment results keep their force to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review, and existing exception-sensitive constitutional law continues at its established scope for statements outside the testimonial category.
 
@@ -178,7 +178,7 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Holding:** The Confrontation Clause is not categorically confined to formal affidavits or equivalent trial substitutes, so that limiting definition does not supply an alternative basis for admitting these statements. The Court resolves the accepted exceptions under existing confrontation law and leaves any broader reconstruction of that law open.
 
-**Proposition-level authority:** Part II of Stone's opinion, joined by White, Blackmun, Stevens, O'Connor, Kennedy and Souter; seven Justices reject the proposed categorical narrowing. Scalia and Thomas withhold that join.
+**Proposition-level authority:** Part II of Stone-Zsela's opinion, joined by White, Blackmun, Stevens, O'Connor, Kennedy and Souter; seven Justices reject the proposed categorical narrowing. Scalia and Thomas withhold that join.
 
 **Limits and questions not reached:** The Court does not hold that every hearsay statement violates the Constitution or decide the treatment of a formal investigative accusation on a disputed record. No new categorical testimonial rule replaces the received framework.
 
@@ -438,7 +438,7 @@ For harmless error on all four convictions, see [Federal Courts: Immunities and 
 
 **Holding:** A conspiracy and its substantive objects are distinct offenses; prosecution of the substantive crime does not bar prosecution of the agreement merely because the same acts help prove both. The overlapping Missouri conduct therefore does not bar this Oklahoma conspiracy.
 
-**Proposition-level authority:** Part II of White's opinion of the Court, joined by Stone, O'Connor, Scalia, Kennedy, Souter and Thomas; seven Justices adopt this rationale. Stevens and Blackmun concur only in the conspiracy judgment on a narrower ground.
+**Proposition-level authority:** Part II of White's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Thomas; seven Justices adopt this rationale. Stevens and Blackmun concur only in the conspiracy judgment on a narrower ground.
 
 **Current-force modification:** United States v. Dixon, June 28, 1993, overrules Grady v. Corbin insofar as it establishes an independent same-conduct prohibition beyond the offense-identity inquiry; offense identity for successive prosecutions rests on the elements comparison. Felix’s conspiracy and evidentiary-overlap holdings survive; they do not depend on Grady’s added test.
 
@@ -511,6 +511,27 @@ See also [the distinction between territorial and retained tribal authority](../
 
 **Treatment of earlier authority:** *Abney* permits appellate review of the order denying the double-jeopardy motion before the disputed second trial.
 
+### Double jeopardy after inconsistent verdicts and vacatur for trial error
+
+#### Bravo-Fernandez v. United States
+
+**Docket or dockets:** No. 15-537.
+**Decided:** November 29, 2016.
+
+##### Can an acquittal settle a fact contradicted by a simultaneous guilty verdict later vacated for instructional error?
+
+**Holding:** Where one jury gives irreconcilable answers on the same disputed ultimate fact, vacating the conviction for trial error that leaves the conflict unexplained cannot establish that the acquittal necessarily decided that fact for the accused. The Fifth Amendment permits otherwise lawful retrial of the vacated count. The completed guilty verdict bears only on the meaning of the acquittal and carries no binding or evidentiary force at retrial.
+
+**Proposition-level authority:** Justice Kennedy’s unanimous opinion of the Court for both defendants.
+
+**Material application:** Agreement and travel were undisputed. Each defendant’s conspiracy and Travel Act acquittals suggested rejection of the alleged exchange of travel for legislative help, but his substantive conviction accepted the same allegation. An instruction permitting conviction for a gratuity on all relevant counts could explain conviction without a corrupt exchange. It could not explain the contradictory answers.
+
+**Limits and questions not reached:** The rule excludes an error that explains the apparent conflict. The grant excluded the First Circuit’s construction of 18 U.S.C. §666 and the later judicial acquittal and its retraction.
+
+**Operative remedy or transition:** Denial of both motions affirmed. The conspiracy and Travel Act acquittals remain final. Subject to independent defenses, the Government may retry Bravo and Martínez on their respective §666 counts, proving every element beyond a reasonable doubt, including a corrupt exchange under the First Circuit’s mandate. A gratuity alone falls short.
+
+**Treatment of earlier authority:** *Abney* permits immediate review of a colorable double-jeopardy objection. *Dixon* preserves *Ashe*’s protection of necessary findings separately from offense identity. Under *Schiro* and Part I of *Yeager*, the accused must show necessity from the charges, evidence, argument, instructions and completed verdicts. A rational alternative defeats necessity and deadlock supplies no answer. *Dunn* forbids guessing at mistake or leniency. *Powell* applies by analogy where the inconsistency survives vacatur. *Smith* and *Evans* preserve each acquittal on its own count even after legal error. The First Circuit found sufficient evidence of an exchange, so *Burks* poses no independent bar.
+
 ### Jury progress reports, deadlock and retrial on multiple homicide grades
 
 #### Blueford v. Arkansas, 566 U.S. 599 (2012)
@@ -547,7 +568,7 @@ See also [the distinction between territorial and retained tribal authority](../
 
 **Holding:** When the Government induces the charged crime and entrapment is at issue, it must prove beyond a reasonable doubt that the defendant’s predisposition existed before and independently of its cultivation; evidence obtained after contact may prove that earlier state of mind. Even giving the prosecution its reasonable favorable inferences, the lawful earlier purchase and responses generated during this twenty-six-month operation do not establish that independent predisposition.
 
-**Proposition-level authority:** White, joined by Stone, Blackmun, Stevens, Souter, Thomas: six votes control.
+**Proposition-level authority:** White, joined by Stone-Zsela, Blackmun, Stevens, Souter, Thomas: six votes control.
 
 **Limits and questions not reached:** Later-collected evidence may establish prior readiness; its collection date and investigative persistence do not alone decide entrapment. No knowledge-of-illegality element, reasonable-suspicion prerequisite, general bar on undercover opportunities, or objective misconduct defense is adopted.
 
@@ -565,7 +586,7 @@ See also [the distinction between territorial and retained tribal authority](../
 
 **Holding:** Because the prosecution’s proof was legally insufficient to overcome entrapment, the proper disposition is acquittal rather than a new trial. Burks bars a second opportunity to supply the missing evidence of independent predisposition.
 
-**Proposition-level authority:** White, joined by Stone, Blackmun, Stevens, Souter, Thomas: six votes support the remedial direction.
+**Proposition-level authority:** White, joined by Stone-Zsela, Blackmun, Stevens, Souter, Thomas: six votes support the remedial direction.
 
 **Limits and questions not reached:** This disposition rests on insufficiency, not an erroneous instruction or another correctable trial error. A separate outrageous-government-conduct claim and statutory amendments are not decided.
 
@@ -614,7 +635,7 @@ For the punishment attributable to the fictitious quantity and the limited revie
 
 **Holding:** On federal habeas review, evidence of a child's prior nonaccidental injuries may be relevant to prove that the charged death was intentional even when the identity of the person who caused the earlier injuries is unknown. Admission for that nonidentity purpose does not itself violate due process, and a defendant's choice not to contest accident does not remove the State's burden to prove intentional killing.
 
-**Proposition-level authority:** White's opinion, joined on this proposition by Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
+**Proposition-level authority:** White's opinion, joined on this proposition by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
 
 **Material application:** The repeated injuries supported the inference of nonaccidental harm without themselves identifying McGuire as the abuser. The evidence-alone theory could not support habeas relief.
 
@@ -626,7 +647,7 @@ For the punishment attributable to the fictitious quantity and the limited revie
 
 **Holding:** An ambiguous instruction violates due process only when, read with the charge and trial as a whole, there is a reasonable likelihood the jury applied it in a way that relieved the State of proving an element. This instruction did not create that likelihood because it conditioned any inference on the jury's finding that McGuire committed the prior acts and expressly prohibited a bad-character inference.
 
-**Proposition-level authority:** White's opinion joined at this level by Blackmun, Scalia, Kennedy, and Souter; five of eight participants. Stone, Stevens, and O'Connor join only the distinct prior-injury-evidence proposition.
+**Proposition-level authority:** White's opinion joined at this level by Blackmun, Scalia, Kennedy, and Souter; five of eight participants. Stone-Zsela, Stevens, and O'Connor join only the distinct prior-injury-evidence proposition.
 
 **Material application:** The complete charge neither directed a finding that McGuire caused the earlier injuries nor shifted the prosecution's burden on identity or any other element.
 
@@ -645,7 +666,7 @@ For the punishment attributable to the fictitious quantity and the limited revie
 
 **Holding:** On the trial record here, the quantity and recency of West’s possession of distinctive items from the same theft, considered with the jury’s permissible rejection of his incomplete account, allow a rational trier of fact to find the elements of larceny beyond a reasonable doubt; the exhausted Jackson insufficiency claim therefore warrants no habeas relief. The reviewing court must assess the evidence and permissible credibility choices favorably to the prosecution, without retrying guilt, shifting the State’s burden or treating possession as an invariably sufficient substitute for proof of theft.
 
-**Proposition-level authority:** Thomas and Scalia in the principal opinion, White in his express endorsement of its sufficiency demonstration, O'Connor with Blackmun and Stevens in their concurrence, Kennedy in his concurrence, and Stone in his separate concurrence expressly adopt this same record-specific Jackson proposition: eight Justices. Souter is excluded because his ground is Teague-only. No complete opinion commands a majority, and no broader rule is synthesized under Marks.
+**Proposition-level authority:** Thomas and Scalia in the principal opinion, White in his express endorsement of its sufficiency demonstration, O'Connor with Blackmun and Stevens in their concurrence, Kennedy in his concurrence, and Stone-Zsela in his separate concurrence expressly adopt this same record-specific Jackson proposition: eight Justices. Souter is excluded because his ground is Teague-only. No complete opinion commands a majority, and no broader rule is synthesized under Marks.
 
 **Material application:** More than fifteen distinctive items from the same theft were found in West's residence two to four weeks afterward, and the jury could reject gaps in his incomplete flea-market account. Affirmative possession evidence and permissible credibility choices together sustain the inference; disbelief alone supplies no missing element. The offense threshold was $100 and the prior felony was credibility material, not propensity proof of this theft.
 
@@ -672,7 +693,7 @@ For the punishment attributable to the fictitious quantity and the limited revie
 
 **Holding:** A party offering an unavailable witness's former testimony under Federal Rule of Evidence 804(b)(1) must establish that the opposing party had both an opportunity and a similar motive to develop that testimony; the Government's power to immunize the witness at trial and an appeal to adversarial fairness do not dispense with either requirement. Similar motive must be considered on the actual proceedings and arguments; this decision neither finds that condition satisfied here nor establishes a categorical exclusion of grand-jury testimony.
 
-**Proposition-level authority:** Thomas's Opinion of the Court, joined in full by White, Blackmun, O'Connor, Scalia, Kennedy and Souter; seven of nine participating Justices adopt this rule and explanation. Stone concurs in the judgment on his separately stated compatible rule and qualifications; he is not a formal opinion joiner. Stevens dissents from the remand on actual-motive application, not on an exemption from the Rule.
+**Proposition-level authority:** Thomas's Opinion of the Court, joined in full by White, Blackmun, O'Connor, Scalia, Kennedy and Souter; seven of nine participating Justices adopt this rule and explanation. Stone-Zsela concurs in the judgment on his separately stated compatible rule and qualifications; he is not a formal opinion joiner. Stevens dissents from the remand on actual-motive application, not on an exemption from the Rule.
 
 **Material application:** The court of appeals dispensed with similar motive because the Government could immunize the witnesses at trial and did not fully consider the competing actual-motive accounts. Disclosure of grand-jury material to the defense is distinct from admitting it for its truth.
 
@@ -732,7 +753,7 @@ For actual use of the tip and the insider’s duty of confidence, see [Business 
 
 **Holding:** A general guilty verdict on a federal multiple-object conspiracy need not be set aside merely because the evidence is inadequate for one legally valid object when another object is supported sufficiently under the unchanged beyond-a-reasonable-doubt standard. This rule does not govern a legally invalid object, failure of proof on every route, an element-diluting instruction, or a properly presented independent unanimity defect.
 
-**Proposition-level authority:** Scalia's opinion for the Court, joined on the proposition by Stone, White, Stevens, O'Connor, Kennedy, and Souter; seven of eight participants. Blackmun's judgment-only concurrence is not counted as a join in this reasoning.
+**Proposition-level authority:** Scalia's opinion for the Court, joined on the proposition by Stone-Zsela, White, Stevens, O'Connor, Kennedy, and Souter; seven of eight participants. Blackmun's judgment-only concurrence is not counted as a join in this reasoning.
 
 **Material application:** Both alleged §371 conspiracy objects were legally permissible. The Government conceded insufficient evidence connecting Griffin to the DEA object, but the IRS object had sufficient evidentiary support.
 
@@ -759,13 +780,13 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 
 **Holding:** Before seeking an indictment, a federal prosecutor must present or otherwise disclose to the grand jury personally known, substantial evidence directly negating the charged offense when its omission would materially distort the grand-jury presentation. This duty requires neither an investigative search for undiscovered favorable evidence nor presentation of every possible defense; a violation alone does not establish entitlement to dismissal.
 
-**Proposition-level authority:** Stevens’s Parts II and III, joined by Blackmun, O’Connor and Thomas, adopt the personally-known/direct-negation duty. Stone’s separate merits opinion adopts that duty where omission materially distorts the presentation. Under Marks, these five judgment supporters establish the stated common requirement; the four-Justice formulation does not remove Stone’s material-distortion qualification from the controlling rule.
+**Proposition-level authority:** Stevens’s Parts II and III, joined by Blackmun, O’Connor and Thomas, adopt the personally-known/direct-negation duty. Stone-Zsela’s separate merits opinion adopts that duty where omission materially distorts the presentation. Under Marks, these five judgment supporters establish the stated common requirement; the four-Justice formulation does not remove Stone-Zsela’s material-distortion qualification from the controlling rule.
 
 **Material application:** The duty concerns substantial evidence personally known to the prosecutor, not an investigative search or a preliminary trial of every defense. Misconduct and charging prejudice are separate inquiries.
 
 **Limits and questions not reached:** The grant concerns authority, not the accounting documents’ specific character. Affirmance does not establish that every intent-related item meets the duty or that the prosecutor fabricated evidence. Negligent discovery, state-grand-jury duties, constitutional disclosure, immunity and fabrication claims remain undecided.
 
-**Operative remedy or transition:** The Tenth Circuit’s dismissal without prejudice is affirmed, 5–4: Stone, Blackmun, Stevens, O’Connor and Thomas. A lawful new indictment remains available; no acquittal, dismissal with prejudice or reindictment command issues.
+**Operative remedy or transition:** The Tenth Circuit’s dismissal without prejudice is affirmed, 5–4: Stone-Zsela, Blackmun, Stevens, O’Connor and Thomas. A lawful new indictment remains available; no acquittal, dismissal with prejudice or reindictment command issues.
 
 **Treatment of earlier authority:**
 
@@ -778,13 +799,13 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 
 **Holding:** Federal supervisory authority permits dismissal without prejudice when a prosecutor withholds personally known, substantial evidence directly negating the charged offense, the omission materially distorts the presentation, the evidence would plainly preclude a finding of probable cause, and the violation substantially influenced the indictment or leaves grave doubt that the indictment was free from that influence. This establishes the stated sufficient ground for dismissal; it requires neither a search for undiscovered favorable evidence nor presentation of every potential defense.
 
-**Proposition-level authority:** Stevens’s merits Parts II and III, joined by Blackmun, O’Connor and Thomas, supply the narrower judgment-supporting rule. Stone concurs in affirmance under the broader material-distortion formulation, covering known evidence substantially undermining an essential element with established Bank of Nova Scotia prejudice. Under Marks v. United States, 430 U.S. 188, the four-Justice rule is the controlling logical subset: every known, directly negating omission that plainly defeats probable cause, materially distorts the presentation and causes the stated prejudice also satisfies Stone’s broader rule. The five judgment supporters together establish its force. Stone is not represented as formally joining the narrower qualification. The four-Justice and broader one-Justice applications are not combined to remove that qualification from the sufficient ground recognized here. Neither the plurality nor the five judgment supporters adopt an exclusive rule forbidding relief in every other circumstance.
+**Proposition-level authority:** Stevens’s merits Parts II and III, joined by Blackmun, O’Connor and Thomas, supply the narrower judgment-supporting rule. Stone-Zsela concurs in affirmance under the broader material-distortion formulation, covering known evidence substantially undermining an essential element with established Bank of Nova Scotia prejudice. Under Marks v. United States, 430 U.S. 188, the four-Justice rule is the controlling logical subset: every known, directly negating omission that plainly defeats probable cause, materially distorts the presentation and causes the stated prejudice also satisfies Stone-Zsela’s broader rule. The five judgment supporters together establish its force. Stone-Zsela is not represented as formally joining the narrower qualification. The four-Justice and broader one-Justice applications are not combined to remove that qualification from the sufficient ground recognized here. Neither the plurality nor the five judgment supporters adopt an exclusive rule forbidding relief in every other circumstance.
 
 **Material application:** The narrower rule adds evidence plainly precluding probable cause to the shared known-evidence, direct-negation and material-distortion requirements, and independently requires Bank of Nova Scotia prejudice. The Government presented a categorical authority objection rather than renewed review of the particular evidence.
 
-**Limits and questions not reached:** This is a sufficient dismissal class, not an exclusive prohibition on relief outside it. The plurality does not find the accounting documents plainly defeat probable cause; the evidentiary application was outside the grant. Stone’s broader application does not become general law. Guilt, negligent discovery, state grand juries and constitutional disclosure remain undecided.
+**Limits and questions not reached:** This is a sufficient dismissal class, not an exclusive prohibition on relief outside it. The plurality does not find the accounting documents plainly defeat probable cause; the evidentiary application was outside the grant. Stone-Zsela’s broader application does not become general law. Guilt, negligent discovery, state grand juries and constitutional disclosure remain undecided.
 
-**Operative remedy or transition:** The Tenth Circuit’s dismissal without prejudice is affirmed, 5–4: Stone, Blackmun, Stevens, O’Connor and Thomas. A lawful new indictment remains available; no acquittal, dismissal with prejudice or reindictment command issues.
+**Operative remedy or transition:** The Tenth Circuit’s dismissal without prejudice is affirmed, 5–4: Stone-Zsela, Blackmun, Stevens, O’Connor and Thomas. A lawful new indictment remains available; no acquittal, dismissal with prejudice or reindictment command issues.
 
 **Treatment of earlier authority:**
 
@@ -888,11 +909,11 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 
 **Holding:** Official-right extortion under 18 U.S.C. §1951 does not require that the public official initiate, demand or separately induce the payment when he obtains money to which he is not entitled knowing that it is given in return for official acts. The required interstate-commerce element and proof beyond a reasonable doubt remain.
 
-**Proposition-level authority:** Parts I–II of Stevens’s opinion, joined by White, Blackmun, O’Connor and Souter; five Justices adopt this statutory ground. Kennedy and Stone independently support the judgment without joining those parts, and their reasons are not necessary to make this holding controlling.
+**Proposition-level authority:** Parts I–II of Stevens’s opinion, joined by White, Blackmun, O’Connor and Souter; five Justices adopt this statutory ground. Kennedy and Stone-Zsela independently support the judgment without joining those parts, and their reasons are not necessary to make this holding controlling.
 
 **Material application:** Knowing receipt of unauthorized payment in return for official acts does not become lawful merely because the payer proposed it.
 
-**Limits and questions not reached:** Mere gratuities, cases lacking the required undertaking, entrapment and collateral evidentiary disputes are not decided or reopened. Interstate commerce and proof beyond a reasonable doubt remain required. Kennedy’s communicated-exchange theory and Stone’s separate reasoning do not add elements to the Court’s holdings.
+**Limits and questions not reached:** Mere gratuities, cases lacking the required undertaking, entrapment and collateral evidentiary disputes are not decided or reopened. Interstate commerce and proof beyond a reasonable doubt remain required. Kennedy’s communicated-exchange theory and Stone-Zsela’s separate reasoning do not add elements to the Court’s holdings.
 
 **Operative remedy or transition:** The Hobbs Act judgment is affirmed, 7–2, without retrial, resentencing or new factfinding. The tax conviction is undisturbed; the affirming coalition does not reach its conditional challenge, and Scalia and Thomas reject disturbing it on preservation grounds. There is no tax merits holding.
 
@@ -910,7 +931,7 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 
 **Material application:** The charge excluded a contribution standing alone, even where the donor had pending business, and required knowing acceptance for a specific requested exercise of official power. Receipt for the undertaking completes the crime without completed rezoning assistance.
 
-**Limits and questions not reached:** Mere gratuities, cases lacking the required undertaking, entrapment and collateral evidentiary disputes are not decided or reopened. Interstate commerce and proof beyond a reasonable doubt remain required. Kennedy’s communicated-exchange theory and Stone’s separate reasoning do not add elements to the Court’s holdings.
+**Limits and questions not reached:** Mere gratuities, cases lacking the required undertaking, entrapment and collateral evidentiary disputes are not decided or reopened. Interstate commerce and proof beyond a reasonable doubt remain required. Kennedy’s communicated-exchange theory and Stone-Zsela’s separate reasoning do not add elements to the Court’s holdings.
 
 **Operative remedy or transition:** The Hobbs Act judgment is affirmed, 7–2, without retrial, resentencing or new factfinding. The tax conviction is undisturbed; the affirming coalition does not reach its conditional challenge, and Scalia and Thomas reject disturbing it on preservation grounds. There is no tax merits holding.
 
@@ -923,11 +944,11 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 
 **Holding:** Official-right extortion is not confined to obtaining payment by falsely asserting that law entitles the official to collect it. A knowing unauthorized payment in return for official acts can violate the official-right branch without deceiving the payer that the payment is a lawful fee.
 
-**Proposition-level authority:** Part III of Stevens’s opinion, joined by White, Blackmun, Kennedy and Souter; five Justices decide this construction. O’Connor does not reach it, and Stone does not join or supply an additional ground on it.
+**Proposition-level authority:** Part III of Stevens’s opinion, joined by White, Blackmun, Kennedy and Souter; five Justices decide this construction. O’Connor does not reach it, and Stone-Zsela does not join or supply an additional ground on it.
 
 **Material application:** False fee demands are one form of official-right extortion, not an indispensable element of every form; the payment here concerned official assistance and was not lawfully due.
 
-**Limits and questions not reached:** Mere gratuities, cases lacking the required undertaking, entrapment and collateral evidentiary disputes are not decided or reopened. Interstate commerce and proof beyond a reasonable doubt remain required. Kennedy’s communicated-exchange theory and Stone’s separate reasoning do not add elements to the Court’s holdings.
+**Limits and questions not reached:** Mere gratuities, cases lacking the required undertaking, entrapment and collateral evidentiary disputes are not decided or reopened. Interstate commerce and proof beyond a reasonable doubt remain required. Kennedy’s communicated-exchange theory and Stone-Zsela’s separate reasoning do not add elements to the Court’s holdings.
 
 **Operative remedy or transition:** The Hobbs Act judgment is affirmed, 7–2, without retrial, resentencing or new factfinding. The tax conviction is undisturbed; the affirming coalition does not reach its conditional challenge, and Scalia and Thomas reject disturbing it on preservation grounds. There is no tax merits holding.
 
@@ -1014,7 +1035,7 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 
 **Holding:** A pre-Batson motion alleging a historical pattern of racial peremptory strikes, renewed after the challenged exclusions and carried forward on appeal with a Fourteenth Amendment reference, preserves the equal-protection objection despite imperfect labels. Trevino’s objection meets that standard under Ford.
 
-**Proposition-level authority:** Per curiam Opinion of the Court, joined by Stone, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Thomas; no noted dissent.
+**Proposition-level authority:** Per curiam Opinion of the Court, joined by Stone-Zsela, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Thomas; no noted dissent.
 
 **Limits and questions not reached:** The concrete historical-pattern motion, renewed objections and Fourteenth Amendment appellate presentation control; a generic assertion of unfairness does not automatically preserve every constitutional claim. Holland’s Sixth Amendment rule remains distinct.
 
@@ -1031,7 +1052,7 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 
 **Holding:** Because Trevino’s case remained on direct review when Batson was decided, Griffith requires its application, and Powers removes the objection that Trevino and the excluded jurors are of different races. The state court must decide the preserved claim under Batson’s ordinary burdens; preservation alone establishes neither purposeful discrimination nor an automatic entitlement to a new trial.
 
-**Proposition-level authority:** Per curiam Opinion of the Court, joined by Stone, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Thomas; no noted dissent.
+**Proposition-level authority:** Per curiam Opinion of the Court, joined by Stone-Zsela, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Thomas; no noted dissent.
 
 **Limits and questions not reached:** The state court must apply the prima facie showing, race-neutral explanation when required, and ultimate purposeful-discrimination determination. Preservation alone proves no violation. Consequences of inability to complete a future corrective inquiry and other trial errors remain undecided.
 
@@ -1151,6 +1172,37 @@ For the effect of the two judges’ roles on federal habeas review, see [Federal
 
 **Operative remedy or transition:** The preserved exclusion throughout jury selection required reversal on direct review without an inquiry into its effect on the verdict. If the State retries Presley, jury selection must be open subject to a restriction justified on the required showing.
 
+### Ineffective assistance when counsel fails to object to closed jury selection
+
+#### Weaver v. Massachusetts
+
+**Docket or dockets:** No. 16-240.
+**Decided:** June 22, 2017.
+
+##### Does the remedy for a preserved public-trial violation establish prejudice from counsel’s failure to object to closure throughout jury selection?
+
+**Holding:** When counsel participates in jury selection but fails to object to its complete closure, the defendant seeking a new trial for ineffective assistance must establish prejudice. The structural character of the underlying Sixth Amendment violation creates no presumption of prejudice on this assistance claim and imposes no burden on the State to prove harmlessness.
+
+**Proposition-level authority:** Justice Kruger’s Part I, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor.
+
+**Material application:** Counsel could question and challenge prospective jurors throughout both days. Consolidation of the new-trial proceeding with direct appeal did not preserve the objection. On direct review of the state judgment without federal habeas deference, the Court accepted complete exclusion and assumed both an unjustified closure and deficient performance.
+
+**Treatment of earlier authority:** Under *Waller v. Georgia* and *Presley v. Georgia*, the proponent must identify an overriding interest likely to suffer harm. The court must consider reasonable alternatives even if none is proposed, limit exclusion to what is necessary and make reviewable findings. General crowding alone cannot justify total exclusion. *Presley* preserves reversal without proof of effect on the verdict for an unjustified complete closure maintained over objection. *Bell v. Cone* distinguishes a particular omission from the loss of assistance or complete failure of adversarial testing covered by *United States v. Cronic*. *Roe v. Flores-Ortega* involved loss of an entire appeal.
+
+##### What trial supplies the comparison for prejudice, and what injury did Weaver show?
+
+**Holding:** The defendant must show a reasonable probability of a different result sufficient to undermine confidence in the outcome. Compare the actual trial with the trial a proper response to a timely objection could have secured. Weaver failed to make that showing. Loss of observation alone also fails to show a concrete impairment making the trial fundamentally unfair.
+
+**Proposition-level authority:** Justice Kruger’s Part II, joined by the same seven Justices.
+
+**Material application:** The judge could have reserved seats or arranged more space. Reasonable inferences could establish prejudice without proof of misconduct or reconstruction of every exchange. The hearing supplied no basis to infer compromised candor, impaired challenges, partiality or other harm beyond exclusion. The evidentiary phase was open. Delay cost the court the chance to restore access but created no separate time bar.
+
+**Limits and questions not reached:** Because the record shows no such impairment, whether demonstrated fundamental unfairness could independently establish prejudice remains open.
+
+**Operative remedy or transition:** The Court affirmed the judgment sustaining denial of a new trial. Weaver’s conviction stands.
+
+**Treatment of earlier authority:** *Strickland v. Washington* requires prejudice resulting from the deficient performance. A comparison that assumes the judge would have persisted in error and prompted reversal overlooks the trial an objection could have secured.
+
 ### Speedy trial
 
 #### Doggett v. United States, 505 U.S. 647 (1992)
@@ -1164,7 +1216,7 @@ For the conditional-plea holding in *Doggett v. United States*, June 24, 1992, N
 
 **Holding:** Once an indictment or other official accusation triggers the Sixth Amendment, the speedy-trial inquiry must consider defense impairment even though the accused remains free and unaware of the charge. Absence of incarceration or anxiety removes those possible injuries on this record but does not exclude defense impairment from the Barker balance.
 
-**Proposition-level authority:** Part II of Souter's opinion, joined by Stone, White, Blackmun, Stevens and Kennedy; six Justices adopt this scope rule.
+**Proposition-level authority:** Part II of Souter's opinion, joined by Stone-Zsela, White, Blackmun, Stevens and Kennedy; six Justices adopt this scope rule.
 
 **Material application:** Doggett's indictment remained pending throughout the challenged delay. His freedom and ignorance did not eliminate the independent interest in fair adjudication of that outstanding prosecution.
 
@@ -1178,7 +1230,7 @@ For the conditional-plea holding in *Doggett v. United States*, June 24, 1992, N
 
 **Holding:** Under Barker, extraordinary post-indictment delay from sustained governmental negligence can violate the Sixth Amendment without identified trial prejudice when the accused did not knowingly acquiesce and the resulting inference of defense impairment is not persuasively rebutted. The eight-and-one-half-year delay here, including approximately six avoidable years while Doggett lived openly, establishes the violation.
 
-**Proposition-level authority:** Part III of Souter's opinion, joined by Stone, White, Blackmun, Stevens and Kennedy; six Justices adopt the rule, application and dismissal consequence.
+**Proposition-level authority:** Part III of Souter's opinion, joined by Stone-Zsela, White, Blackmun, Stevens and Kennedy; six Justices adopt the rule, application and dismissal consequence.
 
 **Material application:** Ordinary investigation could have found Doggett living openly, and accepted findings establish ignorance of the indictment before arrest. Prompt assertion after arrest supplies no knowing acquiescence. The Government's answers to particular alleged losses do not persuasively rebut the accumulated inference from prolonged neglect; the Court does not find the lost-tape or youthful-offender claims proved or attribute every foreign period to American fault.
 
@@ -3044,7 +3096,7 @@ For the other questions in this decision, see Federal Courts — Antecedent ques
 **Treatment of earlier authority:**
 
 - Rowland v. California Men's Colony, decided January 12, 1993: applied for an enacted definition operating subject to a genuine contextual qualification; its association-eligibility holding supplies no categorical result under a different statute.
-- United States v. Rodgers, 466 U.S. 475: preserved; jurisdiction includes the authorized functions of an included agency. Footnote 4 reserved the judicial-function question and did not decide these filings or eliminate the entity requirement.
+- United States v. Rodgers, 466 U.S. 475: preserved; jurisdiction includes the authorized functions of an included agency. The opinion reserved the judicial-function question and did not decide these filings or eliminate the entity requirement.
 - United States v. Bramblett, 348 U.S. 503: its incompatible all-branch construction is expressly overruled in Part III, not avoided as merely an unnecessary judicial passage.
 - Brown v. Gardner, decided December 12, 1994: consistent with enforcing enacted conditions without adding a category the statute does not establish.
 - Heintz v. Jenkins, decided April 18, 1995: distinguished in statutory setting; rejection of an added FDCPA litigation exemption does not resolve §1001's entity definition or supply an exception here.
@@ -5577,6 +5629,62 @@ See also [direct review without federal habeas deference](../HOLDINGS.md#direct-
 
 **Treatment of earlier authority:** *Brady* imposes the disclosure duty under the Fourteenth Amendment. *Kyles* requires combined assessment and bars a second prejudice inquiry. *Youngblood* includes impeachment and preparation. *Banks* calls for testing the independence of corroboration and *Strickler* for considering the remaining evidence. *Smith v. Cain* supports relief where the State depends on the account in question.
 
+### Cumulative disclosure materiality for separate verdicts at a joint trial
+
+#### Turner v. United States and Overton v. United States — materiality and the seven verdicts
+
+**Docket or dockets:** Nos. 15-1503 and 15-1504.
+**Decided:** June 22, 2017.
+**Companion or consolidated matters:** The Court consolidated the petitions of six defendants in *Turner*, No. 15-1503, and Russell Overton in *Overton*, No. 15-1504, from the same District of Columbia trial.
+
+See [direct review of the final postconviction judgment](../HOLDINGS.md#direct-review-of-withheld-evidence-in-district-of-columbia-postconviction-proceedings) under Federal Courts, *Turner v. United States* and *Overton v. United States*, Nos. 15-1503 and 15-1504, June 22, 2017.
+
+##### How must a court assess the materiality of evidence withheld from several defendants tried together?
+
+**Holding:** The Fifth Amendment requires a new trial on each conviction for which timely disclosure of favorable evidence would create a reasonable probability of a different result sufficient to undermine confidence in that verdict. Consider all lawful investigative, preparatory and trial uses together against the whole record, accounting both for a possible common defense and for the evidence identifying each defendant. No item must suffice alone. The defendant need not show probable acquittal, legally insufficient remaining evidence or the collapse of virtually the entire prosecution. Materiality establishes prejudice without another harmlessness inquiry.
+
+**Proposition-level authority:** Justice Breyer’s Part I for a unanimous Court.
+
+**Material application:** The Government did not contest favorability or suppression. Later testimony could illuminate what timely investigation would have revealed. Later misconduct was unavailable to the defense and testing that yielded no usable DNA profile excluded no one.
+
+**Limits and questions not reached:** The grant excluded independent innocence claims and Yarborough’s challenge to counsel’s handling of his statement.
+
+**Treatment of earlier authority:** *Brady v. Maryland* supplies the disclosure duty. *Kyles v. Whitley* requires collective assessment and forecloses a second prejudice inquiry. *Youngblood v. West Virginia* includes impeachment and preparation. Under *Holmes v. South Carolina*, ordinary relevance, foundation and reliability rules govern third-party evidence, but the prosecution’s apparent strength alone cannot exclude it. Even a report inadmissible for its truth can guide inquiry or cross-examination. *Smith v. Cain* and *Wearry v. Cain* recognize the force of further impeachment despite earlier credibility attacks, without requiring a sole identifying witness. *Strickler v. Greene* requires assessing the independent proof in light of the disclosures.
+
+##### Did the combined disclosures undermine confidence in the verdicts against Rouse, Catlett, Yarborough or Charles Turner?
+
+**Holding:** The disclosures created no reasonable probability of a different verdict for any of the four. Each identification retained substantial independent support even after accounting for new impeachment and a common defense that fewer people committed the attack.
+
+**Proposition-level authority:** Justice Breyer’s Part II, joined by Stone-Zsela, Kennedy, Thomas, Roberts, Sotomayor and Kruger.
+
+**Material application:** The names of McMillan and Merkerson, seen near the garage after Fuller was found, would have allowed investigation of McMillan’s access and two later robberies. Reports of earlier groans behind closed doors and a changing accusation against Blue also permitted investigation. No witness placed McMillan inside. The doors could have closed after a group left, and the Blue lead pointed elsewhere. Maurice Thomas was more certain of these four identifications than of his identifications of Smith and Christopher Turner. His aunt’s inability to recall his report removed corroboration without contradicting him.
+
+Alston and Bennett, both admitted participants, corroborated testimony about Rouse’s role in the attack. Ward described apparent blood on Levy Rouse’s trousers and recounted his boast. Thomas saw Timothy Catlett search and strike Fuller and heard his later explanation. Montgomery saw Catlett depart. Clifton Yarborough’s recorded account placed him with the attackers and was usable against him alone. Montgomery saw Charles Turner leave with Rouse, consistent with Alston’s account of pursuit. Conflicting accounts and Gardner’s testimony weakened Charles’s explanation.
+
+**Material judgment:** In No. 15-1503 the seven Justices joining Part II affirmed denial of new trials for each of these four petitioners, 7–2.
+
+##### Did the additional impeachment and common defense undermine confidence in the verdicts against Smith and Christopher Turner?
+
+**Holding:** The disclosures leave confidence in both verdicts intact. Despite uncertainty in Maurice Thomas’s identifications and weakened corroboration, the two admitted participants’ accounts of each defendant’s involvement retained substantial force.
+
+**Proposition-level authority:** Justice Breyer’s Part III, joined by Kennedy, Thomas, Roberts and Sotomayor.
+
+**Material application:** Beyond Eleby’s known drug use, inconsistent accounts and admitted grand jury lies about the two men, the jury could have learned that Eleby enlisted Porter to report falsely that she too heard Alston admit the robbery. Reported PCP use when Eleby viewed photographs bore directly on identification. Jacobs specifically denied that the men were involved. Counsel could have tested the questioning behind her changed account and her explanation that she had been threatened with a knife. But the recruitment concerned a reported admission and gave little reason to attribute Alston’s or Bennett’s own accounts to Eleby. Their disagreements about roles left their identifications persuasive. Family testimony supporting the mutual alibis conflicted on when Kelvin Smith learned of the murder. For Christopher Turner alone, his questions about fingerprints and police information supplied some additional support for firsthand knowledge.
+
+**Material judgment:** In No. 15-1503 the five Justices joining Part III affirmed denial of new trials for Smith and Christopher Turner, 5–4 each.
+
+**Treatment of earlier authority:** In *Wearry*, recruitment, compromised corroboration and evidence about physical ability converged on an indispensable account. The evidence here left the two participants’ identifications with independent force.
+
+##### Did the challenge to Eleby’s corroboration, together with the other disclosures, undermine confidence in Overton’s verdict?
+
+**Holding:** No reasonable probability of a different result arose for Overton. The additional impeachment weakened proof of his precise role more than proof of his participation.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, joined by Kennedy, Thomas, Roberts and Sotomayor.
+
+**Material application:** Eleby supported Alston’s account that Overton held Fuller’s legs. Bennett assigned that act to others, but both participants implicated Overton. Thomas knew Overton and did not see him in a brief view of the alley. Montgomery’s account supported departure without establishing destination. Overton’s own remark about others giving them up added some support for common activity against him alone.
+
+**Material judgment:** In No. 15-1504 the five Justices joining Part IV affirmed denial of a new trial, 5–4. All seven convictions remain in force.
+
 ### Meaningful standards for dispersal
 
 #### City of Chicago v. Morales
@@ -6648,6 +6756,31 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 
 **Treatment of earlier authority:** McNally governs the statute as a whole, including the acquisition clause. Neder's separate rejection of completed-loss and actual-reliance requirements remains unchanged.
 
+### Computer access for a forbidden personal purpose
+
+#### United States v. Valle
+
+**Docket or dockets:** Second Circuit Nos. 14-2710-cr and 14-4396-cr, 807 F.3d 508.
+**Decided:** December 7, 2016.
+
+##### Does an officer exceed authorized access by retrieving the same information by the same permitted means for a forbidden purpose?
+
+**Holding:** Under 18 U.S.C. §1030(a)(2)(B), the Government must prove beyond a reasonable doubt that the accused intentionally accessed a computer without authorization or exceeded authorized access and thereby obtained information from a federal department or agency. For an authorized user, §1030(e)(6) requires obtaining or altering information beyond the user’s entitlement through that access. A restriction solely on the purpose of an otherwise permitted retrieval cannot prove excess, even if it forbids initiating that very query. The same definition governs §1030(a)(2)(C), which reaches information on protected computers beyond federal databases.
+
+**Proposition-level authority:** Parts I and III of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Independent alternative holding:** Even if the competing readings of entitlement were equally plausible after examining text, structure and amendments, lenity would require the narrower criminal rule and defeat Count II. Disagreement alone does not establish genuine residual uncertainty. Notice of the employer’s prohibition cannot resolve such uncertainty about the federal offense.
+
+**Proposition-level authority for alternative holding:** Part II of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** Valle knowingly used police access for a personal inquiry. His assigned permissions allowed him to obtain that federal record by the same method on official business. Even viewed favorably to the Government, neither his deliberate violation nor the sensitivity of the information allowed a rational jury to find the missing element beyond a reasonable doubt.
+
+**Limits and questions not reached:** The grant assumed actual permission for the official retrieval. It excluded how authority arises or ends, the effect of distinct limits on information or methods of acquisition and whether such limits require technological enforcement.
+
+**Operative remedy or transition:** The Court affirmed the reversal of Count II, 7–2. Insufficient proof bars reinstatement and retrial under *Burks*. The conspiracy acquittal stands.
+
+**Treatment of earlier authority:** *Yates* separates wrongful purpose from the conduct Congress defined. The Court follows the distinction in *Nosal* and rejects *Rodriguez* to the extent it treats a forbidden personal purpose alone as excess. *Ratzlaf* and *Granderson* supply the conditional rule of lenity after ordinary interpretation. *Musacchio* measures sufficiency by the enacted elements and *McDonnell* requires testing all admitted evidence with reasonable inferences for the prosecution.
+
 ### Obtaining a financial institution’s property through a merchant
 
 #### Loughrin v. United States, 573 U.S. 351 (2014)
@@ -6676,6 +6809,88 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 **Material application:** A forged check presented to a retailer carries the false claim of authority to the collecting bank. A lie about merchandise ordinarily goes no further than the deceived buyer, even if the buyer pays with a genuine check.
 
 **Treatment of earlier authority:** *Cleveland v. United States* preserves the statutory property limit. *Bond v. United States* cautions against extending a federal crime to ordinary local conduct beyond its terms.
+
+### Bank fraud directed at a depositor’s funds and review of the jury charge
+
+#### Shaw v. United States
+
+**Docket or dockets:** No. 15-5991.
+**Decided:** December 12, 2016.
+
+##### Must a scheme to obtain a customer’s deposits aim to impose the ultimate loss on the bank?
+
+**Holding:** On each count under 18 U.S.C. §1344(1), the jury must find beyond a reasonable doubt that the accused knowingly executed or attempted to execute a scheme aimed at materially deceiving a financial institution and thereby depriving it of money or another existing property interest. The accused must understand the operative facts and intend the surrender of property. Technical knowledge of title, reliance, successful deception and intended or actual ultimate bank loss are unnecessary.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** A jury could find that Shaw used Hsu’s identifying information to induce Bank of America to release funds he knew it held in Hsu’s account, even if he expected Hsu to absorb the loss. The statutory text and the established meanings of fraud and property leave no uncertainty calling for lenity.
+
+**Treatment of earlier authority:** Under *Phoenix Bank* the bank owns an ordinary deposit and owes the customer a debt. Possession of a special deposit for safekeeping can itself prevail against a stranger. *Cleveland* requires property in the victim’s hands and *Pasquantino* distinguishes a monetary right from its ultimate collection. Under *Neder* the jury decides whether the deception naturally tended or had capacity to influence the targeted decision in context. Under *Loughrin*, §1344(2) can overlap clause (1) but requires no intent to defraud the bank. It covers obtaining bank property or property in its custody or control through a material falsehood that would naturally reach the custodian and induce release, even through an intermediary.
+
+##### When does a bank fraud charge permit conviction on deception alone, and how is the objection preserved?
+
+**Holding:** The charge is defective if, read as a whole, it creates a reasonable likelihood that jurors understood material deception alone to suffice without a purpose to deprive the bank of property. Once fair presentation and availability of appellate review are established, Criminal Rule 30(d) requires inquiry into whether the accused identified that instructional defect and its ground before deliberations. Intentional surrender of the known right extinguishes the objection.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** Even if the reference to value qualified every alternative in the scheme instruction, the separate definition of intent permitted deception or cheating. A lie can influence payment without aiming to obtain it. Shaw’s combined request included an incorrect ultimate-loss requirement. That request alone settled neither preservation nor waiver of his distinct objection.
+
+**Treatment of earlier authority:** *Black* governs the timely, specific objection. *Olano* distinguishes intentional waiver from failure to object in time.
+
+##### How must a court assess an invalid route to conviction on each count?
+
+**Holding:** For preserved constitutional trial error, Rule 52(a) requires the Government to prove beyond a reasonable doubt that the error did not contribute to each actual verdict. A necessarily equivalent finding suffices. A finding on another count qualifies only if it necessarily resolves the point for the transaction at issue. A common conclusion needs a demonstrated basis for every count it covers.
+
+**Proposition-level authority:** Part III of Justice Sotomayor’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Chapman* supplies the burden. *Black* and *Skilling* require examining the instructions, arguments, evidence submitted under the charge, material conflicts and necessary findings. *Siegelman* and *Scrushy* require the connection between transactions.
+
+##### May the Government establish harmlessness without a necessarily equivalent jury finding?
+
+**Holding:** The charge, issues actually disputed, evidence bearing on them and findings returned may together support a reliable inference of noncontribution beyond a reasonable doubt. The inference must explain the actual verdict. The reviewing court may neither decide disputed credibility anew nor supply an omitted finding from evidentiary strength alone.
+
+**Proposition-level authority:** Part IV of Justice Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Neder* permits that qualified inference from the whole record.
+
+##### When can the court grant relief for an unpreserved objection that was not waived?
+
+**Holding:** Under Criminal Rule 52(b) the defendant must establish error clear or obvious under the law at appellate decision, regardless of how settled the law was at trial. To establish an effect on substantial rights he ordinarily must show a reasonable probability of a different outcome on the count. Relief then remains discretionary and requires serious impairment of the fairness, integrity or public reputation of judicial proceedings.
+
+**Proposition-level authority:** Part V of Justice Sotomayor’s opinion and the remand, unanimous.
+
+**Operative remedy or transition:** The Court vacated the Ninth Circuit judgment affirming fourteen convictions and remanded. Determine whether Shaw fairly raised his separate objection on appeal and whether circuit practice permits review. If review is available, examine trial preservation, the full charge and any error’s effect under the applicable standard. Sustain unaffected convictions and set aside each requiring relief. Resolve any available sufficiency challenge under the lawful elements before allowing retrial. Under *Burks*, insufficiency requires acquittal. Instructional error on sufficient evidence permits retrial with correct instructions. Conform dependent sentences to the surviving convictions. The three acquittals stand.
+
+**Treatment of earlier authority:** *Olano* separates prejudice from discretionary relief. *Henderson* fixes the time for determining plainness. *Johnson* applies the discretionary inquiry to an element withheld from the jury.
+
+### Review of an invalid ground for a naturalization conviction
+
+#### Maslenjak v. United States — the general verdict and dependent relief
+
+**Docket or dockets:** No. 16-309.
+**Decided:** June 22, 2017.
+
+See [causation and disqualifying testimony in unlawful procurement](../HOLDINGS.md#unlawful-procurement-of-naturalization-through-a-falsehood) under Immigration, *Maslenjak v. United States*, No. 16-309, June 22, 2017.
+
+##### What must the Government establish to sustain the general verdict despite the preserved instructional error?
+
+**Holding:** The Government must prove beyond a reasonable doubt that the invalid ground for conviction did not contribute to the actual verdict. A necessarily equivalent jury finding suffices. The court must examine the whole charge, arguments, evidence submitted, material conflicts and findings.
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, unanimous.
+
+**Material application:** The charge allowed conviction for an inconsequential lie and failed to identify which statements could count as oral testimony. Neither the §1425(a) verdict nor the §1423 verdict alone established the form, timing and purpose required for disqualification. The prosecution’s reliance at trial on the interview testimony warranted review of the full record below. Maslenjak’s eligibility remained undetermined.
+
+**Treatment of earlier authority:** *Chapman* supplies the burden. *Skilling* and *Shaw* require examination of the invalid alternative and its effect on each count. *Ring* permits initial review below on a concrete claim of harmlessness.
+
+##### Can the record establish harmlessness without a necessarily equivalent finding?
+
+**Holding:** A reliable inference from the whole record may establish beyond a reasonable doubt that the error did not contribute to the verdict. The inference must explain the decision these jurors made. The court may neither resolve credibility anew nor predict how a properly instructed jury would have voted.
+
+**Proposition-level authority:** Part IV of Justice Kagan’s opinion, joined by all except Ginsburg. All nine joined the disposition.
+
+**Operative remedy or transition:** The Court vacated the Sixth Circuit’s judgment only insofar as it affirmed the §1425(a) conviction and remanded. Sustain that conviction against this objection if the Government meets its burden. Otherwise set it aside and undo the dependent §1451(e) revocation through the lawful process for restoring citizenship. Assess any properly presented effect on §1423 under that count’s own preservation and review rules. Preserve unaffected convictions, set aside those requiring relief and conform probation and any resentencing to the surviving judgments. Resolve available sufficiency challenges under the proper elements before allowing retrial. Insufficient proof requires acquittal. Instructional error on sufficient proof permits an otherwise lawful retrial under correct instructions.
+
+**Treatment of earlier authority:** *Neder* and *Shaw* permit the inference tied to the actual verdict. *Burks* bars retrial after a finding of insufficient evidence.
 
 ### Habeas limitations and state collateral review
 
@@ -7174,6 +7389,45 @@ Rule 16(d)(1) permits protective relief on sufficient showing, including an ex p
 
 **Treatment of earlier authority:** *Arizona v. Fulminante* distinguishes discrete trial mistakes from defects in the proceeding’s framework. *Sullivan v. Louisiana* requires an actual adjudication to review, while *Neder v. United States* allows review of a discrete jury omission against the actual verdict. That record cannot reveal how excluded counsel would have investigated, negotiated or tried the case, so *Chapman* harmless-error review is unavailable.
 
+### Discharge of retained counsel at sentencing and the remedy for compelled representation
+
+#### United States v. Jimenez-Antunez — the right to discharge retained counsel and the remedy for forced continuation
+
+**Docket or dockets:** Eleventh Circuit No. 15-10224, 820 F.3d 1267.
+**Decided:** March 27, 2017.
+
+See also [the continuing stake in reinstatement of the original judgment](../HOLDINGS.md#effective-appellate-relief-after-resentencing-to-identical-terms) under Federal Courts: Justiciability, *United States v. Jimenez-Antunez*, Eleventh Circuit No. 15-10224, March 27, 2017.
+
+##### May a judge require good cause to discharge retained counsel at sentencing because the defendant seeks appointed counsel?
+
+**Holding:** When a defendant timely and unequivocally asks to discharge retained counsel at sentencing, the Sixth Amendment forbids demanding good cause solely because the defendant plans to seek appointed counsel. The judge may regulate or deny the change on supported grounds of admission, actual or serious potential conflict, manipulation, genuine scheduling or preparation difficulties or inability to secure a lawful transition. The appellate court determines the legal condition independently and reviews the withdrawal decision for abuse of discretion.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, unanimous.
+
+**Material application:** Counsel moved six weeks before sentencing, even after the judge advanced the hearing date. The judge waited until sentencing to hear the motion. That delay established no disruption. Finding counsel effective supplied no independent ground for insisting he continue. Applying the good-cause condition was an abuse of discretion.
+
+**Limits and questions not reached:** Inquire separately into financial eligibility and appoint when required under 18 U.S.C. §3006A(b)–(c). Discharge confers no choice of appointee. Before releasing counsel, secure continued representation or a competent defendant’s knowing, intelligent and voluntary waiver. Neither discharge nor ineligibility establishes waiver.
+
+**Treatment of earlier authority:** *Mempa* protects counsel at sentencing. The Court extends the retained choice in *Gonzalez-Lopez* to discharge at that stage, preserving *Wheat*’s lawful restrictions and *Godinez*’s independent waiver requirement. It rejects *Mota-Santana*’s treatment of discharge as selection of publicly funded counsel.
+
+##### When does forced representation complete the deprivation?
+
+**Holding:** Wrongfully compelling the defendant to proceed throughout sentencing with the retained lawyer he rejected completes the violation. He need not identify a successor, prove deficient performance or show that another advocate would have made any particular difference.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Gonzalez-Lopez* protects choice itself. *Strickland* addresses deficient performance and *Mickens* the adverse effects of a conflict.
+
+##### Must the affected sentences be set aside on preserved direct review?
+
+**Holding:** Wrongful forced continuation of retained counsel throughout sentencing is structural error. On preserved direct review the court must vacate the affected sentences without considering harmlessness under Rule 52(a) or *Chapman*. Neither the transcript nor the repeated terms reveal what confidences, investigation, objections or mitigation the defendant lost.
+
+**Proposition-level authority:** Justice Sotomayor’s Part IV, joined by Ginsburg, Breyer, Kagan and Kruger. Stone-Zsela supplies the sixth vote for affirmance on a different remedial ground.
+
+**Operative remedy or transition:** Affirm vacatur of both original sentences. The pleas and convictions stand. The resentencing mandate has been executed and requires no repetition. The original notice objection lies outside the grant and could supply no further relief. The mandate leaves the January 11, 2017 judgment and later counsel questions to the separate appeal in No. 16-17731.
+
+**Treatment of earlier authority:** The Court extends *Gonzalez-Lopez*’s structural remedy to this entire stage. Under *Fulminante* the defect shaped the proceeding itself. *Neder* and *Davila* permit assessment of discrete instructional and plea errors. *Chapman* places the burden of proving constitutional harmlessness beyond a reasonable doubt on the prosecution when such review is available.
+
 ### A defense concession over the accused’s express decision to maintain innocence
 
 #### Delaware v. Cooke, reviewing *Cooke v. State*, 977 A.2d 803 (Del. 2009)
@@ -7394,6 +7648,37 @@ The single structuring unit and duplicate-punishment correction are under Crimin
 **Operative remedy or transition:** The appellate judgment was vacated insofar as it sustained the invalid object. The Fifth Circuit must review count 1 and any demonstrated prejudice to the twelve securities-fraud, five auditor-statement and one insider-trading convictions. Where the Government cannot establish harmlessness, the Fifth Circuit must direct a new trial on a lawful surviving theory and provide for resentencing as necessary. All nine acquittals stand.
 
 **Treatment of earlier authority:** *Griffin v. United States* permits jurors to reject a factually unsupported lawful object. It does not cure instructions that authorized an unlawful one. *Neder v. United States* requires a reliable inference about the verdict returned. *Hedgpeth v. Pulido* treats an identifiable invalid alternative as reviewable trial error.
+
+### Juror evidence of racial reliance in a vote to convict
+
+#### Peña-Rodriguez v. Colorado
+
+**Docket or dockets:** No. 15-606.
+**Decided:** March 6, 2017.
+
+##### Did the juror’s statements fall outside the ordinary protection of deliberations?
+
+**Holding:** Colorado’s construction of Rule 606(b) places these internal statements within the ordinary bar on juror evidence offered to upset a verdict. The Court independently reviews the constitutional objection to exclusion.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** A juror’s invocation of police experience and his assumption about a witness’s immigration status supplied no outside information about the case, improper external influence or error in recording the verdict. General questions about fairness and the opportunity for private answers did not waive the claim. A specific question about race was unnecessary.
+
+**Treatment of earlier authority:** *Tanner* distinguishes internal misconduct from outside influence. *Warger* ordinarily protects deliberations even when offered to show concealment at selection. *McDonough* separately requires a dishonest answer to a material question and grounds for removal for cause had the answer been truthful. Here the evidence concerned a reason for conviction.
+
+##### When must a court consider internal evidence of racial bias on a criminal motion for a new trial?
+
+**Holding:** The Sixth Amendment, applicable through the Fourteenth, requires consideration to the extent necessary to decide impartiality when a sufficiently reliable and specific account identifies a clear statement of overt racial bias that casts serious doubt on impartiality and tends to show that racial or ethnic prejudice or stereotyping significantly motivated that juror’s vote to convict. The accused need not establish exclusive motivation, influence on other jurors, a probable change in outcome or actual partiality at this stage.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** The trial judge has substantial discretion to assess gravity, specificity, connection to the proof, circumstances of disclosure and reliability in context. These considerations impose no separate prerequisites. The two jurors promptly volunteered accounts and supplied affidavits under judicial supervision. Their accounts met the threshold for all three convictions. They described reliance on a stereotype about Mexican men as proof of guilt coupled with rejection of the alibi witness on an assumption about immigration status. The immigration remark alone, an incidental insult, ordinary misconduct or generalized suspicion would not suffice. The possibility of an earlier report and the jury’s failure to agree on attempted sexual assault do not defeat consideration.
+
+**Limits and questions not reached:** Trial courts may regulate juror contact, prevent coercion and harassment, limit inquiry to pertinent statements and context and apply ordinary evidence rules consistently with meaningful consideration. No general canvass is required. The form of further inquiry and a comprehensive standard for relief after factfinding were outside the grant.
+
+**Operative remedy or transition:** Reversed and remanded 7–2 for Colorado to consider the affidavits on both harassment convictions and the unlawful-sexual-contact conviction. The convictions stand while the trial court assesses credibility, resolves disputed facts and decides impartiality. A verdict rendered by an actually partial jury cannot stand.
+
+**Treatment of earlier authority:** The ordinary safeguards in *Tanner* and *Warger* remain sufficient on their facts. The Court answers *Warger*’s reserved question for this showing. *Morgan* illustrates the limits of general assurances without extending its capital questioning rule. *McCollum* and *Foster* protect against racial discrimination at jury selection. *Skilling* requires decision on the evidence and precludes curing actual partiality by a favorable outcome on another count.
 
 ### Private honest-services fraud, objections to instructions and general verdicts
 
@@ -8253,6 +8538,33 @@ For the grounds permitting federal review and the conditional writ in *Lafler v.
 **Operative remedy or transition:** Kentucky must determine what counsel said and decide performance and prejudice. The conviction stands unless Padilla proves both. He may then withdraw the plea and the prosecution may resume.
 
 **Treatment of earlier authority:** Hill v. Lockhart makes the probability of a different plea decision the measure of prejudice.
+
+### Plea prejudice after mistaken assurances about mandatory removal
+
+#### Jae Lee v. United States
+
+**Docket or dockets:** No. 16-327.
+**Decided:** June 23, 2017.
+
+##### Does overwhelming proof of guilt foreclose prejudice from deficient advice about a consequence of pleading guilty?
+
+**Holding:** The defendant must establish a reasonable probability that competent advice would have led him to reject the plea and demand trial, and that this choice would have been rational in his circumstances. Courts must compare the actual alternatives and test later assertions against evidence from the time of the plea. Conviction prospects matter, but neither a viable defense nor probable acquittal is required. A small lawful chance of avoiding a severe consequence may justify risking more imprisonment. A jury’s possible disregard of the law carries no weight.
+
+**Proposition-level authority:** Justice Roberts’s Part I, joined by all except Thomas.
+
+**Limits and questions not reached:** The District Court found affirmative misinformation deficient and the Government accepted that finding. The certificate concerned the choice to stand trial, leaving any claim to a different bargain outside review.
+
+**Treatment of earlier authority:** *Strickland v. Washington* supplies the reasonable-probability requirement. *Hill v. Lockhart* identifies the choice of proceeding as the relevant decision. *Padilla v. Kentucky* confirms the requirement of rational choice. Under *Chaidez v. United States*, the law at finality in 2009 governs affirmative misinformation here. The later duty to advise even in the absence of misinformation does not govern.
+
+##### Did Lee establish prejudice from counsel’s assurance that he would avoid removal?
+
+**Holding:** Reviewing the constitutional question independently and accepting historical findings unless clearly erroneous, the Court finds a reasonable probability that Lee would have made the rational choice to go to trial.
+
+**Proposition-level authority:** Justice Roberts’s Part II, joined by all except Thomas.
+
+**Material application:** Despite the drugs and admissions, the Government still had to prove guilt beyond a reasonable doubt. The plea made removal mandatory. Lee’s longstanding family and business ties here and lack of comparable ties to South Korea could justify risking another year or two in prison. He repeatedly asked about removal and sought clarification during the plea colloquy. The judge’s warning of possible removal elicited another assurance from counsel and left the error uncorrected. Lee and his lawyer confirmed the consequence mattered to Lee at the time. Counsel would have recommended trial with an accurate understanding of that consequence.
+
+**Operative remedy or transition:** The Court reversed the Sixth Circuit and remanded for the District Court to grant relief under 28 U.S.C. §2255, set aside the plea judgment and allow withdrawal. Upon withdrawal the Government may prosecute and the parties may negotiate another plea. Immigration law continues to govern independent removal authority.
 
 ### Defense counsel’s use of an alleged accomplice’s prior judgments
 

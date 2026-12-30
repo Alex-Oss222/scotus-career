@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Labor and Employment
 
@@ -32,6 +32,34 @@
 - Rutherford Food Corp. v. McComb, 331 U.S. 722 — distinguished and preserved: FLSA’s broader express definition supports its different reach.
 - Kelley v. Southern Pacific, 419 U.S. 318; Baker v. Texas & Pacific, 359 U.S. 227; Robinson v. Baltimore & Ohio, 237 U.S. 84 — retained as supporting applications of ordinary agency meaning.
 
+### Establishment and maintenance of church plans under ERISA
+
+#### Advocate Health Care Network v. Stapleton — who may establish a church plan and the effect on each judgment
+
+**Docket or dockets:** Nos. 16-74, 16-86 and 16-258.
+**Decided:** June 5, 2017.
+**Companion or consolidated matters:** *Advocate Health Care Network v. Stapleton*, No. 16-74, *Saint Peter’s Healthcare System v. Kaplan*, No. 16-86, and *Dignity Health v. Rollins*, No. 16-258, presented the same establishment question on interlocutory review.
+
+See also [the weight of administrative practice](../HOLDINGS.md#agency-advice-on-the-establishment-of-church-plans) under Administrative Law, *Advocate Health Care Network v. Stapleton*, Nos. 16-74, 16-86 and 16-258, June 5, 2017.
+
+##### Must a church have founded a plan that a qualifying benefits organization maintains?
+
+**Holding:** Under 29 U.S.C. §1002(33)(C)(i), a plan may qualify as a church plan whoever founded it. The organization maintaining it must exist or function principally to administer or fund retirement benefits, welfare benefits or both for church employees or their beneficiaries. A church, convention or association of churches must control the organization or be associated with it.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, unanimous in all three cases.
+
+**Material application:** The 1980 amendment added a class of plans to the full definition. It did more than permit a pension board to take over a plan a church established. Under the separate route in (A), a tax-exempt church, convention or association of churches must both establish and maintain the plan for its employees or their beneficiaries, but need have no principal benefits function.
+
+**Limits and questions not reached:** Under (C)(ii)–(iii) a tax-exempt church is treated as employing the staff of a tax-exempt organization it controls or with which it is associated. Association under (C)(iv) requires common religious bonds and convictions. Employer affiliation alone does not establish who maintains the plan or whether that organization qualifies.
+
+Subparagraph (B) excludes a plan established and maintained primarily for church employees working in unrelated trades or businesses within 26 U.S.C. §513 or for their beneficiaries. It also excludes a plan unless substantially all persons included are employees described by (A) or (C)(ii) or their beneficiaries. Section 1003(b)(2) exempts a church plan from this ERISA subchapter unless an election under 26 U.S.C. §410(d) has been made.
+
+**Operative remedy or transition:** The Court assumed qualifying maintenance and nonchurch establishment for the common question. It reversed all three appellate judgments on establishment, 9–0 each, and remanded without declaring any plan exempt. In *Stapleton* and *Kaplan* the Seventh and Third Circuits had upheld denials of dismissal. Each case returns at the pleading stage for review of the remaining conditions on its own record, without resolving disputed facts against employees.
+
+In *Rollins* reversal reaches the Ninth Circuit’s affirmance of partial summary judgment on establishment. The District Court’s independent determination that Dignity lacked a qualifying maintaining organization and its separate determination on timeliness stand subject to ordinary further proceedings. The courts must give them their proper effect under the rules of evidence and summary judgment. Remaining ERISA claims and relief depend on the proceedings below. The statutory decision leaves independent constitutional challenges open, including Rollins’s claim if it becomes necessary to decide it.
+
+**Treatment of earlier authority:** *Cutter* addresses accommodation of religion in institutions subject to the rights of others. *Hobby Lobby* addresses justification under the Religious Freedom Restoration Act in light of practical employee protection. Neither defines a church plan.
+
 ### Military leave and reemployment
 
 #### King v. St. Vincent's Hospital, 502 U.S. 215 (1991)
@@ -43,7 +71,7 @@
 
 **Holding:** Section 2024(d) contains no implicit reasonableness limit on the duration of otherwise covered military service. Neither a categorical three-year exclusion nor a free-ranging durational-reasonableness balance may be added to the provision.
 
-**Proposition-level authority:** Souter's opinion; Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter support the proposition unanimously among the eight participants.
+**Proposition-level authority:** Souter's opinion; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter support the proposition unanimously among the eight participants.
 
 **Current-force modification:** For reemployment initiated from the first day after the 60-day period beginning October 13, 1994, apply USERRA §8 and 38 U.S.C. §4312, subject to the Act's exceptions. Count cumulative service with that employer, including earlier service unless excluded. Apply the five-year limit, statutory exclusions and independent notice, return and employer-defense provisions. Earlier reemployment remains subject to the transition rule. Under §8(a)(4), for service begun before the transition period ended, compliance with applicable former notice law satisfies §4312(a)(1) for reemployment initiated during or after that period.
 
@@ -66,7 +94,7 @@
 
 **Holding:** For a nondiscriminatory exclusion policy, nonemployee organizers must show that employees are practically beyond reasonable offsite communication before the Board may balance a need for entry against the employer's property rights; greater convenience or organizing success does not satisfy that threshold. This workforce's community residence, public approaches and substantial direct contacts defeat the asserted exception, while discriminatory exclusion, employees' own solicitation and genuinely inaccessible workforces remain governed by their distinct rules.
 
-**Proposition-level authority:** Stone's opinion, joined by O'Connor, Scalia, Kennedy, Souter and Thomas; six Justices control both the statutory rule and denial of enforcement.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by O'Connor, Scalia, Kennedy, Souter and Thomas; six Justices control both the statutory rule and denial of enforcement.
 
 **Material application:** Employees lived in the surrounding community; organizers used public approaches and obtained direct home-contact information for roughly one fifth of the workforce. Few authorization cards did not establish an inability to communicate. Board expertise remains relevant to actual access obstacles, within the judicially established statutory rule.
 
@@ -137,7 +165,7 @@
 
 **Holding:** Section 301 permits an individual union member who is a beneficiary of a qualifying contract between labor organizations to sue for its alleged violation. An international constitution binding the international and its local retains its interunion-contract character when a member invokes it.
 
-**Proposition-level authority:** White's opinion joined by Stone, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
+**Proposition-level authority:** White's opinion joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
 
 **Material application:** Section 301 classifies covered contracts rather than limiting plaintiffs to signatory organizations. Uniform federal interpretation applies when a beneficiary enforces the qualifying interunion contract.
 
@@ -624,7 +652,7 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 
 **Holding:** Under ERISA §401(b)(2), a guaranteed-benefit policy itself is a plan asset, while the insurer's underlying assets are not deemed plan assets solely because it issued the policy to the extent the policy genuinely guarantees the amount of benefits. The disputed nonguaranteed free-funds component is not excluded: its plan-asset character subjects Hancock to fiduciary obligations to the extent it exercises authority or control over management or disposition of those assets under §3(21)(A), without deciding breach, causation, loss, or remedy.
 
-**Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone, Blackmun, Stevens, Scalia, and Souter. Six Justices adopt the component-specific construction and its application to the disputed free funds.
+**Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone-Zsela, Blackmun, Stevens, Scalia, and Souter. Six Justices adopt the component-specific construction and its application to the disputed free funds.
 
 **Current-force modification:** For later disputes apply 29 U.S.C. §1101(c) and 29 C.F.R. §2550.401c-1. A qualifying transition policy issued through December 31, 1998 remains a plan asset, but compliant general-account assets supporting it are excluded as the regulation provides. Check the rule’s cure, takeover, liability and timing provisions. The statutory amendment excludes actions begun before November 7, 1995.
 
@@ -637,7 +665,7 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 
 **Holding:** McCarran-Ferguson does not bar application of ERISA's express insurance-related fiduciary and guaranteed-benefit provisions to this general-account contract. ERISA's insurance-saving clause preserves compatible state insurance regulation, but does not make a conflicting state obligation controlling over ERISA itself; a concrete conflict must be assessed as such rather than treated as a categorical exemption for all insurer assets.
 
-**Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone, Blackmun, Stevens, Scalia, and Souter. This six-Justice ground rejects the asserted state-insurance obstacle to affirmance.
+**Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone-Zsela, Blackmun, Stevens, Scalia, and Souter. This six-Justice ground rejects the asserted state-insurance obstacle to affirmance.
 
 **Limits and questions not reached:** The contract contains guarantees and a residual floor; those do not guarantee the disputed free-funds benefits. A guaranteed reasonable return and fixed conversion protection are indicators, not an exhaustive mandatory formula. No breach, loss or remedy follows from status alone, and no categorical anti-deference rule for inconsistency or litigation positions is adopted.
 
@@ -2284,11 +2312,44 @@ For the delegated choice and notice supporting the 1975 rule, see [Administrativ
 
 **Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
 
+**Current-force modification:** Equal eligibility under the former rule continues for work governed by that rule. For work governed by revised §552.109(a), a third party cannot claim the companionship exemption from either minimum wages or overtime, even in joint employment. The household’s own eligibility and the distinct live-in overtime exemption are determined separately.
+
 **Material application:** The agency’s payroll establishes neither eligibility nor ineligibility. The work performed, its recipient and the location determine whether the worker qualifies. The casual-employment condition for babysitters does not apply to companions.
 
 **Operative remedy or transition:** The Second Circuit’s judgment was reversed. On the parties’ premise that Coke’s work otherwise qualified, judgment on the submitted federal wage and overtime theory belongs to the employer for the pay periods governed by this rule.
 
 **Treatment of earlier authority:** Under *Auer v. Robbins*, independent construction of the two regulations resolves their relationship. Under *Christensen v. Harris County*, Labor’s 2005 advisory memorandum supports that reading through its reasons. Its preparation during litigation does not defeat those reasons or make the memorandum a source of the exemption.
+
+**Later-authority backlinks:** *Home Care Association of America v. Weil*, No. 15-683, January 23, 2017, on [third-party coverage under the revised rule](../HOLDINGS.md#third-party-employers-of-companions-and-live-in-domestic-workers).
+
+### Third-party employers of companions and live-in domestic workers
+
+#### Home Care Association of America v. Weil — federal wage exemptions
+
+**Docket or dockets:** No. 15-683, D.C. Circuit No. 15-5018.
+**Decided:** January 23, 2017.
+
+See also [standing to challenge each restriction](../HOLDINGS.md#employer-associations-challenging-separate-domestic-service-restrictions) under Federal Courts: Justiciability and [Labor’s explanation and severability](../HOLDINGS.md#review-of-the-home-care-rule-and-severability) under Administrative Law, *Home Care Association of America v. Weil*, No. 15-683, January 23, 2017.
+
+##### May Labor exclude third-party employers from the companionship exemption even in joint employment?
+
+**Holding:** Under 29 U.S.C. §213(a)(15), Labor may include or exclude third parties when defining the exemption for domestic employment providing companionship to a person unable to care for himself or herself because of age or infirmity. For work governed by revised 29 C.F.R. §552.109(a), a third party cannot claim the companionship exemption from minimum wages or overtime even when the household jointly employs the worker. Household eligibility remains independent.
+
+**Proposition-level authority:** Justice Ginsburg’s Part II, unanimous.
+
+**Operative remedy or transition:** The Court affirmed as to paragraph (a), 9–0. Otherwise covered third-party employees receive minimum wages and overtime unless another exemption applies. The former rule governs periods to which it lawfully applied.
+
+**Treatment of earlier authority:** *Coke* settled that the express power to define and delimit companionship extends to employer identity. Decisions applying the former rule left that choice open. *Mead*, *Brand X* and *City of Arlington* require courts to identify the delegated choice, limits and authorized means independently. Acting by notice and comment under that grant and §29(b) of the 1974 Amendments, Labor could reasonably distinguish professional agencies from households even for identical work.
+
+##### May Labor condition the live-in overtime exemption on direct employment by the household?
+
+**Holding:** Under §213(b)(21), a third party, including a joint employer, may claim the overtime exemption by proving that the worker performs domestic service in a private household and resides there permanently or for an extended period. An overnight or 24-hour shift alone is insufficient. The work may extend beyond companionship. The exemption covers overtime alone. The first sentence of §552.109(c) exceeds Labor’s authority under 5 U.S.C. §706(2)(C). The same statutory conflict also makes that sentence contrary to law under §706(2)(A).
+
+**Proposition-level authority:** Justice Ginsburg’s Part IV on the statutory limit, joined by Stone-Zsela, Kennedy, Thomas, Roberts, Sotomayor, Kagan and Kruger. Those eight apply §706(2)(C). Kennedy, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger also apply §706(2)(A) to that conflict.
+
+**Material application:** Section 29(b) authorizes implementation of the service and residence requirements. The identity of the employer changes neither fact. Further explanation cannot supply a direct-hire condition.
+
+**Treatment of earlier authority:** *Schumann* places proof on the employer. *Coke*’s specific delegation concerns companionship alone. Under *City of Arlington*, *Encino Motorcars* and *Van Hollen*, the enacted criteria control without a presumption against exemptions or power to borrow another provision’s conditions.
 
 ### Oral complaints and retaliation under the Fair Labor Standards Act
 
@@ -3747,6 +3808,37 @@ See Federal Courts: Justiciability on [the relief still available after producti
 
 **Treatment of earlier authority:** General Telephone Co. of Northwest v. EEOC and EEOC v. Waffle House, Inc. recognize the Commission’s independent public responsibility. EEOC v. Shell Oil Co. ties the reach of a subpoena to evidence that could illuminate the filed charge.
 
+### Appellate review of investigative subpoenas under Title VII
+
+#### McLane Co. v. Equal Employment Opportunity Commission
+
+**Docket or dockets:** No. 15-1248.
+**Decided:** April 3, 2017.
+
+##### How must a court of appeals review enforcement of a Commission subpoena under Title VII?
+
+**Holding:** Review enforcement, narrowing or denial for abuse of discretion, even on a written record. Review legal questions independently, including charge validity, statutory reach and the relevance criterion. An abuse occurs if the judge rests the decision on a legal error or a clearly erroneous historical finding or applies the correct rule unreasonably. Respect reasonable assessments of particular relevance and undue burden.
+
+**Proposition-level authority:** Justice Thomas’s Part I, unanimous.
+
+**Material application:** Title VII §710, 42 U.S.C. §2000e-9, incorporated the enforcement machinery of 29 U.S.C. §161 against a settled practice of deferential appellate review. The district judge must independently assess what the evidence might reveal about a valid charge. The judge may consider investigative stage and available information but cannot demand preliminary statistical disparity, exhaustion of other means, likely success or special necessity. Indefiniteness, undue burden and improper purpose remain separate objections.
+
+**Treatment of earlier authority:** *Highmark* and *Buford* distinguish independent legal review from deference to permissible applications. *Ornelas* and *Cooper Industries* retain independent review of ultimate constitutional limits on searches and seizures and punitive awards. *Shell Oil* and *Federal Express* tie broad investigative relevance to a valid charge, including one validly continued. *University of Pennsylvania* bars an extra showing of particularized need.
+
+##### Can removal of a necessity requirement alone sustain the order to produce identifiers?
+
+**Holding:** When the district judge may also have made a separate assessment of evidentiary value, the reviewing court must determine what the judge decided and whether any permissible assessment survives removal of the improper legal condition. It cannot substitute its own relevance determination.
+
+**Proposition-level authority:** Justice Thomas’s Part II, joined by Kennedy, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Insisting on statistical proof before identifying workers would be error. But the observation that interviews could shed no light on aggregate discrimination might assess their independent value. The circuit rejected the privacy objection to Social Security numbers. McLane did not claim that producing identifiers was burdensome. Neither point settles the value of interviews. The judge did not rest denial on a concern about locating disability claimants.
+
+**Limits and questions not reached:** The grant excluded the actual relevance of the requested names, addresses, telephone numbers and Social Security numbers.
+
+**Operative remedy or transition:** Vacate only the direction to produce identifying information and remand to the Ninth Circuit to apply the proper standard and address objections still open. It may decide on adequate findings or return necessary factual work to the District Court. The separate remand to assess the burden of producing termination reasons stands.
+
+**Treatment of earlier authority:** *X-Citement Video* permits the Commission to defend the relief already obtained on a ground in the record without enlarging that relief.
+
 ### Neither instrument clearly waives the statutory judicial forum
 
 #### Wright v. Universal Maritime Service Corp., 525 U.S. 70
@@ -4128,6 +4220,37 @@ For the exclusion of retail and other employment contracts from FAA coverage, se
 **Limits and questions not reached:** A claim based on an obligation the recipient voluntarily assumed falls outside this action. Section 8709(d)(1) permits ordinary conflict preemption to operate alongside its express provision. The Court reserved whether that provision would independently preempt the claim.
 
 **Treatment of earlier authority:** Wissner v. Wissner and Ridgway v. Ridgway protect federal beneficiary selection independently of statutory anti-attachment provisions. Egelhoff v. Egelhoff and Boggs v. Boggs look to the source of the asserted entitlement despite postpayment possession. Kennedy v. Plan Administrator reserved claims founded on the recipient’s own obligation.
+
+### Division of military retired pay after a disability waiver following divorce
+
+#### Howell v. Howell — the divisible share and personal reimbursement after a waiver
+
+**Docket or dockets:** No. 15-1031.
+**Decided:** May 15, 2017.
+
+See also [review of the federal objection raised on appeal](../HOLDINGS.md#a-federal-objection-to-a-property-modification-first-raised-on-appeal) under Federal Courts, *Howell v. Howell*, No. 15-1031, May 15, 2017.
+
+##### What military retirement pay remains divisible after a postdivorce disability waiver?
+
+**Holding:** Under the Uniformed Services Former Spouses’ Protection Act, 10 U.S.C. §1408(c)(1), a State may divide only disposable retired pay. For each installment deduct the amount waived under 38 U.S.C. §§5304–5305 to obtain veterans’ disability compensation, even if the waiver follows a final decree vesting the former spouse’s share. Former §1408(a)(4)(B), now §1408(a)(4)(A)(ii), limits divisible property as well as direct federal payments.
+
+**Proposition-level authority:** Justice Breyer’s Part II, unanimous.
+
+**Material application:** Arizona treated Sandra Howell’s right against unilateral reduction as vested. Federal law nevertheless made the value of her half share depend on the disposable fund at each installment. John’s waiver effective July 1, 2004, reduced that fund.
+
+**Treatment of earlier authority:** After *McCarty* displaced state division of nondisability retired pay, Congress restored authority only over the defined amount. The Court adopts *Mansell*’s substantive limit and extends it to waivers after divorce.
+
+##### May the State require the veteran to make up the former spouse’s lost share personally?
+
+**Holding:** Federal law bars dollar-for-dollar reimbursement of the excluded share based solely on the former spouse’s property interest in future retirement. The bar reaches accrued and prospective sums whatever the source of payment. Section 1408(e)(6) preserves other collection methods for independently valid obligations and supplies no authority to create this one.
+
+**Proposition-level authority:** Justice Breyer’s Part III, unanimous.
+
+**Limits and questions not reached:** The case involves neither a separate promise to indemnify nor a finding of support needs. Any independent support claim remains governed by support law.
+
+**Operative remedy or transition:** Reverse and remand to set aside the $3,813 award for reductions after December 1, 2011, and the continuing obligation to maintain the unreduced share. The original division of disposable pay and the unappealed denial of earlier recovery for delay stand.
+
+**Treatment of earlier authority:** *Hillman* and *Egelhoff* direct attention to the legal right a personal demand would restore despite payment. *Boggs* protects an annuity against equivalent relief while retaining separate treatment of distributed property. *Rose* concerned an independent child-support duty.
 
 ### Title VII opposition and retaliation chronology
 

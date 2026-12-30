@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Administrative Law
 
@@ -17,7 +17,7 @@
 
 **Holding:** An administrative deportation hearing governed by the INA's exclusive procedure rather than by 5 U.S.C. §554 is not an adjudication under section 554 and therefore falls outside EAJA §504's administrative fee authorization, even if the hearing resembles formal APA adjudication.
 
-**Proposition-level authority:** O'Connor's opinion joined by Stone, White, Scalia, Kennedy, and Souter; six of eight participants.
+**Proposition-level authority:** O'Connor's opinion joined by Stone-Zsela, White, Scalia, Kennedy, and Souter; six of eight participants.
 
 **Material application:** The exclusive INA procedure supplies the hearing's governing authority. Functional similarity, agency regulations, and remedial purpose cannot enlarge the enacted fee cross-reference.
 
@@ -38,7 +38,7 @@
 
 **Holding:** Section 1818(i)(1) bars a district court from enjoining an ongoing Board notice-or-order proceeding except through channels that §1818 itself authorizes. Neither general bankruptcy jurisdiction nor Leedom v. Kyne supplies an alternative intervention channel where the proceeding falls within the governmental regulatory exception and meaningful review of a final order remains available.
 
-**Proposition-level authority:** Stevens's opinion for the Court, joined by Stone, White, Blackmun, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
+**Proposition-level authority:** Stevens's opinion for the Court, joined by Stone-Zsela, White, Blackmun, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
 
 **Material application:** The adversary action fits none of §1818's authorized channels for temporary-order challenges, final-order review, or Board enforcement. Section 362(b)(4) permits governmental regulatory proceedings to continue; §§362(a)(3) and (a)(6) do not halt these nonfinal proceedings before seizure of estate property or recovery of a prepetition claim. Section 1334 supplies no competing jurisdiction because the Board is not another court and continuation does not displace control of estate property.
 
@@ -103,7 +103,7 @@ For the other questions in *United States v. Alaska*, April 21, 1992, No. 118, O
 
 **Holding:** The public-interest and coastline provisions of 33 C.F.R. §320.4(a) and (f) permit consideration of the Nome project's prospective effect on federal shelf rights; subsection (g)(6)'s exclusion of disputes about an applicant's construction-site property interest does not forbid that inquiry. The Corps' documented adoption of the boundary concern and its own permit decision reject Alaska's claim of unlawful delegation on this record, without authorizing Interior or the Attorney General to exercise an independent permitting veto.
 
-**Proposition-level authority:** White's opinion, Part III, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support both propositions. Stone agrees with the disposition of this component only.
+**Proposition-level authority:** White's opinion, Part III, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support both propositions. Stone-Zsela agrees with the disposition of this component only.
 
 **Material application:** Section 320.4(a) and (f) authorize shelf-effects review; subsection (g)(6) concerns the applicant’s construction-site property interest. The Corps adopted Interior’s stated concern and made its own permit determination.
 
@@ -120,7 +120,7 @@ For the other questions in *United States v. Alaska*, April 21, 1992, No. 118, O
 
 **Holding:** Section 552(a)(1) does not invalidate this condition as adverse application of a secret review criterion: the governing public-interest and coastline regulations published consideration of the project's effects on federal outer continental rights. The absence of an express catalogue of every possible curative disclaimer does not make that published criterion an undisclosed rule.
 
-**Proposition-level authority:** White's opinion, Part IV-A, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices adopt this independently sufficient ground for rejecting the §552 challenge. Stone agrees with its disposition only.
+**Proposition-level authority:** White's opinion, Part IV-A, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices adopt this independently sufficient ground for rejecting the §552 challenge. Stone-Zsela agrees with its disposition only.
 
 **Material application:** The published coastline regulation expressly identified baseline shifts and effects on federal outer continental rights. A catalogue of every possible curative disclaimer was unnecessary.
 
@@ -134,7 +134,7 @@ For the other questions in *United States v. Alaska*, April 21, 1992, No. 118, O
 
 **Independent alternative holding:** Independently, §552(a)(1)'s bar on adverse application of unpublished matter does not protect a person who had actual and timely notice of its terms. Alaska had that notice of the Nome condition and its stated ground before executing the disclaimer, so any failure separately to publish those particular terms supplies no basis for invalidating the disclaimer as applied to Alaska.
 
-**Proposition-level authority for alternative holding:** White's opinion, Part IV-B, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices adopt this independently sufficient alternative holding. Stone agrees with its disposition only.
+**Proposition-level authority for alternative holding:** White's opinion, Part IV-B, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices adopt this independently sufficient alternative holding. Stone-Zsela agrees with its disposition only.
 
 **Limits, remedy, transition, or precedent treatment:** The July 1, 1983 communication supplied the condition and ground, followed by approximately ten months for consideration and negotiation before Alaska executed the disclaimer on May 9, 1984.
 
@@ -146,7 +146,7 @@ Notice of this condition is not notice of every general policy and does not itse
 
 **Holding:** The underlying public-interest and coastline provisions were adopted through notice and comment, and §553 did not require the Corps to promulgate an additional legislative rule before specifying this curative condition in Nome's individual licensing proceeding. This holding depends on application of those existing criteria and the absence of an established, separately binding Corps rule requiring every coastal permit to contain a disclaimer.
 
-**Proposition-level authority:** White's opinion, Part V, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support the rule and application. Stone agrees with the disposition of the §553 component only.
+**Proposition-level authority:** White's opinion, Part V, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support the rule and application. Stone-Zsela agrees with the disposition of the §553 component only.
 
 **Material application:** The 1973 proposal and 1974 final rule underwent notice and comment. The individual condition applied those criteria in licensing, which §551 includes within adjudication.
 
@@ -164,7 +164,7 @@ Notice of this condition is not notice of every general policy and does not itse
 
 **Holding:** The Corps' Nome condition is not arbitrary or capricious under §706(2)(A): its contemporaneous record identifies the prospective loss of federal shelf rights, adopts that concern, and evaluates the project with a condition that directly removes the concern. The independent statutory, regulatory, and procedural analyses above also reject the asserted excess-authority and unlawful-procedure grounds under §706(2)(C) and (D); lawful authority alone would not excuse an unexplained exercise of discretion.
 
-**Proposition-level authority:** White's opinion, Part VI, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support this review holding. Stone agrees with the §706 disposition only.
+**Proposition-level authority:** White's opinion, Part VI, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support this review holding. Stone-Zsela agrees with the §706 disposition only.
 
 **Material application:** The Corps adopted the identified shelf-boundary concern in July 1983 and evaluated the conditioned project in July 1984. The condition removed that concern while permitting the documented public benefits.
 
@@ -183,7 +183,7 @@ Notice of this condition is not notice of every general policy and does not itse
 
 **Holding:** Section 706(2)(E)'s substantial-evidence requirement applies to the hearing or statutory-record proceedings identified in that provision; a public notice and opportunity for comments alone do not establish that predicate. Alaska has established no such predicate for this permit, and its separate assertion that the condition lacks a factual foundation fails under §706(2)(A) because the stipulated project and contemporaneously identified boundary effect support the actual ground.
 
-**Proposition-level authority:** White's opinion, Part VII, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support the statutory-review holding and the distinct record application. Stone agrees with the disposition of this §706 component only.
+**Proposition-level authority:** White's opinion, Part VII, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices support the statutory-review holding and the distinct record application. Stone-Zsela agrees with the disposition of this §706 component only.
 
 **Material application:** Section 706(2)(E) concerns proceedings subject to §§556–557 or otherwise reviewed on a statutorily required agency-hearing record. No such predicate is established; the stipulated plans and contemporaneous correspondence support the separate arbitrary-action review.
 
@@ -208,7 +208,7 @@ For the private-rate-fixing supervision rule and Wisconsin/Montana application i
 
 **Holding:** The Third Circuit must reconsider Connecticut and Arizona active-supervision determinations by requiring actual independent state judgment and control over the private rates, rather than available regulatory capacity or nominal approval, and by treating supported Commission fact findings as conclusive under §5(c), 15 U.S.C. §45(c). The Court does not finally decide immunity in either State or resolve the disputed appellate treatment of those findings.
 
-**Proposition-level authority:** Part IV of Kennedy's opinion of the Court, joined by White, Blackmun, Stevens, Scalia and Souter; six Justices adopt this remand. Stone separately concurs in the same remedial direction; O'Connor and Thomas would affirm.
+**Proposition-level authority:** Part IV of Kennedy's opinion of the Court, joined by White, Blackmun, Stevens, Scalia and Souter; six Justices adopt this remand. Stone-Zsela separately concurs in the same remedial direction; O'Connor and Thomas would affirm.
 
 **Material application:** Correction of the legal rule does not permit replacement of supported agency facts or itself resolve every factual disagreement against the insurers.
 
@@ -369,7 +369,7 @@ For the permitting authority and new-source standard, see [Environmental Law](..
 
 **Holding:** Under FOIA Exemption 6 the Government must establish that the disclosure of identifying information would constitute a clearly unwarranted invasion of personal privacy. Courts weigh the concrete privacy invasion against the incremental public understanding of agency conduct that disclosure would provide after reasonably segregable substantive material is released. The Government satisfies that burden on this record: linking these names to sensitive interviews creates a substantial privacy invasion and the incremental demonstrated transparency value is slight. A confidentiality assurance is relevant to the privacy interest, not a separate exemption.
 
-**Proposition-level authority:** Stevens's opinion; Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter support this operative rule. Scalia and Kennedy do not join Part III's broader discussion of possible derivative public benefits. The operative rule has the support of all eight participants.
+**Proposition-level authority:** Stevens's opinion; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter support this operative rule. Scalia and Kennedy do not join Part III's broader discussion of possible derivative public benefits. The operative rule has the support of all eight participants.
 
 **Material application:** Released reports disclosed the interview questions and answers, dates, sampling, and reported treatment. Names would connect sensitive family, employment, and living information to identifiable returnees who cooperated under an assurance of confidentiality. The requesters supplied a general hope of finding inaccuracies through renewed interviews, without concrete contradictory information or a demonstrated incremental public contribution sufficient to outweigh that privacy invasion.
 
@@ -417,7 +417,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Holding:** Section 562(d) permits the ICC’s construction that property required for passenger service includes property usefully and appropriately acquired for Amtrak’s rail operations; it does not require indispensable permanent Amtrak ownership. The statutory need presumption and express service-promoting reconveyance authority therefore permit this transaction, subject to the statute’s independent conditions.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
 
 **Limits and questions not reached:** The independent inability-to-agree condition, passenger-service connection, compensation obligation and conjunctive rebuttal remain. The railroad must establish both significant impairment of common-carrier duties and adequate available alternative property to overcome presumed need. The applicable 1990 amendment expressly permits service-promoting reconveyance in pending cases.
 
@@ -434,7 +434,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Holding:** A reviewing court may recognize an interpretation necessarily embodied in the agency’s own decision even when the agency did not state that interpretation in the exact words later used by counsel. That rule sustains this ICC order because its application of the need presumption and its disposition of the competing remedies disclose the statutory construction; it does not permit a court to supply a new agency ground.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
 
 **Limits and questions not reached:** The court may identify the agency’s discernible construction, but may not invent omitted findings or substitute a new rationale supplied by counsel.
 
@@ -449,7 +449,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Holding:** Section 562(d)’s inability-to-agree prerequisite permits the ICC to find from the parties’ positions that further sale negotiations will not produce agreement; it does not impose an unstated mandatory bargaining ritual. The supported finding here satisfies that condition, without making every unilateral offer sufficient.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
 
 **Limits and questions not reached:** An unaccepted unilateral offer is not invariably sufficient; the agency must find inability to reach agreement from the parties’ actual positions. Presumed need does not dispense with that antecedent finding.
 
@@ -463,7 +463,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Holding:** To defeat §562(d)’s presumption of need, the railroad must establish both statutory rebuttal conditions. In assessing significant impairment of its common-carrier obligations, the ICC may consider the transaction as a whole, including preserved trackage rights and compensation; the supported finding of no significant impairment independently prevents rebuttal here.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
 
 **Limits and questions not reached:** Both significant common-carrier impairment and an adequate available alternative are required to rebut need. Preserved freight rights and compensation are part of the transaction; the correctness of the compensation amount remains open.
 
@@ -476,7 +476,7 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Independent alternative holding:** The ICC permissibly reads the alternative-property condition of §562(d) to ask whether an adequate alternative route is available on the statutory terms, rather than whether a lesser interest in the same segment would suffice. The absence of such an alternative independently prevents rebuttal of the need presumption here.
 
-**Proposition-level authority for alternative holding:** Kennedy's opinion of the Court, joined by Stone, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
+**Proposition-level authority for alternative holding:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia and Souter; six Justices adopt this proposition.
 
 **Limits, remedy, transition, or precedent treatment:** The alternative inquiry concerns an adequate available route on the statutory terms, not a lesser interest in the same segment; it does not authorize acquisition unrelated to passenger service. Chevron U.S.A. Inc. v. NRDC, 467 U.S. 837 — applied: the ICC’s route-based construction is permissible within the statutory scheme.
 
@@ -747,7 +747,7 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 
 **Holding:** The Labor Department's reading excluding general-account assets categorically cannot control because it exceeds the permissible statutory range by eliminating §401(b)(2)'s component limitation. The Court does not hold that inconsistency or presentation in litigation invariably defeats deference, and leaves the general degree of deference due agency litigation positions unresolved.
 
-**Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone, Blackmun, Stevens, Scalia, and Souter. These six adopt the statutory-limit ground; the dissenters separately reject the categorical agency position without adopting the Court's entire investment-risk analysis.
+**Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone-Zsela, Blackmun, Stevens, Scalia, and Souter. These six adopt the statutory-limit ground; the dissenters separately reject the categorical agency position without adopting the Court's entire investment-risk analysis.
 
 **Limits and questions not reached:** The contract contains guarantees and a residual floor; those do not guarantee the disputed free-funds benefits. A guaranteed reasonable return and fixed conversion protection are indicators, not an exhaustive mandatory formula. No breach, loss or remedy follows from status alone, and no categorical anti-deference rule for inconsistency or litigation positions is adopted.
 
@@ -935,7 +935,7 @@ For the §1331 basis for hearing these claims in *Whitman*, No. 04-1131, decided
 **Treatment of earlier authority:**
 
 - Steadman v. SEC, 450 U.S. 91 (1981): preserves its preponderance standard and uses its explanation of the APA framework; its proof-quantum holding is not recast as an earlier decision squarely settling allocation.
-- NLRB v. Transportation Management Corp., 462 U.S. 393, 404 n.7 (1983): disapproves the production-only construction of APA §7(c), now §556(d), to the extent inconsistent with the persuasion allocation; preserves the Wright Line holding requiring the General Counsel to prove unlawful motivation and permitting an employer same-decision affirmative defense.
+- NLRB v. Transportation Management Corp., 462 U.S. 393, 404 (1983): disapproves the production-only construction of APA §7(c), now §556(d), to the extent inconsistent with the persuasion allocation; preserves the Wright Line holding requiring the General Counsel to prove unlawful motivation and permitting an employer same-decision affirmative defense.
 
 ##### The Longshore Act's evidentiary flexibility does not displace the APA allocation
 
@@ -977,8 +977,6 @@ Section 718.3(c) expresses the policy of giving claimants the benefit of all rea
 **Decided:** June 24, 1994.
 
 ##### The redistribution provision limits newly shifted educational costs
-
-<a id="the-redistribution-provision-reasonably-limits-newly-shifted-educational-costs"></a>
 
 **Holding:** Read according to its text, its structure and the authorized reimbursement system it implements, 42 C.F.R. §413.85(c)'s prohibition on increased reimbursement from redistribution of educational costs applies to the established transfer of previously medical-college-borne educational costs to the hospital's patient-care account, even when the underlying clinical education is generally eligible. The Secretary's explanation is persuasive, and the Administrator's actual rationale must be and is supported; but the Court does not give the Secretary's reading controlling weight merely because it is permissible. That construction sustains the challenged denial for the reporting year ending June 30, 1985; it does not establish a universal historic-dollar ceiling, make every newly measured expense ineligible, or decide the separate community-support ground.
 
@@ -1585,6 +1583,39 @@ See also [the service advisers’ own duties and the defenses to payment](../HOL
 **Proposition-level authority for alternative holding:** Justice Ginsburg’s Part II, unanimous.
 
 **Limits, remedy, transition, or precedent treatment:** Labor retained 29 C.F.R. §779.372(c) and defended matching particular occupations with activities. Yet it departed from 1978 guidance treating some adviser sales as qualifying except warranty work already sold by the vehicle salesperson. Despite acknowledging decades of reliance, Labor failed to address compensation arrangements and the costs of changing them. Commenters could not supply that assessment. The 2008 proposal conferred no entitlement. *Fox* requires an explanation without proof of a superior policy. *Perez* preserves that duty even absent a notice-and-comment requirement. Reliance creates no additional procedure.
+
+### Review of the home-care rule and severability
+
+#### Home Care Association of America v. Weil — explanation and severability
+
+**Docket or dockets:** No. 15-683, D.C. Circuit No. 15-5018.
+**Decided:** January 23, 2017.
+
+See also [standing to challenge each restriction](../HOLDINGS.md#employer-associations-challenging-separate-domestic-service-restrictions) under Federal Courts: Justiciability and [the two wage exemptions and Labor’s statutory authority](../HOLDINGS.md#third-party-employers-of-companions-and-live-in-domestic-workers) under Labor and Employment, *Home Care Association of America v. Weil*, No. 15-683, January 23, 2017.
+
+##### Did Labor adequately explain its change in companionship coverage and its separate choice on live-in overtime?
+
+**Holding:** Labor satisfied 5 U.S.C. §706(2)(A) in explaining the change in companionship coverage. Assuming authority to impose the live-in restriction, the separate objection to Labor’s explanation for it also fails.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III A, unanimous on companionship. Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join Part III B on the live-in explanation.
+
+**Material application:** Labor related coverage to the growth of professional care, wages and retention. It examined reliance in staffing, pay and public financing, state experience, overtime alternatives and Medicaid costs. Average estimates assuming full reimbursement could not establish appropriations or access under individual or aggregate caps. Labor addressed staffing and payment adjustments, allowed transition time, recognized the need for individual review of cuts threatening institutionalization and undertook monitoring.
+
+For live-in employees the comparisons were weaker. Only four of fifteen States required live-in overtime, continuous care could involve successive workers, and Labor lacked a current count of agency live-ins. Labor nevertheless examined preserving the exemption at small cost and explained its preference for wider coverage and spreading hours among workers.
+
+**Treatment of earlier authority:** *Fox*, *Encino Motorcars* and *Van Hollen* require acknowledgment of change and contemporaneous reasons connecting policy to statutory duties and addressing material contrary evidence, reliance, practical objections and alternatives. Labor addressed the transition neglected in *Encino*. It need not prove superiority. Later reports cannot supply or defeat the reasons given at adoption. *Franklin* permits supported judgment despite imperfect information.
+
+##### May the first sentence of 29 C.F.R. §552.109(c) be set aside alone?
+
+**Holding:** The remaining rule operates independently, and the record shows that Labor would have adopted it without the unlawful live-in exclusion. The first sentence alone is severable.
+
+**Proposition-level authority:** All nine join Justice Ginsburg’s Part V on severability if the restriction falls. Stone-Zsela, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger support the reversal and mandate.
+
+**Material application:** The companionship rule retains independent effect. The rest of paragraph (c) preserves a qualifying household’s eligibility without exclusivity. Labor rejected retaining the old rule and identified gains from the narrower alternative.
+
+**Operative remedy or transition:** The Court reversed as to that sentence alone under §706(2)(C), 8–1. The D.C. Circuit must return the case for the District Court to conform its October 21, 2015 judgment. Applicable minimum-wage, compensable-hours and recordkeeping duties continue. State wage law is unchanged.
+
+**Treatment of earlier authority:** *Utility Air Regulatory Group v. New Jersey* requires independent operation and agency willingness to adopt the remainder. The evidence here establishes both, unlike the integrated trading program there.
 
 ### Agency interpretations first advanced in overtime litigation
 
@@ -2571,6 +2602,39 @@ See also [direct-review remedy](../HOLDINGS.md#what-relief-follows-a-timely-dire
 
 For *Noel Canning*, No. 12-1281, June 26, 2014, see [the President’s recess-appointment authority](../HOLDINGS.md#which-senate-breaks-and-vacancies-permit-a-temporary-recess-appointment) in Constitutional Structure and [the direct-review remedy](../HOLDINGS.md#what-relief-does-a-timely-direct-challenger-receive-when-invalid-appointments-deprived-the-board-of-a-quorum) in Federal Courts: Immunities and Remedies.
 
+### Nomination of an acting officer under the Federal Vacancies Reform Act
+
+#### National Labor Relations Board v. SW General, Inc.
+
+**Docket or dockets:** No. 15-1251.
+**Decided:** March 21, 2017.
+
+##### Which acting officers must stop serving when the President submits their nominations to fill the vacancy?
+
+**Holding:** Under 5 U.S.C. §3345(b)(1) of the Federal Vacancies Reform Act, nomination to the Senate for the vacant office bars service under all three routes in §3345(a) unless the nominee served as first assistant for at least 90 of the 365 days before the vacancy. Section 3345(b)(2) also exempts a current first assistant if appointment to that assistant office requires presidential appointment with Senate consent and the Senate confirmed the nominee in that office.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts and Kagan.
+
+**Material application:** On a covered officer’s death, resignation or inability to serve, paragraph (a)(1) directs the first assistant to act. Only the President may substitute another officer holding an office requiring Senate confirmation under (a)(2) or an agency officer or employee under (a)(3) with at least 90 days of service in that agency during the 365 days before the vacancy in a position paying at least the GS–15 minimum. The reference to (a)(1) in (b)(1) resolves the conflict with mandatory succession. It leaves the President free to choose among eligible persons. Solomon qualified under (a)(3) but lacked both first-assistant qualifications. His January 5, 2011 nomination barred further service under (a).
+
+**Limits and questions not reached:** Section 3346 limits duration and supplies no eligibility. Under §3345(c)(1) the President alone may direct an incumbent nominated for another term without interruption in the same Executive department office to continue until Senate confirmation or rejection, despite final adjournment and subject to §3346. The Court decided only statutory eligibility.
+
+**Treatment of earlier authority:** *Noel Canning* permits consideration of settled constitutional practice. Executive guidance and practice across three administrations did not establish congressional acceptance of a narrower nomination restriction.
+
+##### What follows for the Board’s order based on the complaint issued on Solomon’s behalf?
+
+**Holding:** Section 3348(e)(1) excludes the Board’s General Counsel from §3348, including its automatic invalidity rule and prohibition on ratification. The eligibility decision leaves the circuit’s relief on SW General’s preserved objection intact.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts and Kagan.
+
+**Material application:** Under 29 U.S.C. §§153(d) and 160(b), the General Counsel controls complaints. A Regional Director acted for Solomon between return of the nomination on January 3, 2013, and its resubmission on May 24. The Board did not challenge the assumption that the Senate’s return of the nomination made no difference.
+
+**Limits and questions not reached:** The consequences of return, resubmission or withdrawal remain open. The grant excluded the circuit’s assumption of voidability and its rejection of harmless error and the de facto officer defense.
+
+**Operative remedy or transition:** The Court affirmed the D.C. Circuit. The Board’s order against SW General remains vacated.
+
+**Treatment of earlier authority:** *New Process Steel* governs the Board’s quorum and *Ryder* governs relief on a timely challenge to improperly appointed adjudicators. Neither dictates the remedy for this prosecutor’s statutory disqualification.
+
 ### Mining-permit control, temporal operation and correction
 
 #### National Mining Association v. United States Department of the Interior
@@ -2795,6 +2859,26 @@ For [the scope of the tariff headings and classification of the protested entrie
 **Material application:** HQ 963764 separately analyzed the sugar-free mints and sugary drops. For the sugar-free product Customs relied on samples, sweeteners, packaging, placement and the examples of edible scented tablets and confectionery. Its commercial reasoning deserved consideration, but understated the established cleansing and odor-control functions and the purpose for which purchasers bought these mints. The agency’s official choice and the Government’s defense of it did not give the letter binding force.
 
 **Treatment of earlier authority:** United States v. Mead Corp. distinguishes revisable letters from the delegated tariff regulations governed by United States v. Haggar Apparel Co. Skidmore and Christensen require an independent interpretation informed by the persuasive reasoning of the particular instrument. The settled entry facts allowed final classification here.
+
+### Agency advice on the establishment of church plans
+
+#### Advocate Health Care Network v. Stapleton — the weight of administrative practice
+
+**Docket or dockets:** Nos. 16-74, 16-86 and 16-258.
+**Decided:** June 5, 2017.
+**Companion or consolidated matters:** *Advocate Health Care Network v. Stapleton*, No. 16-74, *Saint Peter’s Healthcare System v. Kaplan*, No. 16-86, and *Dignity Health v. Rollins*, No. 16-258, presented the same establishment question on interlocutory review.
+
+See also [who may establish a church plan and the effect on each judgment](../HOLDINGS.md#establishment-and-maintenance-of-church-plans-under-erisa) under Labor and Employment, *Advocate Health Care Network v. Stapleton*, Nos. 16-74, 16-86 and 16-258, June 5, 2017.
+
+##### What weight does the agencies’ practice carry on whether a church must establish a church plan?
+
+**Holding:** Courts give the agencies’ acceptance of qualifying maintenance regardless of who established the plan only the weight it earns by persuasion. The memorandum, private determinations and reported practice showed no exercise of delegated power to bind. The duration of that practice alone cannot establish congressional adoption.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, unanimous in all three cases.
+
+**Material application:** The consistent practice showed that the construction was workable. The Internal Revenue Service memorandum disclaimed precedential force and added little reasoning. The statutory definition resolved the question independently of the weight given to that advice.
+
+**Treatment of earlier authority:** *City of Arlington*, Part I, requires independent judicial examination of the choice delegated and the authorized means of making it binding. *Home Care Association*, Part II, involved an authorized rule exercising that choice. *Christensen* and *Mead*, Parts I–II of the latter, distinguish advice from actual use of binding authority. *Skidmore* measures persuasive force by experience, consistency, care and the strength of the reasoning.
 
 ### FCC pole-attachment coverage and mandatory rate formulas
 
@@ -3503,6 +3587,25 @@ For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, 
 **Proposition-level authority:** Kagan’s opinion for all eight Associate Justices on delegated interpretive choice. Stone-Zsela joined the individual computations and judgments.
 
 **Treatment of earlier authority:** *INS v. Aguirre-Aguirre* recognizes the Board’s delegated judgment within statutory bounds. *Negusie v. Holder* requires attention to whether the Board actually made a reasoned choice or mistakenly believed precedent compelled it. *Brand X* and *Home Concrete* preserve the authority of a binding judicial construction until a court reconsiders it or Congress changes the law.
+
+### Agency authority over the age element of an aggravated felony
+
+#### Esquivel-Quintana v. Sessions — the limits of the Board’s interpretive authority
+
+**Docket or dockets:** No. 16-54.
+**Decided:** May 30, 2017.
+
+See also [judicial review of the disputed classification](../HOLDINGS.md#review-of-a-conviction-classified-as-sexual-abuse-of-a-minor) under Federal Courts and [the age element and the California conviction](../HOLDINGS.md#age-as-the-sole-basis-for-sexual-abuse-of-a-minor) under Immigration, *Esquivel-Quintana v. Sessions*, No. 16-54, May 30, 2017.
+
+##### May the Board of Immigration Appeals replace the statutory age condition with an age gap?
+
+**Holding:** Courts independently determine the specific choice delegated, its limits and the authorized means of making a binding decision. Neither uncertainty about statutory meaning nor a precedential adjudication empowered the Board to dispense with the requirement that the victim be under sixteen where age alone supplies the abuse.
+
+**Proposition-level authority:** Justice Breyer’s Part III, unanimous.
+
+**Limits and questions not reached:** Ordinary interpretation resolved the age question. The Court had no occasion to decide whether lenity takes priority over an otherwise delegated choice.
+
+**Treatment of earlier authority:** *Mead* and *Brand X* require authority to bind and independent judicial examination of its scope. Under *City of Arlington*, the agency’s reasons carry persuasive weight on that boundary. *Home Care* enforces a reasonable choice made by authorized means within an actual delegation. *Luna Torres* preserves the offense Congress defined. *Valle*, Part II, requires genuine residual uncertainty for lenity in a criminal prohibition.
 
 ### Delegated interstate motor-carrier registration fees
 

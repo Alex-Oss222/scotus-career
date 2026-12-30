@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Immigration
 
@@ -17,7 +17,7 @@
 
 **Holding:** Coercive recruitment by a politically motivated organization does not necessarily constitute persecution on account of the recruit's political opinion; the protected reason for targeting the applicant must be supported by evidence concerning the particular case. Direct evidence of motive is unnecessary, but the group's general agenda and the mere fact of refusal do not establish that connection by a categorical presumption.
 
-**Proposition-level authority:** Scalia's opinion of the Court, joined by White, Kennedy, Souter and Thomas; five Justices support this exact proposition. Stone's agreement in rejecting the categorical premise is not a join in the Court's opinion.
+**Proposition-level authority:** Scalia's opinion of the Court, joined by White, Kennedy, Souter and Thomas; five Justices support this exact proposition. Stone-Zsela's agreement in rejecting the categorical premise is not a join in the Court's opinion.
 
 **Limits and questions not reached:** Circumstantial evidence may establish motive. Political neutrality is not categorically excluded. The Court assumes for purposes of its reasoning that an attributed opinion could qualify, without resolving every imputation issue; persecution because of the attribution still requires evidentiary support. Asylum's and withholding's distinct probability thresholds remain unchanged.
 
@@ -31,15 +31,15 @@
 
 **Holding:** Under §1105a(a)(4), a court may overturn the Board's supported factual determination only when the record compels the contrary finding, not merely because that finding could be supported. Here the evidence does not compel a finding of feared persecution because of the applicant's political opinion, so the Ninth Circuit cannot displace the Board's denial on its stated nexus rationale.
 
-**Proposition-level authority:** Scalia's opinion joined by White, Kennedy, Souter and Thomas; five Justices support both the evidentiary conclusion and the operative restoration of the Board's denial. Stone does not join this holding or its remedy.
+**Proposition-level authority:** Scalia's opinion joined by White, Kennedy, Souter and Thomas; five Justices support both the evidentiary conclusion and the operative restoration of the Board's denial. Stone-Zsela does not join this holding or its remedy.
 
 **Material application:** The applicant explained fear of government retaliation for joining, and renewed visits established continuing recruitment pressure without compelling the inference that pressure arose because of his political opinion. The Court makes no credibility finding and requires no direct proof of motive.
 
 **Limits and questions not reached:** The nexus-based review here does not establish one review standard for every prima-facie determination or every reopening denial.
 
-**Operative remedy or transition:** The Ninth Circuit must implement reversal and leave the Board's denial effective without the additional nexus or reopening review proposed by Stone. No asylum or withholding is awarded.
+**Operative remedy or transition:** The Ninth Circuit must implement reversal and leave the Board's denial effective without the additional nexus or reopening review proposed by Stone-Zsela. No asylum or withholding is awarded.
 
-**Material judgment:** Six Justices—Stone, White, Scalia, Kennedy, Souter and Thomas—support reversal of the categorical disposition; Blackmun, Stevens and O'Connor would affirm. Only White, Scalia, Kennedy, Souter and Thomas support the existing-record resolution that leaves the Board's denial effective; Stone would require further review. The five-member coalition supplies the controlling remedy.
+**Material judgment:** Six Justices—Stone-Zsela, White, Scalia, Kennedy, Souter and Thomas—support reversal of the categorical disposition; Blackmun, Stevens and O'Connor would affirm. Only White, Scalia, Kennedy, Souter and Thomas support the existing-record resolution that leaves the Board's denial effective; Stone-Zsela would require further review. The five-member coalition supplies the controlling remedy.
 
 **Treatment of earlier authority:**
 
@@ -130,7 +130,7 @@ For the showing required for a stay and the disposition of Nken’s application,
 
 ##### Whether the Second Circuit could require reopening of the asylum application
 
-**Authority of the judgment:** The asylum reopening requirement is reversed, 8-0, by Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Souter. The per curiam judgment supplies no substantive reopening rationale. White, joined by Blackmun and O'Connor, relies on the new-evidence requirement; Kennedy relies on tactical withdrawal; Stone, joined by Stevens, Scalia and Souter, relies on lawful discretion to deny asylum as distinguished from mandatory withholding. These independent grounds are not logical subsets of one another, and no controlling rationale exists under *Marks v. United States*, 430 U.S. 188. Thomas did not participate.
+**Authority of the judgment:** The asylum reopening requirement is reversed, 8-0, by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Souter. The per curiam judgment supplies no substantive reopening rationale. White, joined by Blackmun and O'Connor, relies on the new-evidence requirement; Kennedy relies on tactical withdrawal; Stone-Zsela, joined by Stevens, Scalia and Souter, relies on lawful discretion to deny asylum as distinguished from mandatory withholding. These independent grounds are not logical subsets of one another, and no controlling rationale exists under *Marks v. United States*, 430 U.S. 188. Thomas did not participate.
 
 **Limits and questions not reached:** No substantive reopening proposition commands five of the eight participants. The separate withholding component was affirmed by an equally divided Court and supplies no precedent or adoption of the Second Circuit's reasoning; four Justices sought reversal and four sought vacatur and remand for review of exclusions. Neither disposition decides the statutory exclusions, awards protection, or adjudicates destination selection or detention. The Court did not order the proposed intervening review of exclusions.
 
@@ -738,6 +738,78 @@ The same decision addresses [Pierre’s right to assert his own injury](../HOLDI
 
 **Treatment of earlier authority:** *Tuan Anh Nguyen v. INS* preserved lawful transmission conditions after setting aside a discriminatory paternal-recognition deadline. Its benefit-preserving remedy applies here to derivative citizenship during minority. *INS v. Pangilinan* bars equitable naturalization when a valid statutory condition fails. The divided decision in *Miller v. Albright* supplies no majority bar to extension, and the equal division in *Flores-Villar v. United States* settled neither the distinct physical-presence issue nor the remedy.
 
+### Citizenship after severance of the maternal presence exception
+
+#### Sessions v. Morales-Santana — the surviving presence periods and disposition of the nationality claim
+
+**Docket or dockets:** No. 15-1191.
+**Decided:** June 12, 2017.
+
+See [the son’s right to assert both equality claims](../HOLDINGS.md#standing-to-challenge-unequal-presence-periods-for-citizenship) under Federal Courts: Justiciability and [the equal protection limit on parental presence periods](../HOLDINGS.md#unequal-years-of-presence-for-citizenship-at-birth) under Civil Rights, *Sessions v. Morales-Santana*, No. 15-1191, June 12, 2017.
+
+##### Does the one-year exception extend to unmarried citizen fathers, and which period governs future births?
+
+**Holding:** Section 406 of the Immigration and Nationality Act preserves the independently operative general physical-presence requirement. The one-year exception does not extend to unmarried citizen fathers. Until Congress provides otherwise, the general period applies equally to citizen mothers and fathers for future comparable births abroad outside marriage, preserving citizenship already acquired.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger. These eight adopted the prospective direction, 8–0. Thomas declined it.
+
+**Material application:** Extending the exception would displace the ordinary attachment requirement throughout the affected class of unmarried parents of different nationalities, even with two recognized parents, while leaving the longer period in place for comparable married families. The general rule works independently and better preserves Congress’s design.
+
+**Treatment of earlier authority:** *Heckler v. Mathews* requires comparison of the remedies. *Westcott* supports extension where it preserves the benefit as designed. *Pierre* preserved the limited sole-parent benefit and *Nguyen* severed a recognition deadline while retaining valid presence conditions. *Miller* supplies no controlling remedy. *Pangilinan* bars equitable naturalization contrary to valid conditions but permits recognition of citizenship under the surviving statute.
+
+##### Which rule determines Morales-Santana’s nationality on the undisputed facts?
+
+**Holding:** For the 1962 birth, former §1401(a)(7) required ten years of qualifying physical presence in the United States or its outlying possessions before birth, including five after age fourteen. The reduction under §1401(g) to five years including two after fourteen applies to births beginning November 14, 1986 and supplies the period for future births.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger. Thomas joined only the judgment reversing the citizenship award and directing disposition of this claim, making that result unanimous.
+
+**Material application:** José satisfied the continuous year but missed the requirement after age fourteen by twenty days. The separate treatment below of the brief shortfall, employment and claimed presence in an outlying possession lay outside the grant.
+
+**Operative remedy or transition:** The Court reversed the award of citizenship and remanded. The Second Circuit must reject this ground for reopening and dispose of any remaining lawful grounds. Under §1252(b)(5)(A) and *Pierre*, it determines nationality on undisputed facts. Only a genuine dispute of material fact requires transfer.
+
+### Unlawful procurement of naturalization through a falsehood
+
+#### Maslenjak v. United States — causation and disqualifying testimony
+
+**Docket or dockets:** No. 16-309.
+**Decided:** June 22, 2017.
+
+See [review of the general verdict and relief on the affected counts](../HOLDINGS.md#review-of-an-invalid-ground-for-a-naturalization-conviction) under Criminal Procedure, *Maslenjak v. United States*, No. 16-309, June 22, 2017.
+
+##### Must the unlawful act have helped the defendant obtain citizenship?
+
+**Holding:** Completed procurement under 18 U.S.C. §1425(a) requires proof beyond a reasonable doubt to the jury that the defendant knowingly obtained naturalization contrary to law and that the illegality helped secure citizenship. The act need not be the sole cause. Intent to deceive or capacity to influence an official alone is insufficient.
+
+**Proposition-level authority:** Part I of Justice Kagan’s opinion, unanimous.
+
+**Material application:** Section 1015(a) reaches even an immaterial knowing false statement under oath relating to naturalization. On independent review, the instruction permitting conviction under §1425(a) for a lie having no effect on naturalization omitted the procurement element.
+
+**Limits and questions not reached:** The grant excluded civil denaturalization and the independent elements of the §1423 certificate offense.
+
+**Operative remedy or transition:** The procurement rule applies on pending direct review and does not reopen final judgments.
+
+**Treatment of earlier authority:** *Gaudin* and *Neder* require jury determination of the element under the Fifth and Sixth Amendments. *Neder*’s materiality standard for financial fraud cannot substitute for causation here.
+
+##### How can concealment of a fact establish the required causal connection?
+
+**Holding:** The Government may show that the truth itself required denial or that it would have led a reasonable official to pursue a concrete inquiry that would predictably have revealed a legal disqualification. The possibility of further inquiry alone is insufficient. The Government need not prove the particular official’s reliance, but it retains the burden of proving causation beyond a reasonable doubt. Actual legal qualification defeats either theory.
+
+**Proposition-level authority:** Part II of Justice Kagan’s opinion, joined by all except Thomas.
+
+**Material application:** Disclosure might have led to examination of Maslenjak’s refugee admission. Her husband’s military service alone disclosed no disqualification of hers. The jury needed a basis for determining what an ordinary inquiry would predictably have shown.
+
+**Treatment of earlier authority:** The civil analysis in *Kungys* creates no presumption of ineligibility in a criminal prosecution.
+
+##### When does false testimony itself bar a finding of good moral character?
+
+**Holding:** Under 8 U.S.C. §§1101(f)(6) and 1427(a), false oral testimony under oath during the statutory period precludes good moral character if the speaker’s subjective purpose was to obtain an immigration benefit. Materiality is unnecessary. Knowledge of falsity alone does not establish that purpose. The period ordinarily begins five years before filing and continues through admission to citizenship.
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, unanimous.
+
+**Material application:** The written denials differed from their sworn oral confirmation at the interview. Section 1427(e) permits consideration of relevant earlier conduct without automatically bringing the 1998 refugee statements within the statutory period.
+
+**Treatment of earlier authority:** *Kungys* governs the form and purpose of disqualifying testimony.
+
 ### Former-law eligibility after preenactment guilty pleas
 
 #### INS v. St. Cyr
@@ -1007,6 +1079,37 @@ For review of the disputed criminal predicate in Leocal, November 9, 2004, No. 0
 **Treatment of earlier authority:** *Leocal v. Ashcroft* distinguishes the risk of using force in committing an offense from the risk of resulting harm. That distinction also governs an intentional offense. *James v. United States* and *Chambers v. United States* examined whether an encounter was characteristic or speculative under a different statute measuring the risk of injury.
 
 For judicial review and the Government’s burden, see [*Rodriguez-Castellon*, 733 F.3d 847 below, March 16, 2015, under Federal Courts](../HOLDINGS.md#who-decides-whether-the-conviction-fits-the-aggravated-felony-category-on-which-the-board-sustained-removal).
+
+### Age as the sole basis for sexual abuse of a minor
+
+#### Esquivel-Quintana v. Sessions — federal age requirement and California statutory rape
+
+**Docket or dockets:** No. 16-54.
+**Decided:** May 30, 2017.
+
+See also [judicial review of the disputed classification](../HOLDINGS.md#review-of-a-conviction-classified-as-sexual-abuse-of-a-minor) under Federal Courts and [the Board’s authority to alter the age requirement](../HOLDINGS.md#agency-authority-over-the-age-element-of-an-aggravated-felony) under Administrative Law, *Esquivel-Quintana v. Sessions*, No. 16-54, May 30, 2017.
+
+##### What must a statutory rape conviction establish when age alone makes intercourse abusive?
+
+**Holding:** For removal under 8 U.S.C. §1227(a)(2)(A)(iii), the conviction must necessarily establish the elements of the generic crime of sexual abuse of a minor in §1101(a)(43)(A). Where age alone supplies the abuse, the victim must be under sixteen. A disparity in ages cannot replace that element.
+
+**Proposition-level authority:** Justice Breyer’s Parts I and II, unanimous.
+
+**Material application:** Criminal usage and state consent laws in 1996 support the boundary at sixteen. Section 2243(a) of Title 18 requires a difference of at least four years in addition to limiting victims’ ages to twelve through fifteen. It corroborates the upper boundary without supplying every element of the immigration offense. The broader protections for child witnesses in §3509(a)(2) and (8) do not define the crime.
+
+**Limits and questions not reached:** The Court left open whether an additional age difference is required below sixteen and how offenses requiring coercion, exploitation or abuse of authority involving older teenagers would qualify.
+
+**Treatment of earlier authority:** *Taylor* and *Duenas-Alvarez* require comparison with a uniform federal offense. *Nijhawan* addressed a separately specified fraud loss calling for a factual inquiry. Congress added no such condition here.
+
+##### Does California Penal Code §261.5(c) establish the federal offense?
+
+**Holding:** The Government must prove an admitted resident deportable by clear and convincing evidence. Section 261.5(c) reaches intercourse with a person under eighteen more than three years younger, including a sixteen- or seventeen-year-old, without requiring any other ground of abuse. That conviction cannot support this aggravated felony charge.
+
+**Proposition-level authority:** Justice Breyer’s Part IV and mandate, unanimous.
+
+**Operative remedy or transition:** The Court reversed and remanded for the Sixth Circuit to grant review, set aside removal on this ground and direct termination of the charge. Proof of actual ages cannot revive it. The California conviction stands.
+
+**Treatment of earlier authority:** Under *Duenas-Alvarez*, text or authoritative construction can establish overbreadth directly, as the text does here. An actual prosecution is required when the difference turns on an unusual application of otherwise corresponding law. *Shepard* and *Descamps* allow limited records to identify alternative elements only. *Luna Torres*, *Moncrieffe* and *Mellouli* bar substitution of factual overlap for a missing element or transfer of the Government’s burden to the resident.
 
 ### Birthplace destinations and advance acceptance
 

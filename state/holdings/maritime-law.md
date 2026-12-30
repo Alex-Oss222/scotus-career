@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Maritime Law
 
@@ -42,7 +42,7 @@
 
 **Holding:** A worker whose substantive compensation right has vested is a person entitled to compensation under LHWCA §33(g), although the employer disputes liability, makes no current payments and is not subject to an award. For a covered third-party settlement below the statutory compensation entitlement, §33(g)(1) requires prescribed written approval from employer and carrier before execution and filing within thirty days; failure to obtain and file the required approval terminates compensation and medical benefits under §33(g)(2). Judgments and settlements at least equal to the compensation entitlement require notification rather than that prior approval.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, White, Scalia, Souter and Thomas; six Justices adopt vested entitlement, the necessary relationship of approval and notification, and the application. No alternative ground or Marks inquiry supports the ruling.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, White, Scalia, Souter and Thomas; six Justices adopt vested entitlement, the necessary relationship of approval and notification, and the application. No alternative ground or Marks inquiry supports the ruling.
 
 **Material application:** Cowart's legal right vested before acknowledgment or adjudication; the informal Labor Department notice was not an award. The estate therefore cannot avoid §33(g) on the theory that the employer was not paying and no award existed. Notification retains an independent role for judgments and sufficiently large settlements.
 
@@ -109,7 +109,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Holding:** Employment in an occupation listed by the Longshore and Harbor Workers' Compensation Act does not foreclose Jones Act seaman status because the LHWCA expressly excludes a vessel's master or crew. Receipt of voluntary LHWCA benefits without a final adjudication of status does not preclude a Jones Act suit; amounts paid under the Jones Act or another workers' compensation law for the same injury, disability or death are credited against liability under the LHWCA by §903(e), which supplies no automatic deduction going the other way, and any different credit or reimbursement must rest on independently applicable law.
 
-**Proposition-level authority:** White's opinion for the Court, joined by Stone, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
+**Proposition-level authority:** White's opinion for the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter; all eight participants.
 
 **Material application:** The claimed work on floating platforms and during towing leaves genuine disputes about vessel status and employment connection. Listed repair work, lack of propulsion, and absence of living quarters do not resolve those disputes conclusively.
 
@@ -220,7 +220,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Holding:** When an injured party settles with some alleged joint tortfeasors in a general maritime action, the claim against the nonsettlers is reduced by the settling tortfeasors’ equitable share of the obligation, not by the settlement dollars. Plaintiff and settlers bear their bargain’s gain or shortfall; the nonsettler owes its adjudicated responsibility and has no contribution claim against the settler for that voluntary settlement shortfall.
 
-**Proposition-level authority:** Stevens’s Opinion of the Court, joined by Stone, Blackmun, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; all nine adopt the rule and its settlement-specific limits.
+**Proposition-level authority:** Stevens’s Opinion of the Court, joined by Stone-Zsela, Blackmun, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; all nine adopt the rule and its settlement-specific limits.
 
 **Treatment of earlier authority:**
 

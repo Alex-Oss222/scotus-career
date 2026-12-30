@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Election Law
 
@@ -17,7 +17,7 @@
 
 **Holding:** Illinois may require meaningful support within each separate electorate, but it may not categorically prevent authorized candidates from expanding an existing party under its name or disqualify otherwise qualified countywide and city candidates solely because candidates in a different district lack sufficient signatures.
 
-**Proposition-level authority:** Souter's opinion, joined by Stone, White, Blackmun, Stevens, O'Connor, and Kennedy; these seven Justices supply a majority of the eight participants.
+**Proposition-level authority:** Souter's opinion, joined by Stone-Zsela, White, Blackmun, Stevens, O'Connor, and Kennedy; these seven Justices supply a majority of the eight participants.
 
 **Material application:** Protection against unauthorized appropriation of a party name did not justify a geographic bar that also prohibited authorized expansion. The suburban candidates' insufficient support justified their exclusion, but did not justify disqualifying countywide and city candidates who met their own constituencies' requirements.
 
@@ -38,7 +38,7 @@ For the election-mootness holding in Norman v. Reed, decided January 14, 1992, N
 
 **Holding:** A court must weigh the character and magnitude of the injury to First and Fourteenth Amendment rights against the State's precise asserted interests and the extent to which they require the burden. Severe restrictions must be narrowly drawn to advance a compelling interest; reasonable, nondiscriminatory restrictions ordinarily are justified by important regulatory interests, so strict scrutiny does not govern every election rule.
 
-**Proposition-level authority:** Stone's opinion of the Court, joined by Blackmun, Stevens, Kennedy and Souter; five Justices control the complete rule. White's dissent, joined by O'Connor, Scalia and Thomas, also accepts the calibrated framework without making its contrary application controlling.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Blackmun, Stevens, Kennedy and Souter; five Justices control the complete rule. White's dissent, joined by O'Connor, Scalia and Thomas, also accepts the calibrated framework without making its contrary application controlling.
 
 **Material application:** A write-in prohibition must be examined with the available routes to ballot access and its role in the selection system. Neither the prohibition alone nor the general need for election administration decides the burden.
 
@@ -50,7 +50,7 @@ For the election-mootness holding in Norman v. Reed, decided January 14, 1992, N
 
 **Holding:** When ordinary nomination routes close, ask whether voters had a practical opportunity to organize support for a genuine, legally eligible alternative after they could reasonably ascertain the field seeking nomination. They need not be allowed to await the primary result. If ordinary routes closed before that opportunity existed, the State must leave an effective alternative. In Hawaii's system the complete write-in ban left no effective route at either the primary or the general election and is invalid as applied to genuine, eligible alternatives. Primary finality, prevention of defeated candidacies and raiding, and the treatment of uncontested races do not justify that exclusion. Hawaii may use a reasonable registered write-in procedure requiring eligibility, consent, declaration and timely registration, or another effective route.
 
-**Proposition-level authority:** Stone's opinion of the Court, joined by Blackmun, Stevens, Kennedy and Souter; five Justices support both the rationale and reversal. White, O'Connor, Scalia and Thomas disagree with this rule and its application and would affirm.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Blackmun, Stevens, Kennedy and Souter; five Justices support both the rationale and reversal. White, O'Connor, Scalia and Thomas disagree with this rule and its application and would affirm.
 
 **Material application:** New parties need one percent of registered-voter signatures 150 days before the primary; qualifying established parties retain access. Candidates need 15 signatures for legislative or county offices, or 25 for statewide or federal offices, 60 days before the primary. Nonpartisan candidates advance with ten percent of the primary vote or the votes sufficient to nominate a partisan candidate, whichever is lower; voters choose one party or nonpartisan primary ballot for all offices. The small filing requirements favor Hawaii, but every ordinary route closes before the primary, and the all-office ballot choice and advancement conditions govern how an alternative reaches the deciding election. Burdick faced an actual single-candidate contest. Sore-loser prevention cannot explain a primary ban, anti-raiding interests do not justify excluding genuine support for a candidate on the selected primary ticket, and an uncontested-winner rule leaves no general-election ballot to protect.
 
@@ -64,7 +64,7 @@ For the election-mootness holding in Norman v. Reed, decided January 14, 1992, N
 
 **Holding:** The First and Fourteenth Amendments do not require a State to count and publicize write-in votes for fictional figures or arbitrary protest messages as an independent form of expression. Elections select public officials, and a desire to use the ballot for such messages does not create an entitlement to a write-in option.
 
-**Proposition-level authority:** Stone's opinion, joined by Blackmun, Stevens, Kennedy and Souter, controls. White's dissent, joined by O'Connor, Scalia and Thomas, expressly agrees on rejection of this broader claim; all nine support the component without issuing a joint opinion.
+**Proposition-level authority:** Stone-Zsela's opinion, joined by Blackmun, Stevens, Kennedy and Souter, controls. White's dissent, joined by O'Connor, Scalia and Thomas, expressly agrees on rejection of this broader claim; all nine support the component without issuing a joint opinion.
 
 **Limits and questions not reached:** A genuine interest in supporting an actual alternative candidate is protected by the effective-route holding separately stated above, and relief is confined to that interest. Political expression outside the ballot is not decided.
 
@@ -136,7 +136,7 @@ For standing and APA review in Franklin v. Massachusetts, June 26, 1992, No. 91-
 
 **Holding:** The constitutional command to count persons in each State permits inclusion of federal personnel temporarily overseas whose enduring ties support residence in a particular State. It does not require a literal census-day physical presence rule, and it does not authorize attribution to a State without a supportable residence connection.
 
-**Proposition-level authority:** Stone's opinion of the Court, Part III, joined by the other eight Justices; all nine adopt the constitutional inclusion rule.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, Part III, joined by the other eight Justices; all nine adopt the constitutional inclusion rule.
 
 **Limits and questions not reached:** The rule requires a supportable residence connection; it does not mandate inclusion of every person abroad or relax intrastate district equality. Different connections and methodological records remain open.
 
@@ -294,6 +294,8 @@ For the other question-level holdings in Shaw v. Reno, June 28, 1993, No. 92-357
 
 **Proposition-level authority:** Stone-Zsela’s Opinion of the Court, this proposition; Stone-Zsela, White, Blackmun, Stevens, Souter (5 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
 
+**Current-force modification:** Alleging predominant design alone remains insufficient. A binding racial allocation that uses neighborhoods as proxies for their residents and materially determines the plaintiff’s electorate can itself impose a personal classification. Geographic selection does not categorically exclude that claim.
+
 **Limits and questions not reached:** Ordinary notice pleading applies; no expert proof or replacement map is required at pleading. Independent exclusion, dilution, unequal participation, civic-status and statutory claims retain their own elements. No statewide racial-strength defense, general replacement of Croson, predominance test or added constitutional-injury gate for §2 is adopted.
 
 **Operative remedy or transition:** Affirm dismissal of the design-only state claim (5–4); no injunction, new map or trial on that theory. Other properly presented claims and any properly sought amendment remain subject to ordinary procedure and preclusion. Leave federal-official dismissal undisturbed (9–0) on its separate channel and nonreviewability grounds.
@@ -309,6 +311,8 @@ For the other question-level holdings in Shaw v. Reno, June 28, 1993, No. 92-357
 - Conley v. Gibson, 355 U.S. 41; Leatherman, March 3, 1993: ordinary notice pleading retained, no demand for expert proof or a replacement map.
 - Growe and Voinovich: statutory prerequisites, state primacy and unresolved coalition/influence questions remain distinct; no additional constitutional-injury gate imposed on § 2.
 
+**Later-authority backlinks:** *Bethune-Hill v. Virginia State Board of Elections*, No. 15-680, March 1, 2017, on [personal classification through neighborhood selection](../HOLDINGS.md#binding-racial-conditions-on-membership-in-a-legislative-district).
+
 #### Johnson v. Miller (Miller v. Johnson / Abrams v. Johnson / United States v. Johnson)
 
 **Docket or dockets:** Nos. 94-631; 94-797; 94-929.
@@ -322,7 +326,7 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Holding:** Predominant racial consideration in drawing a common territorial constituency, even when ordinary districting criteria are subordinated, does not by itself establish the asserted equal-protection deprivation or trigger strict scrutiny. An independently cognizable deprivation remains governed by its own elements, burdens, justification requirements and remedy; it need not arise from a second governmental act or produce a later loss.
 
-**Proposition-level authority:** Stone, Part II, joined by Stevens, Souter, Ginsburg and Breyer: five votes, applying Shaw.
+**Proposition-level authority:** Stone-Zsela, Part II, joined by Stevens, Souter, Ginsburg and Breyer: five votes, applying Shaw.
 
 **Limits and questions not reached:** Actual exclusion, intentional dilution, unequal participation, inferior civic status and other recognized wrongs retain their own elements. The Court neither applies rational-basis review to a conceded racial burden nor immunizes policies labeled inclusive.
 
@@ -336,7 +340,9 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Holding:** A status or participation injury can be complete when government itself imposes unequal racial treatment; no additional monetary loss, electoral defeat or later denial of service is necessary. But predominant composition of this shared electorate does not alone establish imposed political beliefs, racial ineligibility, inferior civic status or a representative legally responsible only to one race, and these asserted inferences therefore do not establish a distinct violation on this record.
 
-**Proposition-level authority:** Stone, Part III, joined by Stevens, Souter, Ginsburg and Breyer: five votes.
+**Proposition-level authority:** Stone-Zsela, Part III, joined by Stevens, Souter, Ginsburg and Breyer: five votes.
+
+**Current-force modification:** Inferences from shared composition alone still fail. A personal classification may be proved at assignment by showing that officials used an area’s racial composition as a proxy for residents under a binding allocation that materially determined the plaintiff’s district. The injury need not appear in the representative’s subsequent conduct.
 
 **Limits and questions not reached:** A discriminatory participation or constituent-service practice requires its own examination; no such practice is established and no general entitlement to favorable political attention is created. Gingles's statutory proof is not subject to a new constitutional-injury gate.
 
@@ -346,11 +352,13 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 - McLaurin v. Oklahoma State Regents and White v. Regester: preserve meaningful equality and participation beyond formal eligibility; no comparable operative restriction is established here.
 - Thornburg v. Gingles: preserves claim-specific use of voting evidence, not racial stereotyping or an added constitutional-injury gate for statutory claims.
 
+**Later-authority backlinks:** *Bethune-Hill v. Virginia State Board of Elections*, No. 15-680, March 1, 2017, on [personal classification through neighborhood selection](../HOLDINGS.md#binding-racial-conditions-on-membership-in-a-legislative-district).
+
 ##### Absence of federal compulsion does not itself prohibit voluntary inclusion
 
 **Holding:** A State’s otherwise lawful consideration of racial conditions to improve electoral opportunity is not unconstitutional merely because no prior adjudication or federal statute requires the precise district chosen. This negative proposition leaves every independent constitutional and statutory restriction intact and creates neither a duty to maximize majority-minority districts nor a right to proportional officeholding.
 
-**Proposition-level authority:** Stone, Part IV, joined by Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: nine votes for the limited permission-versus-compulsion proposition. Only Stone, Stevens, Souter, Ginsburg and Breyer conclude that this plan survives the asserted constitutional challenge.
+**Proposition-level authority:** Stone-Zsela, Part IV, joined by Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: nine votes for the limited permission-versus-compulsion proposition. Only Stone-Zsela, Stevens, Souter, Ginsburg and Breyer conclude that this plan survives the asserted constitutional challenge.
 
 **Limits and questions not reached:** All nine adopt only the absence-of-compulsion negative proposition; the plan's survival has five votes. No finding that this plan achieved inclusion or a newly proved remedial purpose follows. Sections 2 and 5 keep their distinct elements and channels, and no federal administrative action is set aside.
 
@@ -365,7 +373,7 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Holding:** Bizarre shape is not a necessary gateway to an otherwise cognizable constitutional districting claim, and unusual shape does not itself prove the violation. Direct and circumstantial evidence may establish the facts material to the particular claim, subject to its own elements and proof requirements.
 
-**Proposition-level authority:** Stone, Part V-A, joined by Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: nine votes at this evidentiary level; they disagree about the substantive effect of proved predominance.
+**Proposition-level authority:** Stone-Zsela, Part V-A, joined by Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: nine votes at this evidentiary level; they disagree about the substantive effect of proved predominance.
 
 **Limits and questions not reached:** Purpose evidence can include shape, demographics, statements, instructions, departures from ordinary criteria and actual operation, with supported alternatives considered. No universal compactness cutoff, expert report, commissioned study or replacement map is required; any comparator or proof required by the actual claim remains necessary.
 
@@ -379,7 +387,7 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Holding:** Trial findings concerning districting purpose receive ordinary clear-error review, while the legal consequence of those findings is decided separately. The supported finding that race predominated and traditional criteria were subordinated is accepted here; no supported basis for setting it aside is supplied.
 
-**Proposition-level authority:** Stone, Part V-B, joined by Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: nine votes on acceptance and review of the finding; the constitutional consequence divides 5–4 as stated above.
+**Proposition-level authority:** Stone-Zsela, Part V-B, joined by Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: nine votes on acceptance and review of the finding; the constitutional consequence divides 5–4 as stated above.
 
 **Limits and questions not reached:** Acceptance of racial predominance does not establish every constitutional element. The conditional statutory-compliance defense discussion, although joined on its hypothesis by all nine, is nonessential to the judgment and supplies no independent alternative holding, scrutiny trigger or invalidation of DOJ action.
 
@@ -401,11 +409,15 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Proposition-level authority:** Opinion of the Court (Souter), joined by Stone-Zsela, Stevens, Ginsburg and Breyer; five direct joins.
 
+**Current-force modification:** The result on design alone stands. Even where residents move together, a binding racial allocation applied through the racial composition of their neighborhoods as a proxy for the residents can materially determine membership in their district and trigger strict scrutiny.
+
 **Material application:** The Court assumes predominance for legal sufficiency without conclusively deciding disputed Dallas purpose findings or holding that the districts satisfy strict scrutiny. Shared composition imposes no racial eligibility requirement, political belief, inferior civic membership or legal duty to serve only one race.
 
 **Limits and questions not reached:** Actual exclusion, intentional dilution, materially unequal participation, inferior civic status or another recognized deprivation may be complete in governmental conduct without a second act, monetary loss or changed election winner. None supplies an independent basis for this decree. Shape remains evidence, not an automatic wrong; formal access is not a complete equality guarantee. Lawful voluntary consideration of racial conditions needs no exact federal map command. Sections 2 and 5 retain separate coverage, proof, comparison, totality and enforcement requirements without a new constitutional-injury prerequisite, maximization duty, proportional-results entitlement or conclusive proportionality safe harbor.
 
 **Treatment of earlier authority:** Shaw's territorial-design boundary, Miller's predominance application and SCLC's statutory/remedial distinctions are applied unchanged. Adarand's common opportunity-allocation standard, which retains Croson's evidentiary demands, remains intact. Gomillion protects against exclusion accomplished by boundaries; Anderson, White and McLaurin protect operative equality beyond a changed winner or formal access. Voinovich preserves permission versus federal compulsion. Gingles, Growe, Holder and De Grandy retain claim-specific statutory requirements; Beer, Pleasant Grove, Morris and Morse retain distinct nonretrogression, purpose, preclearance and review rules.
+
+**Later-authority backlinks:** *Bethune-Hill v. Virginia State Board of Elections*, No. 15-680, March 1, 2017, on [personal classification through neighborhood selection](../HOLDINGS.md#binding-racial-conditions-on-membership-in-a-legislative-district).
 
 ##### What relief survives failure of the sole adjudicated design-only claim?
 
@@ -541,6 +553,55 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 - Growe, February 23, 1993: preserves the need for proved common cohesion before distinct groups can be treated as one electoral coalition.
 - Voinovich, March 2, 1993: preserves the unresolved influence-claim question and ties compelled relief to an established violation.
 - Holder, June 30, 1994: preserves the obligation to formulate lawful relief for an established wrong; no competing-remedies exception to liability or relief is recognized.
+
+### Ending simultaneous registration and early voting in Ohio
+
+#### Ohio Democratic Party v. Husted — the constitutional burden and unequal voting opportunity under §2
+
+**Docket or dockets:** Sixth Circuit No. 16-3561, 834 F.3d 620 (judgment below).
+**Decided:** June 15, 2017.
+
+See [the live dispute and appellate review of trial findings](../HOLDINGS.md#continuing-review-of-the-ohio-voting-calendar) under Federal Courts: Justiciability, *Ohio Democratic Party v. Husted*, Sixth Circuit No. 16-3561, 834 F.3d 620 (judgment below), June 15, 2017.
+
+##### How should courts assess the burden of losing the chance to register and vote in one visit?
+
+**Holding:** Evaluate the combined demands on the affected voters across the routes they can reasonably use, weighing the actual burden against the State’s precise interests and the extent to which the restriction serves them. A substantial burden on an identifiable group requires justification at that level even if the burden statewide is modest.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, joined by Kennedy, Thomas, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Severe burdens require narrow tailoring to a compelling interest. Even if the burden falls short of severe, a substantial burden requires a demonstrated substantial relationship between the restriction’s actual reach and an important objective. Important regulatory interests ordinarily justify reasonable nondiscriminatory rules imposing ordinary burdens. The measure must actually serve the interest. Group evidence can establish substantial difficulty without testimony from every voter or proof of abandoned attempts. The number affected bears on proof and relief without diminishing anyone’s burden.
+
+**Treatment of earlier authority:** *Anderson* requires scrutiny of the interests and fit. *Burdick* requires consideration of the whole system. *Cartwright* supplies the three levels of review.
+
+##### Did Ohio justify eliminating the six days of overlap under equal protection?
+
+**Holding:** Senate Bill 238 shortened early voting from 35 to 29 days and eliminated the six-day overlap known as Golden Week. It imposed an ordinary burden on this record. Separating live voting from the final registration rush directly relieved concurrent demands on boards preparing ballots and testing equipment. That demonstrated administrative benefit justified ending the overlap. The Sixth Circuit’s rejection of the constitutional claim stands, 8–1.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, joined by Kennedy, Thomas, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Losing the single transaction imposed additional work, travel and care costs borne disproportionately by Black voters. Mail registration or no-excuse absentee voting could avoid a second trip. Count mail only where time, forms, postage and delivery make it usable. The remaining 29 days included evening and weekend opportunities, useful only as work, transport and care permitted. The evidence did not establish substantial combined difficulty for an identifiable group, including those unable to use mail. Neither comparable turnout nor the number of available days settles the constitutional burden.
+
+**Limits and questions not reached:** Verification gains were limited given rare fraud, ballot segregation, mail checks and the possibility of voting before verification. Under *Crawford* the State need not await a breakdown, prove that every shorter overlap would be unmanageable or adopt the least burdensome calendar to justify an ordinary burden.
+
+##### Did the change place Black voters at a practical disadvantage under §2 of the Voting Rights Act despite comparable participation?
+
+**Holding:** Plaintiffs proved by a preponderance that Black voters bore greater practical costs than other voters in the same election. A burden justified under equal protection may still impose unequal costs under §2. Greater use of a method alone may reflect preference, but comparable registration and turnout do not rule out unequal access.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, joined by Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Disproportionate reliance in presidential elections combined with inflexible hours, transportation costs and care obligations explained why the alternatives offset the loss unequally. The judge could give the midterm comparison less weight. A voter still appears in the turnout figures after losing wages to vote. Under *Mixon* the former lawful calendar supplies evidence of reliance without fixing a minimum.
+
+##### What causal showing and relief remain for review under §2?
+
+**Holding:** Plaintiffs retain the burden to prove by a preponderance under the totality of circumstances that the challenged practice materially interacts with conditions produced by discrimination to yield less opportunity on account of race. Address competing explanations and genuine state interests. Disparity, past discrimination and a count of Senate factors cannot by themselves establish that link.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, joined by Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger. Those seven vacated the §2 judgment and remanded, 7–2.
+
+**Material application:** The trial court found a causal connection to continuing effects of employment and educational discrimination. The Sixth Circuit stopped at comparative disadvantage. It must review that existing finding and its sufficiency without reopening the disparity. It may consider participation, alternatives and administration for causation, competing explanations and relief. Constitutional justification supplies no statutory defense by itself.
+
+**Limits and questions not reached:** *Johnson v. Governor of Florida* and *Simmons* supply the material causal link and practical comparison within the election. Their criminal-process circumstances do not apply here. No discriminatory intent, district dilution prerequisites or proportional result is required. Ultimate statutory liability remains open.
+
+**Operative remedy or transition:** Decide only consistent preserved objections on the existing record. Identify any open issue and missing finding before seeking necessary further findings. No new trial or automatic revival of the injunction follows. Enter judgment for Ohio if proof fails. Otherwise specify official duties and a timetable securing usable access by the next affected election. Under *Blackwell*, give Ohio a timely choice of effective lawful means. Require restored overlap or statewide relief only to the extent necessary to cure the injury. *Crawford* supplies no controlling limit on statutory relief from its divided discussion of facial challenges.
 
 ### Felony voting disqualifications, unequal opportunity and discriminatory reenactment
 
@@ -3987,11 +4048,15 @@ For the ruling on the motion to dismiss, see [Federal Courts: Justiciability](..
 
 **Proposition-level authority:** Part I of Stone-Zsela's opinion, joined by Stevens, Souter, Ginsburg and Breyer; five direct rationale votes.
 
+**Current-force modification:** Purpose alone remains insufficient. Proof that a binding racial rule used identifiable areas as racial proxies to select residents and materially shaped the plaintiff’s own electorate establishes a classification requiring justification without additional participation loss.
+
 **Material application:** The CD28 and CD51 design claims identified allegedly racial boundaries and changes in a common electorate, but no independently denied right. Favorable inferences about racial purpose do not cure that deficiency.
 
 **Operative remedy or transition:** Summary judgment against both design-only claims is affirmed, 5–4.
 
 **Treatment of earlier authority:** Shaw, Johnson v. Miller, Bush v. Vera and Easley retain the distinction between territorial design and independent injury, including when race predominates. Robertson applies that distinction at summary judgment to asserted incumbent advantage from common-electorate composition.
+
+**Later-authority backlinks:** *Bethune-Hill v. Virginia State Board of Elections*, No. 15-680, March 1, 2017, on [personal classification through neighborhood selection](../HOLDINGS.md#binding-racial-conditions-on-membership-in-a-legislative-district).
 
 ##### Intentional participation injury, purpose and causation
 
@@ -4709,7 +4774,11 @@ For [statutory redistricting remedy](../HOLDINGS.md#how-the-three-judge-court-mu
 
 **Proposition-level authority:** Part II of Ginsburg’s opinion, joined by Stone-Zsela, Breyer, Sotomayor and Kagan. Rejection of the standalone design claim stood 8–1 in result. Five rejected the claim on its merits where standing existed. Scalia, Thomas and Roberts supplied three votes for the result on procedural grounds alone.
 
+**Current-force modification:** The purpose-only rule and the distinct proof required for intentional packing survive. Selecting or excluding neighborhoods as racial proxies for residents under a binding allocation that materially determines the voter’s district establishes a personal classification at assignment.
+
 **Treatment of earlier authority:** *Shaw v. Reno*, *Johnson v. Miller* and *Cano v. Davis* distinguish the use of race in drawing a common constituency from an independently cognizable deprivation. *Hunt* and *Easley* require examination of the particular lines, competing explanations and injury.
+
+**Later-authority backlinks:** *Bethune-Hill v. Virginia State Board of Elections*, No. 15-680, March 1, 2017, on [personal classification through neighborhood selection](../HOLDINGS.md#binding-racial-conditions-on-membership-in-a-legislative-district).
 
 ##### What must a covered State preserve under §5 when drawing districts?
 
@@ -4730,6 +4799,206 @@ For [statutory redistricting remedy](../HOLDINGS.md#how-the-three-judge-court-mu
 **Operative remedy or transition:** Both judgments were affirmed in part, vacated in part and remanded. The district court must preserve unaffected findings and determine preservation, impairment, purpose and causation for each district at issue. A remedy must be confined to the injured district and adjoining lines necessarily affected. The legislature gets a practicable first opportunity to redraw, subject to timely judicial relief. The unnoted apportionment, systematic-dilution and county-delegation questions were outside the appeals.
 
 **Treatment of earlier authority:** *Cano* requires material impairment and prohibited purpose, and *Montiel* governs the State’s same-decision defense. *Black Political Task Force* illustrates proof from transfers, voting behavior and feasible alternatives. Its §2 results analysis cannot replace constitutional proof of purpose and causation.
+
+### Binding racial conditions on membership in a legislative district
+
+#### Bethune-Hill v. Virginia State Board of Elections — classification, justification and relief
+
+**Docket or dockets:** No. 15-680.
+**Decided:** March 1, 2017.
+
+See [the voters’ standing and direct review of the injunction denial](../HOLDINGS.md#personal-exposure-and-direct-review-of-virginia-house-assignments) under Federal Courts: Justiciability, *Bethune-Hill*, No. 15-680, March 1, 2017.
+
+##### Must race conflict with traditional criteria before a court can find that race predominated?
+
+**Holding:** A racial directive can decide among configurations equally faithful to traditional criteria. The court must assess the district as a whole, including instructions, rejected choices, testimony, transfers and the lines actually drawn. No demonstrated conflict, irregular shape or alternative map is indispensable. Review factual findings for clear error and the constitutional standard independently.
+
+**Proposition-level authority:** Justice Kagan’s unanimous Part I.
+
+**Limits and questions not reached:** The voters litigated racial assignment and justification. References to packing did not present a separate intentional-dilution claim or permit trial of one on remand.
+
+##### When does the use of neighborhoods to meet a racial target classify the residents themselves?
+
+**Holding:** The resident must prove by a preponderance that officials treated a racial allocation as binding, used the racial composition of identifiable areas as a proxy for the residents they sought to include or exclude and thereby materially determined the composition of the resident’s own district. That classification triggers strict scrutiny at assignment, whether it compels a move or prevents residents from staying. No later impairment of service, electoral loss or intentional dilution need be shown.
+
+**Proposition-level authority:** Justice Kagan’s Parts II–IV, joined by Stone-Zsela, Kennedy, Thomas and Kruger.
+
+**Material application:** A statewide instruction, achievement of the target everywhere or predominant purpose alone cannot establish the necessary connection. Evidence may show that a nominal estimate repeatedly eliminated otherwise available assignments. Ask which transfers, retentions or exclusions the racial condition actually determined, even if other considerations also operated. The finding of a 55 percent Black voting-age population floor stands. Demographic study, analysis of polarization and examination of local electoral opportunity remain permissible.
+
+**Treatment of earlier authority:** *Perry*, Part IV, recognizes a personal classification or independent impairment of equal participation and rejects inference from a target and distant communities alone. *Shaw v. Reno*, *Johnson v. Miller*, *Bush v. Vera*, *Cano v. Davis* and *Alabama Legislative Black Caucus* retain the rule against liability from predominant purpose alone. Their language is disapproved insofar as it forecloses proof of personal classification through actual neighborhood selection under a binding racial rule. *Easley* requires judgment for defendants on purpose alone. *Alabama* still governs comparative impairment, discriminatory purpose and the same-decision defense for a distinct intentional-packing claim.
+
+##### How must the State justify a racial classification when it invokes compliance with §5 of the Voting Rights Act?
+
+**Holding:** The State must demonstrate a compelling interest and narrow tailoring. Assuming §5 compliance is compelling, the State needs strong local evidence giving it good reason to believe the particular allocation was needed to preserve practical electoral ability against the lawful benchmark. It must explain the fit to that district’s risk in light of workable alternatives. Neither certain liability nor a unique permissible map need be proved. Preclearance does not settle constitutionality.
+
+**Proposition-level authority:** Justice Kagan’s Part III, joined by Stone-Zsela, Kennedy, Thomas and Kruger.
+
+##### Which assignments did the floor control and what inquiry remains for the eleven districts on remand?
+
+**Holding:** The floor determined a material assignment in Districts 63 and 71. In each of the other nine districts on remand the trial court must preserve unaffected findings and decide separately whether the voters proved that the floor operated as a racial condition of assignment. Only an established classification requires justification on this claim.
+
+**Proposition-level authority:** Justice Kagan’s Parts IV and VI as to these eleven districts, joined by Stone-Zsela, Kennedy, Thomas and Kruger. The same five voted to vacate and remand, 5–4.
+
+**Material application:** In District 63 the need to meet District 75’s minimum dictated removal of southern Dinwiddie residents. An independent reason for replacing them with Hopewell precincts left that selection unexplained. In District 71 retaining any of Precinct 207 would have breached the floor. Neither the similarity of replacement Precinct 204 nor another incumbent’s preference displaced that constraint.
+
+**Operative remedy or transition:** In 63 and 71 proceed directly to strict scrutiny, allowing evidence on justification, fit and remedy. Virginia must explain the scope and necessity of the Dinwiddie division in light of feasible alternatives to protect opportunity in 75, and why retaining some or all of Precinct 207 would inadequately protect opportunity in 71. Classification is closed in both.
+
+For 69 examine whom the additional splits selected and the options considered. For 70 respect the residence evidence absent grounds to revisit it and examine the projection’s extent and exchanges with 71. For 74 trace releases to 63 and retentions despite the declining percentage. For 77 test the western exchange and alternatives against the Airport transfer and reunification of old South Norfolk. For 80 give particular weight to incumbent protection and examine whether the floor excluded other choices protecting the same incumbents. Correlation with party alone cannot decide the issue.
+
+For 89 examine Berkley separately from the extension to the incumbent’s business. For 90 weigh the low Black share of the disputed Virginia Beach segment alongside the Norfolk and Chesapeake changes. For 92 examine whole-precinct choices despite greater compactness and reunification of downtown Hampton. The statewide target and its attainment alone require judgment for Virginia. For 95 examine River, South Morrison and the narrow connections against political returns and incumbent protection. Shape and split counts alone do not decide the question.
+
+Enter judgment for Virginia wherever the voters fail their burden, including evenly balanced proof, or the State justifies the classification. Enjoin future use of a district failing scrutiny. Give the legislature a practicable first opportunity to cure, provide timely judicial relief if needed and confine changes in adjoining districts to those necessary for a lawful remedy.
+
+##### Did the judgment sustaining District 75 establish the sufficiency of Virginia’s justification?
+
+**Authority of the judgment:** Affirmed 8–1. Justice Kagan’s Part V, joined by Stone-Zsela, Kennedy and Kruger, accepted the justification assuming classification. Justice Ginsburg, joined by Breyer, Roberts and Sotomayor, found no established personal classification and did not reach justification. Thomas opposed affirmance. Neither rationale is a logical subset of the other. A failure of proof on classification does not entail adequate justification, and adequate justification can sustain a proved classification. No rationale controls under *Marks*.
+
+**Limits and questions not reached:** The merits of District 75 are closed. A necessary adjoining adjustment does not reopen them. The judgment does not establish that the same floor suffices in another district.
+
+### Racial assignments in North Carolina congressional districts
+
+#### Cooper v. Harris — proof and justification of the assignments in Congressional Districts 1 and 12
+
+**Docket or dockets:** No. 15-1262.
+**Decided:** May 22, 2017.
+
+See [standing and the continuing effect of the congressional injunction](../HOLDINGS.md#direct-appeal-after-replacement-of-north-carolina-congressional-lines) under Federal Courts: Justiciability and [the effect of the state judgment on the two congressional voters](../HOLDINGS.md#effect-of-dickson-on-challenges-to-congressional-districts) under Federal Courts, *Cooper v. Harris*, No. 15-1262, May 22, 2017.
+
+##### How may a voter prove that race affected neighborhood selection when voting patterns also support a partisan explanation?
+
+**Holding:** Review findings of legislative purpose and conduct for clear error and decide their legal consequences independently. Instructions, admissions and particular neighborhood choices can separate racial from partisan explanations. The voter need not produce an alternative map meeting every partisan aim, a peculiar shape or a departure from traditional criteria.
+
+**Proposition-level authority:** Justice Kruger’s Part II, unanimous.
+
+##### Which use of a racial objective triggered strict scrutiny on the claim tried?
+
+**Holding:** The voter must prove by a preponderance that officials followed a binding racial allocation, using the racial makeup of particular areas to select residents in a way that materially determined the voter’s own electorate. Only that showing shifts to the State the burden of proving a compelling interest and narrow tailoring. A target or predominant motive alone is insufficient. The classification may compel a transfer or prevent residents from remaining in their district.
+
+**Proposition-level authority:** Justice Kruger’s Part III, joined by Stone-Zsela, Kennedy, Thomas and Kagan.
+
+**Material application:** The parties contested the targets, population choices and defenses at trial. In each district a binding majority requirement limited the set of arrangements within which other objectives could operate. *Bethune-Hill* settled classification in Virginia 63 and 71 but left justification open. The panel here resolved the relevant facts on both questions for each district.
+
+**Limits and questions not reached:** Allegations of packing and overlapping evidence did not present or establish consent to try intentional dilution. Under *Easley*, *Whole Woman’s Health* and Rules 15(b)(2) and 54(c), no award on that ground was available. A separate claim under *Alabama Legislative Black Caucus* requires material impairment against a lawful comparison, causation and a substantially motivating discriminatory purpose. The State then bears the burden of proving the same decision by a preponderance. Section 2 of the Voting Rights Act came in only as a defense.
+
+##### Why did the Durham selections in District 1 fail strict scrutiny?
+
+**Holding:** The majority instruction determined which Durham neighborhoods supplied the needed population. Assuming §2 compliance is compelling, North Carolina lacked strong local evidence giving it good reason to expect that opposing bloc voting would ordinarily defeat Black voters’ candidates of choice in a practicable enlarged district below the required majority.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Stone-Zsela, Kennedy, Thomas and Kagan.
+
+**Material application:** The mapmaker acknowledged the need to take the heavily Black part of Durham to satisfy the minimum. Population equality explained how many people to add. *Bartlett* required considering the dependable crossover support that had allowed Black voters to elect their choices below half. The State did not connect enlargement to likely defeat under a feasible alternative. It needed neither certainty of liability nor proof that only one map would suffice.
+
+##### Did the findings support invalidation of District 12 despite the partisan explanation?
+
+**Holding:** The finding that the majority instruction foreclosed leaving the Guilford population divided survived clear-error review. Partisan advantage could not justify that classification, and the reference to §5 coverage supplied neither a comparison with the lawful benchmark nor evidence that preserving electoral opportunity required this threshold.
+
+**Proposition-level authority:** Justice Kruger’s Part V, joined by Stone-Zsela, Kennedy, Thomas and Kagan.
+
+**Material application:** The credited account of the instruction, the chairs’ public explanation and the transfers supported the finding that the condition remained binding through enactment despite evidence of a political aim. An early proposal and the final percentage alone would have left that question open. *Shelby County* preserves §5 in covered jurisdictions. The §2 defense concerned only District 1.
+
+**Limits and questions not reached:** The objection that the law attributed political beliefs to voters remains undecided.
+
+**Operative remedy or transition:** Under Part VI the same five Justices affirmed the injunction in each district, 5–4. No further elections may use either 2011 district. Administration of the remedy extends only to the injured districts and necessary adjoining changes, with no new merits trial. The 2016 election stands. Affirmance neither restores the old map nor requires a further redraw. The validity of the new lines and standing and appellate jurisdiction in No. 16-166 remain open. Applicable preclearance duties continue.
+
+### Special elections and shortened terms after a districting injunction
+
+#### North Carolina v. Covington — equitable limits on accelerating a legislative election
+
+**Docket or dockets:** No. 16-1023.
+**Decided:** June 5, 2017.
+
+See [direct review and the power reserved during the appeal](../HOLDINGS.md#power-to-order-an-intervening-election-during-an-apportionment-appeal) under Federal Courts, *North Carolina v. Covington*, No. 16-1023, June 5, 2017.
+
+##### When may a court shorten terms, require an earlier election or displace state residency requirements?
+
+**Holding:** For each change and each area affected, the court must explain whose proven injury would persist until the regular election and why earlier relief warrants the interference. Weigh the value of timely relief against practical alternatives and supported effects on representation, participation, voters, candidates, administration and cost. Common findings suffice where they establish the need throughout the area.
+
+**Proposition-level authority:** Unanimous per curiam opinion on the November 29 supplemental order.
+
+**Material application:** Even assuming liability, the panel abused its discretion. A lost year of equal representation cannot be recovered. Drafting schedules, turnout concerns and potential savings from coordinating municipal elections showed feasibility but failed to justify halving terms throughout all modified districts, including incidental changes, or displacing residency rules across the area. The State needed concrete evidence or a reliable forecast tied to the work and alternatives to support its disputed cost estimate exceeding $15 million.
+
+**Operative remedy or transition:** The Court vacated the entire supplemental order under 28 U.S.C. §2106, including the March 15 map deadline, one-year terms, residency exception and fall 2017 elections. The stay of that order expired. The August restraint on future use remains subject to the separate merits mandate and any applicable stay. On remand follow [the merits mandate for the 28 legislative districts](../HOLDINGS.md#racial-assignments-in-north-carolina-legislative-districts) in *North Carolina v. Covington*, No. 16-649, June 5, 2017. Relief loses force wherever its sole predicate falls. For surviving violations assess present need by district and require a fresh showing before accelerating any election. Confine changes to the proved injury and necessary adjoining adjustments. Allow timely lawful state action first unless the record shows it cannot produce a plan in time. Secure effective relief at the earliest lawful opportunity.
+
+**Treatment of earlier authority:** *Reynolds* governs timing and equitable discretion. *Hampton County* illustrates the distinct need to justify a remedy. *Purcell* informs evidence and timing without importing interim standards. *Bush* and *Easley* require an enduring basis for compulsory relief, and *Growe* preserves state priority. Under *Shelby County* and *Purcell*, covered state choices require §5 clearance before use even if adopted in a federal decree. Clearance leaves constitutional justification for separate decision.
+
+### Racial assignments in North Carolina legislative districts
+
+#### North Carolina v. Covington — the legislative classifications, statutory defenses and scope of relief
+
+**Docket or dockets:** No. 16-649.
+**Decided:** June 5, 2017.
+
+See [standing and review of the August injunction](../HOLDINGS.md#personal-exposure-to-north-carolina-legislative-assignments) under Federal Courts: Justiciability and [the state judgment and the scope of the claim tried](../HOLDINGS.md#effect-of-dickson-on-challenges-to-legislative-districts) under Federal Courts, *North Carolina v. Covington*, No. 16-649, June 5, 2017.
+
+##### How must an appellate court review the findings and the legal significance of racial predominance?
+
+**Holding:** Review instructions, choices of boundaries, local electoral facts and credibility findings for clear error. Decide independently whether the supported facts establish a personal classification and whether the State justified it. A finding on one question cannot substitute for findings on another.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, unanimous.
+
+##### When does a common racial instruction establish a classification in a particular electorate?
+
+**Holding:** Voters must prove by a preponderance that officials treated a racial allocation as binding and used the racial composition of identifiable areas to select residents for inclusion or exclusion, materially shaping the voters’ own district. The assignment then requires strict scrutiny even below a numerical majority, without any further showing of electoral loss or diminished service.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, joined by Kennedy, Thomas, Kagan and Kruger.
+
+**Material application:** Common evidence may establish a directive. Identify which choice it foreclosed in each district, considering instructions, drafts, rejected alternatives, testimony, demographics and actual boundaries against competing geographic, population and political explanations. A series of small choices can suffice. A transfer can establish the condition in both districts if the evidence connects it to each. County totals alone cannot. The failure to achieve every statewide goal did not show that officials could disregard the minimum in designated districts.
+
+**Limits and questions not reached:** The voter need not produce an admission about every boundary, an unusual shape, a conflict with traditional criteria or a competing statewide map. Officials may study race to protect electoral opportunity. Awareness, a target or predominant purpose alone falls short.
+
+**Treatment of earlier authority:** *Shaw*, *Johnson v. Miller*, *Cano* and Part IV of *Perry* retain the limit on purpose alone. *Bethune-Hill* covers compelled transfers and foreclosed retention. *Cooper* permits decision on both classification and justification where the findings suffice.
+
+##### What evidence must support the particular racial choices defended under the Voting Rights Act?
+
+**Holding:** The State bears the burden of showing a compelling interest and narrow tailoring. Assuming compliance is compelling, the State must have strong evidence when it acts giving reasonable grounds to anticipate the statutory harm locally and explaining how its allocation fits that risk. It may choose among lawful effective means without proving certain liability, testing every map or commissioning any particular study.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, joined by Kennedy, Thomas, Kagan and Kruger.
+
+**Material application:** Under §2 consider feasible, geographically compact capacity to elect, cohesion, opposing bloc voting ordinarily sufficient to defeat preferred candidates and unequal opportunity under the totality of circumstances. Compare prior, proposed and practicable lawful districts at the stage where voters effectively choose. *Valdespino* and *Bartlett* recognize dependable crossover support below half. Occasional wins or theoretical coalitions do not suffice. Earlier success may reflect effective protection. Examine its durability in light of actual preferences, contested elections, incumbency, turnout, eligibility, discrimination and changing boundaries. Neither a candidate’s race nor the number of officeholders establishes voter choice.
+
+In Senate 4, 14, 20, 28, 38 and 40 and House 5, 12, 21, 29, 31, 42 and 48, repeated wins by Black candidates below half called for evidence about preference and continued support. Losses in Senate 5 and 21 warranted concern but did not establish likely ordinary defeat. In Senate 32 the State never determined whether the excluded incumbent was Black voters’ choice. Existing majorities and reused numbers elsewhere could not establish the need for these allocations. The §2 defenses failed in all 28 districts.
+
+Under §5 compare the practical ability to elect with the lawful benchmark in covered territory. Eleven districts contained no covered territory in 2011, namely Senate 14, 32, 38 and 40 and House 29, 31, 33, 38, 99, 102 and 107. In the other seventeen North Carolina failed to connect its requirement to a demonstrated risk of diminished opportunity. Hoke coverage did not explain the Cumberland cuts. Preserving opportunity in Guilford did not by itself require a third majority.
+
+**Treatment of earlier authority:** *Shelby County* preserves coverage and *Texas v. United States* requires attention to practical electoral ability. Preserving an old percentage or obtaining preclearance cannot establish constitutional justification. The four votes accepting the justification in *Bethune-Hill* for Virginia District 75 established no numerical safe harbor.
+
+##### In which districts did specific assignments establish unjustified classifications?
+
+**Holding:** The Court sustained the invalidation of 2011 Senate Districts 4, 5, 14, 20, 21, 28, 32, 38 and 40 and House Districts 5, 7, 12, 21, 24, 29, 31, 32, 33, 38, 42, 48, 57, 58, 60, 99 and 102. The racial constraint determined material assignments in each and the State’s defenses failed.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Parts III, IV and VI, joined by Kennedy, Thomas, Kagan and Kruger. These five affirmed the injunction for all 26 districts, 5–4.
+
+**Material application:** In Senate 4 the minimum directed successive divisions in Nash, Wilson and Rocky Mount. In 5 the instruction explained the nearly offsetting population exchanges across split precincts. In 14 it controlled retention while Wake lost population, in 20 the selection of Durham neighborhoods and in 21 the Cumberland cuts after Hoke came in. The extension into High Point and splits in 28 served the floor even though the result exceeded it. The Charlotte evidence identified the selected neighborhoods in 38 despite improved compactness and the choices around downtown in 40 despite required population reduction.
+
+Senate 32 rose from 39.32 percent Black voting-age population in the draft to 42.53 percent after officials sought to exceed 41.95 percent. The revision divided 43 precincts instead of one and kept a white incumbent’s home out. The broader pattern established classification, leaving open whether exclusion of that incumbent alone would suffice.
+
+House 5 divided Pasquotank and Elizabeth City. In 7 the instruction fixed the boundary with 25. In 12 it dictated additions in Greene and Lenoir over more compact options. In 21 it prompted substitution of Duplin for Pender territory. In 24 it disqualified a whole Wilson County district that met population requirements. The Durham evidence separately identified Precinct 53-1 in 29 and 30-1 in 31. In 32 the Granville cuts selected a disproportionate share of Oxford’s Black adults.
+
+In House 33 and 38 distinct portions of Raleigh Precinct 14 and repeated selections along each district’s borders showed how officials maintained two majorities. Even a portion below half could serve that requirement. In 42 the State excluded Fort Bragg despite a population deficit. In 48 it rejected more regular options meeting population needs. The transfer of communities from 58 and 60 to create a third majority in 57 established all three assignments, reinforced by the reach into Sedalia in 57 and the narrow Greensboro to High Point connection in 60. In 99 the boundary with 103 tracked concentrations of Black residents. In 102 the projections against 88 and 92 did so on separate edges.
+
+**Operative remedy or transition:** The prohibition against later elections under these 26 districts stands. Proceed promptly without reopening classification or justification or awaiting the two remaining determinations. The November 2016 election stands.
+
+##### What remains open in House Districts 43 and 107?
+
+**Holding:** Decide classification separately in each district, preserving supported subsidiary findings including predominance and the rejection of the State’s existing defenses. If voters establish classification, enjoin future use. If they fail, including on evenly balanced evidence, enter judgment for the State on that assignment claim, subject to any necessary adjoining adjustment.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part VI, joined by Kennedy, Thomas, Kagan and Kruger. The same five vacated the two invalidations and remanded, 5–4. Only Stone-Zsela, Kagan and Kruger joined Part V’s factual assessment. Kennedy and Thomas joined the return and its directions without joining that assessment. The mandate controls directly.
+
+**Operative remedy or transition:** Start with the trial record and allow focused submissions and findings needed to decide classification fairly. Do not retry the defenses to the 2011 lines. The Court upheld neither district on the merits.
+
+##### How must replacement lines cure the classifications while protecting electoral opportunity?
+
+**Holding:** Identify each choice controlled by the racial condition, explain how the new map cures the defect and confine compulsory changes to the injured districts and necessary adjoining adjustments. Compare practical nomination and election opportunities under workable alternatives wherever the record shows material risk. A new assignment requires review on its own record.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part VI, joined by Kennedy, Thomas, Kagan and Kruger.
+
+**Limits and questions not reached:** A lawful majority-Black district may remain or be created and must be provided where the evidence and applicable law require it. Dependable crossover support preserving equal opportunity below half imposes no constitutional duty to cross half in either direction. No officeholder, quota or seat distribution is guaranteed. Differences in participation at the decisive stage require assessment of their effect and alone establish no violation. The Court passed no judgment on unchallenged House Districts 23 and 27.
+
+**Operative remedy or transition:** Give timely lawful state action priority, set a reasonable schedule, retain jurisdiction and supply effective judicial relief if needed for the next affected election. Coordinate interdependent changes on common evidence. No general examination of unrelated districts or adjudication of new claims without proper presentation and opportunity to respond is authorized.
+
+An independent §2 claimant bears the burden under the totality without having to show discriminatory purpose. Under *Alabama Legislative Black Caucus*, intentional packing requires material impairment against a lawful comparison, causation and a substantially motivating discriminatory purpose. The State then must show by a preponderance that it would have made the same decision. A covered jurisdiction seeking §5 clearance must establish absence of prohibited purpose and preservation of practical ability against the lawful benchmark. An invalidated configuration does not automatically supply it. Covered state choices need clearance before use even in a federal decree. The remedial panel cannot confer it.
+
+**Treatment of earlier authority:** *Growe* protects timely state action. *Reynolds* and *Purcell* require separate attention to timing and practical burdens. The merits judgment does not revive the supplemental order. See [the vacatur and conditions for accelerated relief](../HOLDINGS.md#special-elections-and-shortened-terms-after-a-districting-injunction) in *North Carolina v. Covington*, No. 16-1023, June 5, 2017.
 
 ### Crossover voting and the necessity of dividing a county under the Voting Rights Act
 

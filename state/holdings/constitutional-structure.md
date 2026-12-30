@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Constitutional Structure
 
@@ -52,8 +52,6 @@ See also [the property, judgments and competing interests covered by §8772](../
 - United States v. Will, 449 U.S. 200 — applied: clear substantive amendments may appear in appropriations legislation.
 - TVA v. Hill, 437 U.S. 153 — distinguished: the amendment here is express rather than an inferred repeal.
 - NLRB v. Jones & Laughlin Steel Corp., 301 U.S. 1 — preserved: a possible constitutionally valid construction reinforces, but does not replace, the enacted meaning.
-
-<a id="morgan-stanley--co-v-pacific-mutual-life-insurance-co"></a>
 
 **Later-authority backlinks:** Morgan Stanley & Co. v. Pacific Mutual Life Insurance Co., decided May 23, 1994, and affirmed by an equally divided Court without opinion, establishes no precedent and leaves open the final-judgment question expressly reserved in Robertson. Plaut v. Spendthrift Farm, Inc., decided April 18, 1995, answers that question for completed private judgments: Article III protects the conclusive disposition of a private case once its judgment has become final through the ordinary judicial process, and Congress may not, solely by changing the law previously applicable to a completed private action, require an Article III court to vacate that final judgment and reinstate the same litigation. Robertson's original pending-litigation holding remains unchanged. *Bank Markazi v. Peterson*, No. 14-770, April 20, 2016, on [the change in execution law for an identified fund](../HOLDINGS.md#legislation-changing-execution-law-for-one-pending-dispute).
 
@@ -190,7 +188,7 @@ For the ripe-review holding in *New York v. United States*, June 19, 1992, Nos. 
 
 **Operative remedy or transition:** The compulsory title, possession and associated liability mechanism is declared invalid in each docket; the severability holding below determines the surviving Act.
 
-**Material judgment:** The take-title component is reversed, 6–3: Stone, O'Connor, Scalia, Kennedy, Souter and Thomas support invalidation; White, Blackmun and Stevens would affirm. O'Connor's five-Justice opinion supplies the controlling rationale independently of Stone's concurrence.
+**Material judgment:** The take-title component is reversed, 6–3: Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Thomas support invalidation; White, Blackmun and Stevens would affirm. O'Connor's five-Justice opinion supplies the controlling rationale independently of Stone-Zsela's concurrence.
 
 **Treatment of earlier authority:**
 
@@ -210,7 +208,7 @@ For the ripe-review holding in *New York v. United States*, June 19, 1992, Nos. 
 
 **Proposition-level authority:** O'Connor's Part V, joined by Scalia, Kennedy, Souter, and Thomas, supplies five votes for the assumption-and-merits rationale. Stone-Zsela separately rejects the claim after finding this limited institutional claim justiciable. White, Blackmun, and Stevens vote to reject the challenge as part of their affirm-all disposition but do not join Part V.
 
-**Limits and questions not reached:** The Court assumes this claim is justiciable without deciding that issue. Stone's affirmative decision to hear the limited institutional claim has no other join and creates no controlling justiciability rule. No separate Guarantee ground is decided for the already invalidated take-title command.
+**Limits and questions not reached:** The Court assumes this claim is justiciable without deciding that issue. Stone-Zsela's affirmative decision to hear the limited institutional claim has no other join and creates no controlling justiciability rule. No separate Guarantee ground is decided for the already invalidated take-title command.
 
 **Operative remedy or transition:** The remaining Guarantee Clause challenge is rejected in all three dockets. The surviving incentives leave New York's legislative choice and elected officials' accountability intact.
 
@@ -233,7 +231,7 @@ For the ripe-review holding in *New York v. United States*, June 19, 1992, Nos. 
 
 **Operative remedy or transition:** Sever the compulsory 1996 title, possession and associated liability mechanism and remand all three dockets for corresponding declaratory relief. The remaining financing and access arrangements stay in force; no damages, disposal site or federal administrator is ordered.
 
-**Material judgment:** Severance and remand are supported by Stone, O'Connor, Scalia, Kennedy, Souter and Thomas, 6–3; White, Blackmun and Stevens would uphold the entire Act.
+**Material judgment:** Severance and remand are supported by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Thomas, 6–3; White, Blackmun and Stevens would uphold the entire Act.
 
 **Treatment of earlier authority:**
 
@@ -254,11 +252,11 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Holding:** Section 1305(a)(1) preempts state enforcement having a connection with or reference to covered air-carrier rates, routes or services, even through a generally applicable law; the general remedies clause does not preserve enforcement within that specific prohibition. The specified fare-advertising guidelines are preempted because they directly reference fares and impose binding requirements on how tickets at those fares may be marketed; tenuous, remote or peripheral connections remain outside the ruling's resolved boundary. Directly covered requirements need not conflict with an existing federal rule to be displaced.
 
-**Proposition-level authority:** Scalia's opinion of the Court, joined by White, O'Connor, Kennedy and Thomas; five of eight participants independently sustain the statutory judgment on the direct-reference ground. Stone concurs in the judgment without joining the Court's construction. Souter does not participate.
+**Proposition-level authority:** Scalia's opinion of the Court, joined by White, O'Connor, Kennedy and Thomas; five of eight participants independently sustain the statutory judgment on the direct-reference ground. Stone-Zsela concurs in the judgment without joining the Court's construction. Souter does not participate.
 
 **Material application:** The guidelines require disclosures about restrictions and availability, regulate surcharges and round-trip prices, and restrict discount descriptions. They bind the terms on which stated-price tickets may be marketed. Section 1506 preserves remedies outside the express prohibition; treating the requirements as applications of existing consumer law does not remove their direct relation to fares.
 
-**Limits and questions not reached:** The Court does not draw the boundary for nonprice advertising, remote effects or materially different state duties. It creates no general airline immunity, complete displacement of ordinary state remedies, damages right or field-preemption rule based solely on federal unfair-practices authority under §1381. Constitutional speech questions and unthreatened frequent-flyer, boarding, fraud, contractual and other injury claims are not adjudicated. Stone's separate reservations do not narrow the five-Justice construction.
+**Limits and questions not reached:** The Court does not draw the boundary for nonprice advertising, remote effects or materially different state duties. It creates no general airline immunity, complete displacement of ordinary state remedies, damages right or field-preemption rule based solely on federal unfair-practices authority under §1381. Constitutional speech questions and unthreatened frequent-flyer, boarding, fraud, contractual and other injury claims are not adjudicated. Stone-Zsela's separate reservations do not narrow the five-Justice construction.
 
 **Operative remedy or transition:** Affirm declaratory and injunctive protection against enforcement of the specified fare requirements. The removal of excess protection for unthreatened practices is stated under Federal Courts — Prospective equitable relief.
 
@@ -266,7 +264,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Independent alternative holding:** Independently of express reference to fares, the identified compelled disclosures and advertising restrictions fall within §1305(a)(1) because their substantial effect on marketing restricted fares significantly affects the fares themselves. This ground concerns this fare-marketing package and does not make every business cost or indirect effect sufficient for preemption.
 
-**Proposition-level authority for alternative holding:** Scalia's opinion, joined by White, O'Connor, Kennedy and Thomas; the same five Justices adopt this independently sufficient ground. Stone joins neither this ground nor a freestanding economic-effects threshold.
+**Proposition-level authority for alternative holding:** Scalia's opinion, joined by White, O'Connor, Kennedy and Thomas; the same five Justices adopt this independently sufficient ground. Stone-Zsela joins neither this ground nor a freestanding economic-effects threshold.
 
 **Limits, remedy, transition, or precedent treatment:** The package burdens short advertisements through extensive disclosures, requires market-specific surcharge presentations and constrains discount and availability advertising. *Bates v. State Bar of Arizona*, 433 U.S. 350, supplies the relationship between price information and competitive prices without deciding a speech claim; *Shaw* preserves remote-effects limits. Federal unfair-practices authority remains available but is not alone the reason these state requirements are displaced. This ground independently sustains the same retained declaratory and injunctive protection.
 
@@ -287,7 +285,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Operative remedy or transition:** The Seventh Circuit judgment is reversed only insofar as it establishes automatic occupational-overlap/no-plan displacement and remanded for provision-specific examination of the challenged provisions, including the training requirements, under the Court’s §18 construction and displacement conditions. Its 4,000-hour ruling cannot rest solely on that rationale. The unappealed invalidation of training within Illinois and independently supported rulings remain undisturbed. The Court authorizes neither wholesale enforcement nor blanket invalidation.
 
-**Material judgment:** Reversed in part and remanded, 5–4: Stone, Blackmun, Stevens, Souter and Thomas support reversal; White, O'Connor, Scalia and Kennedy oppose it.
+**Material judgment:** Reversed in part and remanded, 5–4: Stone-Zsela, Blackmun, Stevens, Souter and Thomas support reversal; White, O'Connor, Scalia and Kennedy oppose it.
 
 **Treatment of earlier authority:**
 
@@ -319,7 +317,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Holding:** Section 5 of the 1965 Federal Cigarette Labeling and Advertising Act bars positive enactments requiring particular cautionary statements on cigarette packages or in advertising; it does not preempt the common-law damages claims presented here. Compliance with the required federal package warning does not itself immunize manufacturers from those claims.
 
-**Proposition-level authority:** Stevens's opinion on the 1965 Act, joined by White, Blackmun, O'Connor, Kennedy and Souter, and by Stone as to this statutory construction and its application; seven Justices support the controlling construction. Scalia and Thomas also support nonpreemption of liability for voluntary warranty and fraudulent statements, without joining the seven-Justice construction concerning warning duties.
+**Proposition-level authority:** Stevens's opinion on the 1965 Act, joined by White, Blackmun, O'Connor, Kennedy and Souter, and by Stone-Zsela as to this statutory construction and its application; seven Justices support the controlling construction. Scalia and Thomas also support nonpreemption of liability for voluntary warranty and fraudulent statements, without joining the seven-Justice construction concerning warning duties.
 
 **Material application:** Damages can influence conduct without falling within this Act's prohibition of compulsory cautionary statements. Presented consumer-warning claims, including concealment and conspiracy insofar as they require smoking-health statements to consumers, remain available. Voluntarily made warranty, fraudulent and warning-neutralization statements, and conspiracy predicated on those statements, also escape this Act's statement requirement.
 
@@ -327,7 +325,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Operative remedy or transition:** Reverse the 1965 Act preemption barriers and remand for application of the appropriate statutory periods and remaining state-law proceedings. The 1965 Act took effect January 1, 1966; the successor statute was enacted in 1970 despite its 1969 title. No verdict is reinstated, damages awarded, or fraud, causation or breach found.
 
-**Material judgment:** The warning-duty barrier is reversed 7–2 by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Souter, with Scalia and Thomas opposing. The voluntary-statement barrier is reversed 9–0; that unanimity does not enlarge the narrower proposition-level agreement.
+**Material judgment:** The warning-duty barrier is reversed 7–2 by Stone-Zsela, White, Blackmun, Stevens, O'Connor, Kennedy and Souter, with Scalia and Thomas opposing. The voluntary-statement barrier is reversed 9–0; that unanimity does not enlarge the narrower proposition-level agreement.
 
 **Treatment of earlier authority:** Rice v. Santa Fe Elevator Corp., 331 U.S. 218, supplies the presumption preserving traditional state authority absent clear displacement. English v. General Electric Co., 496 U.S. 72, requires attention to the actual statutory operation and rejects displacement from additional tort consequences alone. San Diego Building Trades Council v. Garmon, 359 U.S. 236, establishes that damages can regulate but does not determine this cigarette provision's scope. Gade v. National Solid Wastes Management Association, June 18, 1992, supplies its rejection of automatic preemption from regulatory overlap; its §18-specific displacement grounds are not extended to these express clauses.
 
@@ -335,7 +333,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Holding:** For cigarettes whose packages comply with federal labeling requirements, amended §5(b) reaches common-law duties and preempts liability requiring additional or clearer smoking-health warnings in advertising or promotion, including a duty forbidding advertising because it neutralizes the mandated warning. The duty necessary to liability controls; pleading a warning claim as fraud does not avoid preemption.
 
-**Proposition-level authority:** Stevens's amended-Act analysis, joined by Stone, White and O'Connor, and Scalia's separate express-preemption analysis, joined by Thomas; six Justices expressly support this operative inclusion and displacement. It controls directly across the writings, without treating Scalia's broader theory as a join to Stevens's entire opinion or invoking Marks.
+**Proposition-level authority:** Stevens's amended-Act analysis, joined by Stone-Zsela, White and O'Connor, and Scalia's separate express-preemption analysis, joined by Thomas; six Justices expressly support this operative inclusion and displacement. It controls directly across the writings, without treating Scalia's broader theory as a join to Stevens's entire opinion or invoking Marks.
 
 **Material application:** A demand for additional health-warning content and a prohibition on advertising because it neutralizes that warning impose the covered obligation from opposite directions. The amended words concerning state-law requirements or prohibitions in advertising or promotion reach obligations enforced through damages.
 
@@ -343,7 +341,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Operative remedy or transition:** Affirm preemption of the covered warning and warning-neutralization claims for the successor Act's applicable period, preserving its federal-labeling-compliance condition. Remand for claim-specific application together with the surviving claims described below.
 
-**Material judgment:** Stone, White, Stevens, O'Connor, Scalia and Thomas sustain the bar, 6–3; Blackmun, Kennedy and Souter oppose it.
+**Material judgment:** Stone-Zsela, White, Stevens, O'Connor, Scalia and Thomas sustain the bar, 6–3; Blackmun, Kennedy and Souter oppose it.
 
 **Treatment of earlier authority:** Garmon, 359 U.S. 236, supplies the treatment of common-law duties as legal requirements without importing labor-law exclusivity. Morales v. Trans World Airlines, Inc., June 1, 1992, is distinguished by its airline language; enforcing that express clause's enacted reach does not establish cigarette-wide immunity here.
 
@@ -351,7 +349,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Holding:** Amended §5(b) does not preempt an otherwise valid claim enforcing a manufacturer's voluntarily undertaken express warranty because the manufacturer supplies the substantive promise, rather than the State imposing a smoking-health command. Printing the promise in an advertisement does not change that result.
 
-**Proposition-level authority:** Stevens's analysis, joined by Stone, White and O'Connor, supplies the controlling narrow ground under Marks v. United States. Blackmun, Kennedy and Souter support restoration on the broader ground that the amended Act preempts no common-law damages claims. Voluntary-warranty claims are a true subset of that broader rule and receive the same result whenever the narrower rule applies; the two judgment-supporting groups total seven. The broader common-law exemption does not control.
+**Proposition-level authority:** Stevens's analysis, joined by Stone-Zsela, White and O'Connor, supplies the controlling narrow ground under Marks v. United States. Blackmun, Kennedy and Souter support restoration on the broader ground that the amended Act preempts no common-law damages claims. Voluntary-warranty claims are a true subset of that broader rule and receive the same result whenever the narrower rule applies; the two judgment-supporting groups total seven. The broader common-law exemption does not control.
 
 **Limits and questions not reached:** State law still determines whether a binding warranty exists and whether reliance, breach, causation and damages are proved. This decision makes none of those findings and does not immunize disguised state warning commands.
 
@@ -363,7 +361,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Holding:** Amended §5(b) does not preempt claims resting solely on testing, research or other conduct unrelated to advertising or promotion, or concealment claims resting on an independently actionable duty to disclose through nonpromotional channels. This boundary neither preserves a disguised demand for additional advertising warnings nor establishes that an asserted state-law duty exists.
 
-**Proposition-level authority:** Stevens's analysis, joined by Stone, White and O'Connor, supplies the narrow ground under Marks together with Blackmun, Kennedy and Souter's broader rule exempting common-law damages claims. Claims independently outside the activity boundary form a logical subset of that broader rule, producing the same nonpreemption result whenever the narrower rule applies; the groups total seven. Scalia and Thomas oppose restoration of the presented consumer-warning theories through alternative communication channels but reserve genuinely unrelated nonpromotional duties.
+**Proposition-level authority:** Stevens's analysis, joined by Stone-Zsela, White and O'Connor, supplies the narrow ground under Marks together with Blackmun, Kennedy and Souter's broader rule exempting common-law damages claims. Claims independently outside the activity boundary form a logical subset of that broader rule, producing the same nonpreemption result whenever the narrower rule applies; the groups total seven. Scalia and Thomas oppose restoration of the presented consumer-warning theories through alternative communication channels but reserve genuinely unrelated nonpromotional duties.
 
 **Material application:** The necessary liability duty, rather than the pleading label or the use of advertising as evidence of another wrong, determines whether the claim is promotional. Practical compulsion matters when identifying a disguised advertising requirement, but cannot erase genuinely independent nonpromotional obligations.
 
@@ -379,13 +377,13 @@ No particular nonpromotional disclosure obligation is established.
 
 **Holding:** Amended §5(b) does not preempt liability for intentional material falsehood under the general duty not to deceive, including a false statement in advertising, when liability does not depend on prescribing additional warning content or punishing warning neutralization. A conspiracy to misrepresent or conceal smoking-health facts survives only insofar as its predicate deceptive duty survives; its label creates no separate exemption.
 
-**Proposition-level authority:** Stevens's claim-specific analysis, joined by Stone, White and O'Connor, supplies the controlling narrow Marks ground together with Blackmun, Kennedy and Souter's broader exemption for common-law damages claims. The protected falsehood and surviving-concealment categories are logical subsets yielding the same restoration whenever they apply; the groups total seven. Scalia and Thomas oppose restoration of the presented amended-Act claims. Blackmun's general exemption remains noncontrolling.
+**Proposition-level authority:** Stevens's claim-specific analysis, joined by Stone-Zsela, White and O'Connor, supplies the controlling narrow Marks ground together with Blackmun, Kennedy and Souter's broader exemption for common-law damages claims. The protected falsehood and surviving-concealment categories are logical subsets yielding the same restoration whenever they apply; the groups total seven. Scalia and Thomas oppose restoration of the presented amended-Act claims. Blackmun's general exemption remains noncontrolling.
 
 **Material application:** Liability for knowingly making a material false representation need not ask a jury to prescribe warning content. A conspiracy based on independently actionable deception or concealment remains available, but one based on a preempted warning duty does not.
 
 **Limits and questions not reached:** Every state-law element remains to be established; this ruling finds no fraud, causation or damages and supplies no general exemption for claims labeled fraud or conspiracy. Independently established actual-impossibility preemption, industry-wide field immunity and later amendments are not decided.
 
-**Operative remedy or transition:** Reverse these preemption barriers, 7–2 with Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Souter supporting and Scalia and Thomas opposing, and remand for claim-specific proceedings. No existing verdict is reinstated.
+**Operative remedy or transition:** Reverse these preemption barriers, 7–2 with Stone-Zsela, White, Blackmun, Stevens, O'Connor, Kennedy and Souter supporting and Scalia and Thomas opposing, and remand for claim-specific proceedings. No existing verdict is reinstated.
 
 **Treatment of earlier authority:** Garmon, 359 U.S. 236, preserves the regulatory effect of damages without making every damages claim a covered smoking-health requirement. Marks, 430 U.S. 188, supplies the separate narrower grounds for these surviving categories.
 
@@ -429,7 +427,7 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 
 **Holding:** Oklahoma's express in-state-coal quota discriminates against interstate commerce and cannot stand unless the State establishes a legitimate local purpose that cannot adequately be served by reasonable nondiscriminatory alternatives; it has not done so here. The Federal Power Act's general preservation of state utility regulation does not clearly authorize this geographic discrimination.
 
-**Proposition-level authority:** Stone's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Kennedy and Souter; seven Justices support this proposition. Scalia and Thomas cast no merits vote.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Kennedy and Souter; seven Justices support this proposition. Scalia and Thomas cast no merits vote.
 
 **Material application:** The Act requires covered public and private coal-fired utilities to obtain at least ten percent of coal heat input from Oklahoma coal. The small reserved share does not cure facial origin discrimination. The record does not show that an origin quota is necessary to secure reliable energy supplies when reasonable neutral diversification measures are available; retaining benefits for the local coal industry is not a sufficient justification.
 
@@ -450,7 +448,7 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 
 **Holding:** The Act's integrated purchasing mandate cannot be preserved solely for the state-owned Grand River Dam Authority without an adequate state-law basis for severing applications and retaining that different legislative scheme. The Court invalidates the enacted regulatory program while leaving the validity of an independently adopted state procurement policy open.
 
-**Proposition-level authority:** Stone's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Kennedy and Souter; seven Justices support this proposition.
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by White, Blackmun, Stevens, O'Connor, Kennedy and Souter; seven Justices support this proposition.
 
 **Material application:** The Act's severability language concerning parts does not adequately establish legislative intent to remove all private applications and preserve a different GRDA-only scheme. State ownership of one regulated utility does not establish that an independent procurement policy was enacted or would be retained alone.
 
@@ -473,7 +471,7 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 
 **Holding:** A State may not impose an additional disposal charge on out-of-state hazardous waste that it does not impose on equivalent in-state waste unless it establishes a legitimate local purpose that reasonable nondiscriminatory alternatives cannot adequately serve. Alabama's $72-per-ton additional charge fails because the record supplies no origin-linked difference in the relevant risks or costs and adequate evenhanded means remain available; commercial hazardous-waste disposal receives Commerce Clause protection despite the material's dangers.
 
-**Proposition-level authority:** White's opinion of the Court, joined by the other eight Justices; all nine adopt the rule, application and remedial limits. Stone's additional compensatory-tax observation is not part of the Court's holding.
+**Proposition-level authority:** White's opinion of the Court, joined by the other eight Justices; all nine adopt the rule, application and remedial limits. Stone-Zsela's additional compensatory-tax observation is not part of the Court's holding.
 
 **Material application:** The accepted long-term disposal, transportation, monitoring and capacity concerns do not establish that an equivalent imported ton is more dangerous or costly than a domestic ton. Evenhanded charges, total-volume limits and direct safety regulation address those mechanisms; these examples expose the missing justification rather than require a replacement program. Allowing the same waste upon payment of an extra fee does not establish a quarantine justification.
 
@@ -492,7 +490,7 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 
 **Holding:** A State's prohibition on a private landfill's acceptance of outside-county waste unless a county plan affirmatively authorizes it discriminates against interstate commerce even when it also excludes other counties within that State and some counties admit imports. The restriction cannot stand unless the State establishes a legitimate local purpose that reasonable nondiscriminatory alternatives cannot adequately serve; Michigan has not done so for these Waste Import Restrictions, and planning waste services does not convert regulation of a private facility into market participation.
 
-**Proposition-level authority:** Stevens's opinion of the Court, joined by Stone, White, O'Connor, Scalia, Kennedy, Souter and Thomas; eight Justices adopt the same rule, application and limits. Blackmun's proposed evidentiary remand supplies no controlling join.
+**Proposition-level authority:** Stevens's opinion of the Court, joined by Stone-Zsela, White, O'Connor, Scalia, Kennedy, Souter and Thomas; eight Justices adopt the same rule, application and limits. Blackmun's proposed evidentiary remand supplies no controlling join.
 
 **Material application:** The challenged veto gives local waste access that equivalent outside waste lacks. Neutral quantity limits, appropriate charges and facility standards can address the planning concerns; respondents identify no distinct imported hazard or inadequacy of those alternatives and neither identify further necessary proof nor request an evidentiary remand. The alternatives illustrate the failed justification, rather than require a replacement program. No statewide total exclusion or disadvantage to every outside supplier is required.
 
@@ -672,7 +670,7 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 
 **Holding:** Where the stipulated facts establish unrelated enterprises without functional integration, centralized management or economies of scale, and do not show that the stock itself performed an identifiable operational function in the taxpayer's unitary business, a general acquisition strategy and intended later use of sale proceeds cannot justify apportioning the capital gain. Bendix has met its burden on this record; New Jersey must exclude the approximately $211.5 million ASARCO gain from the challenged apportionable tax base.
 
-**Proposition-level authority:** Kennedy's opinion of the Court, joined by White, Stevens, Scalia and Souter; five Justices adopt the application and remand. Stone separately supports reversal; Blackmun, O'Connor and Thomas dissent, making the judgment 6–3.
+**Proposition-level authority:** Kennedy's opinion of the Court, joined by White, Stevens, Scalia and Souter; five Justices adopt the application and remand. Stone-Zsela separately supports reversal; Blackmun, O'Connor and Thomas dissent, making the judgment 6–3.
 
 **Material application:** The stipulated absence of shared operational management, services, facilities or financing, and the merely minor arm's-length dealings, negate integration. Two noncontrolling board seats do not show centralized management. The record identifies no working-capital use or other operational role for the shares; intended later use of sale proceeds is insufficient.
 
@@ -1469,6 +1467,33 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 
 **Treatment of earlier authority:** *Rowe v. New Hampshire Motor Transport Association* preempts a state mandate prescribing a carrier’s delivery service. Its rule leaves independent duties of disposal after completed carriage enforceable.
 
+### Federal employee health plan recovery terms and state insurance restrictions
+
+#### Coventry Health Care of Missouri, Inc. v. Nevils
+
+**Docket or dockets:** No. 16-149.
+**Decided:** April 18, 2017.
+
+##### When does the Federal Employees Health Benefits Act displace state restrictions on subrogation and reimbursement?
+
+**Holding:** Under 5 U.S.C. §8902(m)(1), a valid federal employee health plan term concerning the nature, provision or extent of coverage or benefits, including payments relating to benefits, supersedes a state or local law or regulation concerning health insurance or plans that would defeat the term. This includes a carrier’s contractual right, triggered and measured by benefits paid, to pursue the insured’s claim against a responsible third party or obtain reimbursement from the insured’s recovery.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Material application:** Coventry’s payment of accident expenses supplied the basis and measure of its $6,592.24 lien. The tort settlement merely furnished a fund for collection. Missouri’s insurance prohibition would nullify the recovery term as effectively in Nevils’s suit for return of the payment as in a suit to prevent collection.
+
+**Treatment of earlier authority:** *Altria* directs attention to the duty supporting the claim. *Dan’s City* involved a later transaction independent of the covered service. *Empire HealthChoice v. McVeigh* left this defense open in a court of competent jurisdiction. The statute still supplies the carrier neither a federal reimbursement action nor original federal jurisdiction.
+
+##### May Congress give the covered terms priority under Article VI when the parties negotiate their content?
+
+**Holding:** Section 8902(m)(1) supplies federal priority under the Supremacy Clause even when obligations vary by plan. Congress chose the contracts and the subjects of both the covered terms and displaced laws. The parties determine contractual entitlement but cannot select additional subjects for displacement.
+
+**Proposition-level authority:** Justice Kagan’s Part II, unanimous.
+
+**Limits and questions not reached:** The 2015 regulation, 5 C.F.R. §890.106, accords with the statute. The defense follows independently from the statute without binding deference or retroactive application of the regulation. Nevils did not challenge the adequacy of congressional guidance to the Executive in negotiating plan terms.
+
+**Operative remedy or transition:** Reversed on both questions and remanded to the Supreme Court of Missouri. Nevils cannot recover on Missouri’s prohibition. Coventry must establish entitlement under the valid agreement, subject to independently available and preserved defenses, including any proper challenge to the calculation.
+
 ### Motor-carrier preemption and port concessions enforced by penal tariff
 
 #### American Trucking Associations, Inc. v. City of Los Angeles, 569 U.S. 641 (2013) — force of law
@@ -2038,7 +2063,7 @@ For the other questions in this decision, see First Amendment — Adult-business
 
 **Holding:** Congress may advise, oversee, obtain reports and enact a fixed waiting period, but may not vest a congressional agent with selective, legally operative control over execution outside the constitutional allocation of power. The revised Board is such an agent and its ability to trigger an additional restraint on covered Authority actions makes the challenged control provisions unconstitutional; mere influence, nominations considered alone, consultation, reporting and nonvoting attendance are not independently invalidated.
 
-**Proposition-level authority:** Stevens's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; nine Justices adopt the congressional-agency-plus-operative-control ground. Stone's independent Article I ground is not an additional Court holding.
+**Proposition-level authority:** Stevens's opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; nine Justices adopt the congressional-agency-plus-operative-control ground. Stone-Zsela's independent Article I ground is not an additional Court holding.
 
 **Limits and questions not reached:** Appointments Clause, incompatibility and ineligibility grounds remain undecided. The holding requires congressional agency plus selective legally operative control; it does not invalidate mere nominations, consultation, reporting or nonvoting attendance.
 
@@ -3422,7 +3447,7 @@ No general ownership precedent is overruled. The statutory immobilization conseq
 
 **Holding:** Registration of these explosive destructive devices is an incidental regulation that leaves ordinary defensive keeping meaningfully available and satisfies deferential reasonableness review.  The personal character of the arms guarantee and the asserted military usefulness of the three pipe bombs do not exempt their possession from the separate NFA registration requirements administering lawful making and transfer. Section 5861(d)'s prohibition of receipt or possession of a covered firearm not registered to the possessor has an independent tax-administration basis where it supports assessment, collection and tracing of taxable making and transfer; these presented objections therefore do not disturb the registration conviction.
 
-**Proposition-level authority:** Stone-Zsela, O'Connor, Kennedy, Souter and Ginsburg adopt the Core-Preservation Review application in Part III. Stevens's separate opinion, Part A, is joined by O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; those eight independently adopt the tax-administration and registration ground stated here. All nine support the conviction affirmance; Stone adds no independent tax ground.
+**Proposition-level authority:** Stone-Zsela, O'Connor, Kennedy, Souter and Ginsburg adopt the Core-Preservation Review application in Part III. Stevens's separate opinion, Part A, is joined by O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; those eight independently adopt the tax-administration and registration ground stated here. All nine support the conviction affirmance; Stone-Zsela adds no independent tax ground.
 
 **Limits and questions not reached:** Section 5841 registers a transferred firearm to the transferee through the transferor; it does not impose a universal duty on each possessor to seek late registration. Sections 5812 and 5822 require advance approval. Section 5812(a) requires denial if transfer, receipt or possession would place the transferee in violation of law. Section 5822 requires denial if making or possession would place the maker in violation of law. A prosecution involving registration that could not lawfully be approved remains a different question. No unpreserved statutory element, tax exemption, knowledge issue or registration-impossibility defense is decided.
 

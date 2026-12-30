@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2015
-**Processed through:** June 27, 2016, after all 130 completed OT2015 Court events.
-**Edition:** December 12, 2026
+**Last completed October Term:** 2016
+**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
+**Edition:** December 30, 2026
 
 ## Federal Taxation
 
@@ -81,7 +81,7 @@
 
 ##### Whether the identified pre-1991 Title VII settlement payments are excluded from gross income under §104(a)(2)
 
-**Authority of the judgment:** The Sixth Circuit’s exclusion ruling is reversed, 6–3: White, Blackmun, Stevens, Scalia, Kennedy and Souter support reversal; Stone, O’Connor and Thomas oppose it. The identified payments may not be excluded in the refund action. No controlling statutory rationale exists under *Marks*. Blackmun, White, Stevens and Kennedy rely on the old Title VII remedial scheme; Scalia separately construes the statute around physical or mental health; Souter accepts the regulation, recognizes competing tort and contract analogies, rejects making intangible remedies indispensable, and relies on narrow construction of uncertain exclusions. Neither concurrence is established as a logical subset of the plurality’s remedial classification.
+**Authority of the judgment:** The Sixth Circuit’s exclusion ruling is reversed, 6–3: White, Blackmun, Stevens, Scalia, Kennedy and Souter support reversal; Stone-Zsela, O’Connor and Thomas oppose it. The identified payments may not be excluded in the refund action. No controlling statutory rationale exists under *Marks*. Blackmun, White, Stevens and Kennedy rely on the old Title VII remedial scheme; Scalia separately construes the statute around physical or mental health; Souter accepts the regulation, recognizes competing tort and contract analogies, rejects making intangible remedies indispensable, and relies on narrow construction of uncertain exclusions. Neither concurrence is established as a logical subset of the plurality’s remedial classification.
 
 **Limits and questions not reached:** The judgment creates no general remedial-range test, health-injury requirement or discrimination-recovery exclusion. No separate FICA wages issue, punitive-damages classification, ordinary wage settlement, distinct tort allocation, amended statutory regime or Title VII jury-trial question is decided. The settlement establishes no adjudicated discrimination finding. No independently sufficient alternative holding has five votes. Further proceedings must give effect to reversal, without enlarging the recovery or valuation; no tax amount, separate withholding theory or reopening of the settlement is ordered.
 
@@ -121,7 +121,7 @@
 
 **Holding:** For 4 U.S.C. §111, the military retirement benefits at issue are deferred compensation for past service, comparable to exempt Kansas state and local retirement benefits. Continued military status, restrictions and possible recall do not justify taxing the entire military retirement stream while exempting those comparable benefits; the asserted difference must directly relate to and justify the unequal tax treatment.
 
-**Proposition-level authority:** White’s Opinion of the Court, joined by Stone, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas; nine votes control. Stevens and Thomas also concur separately without limiting their joins.
+**Proposition-level authority:** White’s Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas; nine votes control. Stevens and Thomas also concur separately without limiting their joins.
 
 **Material application:** Rank and completed years of service principally determine these payments. Continued military status, discipline, employment restrictions and possible recall do not explain taxing the entire pension stream while exempting comparable state pensions.
 
@@ -147,13 +147,13 @@
 
 **Holding:** The National Firearms Act does not clearly treat the segregated Contender pistol and conversion package, which has genuine lawful pistol and long-rifle uses and has not been assembled as a short-barreled rifle, as making that regulated firearm. Because the same definition carries criminal consequences, the remaining ambiguity is resolved for the manufacturer in this civil refund action as well.
 
-**Proposition-level authority:** Souter's plurality opinion joined by O'Connor, Scalia's concurrence joined by Thomas, and Stone's concurrence expressly share this case-specific construction and uniform residual lenity. These five form an actual majority at this level of generality; no complete opinion controls and no synthetic *Marks* rationale combines their different accounts of the ambiguity.
+**Proposition-level authority:** Souter's plurality opinion joined by O'Connor, Scalia's concurrence joined by Thomas, and Stone-Zsela's concurrence expressly share this case-specific construction and uniform residual lenity. These five form an actual majority at this level of generality; no complete opinion controls and no synthetic *Marks* rationale combines their different accounts of the ambiguity.
 
 **Material application:** Section 5845's rifle definition addresses design, making and intended shoulder firing, while other firearm definitions expressly address combinations of parts. The language and related definitions leave ambiguity for this package's lawful pistol and long-rifle configurations alongside its regulated short-rifle capability.
 
 **Limits and questions not reached:** No complete opinion controls the broader division between permissible and regulated combinations. Actual short-rifle assembly, pure regulated-firearm kits, sham lawful configurations, miscellaneous or incomplete parts, unrelated firearm categories and separate criminal offenses remain unadjudicated. No general intent-to-assemble element, new criminal proof burden, storage protocol or exemption for all parts kits is created. Souter's broader utility taxonomy, Scalia and Thomas's separate shoulder-firing account and Stevens's civil-notice exception remain noncontrolling.
 
-**Operative remedy or transition:** Affirm the Federal Circuit's refund judgment, 5–4, with Stone, O'Connor, Scalia, Souter and Thomas supporting affirmance and White, Blackmun, Stevens and Kennedy opposing. The $200 making tax is not owed on the segregated unassembled unit; no broader injunction or new remand command issues.
+**Operative remedy or transition:** Affirm the Federal Circuit's refund judgment, 5–4, with Stone-Zsela, O'Connor, Scalia, Souter and Thomas supporting affirmance and White, Blackmun, Stevens and Kennedy opposing. The $200 making tax is not owed on the segregated unassembled unit; no broader injunction or new remand command issues.
 
 **Treatment of earlier authority:** *Crandon v. United States*, 494 U.S. 152, supplies one construction of criminally consequential language in civil litigation without changing criminal proof. *United States v. R. L. C.*, March 24, 1992, preserves its adult-Guidelines ceiling without establishing a shared new lenity method or firearms rule. *Marks v. United States*, 430 U.S. 188, supplies no synthesized broader rationale where the exact case-specific proposition already has five express supporters.
 
@@ -161,7 +161,7 @@
 
 **Holding:** The National Firearms Act's references to manufacturing and otherwise producing a firearm are not confined to the final mechanical act of putting its parts together. The Federal Circuit's universal actual-assembly prerequisite is rejected without deciding tax liability for an unpresented pure-parts or sham arrangement.
 
-**Proposition-level authority:** Souter and O'Connor expressly adopt the construction; White's dissent, joined by Blackmun, Stevens and Kennedy, adopts the same predicate; and Stone's concurrence expressly rejects a universal final-assembly requirement while reserving pure-parts and sham liability. These seven directly support the exact proposition across writings. Scalia and Thomas disagree. This is an actual majority proposition, not a *Marks* synthesis or a join in the plurality's broader taxonomy.
+**Proposition-level authority:** Souter and O'Connor expressly adopt the construction; White's dissent, joined by Blackmun, Stevens and Kennedy, adopts the same predicate; and Stone-Zsela's concurrence expressly rejects a universal final-assembly requirement while reserving pure-parts and sham liability. These seven directly support the exact proposition across writings. Scalia and Thomas disagree. This is an actual majority proposition, not a *Marks* synthesis or a join in the plurality's broader taxonomy.
 
 **Material application:** Section 5845(i) separately identifies manufacturing, otherwise producing and putting together. Requiring final assembly for every form of making would deprive the broader production language of work. Production must still meet the enacted definition; regulatory purpose alone does not impose a tax.
 
@@ -1450,7 +1450,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 - Gregory v. Helvering, 293 U.S. 465: applied to retain the requirement of statutory substance; it does not make tax motivation alone disqualifying.
 - Knetsch v. United States, 364 U.S. 361: distinguished because this transaction acquired genuine market rights and an actual return; its treatment of economically empty borrowing remains in force.
-- Frank Lyon Co. v. United States, 435 U.S. 561, 580–584 & n.16: applied to genuine economic rights despite tax planning and to independent review of legal tax characterization with deference to subsidiary historical findings.
+- Frank Lyon Co. v. United States, 435 U.S. 561, 580–584: applied to genuine economic rights despite tax planning and to independent review of legal tax characterization with deference to subsidiary historical findings.
 - Winn-Dixie Stores, Inc. v. Commissioner, decided February 20, 2002: distinguished on its accepted absence of both economic predicates; its preservation of substance scrutiny, enacted tax consequences and transaction-specific assessment remains controlling.
 
 ##### Whether recognition removes the sham-dependent deficiency, negligence penalty and contingent expense request
