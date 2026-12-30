@@ -1,0 +1,3 @@
+### 82. Pavan v. Smith · No. 16-992 · June 26, 2017
+
+Chief Justice Stone-Zsela · neutral petition-stage poll only · final vote to grant. The state high court has entered a final judgment on the preserved Fourteenth Amendment question whether a same-sex spouse must have the same right to a second-parent birth entry that Arkansas gives an opposite-sex spouse. The disposition leaves a live dispute about the entries’ legal effect. The recurring administration of birth records and the apparent tension with the Ohio records mandate in *Obergefell* warrant review now even without a demonstrated split. The unanswered challenge to the assisted-insemination statute can be left outside the grant. No merits, remedy or summary-disposition vote is supplied here.

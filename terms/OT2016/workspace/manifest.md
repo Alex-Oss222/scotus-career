@@ -4,12 +4,12 @@ The [case index](../case-list.md) schedules **83 events on 40 dates** in seven c
 
 ## Scheduled inventory
 
-Rows 1–68 are complete through the first four June 19 decisions. Rows 69–82 remain open for merits review, including summary review where applicable. Row 83 combines petitions and interim applications in one listed MERITS event. The 13 captions ending in ` +` are the grants in [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up). Each is already granted for merits review. Its docket cell identifies the case below and its assigned date schedules review here. The other 70 dates follow the historical calendar. Category, event type and “per curiam” in a caption serve only to schedule the event. They determine no form of decision, participation, division, vote or result.
+All 83 scheduled actions are complete through June 26. Row 83 combines petitions and interim applications in one listed MERITS event. The 13 captions ending in ` +` are the grants in [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up). Each is already granted for merits review. Its docket cell identifies the case below and its assigned date schedules review here. The other 70 dates follow the historical calendar. Category, event type and “per curiam” in a caption serve only to schedule the event. They determine no form of decision, participation, division, vote or result.
 
 **Entering law for every row.** Use the opening law as changed by effective authority before that event date. All rows with the same date form one group and share the baseline preceding it, even across chunks. Apply the group’s decisions together only to later dates. No express same-day dependency is supplied.
 
 - **2017-06-05** spans rows 53–54 in chunk 5 and 55–57 in chunk 6. All five are complete. Preserve the pre-June 5 baseline for all five.
-- **2017-06-19** spans rows 65–68 in chunk 6 and 69–70 in chunk 7. Rows 65–68 are complete. Preserve the pre-June 19 baseline for all six.
+- **2017-06-19** spans rows 65–68 in chunk 6 and 69–70 in chunk 7. All six are complete. Preserve the pre-June 19 baseline for all six.
 
 | Event date | Chunk | Case or matter | Citation or docket | Matter type | Date status or event type | Status | No. | Area of law |
 |---|---|---|---|---|---|---|---:|---|
@@ -81,21 +81,21 @@ Rows 1–68 are complete through the first four June 19 decisions. Rows 69–82 
 | 2017-06-19 | OT_2016CHUNK6 | Bristol-Myers Squibb Co. v. Superior Court of California, San Francisco County | 16-466 | MERITS | Merits decision (historical date) | Completed: bristol-myers-squibb-co-v-superior-court-of-california-san-francisco-county_merits_2017-06-19.md | 66 | Federal courts: specific personal jurisdiction and nonresident claims |
 | 2017-06-19 | OT_2016CHUNK6 | McWilliams v. Dunn | 16-5294 | MERITS | Merits decision (historical date) | Completed: mcwilliams-v-dunn_merits_2017-06-19.md | 67 | Capital habeas: psychiatric assistance |
 | 2017-06-19 | OT_2016CHUNK6 | Packingham v. North Carolina | 15-1194 | MERITS | Merits decision (historical date) | Completed: packingham-v-north-carolina_merits_2017-06-19.md | 68 | First Amendment: online access restrictions |
-| 2017-06-19 | OT_2016CHUNK7 | Ziglar v. Abbasi | 15-1358; 15-1359; 15-1363 | MERITS | Merits decision (historical date) | Open | 69 | Federal remedies: constitutional damages and qualified immunity |
-| 2017-06-19 | OT_2016CHUNK7 | Jenkins v. Hutton (per curiam) | 16-1116 | MERITS | Per curiam decision (historical date) | Open | 70 | Habeas: default and capital eligibility |
-| 2017-06-21 | OT_2016CHUNK7 | Acorda Therapeutics Inc. v. Mylan Pharmaceuticals Inc. + | Fed. Cir. 15-1456, 15-1460; 817 F.3d 755 | MERITS | Merits decision (supplied simulated date) | Open | 71 | Patent procedure: ANDA and specific personal jurisdiction |
-| 2017-06-22 | OT_2016CHUNK7 | Maslenjak v. United States | 16-309 | MERITS | Merits decision (historical date) | Open | 72 | Citizenship: unlawful procurement and criminal materiality |
-| 2017-06-22 | OT_2016CHUNK7 | Turner v. United States | 15-1503; 15-1504 | MERITS | Merits decision (historical date) | Open | 73 | Criminal procedure: cumulative Brady materiality |
-| 2017-06-22 | OT_2016CHUNK7 | Weaver v. Massachusetts | 16-240 | MERITS | Merits decision (historical date) | Open | 74 | Criminal procedure: public-trial violation and ineffective assistance |
-| 2017-06-23 | OT_2016CHUNK7 | Perry v. Merit Systems Protection Board | 16-399 | MERITS | Merits decision (historical date) | Open | 75 | Federal courts: MSPB mixed-case review forum |
-| 2017-06-23 | OT_2016CHUNK7 | Murr v. Wisconsin | 15-214 | MERITS | Merits decision (historical date) | Open | 76 | Takings: relevant parcel and regulatory deprivation |
-| 2017-06-23 | OT_2016CHUNK7 | Jae Lee v. United States | 16-327 | MERITS | Merits decision (historical date) | Open | 77 | Criminal procedure: immigration advice and plea prejudice |
-| 2017-06-26 | OT_2016CHUNK7 | Davila v. Davis | 16-6219 | MERITS | Merits decision (historical date) | Open | 78 | Habeas: default of appellate-assistance claim |
-| 2017-06-26 | OT_2016CHUNK7 | California Public Employees’ Retirement System v. ANZ Securities, Inc. | 16-373 | MERITS | Merits decision (historical date) | Open | 79 | Securities litigation: class filing and repose |
-| 2017-06-26 | OT_2016CHUNK7 | Trinity Lutheran Church of Columbia, Inc. v. Comer | 15-577 | MERITS | Merits decision (historical date) | Open | 80 | Free Exercise: eligibility for secular public improvements |
-| 2017-06-26 | OT_2016CHUNK7 | Hernandez v. Mesa (per curiam) | 15-118 | MERITS | Per curiam decision (historical date) | Open | 81 | Federal remedies: cross-border force and immunity |
-| 2017-06-26 | OT_2016CHUNK7 | Pavan v. Smith (per curiam) | 16-992 | MERITS | Per curiam decision (historical date) | Open | 82 | Marriage equality: marriage-linked birth records |
-| 2017-06-26 | OT_2016CHUNK7 | Trump v. International Refugee Assistance Project (per curiam) | 16-1436 (16A1190); 16-1540 (16A1191) | MERITS | Per curiam interim order; listed MERITS (historical date) | Open | 83 | Immigration and constitutional law: entry policy and interim stays |
+| 2017-06-19 | OT_2016CHUNK7 | Ziglar v. Abbasi | 15-1358; 15-1359; 15-1363 | MERITS | Merits decision (historical date) | Completed: ziglar-v-abbasi_writs_2017-06-19.md | 69 | Federal remedies: constitutional damages and qualified immunity |
+| 2017-06-19 | OT_2016CHUNK7 | Jenkins v. Hutton (per curiam) | 16-1116 | MERITS | Per curiam decision (historical date) | Completed: jenkins-v-hutton_merits_2017-06-19.md | 70 | Habeas: default and capital eligibility |
+| 2017-06-21 | OT_2016CHUNK7 | Acorda Therapeutics Inc. v. Mylan Pharmaceuticals Inc. + | Fed. Cir. 15-1456, 15-1460; 817 F.3d 755 | MERITS | Merits decision (supplied simulated date) | Completed: acorda-therapeutics-inc-v-mylan-pharmaceuticals-inc_merits_2017-06-21.md | 71 | Patent procedure: ANDA and specific personal jurisdiction |
+| 2017-06-22 | OT_2016CHUNK7 | Maslenjak v. United States | 16-309 | MERITS | Merits decision (historical date) | Completed: maslenjak-v-united-states_merits_2017-06-22.md | 72 | Citizenship: unlawful procurement and criminal materiality |
+| 2017-06-22 | OT_2016CHUNK7 | Turner v. United States | 15-1503; 15-1504 | MERITS | Merits decision (historical date) | Completed: turner-v-united-states_merits_2017-06-22.md | 73 | Criminal procedure: cumulative Brady materiality |
+| 2017-06-22 | OT_2016CHUNK7 | Weaver v. Massachusetts | 16-240 | MERITS | Merits decision (historical date) | Completed: weaver-v-massachusetts_merits_2017-06-22.md | 74 | Criminal procedure: public-trial violation and ineffective assistance |
+| 2017-06-23 | OT_2016CHUNK7 | Perry v. Merit Systems Protection Board | 16-399 | MERITS | Merits decision (historical date) | Completed: perry-v-merit-systems-protection-board_merits_2017-06-23.md | 75 | Federal courts: MSPB mixed-case review forum |
+| 2017-06-23 | OT_2016CHUNK7 | Murr v. Wisconsin | 15-214 | MERITS | Merits decision (historical date) | Completed: murr-v-wisconsin_merits_2017-06-23.md | 76 | Takings: relevant parcel and regulatory deprivation |
+| 2017-06-23 | OT_2016CHUNK7 | Jae Lee v. United States | 16-327 | MERITS | Merits decision (historical date) | Completed: jae-lee-v-united-states_merits_2017-06-23.md | 77 | Criminal procedure: immigration advice and plea prejudice |
+| 2017-06-26 | OT_2016CHUNK7 | Davila v. Davis | 16-6219 | MERITS | Merits decision (historical date) | Completed: davila-v-davis_merits_2017-06-26.md | 78 | Habeas: default of appellate-assistance claim |
+| 2017-06-26 | OT_2016CHUNK7 | California Public Employees’ Retirement System v. ANZ Securities, Inc. | 16-373 | MERITS | Merits decision (historical date) | Completed: california-public-employees-retirement-system-v-anz-securities-inc_merits_2017-06-26.md | 79 | Securities litigation: class filing and repose |
+| 2017-06-26 | OT_2016CHUNK7 | Trinity Lutheran Church of Columbia, Inc. v. Comer | 15-577 | MERITS | Merits decision (historical date) | Completed: trinity-lutheran-church-of-columbia-inc-v-comer_merits_2017-06-26.md | 80 | Free Exercise: eligibility for secular public improvements |
+| 2017-06-26 | OT_2016CHUNK7 | Hernandez v. Mesa (per curiam) | 15-118 | MERITS | Per curiam decision (historical date) | Completed: hernandez-v-mesa_merits_2017-06-26.md | 81 | Federal remedies: cross-border force and immunity |
+| 2017-06-26 | OT_2016CHUNK7 | Pavan v. Smith (per curiam) | 16-992 | MERITS | Per curiam decision (historical date) | Completed: pavan-v-smith_merits_2017-06-26.md | 82 | Marriage equality: marriage-linked birth records |
+| 2017-06-26 | OT_2016CHUNK7 | Trump v. International Refugee Assistance Project (per curiam) | 16-1436 (16A1190); 16-1540 (16A1191) | MERITS | Per curiam interim order; listed MERITS (historical date) | Completed: trump-v-international-refugee-assistance-project_review-and-stays_2017-06-26.md | 83 | Immigration and constitutional law: entry policy and interim stays |
 
 ## Unscheduled carryovers
 
@@ -116,6 +116,13 @@ Standing State §4 carries these 12 matters separately. Each remains open at the
 | *Unite Here Local 355 v. Mulhall*, No. 12-99 | The argued writ remains pending under the order for supplemental briefing. | Unscheduled |
 | *City and County of San Francisco v. Sheehan*, No. 13-1412 | Only the officers’ qualified-immunity question on the argued writ remains pending. | Unscheduled |
 
+### Writs granted June 26, 2017
+
+- *Trump v. International Refugee Assistance Project*, No. 16-1436. Review of justiciability, §2(c) under the Establishment Clause and the permissible scope of Maryland’s preliminary injunction. Application 16A1190 decided.
+- *Trump v. Hawaii*, No. 16-1540. Review of justiciability, statutory authority for §§2(c), 6(a) and 6(b) and the scope of Hawaii’s amended preliminary injunction. Application 16A1191 decided.
+
+Expedited briefing and joint argument at the first sitting of October Term 2017. Separate records and judgments. Address continuing injury, June 14 mootness and the memorandum, implementation and expiration by provision, executive reviews and available relief. Each stay runs to disposition of its own writ unless earlier modified or dissolved. Either surviving injunction protects a covered transaction. Implementation turns on the lifting of all applicable restraints to that extent. See the [June 26 order](../records/trump-v-international-refugee-assistance-project_review-and-stays_2017-06-26.md).
+
 ## Flags for Run
 
 ### Participation checks
@@ -127,7 +134,7 @@ Apply Engine §6 at argument or submission and again at decision. No case-specif
 - **18 · Beckles** (2017-03-06). Kagan did not participate at either milestone. The earlier attorney listing in No. 09-5482 concerns this sentence. Both participation findings are case-specific.
 - **32 · The Gillette Co. v. Franchise Tax Board** (2017-04-17). Justice Kruger took no part at submission or decision. The S206587 register names her as participating at the state court and shows pre-oath calendar orders of September 3 and 16, 2015.
 - **66 · Bristol-Myers Squibb** (2017-06-19). Justice Kruger participated at both milestones. S221038 was granted before state service. During her service the docket shows briefing and application orders without an established individual role. Calendaring followed the federal oath.
-- **69 · Ziglar v. Abbasi** (2017-06-19). Establish participation separately for Justices Sotomayor and Kagan. Their historical nonparticipation supplies no finding or reason here.
+- **69 · Ziglar v. Abbasi** (2017-06-19). Sotomayor and Kagan participated on January 18 and June 19. The two remaining panel members decided the appeal argued in 2008 after Sotomayor left the court. The present petitions concern a later pleading. Kagan’s tenure as Solicitor General overlapped the litigation without an established personal role. Both sat on the same judgment in *Turkmen*.
 
 ### Checks in event-date order
 
@@ -143,9 +150,9 @@ Reconcile each later matter against the effective decisions and verified procedu
 - **48 · Mendez** (2017-05-30). Check *White* (9) if immunity matters. Distinguish an officer’s immunity from causation for separate conduct preceding force.
 - **57 · North Carolina v. Covington** (2017-06-05). The Court vacated the November supplemental order in No. 16-1023. Its stay expired. The appeal from the August judgment, No. 16-649, remained pending with no effective mandate and has no scheduled inventory event. Track its mandate separately when determining any replacement relief.
 - **65 · Matal** (2017-06-19). *Mech* (16) applies to the school’s own acknowledgments. The registration decision addresses privately selected and used marks.
-- **66 · Bristol-Myers Squibb** (2017-06-19). The nonresident claims lack the required connection to California. Any remaining general jurisdiction question depends on preservation and the rule in *BNSF* (49). Check both decisions before *Acorda*.
-- **69 · Ziglar v. Abbasi** (2017-06-19). All three writs concern the Second Circuit judgment already reviewed in *Turkmen v. Hasty* on 2016-06-22. Reconcile their scope, posture and the effect of that judgment with the [OT2015 Decision Record](../../OT2015/records/turkmen-v-hasty_merits_2016-06-22.md) before proceeding. Keep this event on the calendar.
-- **71 · Acorda** (2017-06-21). Apply any intervening controlling rule on specific jurisdiction from *Bristol-Myers Squibb* (66) within its scope. Check *BNSF* (49) on general jurisdiction and *TC Heartland* (46) on patent venue separately. Verify intervening proceedings in both appeals.
-- **78 · Davila** (2017-06-26). Distinguish the appeal from an original habeas denial from the reopening motion in *Buck* (15).
-- **81 · Hernandez** (2017-06-26). Start with *Turkmen*. Check whether *Ziglar* (69) supplied an intervening holding on the damages remedy. Keep domestic custody distinct from cross-border force. Assess fair warning as of June 7, 2010.
-- **83 · Trump** (2017-06-26). Refresh both petitions and stay applications through the event, including the coordinated Hawaii matter and any overlapping relief. Address review and interim relief separately under Engine §10.
+- **66 · Bristol-Myers Squibb** (2017-06-19). The nonresident claims lack the required connection to California. Any remaining general jurisdiction question depends on preservation and the rule in *BNSF* (49). Both decisions informed *Acorda*.
+- **69 · Ziglar v. Abbasi** (2017-06-19). All three writs dismissed. The [June 2016 mandate](../../OT2015/records/turkmen-v-hasty_merits_2016-06-22.md) continues to govern the same judgment. The conspiracy defense remains distinct.
+- **71 · Acorda** (2017-06-21). *Bristol-Myers Squibb* applied on claim connection. *BNSF* and *TC Heartland* concern distinct questions. The two patent proceedings and separate appeals continue on their own records.
+- **78 · Davila** (2017-06-26). The certificate concerns the original habeas denial. *Buck* concerned reopening.
+- **81 · Hernandez** (2017-06-26). No intervening change from *Ziglar*. Direct civilian apprehension across the border presents distinct questions under *Turkmen* and *Wilkie*. Notice turns on the law of June 7, 2010.
+- **83 · Trump** (2017-06-26). Both petitions granted. Both referred applications resolved with separate signed explanations and certifications. The June 19 amendment and subsequent visa developments enter the order. The two writs remain pending as described above.
