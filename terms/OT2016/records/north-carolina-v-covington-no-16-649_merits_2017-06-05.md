@@ -39,9 +39,13 @@ The August judgment stands as to 26 districts. House Districts 43 and 107 return
 
 **North Carolina v. Covington, No. 16-649** · October Term 2016 · Submitted on the papers · Decided 2017-06-05.
 
-North Carolina appeals directly from a three-judge District Court in the Middle District of North Carolina. Voters challenged 28 state legislative districts drawn in 2011, nine for the Senate and nineteen for the House. On August 11, 2016, the court found that race predominated in every challenged district and that the State’s Voting Rights Act justifications failed. Its August 15 judgment permitted the November 2016 election under those lines and prohibited their later use.
+Direct appeal from the Middle District of North Carolina.
 
-The questions are whether the State operated a binding racial allocation that materially determined each challenged district, whether the State justified that classification and what relief follows for each district.
+North Carolina drew the challenged House and Senate districts in 2011. On August 11, 2016, a three-judge District Court found that race predominated in all 28 districts and rejected the State’s justifications under §§2 and 5 of the Voting Rights Act. Its August 15 judgment allowed the November 8 election to proceed and enjoined later use of the lines. The State appealed on September 13. The separate November 29 order concerning accelerated elections is before the Court in No. 16-1023.
+
+1. In which districts did officials use the racial composition of identifiable communities to decide who could enter, who had to leave or who could remain?
+2. Where that classification occurred, did North Carolina have strong local grounds for the particular choices it made to protect minority electoral opportunity?
+3. How may a court correct the proven violations while safeguarding voters’ practical ability to elect representatives of their choice?
 
 ## Participation
 
@@ -53,72 +57,128 @@ The judgment is affirmed as to 26 districts and vacated and remanded as to House
 
 ## Judgment & Remedy
 
-| Districts | Disposition and vote | Supporting | Opposing |
-|---|---|---|---|
-| Senate Districts 4, 5, 14, 20, 21, 28, 32, 38 and 40 | Affirmed, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
-| House Districts 5, 7, 12, 21, 24, 29, 31, 32, 33, 38, 42, 48, 57, 58, 60, 99 and 102 | Affirmed, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
-| House Districts 43 and 107 | Vacated and remanded for classification findings, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
+**The Court affirms the invalidation of 26 districts. North Carolina may not conduct another election under those lines. The Court vacates the invalidations of House Districts 43 and 107 and remands those two districts alone for findings on racial classification. No challenged district is upheld on the merits.**
 
-Justices Kennedy and Thomas would affirm as to Districts 43 and 107 and concur in the judgment returning them.
+| 2011 state legislative districts | Disposition | Vote |
+|---|---|---|
+| Senate 4, 5, 14, 20, 21, 28, 32, 38 and 40 | All nine unconstitutional. Injunction against future use affirmed. | 5–4 |
+| House 5, 7, 12, 21, 24, 29, 31, 32, 33, 38, 42, 48, 57, 58, 60, 99 and 102 | All seventeen unconstitutional. Injunction against future use affirmed. | 5–4 |
+| House 43 and 107 | Vacate and remand for classification findings. The rejection of the State’s existing defenses stands. | 5–4 |
+
+**For the judgment** · Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Kagan and Kruger.  
+**Dissenting** · Justices Ginsburg, Breyer, Roberts and Sotomayor.
 
 ## Opinion Topology
 
-| Writing | Author | Joined by | Scope |
-|---|---|---|---|
-| Opinion of the Court | Stone-Zsela | All Justices in Part I. Kagan and Kruger in all parts. Kennedy and Thomas in Parts II–IV and VI | Parts I–IV and VI are the opinion of the Court. |
-| Part V, House Districts 43 and 107 | Stone-Zsela | Kagan and Kruger | Opinion of three Justices. The judgment has five votes. |
-| Concurrence, and concurrence in the judgment as to Part V | Kennedy | Thomas | Would affirm all 28 districts. |
-| Concurrence | Thomas | None | The statutory defense. |
-| Dissent | Ginsburg | Breyer, Roberts and Sotomayor | Would reverse as to all 28 districts. |
+STONE-ZSELA, C. J., delivered the opinion of the Court except as to Part V. KENNEDY, J., filed a concurrence and concurred in the judgment as to the two remands, joined by THOMAS, J. THOMAS, J., also filed a concurrence. GINSBURG, J., filed a dissent, joined by BREYER, ROBERTS and SOTOMAYOR, JJ.
+
+| Part | Justices joining | Authority |
+|---|---|---|
+| I. Jurisdiction, claim and review | All nine | Unanimous |
+| II. The classification inquiry | Stone-Zsela, Kennedy, Thomas, Kagan, Kruger | Controlling, five votes |
+| III. Electoral opportunity and strict scrutiny | Same five | Controlling, five votes |
+| IV. The 26 invalidations | Same five | Controlling, five votes |
+| V. Why the evidence in H43 and H107 needs further findings | Stone-Zsela, Kagan, Kruger | Plurality reasoning, three votes |
+| VI. Relief and mandate | Stone-Zsela, Kennedy, Thomas, Kagan, Kruger | Controlling, five votes |
+
+Kennedy and Thomas would invalidate all 28 districts. They accept the limited remand as their alternative disposition and join its operative directions. The factual assessment in Part V has three votes. The order returning those two districts and limiting the proceedings below has five.
 
 ## Holdings
 
-Chief Justice Stone-Zsela delivers the opinion of the Court. All nine Justices join Part I. Justices Kagan and Kruger join Parts II–VI. Justices Kennedy and Thomas join Parts II–IV and VI. Part V is the opinion of three Justices.
+A community may elect its preferred representative for years because an earlier legislature drew a district in which its votes could matter. It would be a serious mistake to take that record of success as proof that the community no longer needs protection. It would be an equally serious mistake to assume, without examining those elections, that the community needs a prescribed percentage of residents of one race.
 
-### I. Direct review and the record
+North Carolina asks whether it must disregard race when it draws a map. It need not. The Voting Rights Act can require close attention to race, to the history of discrimination and to the way elections actually work. The question is how the State used that information when it decided which citizens would share a representative.
 
-The Court has direct jurisdiction under 28 U.S.C. §§2284 and 1253. Voters assigned to the challenged districts contest their own assignments, and new lines can redress them. Findings of fact are reviewed for clear error and the constitutional standard independently.
+In twenty-six districts the evidence identifies the choices a binding racial requirement took away. The State failed to explain why protecting the electorate required those choices. We sustain the injunction against future use of those lines. In two districts we direct further findings. Nothing in this judgment orders the State to dismantle a functioning majority-Black district merely because Black voters constitute a majority.
 
-This appeal differs from *Bethune-Hill*. There the trial court had not resolved the relevant factual questions or completed strict scrutiny for eleven districts. Here the trial court examined predominance and rejected the State’s justifications in all 28. A district that satisfies the classification standard on this record needs no return for strict scrutiny.
+### I. Jurisdiction, the claim tried and appellate review
 
-### II. The classification inquiry, district by district
+**A. Personal stake and direct appeal.** The stipulations establish resident plaintiffs in each challenged district. The voters challenge their own assignments. New lines can redress that injury. The injunction binds the officials seeking review, and the completed election does not moot a prohibition against future use. The three-judge court properly sat under 28 U.S.C. §2284. Direct review lies under §1253.
 
-**Which choice did the racial instruction take away?** In Virginia District 63 it compelled a transfer. In Virginia District 71 it foreclosed retention. In *Cooper*, the trial findings established both the constraint and its application to actual populations. A court may infer the same link from maps, testimony and the course of drafting. An admission identifying each street or a second complete plan is unnecessary.
+**B. Prior litigation.** Under 28 U.S.C. §1738, the State receives the preclusive effect North Carolina law gives the prior judgment. The State failed to establish the relationship between these voters and the *Dickson* litigants needed to bind them. Common interests alone do not fill that evidentiary gap. Trial opinion nn. 8–9.
 
-The voters must show by a preponderance that an allocation operated as binding, that officials used identifiable areas as proxies to select residents by race, and that the choice materially shaped their district. A personal claim requires a connection to the voter’s own electorate. The parties stipulated to resident plaintiffs across all 28 districts. The State did not establish the relationship to the *Dickson* litigants needed to bind these voters. The theory reviewed here is the assignment actually challenged. No separate packing claim is necessary or decided. See trial opinion nn. 8–9.
+**C. Claim preserved.** The parties tried the instructions to the mapmaker, their operation in particular communities and the State’s justification for the resulting lines. The Court decides the constitutional significance of those assignments. The plaintiffs have not obtained a judgment that the plan intentionally diluted votes or independently violated §2. The State invoked the Voting Rights Act to defend its choices. That distinction controls the burdens of proof.
 
-The trial panel’s findings of intent, conduct and geography receive clear-error review. Whether those findings satisfy that rule is a legal question. Where the trial panel found predominance but left a material inference unresolved, this Court does not decide contested facts in the first instance.
+**D. Review.** We review findings about instructions, boundary choices, electoral conditions and credibility for clear error. We decide independently whether the supported findings establish a classification and whether the State has justified it. The same evidence may answer several questions. A finding answering one question does not automatically answer the others.
 
-**Common evidence.** The chairs required proposed alternatives to respect their majority target. The mapmaker drew the proposed voting-rights districts early and preserved the racial floor as he adjusted county groupings. The legislature’s failure to reach every statewide numerical ambition does not disprove the constraint it placed on a district once selected. Twenty-seven challenged districts were drawn above half. Senate 32 followed a different instruction. The shared evidence establishes the policy. The individual entries explain where it controlled a choice. See trial opinion pp. 32–55, especially 38–41 and n. 19.
+### II. When racial consideration becomes a personal classification
 
-A racial classification can operate below a numerical majority. Racial purpose alone remains insufficient, as *Perry* held for District 25.
+#### A. The controlling rule
 
-### III. Why the established classifications fail strict scrutiny
+A voter establishes a personal racial classification by proving, by a preponderance of the evidence, that officials treated a racial allocation as binding, used the racial composition of identifiable geographic areas to select residents for inclusion or exclusion, and thereby materially shaped that voter’s electorate.
 
-The State deserves latitude to protect functioning districts. Its strongest objection is that prior electoral success may itself have depended on deliberate coalition building. Removing every consideration of race could put minority electoral opportunity at risk. A second objection concerns numbers. Falling short of the statewide aspiration for majority districts in each chamber tends to show some flexibility. Neither argument answers why a specific population transfer had to satisfy a racial floor once a district was designated.
+The assignment itself then requires justification. A voter need not wait for electoral defeat, loss of service or a later act by a representative. If the proof shows only racial awareness, a demographic objective or predominant racial motivation, the initial showing remains incomplete.
 
-**Section 2.** Assume compliance is compelling. *Bartlett*, *Valdespino* and *Cooper* permit attention to dependable crossover voting. The State needed strong contemporaneous grounds to anticipate a local violation and a close fit between that risk and the choices made. It did not need to establish that only one lawful map existed. The panel examined the prior litigation, expert reports, polarization evidence and election history. The central omission was the connection between the local evidence, likely usual defeat of Black voters’ preferred candidates under feasible alternatives, and the challenged racial allocation. Proof of different voting preferences does not by itself establish likely defeat. See pp. 128–153.
+#### B. Evaluate the whole record
 
-| Local electoral evidence | Legal consequence |
+Ask **which choice the racial instruction took away**. An instruction can compel the transfer of a community, as in Virginia District 63, or foreclose its retention, as in Virginia District 71. The same constraint can operate through a succession of smaller decisions across several precincts.
+
+Consider contemporaneous directions, draft maps, alternatives actually rejected, testimony, demographic patterns and the reasons officials gave for choosing particular boundaries. Test the competing explanations, including population equality, county groupings, incumbent residences, political objectives and communities of interest. No admission about each street, bizarre shape, departure from traditional criteria or competing statewide map is indispensable.
+
+Common evidence can establish the instruction. Its material operation must be established for each challenged electorate. One transfer can supply proof in both the sending and receiving districts if the record connects the choice to both. A county total alone cannot do so.
+
+#### C. Application to the common record
+
+The legislative chairs instructed mapmakers to seek majority-Black districts and conditioned consideration of proposed alternatives on racial criteria. Thomas Hofeller drew the proposed voting-rights districts early and maintained the majority requirement as he adjusted county groupings. The State’s failure to attain every statewide numerical ambition weighs against treating the statewide count as absolute. It does not negate the separate minimum applied within designated districts.
+
+Twenty-seven challenged districts exceeded half. Senate 32 followed a different instruction. Its history illustrates why a percentage cannot resolve the constitutional question. Trial opinion pp. 32–55, 73–79.
+
+### III. Protection of minority electoral opportunity and strict scrutiny
+
+#### A. What the State may protect
+
+A legislature may preserve a functioning electoral opportunity, restore an opportunity impaired by discrimination and comply with applicable voting-rights obligations. A majority-Black district may be necessary in one community, unnecessary in another and insufficient in a third. Where local voting patterns establish the need for a majority, federal law may require the State to provide one.
+
+The choice of representative belongs to the voters. A candidate’s race does not establish whom Black voters prefer. The number of Black officeholders cannot tell us alone whether those voters can nominate and elect the candidates they choose. Nor does a successful incumbent establish that their opportunity will survive the next contested election.
+
+The plaintiffs left House Districts 23 and 27 unchallenged. Both were majority-Black districts following county lines. Their presence illustrates the limited reach of today’s decision. We express no judgment on the validity of either. Trial opinion pp. 164–65.
+
+#### B. The totality of local circumstances
+
+Ask how the challenged lines work, how the prior electorate worked, and what would likely happen under practicable lawful configurations. Consider the evidence available when the State acted. A reliable assessment may include the following.
+
+| Question | Relevant evidence |
 |---|---|
-| S4, S14, S20, S28, S38, S40 and H5, H12, H21, H29, H31, H42, H48 | Black candidates won the benchmark seats at every general election from 2004 through 2010 below 50% BVAP. Candidate race does not establish voter preference. The history called for an explanation of what would change. The State failed to supply it. |
-| S5 and S21 | Losses offered the clearest evidence for concern, but the State failed to translate them into a district-specific forecast of usual defeat. |
-| S32 | Incumbent race was substituted for evidence about whom voters preferred. Concern about a complaint or a competing map could not justify the redesign. |
-| H7, H24, H32, H33, H38, H43, H57, H58, H60, H99, H102, H107 | Some former districts already had majorities and others changed location substantially. Do not assume the old number identifies the same electorate. The panel’s finding of inadequate local evidence stands independently of any inference of repeated electoral success. |
+| Whom do voters prefer? | Contested primaries, runoffs and general elections, including contests involving candidates of different races. Distinguish a voter preference from a candidate’s identity. |
+| When is that choice effective? | Registration, eligibility, turnout, cohesion, opposing bloc voting and the consistency of crossover or coalition support. Identify the stage at which the contest is effectively decided. |
+| What explains the observed results? | Incumbency, unopposed elections, unusually weak opposition, changing demographics, historical discrimination and continuing barriers to participation. |
+| What would the line change? | Communities joined or separated, feasible county groupings, population requirements, the voters transferred and the likely effect of each realistic alternative. |
+| How reliable is the comparison? | Check geographic continuity across renumbered districts, compare like elections and explain uncertainty. One exceptional victory or defeat cannot carry a general conclusion unaided. |
 
-**Section 5.** Preclearance remains in force. S14, S32, S38, S40, H29, H31, H33, H38, H99, H102 and H107 contained no covered county or part of one. For the other 17 districts, the State did not demonstrate why the challenged selection was reasonably necessary to preserve practical ability to elect against the lawful benchmark. Hoke’s coverage deserved attention in S21. It did not dictate the Cumberland precinct cuts. Existing opportunity in Guilford did not automatically require a third numerical majority. Obtaining preclearance is distinct from proving constitutional justification. See pp. 154–160 and nn. 56–57.
+These considerations guide judgment. They are neither a scorecard nor mandatory findings on every subject in every case. Courts should identify the evidence that matters locally and explain why it supports or undermines the claimed need. A State need not commission a particular statistical study, exhaust every map or prove future liability with certainty.
 
-Virginia District 75 illustrates the kind of local evidence four Justices credited, including contested elections, turnout and voter eligibility. Its eight votes for judgment did not create a majority rule approving a percentage. No comparable justification carries the State’s burden for the established classifications here.
+#### C. What strict scrutiny requires
 
-### IV. The districts in which the judgment is affirmed
+Once the voters establish a classification, the State bears the burden of showing a compelling interest and narrow tailoring. We assume that compliance with the applicable provisions of the Voting Rights Act is compelling. The State must have a strong basis in evidence for reasonably anticipating the statutory harm and must explain the fit between that harm and the racial condition it imposed. The State may choose among lawful, effective means. A percentage cannot supply its own justification.
 
-BVAP means the Black share of the voting-age population in the enacted district. It is descriptive and never decides the case. Page references are to the trial opinion of August 11, 2016. Each invalidation also incorporates the analysis of §§2 and 5 in Part III.
+**Section 2.** Evaluate whether the local evidence gave reasonable grounds to anticipate dilution without the challenged choices. The governing inquiry includes feasible and geographically compact electoral capacity, political cohesion, opposing bloc voting ordinarily sufficient to defeat the protected group’s preferred candidates, and unequal electoral opportunity under the totality of circumstances. Under *Valdespino* and *Bartlett*, dependable crossover support may establish capacity below half. A theoretical coalition or occasional success will not suffice. The State must show that its prediction was well grounded. It may act before a violation occurs.
 
-#### A. Senate · Nine districts
+**Section 5.** In covered territory, compare practical ability to elect against the lawful benchmark. Identify the opportunity at risk and explain why the challenged allocation reasonably protected it. Maintaining yesterday’s racial percentage cannot substitute for that comparison. Conversely, a fall in the percentage does not necessarily diminish effective opportunity. Preclearance does not dispose of the separate constitutional challenge.
+
+#### D. Why the defenses fail here
+
+North Carolina’s strongest argument is that earlier electoral success may have depended upon deliberate efforts to construct effective coalition districts. We accept that possibility. The State was entitled to investigate what would happen if those arrangements changed. The missing evidence is the connection between the particular local risk it anticipated and the selection of the particular communities before us.
+
+| Districts | Evidence and conclusion under §2 |
+|---|---|
+| S4, S14, S20, S28, S38, S40, H5, H12, H21, H29, H31, H42, H48 | Black candidates won each benchmark seat in every general election from 2004 through 2010 below 50% Black voting-age population. That history required inquiry into voter preferences and whether support would endure. North Carolina did not establish why a binding majority was necessary. |
+| S5 and S21 | Actual losses gave the State reason for concern. The evidence did not explain why opposing bloc voting would ordinarily defeat preferred candidates under feasible alternatives. |
+| S32 | Officials excluded a white incumbent without establishing whether she was herself Black voters’ preferred candidate. An outside group’s proposed percentage supplied no substitute for that inquiry. |
+| H7, H24, H32, H33, H38, H43, H57, H58, H60, H99, H102, H107 | Several former seats already had majorities or changed location substantially. We do not infer performance from a reused number. The panel’s examination of the reports, prior litigation and local elections supports its finding that the State failed to establish the need for the allocations defended here. |
+
+Eleven districts included no territory covered by §5 in 2011. They were S14, S32, S38, S40, H29, H31, H33, H38, H99, H102 and H107. For the other seventeen, the State failed to connect its chosen threshold to a demonstrated risk of diminished electoral ability. Hoke County’s coverage warranted investigation. It did not by itself explain the Cumberland precinct cuts. The existing opportunity in Guilford did not by itself require a third numerical majority. Trial opinion pp. 128–60, especially nn. 53 and 56–57.
+
+Four Justices found Virginia’s local evidence in District 75 sufficient in *Bethune-Hill*. They considered contested elections, turnout and eligibility. Four others affirmed without reaching justification. The evidentiary comparison is instructive. The eight votes for judgment established no safe harbor at 55% or any other figure.
+
+### IV. The 26 unconstitutional districts
+
+We affirm each of the following invalidations. For each district the assignment evidence below establishes the classification, and the applicable analysis in Part III defeats the justification. S denotes Senate and H denotes House. BVAP means the Black share of the voting-age population in the enacted district. The percentage identifies the result of the drawing process. It does not establish liability.
+
+#### A. Senate · Nine invalidations
 
 **S4 · Northeast and Rocky Mount · 52.75% BVAP**
 
-The old district used whole counties and was near half at 49.70%. Population growth needs could explain adding residents. They do not account for how officials divided Nash and Wilson. The line followed Black population concentrations across both counties, included about 52% of Rocky Mount’s residents but 84.26% of its Black voting-age residents, and assigned 82.2% of Black adults in the two split precincts to S4. The same configuration had already appeared on the preliminary voting-rights map. The repeated pattern across boundaries tips this close case toward invalidation. Trial op. 55–57.
+The earlier district used whole counties and had a Black voting-age share of 49.70%. The population deficit explains the need for additional residents. It leaves unexplained how officials divided Nash and Wilson. The line followed Black population concentrations across both counties, included about 52% of Rocky Mount’s residents but 84.26% of its Black voting-age residents, and assigned 82.2% of Black adults in the two split precincts to S4. The same configuration had already appeared on the preliminary voting-rights map. These repeated choices along county, city and precinct boundaries establish that the minimum determined which communities entered S4. Trial op. 55–57.
 
 **S5 · Eastern North Carolina · 51.97%**
 
@@ -134,25 +194,25 @@ Hofeller linked the threshold to splitting 35 of 49 precincts in the Durham port
 
 **S21 · Cumberland and Hoke · 51.53%**
 
-Adding all of Hoke County required adjustments in Cumberland. Hofeller explained that the racial floor dictated the division of precincts there. Officials divided 33 of 41 in the Cumberland portion. The record includes election losses and a genuine §5 concern about Hoke. The State did not connect those concerns to likely ordinary defeat or explain why preserving the prior ability to elect required this particular allocation. Trial op. 67–70, 145–46, 154–60.
+Adding all of Hoke County required adjustments in Cumberland. Hofeller explained that the racial floor dictated the division of precincts there. Officials divided 33 of 41 in the Cumberland portion. The record includes election losses and a genuine §5 concern about Hoke. The State did not show that an opposing bloc would usually defeat the preferred candidate or explain why preserving electoral opportunity required these particular divisions. Trial op. 67–70, 145–46, 154–60.
 
 **S28 · Guilford · 56.49%**
 
-The district was short 13,673 people. It emerged with 30,773 more Black residents and 12,508 fewer white residents. The extension from Greensboro into High Point and Hofeller’s explanation of the 15 precinct divisions connect the population choices to the racial instruction. Exceeding the floor by several points does not erase the constraint that directed the choices. Trial op. 70–73, especially p. 71 for the enacted percentage.
+The district needed 13,673 additional residents. It emerged with 30,773 more Black residents and 12,508 fewer white residents. The extension from Greensboro into High Point and Hofeller’s explanation of the 15 precinct divisions connect the population choices to the racial instruction. Exceeding the floor by several points does not erase the constraint that directed the choices. Trial op. 70–73, especially p. 71 for the enacted percentage.
 
 **S32 · Forsyth · 42.53%**
 
-The former district was 42.52%. The decisive comparison is between the June draft at 39.32% and the enacted plan at 42.53%. Rucho and Hofeller described revising the draft to exceed an outside proposal of 41.95%. Split precincts rose from one to 43. Officials restored only part of Precinct 908 and expressly kept Senator Linda Garrou’s home out because she was white and had defeated Black challengers. The wider pattern of neighborhood selection establishes the injury to the district’s voters without deciding whether one incumbent’s exclusion alone suffices. The State never established that Garrou was opposed by Black voters as a group. Forsyth was outside §5 coverage. Trial op. 73–79, 146 n. 53, 154 n. 56, 157 n. 57.
+The former district was 42.52%. The decisive comparison is between the June draft at 39.32% and the enacted plan at 42.53%. Rucho and Hofeller described revising the draft to exceed an outside proposal of 41.95%. Split precincts rose from one to 43. Officials restored only part of Precinct 908 and expressly kept Senator Linda Garrou’s home out because she was white and had defeated Black challengers. The wider pattern of neighborhood selection establishes the injury to the district’s voters without deciding whether one incumbent’s exclusion alone suffices. The State failed to investigate whether Garrou was herself the candidate Black voters preferred. Forsyth was outside §5 coverage. Trial op. 73–79, 146 n. 53, 154 n. 56, 157 n. 57.
 
 **S38 · Mecklenburg · 52.51%**
 
-S38 improved on five of eight compactness measures. That is meaningful evidence for the State. The panel nevertheless credited neighborhood-level testimony and mapping identifying Black communities selected and white communities cut away in constructing the two Charlotte seats. S38 was drawn first with its companion, divided eight precincts and retained the prescribed majority while losing population. The classification rests on evidence about the actual boundaries, not the pair’s combined racial share. Trial op. 79–84 and voters’ motion, App. 7a.
+S38 improved on five of eight compactness measures. That is meaningful evidence for the State. The panel nevertheless credited neighborhood-level testimony and mapping identifying Black communities selected and white communities cut away in constructing the two Charlotte seats. S38 was drawn first with its companion, divided eight precincts and retained the prescribed majority while losing population. The evidence identifies the selected neighborhoods along S38’s own boundaries. Trial op. 79–84 and voters’ motion, App. 7a.
 
 **S40 · Mecklenburg · 51.84%**
 
 The former district was 35.43% BVAP. Population growth required a substantial reduction, yet the revised district gained Black residents as it lost white residents. Officials split 16 precincts and curved around the downtown section left in S37. Clodfelter’s neighborhood testimony and the density map help distinguish a compelled selection from the unavoidable division of Charlotte among several senators. Trial op. 79–84 and voters’ motion, App. 1a–3a, 7a.
 
-#### B. House · Seventeen districts
+#### B. House · Seventeen invalidations
 
 **H5 · Pasquotank and Elizabeth City · 54.17%**
 
@@ -160,7 +220,7 @@ Representative Lewis explained that he divided both Pasquotank County and Elizab
 
 **H7 · Nash and Franklin · 50.67%**
 
-The old district number covered different territory, making a simple comparison misleading. Lewis explained that race determined the H7/H25 boundary. Officials split 22 precincts and assigned 83.1% of the Black voting-age residents of those precincts to H7. The division of Rocky Mount corroborates that testimony. Trial op. 88–92.
+The old H7 covered different territory, making a comparison by district number unreliable. Lewis explained that race determined the H7/H25 boundary. Officials split 22 precincts and assigned 83.1% of the Black voting-age residents of those precincts to H7. The division of Rocky Mount corroborates that testimony. Trial op. 88–92.
 
 **H12 · Craven, Lenoir and Greene · 50.60%**
 
@@ -204,7 +264,7 @@ The county grouping required an above-average population. The panel identified m
 
 **H57 · Guilford · 50.69%**
 
-The new seat moved from west of downtown Greensboro to the northeast with little overlap. The panel found that communities were released from H58 and H60 to make a third majority seat. Yvonne Johnson identified the extension reaching Sedalia. The transfer finding and a particular receiving community establish more than a renumbering or changing demographics. Trial op. 120–24.
+The district moved from west of downtown Greensboro to the northeast with little overlap. The panel found that communities were released from H58 and H60 to make a third majority seat. Yvonne Johnson identified the extension reaching Sedalia. The transfers and the extension into Sedalia identify the communities officials selected to secure the third majority. Trial op. 120–24.
 
 **H58 · Guilford · 51.11%**
 
@@ -216,60 +276,104 @@ In addition to the compulsory transfer to H57, H60 joined Black population conce
 
 **H99 · Mecklenburg · 54.65%**
 
-The most irregular side lies against H103, the only majority-white district bordering H99. That boundary splits precincts and tracks racial concentrations. The old district numbers are unreliable geographic comparisons. The identifiable H99/H103 choices and density evidence connect the instruction to this seat. Trial op. 124–28.
+The most irregular part of H99’s boundary lies against H103, its only majority-white neighbor. That boundary splits precincts and tracks racial concentrations. The old district numbers are unreliable geographic comparisons. The identifiable H99/H103 choices and density evidence connect the instruction to this seat. Trial op. 124–28.
 
 **H102 · Mecklenburg · 53.53%**
 
 H102’s northeastern projection cuts precincts along H88. The southwestern projection does likewise against H92. Both neighboring seats had much lower Black shares. The density map corroborates the direction of selection on two distinct edges. The 13 split precincts reinforce that evidence. Trial op. 124–28.
 
-### V. House Districts 43 and 107
+### V. The two unresolved districts
 
-**H43 · Cumberland · 51.45%**
+*Chief Justice Stone-Zsela, joined by Justices Kagan and Kruger.*
 
-The former district was 54.69% BVAP and needed 28,637 residents. Its share fell as officials added residents and created H42. Fifteen of 21 precincts were split, and the map identifies extensions toward Black population concentrations. But the principal assignment totals combine H42 and H43. The explanation for removing Fort Bragg concerns H42. An already-majority district could remain above half after substantial ordinary growth. The panel should identify which additions or exclusions in H43 the minimum controlled, particularly in Fayetteville, while accounting for the population deficit. Trial op. 112–15, n. 38 and Third Joint Stipulation ¶¶331–45.
+**H43 · Cumberland · 51.45% BVAP.** The prior district stood at 54.69% and needed 28,637 more people. Adding residents could have reduced its share while leaving a majority. The division of 15 of 21 precincts and extensions toward Black population centers warrant close examination. The principal Fayetteville figures combine H42 and H43. The State’s explanation for removing Fort Bragg identifies a choice in H42. For H43 the panel must identify which additions or exclusions the minimum controlled, accounting for the population deficit. Trial opinion pp. 112–15, n. 38 and Third Joint Stipulation ¶¶331–45.
 
-**H107 · Mecklenburg · 52.52%**
+**H107 · Mecklenburg · 52.52% BVAP.** The district extends from downtown Charlotte toward Cabarrus County and splits nine precincts. Most neighbors were themselves majority-Black. The panel acknowledged that its density map was less informative here. The combined Charlotte figures cover five seats, including two outside the case. Determine how officials allocated the divided precincts along H107’s borders and whether the racial condition materially controlled those choices. Trial opinion pp. 124–28, especially p. 127 n. 43 and Third Joint Stipulation ¶¶431–42.
 
-The arch from downtown Charlotte toward Cabarrus County and nine precinct splits support inquiry. Most neighboring districts were themselves majority-Black. The trial court expressly qualified the clarity of the density map for H107 in footnote 43. The combined Charlotte figures cover five majority seats, including two outside the challenge. Require findings identifying the disputed assignments across H107’s own borders and whether the floor materially controlled them. The evidence does not compel either a finding for the State or immediate invalidation. Trial op. 124–28, especially p. 127 n. 43 and Third Joint Stipulation ¶¶431–42.
+The distinction from Guilford is important. There the panel identified the districts that surrendered communities, the district that received them and the objective that compelled the transfers. The remaining uncertainty in H43 and H107 concerns the assignments themselves. Our limited return permits the trial court to resolve it.
 
-### VI. Relief
+### VI. Relief and mandate
 
-Proceed promptly with the 26 established violations. Permit timely state correction and limit adjoining changes to those needed for a lawful plan. A line may need to move to cure a neighboring violation even if the remaining claim fails. Preserve applicable preclearance requirements. No election result is set aside by this merits disposition. Under No. 16-1023, special elections, truncated terms and exceptions to residency requirements each require their own equitable justification.
+*Opinion of the Court, five Justices.*
+
+#### A. Matters closed and matters open
+
+| Issue | Direction to the three-judge court |
+|---|---|
+| The 26 districts in Part IV | The invalidations are final. Enforce the prohibition on future use and proceed promptly with correction. Do not reopen classification or the State’s defenses. |
+| H43 and H107 | Vacate the two invalidations. Preserve supported subsidiary findings, including racial predominance, and the rejection of the State’s existing statutory defenses. Determine classification separately for each district. |
+| Record on remand | Begin with the trial record. Permit focused submissions and any additional findings needed to decide the open issue fairly. Do not retry the defenses to the 2011 lines. |
+| If voters establish classification | The existing defenses have failed. Enjoin future use of the affected district. |
+| If proof fails or remains evenly balanced | Enter judgment for North Carolina on the assignment claim in that district. Its boundary may still require adjustment to cure a neighboring violation. |
+| New maps | Determine whether the remedy cures the established classifications. A genuinely new assignment must be evaluated on its own record under the applicable law. |
+
+#### B. Preserve lawful electoral opportunity
+
+**Nothing in this judgment requires North Carolina to reduce the Black population of a district, to eliminate a majority-Black seat or to abandon a community’s effective electoral opportunity. Nothing permits the State to perpetuate an unlawful assignment by invoking the value of representation in the abstract.**
+
+The legislature may draw a lawful majority-Black district in the same region as a district invalidated today. Where the evidence and applicable law require that opportunity, it must provide it. Where dependable crossover voting preserves equal opportunity below half, the Constitution imposes no duty to raise the percentage. Equally, it imposes no duty to drive the percentage below half. The Constitution and the Voting Rights Act protect the voters’ choice of representative. They guarantee neither a particular officeholder nor a fixed partisan or racial distribution of seats.
+
+The court should test a proposed cure against the evidence of how the affected communities vote. Consider, for example, a proposal that exchanges precincts with similar minority population counts but substantially different participation in the primary that usually decides the seat. The percentages may barely change while the practical opportunity to elect changes materially. *Texas v. United States*, concerning Texas House District 117, illustrates why that evidence can matter. A difference in turnout calls for an explanation of its effect under the applicable law. It does not alone establish a violation.
+
+#### C. Review the proposed cure under the correct law
+
+1. **Identify the defect and the correction.** Explain what choice the racial rule controlled, how the replacement cures it and why any changes outside the affected districts are necessary. Common evidence may support a coordinated remedy where the boundaries are interdependent.
+2. **Examine realistic alternatives.** Where the record identifies a material risk to electoral opportunity, compare how the affected communities could nominate and elect candidates under the proposed lines and workable alternatives. Address credible evidence of polarization, turnout, reliable crossover support and changing local conditions. No statewide seat count can answer the district-specific question.
+3. **Respect the statutory burdens.** A party asserting an independent §2 dilution claim bears the applicable burden, including the totality inquiry. A covered jurisdiction seeking §5 clearance must establish the absence of prohibited purpose and the preservation of practical electoral ability against the lawful benchmark. Do not assume that an invalidated configuration fixes that benchmark. Obtain required clearance for covered state choices before use, including state choices incorporated into a federal decree. The remedial panel cannot grant substantive preclearance by approving a plan.
+4. **Keep the proceedings within their lawful scope.** The panel must ensure an effective remedy for the violations before it. It may not convert this mandate into a general review of unrelated districts, adjudicate untried claims without proper presentation and an opportunity to respond, or impose a numerical guarantee in the name of protecting representation.
+
+#### D. Timing, geography and the separate election order
+
+Allow timely legislative correction or other lawful state action first. Set a reasonable schedule and retain jurisdiction to secure a lawful plan in time for the next affected election. Proceed with the 26 established violations while resolving H43 and H107. If timely state correction fails, provide effective judicial relief. Confine compulsory changes to the violations and adjoining adjustments necessary to cure them.
+
+The November 2016 election stands. The separate disposition in *North Carolina v. Covington*, No. 16-1023, vacates the November 29 supplemental injunction. Today’s merits ruling does not reinstate it. Any special election, shortened term or displacement of the residency requirement requires a distinct equitable justification. Identify the injury that would persist until a regular election, the benefit of earlier relief, the alternatives, and the evidence of burdens on voters, candidates and public administration. Common findings may justify coordinated relief when they explain the need throughout the affected area.
+
+**The judgment is affirmed in part and vacated in part, and the case is remanded for proceedings consistent with this opinion.**
 
 ## Precedent Treatment
 
-- *Bethune-Hill v. Virginia State Board of Elections*, Parts II–IV, governs classification in each of the 28 districts. District 75’s justification is distinguished because no North Carolina district has a comparable local showing.
-- *Cooper v. Harris* is applied to the requirement that each statutory defense rest on local conditions.
-- *League of United Latin American Citizens v. Perry*, Part IV on District 25, continues to hold that racial objectives alone are insufficient.
-- *Bartlett v. Strickland* and *Valdespino* permit attention to dependable crossover voting below a numerical majority.
-- *Shelby County v. Holder* leaves preclearance in force for covered territory.
-- *Alabama Legislative Black Caucus v. Alabama* requires proof for each district.
+| Authority | Treatment |
+|---|---|
+| *Shaw*, *Johnson v. Miller*, *Cano* and *Perry*, Part IV | A racial objective alone remains insufficient. Apply the personal-classification inquiry as refined in *Bethune-Hill*. |
+| *Bethune-Hill*, Parts II–IV | Apply compulsory transfer and foreclosed retention to individual districts. Preserve the limited authority of the four-Justice justification opinion concerning Virginia 75. |
+| *Cooper v. Harris* | Apply the same classification and justification inquiries to state legislative seats. Decide both steps when the findings suffice. |
+| *Valdespino* and *Bartlett* | Recognize dependable crossover support as evidence of practical capacity. Assess cohesion, opposing bloc voting and totality separately. |
+| *Texas v. United States*, *Alabama Legislative Black Caucus* and *Shelby County* | Preserve functional protection against retrogression in covered jurisdictions. Preserve the distinct elements and burdens for a properly presented intentional-packing claim. |
+| *Easley* and *Whole Woman’s Health* | Confine the judgment to claims fairly presented and tried. |
+| *Growe*, *Reynolds*, *Purcell* and *Covington*, No. 16-1023 | Protect timely state correction. Assess the need for exceptional election relief independently. |
 
 ## Law After Decision
 
-- A racial classification can operate in a district below a numerical majority.
-- An otherwise available configuration cannot be rejected through an unjustified binding racial requirement.
-- Excluding an existing community to reach a racial figure classifies its residents.
-- Interdependent racial transfers can injure the voters of several districts.
-- Collective evidence must establish the necessary connection to each challenged district.
+**Classification.** Identify the affected electorate and the decision that a binding racial requirement controlled. Voters must prove by a preponderance that officials used the racial makeup of identifiable areas to select residents in a way that materially shaped their district. A classification can operate above or below half. Common evidence may establish the instruction. Connect its operation to each district. Neither proof of a lost election nor an alternative statewide map is required.
+
+**Opportunity and justification.** The State may consider race to understand and protect electoral opportunity. Once a classification is proved, the State must justify it under strict scrutiny. Evaluate the actual risk to voters’ ability to nominate and elect their preferred candidates under the applicable statute, the totality of relevant local conditions and the fit of the challenged choices. Neither a racial percentage nor the identity of an elected official establishes electoral opportunity by itself. Prior success may show that an existing protection works. Examine whether that success would endure under realistic alternatives.
+
+**Distinct claims.** An assignment claim, an intentional-packing claim, a §2 results claim and a §5 preclearance proceeding have separate elements and burdens. Do not require proof of discriminatory purpose for a §2 results claim. On a preserved intentional-packing claim, apply *Alabama*’s material impairment, lawful comparison, causation, discriminatory-purpose and same-decision rules. Evidence relevant to more than one theory does not establish that every theory was tried.
+
+**Disposition and remedy.** Decide settled issues on the existing findings. Return only material questions the trial court has yet to resolve. Cure each proven violation without imposing a demographic ceiling, quota or guaranteed seat count. Protect practical electoral opportunity under the applicable law. A remedial plan may retain or create majority-minority districts. The invalidation of a map supplies no automatic authority for a special election.
 
 ## Separate Writings
 
-**Justice Kennedy, joined by Justice Thomas, concurring and concurring in the judgment in part.** They join Parts I–IV and VI. Race predominated in all 28 districts and the State justified none of those assignments. In their view that is enough, and they would affirm as to Districts 43 and 107 as well. Because no disposition of those two districts would otherwise command a majority, they concur in the judgment returning them.
+**Justice Kennedy, joined by Justice Thomas, concurring and concurring in the judgment in part.**
 
-**Justice Thomas, concurring.** He joins the analysis of electoral performance and fit on the assumption that the Court’s broader reading of §2 governs. He retains his view that §2 protects access to registration, casting and counting votes and does not authorize courts to allocate districts.
+We join Parts I–IV and VI. The classifications identified in Part IV require constitutional justification, and the State failed to supply it. We would also sustain the invalidations of H43 and H107. When a State places racial considerations above ordinary districting criteria in assigning citizens to a common electorate, we would require justification without a further showing that the particular assignment rule was binding. The District Court made the pertinent findings as to all 28 districts. We nevertheless join the judgment returning the two remaining districts for decision under the Court’s rule. We do not join Part V.
 
-**Justice Ginsburg, joined by Justices Breyer, Roberts and Sotomayor, dissenting.** They join Part I and would reverse as to all 28 districts. As in *Bethune-Hill* and *Cooper*, they would hold that *Perry* and *Easley* require a distinct personal legal status or impairment. The force of a racial instruction shows motive. It does not show that any resident was excluded or given an inferior vote.
+**Justice Thomas, concurring.**
+
+I join Justice Kennedy. I also join the Court’s assessment of the State’s evidence on the assumption that the Court’s construction of §2 governs. I retain my view that §2 protects equal access to registration, voting and the counting of ballots and does not authorize courts to allocate legislative seats. The State’s reliance on the broader construction fails even on its own terms.
+
+**Justice Ginsburg, joined by Justices Breyer, Roberts and Sotomayor, dissenting.**
+
+We join Part I. We agree that a functioning district may owe its success to deliberate attention to the circumstances of minority voters. We also agree that a racial count cannot establish what those voters can accomplish at the polls. Our disagreement concerns the injury the Court finds when the legislature chooses one territorial line over another.
+
+The majority can identify a neighborhood whose racial makeup mattered decisively. Every resident of that neighborhood nevertheless enters the same district on the same terms. In our view, *Perry* requires proof of a personal legal classification or an independent impairment of civic participation. The force of the mapmaker’s instruction does not, without more, establish either. The trial record may support grave concerns about concentrated voting power. The parties did not try a separate claim of intentional dilution. *Easley* does not permit us to supply it now.
+
+The remedial safeguards answer an important question about what happens after a finding of liability. They do not resolve our disagreement about the predicate for that finding. We would reverse as to all 28 districts on the claim tried.
 
 ## Procedure After Action
 
-The judgment against future use of the 26 districts identified above is affirmed. The corresponding portions of the judgment for H43 and H107 are vacated, and the case is remanded. Preserve supported subsidiary findings, including racial predominance, and the rejection of the State’s existing §§2 and 5 justifications. On remand the three-judge court shall determine separately for each of those two districts whether the plaintiffs have proved an operative classification. It shall begin with the trial record and permit focused submissions or additional findings only as necessary for a fair resolution of that issue.
-
-- **H43.** Examine the particular Fayetteville and Cumberland assignments, the 28,637-person deficit, the treatment of split precincts and the density evidence specific to H43. Identify whether the racial requirement foreclosed a material population choice. Do not impute H42’s Fort Bragg rationale.
-- **H107.** Examine the portions of the nine split precincts selected, including choices between neighboring majority-Black seats. Determine whether preserving a prescribed allocation materially dictated those selections. Do not infer that result from the five Charlotte seats together.
-
-If a classification is established on the theory tried, the existing statutory defenses fail and the district must be enjoined. If the evidence remains evenly balanced or the voters otherwise fail their burden, enter judgment for North Carolina on the assignment claim in that district. No second trial of the already adjudicated defenses is authorized.
+The judgment is affirmed in part and vacated in part, and the case is remanded for proceedings consistent with this opinion.
 
 ## Source Notes
 
-*Covington v. North Carolina*, 316 F.R.D. 117 (M.D.N.C. 2016), ECF 123, trial opinion 32–55, 55–128, 128–167 and nn. 8–9, 19, 37–38, 43, 56–57. Third Joint Stipulation ¶¶331–45, 431–42. Trial transcript II, 195:13–23. Voters’ proposed findings ¶¶224–39, 266–74. Voters’ motion to affirm, App. 1a–8a. Jurisdictional statement 27–35. U.S. Const., Amdt. 14, §1. 28 U.S.C. §§1253, 2284. Voting Rights Act §§2, 5.
+*Covington v. North Carolina*, three-judge District Court opinion, August 11, 2016, 316 F.R.D. 117, ECF 123. The page references in Part IV use the opinion’s original pagination. See pp. 32–55 for shared instructions, 55–128 for district findings, 128–160 for statutory defenses and 160–167 for the remedy and limits of the decision. State’s jurisdictional statement, particularly pp. 27–35. Voters’ motion to affirm, App. 1a–8a. State’s reply. Voters’ proposed findings and exhibits, ECF 113, ¶¶224–39 and 266–74. These are party submissions. The panel’s findings govern. State’s May 24 supplemental brief and voters’ May 31 response.

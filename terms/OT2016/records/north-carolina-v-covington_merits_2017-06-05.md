@@ -141,7 +141,7 @@ None.
 
 ## Procedure After Action
 
-The case returns to the three-judge court subject to the mandate in No. 16-649 on the appeal from the August judgment.
+In No. 16-649, decided today, the Court affirms the invalidation of 26 districts and returns House Districts 43 and 107 for limited findings. That judgment governs liability. We unanimously vacate the November 29 supplemental order in full. Its map deadline, shortened terms, residency exception and special-election schedule do not revive. The three-judge court shall proceed promptly under the merits mandate. It may order earlier elections on a fresh showing that the benefits of timely relief warrant the specific interference with the ordinary electoral calendar and state rules. It may coordinate relief where common evidence establishes the need across affected districts.
 
 ## Source Notes
 
