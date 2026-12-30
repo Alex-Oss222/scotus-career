@@ -103,7 +103,7 @@ Reviewing authority independently under *Griggs*, the Court concludes that the S
 
 ### When a court may accelerate an election
 
-A court shortening elected terms or displacing candidate qualifications must explain why the proved continuing injury warrants each change where imposed. It must weigh the benefit of earlier correction against practical alternatives and supported burdens on representation, voters, candidates and state operations.
+A court shortening elected terms or displacing candidate qualifications must explain why the proved continuing injury warrants each change where imposed. Common findings may justify coordinated relief. It must weigh the benefit of earlier correction against practical alternatives and supported burdens on representation, voters, candidates and state operations.
 
 Even assuming liability, the panel abused its discretion. *Reynolds* requires attention to timing, administration and ordinary equitable considerations. *Hampton County* illustrates the need for a separate remedial judgment even after a violation. *Purcell* informs the assessment of evidence and timing here while the standards governing final relief control.
 
