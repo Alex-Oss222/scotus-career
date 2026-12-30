@@ -5,7 +5,8 @@
 | Effective date | Case or matter | Event | Posture after event |
 | --- | --- | --- | --- |
 | June 5, 2017 | Kokesh v. Securities and Exchange Commission, No. 16-529 | Vacated in part and remanded | The Tenth Circuit resumes proceedings on the monetary award. |
-| June 5, 2017 | North Carolina v. Covington, No. 16-1023 | Supplemental injunction summarily vacated and case remanded | The three-judge court proceeds subject to the disposition of the appeal in No. 16-649. |
+| June 5, 2017 | North Carolina v. Covington, No. 16-1023 | Supplemental injunction summarily vacated and case remanded | The three-judge court proceeds subject to the mandate in No. 16-649. |
+| June 5, 2017 | North Carolina v. Covington, No. 16-649 | Affirmed as to 26 districts, vacated and remanded as to House Districts 43 and 107 | The District Court makes classification findings for the two districts while correction of the 26 proceeds. |
 | June 5, 2017 | Town of Chester v. Laroe Estates, Inc., No. 16-605 | Vacated and remanded | The Second Circuit resumes proceedings on Laroe’s motion to intervene. |
 | June 8, 2017 | North Jersey Media Group Inc. v. United States, 3d Cir. 16-2431; 836 F.3d 421 | Affirmed | The access litigation over this demand is concluded. |
 | June 12, 2017 | Henson v. Santander Consumer USA Inc., No. 16-349 | Affirmed | The dismissal ends the federal claims presented. |
@@ -170,11 +171,168 @@ A reserved election schedule may remain with a three-judge court during direct r
 
 #### Mandate, Remedy, and Stage
 
-The stay of the November 29 order expires. August’s prohibition on subsequent use of the lines remains subject to the separate appeal and any applicable stay. The District Court must follow the mandate in No. 16-649. If the sole predicate falls, compulsory redistricting and special-election proceedings end. For any surviving violation the court must assess current conditions and the need for relief district by district, allow timely lawful state correction first and secure effective relief at the earliest lawful opportunity.
+The stay of the November 29 order expires. August’s prohibition on subsequent use of the lines remains subject to the mandate in No. 16-649 and any applicable stay. The District Court must follow the mandate in No. 16-649. If the sole predicate falls, compulsory redistricting and special-election proceedings end. For any surviving violation the court must assess current conditions and the need for relief district by district, allow timely lawful state correction first and secure effective relief at the earliest lawful opportunity.
 
-The case returns to the three-judge court subject to the disposition of the pending appeal from the August judgment.
+The case returns to the three-judge court subject to the mandate in No. 16-649 on the appeal from the August judgment.
 
 **End of entry: North Carolina v. Covington, Summary disposition, June 5, 2017.**
+
+---
+
+### North Carolina v. Covington, No. 16-649
+
+Merits decision, June 5, 2017
+
+#### Chronology and Posture
+
+**North Carolina v. Covington, No. 16-649** · October Term 2016 · Submitted on the papers · Decided 2017-06-05.
+
+North Carolina appeals directly from a three-judge District Court in the Middle District of North Carolina. Voters challenged 28 state legislative districts drawn in 2011, nine for the Senate and nineteen for the House. On August 11, 2016, the court found that race predominated in every challenged district and that the State’s Voting Rights Act justifications failed. Its August 15 judgment permitted the November 2016 election under those lines and prohibited their later use.
+
+The questions are whether the State operated a binding racial allocation that materially determined each challenged district, whether the State justified that classification and what relief follows for each district.
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger participated at submission and decision.
+
+#### Judgment
+
+**The judgment is affirmed as to 26 districts and vacated and remanded as to House Districts 43 and 107.**
+
+| Districts | Disposition and vote | Supporting | Opposing |
+|---|---|---|---|
+| Senate Districts 4, 5, 14, 20, 21, 28, 32, 38 and 40 | Affirmed, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
+| House Districts 5, 7, 12, 21, 24, 29, 31, 32, 33, 38, 42, 48, 57, 58, 60, 99 and 102 | Affirmed, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
+| House Districts 43 and 107 | Vacated and remanded for classification findings, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
+
+Justices Kennedy and Thomas would affirm as to Districts 43 and 107 and concur in the judgment returning them.
+
+#### Opinion Topology
+
+| Writing | Author | Joined by | Scope |
+|---|---|---|---|
+| Opinion of the Court | Stone-Zsela | All Justices in Part I. Kagan and Kruger in all parts. Kennedy and Thomas in Parts II–IV and VI | Parts I–IV and VI are the opinion of the Court. |
+| Part V, House Districts 43 and 107 | Stone-Zsela | Kagan and Kruger | Opinion of three Justices. The judgment has five votes. |
+| Concurrence, and concurrence in the judgment as to Part V | Kennedy | Thomas | Would affirm all 28 districts. |
+| Concurrence | Thomas | None | The statutory defense. |
+| Dissent | Ginsburg | Breyer, Roberts and Sotomayor | Would reverse as to all 28 districts. |
+
+#### Opinion of Chief Justice Stone-Zsela
+
+Chief Justice Stone-Zsela delivers the opinion of the Court. All nine Justices join Part I. Justices Kagan and Kruger join Parts II–VI. Justices Kennedy and Thomas join Parts II–IV and VI. Part V is the opinion of three Justices.
+
+##### I. Direct review and the record
+
+The Court has direct jurisdiction under 28 U.S.C. §§2284 and 1253. Voters assigned to the challenged districts contest their own assignments, and new lines can redress them. Findings of fact are reviewed for clear error and the constitutional standard independently.
+
+This appeal differs from *Bethune-Hill*. There the trial court had not resolved the relevant factual questions or completed strict scrutiny for eleven districts. Here the trial court examined predominance and rejected the State’s justifications in all 28. A district that satisfies the classification standard on this record needs no return for strict scrutiny.
+
+##### II. The classification inquiry, district by district
+
+A voter establishes an operative racial classification by proving that officials treated a racial allocation as binding, used the racial composition of identifiable areas as a proxy for the residents they sought to include or exclude and thereby materially determined the composition of that voter’s district. The legislature generally treated its racial population threshold as nonnegotiable, and the mapmaker divided precincts and adjusted boundaries to reach it. A statewide instruction cannot carry the burden in every district by itself. The proof must connect the practice to the voter’s own district.
+
+A racial classification can operate below a numerical majority. Racial purpose alone remains insufficient, as *Perry* held for District 25.
+
+##### III. Justification
+
+The State must show a compelling interest and narrow tailoring. Assuming compliance with the Voting Rights Act is compelling, the State needs strong local evidence giving it good reason to believe that its particular allocation was needed.
+
+**Section 2.** Black candidates were elected in thirteen benchmark districts below a numerical majority in every election from 2004 through 2010. A candidate’s race alone cannot establish voter preference. That history nevertheless required the legislature to investigate whether actual electoral opportunity was threatened. *Bartlett* and *Cooper* make that investigation necessary. The State did not show why its allocations were reasonably needed. Its concern that abandoning effective coalition districts could reduce minority representation is serious, but it supplies no substitute for that showing.
+
+**Section 5.** Eleven challenged districts contain no territory covered by §5, which therefore cannot justify them. For the other seventeen the State failed to connect existing electoral opportunity to the racial requirements it employed. *Shelby County* leaves preclearance in force. Preclearance does not permit a State to construct racial majorities mechanically.
+
+No district has a justification comparable to the local showing four Justices accepted for Virginia’s District 75.
+
+##### IV. The districts in which the judgment is affirmed
+
+###### A. Senate districts
+
+| District | Black voting-age share | Principal evidence |
+|---|---|---|
+| 4 | 52.75% | Racial selection across Nash, Wilson and Rocky Mount |
+| 5 | 51.97% | About 38,000 Black residents added and 38,000 fewer white residents |
+| 14 | 51.28% | The mapmaker tied 29 precinct divisions to the racial requirement |
+| 20 | 51.04% | Selective inclusion and exclusion of Durham neighborhoods |
+| 21 | 51.53% | 33 of 41 Cumberland precincts divided to hold the racial target |
+| 28 | 56.49% | Deliberate population exchanges and 15 racial precinct divisions |
+| 32 | 42.53% | Explicit racial exclusion of the incumbent and reconstruction of the electorate |
+| 38 | 52.51% | Selection of Charlotte neighborhoods despite improved compactness |
+| 40 | 51.84% | Deliberate racial selection across Charlotte precincts |
+
+**Senate District 32.** The district never reached a Black voting-age majority. The previous district stood at 42.52%, the initial 2011 proposal at 39.32% and the alternative submitted by AFRAM at 41.95%. The enacted district reached 42.53%. The legislature redesigned it to exceed the alternative’s percentage. Split precincts rose from one to 43, neighborhoods were removed and added and Senator Linda Garrou was deliberately excluded. Senator Rucho acknowledged that Garrou’s race and past victories over Black challengers informed the exclusion. The legislature had not established whether Garrou was the candidate Black voters preferred. It assumed that her race determined whether she could represent their political preferences. The allocation classified voters by race below a numerical majority.
+
+###### B. House districts
+
+| District | Black voting-age share | Principal evidence |
+|---|---|---|
+| 5 | 54.17% | Express admission that Elizabeth City was divided to reach the threshold |
+| 7 | 50.67% | Racial boundary between Districts 7 and 25 |
+| 12 | 50.60% | More compact alternatives rejected for missing the threshold |
+| 21 | 51.90% | Pender territory replaced with Duplin territory to reach a racial majority |
+| 24 | 57.33% | A whole-county alternative meeting the population requirement rejected |
+| 29 | 51.34% | Black and white portions of individual precincts separated |
+| 31 | 51.81% | Specific testimony on racial separation in Precinct 30-1 |
+| 32 | 50.45% | Selective racial division of Granville County and Oxford |
+| 33 | 51.42% | Racial division of Raleigh neighborhoods and precincts |
+| 38 | 51.37% | Individualized evidence of racial selection in Wake County |
+| 42 | 52.56% | Fort Bragg removed to reach a racial majority |
+| 48 | 51.27% | Alternatives meeting the population requirement sacrificed to the target |
+| 57 | 50.69% | Deliberate creation of a third majority-Black Guilford district |
+| 58 | 51.11% | Compelled population transfers to establish District 57 |
+| 60 | 51.36% | Racial population transfers and selective geographic connections |
+| 99 | 54.65% | Racial boundary selection against District 103 |
+| 102 | 53.53% | Racially selective boundaries against Districts 88 and 92 |
+
+**District 24.** Wilson County already held the population needed for its own district, but its Black voting-age share was 38.19%. The mapmaker explained why the whole-county configuration was unavailable under the racial requirement. The enacted district instead joined selected portions of Wilson and Greenville. An otherwise available configuration was foreclosed because its residents failed a predetermined allocation, as with Virginia’s District 71.
+
+**District 42.** The district was about 11,000 residents short of its required population. The legislature nevertheless removed Fort Bragg, and the State’s own preclearance submission tied the removal to achieving a majority-Black district. The exclusion of an existing community for its effect on a racial figure is an operative classification.
+
+**Districts 57, 58 and 60.** Guilford County had two majority-Black House districts and the legislature wanted three. Meeting that objective required lowering the Black share of Districts 58 and 60 so that additional Black communities could be assigned to District 57. As with Virginia’s District 63, a transfer made to serve another district still classifies the residents of the district losing them.
+
+##### V. House Districts 43 and 107
+
+**District 43.** Fifteen of 21 precincts were divided, the boundaries reached into concentrations of Black residents and Districts 42 and 43 together took a disproportionate share of Fayetteville’s Black voting-age population. District 43 already had a Black voting-age majority of 54.69%, was underpopulated by 28,637 residents and fell to 51.45%. Much of the strongest evidence concerned the two districts together, and the Fort Bragg explanation concerned District 42. On remand the District Court must determine which communities were included or excluded because of the racial floor, which available population adjustments the floor foreclosed, whether it independently controlled District 43’s assignments and how much of the configuration the population deficit explains.
+
+**District 107.** The district had nine split precincts and an arch running from downtown Charlotte toward Cabarrus County. Many neighboring districts were majority-Black. The trial court acknowledged in footnote 43 that the racial density map was less clear for District 107 than for Districts 99 and 102, and the Charlotte figures combined five majority-Black districts, two of which were not challenged. On remand the court must identify the assignment decisions the racial requirement controlled.
+
+The findings of predominance and of insufficient justification are preserved. If an operative classification is established, the district is invalid. If it is not established, or the evidence is evenly balanced, judgment goes to North Carolina because the voters carry the initial burden. Neither side may relitigate the statutory defenses already decided.
+
+##### VI. Relief
+
+The prohibition on further use of the 26 districts stands. The legislature must have a timely opportunity to correct the violations, with such adjustments to neighboring districts as are necessary. The two remaining districts do not delay that correction. Invalidating these districts does not by itself require special elections. Under *North Carolina v. Covington*, No. 16-1023, the District Court must separately justify any accelerated election, shortened term or displaced residency requirement.
+
+#### Precedent Treatment
+
+- *Bethune-Hill v. Virginia State Board of Elections*, Parts II–IV, governs classification in each of the 28 districts. District 75’s justification is distinguished because no North Carolina district has a comparable local showing.
+- *Cooper v. Harris* is applied to the requirement that each statutory defense rest on local conditions.
+- *League of United Latin American Citizens v. Perry*, Part IV on District 25, continues to hold that racial objectives alone are insufficient.
+- *Bartlett v. Strickland* requires attention to practical crossover capacity below a numerical majority.
+- *Shelby County v. Holder* leaves preclearance in force for covered territory.
+- *Alabama Legislative Black Caucus v. Alabama* requires proof for each district.
+
+#### Current Law
+
+- A racial classification can operate in a district below a numerical majority.
+- An otherwise available configuration cannot be rejected through an unjustified binding racial requirement.
+- Excluding an existing community to reach a racial figure classifies its residents.
+- Interdependent racial transfers can injure the voters of several districts.
+- Collective evidence must establish the necessary connection to each challenged district.
+
+#### Separate Positions Relevant to the Decision
+
+**Justice Kennedy, joined by Justice Thomas, concurring and concurring in the judgment in part.** They join Parts I–IV and VI. Race predominated in all 28 districts and the State justified none of those assignments. In their view that is enough, and they would affirm as to Districts 43 and 107 as well. Because no disposition of those two districts would otherwise command a majority, they concur in the judgment returning them.
+
+**Justice Thomas, concurring.** He joins the analysis of electoral performance and fit on the assumption that the Court’s broader reading of §2 governs. He retains his view that §2 protects access to registration, casting and counting votes and does not authorize courts to allocate districts.
+
+**Justice Ginsburg, joined by Justices Breyer, Roberts and Sotomayor, dissenting.** They join Part I and would reverse as to all 28 districts. As in *Bethune-Hill* and *Cooper*, they would hold that *Perry* and *Easley* require a distinct personal legal status or impairment. The force of a racial instruction shows motive. It does not show that any resident was excluded or given an inferior vote.
+
+#### Mandate, Remedy, and Stage
+
+The judgment is affirmed as to Senate Districts 4, 5, 14, 20, 21, 28, 32, 38 and 40 and House Districts 5, 7, 12, 21, 24, 29, 31, 32, 33, 38, 42, 48, 57, 58, 60, 99 and 102. It is vacated as to House Districts 43 and 107, and the case is remanded for classification findings on the existing record. The District Court should permit the legislature to correct the affirmed violations without awaiting those findings.
+
+#### Source Notes
+
+*Covington v. North Carolina*, 316 F.R.D. 117 (M.D.N.C. 2016), slip opinion at 55–128 and n. 43. August 15, 2016 judgment, No. 1:15-cv-399. U.S. Const., Amdt. 14, §1. 28 U.S.C. §§1253, 2284. Voting Rights Act §§2, 5.
+
+**End of entry: North Carolina v. Covington, Merits decision, June 5, 2017.**
 
 ---
 
@@ -748,6 +906,8 @@ Merits decision, June 15, 2017
 
 #### Chronology and Posture
 
+**Ohio Democratic Party v. Husted, 6th Cir. 16-3561; 834 F.3d 620** · October Term 2016 · Decided 2017-06-15.
+
 Submitted on full merits briefing.
 
 On certiorari to the Sixth Circuit, the Court reviews prospective relief against Ohio Senate Bill 238. The law reduced early voting from 35 to 29 days and eliminated Golden Week, the six days when voters could register and vote in a single visit. The questions are whether Ohio justified the burdens under the Equal Protection Clause and whether disproportionate reliance by Black voters established less opportunity under §2 of the Voting Rights Act given remaining options and comparable registration and turnout.
@@ -758,58 +918,86 @@ Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Robert
 
 #### Judgment
 
-| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
+**The judgment is affirmed as to equal protection, vacated as to §2 of the Voting Rights Act and remanded.**
+
+| **Judgment component** | **Disposition and vote** | **Supporting Justices** | **Opposing Justices** | **Remedy or remand** |
 | --- | --- | --- | --- | --- |
 | Equal protection | Affirmed, 8–1 | Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Sotomayor, Kagan, Kruger | Ginsburg | The Sixth Circuit’s rejection of the constitutional claim stands. |
-| Voting Rights Act §2 | Vacated and remanded, 7–2 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan, Kruger | Thomas, Roberts | The Sixth Circuit must review the District Court’s causal determination, the totality of circumstances, remaining preserved objections and any necessary relief. |
+| Voting Rights Act §2 | Vacated and remanded, 7–2 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan, Kruger | Thomas, Roberts | Comparative disadvantage established. Review limited to causation under the totality of circumstances, consistent preserved objections and any necessary relief. |
 
 #### Opinion Topology
 
 STONE-ZSELA, C. J., delivered the opinion of the Court. GINSBURG, J., and ROBERTS, J., filed opinions concurring in part and dissenting in part.
 
-| Writing | Author | Joined by | Relationship to judgment | Scope joined |
+| **Writing** | **Author** | **Joined by** | **Relationship to judgment** | **Scope joined** |
 | --- | --- | --- | --- | --- |
 | Opinion of the Court | Stone-Zsela | Kennedy, Breyer, Sotomayor, Kagan and Kruger | Affirm on equal protection, vacate and remand on §2 | Entire opinion |
 | Concurrence in part and dissent in part | Ginsburg | — | Would reverse on equal protection and direct relief. Joins the §2 disposition. | Joins Parts I and III of the Court’s opinion |
 | Concurrence in part and dissent in part | Roberts | Thomas | Would affirm on §2 as well as equal protection | Both join Parts I and II of the Court’s opinion |
 
-#### Controlling Propositions and Authority
+#### Opinion of Chief Justice Stone-Zsela
 
 Part I controls by nine votes, Part II by eight and all of Part III by seven.
 
-##### I. Review of the trial record
+##### I. The question before the Court
 
-A continuing request for access to future elections remains live after the election that occasioned suit. On review under 28 U.S.C. §1254(1), courts assess the governing rules and legal sufficiency independently while respecting findings of fact and permissible factual inferences unless clearly erroneous.
+A voter who succeeds in casting a ballot may have lost wages to do so. The ballot tells us that the voter participated. It tells us little about what participation required.
 
-Ohio’s calendar continues to govern the conduct challenged here. Under Rule 52(a), as illustrated by *Cooper*, an appellate court may test whether the facts found establish the legal claim. It may not displace a permissible inference after trial simply because the evidence also supports another reading.
+For six days Ohio permitted citizens to register and vote in one visit. Senate Bill 238 ended that overlap. The statute left voters several ways to complete both tasks. Our first question is how much more difficult the change made participation for the citizens who depended on that visit. Our second is whether the change imposed an unequal cost on Black voters under circumstances that bring it within §2 of the Voting Rights Act.
 
-##### II. Ohio’s remaining calendar and administrative interests
+We hold that Ohio justified the burden shown here under the Equal Protection Clause. We also hold that the voters established a comparative disadvantage under §2. The Court of Appeals ended its inquiry at that point and consequently did not review the District Court’s finding concerning the causes of that disadvantage. We return that question to it.
 
-Ohio’s shorter period and separation of registration from voting impose an ordinary burden on this record. Actual relief from concurrent administrative work justifies that burden under the Equal Protection Clause.
+The election that occasioned this litigation has passed. Ohio continues to administer the challenged calendar, and prospective relief remains available. The controversy is live. We exercise jurisdiction under 28 U.S.C. §1254(1).
 
-*Anderson* and *Burdick* require weighing the combined burden across the usable system against the State’s precise interests and the extent to which they require the restriction. Under *Cartwright*, severe burdens require narrow tailoring to a compelling interest. A substantial burden, even short of exclusion, requires a demonstrated substantial relationship to an important objective. Important regulatory interests ordinarily suffice for reasonable, nondiscriminatory administration imposing an ordinary burden.
+Under Rule 52(a), the trial judge’s findings about voters’ circumstances, the operation of election offices and the inferences reasonably drawn from the evidence stand unless clearly erroneous. As *Cooper v. Harris* illustrates, an appellate court may decide independently what the law requires and whether the facts found satisfy it. A second permissible reading of the evidence does not entitle that court to substitute its findings for those of the judge who heard the witnesses.
 
-The trial judge found a burden greater than minimal but less than significant, falling disproportionately on Black voters. Losing six days and the single visit can cost wages, transportation and child care. The inquiry must account for those who face all these constraints together. Twenty-nine days of early voting with evening and weekend opportunities allow flexibility around work and care. No-excuse absentee voting can avoid another trip. Election Day remains available. None duplicates a single transaction. Even for voters facing the credited obstacles, those usable alternatives keep the demonstrated burden below the substantial level.
+##### II. Equal protection
 
-*Crawford* allowed Indiana to guard against impersonation without a documented instance in the State. Ohio likewise may act on a demonstrated risk before it produces a breakdown. Fraud was rare, ballot segregation and mail checks helped, and voting the next day may still precede complete verification. Those findings weaken the claimed incremental protection. But the boards faced real additional work processing registrations while preparing ballots, checking equipment and conducting live voting. Ending the overlap separates live voting from that registration rush. The judge found no proof that the boards could not manage the former schedule. That finding leaves the independent administrative benefit intact. Ordinary review requires neither proof of breakdown nor adoption of the least burdensome calendar.
+**A. Whose burden counts.** Under *Anderson* and *Burdick*, a court must identify the character and magnitude of the burden, the precise interests advanced by the State and the extent to which the challenged rule serves those interests. The inquiry begins with the citizens whose access the rule changes.
 
-##### III.A. Comparative opportunity under §2
+An average can conceal a substantial burden. A voter who cannot leave an hourly job may also lack a car and have responsibility for a child. To say that a bus runs during working hours, that the polls remain open after the last bus departs and that child care is available at a cost the voter cannot meet would identify three services without identifying a single workable way to vote. Courts must consider those conditions together. They must give an alternative weight to the extent that the affected voters can reasonably use it.
 
-When a State withdraws a voting method, plaintiffs must prove by a preponderance of the evidence, under the totality of circumstances, that the change materially interacts with relevant conditions produced by discrimination to give protected voters less practical opportunity on account of race than other voters in the same election. The comparison includes actual access to remaining methods, genuine institutional interests and competing explanations.
+A restriction may therefore impose a substantial burden on an identifiable group even when it changes little for most citizens. The State must justify the burden proved for that group. The number of people affected matters to the evidence and the scope of relief. It cannot reduce the difficulty any one of them faces.
 
-*Mixon* permits comparison with the former lawful system as evidence of how participation worked. That system sets no statutory floor. *Johnson* and *Simmons* supply the same-election comparison and causal requirement. Their conviction and custody inquiries belong to those particular restrictions. This results claim requires neither discriminatory purpose nor the prerequisites for a district vote-dilution claim. Proportional outcomes and any fixed count of the Senate report’s factors are unnecessary.
+*Cartwright* supplies the scale. A severe burden requires narrow tailoring to a compelling interest. A substantial burden requires an important objective and a demonstrated substantial relationship between that objective and the restriction’s actual reach. Important regulatory interests ordinarily suffice for reasonable, nondiscriminatory rules imposing ordinary burdens. A court that rejects a claim of severity must still decide whether the evidence establishes a substantial burden. Even at the ordinary level the State must identify a genuine interest served by the measure.
 
-The findings establish differential practical disadvantage at the first step. Greater use alone might reflect preference. But the credited reliance of Black voters in presidential elections, combined with specific work, travel and child-care constraints, explains why replacing one transaction with two costs them more. Mail voting can save a trip and longer hours can ease scheduling. Neither removes the extra transaction or equally offsets the lost flexibility for those facing the identified constraints.
+**B. The burden proved here.** The District Court found a burden greater than minimal but less than significant. It found that Black voters bore a disproportionate share and that reliance on Golden Week was particularly evident in presidential elections. We accept those findings. We also accept that some voters would have to arrange time away from work, transportation and care together. No remaining method gives them back the opportunity to complete both tasks in one transaction.
 
-Comparable registration and turnout and continued participation by 2010 Golden Week users in 2014 weigh against the claim. Yet voters can overcome unequal costs and still vote. The judge could give that midterm comparison limited weight for presidential elections. Even taken together with the remaining options, the aggregate figures do not defeat the credited showing. A burden justified under the Constitution can still fall unequally.
+The critical distinction on this record is between a second transaction and a second required appearance. A voter who can register by mail can complete that step before the deadline without arranging a separate trip, then cast a ballot in person. A voter who registers in person can use no-excuse absentee voting to avoid a return trip. For voters who depend on in-person voting, evening and weekend sessions permit some scheduling outside working hours. Their value depends on when transportation and care are available. The 29-day period matters because it permits a choice among those occasions. Its length carries no independent constitutional significance.
 
-##### III.B. Review of causation and scope of relief
+Mail requires time, timely access to forms, postage and a reliable means of delivery. The record also contains evidence of distrust of mail voting. A mail option carries no weight for a voter who cannot reasonably use it. Nor do we assume that a Saturday opening assists someone who works Saturdays. The question is what remains after those limitations are taken into account.
 
-Proof of comparative disadvantage requires review of the separate causal finding before judgment on liability. A remedy for a proven §2 violation must reach as far as necessary to secure effective access for those injured.
+The evidence explains why a single visit was especially valuable and why the replacement arrangements cost the affected voters more. It does not establish that the overlap of work, transportation and care obligations left an identifiable group facing substantial difficulty completing both steps across the routes available to it. In particular, the evidence of difficulty arranging a second trip does not establish a comparable difficulty completing one step by mail for those same voters. Nor do the findings establish that those unable to use mail faced substantially inadequate in-person opportunities in combination with the registration options. We therefore place the demonstrated burden in the ordinary range. This conclusion requires neither testimony from every affected citizen nor proof that anyone abandoned an effort to vote. Credible testimony and reasonable inferences about a group’s circumstances can establish a substantial burden before an election occurs.
 
-The District Court credited five Senate factors and found interaction with continuing effects of discrimination in employment and education. The Sixth Circuit stopped before reviewing that determination. It must assess the evidence for that connection together with Ohio’s competing evidence and institutional interests. Plaintiffs retain the ultimate burden.
+Justice Ginsburg draws a different conclusion from the cumulative costs. We agree with her that requiring a second transaction may itself impose a substantial burden. We differ on the magnitude established here. Comparable turnout does not resolve that disagreement, and we do not rely on it to classify the constitutional burden.
 
-*Blackwell* ties prospective protection to the next affected election and allows a timely state choice of effective means. A statewide rule may require a statewide cure even when the injury falls on a subgroup. Neither the geographic reach of the law nor the size of the injured class settles necessity. *Crawford* supplies no general constitutional method limiting statutory relief.
+**C. Ohio’s justification.** Ohio invokes verification and administration. *Crawford* permits a State to address a demonstrated risk before it produces a documented failure. That principle leaves a court responsible for examining what the particular restriction accomplishes.
+
+Fraud was rare. Officials segregated ballots and used mail checks. A person registering on the final day may still vote the next day before verification is complete. Those facts diminish the incremental verification benefit. We do not rest our judgment on a general invocation of fraud prevention.
+
+The administrative interest is more concrete. During the final registration rush, boards were also preparing ballots, testing equipment and serving voters already casting ballots. Ending the overlap removes live voting from those same days. It leaves the underlying work of registration in place but changes which demands the same offices must meet simultaneously. That is a direct benefit of the feature challenged here.
+
+The boards managed the former schedule. Their ability to do so is evidence bearing on the importance of the change. It does not require Ohio to wait for a breakdown before separating those tasks. Each retained day of simultaneous registration and voting would preserve some of the concurrent demand. For the ordinary burden established here, Ohio need not prove that every shorter overlap would be unmanageable or that its calendar is the least burdensome available. The demonstrated administrative benefit suffices. We affirm the judgment on equal protection.
+
+##### III. Section 2 of the Voting Rights Act
+
+**A. Comparative opportunity.** Section 2 asks whether protected voters have less opportunity than other voters to participate in the same election on account of race. A cost that the State can constitutionally justify may still fall unequally. The constitutional classification of a burden as ordinary settles no element of the statutory claim.
+
+Under *Mixon*, the former lawful arrangement can show how people actually participated and what the challenged change took away. It does not fix a permanent statutory minimum. Under *Johnson* and *Simmons*, the comparison is between voters participating under the challenged system in the same election. The circumstances of conviction and custody in those cases do not become elements of this claim. Neither discriminatory intent nor the prerequisites for district vote dilution are required.
+
+Greater use of a method, standing alone, may reflect preference. Here the trial judge identified why the method mattered. Black voters disproportionately relied on the opportunity to perform both tasks together in presidential elections. The credited evidence of inflexible work, transportation expense and care obligations explains why separating those tasks imposed a greater practical cost on them than on other voters. The alternatives reduce that cost. They do not offset it equally.
+
+Ohio’s evidence of comparable registration and turnout deserves weight. So does the continued participation in 2014 of citizens who had used Golden Week in 2010. The trial judge could reasonably give a comparison between two midterm elections less weight in assessing presidential election reliance. And a citizen who pays for an additional trip or gives up wages to vote still appears in the turnout figures as one voter. Equal participation rates can coexist with unequal costs of participation.
+
+On the record as a whole, the plaintiffs have established by a preponderance that eliminating Golden Week placed Black voters at a practical disadvantage relative to other voters in the same election. That issue is decided.
+
+**B. The remaining causal question.** The first inquiry identifies what the change cost and whom it burdened more. The remaining inquiry asks whether the challenged law materially interacts with conditions produced by discrimination so that the disparity amounts to less opportunity on account of race. The answer requires consideration of the totality of circumstances. Neither a numerical disparity nor the existence of past discrimination supplies the necessary connection by itself.
+
+The District Court credited five Senate factors and found a connection between the change and continuing effects of discrimination in employment and education. No count of factors determines liability. The Court of Appeals must review the evidence supporting those findings, the connection between the conditions identified and the particular obstacles brought about by separating registration from voting, and Ohio’s competing explanations. The plaintiffs retain the ultimate burden of persuasion by a preponderance.
+
+Evidence can bear on more than one question. The Court of Appeals may consider registration, turnout, available voting methods and administrative interests insofar as they illuminate causation, competing explanations or the scope of relief. It may not use them to decide a second time whether the comparative disadvantage established in Part III.A exists. Nor may it treat the constitutional sufficiency of Ohio’s administrative interest as a defense that ends the statutory inquiry.
+
+**C. Relief.** If the remaining showing fails, judgment on §2 belongs to Ohio. If the plaintiffs establish liability, relief must secure effective access by the next affected election. Under *Blackwell*, Ohio must have a timely opportunity to select lawful and effective means. A statewide cure may be necessary to remedy an injury concentrated in one group. Neither the size of that group nor the statewide character of the law dictates the remedy. The separate approaches to facial relief in *Crawford* supply no controlling limitation on statutory relief.
 
 #### Precedent Treatment
 
@@ -825,7 +1013,7 @@ The District Court credited five Senate factors and found interaction with conti
 
 #### Current Law
 
-The constitutional scale and §2 results test remain distinct. A shorter calendar may satisfy ordinary constitutional review even where the loss of simultaneous registration and voting establishes comparative disadvantage. The statutory inquiry then turns on proof connecting that disadvantage to race under the totality of circumstances.
+A burden modest statewide may be substantial for an identifiable group. Evaluate the combined demands of the rule across the routes those voters can reasonably use. The constitutional scale and §2 results test remain distinct. A shorter calendar may satisfy ordinary constitutional review even where the loss of simultaneous registration and voting establishes comparative disadvantage. The statutory inquiry then turns on proof connecting that disadvantage to race under the totality of circumstances.
 
 #### Separate Positions Relevant to the Decision
 
@@ -833,15 +1021,24 @@ The constitutional scale and §2 results test remain distinct. A shorter calenda
 
 **Roberts, joined by Thomas, concurring in part and dissenting in part.** Both join Parts I and II. Under the practical-access requirement of *Johnson* and *Simmons*, they would affirm the statutory judgment too. Even accepting the trial findings of unequal reliance and additional effort, they find insufficient proof of unequal ability to participate across the system. Mail voting, extended hours, the continuing early calendar and comparable participation together weigh against such a loss. Turnout is evidence in that assessment, never a required element. Their objection concerns proof of access under the results test. They would end review at the first step and leave the calendar in force without relief.
 
+#### Mandate, Remedy, and Stage
+
+The judgment of the Sixth Circuit is affirmed as to equal protection and vacated as to §2. The case is remanded to that court for the following limited proceedings.
+
+| Issue | Direction to the Sixth Circuit |
+|---|---|
+| Equal protection | Final. The constitutional judgment for Ohio stands. |
+| Comparative disadvantage under §2 | Established. Do not reopen Part III.A or require a showing of lower turnout. |
+| Statutory causation and liability | Review the District Court’s existing causal determination under the totality of circumstances. Apply clear-error review to facts and permissible factual inferences, and independent review to the legal standard and sufficiency. |
+| Other objections | Decide only preserved objections consistent with this mandate. A new label cannot reopen a settled question. |
+| Record | Use the existing trial record. Seek additional findings from the District Court only where necessary to resolve a preserved, open issue. Identify the issue and the missing finding. |
+| Relief | The prior injunction does not automatically revive. If liability is established, specify the responsible officials’ duties and a timetable securing usable access by the next affected election. Allow Ohio a timely choice of effective means. Require restoration of the overlap or statewide relief only to the extent necessary to cure the proven injury. |
+
+The Sixth Circuit resumes appellate review of the statutory claim. No new trial is ordered.
+
 #### Source Notes
 
 *Ohio Organizing Collaborative v. Husted*, 189 F. Supp. 3d 708, 730, 736, 738–39, 762. R.117, PageID 6153–72. *Ohio Democratic Party v. Husted*, 834 F.3d 620, Sixth Circuit No. 16-3561, slip op. 12–19, 24–27, 32–35. Ohio Senate Bill 238. U.S. Const., Amdt. 14. 52 U.S.C. §10301. Fed. Rule Civ. Proc. 52(a).
-
-#### Mandate, Remedy, and Stage
-
-The Sixth Circuit shall use the existing record, preserving supported findings absent clear error. Further findings may be sought only if needed to resolve preserved issues. The prior injunction does not automatically revive. If a violation is established, the court shall specify the responsible officials’ duties and assure usable access by the next affected election. It shall give Ohio time to adopt an effective lawful alternative before requiring restoration of the overlap. It shall order restoration or statewide relief only to the extent necessary to cure the injury proved.
-
-The Sixth Circuit resumes appellate review of the statutory claim on the trial record.
 
 **End of entry: Ohio Democratic Party v. Husted, Merits decision, June 15, 2017.**
 

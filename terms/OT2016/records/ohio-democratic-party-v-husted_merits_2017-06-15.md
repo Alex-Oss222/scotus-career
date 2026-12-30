@@ -39,7 +39,7 @@ The trial court already found causal interaction, including the effects of emplo
 - **Breyer.** Affirm constitutional ruling, vacate statutory ruling. His *Crawford* dissent identified generally available absentee voting as a practical accommodation. Here extended hours and actual workload savings reinforce it. His *Simmons* separate join gives the identified barriers evidentiary weight while requiring proof of causation at trial.
 - **Roberts.** Affirm both. His *Crawford* lead and *Blackwell* dissent join support the constitutional result. Write separately joined by Thomas, concurring in that part and dissenting on §2. Under their *Simmons* position even accepting the extra effort and trial inferences, practical inequality in access to the full system remains unproved. Available mail voting, extended hours, comparable participation and the continuing calendar together undermine that inference without making turnout indispensable. Their *Johnson* objection involved a separate criminal process. Neither purpose nor categorical noncoverage supplies the ground here. Affirm without reviewing the second causal step or ordering relief.
 - **Sotomayor.** Affirm constitutional ruling, vacate statutory ruling. Her *Stein* partial join reserved degree of burden and her *Voting for America* separate join requires realistic alternatives. These routes suffice for ordinary review. Her *Simmons* writing credits concrete barriers connected to observed differences, calling for review of the causal determination without shifting the burden.
-- **Kagan.** Affirm constitutional ruling, vacate statutory ruling. Her *Stein* join tests the remaining practical opportunity. Her *Cooper* join requires evidence of actual impairment. The findings here concern the costs of participating directly and warrant causal review despite aggregate participation.
+- **Kagan.** Affirm constitutional ruling, vacate statutory ruling. Her *Stein* join tests the remaining practical opportunity. Her *Bethune-Hill* opinion identifies the proof that ties a measure to the individual voter affected. The findings here concern the costs of participating directly and warrant causal review despite aggregate participation.
 - **Kruger.** Affirm constitutional ruling, vacate statutory ruling. Her *Stein* join supports separate assessment of distinct access claims. The staggered calendar responds to competing tasks. Under her *Cooper* opinion identify what the findings prove about the tried claim. Here they bear directly on comparative access, supporting the first step and requiring review of causation under the proper factual and legal standards.
 
 ### Judgment coalition and form
@@ -62,7 +62,9 @@ Entered 2026-12-29 in [this Record](ohio-democratic-party-v-husted_merits_2017-0
 
 ## Event
 
-**Ohio Democratic Party v. Husted, 6th Cir. 16-3561; 834 F.3d 620** · October Term 2016 · Submitted on full merits briefing · Decided 2017-06-15.
+**Ohio Democratic Party v. Husted, 6th Cir. 16-3561; 834 F.3d 620** · October Term 2016 · Decided 2017-06-15.
+
+Submitted on full merits briefing.
 
 On certiorari to the Sixth Circuit, the Court reviews prospective relief against Ohio Senate Bill 238. The law reduced early voting from 35 to 29 days and eliminated Golden Week, the six days when voters could register and vote in a single visit. The questions are whether Ohio justified the burdens under the Equal Protection Clause and whether disproportionate reliance by Black voters established less opportunity under §2 of the Voting Rights Act given remaining options and comparable registration and turnout.
 
@@ -74,60 +76,88 @@ Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Robert
 
 ## Public Action
 
-Affirmed on equal protection, 8–1. Vacated and remanded on §2, 7–2.
+The judgment is affirmed as to equal protection, vacated as to §2 of the Voting Rights Act and remanded.
 
 ## Judgment & Remedy
 
-- **Equal protection, 8–1.** Affirm the Sixth Circuit’s rejection of the constitutional claim. **Supporting** — Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Sotomayor, Kagan, Kruger. **Opposing** — Ginsburg.
-- **Voting Rights Act §2, 7–2.** Vacate the statutory judgment and remand to the Sixth Circuit for review of the District Court’s causal determination, the totality of circumstances, remaining preserved objections and any necessary relief. **Supporting** — Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan, Kruger. **Opposing** — Thomas, Roberts.
-
-Use the existing record, preserving supported findings absent clear error. Further findings may be sought only if needed to resolve preserved issues. The prior injunction does not automatically revive. If a violation is established, specify the responsible officials’ duties and assure usable access by the next affected election. Give Ohio time to adopt an effective lawful alternative before requiring restoration of the overlap. Order restoration or statewide relief only to the extent necessary to cure the injury proved.
+| **Judgment component** | **Disposition and vote** | **Supporting Justices** | **Opposing Justices** | **Remedy or remand** |
+| --- | --- | --- | --- | --- |
+| Equal protection | Affirmed, 8–1 | Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Sotomayor, Kagan, Kruger | Ginsburg | The Sixth Circuit’s rejection of the constitutional claim stands. |
+| Voting Rights Act §2 | Vacated and remanded, 7–2 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan, Kruger | Thomas, Roberts | Comparative disadvantage established. Review limited to causation under the totality of circumstances, consistent preserved objections and any necessary relief. |
 
 ## Opinion Topology
 
-| Writing | Author | Joined by | Scope |
-|---|---|---|---|
-| Opinion of the Court | Stone-Zsela | Kennedy, Breyer, Sotomayor, Kagan and Kruger | Throughout for the listed joiners. Thomas and Roberts also join Parts I and II. Ginsburg also joins Parts I and III. |
-| Concurrence in part and dissent in part | Ginsburg | None | Joins Parts I and III. Would reverse on equal protection and direct relief. |
-| Concurrence in part and dissent in part | Roberts | Thomas | Both join Parts I and II and would affirm on §2. |
+STONE-ZSELA, C. J., delivered the opinion of the Court. GINSBURG, J., and ROBERTS, J., filed opinions concurring in part and dissenting in part.
+
+| **Writing** | **Author** | **Joined by** | **Relationship to judgment** | **Scope joined** |
+| --- | --- | --- | --- | --- |
+| Opinion of the Court | Stone-Zsela | Kennedy, Breyer, Sotomayor, Kagan and Kruger | Affirm on equal protection, vacate and remand on §2 | Entire opinion |
+| Concurrence in part and dissent in part | Ginsburg | — | Would reverse on equal protection and direct relief. Joins the §2 disposition. | Joins Parts I and III of the Court’s opinion |
+| Concurrence in part and dissent in part | Roberts | Thomas | Would affirm on §2 as well as equal protection | Both join Parts I and II of the Court’s opinion |
 
 ## Holdings
 
-Stone-Zsela delivers the opinion of the Court. Kennedy, Breyer, Sotomayor, Kagan and Kruger join throughout. Thomas and Roberts join Parts I and II, Ginsburg Parts I and III. Part I controls by nine votes, Part II by eight and all of Part III by seven.
+Part I controls by nine votes, Part II by eight and all of Part III by seven.
 
-### I. Review of the trial record
+### I. The question before the Court
 
-A continuing request for access to future elections remains live after the election that occasioned suit. On review under 28 U.S.C. §1254(1), courts assess the governing rules and legal sufficiency independently while respecting findings of fact and permissible factual inferences unless clearly erroneous.
+A voter who succeeds in casting a ballot may have lost wages to do so. The ballot tells us that the voter participated. It tells us little about what participation required.
 
-Ohio’s calendar continues to govern the conduct challenged here. Under Rule 52(a), as illustrated by *Cooper*, an appellate court may test whether the facts found establish the legal claim. It may not displace a permissible inference after trial simply because the evidence also supports another reading.
+For six days Ohio permitted citizens to register and vote in one visit. Senate Bill 238 ended that overlap. The statute left voters several ways to complete both tasks. Our first question is how much more difficult the change made participation for the citizens who depended on that visit. Our second is whether the change imposed an unequal cost on Black voters under circumstances that bring it within §2 of the Voting Rights Act.
 
-### II. Ohio’s remaining calendar and administrative interests
+We hold that Ohio justified the burden shown here under the Equal Protection Clause. We also hold that the voters established a comparative disadvantage under §2. The Court of Appeals ended its inquiry at that point and consequently did not review the District Court’s finding concerning the causes of that disadvantage. We return that question to it.
 
-Ohio’s shorter period and separation of registration from voting impose an ordinary burden on this record. Actual relief from concurrent administrative work justifies that burden under the Equal Protection Clause.
+The election that occasioned this litigation has passed. Ohio continues to administer the challenged calendar, and prospective relief remains available. The controversy is live. We exercise jurisdiction under 28 U.S.C. §1254(1).
 
-*Anderson* and *Burdick* require weighing the combined burden across the usable system against the State’s precise interests and the extent to which they require the restriction. Under *Cartwright*, severe burdens require narrow tailoring to a compelling interest. A substantial burden, even short of exclusion, requires a demonstrated substantial relationship to an important objective. Important regulatory interests ordinarily suffice for reasonable, nondiscriminatory administration imposing an ordinary burden.
+Under Rule 52(a), the trial judge’s findings about voters’ circumstances, the operation of election offices and the inferences reasonably drawn from the evidence stand unless clearly erroneous. As *Cooper v. Harris* illustrates, an appellate court may decide independently what the law requires and whether the facts found satisfy it. A second permissible reading of the evidence does not entitle that court to substitute its findings for those of the judge who heard the witnesses.
 
-The trial judge found a burden greater than minimal but less than significant, falling disproportionately on Black voters. Losing six days and the single visit can cost wages, transportation and child care. The inquiry must account for those who face all these constraints together. Twenty-nine days of early voting with evening and weekend opportunities allow flexibility around work and care. No-excuse absentee voting can avoid another trip. Election Day remains available. None duplicates a single transaction. Even for voters facing the credited obstacles, those usable alternatives keep the demonstrated burden below the substantial level.
+### II. Equal protection
 
-*Crawford* allowed Indiana to guard against impersonation without a documented instance in the State. Ohio likewise may act on a demonstrated risk before it produces a breakdown. Fraud was rare, ballot segregation and mail checks helped, and voting the next day may still precede complete verification. Those findings weaken the claimed incremental protection. But the boards faced real additional work processing registrations while preparing ballots, checking equipment and conducting live voting. Ending the overlap separates live voting from that registration rush. The judge found no proof that the boards could not manage the former schedule. That finding leaves the independent administrative benefit intact. Ordinary review requires neither proof of breakdown nor adoption of the least burdensome calendar.
+**A. Whose burden counts.** Under *Anderson* and *Burdick*, a court must identify the character and magnitude of the burden, the precise interests advanced by the State and the extent to which the challenged rule serves those interests. The inquiry begins with the citizens whose access the rule changes.
 
-### III.A. Comparative opportunity under §2
+An average can conceal a substantial burden. A voter who cannot leave an hourly job may also lack a car and have responsibility for a child. To say that a bus runs during working hours, that the polls remain open after the last bus departs and that child care is available at a cost the voter cannot meet would identify three services without identifying a single workable way to vote. Courts must consider those conditions together. They must give an alternative weight to the extent that the affected voters can reasonably use it.
 
-When a State withdraws a voting method, plaintiffs must prove by a preponderance of the evidence, under the totality of circumstances, that the change materially interacts with relevant conditions produced by discrimination to give protected voters less practical opportunity on account of race than other voters in the same election. The comparison includes actual access to remaining methods, genuine institutional interests and competing explanations.
+A restriction may therefore impose a substantial burden on an identifiable group even when it changes little for most citizens. The State must justify the burden proved for that group. The number of people affected matters to the evidence and the scope of relief. It cannot reduce the difficulty any one of them faces.
 
-*Mixon* permits comparison with the former lawful system as evidence of how participation worked. That system sets no statutory floor. *Johnson* and *Simmons* supply the same-election comparison and causal requirement. Their conviction and custody inquiries belong to those particular restrictions. This results claim requires neither discriminatory purpose nor the prerequisites for a district vote-dilution claim. Proportional outcomes and any fixed count of the Senate report’s factors are unnecessary.
+*Cartwright* supplies the scale. A severe burden requires narrow tailoring to a compelling interest. A substantial burden requires an important objective and a demonstrated substantial relationship between that objective and the restriction’s actual reach. Important regulatory interests ordinarily suffice for reasonable, nondiscriminatory rules imposing ordinary burdens. A court that rejects a claim of severity must still decide whether the evidence establishes a substantial burden. Even at the ordinary level the State must identify a genuine interest served by the measure.
 
-The findings establish differential practical disadvantage at the first step. Greater use alone might reflect preference. But the credited reliance of Black voters in presidential elections, combined with specific work, travel and child-care constraints, explains why replacing one transaction with two costs them more. Mail voting can save a trip and longer hours can ease scheduling. Neither removes the extra transaction or equally offsets the lost flexibility for those facing the identified constraints.
+**B. The burden proved here.** The District Court found a burden greater than minimal but less than significant. It found that Black voters bore a disproportionate share and that reliance on Golden Week was particularly evident in presidential elections. We accept those findings. We also accept that some voters would have to arrange time away from work, transportation and care together. No remaining method gives them back the opportunity to complete both tasks in one transaction.
 
-Comparable registration and turnout and continued participation by 2010 Golden Week users in 2014 weigh against the claim. Yet voters can overcome unequal costs and still vote. The judge could give that midterm comparison limited weight for presidential elections. Even taken together with the remaining options, the aggregate figures do not defeat the credited showing. A burden justified under the Constitution can still fall unequally.
+The critical distinction on this record is between a second transaction and a second required appearance. A voter who can register by mail can complete that step before the deadline without arranging a separate trip, then cast a ballot in person. A voter who registers in person can use no-excuse absentee voting to avoid a return trip. For voters who depend on in-person voting, evening and weekend sessions permit some scheduling outside working hours. Their value depends on when transportation and care are available. The 29-day period matters because it permits a choice among those occasions. Its length carries no independent constitutional significance.
 
-### III.B. Review of causation and scope of relief
+Mail requires time, timely access to forms, postage and a reliable means of delivery. The record also contains evidence of distrust of mail voting. A mail option carries no weight for a voter who cannot reasonably use it. Nor do we assume that a Saturday opening assists someone who works Saturdays. The question is what remains after those limitations are taken into account.
 
-Proof of comparative disadvantage requires review of the separate causal finding before judgment on liability. A remedy for a proven §2 violation must reach as far as necessary to secure effective access for those injured.
+The evidence explains why a single visit was especially valuable and why the replacement arrangements cost the affected voters more. It does not establish that the overlap of work, transportation and care obligations left an identifiable group facing substantial difficulty completing both steps across the routes available to it. In particular, the evidence of difficulty arranging a second trip does not establish a comparable difficulty completing one step by mail for those same voters. Nor do the findings establish that those unable to use mail faced substantially inadequate in-person opportunities in combination with the registration options. We therefore place the demonstrated burden in the ordinary range. This conclusion requires neither testimony from every affected citizen nor proof that anyone abandoned an effort to vote. Credible testimony and reasonable inferences about a group’s circumstances can establish a substantial burden before an election occurs.
 
-The District Court credited five Senate factors and found interaction with continuing effects of discrimination in employment and education. The Sixth Circuit stopped before reviewing that determination. It must assess the evidence for that connection together with Ohio’s competing evidence and institutional interests. Plaintiffs retain the ultimate burden.
+Justice Ginsburg draws a different conclusion from the cumulative costs. We agree with her that requiring a second transaction may itself impose a substantial burden. We differ on the magnitude established here. Comparable turnout does not resolve that disagreement, and we do not rely on it to classify the constitutional burden.
 
-*Blackwell* ties prospective protection to the next affected election and allows a timely state choice of effective means. A statewide rule may require a statewide cure even when the injury falls on a subgroup. Neither the geographic reach of the law nor the size of the injured class settles necessity. *Crawford* supplies no general constitutional method limiting statutory relief.
+**C. Ohio’s justification.** Ohio invokes verification and administration. *Crawford* permits a State to address a demonstrated risk before it produces a documented failure. That principle leaves a court responsible for examining what the particular restriction accomplishes.
+
+Fraud was rare. Officials segregated ballots and used mail checks. A person registering on the final day may still vote the next day before verification is complete. Those facts diminish the incremental verification benefit. We do not rest our judgment on a general invocation of fraud prevention.
+
+The administrative interest is more concrete. During the final registration rush, boards were also preparing ballots, testing equipment and serving voters already casting ballots. Ending the overlap removes live voting from those same days. It leaves the underlying work of registration in place but changes which demands the same offices must meet simultaneously. That is a direct benefit of the feature challenged here.
+
+The boards managed the former schedule. Their ability to do so is evidence bearing on the importance of the change. It does not require Ohio to wait for a breakdown before separating those tasks. Each retained day of simultaneous registration and voting would preserve some of the concurrent demand. For the ordinary burden established here, Ohio need not prove that every shorter overlap would be unmanageable or that its calendar is the least burdensome available. The demonstrated administrative benefit suffices. We affirm the judgment on equal protection.
+
+### III. Section 2 of the Voting Rights Act
+
+**A. Comparative opportunity.** Section 2 asks whether protected voters have less opportunity than other voters to participate in the same election on account of race. A cost that the State can constitutionally justify may still fall unequally. The constitutional classification of a burden as ordinary settles no element of the statutory claim.
+
+Under *Mixon*, the former lawful arrangement can show how people actually participated and what the challenged change took away. It does not fix a permanent statutory minimum. Under *Johnson* and *Simmons*, the comparison is between voters participating under the challenged system in the same election. The circumstances of conviction and custody in those cases do not become elements of this claim. Neither discriminatory intent nor the prerequisites for district vote dilution are required.
+
+Greater use of a method, standing alone, may reflect preference. Here the trial judge identified why the method mattered. Black voters disproportionately relied on the opportunity to perform both tasks together in presidential elections. The credited evidence of inflexible work, transportation expense and care obligations explains why separating those tasks imposed a greater practical cost on them than on other voters. The alternatives reduce that cost. They do not offset it equally.
+
+Ohio’s evidence of comparable registration and turnout deserves weight. So does the continued participation in 2014 of citizens who had used Golden Week in 2010. The trial judge could reasonably give a comparison between two midterm elections less weight in assessing presidential election reliance. And a citizen who pays for an additional trip or gives up wages to vote still appears in the turnout figures as one voter. Equal participation rates can coexist with unequal costs of participation.
+
+On the record as a whole, the plaintiffs have established by a preponderance that eliminating Golden Week placed Black voters at a practical disadvantage relative to other voters in the same election. That issue is decided.
+
+**B. The remaining causal question.** The first inquiry identifies what the change cost and whom it burdened more. The remaining inquiry asks whether the challenged law materially interacts with conditions produced by discrimination so that the disparity amounts to less opportunity on account of race. The answer requires consideration of the totality of circumstances. Neither a numerical disparity nor the existence of past discrimination supplies the necessary connection by itself.
+
+The District Court credited five Senate factors and found a connection between the change and continuing effects of discrimination in employment and education. No count of factors determines liability. The Court of Appeals must review the evidence supporting those findings, the connection between the conditions identified and the particular obstacles brought about by separating registration from voting, and Ohio’s competing explanations. The plaintiffs retain the ultimate burden of persuasion by a preponderance.
+
+Evidence can bear on more than one question. The Court of Appeals may consider registration, turnout, available voting methods and administrative interests insofar as they illuminate causation, competing explanations or the scope of relief. It may not use them to decide a second time whether the comparative disadvantage established in Part III.A exists. Nor may it treat the constitutional sufficiency of Ohio’s administrative interest as a defense that ends the statutory inquiry.
+
+**C. Relief.** If the remaining showing fails, judgment on §2 belongs to Ohio. If the plaintiffs establish liability, relief must secure effective access by the next affected election. Under *Blackwell*, Ohio must have a timely opportunity to select lawful and effective means. A statewide cure may be necessary to remedy an injury concentrated in one group. Neither the size of that group nor the statewide character of the law dictates the remedy. The separate approaches to facial relief in *Crawford* supply no controlling limitation on statutory relief.
 
 ## Precedent Treatment
 
@@ -143,7 +173,7 @@ The District Court credited five Senate factors and found interaction with conti
 
 ## Law After Decision
 
-The constitutional scale and §2 results test remain distinct. A shorter calendar may satisfy ordinary constitutional review even where the loss of simultaneous registration and voting establishes comparative disadvantage. The statutory inquiry then turns on proof connecting that disadvantage to race under the totality of circumstances.
+A burden modest statewide may be substantial for an identifiable group. Evaluate the combined demands of the rule across the routes those voters can reasonably use. The constitutional scale and §2 results test remain distinct. A shorter calendar may satisfy ordinary constitutional review even where the loss of simultaneous registration and voting establishes comparative disadvantage. The statutory inquiry then turns on proof connecting that disadvantage to race under the totality of circumstances.
 
 ## Separate Writings
 
@@ -153,7 +183,18 @@ The constitutional scale and §2 results test remain distinct. A shorter calenda
 
 ## Procedure After Action
 
-The Sixth Circuit resumes appellate review of the statutory claim on the trial record.
+The judgment of the Sixth Circuit is affirmed as to equal protection and vacated as to §2. The case is remanded to that court for the following limited proceedings.
+
+| Issue | Direction to the Sixth Circuit |
+|---|---|
+| Equal protection | Final. The constitutional judgment for Ohio stands. |
+| Comparative disadvantage under §2 | Established. Do not reopen Part III.A or require a showing of lower turnout. |
+| Statutory causation and liability | Review the District Court’s existing causal determination under the totality of circumstances. Apply clear-error review to facts and permissible factual inferences, and independent review to the legal standard and sufficiency. |
+| Other objections | Decide only preserved objections consistent with this mandate. A new label cannot reopen a settled question. |
+| Record | Use the existing trial record. Seek additional findings from the District Court only where necessary to resolve a preserved, open issue. Identify the issue and the missing finding. |
+| Relief | The prior injunction does not automatically revive. If liability is established, specify the responsible officials’ duties and a timetable securing usable access by the next affected election. Allow Ohio a timely choice of effective means. Require restoration of the overlap or statewide relief only to the extent necessary to cure the proven injury. |
+
+The Sixth Circuit resumes appellate review of the statutory claim. No new trial is ordered.
 
 ## Source Notes
 

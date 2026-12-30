@@ -10,7 +10,7 @@
 | February 22, 2017 | *Fry v. Napoleon Community Schools*, No. 15-497 | Vacated and remanded | The Sixth Circuit must examine the requests for a declaration and damages separately under §1415(l). |
 | February 22, 2017 | *Life Technologies Corp. v. Promega Corp.*, No. 14-1538 | Reversed in part and remanded | The Federal Circuit must reconsider its damages direction on the surviving grounds. |
 | February 27, 2017 | *Mech v. School Board of Palm Beach County*, Eleventh Circuit No. 15-10778 | Affirmed | The appeal is concluded. The School Board may leave the banners down. |
-| March 1, 2017 | *Bethune-Hill v. Virginia State Board of Elections*, No. 15-680 | Affirmed as to all twelve districts | The October 22, 2015 judgment remains in force. This appeal concludes the action. |
+| March 1, 2017 | *Bethune-Hill v. Virginia State Board of Elections*, No. 15-680 | Affirmed as to District 75, vacated as to eleven districts and remanded | Strict scrutiny on remand for Districts 63 and 71. Classification findings for nine districts. |
 | March 6, 2017 | *Beckles v. United States*, No. 15-8544 | Reversed and remanded | The case returns through the Eleventh Circuit to the sentencing court for further proceedings under §2255. |
 | March 6, 2017 | *Peña-Rodriguez v. Colorado*, No. 15-606 | Reversed and remanded | The convictions stand pending Colorado’s consideration of the affidavits and decision on the new-trial motion. |
 | March 6, 2017 | *Rippo v. Baker*, No. 16-6316 | Vacated in part and remanded per curiam | Nevada must assess the renewed judicial-bias claim under the objective standard and reconsider the dependent procedural ruling. |
@@ -613,128 +613,155 @@ Merits decision, March 1, 2017
 
 #### Chronology and Posture
 
-Argued December 5, 2016. Direct appeal from the United States District Court for the Eastern District of Virginia, sitting as a three-judge court.
+**Bethune-Hill v. Virginia State Board of Elections, No. 15-680.** Argued December 5, 2016. Decided March 1, 2017. Direct appeal from the United States District Court for the Eastern District of Virginia, sitting as a three-judge court.
 
 A registered voter from each of twelve Virginia House of Delegates districts sought a declaration and an injunction against further elections under the 2011 lines. After a four-day trial beginning July 7, 2015, the court found that race had predominated only in District 75. It sustained that district under strict scrutiny, which requires a compelling governmental interest and means narrowly tailored to serve it. On October 22, 2015 the court dismissed the action with prejudice. Judge Keenan dissented as to all twelve districts.
 
 The five questions concern whether predominance requires an actual conflict with conventional districting criteria, what weight the common 55% Black voting-age population target carries, how district shape bears on direct proof of purpose, whether race must displace every other consideration and whether District 75 can stand on the justification accepted below.
 
-All nine Justices participated at argument and decision.
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger participated at argument and decision.
 
 #### Judgment
 
-**Affirmed as to all twelve districts.**
+**The judgment is affirmed as to District 75, vacated as to the other eleven districts and remanded.**
 
-| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
-|---|---|---|---|---|
-| Districts 63, 69, 70, 71, 74, 77, 80, 89, 90, 92 and 95 | Affirmed in each, 7–2 | Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | Kennedy and Thomas | Dismissal stands. The opposing Justices would vacate and remand for district-specific findings. |
-| District 75 | Affirmed, 8–1 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | Thomas | Dismissal stands. Justice Thomas would vacate and remand for further examination of Virginia’s justification. |
+| Districts | Judgment | Supporting | Opposing |
+|---|---|---|---|
+| 63 and 71 | Vacated. Classification established. Remanded solely for strict scrutiny and any necessary remedy, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
+| 69, 70, 74, 77, 80, 89, 90, 92 and 95 | Vacated and remanded for district-specific findings, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
+| 75 | Judgment for Virginia affirmed, 8–1 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | Thomas |
 
-The dismissal with prejudice and denial of declaratory and injunctive relief stand on the merits of the equal protection claim pursued to judgment.
+**Authority.** Five Justices establish the sufficient ground for scrutiny and the remand rule. Four conclude Virginia carried its burden in District 75. Four others would affirm without reaching justification. The judgment sustaining District 75 has eight votes. The sufficiency of Virginia’s justification has four.
 
 #### Opinion Topology
 
-STONE-ZSELA, C. J., delivered the opinion of the Court, in which GINSBURG, BREYER, ROBERTS, SOTOMAYOR, KAGAN, and KRUGER, JJ., joined in full, and in which KENNEDY and THOMAS, JJ., joined in part. KENNEDY, J., filed an opinion concurring in part and dissenting in part, in which THOMAS, J., joined as to Part I. THOMAS, J., filed an opinion concurring in part and dissenting in part.
+| Writing | Author | Joined by | Scope |
+|---|---|---|---|
+| Opinion of the Court | Kagan | All Justices in Part I. Stone-Zsela, Kennedy, Thomas and Kruger in Parts II–IV and VI | Thomas does not join Part VI as it affirms District 75. |
+| Part V, District 75 | Kagan | Stone-Zsela, Kennedy and Kruger | Opinion of four Justices. |
+| Concurrence | Stone-Zsela | None | The two controlling examples. |
+| Concurrence | Kennedy | Thomas as to the additional ground for scrutiny | Kennedy also joins Part V. |
+| Dissent in part | Thomas | None | District 75. |
+| Concurrence in the judgment in part and dissent in part | Ginsburg | Breyer, Roberts and Sotomayor | Concurs in the judgment on District 75 and dissents as to the other districts. |
 
-| Writing | Author | Joined by | Relationship to judgment | Scope joined |
-|---|---|---|---|---|
-| Opinion of the Court | Stone-Zsela | Kennedy and Thomas in part | Neither joins the ground for affirmance in all twelve districts given in Parts IV–V. | Parts I–III only. |
-| Concurrence in part and dissent in part | Kennedy | Thomas in Part I | Would vacate and remand as to the eleven districts. Agrees only in the judgment on the merits of District 75. | Part I concerns the eleven districts. In Part II Kennedy alone would sustain District 75 on grounds of justification. |
-| Concurrence in part and dissent in part | Thomas | Alone | Would vacate and remand as to District 75 as well. | Joins Part I of Kennedy’s opinion and gives an additional ground for scrutiny. |
+#### Opinion of Justice Kagan
 
-#### Controlling Propositions and Authority
+All nine Justices join Part I. Chief Justice Stone-Zsela and Justices Kennedy, Thomas and Kruger join Parts II–IV and VI of Justice Kagan’s opinion, Justice Thomas except as Part VI affirms District 75. Part V is the opinion of four Justices.
 
-All nine Justices join Parts I–III of the Court’s opinion. Parts IV–V control by the votes of Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. Those seven adopt the same ground in every district.
+##### I. The question presented
 
-##### I. Direct review and the claim before the Court
+Virginia sought a Black voting-age population of at least 55 percent in twelve House districts. Each district reached that figure. Before redistricting, their percentages ranged from 46.3 to 62.7. The question is what Virginia did when the communities it proposed to place together failed to produce the prescribed number.
 
-A voter personally subject to the challenged district assignment may contest it when enforcement causes the asserted unequal treatment and prospective relief could redress it. The Court has direct jurisdiction over this three-judge court’s denial of an injunction on the merits.
+Residents of each challenged district contest their own assignments. The findings establish their exposure to the boundaries at issue. Whether those assignments denied equal protection goes to the merits. The three-judge court had jurisdiction, and its denial of injunctive relief is properly before us on direct appeal.
 
-Under 28 U.S.C. §§2284 and 1253, *Shapiro* and *Johnson v. Miller*, the substantial constitutional challenge to statewide legislative apportionment called for three judges. The complaint included allegations that the lines concentrated Black voters to diminish their electoral power. Failure on the theory ultimately pursued does not turn the original action into a frivolous one.
+The voters pursued a challenge to racial assignment and Virginia’s justification for it. Their references to packing did not submit a separate claim of intentional dilution for decision. We decide the constitutional significance of the choices contested at trial. We authorize no trial of a new claim by virtue of overlapping evidence.
 
-*Wittman* separates the route of appeal from the appellant’s own stake. *Alabama Legislative Black Caucus* requires proof for each district, and *Brumfield* requires evidence appropriate to the stage of review. Here each voter identifies an assignment that determines the electorate in which that voter participates. The officials enforce it. An injunction against using the lines could end the asserted injury. This establishes more than residence or a general objection to state policy. Under *Miller* and *Bush v. Vera*, a voter may show that personal stake and still lose on the merits.
+The District Court demanded an actual conflict between race and conventional districting criteria before finding predominance in eleven districts. That was error. Two maps can respect county lines equally well. A directive concerning race may still decide which map is selected. The court must consider the district as a whole, including instructions, rejected configurations, testimony, transfers and the final lines. Neither an irregular shape nor a second map is indispensable. We review findings of fact for clear error and the constitutional standard independently.
 
-Paragraphs 2 and 103 of the corrected amended complaint refer to the concentration of Black voters and diminished influence elsewhere. Paragraphs 105–06, the voters’ post-trial presentation and the questions on appeal identify unjustified racial predominance itself as the violation. The voters did not pursue an independent claim of intentional dilution to judgment. Further proof of exposure on an existing claim, allowed in *Alabama*, differs from adding a new theory after trial.
+##### II. Equal membership in the electorate
 
-##### II. A regular district can reflect a decisive racial choice
+In *Perry*, Part IV concerning District 25, we identified two ways in which a resident might establish an injury. The State might apply an operative personal racial classification, or its design might independently impair equal civic participation. Today we address the first.
 
-A voter may prove that race predominated in drawing a district without showing an actual conflict with traditional districting criteria. The court must examine the choices shaping that district as a whole, weighing direct and circumstantial evidence under ordinary evidentiary rules. On appeal, factual findings of purpose are reviewed for clear error. The governing legal standards and the legal consequences of those findings receive independent review.
+A State may study voting patterns, examine racial polarization and ask whether a community will retain the practical opportunity to elect its preferred candidates. Nor does the Constitution entitle a voter to a preferred district. The question here arises when officials make the racial composition of a neighborhood a binding condition of its admission to the electorate and use the neighborhood as a means of sorting its residents by race.
 
-Under Part V of *Johnson v. Miller*, shape is evidence. It cannot displace instructions, testimony, transfers or evidence of alternatives. Two configurations may respect the same communities and be equally compact, yet lawmakers may prefer one solely because of the race of the residents it includes. Race can take priority even while partisan, community or incumbency considerations do real work. Population equality may explain how many voters had to move without explaining why the legislature moved these voters.
+Consider two proposals to keep a neighborhood together. An official may study each proposal to determine whether it would destroy an existing electoral opportunity. But suppose the official is directed to reject the neighborhood whenever its residents contribute too few persons of the prescribed race, whatever the local electoral evidence shows. If that instruction controls the actual boundary, the State has applied a racial test to the residents’ political assignment. Moving everyone on the block together cannot by itself insulate the use of the block as a racial proxy.
 
-All twelve districts met the 55% target, although the earlier Black voting-age shares ranged from 46.3% to 62.7%. A common instruction across such different districts may be powerful evidence. Its uniform attainment does not resolve the dispute over how rigidly it operated in each district. In District 77, the voters report a Black voting-age share of 44.2% in areas added and 25.9% in areas removed. They identify alternatives avoiding a western extension. Those submissions bear on purpose along with the competing explanations based on partisanship and protection of incumbents. The District Court erred in making an actual conflict indispensable.
+**We hold that a resident establishes an operative racial classification by proving that officials treated a racial allocation as binding, used the racial composition of identifiable areas as a proxy for the residents they sought to include or exclude, and thereby materially determined the composition of that resident’s district.** The proof must connect the practice to the plaintiff’s own electorate. A statewide instruction cannot carry that burden in every district by itself.
 
-##### III. The federal voting requirement measures electoral ability
+The injury consists in being governed by a racial condition of political membership. It is complete upon assignment. A citizen need not wait for a representative to refuse assistance or for a candidate to lose. We do not infer that all residents share political views or that a majority-Black district confers inferior status.
 
-Under §5 of the Voting Rights Act a covered jurisdiction seeking advance approval must prove by a preponderance of the evidence both that protected voters retain their practical ability to elect their preferred candidates relative to the last lawful benchmark and that the change lacks any discriminatory purpose, including an aim to perpetuate existing dilution. A fixed racial percentage by itself proves neither proposition.
+##### III. Proof, justification and precedent
 
-*Shelby County* sustained the renewed coverage formula. Under *Texas v. United States* and Part III of *Alabama*, prevailing patterns of turnout, voting cohesion, returns in representative elections and dependable support across racial groups can show what voters could actually achieve. Reliable coalitions count. Greater influence elsewhere cannot replace a lost ability to elect. Considering racial conditions to evaluate compliance differs from aiming to disadvantage voters. Political and discriminatory purposes can coexist.
+The voter bears the initial burden by a preponderance of the evidence. A useful factual question is whether a community otherwise available for inclusion was accepted or rejected because of what its racial makeup would do to the required number. Instructions tied to particular transfers, contemporaneous explanations and comparisons of similarly situated areas can answer it. A genuine estimate may be revised when local evidence changes. An announced estimate that repeatedly forecloses consideration of otherwise available choices may operate as a command. A final percentage, even in every district, cannot answer that question alone.
 
-The contested 2005 elections, polarized voting, differences in turnout and the presence in District 75 of prisoners ineligible to vote help explain why a voting-age majority could overstate electoral strength. Concern about Delegate Tyler’s reelection helped shape the target. Evidence specific to that district cannot establish the need for the same percentage in eleven others.
+Once the classification is established, the State must demonstrate a compelling interest and narrow tailoring. Assuming compliance with §5 is compelling, Virginia needs strong local evidence giving it good reason to believe the challenged choices were needed to preserve practical electoral ability against the lawful benchmark. It need not prove certain liability or a single permissible map. It must explain why the particular allocation fits the risk in that district, considering workable alternatives. Preclearance does not resolve the constitutional question.
 
-The Department of Justice precleared the plan on June 17, 2011. That decision neither resolves a voter’s constitutional claim nor shifts the voter’s initial burden. *Shaw* and *Morris* distinguish the challenge to state action from review of the federal clearance decision, which is outside this appeal. Under Part IV of *Miller*, a State may lawfully take account of racial conditions to protect electoral opportunity even when federal law does not compel the precise boundaries selected.
+*Shaw*, *Johnson v. Miller*, *Bush v. Vera*, *Cano* and *Alabama Legislative Black Caucus* continue to foreclose liability from predominant racial purpose alone. *Perry* rejected the inference from a target and a district linking distant communities. We adhere to that result. We disapprove language in those decisions to the extent it categorically excludes proof of an operative personal classification through the actual selection of neighborhoods under a binding racial rule.
 
-##### IV. Racial predominance alone does not establish unequal treatment
+We recognize the reliance of legislatures that must plan for federal voting protections. The distinction we draw preserves the use of demographic evidence and protects supported compliance decisions. A categorical exemption whenever officials employ geographic units would leave the protection recognized in *Perry* dependent on the scale at which the mapmaker worked. The same racial command could govern a street, a precinct or a county. Its constitutional treatment must turn on what the officials did with it.
 
-Even when race controls the composition of a shared territorial electorate and ordinary districting principles give way, that fact alone neither establishes an equal protection deprivation nor triggers strict scrutiny. Under *Shaw*, *Johnson v. Miller*, *Bush* and *Alabama*, the voter must identify an independently protected right or interest impaired by the assignment.
+*Easley* still requires judgment for defendants where a purpose-only theory is all that remains. These voters contested the force of the 55 percent requirement, the selections made under it and the adequacy of Virginia’s defense. The parties may address those matters under the standard announced today. *Alabama* continues to govern a separately presented intentional-packing claim, including comparative impairment, discriminatory purpose and the same-decision defense.
 
-The objection is that the State treats a voter differently at the moment it chooses that voter’s district. A mandatory racial floor can invite officials to treat neighbors as members of political blocs defined by race. Proof of such a purpose matters. And the boundaries themselves can exclude voters, intentionally dilute their votes, materially impair organization, nomination, candidacy or voting, impose inferior civic membership or otherwise deny equal treatment. Formal permission to cast a ballot would be no answer. Neither a later official act nor a changed election winner is necessary.
+##### IV. District-specific holdings
 
-But deciding which neighbors share a representative, even deliberately to secure a racial majority, does not of itself impose a racial condition of eligibility, assign a voter a political belief or change the representative’s legal obligations by race. The State has determined the composition of the common electorate. That choice alone establishes no separate disability at the time of assignment. *Adarand* requires substantial justification when the government allocates competitive opportunity by race. It presupposes an operative change in that opportunity. *Robertson* likewise distinguishes improving an incumbent’s electoral prospects from conferring candidacy rights by race. In *Perry*, a demographic target and contested geography in District 25 did not establish a separate infringement. The Court adheres to that distinction here.
+The District Court found that the mapmakers employed a 55 percent Black voting-age population floor. We leave that finding intact. Whether the floor decided a material assignment requires a separate answer for each district. In two districts the record permits only one conclusion on that narrower question. In nine the trial court must make further findings.
 
-##### V. The claim tried permits judgment in every district
+###### A. Districts 63 and 71. Classification established
 
-A court must enter judgment for the defendants when predominant racial design is the sole asserted violation and the voters could establish no more on that theory by further findings. The Court accepts the finding of predominance in District 75 and assumes the strongest inference of predominance in each of the other eleven districts.
+**District 63. Compulsory transfer.** Delegate Dance identified the part of Dinwiddie County transferred from District 63 to District 75 and explained why those residents were selected. Their inclusion was needed to bring District 75 to the prescribed racial minimum. The panel itself recognized the racial basis for splitting the county. The general finding concerning the floor and the evidence about this transfer establish that the racial requirement controlled the removal of a substantial part of District 63’s community.
 
-The strongest argument for a return is the combination of the packing allegations and the transfers and alternatives identified for District 77. *Cano* and Part IV of *Alabama* explain why preservation matters. On an intentional packing claim, a voter must identify a material impairment of equal participation in the particular district, connect that loss to the boundaries by comparison with a practicable lawful configuration and establish that discriminatory purpose substantially motivated the choice. A gain elsewhere cannot offset the local impairment. The State then has to prove by a preponderance that its actual independent lawful reasons would have produced materially the same lines. If it fails, the proved injury establishes liability.
+Jones explained that moving Hopewell precincts into District 63 eliminated a water crossing in District 74. That explanation addresses how officials replaced population. It leaves intact the reason they removed southern Dinwiddie in the first place. The State applied a racial condition to membership in the district from which the residents were taken as surely as it did in selecting residents for the receiving district.
 
-*Black Political Task Force* illustrates how transfer evidence, local voting patterns and feasible alternatives together can establish lost opportunity under §2’s distinct statutory inquiry. Here the voters offered their comparisons to prove racial design. The comparisons do not by themselves establish impairment, and the independent dilution theory was not preserved. *Hunt* and *Easley* confine further proceedings to claims actually presented.
+We hold that an operative classification is established in District 63. On remand Virginia may rely on its obligation to protect electoral opportunity in District 75. It must explain why that obligation gave it strong grounds to make this particular division of Dinwiddie, considering feasible alternatives and the scope of the transfer. The judgment for District 75 remains undisturbed.
 
-Correcting the conflict requirement could at most produce for the eleven the very finding assumed here. In District 75 the existing finding calls for no strict scrutiny on this claim. The voters’ challenge to the adequacy of Virginia’s explanation depends on a constitutional requirement of justification that does not arise on this claim. Affirmance rests on the insufficiency of the claimed deprivation, independently of the panel’s assessment of tailoring or any determination that §5 required a 55% floor.
+**District 71. Foreclosed retention.** Delegate McClellan explained that keeping any part of Precinct 207 would have brought District 71 below the prescribed minimum. Its removal divided the Fan neighborhood. The State thereby excluded an existing arrangement from consideration on racial grounds.
+
+The record contains two serious objections. Replacement Precinct 204 was racially similar, and the neighboring incumbent had reasons to seek Precinct 207. The first comparison concerns the relative composition of two precincts. It does not answer whether retaining any portion of 207 remained available within the population and boundaries under consideration. The second explains why another official might prefer the transfer. It does not contradict the specific evidence that the racial floor independently foreclosed retention. We need not settle the dispute over which incumbent preferred which configuration to decide whether the legislature permitted retention.
+
+We hold that the floor operated as a binding condition of continued membership in District 71. Virginia must now connect the exclusion of Precinct 207 to the electoral opportunity at risk in that district and explain why workable alternatives retaining all or part of the precinct would not adequately protect that opportunity.
+
+**Scope of both holdings.** A racial rule may decide who must move or who cannot stay. Either can establish a personal classification when officials use the racial composition of an identifiable area to select its residents and thereby materially shape the plaintiff’s electorate. The classification question is closed in both districts. Whether either classification violates equal protection depends on Virginia’s justification.
+
+###### B. Nine districts. Classification remains open
+
+The trial court’s focus on departures from traditional criteria left unresolved whether the racial floor eliminated choices among otherwise conventional configurations. The voters retain the initial burden in each of the following districts. The court shall reach strict scrutiny only where that burden is met.
+
+**District 69. Remand.** McClellan linked the floor to this district. Split precincts increased from two to four. Multiple crossings of the James support the court’s finding that the district could function as a community. Examine the population selected by the splits and the alternatives officials considered. The voters still must connect a particular assignment to the floor. The mere existence of additional splits supplies no such finding.
+
+**District 70. Remand.** The northern projection contains Delegate McQuinn’s home. Jones explained why removing it would have affected the neighboring district. Accept the residence evidence absent a proper basis to revisit it. Decide whether protection of the incumbent explains the extent of the projection and whether the floor separately constrained the exchanges with District 71. McClellan’s testimony warrants that inquiry.
+
+**District 74. Remand.** The plan reduced locality splits from four to two, changed the Hopewell arrangement and followed parts of the Henrico boundary. Jones also described adding Republican precincts. Trace the areas released to 63 and retained in 74. A fall in the Black voting-age percentage is compatible with officials releasing population only until a binding floor was reached. It cannot establish that hypothesis unaided.
+
+**District 77. Remand.** The voters identified a western extension, alternatives avoiding it and Black voting-age shares of 44.2 percent in added areas and 25.9 percent in removed areas. Examine those exchanges against the transfer of the Airport precinct and Spruill’s request to reunite old South Norfolk. Decide whether the racial minimum eliminated an available configuration or whether the exchanges served neighborhood and political interests without a racial condition.
+
+**District 80. Remand.** The finding that protecting incumbents drove the configuration deserves particular weight. District 80 acquired Democratic areas formerly in 79, and nearby incumbents’ homes restricted the options. The question left open is whether the racial requirement screened out other choices that also protected those incumbents. A correlation between Democratic voting and race cannot resolve that issue. If the evidence remains evenly balanced, Virginia prevails.
+
+**District 89. Remand.** The addition of Berkley brought a heavily Black precinct across water near Delegate Alexander’s residence. A separate northern extension included his business. Examine those choices independently. A persuasive explanation for the business extension does not explain the selection of Berkley. Proximity to the incumbent and the actual precinct alternatives matter.
+
+**District 90. Remand.** Removing the Chesapeake portion reduced locality splits. One disputed Virginia Beach segment had among the district’s lowest Black voting-age shares. That is a substantial obstacle to the voters’ account of that segment. Examine the Virginia Beach extensions together with the Norfolk choices and decide whether the minimum restricted the available population exchanges. A water crossing alone proves nothing about racial assignment.
+
+**District 92. Remand.** The district became more compact, reunited downtown Hampton and eliminated split precincts. Those are substantial reasons to credit Virginia. They leave unresolved whether a racial minimum dictated which whole precincts could be joined in Hampton. If the statewide target and its attainment are the only evidence connecting the floor to this district, the court must enter judgment for Virginia.
+
+**District 95. Remand.** Split precincts increased from one to six. Jones described a route through Republican territory to reach Democratic voters. The plan also avoided pairing incumbents. Examine the River and South Morrison choices and the narrow connections to determine whether political returns explain which portions entered or whether a racial requirement controlled among politically suitable choices. Neither visual inspection nor the number of splits resolves that dispute.
+
+##### V. District 75 · Opinion of four Justices
+
+We would sustain District 75 even assuming the racial requirement operated as a binding condition of assignment. The legislature examined contested primary and general elections in 2005, racial polarization, differences in turnout and the number of residents included in the voting-age count who were incarcerated and unable to vote. Those facts gave Virginia reason to believe a bare majority would overstate effective electoral strength. The inquiry concerned voters’ continued ability to choose a candidate, independent of the incumbent’s interest in reelection.
+
+That evidence adequately explains the margin selected here. Virginia could not carry its burden elsewhere by copying the result of this inquiry. The judgment as to District 75 is affirmed.
 
 #### Precedent Treatment
 
-- *Shapiro v. McManus* continues to require a three-judge court for a substantial statewide legislative apportionment challenge.
-- *Wittman v. Personhuballah* keeps the direct appeal and proof of the appellant’s personal stake separate.
-- *Brumfield v. Louisiana State Board of Education*, Part I, requires proof tied to the challenged action at the stage when standing is tested.
-- *Shaw v. Reno* retains the distinction between the racial composition of a territory and a deprivation of equal rights. Its rule on review of federal clearance remains separate.
-- *Johnson v. Miller*, Parts I–V, governs personal exposure, direct review, the legal effect of predominance, lawful state choice and proof of purpose without a geometric requirement.
-- *Bush v. Vera* permits decision on assumed subordination of traditional criteria when the sole claim concerns the racial design of a shared electorate.
-- *Hunt v. Cromartie* confines a return for trial to an actually presented, independently cognizable wrong.
-- *Easley v. Cromartie* applies that limit after a finding of predominance.
-- *Adarand Constructors, Inc. v. Peña* retains its substantial-justification requirement for a racial allocation of competitive opportunity.
-- *Robertson v. Bartels* distinguishes an incumbent’s electoral prospects from a separate allocation of rights.
-- *Cano v. Davis* preserves the need to identify impairment and its cause on an intentional participation claim.
-- *League of United Latin American Citizens v. Perry*, Part IV on District 25, applies the same constitutional distinction to a demographic target and disputed geography.
-- *Black Political Task Force v. Galvin* illustrates proof of a local loss under §2. Its results inquiry remains distinct from proof of intentional dilution.
-- *Shelby County v. Holder* sustained the geographic coverage formula renewed in 2006.
-- *Texas v. United States* requires separate proof of electoral ability and the absence of prohibited purpose under amended §5.
-- *Morris v. Gressette* preserves the limits on judicial review of the Attorney General’s preclearance determination.
-- *Alabama Legislative Black Caucus v. Alabama*, Parts I–IV, governs district-specific standing, constitutional injury, effective electoral choice and preserved packing claims. Its partial remand was tied to the independent claims presented there.
+- *Shaw v. Reno*, *Johnson v. Miller*, *Bush v. Vera*, *Cano v. Davis* and *Alabama Legislative Black Caucus v. Alabama* continue to foreclose liability from predominant racial purpose alone. Their language is disapproved to the extent it categorically excludes proof of an operative personal classification through the selection of neighborhoods under a binding racial rule.
+- *League of United Latin American Citizens v. Perry*, Part IV on District 25, is adhered to in its result and supplies the protection against a personal racial classification applied here.
+- *Easley v. Cromartie* still requires judgment for defendants where a purpose-only theory is all that remains.
+- *Alabama Legislative Black Caucus v. Alabama* continues to govern a separately presented intentional-packing claim.
 
 #### Current Law
 
-A court considering racial purpose must weigh the whole district’s evidence even if every boundary can be explained in conventional terms. Proof that race controlled the choice can support a claim of exclusion, intentional dilution or another impairment of equal participation. Predominance alone supplies no constitutional ground for relief. Independent constitutional and statutory claims retain their own elements, burdens, remedies and rules of preservation and preclusion. The judgment extends only to the design claim pursued here.
+A resident establishes an operative racial classification by proving that officials treated a racial allocation as binding, used the racial composition of identifiable areas as a proxy for the residents they sought to include or exclude, and thereby materially determined the composition of that resident’s district. A racial rule may decide who must move or who cannot stay. Once the classification is established the State must demonstrate a compelling interest and narrow tailoring. Racial purpose alone, a percentage alone and a statewide instruction alone do not carry the voter’s burden.
 
 #### Separate Positions Relevant to the Decision
 
-**Justice Kennedy, concurring in part and dissenting in part, joined by Justice Thomas in Part I.** Both Justices join Parts I–III of the Court’s opinion. In Part I of his separate opinion Justice Kennedy would change the rule of *Shaw*, *Miller*, *Bush* and their successors through *Perry* and *Alabama*. When the government decides where a person will vote predominantly by race, subordinating ordinary criteria, the classification itself warrants strict scrutiny. Equality of rights within the district does not answer the objection to the government’s choice of who belongs there. The objection reaches the assignment even where the lines appear regular. This proposal would change the territorial rule independently of *Adarand*’s standard for distributing competitive opportunities.
+**Chief Justice Stone-Zsela, concurring.** The two controlling examples are the transfer from 63 and the refusal to retain residents in 71. The inquiry in each is which choice the racial condition took away. I joined Part IV of *Perry*. Its reference to a personal classification must have practical content. Ask the official why the community could not remain. An answer about turnout, opportunity or population may be tested against the record. An answer that the community supplied too few residents of a particular race identifies the condition of assignment when the evidence shows that answer controlled the line. *Bush v. Gore* concerned the standards used to credit ballots. It supplies an analogy about the administration of equality, although *Perry* supplies the rule here.
 
-Both would vacate as to the eleven districts and preserve unaffected findings. On this ground the voters would have to prove predominance in each district on the whole evidence. If they did, Virginia would have to establish a compelling interest and narrow tailoring. Assuming compliance with valid §5 duties can be compelling, the State would need strong local evidence supporting a reasonable belief that racial choices were needed to preserve actual electoral ability, and a close fit in light of workable alternatives. A demographic percentage, federal clearance or the evidence in 75 cannot answer for another district. Exact federal compulsion and proof in hindsight that only one map could work would demand too much. A proved violation would call for prospective relief confined to injured districts and necessary adjoining lines, giving the legislature a practicable first opportunity to act subject to timely judicial relief.
+**Justice Kennedy, concurring, joined on this point by Justice Thomas.** We join the Court’s sufficient ground for review. We would also require justification whenever race predominates in the assignment of voters through subordination of ordinary criteria, even without proof of a binding numerical rule. Justice Kennedy joins Part V.
 
-In Part II, Justice Kennedy alone would affirm on the merits in District 75 because Virginia satisfied that inquiry. The contested 2005 elections and polarized voting, combined with differences in turnout and the number of prisoners unable to vote, gave the legislature concrete reasons to believe that a bare voting-age majority would overstate electoral ability. Those considerations adequately connect the local racial choices to preservation of opportunity apart from an interest in reelecting Delegate Tyler.
+**Justice Thomas, dissenting in part.** I would return District 75 as well. Evidence that a population count overstates eligible voters does not adequately identify the benchmark opportunity or explain which particular transfers were necessary to preserve it.
 
-**Justice Thomas, concurring in part and dissenting in part.** Justice Thomas joins Parts I–III of the Court’s opinion and Part I of Justice Kennedy’s opinion. Consistent with his position in *Bush*, he would also require strict scrutiny when lawmakers deliberately assign voters to guarantee a racial majority. Awareness of demographics alone is different. The operation of the disputed floor thus requires findings in the eleven districts even under this additional inquiry.
-
-He would vacate as to District 75 while preserving the predominance finding. Applying §5 as in *Texas v. United States*, he would require evidence linking the lawful benchmark, the candidates voters actually preferred and the particular assignments Virginia made to protect their opportunity. Turnout and ineligibility can explain why the population count overstates voting strength. They do not by themselves identify shared political choices or show how the selected boundaries protect them. Ancestry cannot answer those questions. Even assuming a compelling compliance interest, he would return the case for that focused examination of fit.
+**Justice Ginsburg, joined by Justices Breyer, Roberts and Sotomayor, concurring in the judgment in part and dissenting in part.** We would affirm throughout. *Perry* required a personal classification. The Court still permits an inference about the treatment of an individual from the composition of an area whose residents enter the same district together. The force of an instruction tells us a great deal about motive. It does not tell us which resident acquired a different legal status. Even under the new rule, we would return the disputed inferences about Dinwiddie and Precinct 207 to the trial court before treating classification as settled. On the claim pursued, *Easley* forecloses another trial. We do not reach Virginia’s justification.
 
 #### Mandate, Remedy, and Stage
 
-The October 22, 2015 judgment remains in force. This appeal concludes the action.
+**VI. Mandate.** The judgment is affirmed as to District 75 and vacated as to the other eleven districts. The following directions govern on remand.
+
+1. **Districts 63 and 71.** Proceed directly to strict scrutiny. Virginia bears the burden. The court may receive evidence on justification, fit and remedy. It may not reopen classification or demand proof of lost votes, electoral defeat or intentional dilution.
+2. **Districts 69, 70, 74, 77, 80, 89, 90, 92 and 95.** Preserve unaffected findings. Resolve classification separately for each district under Parts II–IV. Enter judgment for Virginia wherever the voters fail their burden. Apply strict scrutiny wherever they succeed.
+3. **Relief.** Sustain each justified classification. Enjoin future use of any district that fails scrutiny. Give the legislature a practicable first opportunity to cure, provide timely judicial relief if needed and limit adjoining changes to those necessary for a lawful remedy. District 75’s merits are closed. A necessary adjoining adjustment does not reopen them.
 
 #### Source Notes
 
-*Bethune-Hill v. Virginia State Board of Elections*, 141 F. Supp. 3d 505, 513–14, 519, 531–32, 556–57, 566 (ED Va. 2015). Corrected amended complaint ¶¶2, 103, 105–06. Plaintiffs’ post-trial brief at 22–23. District Court opinion at 5–6, 22–31, 117–24, 139–43, 155–76. Judgment of October 22, 2015. U.S. Const., Amdt. 14, §1. 28 U.S.C. §§1253, 2284. Voting Rights Act §§2, 4(b), 5, 14(b).
+*Bethune-Hill v. Virginia State Board of Elections*, 141 F. Supp. 3d 505, 531–32, 553–78 (ED Va. 2015). Trial transcript 29–30, 39–42, 70, 80, 92, 336, 345 and 356. The figures for areas added and removed in District 77 are the voters’ submissions. U.S. Const., Amdt. 14, §1. 28 U.S.C. §§1253, 2284. Voting Rights Act §5.
 
 **End of entry: Bethune-Hill v. Virginia State Board of Elections, Merits decision, March 1, 2017.**
 

@@ -4,7 +4,7 @@
 
 | Effective date | Case or matter | Event | Posture after event |
 |---|---|---|---|
-| May 22, 2017 | *Cooper v. Harris* | Reversed as to Districts 1 and 12 | Injunction and compulsory redistricting order vacated. Remand solely for judgment for the officials on the claim tried. |
+| May 22, 2017 | *Cooper v. Harris* | Affirmed as to Districts 1 and 12 | The prohibition on further elections under the 2011 districts remains in force. |
 | May 22, 2017 | *TC Heartland LLC v. Kraft Foods Group Brands LLC* | Reversed on patent venue and remanded | Mandamus petition returned to the Federal Circuit. The infringement action remains pending. |
 | May 22, 2017 | *Water Splash, Inc. v. Menon* | Vacated and remanded | Remaining preserved objections return to the Fourteenth Court of Appeals. The default judgment and injunction are not reinstated. |
 | May 25, 2017 | *Flytenow, Inc. v. FAA* | Affirmed | Review concluded. The agency’s interpretation governs the proposed service. |
@@ -24,117 +24,117 @@ Merits decision, May 22, 2017
 
 #### Chronology and Posture
 
-Argued December 5, 2016, as *McCrory v. Harris*. All nine Justices participated at argument and decision.
+*Cooper v. Harris*, No. 15-1262. Argued December 5, 2016, as *McCrory v. Harris*. Decided May 22, 2017.
 
 A three-judge District Court for the Middle District of North Carolina enjoined further use of Congressional Districts 1 and 12 after trial. The officials appeal directly. They contest the effect of the state judgment in *Dickson*, the inference from a racial target, the need for an alternative map, the findings of predominance and the showing required to justify District 1 under the Voting Rights Act. Plenary consideration has satisfied the request for review in light of the conflicting state judgment.
 
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger participated at argument and decision.
+
 #### Judgment
 
-**Judgment invalidating Congressional Districts 1 and 12 reversed, 7–2 on each district.**
+**The Court affirms the judgment invalidating both congressional districts.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
-
-**Opposing:** Justices Kennedy and Thomas would affirm both invalidations and the injunction.
-
-The Court vacates the injunction and compulsory redistricting order and remands solely for entry of judgment for the officials on the claim tried.
+| District | Disposition | Supporting | Opposing |
+|---|---|---|---|
+| Congressional District 1 | Invalidation and injunction affirmed, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
+| Congressional District 12 | Invalidation and injunction affirmed, 5–4 | Stone-Zsela, Kennedy, Thomas, Kagan and Kruger | Ginsburg, Breyer, Roberts and Sotomayor |
 
 #### Opinion Topology
 
-KRUGER, J., delivered the opinion of the Court. STONE-ZSELA, C. J., filed a concurring opinion. KENNEDY, J., filed an opinion concurring in part and dissenting in part, in which THOMAS, J., joined. THOMAS, J., filed an opinion concurring in part and dissenting in part.
+| Writing | Author | Joined by | Scope |
+|---|---|---|---|
+| Opinion of the Court | Kruger | All Justices in Parts I–II. Stone-Zsela, Kennedy, Thomas and Kagan in Parts III–VI | Controlling in both districts. |
+| Concurrence | Stone-Zsela | None | Sustains both findings. |
+| Concurrence | Kennedy | Thomas | Predominance would independently require justification. |
+| Concurrence | Thomas | None | A racial majority instruction also suffices. |
+| Dissent | Ginsburg | Breyer, Roberts and Sotomayor | Would reverse and direct judgment for the officials. |
+| Dissent | Roberts | None | District 12. |
 
-| Writing | Author | Joined by | Relationship to judgment | Scope joined |
-|---|---|---|---|---|
-| Opinion of the Court | Kruger | Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | Reversal as to both districts | Entire opinion |
-| Opinion of the Court (partial joins) | Kruger | Kennedy and Thomas | Would affirm as to both districts | Parts I–III |
-| Concurrence | Stone-Zsela | — | Joins the Court in full | Sustains the findings of motive in both districts. |
-| Concurrence in part and dissent in part | Kennedy | Thomas | Would affirm as to both districts | Kennedy joins Parts I–III of the Court’s opinion. Thomas joins Kennedy’s opinion. |
-| Concurrence in part and dissent in part | Thomas | — | Would affirm as to both districts | Joins Parts I–III and Kennedy’s opinion. Gives additional grounds for scrutiny and for rejecting the defense. |
+#### Opinion of Justice Kruger
 
-#### Controlling Propositions and Authority
+Justice Kruger delivers the opinion of the Court. All Justices join Parts I–II. Chief Justice Stone-Zsela and Justices Kennedy, Thomas and Kagan join Parts III–VI.
 
-**Authority:** All nine Justices join Parts I–III. The seven Justices supporting the judgment join Parts IV–V.
+##### I. Jurisdiction and the state litigation
 
-##### I. Personal stake and direct review
+David Harris votes in District 1 and Christine Bowser in District 12. Each challenges the method by which the State constituted that voter’s own electorate. The record establishes their exposure, enforcement by the officials before us and the availability of effective relief. The officials are subject to the injunction and have their own interest in reversing it. The election conducted under the replacement plan in 2016 did not moot the case. Section 2 of North Carolina Session Law 2016-1 makes the continuing operation of the replacement plan depend on the disposition of the injunction. The three-judge court properly sat under 28 U.S.C. §2284. We have jurisdiction under §1253.
 
-**Controlling proposition:** Voters who personally undergo the challenged assignments may contest the unequal treatment they allege when the officials enforce the lines and prospective relief would redress it. A replacement law that restores the old districts upon reversal leaves the controversy live.
+Under §1738, *Dickson* receives the effect North Carolina would give it. Neither voter was a party. The officials did not establish the organizational memberships on which their theory of representation depended. A common objection to a map establishes neither control nor adequate representation. We need not decide the effect of a different record. Neither claim nor issue preclusion bars this suit. The state court’s contrary factual assessment deserves consideration without displacing our review of the findings made here.
 
-**Controlling explanation:** Harris votes in District 1 and Bowser in District 12. Each contests the official choice of the electorate in which that voter must participate. The injunction restrains the officials themselves. Under *Wittman* each side has its own stake, and under *Brumfield* the record must support that stake at this stage. The actual assignments do so under *Alabama Legislative Black Caucus*. Whether the claim proves a deprivation is a question on the merits.
+##### II. Proof of legislative purpose
 
-The November 2016 election used the new map. Section 2 of North Carolina Session Law 2016-1 makes its continued operation depend on the judgment. Reversal will change the governing lines. As in *Bethune-Hill*, the allegations of harmful concentration present a substantial constitutional challenge to apportionment. Under *Shapiro* and 28 U.S.C. §2284 three judges properly heard it. Section 1253 authorizes this direct appeal from their injunction.
+We review the trial court’s findings about what the legislature did and why for clear error. We independently decide their legal consequences. Racial and partisan preferences may correlate closely. A comparison map can expose the difference between the two explanations. Instructions, admissions and the selection of particular neighborhoods can do the same. The voters had no categorical obligation to submit a competing map achieving every partisan objective. Neither a peculiar shape nor a conflict with traditional criteria is indispensable.
 
-##### II. The state litigation
+##### III. The claim tried and the finding that matters
 
-**Controlling proposition:** Under 28 U.S.C. §1738 the federal court gives the state judgment the effect North Carolina would give it. Neither claim nor issue preclusion binds these voters on the showing made.
+*Bethune-Hill* asks whether officials applied a binding racial allocation through the choice of geographic units as proxies for the residents to be included or excluded, materially determining the plaintiff’s own electorate. The voter bears the initial burden by a preponderance of the evidence. Only after that showing must the State justify the classification under strict scrutiny.
 
-**Controlling explanation:** The State needed to connect Harris and Bowser to the parties bound by *Dickson*. They were not parties. Even the organizational affiliations on which the State rested its claim of a binding relationship remained unproved at the close of trial. The panel reasonably so found. Sharing an interest in a map establishes neither control of litigation nor adequate representation. *Taylor v. Sturgell* explains the due process protection of nonparties, though its federal common-law rule concerns federal judgments. Whether the asserted membership would suffice on a fuller showing remains open because the indispensable factual premise is missing.
+In *Bethune-Hill*, District 63 established that a binding racial allocation can compel a transfer. District 71 established that it can foreclose retention. Those holdings settled classification and left justification open. In nine other Virginia districts even classification required further findings. Here the panel expressly found a nonnegotiable floor in **both** North Carolina districts. Officials first determined which arrangements met the racial requirement. Other criteria operated within the range left open. See 159 F. Supp. 3d 600, 610–14, 615–22. The panel also adjudicated the defenses. We can resolve both stages if its findings withstand review.
 
-##### III. Proving what moved the legislature
+Paragraphs 67–72 of the complaint and the trial submissions put the targets, the reasons for selecting particular populations and the State’s justification directly in issue. The officials disputed those matters through testimony, cross-examination and alternative accounts of the line drawing. Our holding gives constitutional effect to conduct actually litigated. We do not infer consent to try a different case from evidence relevant to several theories.
 
-**Controlling proposition:** The trial court must consider the whole district and all competent evidence of the choices that shaped it. A voter need not produce a second map accomplishing the State’s political goals to show that race took priority. Findings of purpose receive clear-error review. The governing standard and the legal effect of the findings receive independent review.
+The incorporated allegations of packing did not produce a separate intentional-dilution case. *Easley*, *Whole Woman’s Health*, Rule 15(b)(2) and Rule 54(c) therefore foreclose an independent award on that ground. Section 2 of the Voting Rights Act enters as a defense to District 1. We award no statutory relief to the voters.
 
-**Controlling explanation:** Where party and race correlate, comparing two feasible plans can help test the political explanation. But instructions, testimony and the actual selection of voters can distinguish two possible motives as well. Under *Johnson v. Miller* and *Bethune-Hill*, race may control a choice between two ordinary configurations even when both serve political ends. Neither a departure from traditional districting criteria nor a particular shape is essential. Equally, the racial percentage achieved cannot settle the inquiry by itself.
+##### IV. District 1
 
-##### IV. The injury a voter must establish
+**The assignment.** The census required nearly 100,000 additional residents. That explains the size of the addition. The legislative chairs directed Thomas Hofeller to reach a Black voting-age majority. He understood that he could go above the threshold but could not go below it. The district reached into Durham for heavily Black neighborhoods, leaving the other portions outside the extension. When asked why he took that portion of Durham, Hofeller answered, “Well, it had to be.” Trial Tr. 621–22. The Black voting-age share rose from 48.6 to 52.7 percent.
 
-**Controlling proposition:** Drawing a common territorial electorate predominantly by race, even to secure a racial majority at the expense of ordinary criteria, does not by itself deny equal protection or require strict scrutiny. The voter must establish an independent deprivation, which the lines themselves can inflict.
+District 63 supplies the comparison. There, a racial requirement determined which residents left a district. Here, it determined which Durham residents entered one. Hofeller’s admission connects the command to the choice. The State needed people and used the race of the residents to decide which neighborhoods would supply them. The figure at the end corroborates that account. It would be insufficient by itself. The panel’s findings are supported, and the choices materially determined Harris’s electorate.
 
-**Controlling explanation:** The dissent locates unequal treatment in the State’s choice of the voter’s district. A racial target can indeed invite officials to treat neighbors as members of political blocs defined by ancestry. But choosing which neighbors share a representative does not of itself assign anyone a political belief, make the franchise depend on race, confer inferior civic membership or alter the representative’s obligations by race. *Adarand* concerns an actual allocation of competitive opportunity. It presupposes a change in that opportunity.
+**The defense.** Assume that avoiding §2 liability is a compelling interest. The question is whether North Carolina had strong evidence giving it good reason to believe that a practicable enlarged district below the target would ordinarily leave Black voters unable to elect their preferred candidates because of opposing bloc voting. The State need not establish that a violation was certain or that one map alone could avoid it.
 
-Under *Shaw*, *Johnson*, *Cano* and *Bethune-Hill*, boundaries that exclude voters, dilute their votes intentionally or materially impair organization, nomination, candidacy, voting or another protected interest can violate the Constitution immediately. Neither a later act nor a lost election is essential.
+Black voters had repeatedly elected their preferred candidates with dependable crossover support. Our *Bartlett* decision requires attention to that practical capacity. Enlargement could have changed voting patterns. The difficulty for North Carolina is that it supplied no adequate local analysis connecting that possibility to likely defeat in a feasible enlarged district short of the racial floor. A numerical threshold used to assess a statutory claim cannot itself establish that federal law commanded the particular transfers.
 
-For intentional packing, *Alabama Legislative Black Caucus* requires a voter to show material impairment in the district, connect that loss to the lines by comparison with a practicable lawful configuration and establish that discriminatory purpose substantially motivated the choice. Gains elsewhere cannot offset the loss. The State must then prove by a preponderance that its actual independent lawful reasons would have produced materially the same lines. Comparing opportunities for this purpose serves a different function from distinguishing race and party under Part III.
+District 75 in *Bethune-Hill* illustrates the evidence four Justices found persuasive there. Contested elections, turnout and ineligibility explained a specific local risk. North Carolina’s showing here cannot sustain its allocation. We affirm the injunction as to District 1.
 
-##### V. The judgment on the claim tried
+##### V. District 12
 
-**Controlling proposition:** When unjustified racial predominance was the sole violation tried, judgment belongs to the officials even accepting the trial court’s strongest findings. Remand for an independent injury requires a claim actually presented and preserved.
+**The competing account.** A legislature seeking to concentrate Democrats had political reasons to draw much of this district. Hofeller described using election returns and checking racial data afterward. The officials also offered evidence that an early majority proposal had been abandoned. The trial dissent took that account seriously. An early proposal and a final percentage close to it would leave a substantial gap.
 
-**Controlling explanation:** Assume the majority target and Durham transfers controlled District 1 and that the testimony and Guilford transfers establish racial predominance over the political explanation in District 12. Even then the proof identifies who moved without establishing a loss of equal participation by Harris or Bowser relative to a lawful alternative.
+**The findings.** The panel credited Representative Mel Watt’s account of Senator Rucho’s communication of a majority instruction. The redistricting chairs publicly connected an increase in the district’s Black voting-age share to Guilford County and preclearance. Hofeller described the decision to bring Black residents of Guilford previously divided between Districts 12 and 13 into District 12. The panel examined the transfers and competing political evidence, rejected the account that politics alone determined the selections and expressly found the racial floor operated in this district. The Black voting-age share rose from 43.8 to 50.7 percent.
 
-Paragraph 68 of the complaint incorporates allegations of packing and diminished influence elsewhere. A separate count was unnecessary. But paragraphs 70–72 identify predominance and inadequate justification as the asserted wrong. The alternatives in paragraph 67 went to tailoring. The panel used the transfers to decide motive and electoral history to test the State’s defense. Under Rule 15(b)(2) and *Whole Woman’s Health*, overlapping evidence alone cannot establish consent to try a different issue with fair opportunity to meet it. Rule 54(c) addresses relief, not that opportunity.
+District 71 directs us to identify the choice the racial condition foreclosed. Here the question is whether officials could leave the Guilford population divided if the resulting district fell short of the required majority. The panel’s finding that the floor could not be compromised answers that question. A wish to reunite a community would not alone establish a classification. Nor does Watt’s testimony establish which instructions survived to enactment. The finding that the instruction remained effective rests on their convergence with the chairs’ explanation, the actual choice of population and the panel’s assessment of the political account. On this record the trial court could reasonably find that the racial requirement controlled which residents were brought together in Bowser’s electorate. We are not left with a firm conviction of error. The additional objection that voters were assigned political beliefs by law need not be decided.
 
-The State invoked §2 of the Voting Rights Act to defend District 1. That defense supplies no claim to the voters. Neither a demand for actual necessity nor one for good reasons to anticipate a violation can arise as a justification test on the theory tried. *Bush* and *Easley* require termination of the relief resting on that theory. Under 28 U.S.C. §2106 the only work remaining is entry of judgment.
+**The defense.** The officials defended District 12 as a political choice. They advanced no sufficient justification for the classification the panel found. The §2 showing concerned District 1. Our decision in *Shelby County* leaves §5 operative in covered jurisdictions. A reference to Guilford’s coverage explains a concern. It supplies neither a benchmark analysis nor a demonstration that the specific racial floor was necessary to preserve electoral opportunity. Partisan advantage cannot justify the racial condition. We affirm the injunction as to District 12.
 
 #### Precedent Treatment
 
-- *Shapiro v. McManus* governs the substantiality of the original apportionment challenge.
-- *Wittman v. Personhuballah* requires an appellant’s own stake.
-- *Brumfield v. Louisiana State Board of Education* requires proof suited to the stage of litigation.
-- *Alabama Legislative Black Caucus v. Alabama* continues to govern personal exposure and the separate proof and burden shift for intentional packing.
-- *Taylor v. Sturgell* informs the constitutional protection of nonparties while §1738 governs the force of the state judgment.
-- *Shaw v. Reno* retains the distinction between racial design and a constitutional deprivation.
-- *Johnson v. Miller* preserves whole-district proof of purpose and independent review of its sufficiency in law.
-- *Cano v. Davis* preserves protection against a distinct participation injury caused by the lines.
-- *Adarand Constructors v. Peña* continues to require justification of racial allocations of competitive opportunity.
-- *Bethune-Hill v. Virginia State Board of Elections* applies equally to congressional districts on the proof of racial choice and the insufficiency of that choice alone.
-- *Whole Woman’s Health v. Hellerstedt* supplies the fair-opportunity requirement for trial by consent.
-- *Bush v. Vera* requires dissolution of relief based solely on defective design liability.
-- *Easley v. Cromartie* preserves further proceedings only on a genuinely presented and preserved independent claim.
+- *Bethune-Hill v. Virginia State Board of Elections*, Parts II–IV, supplies the operative classification applied to both congressional districts.
+- *Wittman v. Personhuballah* and *Brumfield v. Louisiana State Board of Education* require each voter’s own stake, proved as the stage requires.
+- *Easley v. Cromartie*, *Whole Woman’s Health v. Hellerstedt*, Rule 15(b)(2) and Rule 54(c) foreclose an independent award on a claim not tried.
+- *Bartlett v. Strickland* requires attention to practical crossover capacity below a numerical majority.
+- *Shelby County v. Holder* leaves §5 operative in covered jurisdictions.
+- *Alabama Legislative Black Caucus v. Alabama* preserves the separate inquiry into intentional packing.
 
 #### Current Law
 
-A court may find racial predominance from ordinary evidence despite a plausible political explanation and the absence of a competing map. Proof of purpose and proof of impairment remain distinct. The established constitutional injury and remedy rules govern both districts.
+1. Identify the resident, the district and the assignment challenged. Resolve preclusion and jurisdiction independently.
+2. Determine purpose on the whole record. No mandatory alternative map, anomalous shape or conflict with traditional principles.
+3. Determine separately whether a binding racial allocation operated through identifiable geographic choices as a proxy for selecting residents and materially shaped that voter’s electorate. The voter must prove the connection by a preponderance. Neither a target nor predominance alone shifts the burden.
+4. If proved, require a compelling interest and narrow tailoring. Evaluate each statutory defense against local conditions and the obligation actually invoked. A mechanical percentage cannot supply its own justification.
+5. Preserve the separate *Alabama* inquiry for intentional packing. Require comparative material impairment, causation and discriminatory purpose substantially motivating the choice. The State then bears the same-decision burden by a preponderance. Apply this inquiry only to a claim fairly presented.
+6. Follow the mandate. In Virginia 63 and 71 classification is settled and only scrutiny and any remedy remain. In the other nine remanded districts classification remains open. Virginia 75 is affirmed. North Carolina 1 and 12 failed scrutiny and remain enjoined. Restrict relief to violations proved and changes needed to cure them.
 
 #### Separate Positions Relevant to the Decision
 
-**Chief Justice Stone-Zsela, concurring.** He joins the Court and would reject both clear-error challenges outright. District 1 needed nearly 100,000 residents. That explains the number moved. Instructions to Hofeller, the majority target and the selection of Durham neighborhoods support the finding about whom the legislature chose. The Black voting-age share rose from 48.6% to 52.7%. In District 12, concentrating Democrats plausibly explains much of the plan. The chairs’ explanation of preclearance concerns, Watt’s account of the target and transfers in Guilford nevertheless support the inference of racial priority as the share rose from 43.8% to 50.7%. Neither *Dickson* nor the trial dissent changes the standard of review.
+**Chief Justice Stone-Zsela, concurring.** I join the Court in full. A racial purpose can be important and still leave the choice among communities open. Here the panel found that it was closed to any arrangement failing a racial condition. In Durham the mapmaker explained why a particular population had to be taken. In Guilford the panel evaluated the claim that the legislature was interested only in election returns and found that a racial instruction governed the choice. I would sustain both findings. No voter must lose an election to contest a condition already applied in forming the electorate. A voter alleging that a map diminished electoral opportunity must still prove that different claim.
 
-Under *Bartlett* dependable local crossover support can establish electoral capacity below half. Under *Shelby County* the coverage formula remains effective, and §5 protects practical electoral ability in covered jurisdictions. Neither statute makes a percentage decisive. In *Black Political Task Force v. Galvin*, precinct proof, voting patterns and a workable alternative demonstrated lost opportunity on a statutory claim. Here the proof of selection lacks the corresponding link to an impairment. Even an indefensible target would leave that link missing.
+**Justice Kennedy, joined by Justice Thomas, concurring.** We join the narrower ground that resolves these appeals. Predominant racial assignment displacing ordinary criteria would independently require justification in our view. The uncertainty in District 12 concerns the weight of competing evidence. The trial judges heard the witnesses and reached a permissible conclusion.
 
-**Justice Kennedy, joined by Justice Thomas, concurring in part and dissenting in part.** They join Parts I–III. As in their *Bethune-Hill* position, they would change the rule of *Shaw* and *Johnson*. Assigning a voter predominantly by race in subordination of ordinary criteria classifies that person on entry to the district. Equal rights thereafter do not answer that objection. Mere awareness differs from such assignment.
+**Justice Thomas, concurring.** An instruction to secure a racial majority also suffices in my view. I join the Court’s analysis of the statutory defense on the assumption that the Court’s broader construction of §2 governs. I retain my view that §2 protects access to registration, casting and counting votes and does not authorize courts to allocate districts.
 
-In District 1 the target, the population selected in Durham and the resulting majority support the finding. Assuming compliance with §2 can be compelling, the State must have strong local evidence supporting a reasonable anticipation of liability and show a close fit in light of workable alternatives. It need not prove certainty or that only one map would work. Enlargement could disrupt crossover voting, but repeated success below half and the absence of a demonstrated pattern of likely defeat by an opposing bloc in a feasible enlarged district short of the target defeat the defense. Unlike District 75 in *Bethune-Hill*, the local evidence fails to connect the percentage to electoral need.
+**Justice Ginsburg, joined by Justices Breyer, Roberts and Sotomayor, dissenting.** We would reverse and direct judgment for the officials on the claim tried. The Court identifies unusually strong proof of the mapmakers’ purposes. The same boundaries still govern every resident of each neighborhood. No resident has been shown ineligible to participate because of race, and the voters did not try a distinct loss of electoral opportunity. We would adhere to the understanding of *Perry* and *Easley* stated in our *Bethune-Hill* opinion.
 
-In District 12 the trial dissent’s political account has force. The credited target testimony, legislative statements and Guilford transfers permit the panel’s finding despite the competing inference. *Easley* dictates no contrary inference for this plan. The §2 defense concerned District 1 alone, and political advantage cannot justify the classification. They would sustain prospective relief limited to the injured districts and necessary adjoining changes, with a practicable first opportunity for the legislature and timely judicial relief if needed.
-
-**Justice Thomas, concurring in part and dissenting in part.** He also joins Justice Kennedy. Under his *Bush* and *Bethune-Hill* positions, deliberately assigning voters to guarantee a racial majority independently calls for strict scrutiny. The targets and transfers support that conclusion in both districts. Ancestry proves neither political preferences nor electoral necessity. Under his *Holder*, *Cano* and *Bartlett* positions, §2 protects equal access to registration, casting and counting votes, excluding judicial allocation of districts. He joins the analysis of electoral performance and fit on the assumption that the Court’s broader reading of §2 governs.
+**Justice Roberts, dissenting separately as to District 12.** Even accepting the new rule, I would return this district for one finding. Did the asserted majority instruction survive the discussions with Watt and actually foreclose a politically acceptable configuration in Guilford? The chairs’ declared intention to increase the share is different from a command to cross fifty percent. The panel’s general description of both districts does less work here than the mapmaker’s admission in Durham.
 
 #### Mandate, Remedy, and Stage
 
-The District Court must enter judgment for the officials and terminate the dependent remedial proceedings. Section 2 of Session Law 2016-1 restores the 2011 lines prospectively by state law. The completed 2016 election stands. Any applicable preclearance duty or independent legal restraint remains enforceable. Standing and appellate jurisdiction concerning the replacement map in No. 16-166 belong to that separate appeal.
+**VI. Mandate.** The judgment invalidating the 2011 versions of Congressional Districts 1 and 12 is affirmed. The prohibition on further elections under those districts remains in force. No new merits trial is authorized. The District Court retains authority to administer the existing remedy, limited to the injured districts and necessary adjoining changes.
+
+The General Assembly has already enacted replacement lines. Affirmance does not trigger statutory restoration of the 2011 plan. The completed 2016 election stands. We do not require another redraw merely because the appeal has concluded. We adjudicate neither the validity of the replacement plan nor standing and appellate jurisdiction in No. 16-166. Applicable preclearance obligations and independent legal constraints remain enforceable.
 
 #### Source Notes
 
-*Harris v. McCrory*, 159 F. Supp. 3d 600, 609–623, 626–634 (M.D.N.C. 2016). Complaint ¶¶67–72. N.C. Session Law 2016-1, §2. N.C. Gen. Stat. §163-201(a).
+*Harris v. McCrory*, 159 F. Supp. 3d 600, 609–623, 626–634 (M.D.N.C. 2016). Complaint ¶¶67–72. Trial transcript 621–622. N.C. Session Law 2016-1, §2.
 
 **End of entry: Cooper v. Harris, Merits decision, May 22, 2017.**
 
