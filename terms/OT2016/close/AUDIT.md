@@ -1,51 +1,37 @@
 # October Term 2016 close audit
 
-**No unresolved discrepancies.** All 84 Court events are complete through June 26, 2017. No matter stopped.
+All 84 events are complete through June 26, 2017. No matter stopped. No unresolved discrepancy prevents close.
 
-## Register verification
+## Accepted leftover barred from resolution
 
-### Trademark cancellation after Matal v. Tam
+The assignment-count finding covers every preassignment total in the Records and any balance those totals imply under Engine §8. It is excluded from the readiness decision. The audit did not recount or edit those totals, evaluate the implied balance or reopen any assignment. The published authors and joins were checked against the opinion tables.
 
-The *Harjo* entry in Standards and Tests distinguishes the time to petition under §14(3) from the grounds for cancellation. As of June 19, 2017, no petitioner may invoke the severed §2(a) disparagement criterion. The §19 inquiry into the individual petitioner’s delay, resulting prejudice and the public interest remains intact. The judgments on the registrations stand. The entry agrees with Part III of *Matal v. Tam* and the current force of *Harjo* in Holdings.
+## Coverage and integrity
 
-### Infringement and nondisclosure in Sandoz Inc. v. Amgen Inc.
+- The 83 case-list rows and manifest row 84, *North Carolina v. Covington*, No. 16-649, account for 84 distinct Decision Records, 84 ledger entries and 84 published events. No separate Admitted Source Record enters the term.
+- The seven chunks contain 10, 10, 12, 11, 11, 15 and 15 events on 40 dates from October 11, 2016 through June 26, 2017. June 5 and June 19 each have six events across two chunks. Each group uses the law in force at the start of its day. The two June 5 *Covington* mandates operate together.
+- The term checker passed with its history command disabled. The opening Holdings volumes agree with the continuous register. All seven runtime splits are current. Each eleven-block Public Projection matches its Render Input exactly and occurs once. The dated public entries reconcile with the Records.
+- Read-only comparison with the requested revision confirmed the source files and all three candidates. All 84 lineage fields conform. The seven apparent hash references in the candidates are legal citation fragments. No commit citation required resolution.
+- Local links and anchors resolve, including 5,539 candidate links evaluated at their publication destinations. An in-memory split into 23 doctrinal volumes and reassembly reproduced the Holdings candidate. The three candidates agree on October Term 2016, the June 26, 2017 cutoff and the December 30, 2026 edition. Both doctrinal registers are free of tags and footnote markers. Only the three current candidates await publication.
 
-For No. 15-1195, Holdings and Standards and Tests identify submission of the application as the infringement under 35 U.S.C. §271(e)(2)(C)(ii) when its conditions are met. Nondisclosure triggers that treatment. Section 271(e)(4) governs remedies for infringement by submission. The separate federal consequence of nondisclosure follows from 42 U.S.C. §262(l)(9)(C). The denial of federal compulsion and the remand of the California nondisclosure claim accord with the *Sandoz* Record.
+## Participation and authority
 
-## Assignment counts under Engine §8
+Nine Justices participated at decision in 81 events. Justice Roberts heard argument in *Life Technologies* but did not participate in the decision. Justice Kagan did not participate in *Beckles* and Justice Kruger did not participate in *Gillette*. Justice Thomas participated in *Morales-Santana* but declined the invalidity and prospective-treatment questions. The component totals, named coalitions, partial joins, alternative dispositions and separate writings reconcile.
 
-**Accepted leftover barred from resolution.** This finding covers the counts stated before each assignment and the balance they imply under §8. It does not prevent the close commit. The counts stand as recorded and no assignment is reopened.
+The substantive review used the Records to determine the force of each decision, with the opening law, final continuity materials, candidate registers and public entries checked against them. It examined the changed premise and individual judicial grounds in 35 historical-departure statements across 27 Records. The binding ranges in *Beckles* and *Dean*, the separate fairness inquiry in *BNSF* and the continuing mandate in *Turkmen* each explain why the governing law matters to the positions recorded.
 
-The *Bethune-Hill* Record, lines 41, 44 and 82, gives Chief Justice Stone-Zsela and Justice Kagan one counted opinion each before assignment and identifies Kagan as the author. The next account, *Beckles* line 53, gives Stone-Zsela two and Kagan one. Of 81 Records stating all nine counts, the first 17 agree with the opinion tables. Each of the remaining 64 adds one to Stone-Zsela and subtracts one from Kagan.
+Holdings adds 130 case headings for 83 events. Each of 259 primary holdings and five independent alternatives has its own authority. The remaining question block preserves the divided basis for the District 75 judgment. Dismissal of the three *Ziglar* writs creates no new merits rule. Standards and Tests contains 1,682 distinct entries. The review checked the effect on earlier authority, the separation of recurring rules from case-specific directions and the following limits in particular.
 
-Counting the 74 signed plenary leads by date and then case name gives Stone-Zsela seven, Kagan, Kruger and Roberts nine each, and each other Justice eight. The final account in *Trump*, line 58, gives Stone-Zsela and Kagan eight each. The signed opinion in *Covington*, No. 16-649, was decided on the jurisdictional statement and supporting briefs, as its Record explains at line 8. It falls outside the plenary count.
+- In *Bethune-Hill*, four Justices accepted the justification for District 75 assuming a classification. Four found no personal classification established. Neither rationale implies the other. *Cooper* and *Covington* apply the personal classification inquiry district by district. In No. 16-649 the five-Justice mandate for House Districts 43 and 107 controls. Three Justices joined Part V’s factual assessment. No. 16-1023 separately governs accelerated elections.
+- In *Mendez*, each claimant bears the burden of proving actual and proximate causation separately for each deputy. In *Endrew F.*, the remand distinguishes mandatory protections from discretionary excuses for missing notice. The reimbursement entry’s discussion of the 1997 Act is confined to that text.
+- The filing rule in §14(3) permits a petition at any time but supplies no independent ground for cancellation. *Matal v. Tam* severed the §2(a) disparagement criterion. The §19 inquiry in *Harjo* continues to require unreasonable delay by the particular petitioner, material prejudice caused by that delay and consideration of the public interest.
+- In *Sandoz*, nondisclosure triggers the treatment of application submission as infringement when the conditions of 35 U.S.C. §271(e)(2)(C)(ii) are met. Section 271(e)(4) concerns remedies for that infringement. The sponsor’s distinct federal remedy for nondisclosure comes from 42 U.S.C. §262(l)(9)(C). The California nondisclosure claim returns for separate consideration.
+- In *McWilliams*, six Justices supported enlargement and reversal and five directed conditional relief. In *Davila*, six supported the limited remand and five found both elements of the constitutional claim debatable. The extension of *Mackall* preserves separate inquiries into cause and actual prejudice. In *Hernandez*, seven supported Fourth Amendment coverage and six rejected immunity on the pleadings.
 
-The following assignments place Kagan two above the lowest eligible count on the current tables. Section 8 allows a difference of one. The comparison uses the eligible authors identified in each Record.
+## Outgoing docket
 
-| Record | Assignment lines | Lowest eligible count, Stone-Zsela | Kagan before assignment |
-|---|---:|---:|---:|
-| *Coventry Health Care* | 55–57 | 2 | 4 |
-| *Kindred Nursing Centers* | 56–58 | 3 | 5 |
-| *County of Los Angeles v. Mendez* | 33 | 4 | 6 |
-| *Henson* | 43 | 5 | 7 |
-| *Maslenjak* | 36–40 | 6 | 8 |
+The OT2017 roster, seniority, participation conditions, thirteen circuit allotments and referral practice agree with the governing materials. Thirteen of the 25 incoming matters received scheduled decisions. Twelve continue at their existing stages.
 
-The discrepancy concerns the internal accounts. The opinion tables determine authorship. This reconstruction establishes no commitment sequence and reopens no assignment. In *Moore* the Chief Justice was outside the eligible group, so his count does not set the minimum there.
-
-## Coverage and verification
-
-- **Inventory and chronology.** All 83 case-list entries and manifest row 84, *North Carolina v. Covington*, No. 16-649, reconcile to 84 distinct Records, 84 ledger entries and 84 rendered events on 40 dates. The seven chunks contain 10, 10, 12, 11, 11, 15 and 15 events. The June 5 and June 19 groups each contain six events across chunk boundaries. Decisions on the same date share the law in force at the start of that day. There are no separate source admissions.
-- **File checks.** The term checker passed with history lookup disabled. The opening Holdings volumes agree with the continuous register. All seven runtime splits are current. Each eleven-block Public Projection matches its Render Input, with no duplicate or missing event. Local links and fragments resolve, including candidate links evaluated at their publication destinations. The seven apparent hash strings occur in statutory or regulatory citation fragments. No actual commit reference required lookup. Repository history was outside this audit.
-- **Participation and votes.** Eighty-one events had nine participants at decision. Roberts heard argument in *Life Technologies* but did not participate in the decision. Kagan did not participate in *Beckles* and Kruger did not participate in *Gillette*. Thomas participated in *Morales-Santana* and declined two questions. The named votes, alternative dispositions, opinion joins and separate writings reconcile with the renders. The applications in *Trump* have two certifications and a signed position from each Justice on each application. No petition tally was inferred.
-- **Registers.** The three candidates share the OT2016 cutoff of June 26, 2017, and the December 30, 2026 edition. Holdings has 130 new case headings covering 83 events, 259 primary holding fields and five independent alternatives with separate authority. The dismissal of the three *Ziglar* writs supplies no new merits holding. The *Turkmen* mandate continues. Standards and Tests has 1,682 entries. Both doctrinal candidates are free of tags and footnote markers. All three candidates remain staged for the publication pass.
-
-## Substantive review and continuity
-
-The review compared the opening law, controlling Records, final continuity materials, proposed registers and renders. Where preliminary accounts differ, the Records govern. The review covered the authority for each component, precedent treatment, remedies, surviving limits and the Justice-specific grounds in 35 departure statements across 27 Records.
-
-- *Bethune-Hill* preserves the two groups of four supporting the District 75 judgment without combining their reasons. *Cooper* and *Covington* apply the personal classification inquiry. In No. 16-649 the five-vote mandate for House Districts 43 and 107 remains distinct from the three-vote assessment in Part V. No. 16-1023 separately governs accelerated elections.
-- The binding sentencing ranges explain the changed premises in *Beckles* and *Dean*. *Davila* extends the *Mackall* exception to qualifying claims about counsel on a first appeal of right. The entries preserve separate inquiries into cause, prejudice and certification. Five Justices find the constitutional claim debatable and six support the limited remand.
-- *McWilliams* distinguishes the six votes to expand review and reverse from the five for conditional relief. *Hernandez* distinguishes seven votes on coverage from six on immunity at the pleading stage. The two concurrences leave the effect of an apparently foreign location open.
-- **Outgoing docket.** Of 25 incoming matters, 13 received scheduled decisions and 12 continue at their existing stages. The two *Trump* writs, Nos. 16-1436 and 16-1540, bring the total to 14. They await expedited briefing and joint argument at the first OT2017 sitting with separate records and judgments. Applications 16A1190 and 16A1191 and both *Covington* appeals are complete. The opening roster, seniority, participation conditions, circuit allotments and referral practice agree with the governing materials.
+The two *Trump* writs, Nos. 16-1436 and 16-1540, bring the outgoing docket to 14. Expedited briefing and joint argument at the first OT2017 sitting preserve separate records and judgments. No petition tally is attributed. Each referred application has a certification and a signed position from every Justice. Five Justices adopted the precise Maryland boundary and seven the Hawaii boundary. Applications 16A1190 and 16A1191 are complete, as are both *Covington* appeals.
 
 READY FOR CLOSE COMMIT: YES
