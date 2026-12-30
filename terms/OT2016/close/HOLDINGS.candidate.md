@@ -117293,7 +117293,7 @@ See also [the continuing controversy over Zarxio](#review-after-expiration-of-a-
 
 **Proposition-level authority:** Justice Thomas’s opinion for a unanimous Court.
 
-**Material application:** Sandoz withheld both items. An injunction would restore the exchange and patent selection process that Congress allowed Amgen to bypass. Under 35 U.S.C. §271(e)(2)(C)(ii), submission in these circumstances infringes a patent eligible for listing under paragraph (3)(A) if the applicant seeks permission to engage in commercial manufacture, use or sale of the patented product or its patented use before the patent expires. Nondisclosure triggers that treatment but is a distinct act. Section 271(e)(4) governs remedies for that act and neither authorizes nor forecloses compelled disclosure.
+**Material application:** Sandoz withheld both items. An injunction would restore the exchange and patent selection process that Congress allowed Amgen to bypass. Under 35 U.S.C. §271(e)(2)(C)(ii), submission in these circumstances infringes a patent eligible for listing under paragraph (3)(A) if the applicant seeks permission to engage in commercial manufacture, use or sale of the patented product or its patented use before the patent expires. Nondisclosure triggers that treatment but is a distinct act. Section 271(e)(4) governs remedies for infringement by submission of the application. It neither authorizes nor forecloses compelled disclosure. The sponsor’s right to sue immediately under 42 U.S.C. §262(l)(9)(C) forecloses a federal action to compel the exchange.
 
 **Operative remedy or transition:** The refusal of a federal disclosure injunction is affirmed.
 

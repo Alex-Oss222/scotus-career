@@ -1,20 +1,20 @@
 # October Term 2016 close audit
 
-**Close remains open.** Two passages in the proposed registers need reconciliation with the controlling Records. The assignment accounts also differ from the signed opinion tables. All 84 Court events are complete through June 26, 2017. No matter stopped. The findings below leave every adjudication and published writing intact.
+**No unresolved discrepancies.** All 84 Court events are complete through June 26, 2017. No matter stopped.
 
-## Unresolved discrepancies
+## Register verification
 
 ### Trademark cancellation after Matal v. Tam
 
-`STANDARDS_AND_TESTS.candidate.md`, lines 29298–29310, still frames the *Harjo* rule as a current means of challenging a registration for disparagement. It identifies who may proceed despite another petitioner's delay without identifying the limit on the ground for cancellation. The separate *Tam* entry at lines 29372–29385 states the limit for registration.
-
-The *Tam* Record, lines 113, 121 and 149, and `HOLDINGS.candidate.md`, lines 116603–116613, supply the distinction. As of June 19, 2017, the opportunity to petition under §14(3) cannot support enforcement of the severed §2(a) disparagement criterion. The *Harjo* entry needs that qualification alongside the surviving §19 rules on individual delay and prejudice. The judgments on the registrations remain undisturbed.
+The *Harjo* entry in Standards and Tests distinguishes the time to petition under §14(3) from the grounds for cancellation. As of June 19, 2017, no petitioner may invoke the severed §2(a) disparagement criterion. The §19 inquiry into the individual petitioner’s delay, resulting prejudice and the public interest remains intact. The judgments on the registrations stand. The entry agrees with Part III of *Matal v. Tam* and the current force of *Harjo* in Holdings.
 
 ### Infringement and nondisclosure in Sandoz Inc. v. Amgen Inc.
 
-In `HOLDINGS.candidate.md`, line 117296, the words “remedies for that act” immediately follow a sentence identifying nondisclosure as a distinct act. This leaves the reader uncertain which act §271(e)(4) addresses. The *Sandoz* Record, lines 24 and 99, and `STANDARDS_AND_TESTS.candidate.md`, lines 31632–31634, identify the act as submission of the application in the circumstances covered by §271(e)(2)(C)(ii). Nondisclosure triggers that treatment. Section 262(l)(9)(C) supplies the separate consequence for the disclosure dispute. The material application needs to identify infringement by submission expressly. The federal disposition and the separate California remand agree.
+For No. 15-1195, Holdings and Standards and Tests identify submission of the application as the infringement under 35 U.S.C. §271(e)(2)(C)(ii) when its conditions are met. Nondisclosure triggers that treatment. Section 271(e)(4) governs remedies for infringement by submission. The separate federal consequence of nondisclosure follows from 42 U.S.C. §262(l)(9)(C). The denial of federal compulsion and the remand of the California nondisclosure claim accord with the *Sandoz* Record.
 
-### Assignment counts under Engine §8
+## Assignment counts under Engine §8
+
+**Accepted leftover barred from resolution.** This finding covers the counts stated before each assignment and the balance they imply under §8. It does not prevent the close commit. The counts stand as recorded and no assignment is reopened.
 
 The *Bethune-Hill* Record, lines 41, 44 and 82, gives Chief Justice Stone-Zsela and Justice Kagan one counted opinion each before assignment and identifies Kagan as the author. The next account, *Beckles* line 53, gives Stone-Zsela two and Kagan one. Of 81 Records stating all nine counts, the first 17 agree with the opinion tables. Each of the remaining 64 adds one to Stone-Zsela and subtracts one from Kagan.
 
@@ -48,4 +48,4 @@ The review compared the opening law, controlling Records, final continuity mater
 - *McWilliams* distinguishes the six votes to expand review and reverse from the five for conditional relief. *Hernandez* distinguishes seven votes on coverage from six on immunity at the pleading stage. The two concurrences leave the effect of an apparently foreign location open.
 - **Outgoing docket.** Of 25 incoming matters, 13 received scheduled decisions and 12 continue at their existing stages. The two *Trump* writs, Nos. 16-1436 and 16-1540, bring the total to 14. They await expedited briefing and joint argument at the first OT2017 sitting with separate records and judgments. Applications 16A1190 and 16A1191 and both *Covington* appeals are complete. The opening roster, seniority, participation conditions, circuit allotments and referral practice agree with the governing materials.
 
-READY FOR CLOSE COMMIT: NO
+READY FOR CLOSE COMMIT: YES

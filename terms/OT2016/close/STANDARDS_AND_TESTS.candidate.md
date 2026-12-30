@@ -29297,17 +29297,20 @@ For product features, an expired utility patent supplies strong evidence of func
 
 ### Prejudicial delay in petitions to cancel a registration
 
-**Governing question:** When does a petitioner’s delay bar a challenge to a trademark as disparaging at registration?
+**Governing question:** When can delay bar a petition to cancel a trademark registration even though §14(3) of the Lanham Act permits filing at any time?
 
-**Current rule:** Sections 14(3) and 19 of the Lanham Act allow a petition at any time, subject to the defense of laches. The registrant must establish unreasonable delay after this petitioner reached majority and could challenge this registration, and material prejudice attributable to that delay. Earlier knowledge can bear on diligence once the registration is open to challenge. Loss of evidence or of a meaningful opportunity to reconsider an economic commitment may qualify. Passage of time or costs unavoidable even on timely notice do not. Weigh the public interest in the registration condition. The defense bars this petitioner while leaving an independent eligible petitioner free to proceed.
+**Current rule:** The right to petition at any time under §14(3) supplies no independent ground for cancellation. No petitioner may obtain cancellation for disparagement because *Matal v. Tam* severed the disparagement criterion in §2(a).
+
+Section 19 permits the registrant to raise the defense of laches despite the absence of a filing deadline. The registrant must establish unreasonable delay after this petitioner reached majority and could challenge this registration, and material prejudice attributable to that delay. Earlier knowledge can bear on diligence once the registration is open to challenge. Loss of evidence or of a meaningful opportunity to reconsider an economic commitment may qualify. Passage of time or costs unavoidable even on timely notice do not. Weigh the public interest in the registration condition. The defense bars only the petitioner whose delay caused the prejudice. An independent eligible petitioner may proceed on an otherwise valid ground.
 
 **Authority by component:**
 
-- Personal delay, causally related prejudice and the public interest (Parts I–III) — *Harjo v. Pro-Football, Inc.*, June 1, 2010.
+- Timing under §14(3) and the §19 inquiry into personal delay, causally related prejudice and the public interest (Parts I–III) — *Harjo v. Pro-Football, Inc.*, June 1, 2010.
+- Facial invalidity and severance of the disparagement criterion in §2(a) — *Matal v. Tam*, June 19, 2017, Part III, unanimous.
 
-**Present operation effective:** *Harjo v. Pro-Football, Inc.*, June 1, 2010.
+**Present operation effective:** *Matal v. Tam*, June 19, 2017.
 
-**Holdings navigation:** [Harjo v. Pro-Football, Inc. — Can a registrant raise laches against a petitioner entitled to seek cancellation at any time?](holdings/business-and-commercial-law.md#can-a-registrant-raise-laches-against-a-petitioner-entitled-to-seek-cancellation-at-any-time). [Harjo v. Pro-Football, Inc. — Did the delay after Romero reached majority prejudice the owner of the five earlier registrations?](holdings/business-and-commercial-law.md#did-the-delay-after-romero-reached-majority-prejudice-the-owner-of-the-five-earlier-registrations). [Harjo v. Pro-Football, Inc. — Did the separate 29-month delay after registration of the cheerleaders’ mark support laches?](holdings/business-and-commercial-law.md#did-the-separate-29-month-delay-after-registration-of-the-cheerleaders-mark-support-laches).
+**Holdings navigation:** [Harjo v. Pro-Football, Inc. — Can a registrant raise laches against a petitioner entitled to seek cancellation at any time?](holdings/business-and-commercial-law.md#can-a-registrant-raise-laches-against-a-petitioner-entitled-to-seek-cancellation-at-any-time). [Harjo v. Pro-Football, Inc. — Did the delay after Romero reached majority prejudice the owner of the five earlier registrations?](holdings/business-and-commercial-law.md#did-the-delay-after-romero-reached-majority-prejudice-the-owner-of-the-five-earlier-registrations). [Harjo v. Pro-Football, Inc. — Did the separate 29-month delay after registration of the cheerleaders’ mark support laches?](holdings/business-and-commercial-law.md#did-the-separate-29-month-delay-after-registration-of-the-cheerleaders-mark-support-laches). [Matal v. Tam — private trademark expression and the two grounds for invalidating the condition](holdings/first-amendment.md#matal-v-tam--private-trademark-expression-and-the-two-grounds-for-invalidating-the-condition).
 
 ### Continued provision of a service used for trademark infringement
 
