@@ -2,104 +2,136 @@
 
 ## Scope and Chronology Cursor
 
-October Term 2017 is open before its first scheduled event. The [manifest](manifest.md) carries 84 events in seven chunks from the [case index](../case-list.md) and 14 separate undated matters from Standing State. The next scheduled event is *Kernan v. Cuero*, No. 16-1468, on 2017-11-06. *Dunn v. Madison*, No. 17-193, shares that opening baseline. The last scheduled event is *North Carolina v. Covington*, No. 17-1364, on 2018-06-28.
+**October Term 2017 is open before row 1.** The last processed group was decided on June 26, 2017. Next comes the October 24, 2017 consolidated disposition in Nos. 16-1436 and 16-1540, chunk 1. The current [case index](../case-list.md) places that matter first and ends with *North Carolina v. Covington*, No. 17-1364, on June 28, 2018.
 
-The timeline diverges on October 7, 1991, when Alex-Lamar Stone-Zsela took the Chief Justice’s seat in place of Rehnquist. The three opening trackers share the **December 30, 2026 edition**, last completed term **OT2016**, and legal cutoff **June 26, 2017**, after all 84 OT2016 Court events.
+The timeline diverges on October 7, 1991, when Chief Justice Alex-Lamar Stone-Zsela replaced Rehnquist. All three opening trackers are the **December 30, 2026 edition**, processed through **June 26, 2017**, after all **84 OT2016 Court events**.
 
-- [Holdings](../../../state/holdings/INDEX.md) supplies controlling law in 23 doctrinal volumes synchronized with the [continuous view](../../../state/HOLDINGS.md).
-- [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) supplies operative rules, qualifications and unresolved questions.
-- [Standing State](../../../state/STANDING_STATE.md) supplies the OT2017 Court, practice and pending docket.
+| Opening authority | Scope |
+|---|---|
+| [Holdings](../../../state/holdings/INDEX.md) | The 23 doctrinal volumes under `state/holdings/` govern prior holdings and treatment. The [continuous view](../../../state/HOLDINGS.md) is synchronized. |
+| [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) | Operative rules, component relationships and unresolved questions. |
+| [Standing State](../../../state/STANDING_STATE.md) | OT2017 Court, seniority, allotments, practices and pending docket. |
 
-Use the law effective **immediately before each event date**. Include every earlier effective change, preserve earlier issue-specific cutoffs and refresh affected matters before proceeding. Events released on the same date share the entering baseline regardless of processing order. Combine their effects prospectively unless an express dependency requires a limited sequence.
+The [manifest](manifest.md#scheduled-inventory) covers 85 open MERITS events on 37 dates. All are properly before the Court at their scheduled events irrespective of the decision date below. The twelve matters marked “ +” were granted for merits review. They retain the assigned dates and lower-court dockets. Scheduling labels leave public form, participation, votes and result open, including every per curiam label.
 
-| Shared date | Chunks | Hold one baseline across the break |
-|---|---|---|
-| 2018-03-05 | 2 and 3 | *Texas v. New Mexico and Colorado* and *U.S. Bank* (21–22) |
-| 2018-05-29 | 4 and 5 | *Collins*, *Lagos* and *SEC v. Collyard* (46–48) |
+| Chunk | Rows | Events | First event | Last event |
+|---:|---|---:|---|---|
+| 1 | 1–8 | 8 | 2017-10-24 | 2018-01-10 |
+| 2 | 9–22 | 14 | 2018-01-17 | 2018-03-05 |
+| 3 | 23–34 | 12 | 2018-03-05 | 2018-04-17 |
+| 4 | 35–48 | 14 | 2018-04-24 | 2018-05-29 |
+| 5 | 49–59 | 11 | 2018-05-29 | 2018-06-11 |
+| 6 | 60–71 | 12 | 2018-06-14 | 2018-06-21 |
+| 7 | 72–85 | 14 | 2018-06-22 | 2018-06-28 |
 
-### Last completed events by term
+Each event takes the law effective immediately before its event date. Apply earlier effective Records in date order. All rows with the same date share one entering baseline, even across chunks. Combine their effects only for later dates unless an express dependency establishes a sequence. Row order alone creates none.
 
-Each link identifies the last effective event or the entire final date group. The first two terms use their close dossiers. Later terms use the numbered entries in their ledgers.
-
-| Term | Last date | Event or ledger entries | Term | Last date | Event or ledger entries |
-|---|---|---|---|---|---|
-| [OT1991](../../OT1991/close/TERM_CLOSE_DOSSIER.md) | 1992-07-17 | Benten v. Kessler | [OT2004](../../OT2004/workspace/ledger.md) | 2005-06-27 | rows 101–106 |
-| [OT1992](../../OT1992/close/TERM_CLOSE_DOSSIER.md) | 1993-07-26 | DeBoer v. DeBoer | [OT2005](../../OT2005/workspace/ledger.md) | 2006-06-29 | rows 109–110 |
-| [OT1993](../../OT1993/workspace/ledger.md) | 1994-06-30 | rows 88–92, 94 | [OT2006](../../OT2006/workspace/ledger.md) | 2007-06-28 | rows 81–83 |
-| [OT1994](../../OT1994/workspace/ledger.md) | 1995-06-29 | rows 97–102 | [OT2007](../../OT2007/workspace/ledger.md) | 2008-10-01 | row 86 |
-| [OT1995](../../OT1995/workspace/ledger.md) | 1996-07-01 | rows 125–126 | [OT2008](../../OT2008/workspace/ledger.md) | 2009-08-17 | row 97 |
-| [OT1996](../../OT1996/workspace/ledger.md) | 1997-09-15 | row 156 | [OT2009](../../OT2009/workspace/ledger.md) | 2010-06-29 | rows 126–129 |
-| [OT1997](../../OT1997/workspace/ledger.md) | 1998-09-28 | rows 158–160, 162–163 | [OT2010](../../OT2010/workspace/ledger.md) | 2011-07-07 | row 96 |
-| [OT1998](../../OT1998/workspace/ledger.md) | 1999-06-23 | rows 128–131 | [OT2011](../../OT2011/workspace/ledger.md) | 2012-09-25 | row 107 |
-| [OT1999](../../OT1999/workspace/ledger.md) | 2000-06-29 | row 109 | [OT2012](../../OT2012/workspace/ledger.md) | 2013-06-26 | rows 106–109 |
-| [OT2000](../../OT2000/workspace/ledger.md) | 2001-06-28 | rows 111–115 | [OT2013](../../OT2013/workspace/ledger.md) | 2014-07-01 | row 96 |
-| [OT2001](../../OT2001/workspace/ledger.md) | 2002-06-28 | rows 126–127 | [OT2014](../../OT2014/workspace/ledger.md) | 2015-06-29 | rows 115–117 |
-| [OT2002](../../OT2002/workspace/ledger.md) | 2003-06-30 | rows 179–181, 183–185 | [OT2015](../../OT2015/workspace/ledger.md) | 2016-06-27 | rows 126–130 |
-| [OT2003](../../OT2003/workspace/ledger.md) | 2004-06-30 | row 120 | [OT2016](../../OT2016/workspace/ledger.md) | 2017-06-26 | rows 79–84 |
+- **2018-03-05, chunks 2 and 3.** Hold the same pre-March 5 baseline for rows 22–23, *Texas* and *U.S. Bank*.
+- **2018-05-29, chunks 4 and 5.** Hold the same pre-May 29 baseline for rows 47–49, *Collins*, *Lagos* and *SEC v. Collyard*.
 
 ## Completed Events and Admitted Sources
 
-The [ledger](ledger.md) is empty. No OT2017 Court event, source admission or correction has occurred. The latest processed group is June 26, 2017, [OT2016 entries 79–84](../../OT2016/workspace/ledger.md), including the grants and partial stays in Nos. 16-1436 and 16-1540.
+The [ledger](ledger.md) has no OT2017 entries. No Court event, source admission, correction or institutional change has advanced the cursor. The [OT2016 close dossier](../../OT2016/close/TERM_CLOSE_DOSSIER.md) closes the preceding term.
+
+Each earlier term’s last event date is drawn from its closing dossier and the dated Records in `terms/OT<year>/records/`. A shared final date includes the whole group. Captions are abbreviated here.
+
+| Term | Last date | Last event or same-date group |
+|---|---|---|
+| OT1991 | 1992-07-17 | Benten v. Kessler |
+| OT1992 | 1993-07-26 | DeBoer v. DeBoer |
+| OT1993 | 1994-06-30 | Holder, Mine Workers v. Bagwell, Johnson v. De Grandy and companions, Madsen, McFarland, Tuilaepa and Proctor |
+| OT1994 | 1995-06-29 | Babbitt, Chabad-Lubavitch, Miller v. Johnson and companions, Pinette, Rosenberger, Loveladies Harbor |
+| OT1995 | 1996-07-01 | Labron and Kilgore, Winstar |
+| OT1996 | 1997-09-15 | Harrison v. Eddy Potash |
+| OT1997 | 1998-09-28 | Ino Ino, Lucas v. Johnson, Newton County Wildlife Association, SEC v. First Jersey Securities, McKenzie v. BellSouth |
+| OT1998 | 1999-06-23 | Alden, College Savings Bank v. Florida Prepaid, Florida Prepaid v. College Savings Bank, Ortiz v. Fibreboard |
+| OT1999 | 2000-06-29 | United States v. Alaska, 84 Original, decree |
+| OT2000 | 2001-06-28 | Forseth, Lorillard and Altadis, Palazzolo, Tyler v. Cain, Zadvydas and Ma |
+| OT2001 | 2002-06-28 | Stewart v. Smith, United States v. Bass |
+| OT2002 | 2003-06-30 | Amazon.com, Bragg, Burdine, Eichorn, Holland, United States v. Gatewood |
+| OT2003 | 2004-06-30 | Roeder v. Iran |
+| OT2004 | 2005-06-27 | Bell v. Thompson, McCreary County, MGM v. Grokster, Brand X, Castle Rock, Van Orden |
+| OT2005 | 2006-06-29 | Clark v. Arizona, Hamdan |
+| OT2006 | 2007-06-28 | Leegin, Panetti, Parents Involved and Meredith |
+| OT2007 | 2008-10-01 | Kennedy v. Louisiana, rehearing and opinion modification |
+| OT2008 | 2009-08-17 | In re Davis, original habeas order |
+| OT2009 | 2010-06-29 | Delaware v. Cooke, Noriega v. Pastrana, Sears v. Upton, Siegelman and Scrushy |
+| OT2010 | 2011-07-07 | Leal Garcia v. Texas, In re Leal Garcia and Leal Garcia v. Thaler, stay applications and original habeas |
+| OT2011 | 2012-09-25 | Tennant v. Jefferson County Commission |
+| OT2012 | 2013-06-26 | Diaz v. Brewer, Hollingsworth, Sekhar, Windsor |
+| OT2013 | 2014-07-01 | Williams v. Johnson |
+| OT2014 | 2015-06-29 | Arizona State Legislature, Glossip, Michigan v. EPA and companions |
+| OT2015 | 2016-06-27 | Justice v. Hosemann, McDonnell, Miller v. FEC, Voisine, Whole Woman’s Health |
+| OT2016 | 2017-06-26 | CalPERS v. ANZ Securities, Davila v. Davis, Hernandez v. Mesa, Pavan v. Smith, Trinity Lutheran, Trump v. IRAP and Hawaii (petitions and referred stays) |
 
 ## Current Law
 
-The opening trackers remain in force. OT2017 has yet to change a holding, reusable test, precedent’s force or noncase rule. Existing unresolved questions retain their stated limits. The two returns require particular attention.
+The opening Holdings and Standards and Tests govern without an OT2017 change. No current-term ruling has changed a precedent, reusable standard or unresolved question about controlling grounds. No intervening noncase law has been admitted. At Run, establish each material change and its effective time before applying it.
 
-- **Encino Motorcars, LLC v. Navarro**, No. 16-1362 (row 28). On June 20, 2016, in [No. 15-415](../../OT2015/records/encino-motorcars-llc-v-navarro_merits_2016-06-20.md), the Court affirmed the Ninth Circuit. Merely selling or scheduling repairs that others perform did not establish the dealership exemption. The Court upheld reinstatement of claim 1 and the state claims dismissed solely on supplemental-jurisdiction grounds. Dismissals of claims 3, 5 and 7 stood. Reconcile the return with that mandate, including what remained open on hours, pay and defenses.
-- **North Carolina v. Covington**, No. 17-1364 (row 84). On June 5, 2017, [No. 16-649](../../OT2016/records/north-carolina-v-covington-no-16-649_merits_2017-06-05.md) sustained the prohibition on further use of nine Senate and seventeen House districts and remanded House Districts 43 and 107 for classification findings. [No. 16-1023](../../OT2016/records/north-carolina-v-covington_merits_2017-06-05.md) vacated the November 29 supplemental injunction in full and ended its stay. Reconcile the replacement maps, implementation order and any partial stay with both mandates. Keep the district-specific relief distinct from the vacated election timetable.
+For the election cases, use the OT2016 Decision Records and public decisions in *Bethune-Hill* (15-680), *Cooper* (15-1262) and both *Covington* appeals. Where the earlier continuity note differs, the Records control. Keep liability, district-specific findings and authority to order relief distinct.
 
 ## Material Published Noncontrolling Positions
 
-None yet in OT2017. For earlier positions use the relevant term’s public opinions and final continuity block, subject to the controlling Records. Where the OT2016 note differs, use the Records for [*Bethune-Hill*](../../OT2016/records/bethune-hill-v-virginia-state-board-of-elections_merits_2017-03-01.md), [*Cooper v. Harris*](../../OT2016/records/cooper-v-harris_merits_2017-05-22.md) and both *Covington* dockets above.
+None has been published in OT2017. For earlier positions use the relevant term’s public writings and final Material Published Noncontrolling Positions block, subject to the controlling Records. Preserve the scope and noncontrolling status of each separate position.
 
 ## Current Procedure and Institution
 
-All nine seats are occupied throughout the OT2017 calendar. The [Supreme Court Composition register](../../../foundation/COURT_COMPOSITION.md) and Standing State agree on seniority and the order effective **September 21, 2015**. Kennedy serves throughout. No vacancy, accession or reallotment affects any scheduled event.
+The [Composition register](../../../foundation/COURT_COMPOSITION.md) seats nine Justices for every scheduled event. The September 21, 2015 allotment order covers all thirteen circuits throughout the calendar. Justice Kennedy sits throughout OT2017. There is no vacancy, succession or reallotment during the scheduled events.
 
-| Rank | Justice | Seat line | Circuits |
+| Seniority | Justice | Seat line | Circuits |
 |---:|---|---|---|
-| 1 | Alex-Lamar Stone-Zsela, Chief Justice | Chief Justice | District of Columbia, Fourth, Federal |
-| 2 | Anthony M. Kennedy, Senior Associate Justice | Kennedy | Eighth, Tenth |
+| 1 | Chief Justice Alex-Lamar Stone-Zsela | Chief Justice | District of Columbia, Fourth, Federal |
+| 2 | Anthony M. Kennedy | Kennedy | Eighth, Tenth |
 | 3 | Clarence Thomas | Marshall | Fifth, Eleventh |
 | 4 | Ruth Bader Ginsburg | White | Third |
 | 5 | Stephen G. Breyer | Blackmun | First |
-| 6 | John G. Roberts Jr., Associate Justice | O’Connor | Seventh |
+| 6 | John G. Roberts Jr. | O’Connor | Seventh |
 | 7 | Sonia Sotomayor | Souter | Second |
 | 8 | Elena Kagan | Stevens | Sixth |
 | 9 | Leondra R. Kruger | Scalia | Ninth |
 
-The Chief Justice assigns each judgment component when in its majority. Otherwise the most senior participating Associate Justice in that majority assigns.
+Six qualified Justices ordinarily constitute a quorum. A Justice joining after argument requires reargument or resubmission to participate. A Justice leaving before judgment casts no vote.
 
-**Participation.** No recusal or nonparticipation is established at opening. Under Engine §6 verify the roster, participation, quorum and voting threshold at argument or submission and again at decision. Six qualified Justices ordinarily constitute a quorum. A Justice seated after argument requires reargument or resubmission to participate. A Justice who leaves before judgment casts no vote.
+Standing State §3 continues the October 7, 1991 referral practice. The Circuit Justice refers inventory applications for interim relief to the full Court for decision by a majority of participants. The order names the presenting Justice. The October 2, 1995 provisions preserve necessary temporary action by the Circuit Justice or designated substitute, signed explanations and certification under Engine §10. Ordinary Circuit Justice practice governs other applications.
 
-**Applications.** Standing State §3 continues the October 7, 1991 referral practice and October 2, 1995 revision. The Circuit Justice refers inventory applications for interim relief to the full Court for decision by a majority of participants. The Circuit Justice or authorized substitute may act temporarily when necessary. Apply the signed explanations and certification requirements of Engine §10. Ordinary Circuit Justice practice governs other applications.
+The register places Kennedy’s July 31, 2018 retirement after the last supplied event. The succession on his line belongs to OT2018. For each judgment component the Chief Justice assigns if in the judgment majority. Otherwise the most senior participating Associate Justice in that majority assigns.
 
-The register dates Kennedy’s retirement to July 31, 2018, after the last supplied event. The Kennedy line passes to Gorsuch in October 2018. Neither transition affects this calendar.
+### Calendar and carried matters
 
-### Open matters
+**Row 1 · 2017-10-24.** *Trump v. International Refugee Assistance Project* (16-1436) and *Trump v. Hawaii* (16-1540) are the two writs granted June 26, 2017. The June order directed expedited briefing and joint argument at the first sitting. Row 1 schedules a single consolidated disposition on the papers. Preserve separate records, judgments and stay terms. Check implementation and the separate expiration dates before disposition. The first-sitting direction adds no separate event. Row 80, *Trump v. Hawaii* (17-965), concerns the later proclamation and proceeds separately on 2018-06-26.
 
-All 84 scheduled matters await merits review and are properly before the Court on their dates regardless of when the lower courts ruled. The twelve captions marked ` +` exhaust Standing State’s listed grants for this inventory. Their docket cells identify the lower-court matters. The category and event type leave form, participation, votes and result open, including for the per curiam entries.
+The twelve additional grants in Standing State §4 appear once each in inventory rows 5, 8, 9, 18, 24, 31, 38, 46, 49, 55, 62 and 78.
 
-Fourteen matters remain open without an OT2017 event date. No later filing, report, argument or disposition is presumed.
+The [twelve remaining carryovers](manifest.md#unscheduled-carryovers) have **no scheduled OT2017 event date**. Preserve each stage without assuming any new filing, report, compliance with a deadline or final action.
 
-- **Original jurisdiction.** In *Kansas v. Colorado* (105), the Special Master must calculate compensation and submit a conforming decree. In *Nebraska v. Wyoming* (108), the Court retains the allocation of remaining costs. The Special Master in *South Carolina v. North Carolina* (138) continues the allocation and decree proceedings with Duke Energy and the Catawba River Water Supply Project as intervenors, excluding Charlotte. *Alabama v. North Carolina* (132) remains with the Court, with Counts III–V before the Master for submissions, evidence if needed and a report. *Montana v. Wyoming* (137) continues before the Master on new irrigated acreage, storage, groundwater diversions and the recommitted exception on curtailing Montana’s later uses to protect pre-1950 rights.
-- **Certiorari petitions.** *Medellín v. Texas* (08-5573), *Center for Auto Safety v. Chrysler LLC* (08-1513), *Leal Garcia v. Texas* (11-5001) and *Leal Garcia v. Thaler* (11-5081) remain on the ordinary docket.
-- **Jurisdiction reserved.** In *Noriega v. Pastrana* (09-35) the Court defers judgment and retains the petition solely to determine jurisdiction. The respondent must file a current return on custody, control and available relief. Noriega may respond. Necessary findings on disputed facts must be reported.
-- **Argued writs.** *Unite Here Local 355 v. Mulhall* (12-99) remains under the supplemental briefing order. Only the officers’ qualified-immunity question remains in *City and County of San Francisco v. Sheehan* (13-1412).
-- **Granted writs.** *Trump v. International Refugee Assistance Project* (16-1436) and *Trump v. Hawaii* (16-1540) retain expedited briefing and joint argument at the first sitting of October Term 2017, with separate records and judgments. The index supplies no event for either grant. The later *Trump v. Hawaii* (17-965) is a distinct proceeding on the proclamation, scheduled for 2018-06-26.
+- *Kansas v. Colorado*, 105 Original, awaits the Special Master’s compensation calculation and conforming decree. *Nebraska v. Wyoming*, 108 Original, awaits a further order allocating remaining litigation costs.
+- The ordinary certiorari petitions remain pending in *Medellín v. Texas* (08-5573), *Center for Auto Safety v. Chrysler LLC* (08-1513), *Leal Garcia v. Texas* (11-5001) and *Leal Garcia v. Thaler* (11-5081).
+- In *South Carolina v. North Carolina*, 138 Original, the Special Master continues the Catawba allocation and decree proceedings with Duke Energy and the Catawba River Water Supply Project as intervenors. Charlotte remains excluded.
+- In *Alabama v. North Carolina*, 132 Original, the Court retains jurisdiction. Counts III–V are before the Special Master for submissions, any necessary evidence and a report.
+- *Noriega v. Pastrana* (09-35) is retained solely to determine jurisdiction. Judgment is deferred. The respondent must make a current return on custody, control and available relief. Noriega may respond. Any necessary findings on disputed facts must be reported.
+- *Montana v. Wyoming*, 137 Original, remains with the Special Master on new irrigated acreage, storage, groundwater diversions and the recommitted exception on curtailing Montana’s later uses to protect its pre-1950 rights.
+- The argued writ in *Unite Here Local 355 v. Mulhall* (12-99) remains pending under the supplemental briefing order. Only the officers’ qualified-immunity question remains on the argued writ in *City and County of San Francisco v. Sheehan* (13-1412).
+
+### Participation
+
+Under Engine §6, establish participation at argument or submission and again at decision. Check quorum and the applicable threshold. No case-specific recusal or nonparticipation is established at opening. Where the neutral field identifies no issue, use the seated roster. A note about a person outside that roster has no effect.
+
+- **All 85 matters.** Apply the Part II screen for Justice Kruger’s prior representative work in neutral preflight at Run.
+- **Row 25 · Cyan, Inc. v. Beaver County Employees Retirement Fund (15-1439).** Separately check the California proceedings during Justice Kruger’s state Supreme Court service beginning January 5, 2015, before her September 21, 2015 federal oath. Establish what each California court did during that interval and whether she took part. Apply the same check to any other matter found to have been pending in a California state court during that service.
+- **Rows 15 and 20 · Justice Kagan.** Verify participation in *Rubin* (16-534) and *Jennings v. Rodriguez* (15-1204). The neutral fields flag historical nonparticipation in *Rubin* and a November 10, 2017 withdrawal after reargument in *Jennings*.
+- **Row 59 · Justice Kennedy.** Check *Washington v. United States* (17-269). The neutral field identifies a historical withdrawal in the clerk’s March 23, 2018 letter.
+
+These are checks for Run. They establish neither a withdrawal here nor its reason.
 
 ## Blockers and Revalidation Needs
 
-**Calendar conflict.** The [June 26 grants](../../OT2016/records/trump-v-international-refugee-assistance-project_review-and-stays_2017-06-26.md) and Standing State call for first-sitting joint argument in Nos. 16-1436 and 16-1540. Neither writ has an event date pending direction on this omission. Preserve the writs separately. Check any supplied action against the chronology before relying on it.
+No unresolved opening conflict or missing inventory item. Reconcile the [same-term checks](manifest.md#dependencies-and-related-proceedings) by effective date before each affected event. Preserve both cross-chunk baselines. In particular, check the conditional *Oil States* question in *SAS*, the *Gill* stay connection in *Benisek*, and the reach of *Jennings*, *Wollschlaeger* and *Abbott* in rows 78, 79 and 85. Refresh affected materials if an operative premise changes.
 
-**Participation checks under Engine §6**
-
-- At Run, apply the Part II screen for Justice Kruger’s earlier representative work to **every OT2017 matter** during neutral preflight.
-- Separately in *Cyan, Inc. v. Beaver County Employees Retirement Fund*, No. 15-1439 (row 24), establish what the California courts did during Kruger’s service on the Supreme Court of California from January 5, 2015 until her September 21, 2015 federal oath, and whether she took part.
-- Verify Justice Kagan’s participation in *Rubin* (16-534) and *Jennings v. Rodriguez* (15-1204), including reargument in *Jennings*. Verify Justice Kennedy’s participation in *Washington v. United States* (17-269). No inference of withdrawal or its cause follows from these checks.
-
-**Dependencies.** Follow the [manifest’s flags](manifest.md#flags-for-run) in effective-date order. In particular, check the March 23 legislation under Engine §2 before advancing to March 27. Preserve the common April 24 baseline for *Oil States* and *SAS Institute*, giving effect to a foreclosure of the forum only if an operative judgment requires it. Check the stay tied to *Gill* in *Benisek* without assuming a same-day result. Reconcile both returning appeals above before relying on any intervening mandate or order.
+- **Row 29 · Encino Motorcars, LLC v. Navarro (16-1362).** Reconcile the return with the OT2015 Decision Record in No. 15-415, June 20, 2016. The Court affirmed. Federal overtime claim 1 returned to the District Court, along with the state claims dismissed solely because it declined supplemental jurisdiction. The independent dismissals of claims 3, 5 and 7 stand. Establish what remains open under that mandate.
+- **Row 85 · North Carolina v. Covington (17-1364).** Reconcile the remedial appeal with both OT2016 Decision Records of June 5, 2017. No. 16-649 sustained 26 invalidations and returned House Districts 43 and 107 for limited findings. No. 16-1023 vacated the entire supplemental election order. Its map deadline, shortened terms, residency exception and special-election schedule do not revive. Distinguish the subsequent implementation order and check the scope of the February 6 partial stay.
 
 ## Source and Research Cutoff
 
-The published baseline runs through June 26, 2017. The [Engine](../../../foundation/ENGINE.md), Composition register, opening trackers, prior Records, index and neutral scheduling and participation fields supply this opening. Later dates and procedural references in the briefs flag matters for verification at Run. No later external event has been independently checked or admitted here. Records control any conflict with this note.
+The adjudicated baseline runs through June 26, 2017. Opening uses the published trackers, the [Composition register](../../../foundation/COURT_COMPOSITION.md), the inventory and neutral scheduling and participation fields. Later dates are calendar entries and checks for Run. No independent follow-on research or source admission extends the cutoff.
+
+For procedural returns consult the [June 26 grants and stays](../../OT2016/records/trump-v-international-refugee-assistance-project_review-and-stays_2017-06-26.md), [Encino](../../OT2015/records/encino-motorcars-llc-v-navarro_merits_2016-06-20.md), [Covington 16-649](../../OT2016/records/north-carolina-v-covington-no-16-649_merits_2017-06-05.md) and [Covington 16-1023](../../OT2016/records/north-carolina-v-covington_merits_2017-06-05.md). The related election Records are [Bethune-Hill](../../OT2016/records/bethune-hill-v-virginia-state-board-of-elections_merits_2017-03-01.md) and [Cooper](../../OT2016/records/cooper-v-harris_merits_2017-05-22.md).
