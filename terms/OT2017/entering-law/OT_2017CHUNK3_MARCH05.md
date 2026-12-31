@@ -1,0 +1,1531 @@
+# OT2017 Current-Term Neutral Projection
+
+## Opening law and chronology
+
+**Through 2018-03-05, row 22.** 22 completed events. Next scheduled matter — 2018-03-05 · U.S. Bank N.A. v. Village at Lakeridge, LLC · 15-1509. Apply only law effective through February 27. Texas shares the March 5 baseline and enters for later dates.
+
+The timeline diverges on October 7, 1991, when Chief Justice Alex-Lamar Stone-Zsela replaced Rehnquist. All three opening trackers are the **December 30, 2026 edition**, processed through **June 26, 2017**, after all **84 OT2016 Court events**.
+
+| Opening authority | Scope |
+|---|---|
+| [Holdings](../../../state/holdings/INDEX.md) | The 23 doctrinal volumes under `state/holdings/` govern prior holdings and treatment. The [continuous view](../../../state/HOLDINGS.md) is synchronized. |
+| [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) | Operative rules, component relationships and unresolved questions. |
+| [Standing State](../../../state/STANDING_STATE.md) | OT2017 Court, seniority, allotments, practices and pending docket. |
+
+Use the opening law and only effective changes when preparing each event. Earlier public positions retain their published scope. For *Bethune-Hill*, *Cooper* and the two prior *Covington* decisions, follow the controlling decisions if a summary differs.
+
+## Calendar
+
+The calendar covers 85 scheduled MERITS events on 37 dates, 22 completed and 63 open. All are properly before the Court at their scheduled events irrespective of the decision date below. The twelve matters marked “ +” were granted for merits review. They retain the assigned dates and lower-court dockets. Scheduling labels leave public form, participation, votes and result open, including every per curiam label.
+
+| Chunk | Rows | Events | First event | Last event |
+|---:|---|---:|---|---|
+| 1 | 1–8 | 8 | 2017-10-24 | 2018-01-10 |
+| 2 | 9–22 | 14 | 2018-01-17 | 2018-03-05 |
+| 3 | 23–34 | 12 | 2018-03-05 | 2018-04-17 |
+| 4 | 35–48 | 14 | 2018-04-24 | 2018-05-29 |
+| 5 | 49–59 | 11 | 2018-05-29 | 2018-06-11 |
+| 6 | 60–71 | 12 | 2018-06-14 | 2018-06-21 |
+| 7 | 72–85 | 14 | 2018-06-22 | 2018-06-28 |
+
+Each event takes the law effective immediately before its event date. Apply earlier effective Records in date order. All rows with the same date share one entering baseline, even across chunks. Combine their effects only for later dates unless an express dependency establishes a sequence. Row order alone creates none.
+
+- **2018-03-05, chunks 2 and 3.** Hold the same pre-March 5 baseline for rows 22–23, *Texas* and *U.S. Bank*.
+- **2018-05-29, chunks 4 and 5.** Hold the same pre-May 29 baseline for rows 47–49, *Collins*, *Lagos* and *SEC v. Collyard*.
+
+## Court and circuit allotments
+
+The [Composition register](../../../foundation/COURT_COMPOSITION.md) seats nine Justices for every scheduled event. The September 21, 2015 allotment order covers all thirteen circuits throughout the calendar. Justice Kennedy sits throughout OT2017. There is no vacancy, succession or reallotment during the scheduled events.
+
+| Seniority | Justice | Seat line | Circuits |
+|---:|---|---|---|
+| 1 | Chief Justice Alex-Lamar Stone-Zsela | Chief Justice | District of Columbia, Fourth, Federal |
+| 2 | Anthony M. Kennedy | Kennedy | Eighth, Tenth |
+| 3 | Clarence Thomas | Marshall | Fifth, Eleventh |
+| 4 | Ruth Bader Ginsburg | White | Third |
+| 5 | Stephen G. Breyer | Blackmun | First |
+| 6 | John G. Roberts Jr. | O’Connor | Seventh |
+| 7 | Sonia Sotomayor | Souter | Second |
+| 8 | Elena Kagan | Stevens | Sixth |
+| 9 | Leondra R. Kruger | Scalia | Ninth |
+
+Six qualified Justices ordinarily constitute a quorum. A Justice joining after argument requires reargument or resubmission to participate. A Justice leaving before judgment casts no vote.
+
+Standing State §3 continues the October 7, 1991 referral practice. The Circuit Justice refers inventory applications for interim relief to the full Court for decision by a majority of participants. The order names the presenting Justice. The October 2, 1995 provisions preserve necessary temporary action by the Circuit Justice or designated substitute, signed explanations and certification under Engine §10. Ordinary Circuit Justice practice governs other applications.
+
+## Participation at Run
+
+Under Engine §6, establish participation at argument or submission and again at decision. Check quorum and the applicable threshold. All nine participated at both stages of the first 8 completed events. Where the neutral field identifies no issue, use the seated roster. A note about a person outside that roster has no effect.
+
+- **Remaining 63 matters.** Apply the Part II screen for Justice Kruger’s prior representative work in neutral preflight at Run.
+- **Row 25 · Cyan, Inc. v. Beaver County Employees Retirement Fund (15-1439).** Separately check the California proceedings during Justice Kruger’s state Supreme Court service beginning January 5, 2015, before her September 21, 2015 federal oath. Establish what each California court did during that interval and whether she took part. Apply the same check to any other matter found to have been pending in a California state court during that service.
+- **Rows 9–22 · checked.** All nine participated at both stages except Justice Kagan. She took no part in *Rubin*. She participated at argument and reargument in *Jennings* and withdrew on November 10, 2017, before judgment. No change to the seated Court or circuit assignments.
+- **Row 59 · Justice Kennedy.** Verify participation in *Washington v. United States* (17-269) in light of the March 23, 2018 clerk’s letter. Infer no withdrawal or reason.
+
+## Scheduled returns and separate proceedings
+
+The October 24 disposition below closes the two June writs. The independent proclamation litigation comes before the Court in row 80, No. 17-965.
+
+- **Row 29 · Encino Motorcars, LLC v. Navarro (16-1362).** Reconcile the return with the OT2015 mandate in No. 15-415, June 20, 2016. The Court affirmed. Federal overtime claim 1 returned to the District Court, along with the state claims dismissed solely because it declined supplemental jurisdiction. The independent dismissals of claims 3, 5 and 7 stand. Establish what remains open under that mandate.
+- **Row 85 · North Carolina v. Covington (17-1364).** Reconcile the remedial appeal with both OT2016 decisions of June 5, 2017. No. 16-649 sustained 26 invalidations and returned House Districts 43 and 107 for limited findings. No. 16-1023 vacated the entire supplemental election order. Its map deadline, shortened terms, residency exception and special-election schedule do not revive. Distinguish the subsequent implementation order and check the scope of the February 6 partial stay.
+
+## Same-term checks
+
+Reconcile these flags at Run in date order. Use only rules and procedural changes effective for the event. Related questions may require comparison without making one disposition depend on another.
+
+- **Rows 16, 18–20 and 22 · checked.** Direct review in *Class* differs from collateral review in *Kernan*. Apply the result of *Castro* within its order-review setting. *Patchak* and *Jennings* entered together on February 27. Each addresses a different restriction on review. The October 10 order fixed the posture of the *Texas* exceptions.
+- **Rows 24, 26, 28 and 30.** Compare *Wood* with *Seaside Farm* on discretionary conduct, separating maintenance from warning design. Distinguish *Tharpe*’s reopening issue from *Ayestas*’s initial review and *Hamer*’s extension from the start of the appeal period in *Hall*. Check *Wesby* for the specificity of notice in *Kisela* on a different record.
+- **Rows 33–34.** Check *Kernan*, *Dunn* and *Tharpe* for any effect on attribution of state-court reasons in *Wilson*. Keep the separate petition apart. For *Microsoft*, check *In re United States*, the March 23 CLOUD Act and the March 30 replacement warrant. Establish effective law and the status of the earlier process before addressing the motion.
+- **Rows 35–36 · April 24.** *Oil States* and *SAS Institute* share the entering baseline. If an expressly operative *Oil States* judgment forecloses the forum, apply its terms to the relief still available in *SAS*. Infer no sequence from table order.
+- **Rows 38, 45–47.** Distinguish *Dimaya*’s residual clause from *Larios-Reyes*, *Patchak*’s jurisdictional statute from *Upper Skagit*, and *Jennings*’s detention classifications from temporary protected status in *Ramirez*. Compare vehicle privacy in *Byrd* with access to residential premises in *Collins*.
+- **Rows 51–52, 54–55.** *Hughes* and *Koons* share June 4. Keep agreed terms distinct from statutory minima and assistance departures. Check *Microsoft* and *Sanchez-Gomez* for mootness and vacatur in *Azar*. Distinguish public sales in *Masterpiece Cakeshop* from religious leadership in *Fratello*.
+- **Rows 66–67 · June 18.** Check the district court’s stay in *Benisek* tied to *Gill*. Preserve the common baseline and distinguish the statewide decree from interim relief for one district. Verify the election timetable.
+- **Rows 74 and 76.** Check the May 7 Federal Circuit action on four claims against the undivided *WesternGeco* award. For *Abbott*, review *Gill* and *Benisek* within their respective claims and postures. Neither supplies an assumed classification of the Texas orders.
+- **Rows 78–80.** For *Hernandez*, check *Jennings* on reviewability, §1252(f)(1) and class relief. Distinguish detention duration from bond conditions. For *NIFLA*, check whether any *Wollschlaeger* rule on clinical inquiries reaches compelled notices. For No. 17-965, distinguish row 1 and the domestic adjudicator-neutrality issue in *Masterpiece Cakeshop*.
+- **Rows 82–85.** Distinguish *Texas*’s compact and federal participation from apportionment in *Florida*. Review *Wesby* and *Kisela* in *Sause* without using later cases to create notice in 2013. For *Sexton*, check whether *Wilson* applies where no reasoned state ruling on the relevant ground is identified. In *Covington*, test *Abbott* against the June 26 good-faith and burden objection while preserving both earlier mandates.
+
+A procedural reference alone establishes no new Court action. Verify the operative terms and timing of any intervening measure before using it. No additional source has been admitted at opening.
+
+## Undated open docket
+
+The twelve remaining opening carryovers have **no scheduled OT2017 event date**. Preserve each stage without assuming any new filing, report, compliance with a deadline or final action.
+
+- *Kansas v. Colorado*, 105 Original, awaits the Special Master’s compensation calculation and conforming decree. *Nebraska v. Wyoming*, 108 Original, awaits a further order allocating remaining litigation costs.
+- The ordinary certiorari petitions remain pending in *Medellín v. Texas* (08-5573), *Center for Auto Safety v. Chrysler LLC* (08-1513), *Leal Garcia v. Texas* (11-5001) and *Leal Garcia v. Thaler* (11-5081).
+- In *South Carolina v. North Carolina*, 138 Original, the Special Master continues the Catawba allocation and decree proceedings with Duke Energy and the Catawba River Water Supply Project as intervenors. Charlotte remains excluded.
+- In *Alabama v. North Carolina*, 132 Original, the Court retains jurisdiction. Counts III–V are before the Special Master for submissions, any necessary evidence and a report.
+- *Noriega v. Pastrana* (09-35) is retained solely to determine jurisdiction. Judgment is deferred. The respondent must make a current return on custody, control and available relief. Noriega may respond. Any necessary findings on disputed facts must be reported.
+- *Montana v. Wyoming*, 137 Original, remains with the Special Master on new irrigated acreage, storage, groundwater diversions and the recommitted exception on curtailing Montana’s later uses to protect its pre-1950 rights.
+- The argued writ in *Unite Here Local 355 v. Mulhall* (12-99) remains pending under the supplemental briefing order. Only the officers’ qualified-immunity question remains on the argued writ in *City and County of San Francisco v. Sheehan* (13-1412).
+
+# Effective decisions and published positions
+
+Each separate position has only the published support shown. It supplies no additional rule of the Court.
+
+## 2017-10-24 · Trump v. International Refugee Assistance Project / Trump v. Hawaii · 16-1436; 16-1540
+
+### Judgment & Remedy
+
+| Component in each writ | Disposition | Supporting | Opposing |
+|---|---|---|---|
+| §2(c) in both, §§6(a) and 6(b) in Hawaii alone | Dismiss as moot, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Fourth and Ninth Circuit judgments, separately | Deny vacatur, 5–4 | Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger | Kennedy, Thomas, Breyer and Roberts |
+
+Each judgment stands within its preliminary scope. Leaving the judgments undisturbed expresses no view on the correctness of either court’s reasoning.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Chief Justice Stone-Zsela | Ginsburg, Sotomayor, Kagan and Kruger throughout. Kennedy, Thomas, Breyer and Roberts join Parts I and II. |
+| Concurring in part and dissenting in part | Breyer | Kennedy, Thomas and Roberts. All four would vacate both judgments. |
+
+### Holdings
+
+**I. The two restraints.** All nine Justices join Parts I and II. Section 2(c) temporarily restricted entry of certain nationals of Iran, Libya, Somalia, Sudan, Syria and Yemen while the Executive reviewed screening procedures. On June 26 the Court stayed Maryland’s injunction except as to exposed persons in live visa or entry matters receiving actual individual assistance in the ordinary course from the International Refugee Assistance Project or HIAS, including representation of a family seeking admission. Under the separate stay, Hawaii retained protection for affected students who accepted admission to the State’s university and needed entry during the suspension to start study, and for Dr. Elshikh’s mother-in-law while her matter remained live and exposed. New qualifying matters and acceptances counted. Either injunction sufficed wherever officials acted. The Court stayed Hawaii’s refugee restraints in full.
+
+**II. Article III and expiration.** A controversy over preliminary relief ends when that relief can no longer affect the parties’ rights, even in part, and neither voluntary cessation nor a reasonable expectation of repetition preserves a live dispute. The June 14 memorandum postponed the start of the suspensions. It did not preserve a separate period for each person shielded from enforcement.
+
+*Entry in both cases.* Section 2(c) suspended entry for one worldwide review. The June 26 stays allowed the provision to take effect to the extent the injunctions lifted. The 72 hours allowed for implementation explain the June 29 start of enforcement. They did not add days to the review period. The 90 days ended September 24. The review is complete. The Executive’s processing instructions and representations treat the suspension as spent even for previously protected people. No unused interval begins when protection ends. The reported family visas and the entry of Dr. Elshikh’s mother-in-law would not alone answer the continuing needs of clients and students. The common expiration does. Unlike the retained copies in *Church of Scientology*, no consequence of this restraint remains susceptible to even partial relief.
+
+*Refugees in Hawaii.* Section 6(b) suspended admissions above 50,000 in fiscal 2017 unless the President found further admissions in the national interest. The fiscal year ended September 30. The separate 120-day pause in §6(a) ended October 24. Its exception for applicants formally scheduled for transit before effectiveness and its joint authority for State and Homeland Security to permit individual entry in the national interest without threat to security or welfare applied to the pause alone. Travel could resume after 120 days, but decisions for applicants other than stateless persons still required a joint finding of adequate safeguards for their country by both Secretaries and the Director of National Intelligence. Executive Order 13815, §2, expressly ended the remaining processes as well as the suspension. It permits qualified, vetted travel and adjudications subject to the new measures in §3. That action removes the old condition irrespective of when particular applications succeed.
+
+*Continuing injury and repetition.* A change of instrument leaves a controversy alive if the same actionable barrier persists. Five of the six original countries remain covered. The plaintiffs point to continuing family separation and religious injury. But Proclamation 9645 follows the completed inquiry and applies different country and visa classifications, exceptions, waivers and continuing review without the old fixed limit. Relief against the former suspension cannot change those rules, the new fiscal determination or the new refugee precautions. Even under the demanding voluntary-cessation rule of *Already*, the Government has made it absolutely clear through completed reviews, operative terminations and actual transition that recurrence of the challenged conduct cannot reasonably be expected. Even assuming the periods were too short for full review, *Risen* requires a reasonable expectation that the same complaining party will again face the challenged action. Recurring dealings under different measures fall short. Article III therefore forecloses consideration of the underlying constitutional and statutory questions or the proper breadth of preliminary relief.
+
+**III. Authority to vacate.** The Chief Justice and Justices Ginsburg, Sotomayor, Kagan and Kruger join Parts III and IV. Under 28 U.S.C. §2106, loss of a live controversy leaves power to dispose equitably of a judgment properly brought here. The party seeking to set it aside must justify that relief. Expiration alone does not suffice.
+
+*Munsingwear* protects against the lasting effects of a judgment that events have put beyond review. *Bancorp* requires attention to responsibility for losing review and the public interest in preserving judicial decisions. Responsibility matters beyond settlement. In *al-Marri* the Government’s termination of the challenged custody could have left it the benefit of a judgment the detainee still sought to contest. Here the party controlling the transition lost below and seeks removal of the judgments against it. In *Camreta* outside events prevented the officers from obtaining review. In *Brewer* ordinary adjudication produced a permanent decree that displaced the preliminary order. Neither event was substantially within the applicant’s control.
+
+**IV. Both applications.** The Government has not shown sufficient equitable grounds to vacate either judgment. It fixed the durations before the decisions below, pursued expedited review diligently and obtained substantial interim protection. Completion of temporary security measures on schedule need not amount to abandonment of litigation. But the Executive selected the periods, controlled the review and replacement of the entry restrictions, tied its ceiling to the fiscal year and brought the remaining refugee processes to an end. It exercised that authority while able to enforce both refugee provisions and much of the entry suspension. This conclusion rests on control and consequences, without a finding of deliberate manipulation.
+
+The adverse reasoning may affect later litigation. That concern carries less weight where the judgments govern preliminary relief against particular expired measures. Erasing both would allow successive restrictions to end review and remove the rulings secured by those affected. The value of preserving those decisions within their limited reach outweighs the asserted risk of constraint. Because both grants expressly called for decision of the continuing controversy on the completed record, the Court resolves that question instead of dismissing the writs as improvidently granted. The validity of Proclamation 9645 lies outside both grants. Properly presented challenges to continuing conduct remain available.
+
+### Precedent Treatment
+
+- The June 26 order fixed interim protection and left duration for determination on the fuller record.
+- *Church of Scientology* continues to require inquiry into partial relief even after compliance.
+- *Korab* requires comparison of actual barriers when a policy is replaced.
+- *Already* supplies the Government’s burden on voluntary cessation.
+- *Risen* requires a reasonable expectation of repetition for the same complaining party as well as short duration.
+- *Munsingwear* supplies the equitable practice of clearing unreviewable judgments.
+- *Bancorp* places the burden on the applicant and preserves discretion beyond settlement.
+- *al-Marri* makes responsibility for lost review and the benefit retained material to that discretion.
+- *Camreta* remains applicable to the adverse ruling displaced by circumstances outside the applicant’s control.
+- *Brewer* retains its force where ordinary adjudication supersedes preliminary relief.
+
+### Law After Decision
+
+Expiration and equitable relief require separate judgments. Even a diligent litigant that set a temporary policy before losing below may fail to justify vacatur when it substantially controlled the circumstances ending review and the judgments retain only preliminary force.
+
+### Separate Writings
+
+**Justice Breyer, with Justices Kennedy, Thomas and Roberts, concurring in part and dissenting in part.** Both controversies have ended. He would vacate both appellate judgments and return the cases for dismissal of the moot challenges. Under *Munsingwear* the relevant harm is loss of the opportunity to test adverse rulings that can still have legal consequences. *Bancorp* weighs a litigant’s surrender of that opportunity against relief. The Executive set the periods before losing, sought prompt review and followed the expedited schedule. A temporary precaution limited to the time needed for review should not have to remain in force to preserve appellate rights. Completing the review and ending its associated processes differs from bargaining away review. As in *Brewer*, adjudication of the later disputes cannot restore review of these judgments. The preliminary character of the relief leaves published constitutional and statutory rulings that may constrain future presidential action. Equity favors clearing those judgments without passing on their merits.
+
+### Procedure After Action
+
+Each June 26 stay ends upon disposition of its own writ. Both proceedings here are concluded. The separate district litigation over the successor proclamation may proceed.
+
+## 2017-11-06 · Dunn v. Madison · 17-193
+
+### Judgment & Remedy
+
+**9–0 to reverse on claim one. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. The District Court’s denial of that claim stands.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Per curiam | All nine join throughout. |
+| Concurrence | Ginsburg | Breyer and Sotomayor join. |
+| Further concurrence | Breyer | Breyer alone. |
+
+### Holdings
+
+All nine Justices join each holding.
+
+**A first opportunity to contest competence.** A prisoner whose present incapacity claim first becomes ripe as execution approaches may seek habeas review without authorization for a second application under 28 U.S.C. §2244(b). If state law permits no appeal, a merits decision after a fair hearing can both exhaust the available remedy under §2254(b) and trigger the limits on relief in §2254(d).
+
+Under *Ford* and *Panetti*, a substantial showing of incapacity entitles the prisoner to a fair opportunity through counsel to answer adverse evidence before a neutral decisionmaker. Unlike the procedure in *Panetti*, the Alabama court received competing reports, heard live testimony on April 14, 2016, allowed briefing and decided the disputed issue on April 29. Alabama Code §15-16-23 barred an appeal. Section 2254(d) asks whether the claim was adjudicated on its merits in state proceedings. It requires no second tribunal to affirm that adjudication.
+
+**Understanding why the State intends to execute the prisoner.** Under §2254(d)(1), Alabama reasonably applied the Eighth Amendment rule barring execution while mental disorder prevents rational understanding of death as punishment for one’s own crime. As of April 29, 2016, this Court’s holdings did not make episodic memory or acceptance of guilt a separate condition.
+
+Under *Greene* and *Pinholster* we examine the holdings then in force and the state record. *Terry Williams* and *Richter* require a conflicting legal rule, an opposite result on materially indistinguishable facts or an application beyond reasonable disagreement. A general rule can control a new circumstance. *Panetti* makes the difference between repeating an official explanation and grasping it decisive. Dementia may impair that grasp. The judge expressly asked whether Madison understood why Alabama proposed to put him to death for his own act. A person may understand the State’s explanation while doubting the verdict and relying on others for knowledge of the event. On the evidence supporting the personal connection, the judge used the correct rule and reasonably applied it.
+
+**The factual inference.** Section 2254(d)(2) permits relief only if the state decision rested on an unreasonable determination of fact in light of the evidence presented there. Accepting that Madison could no longer recall killing Officer Julius Schulte, the judge could reasonably find that he had failed to prove incapacity by a preponderance under Alabama law.
+
+Dr. Goff examined recall more closely. After several strokes Madison could not name the victim, questioned whether he had killed anyone and may have learned the details from counsel. Goff’s diagnosis of vascular dementia and doubt about comprehension of the act could persuade a factfinder. Dr. Kirkland’s example of distinguishing life and death sentences would by itself show only knowledge of different penalties. But he directly addressed retribution for Madison’s own act, drawing on informed discussion of Madison’s successive trials and their consequences. Goff himself credited understanding of the murder trial, the death sentence and the State’s retributive purpose. The judge could conclude that Madison applied what he learned to his own situation. Under *Wood v. Allen*, a stronger competing inference in a reviewing court’s estimation does not suffice. The finding survives without adding §2254(e)(1)’s presumption of correctness and requirement of clear and convincing rebuttal. Its application to a challenge confined to the state record remains outside the issue necessary to this review.
+
+### Precedent Treatment
+
+- *Ford v. Wainwright* supplies the constitutional protection during incompetence and the minimum opportunity to contest execution.
+- *Panetti v. Quarterman* governs first ripeness, a fair opportunity to answer proof and rational understanding.
+- *Greene v. Fisher* fixes the date for established law.
+- *Cullen v. Pinholster* confines this inquiry to the state record.
+- *Williams v. Taylor* (Terry Williams) distinguishes conflict with a holding from unreasonable application.
+- *Harrington v. Richter* preserves reasonable disagreement in applying that law.
+- *Wood v. Allen* allows rejection of the factual challenge under §2254(d)(2) alone.
+
+### Law After Decision
+
+The bar to state appeal leaves federal deference intact here. Memory loss and disbelief bear on actual understanding. The decision concerns the reasonableness of the 2016 determination. The independent constitutional question free of §2254(d) and the separately dismissed categorical dementia claim fall outside this review.
+
+### Separate Writings
+
+**Justice Ginsburg, joined by Justices Breyer and Sotomayor.** *Panetti* requires more than an ability to repeat learned facts. Profound loss of memory may leave a prisoner able to give the expected answers while unable to understand his own responsibility for the act the State proposes to punish. How that impairment bears on the constitutional protection warrants full consideration in a case free of the restrictions on this collateral challenge.
+
+**Justice Breyer.** The Eighth Amendment inquiry under *Ford* concerns capacity when punishment is to be carried out. During prolonged confinement under a death sentence, strokes and other disabling conditions may intervene. Madison’s condition illustrates why delay can make the connection between the crime and its punishment increasingly difficult to assess and why the adequacy of an earlier finding cannot settle later capacity.
+
+### Procedure After Action
+
+The Eleventh Circuit shall give effect to the denial on claim one. The judgment supplies no authorization to execute Madison at a later date and leaves available a properly supported challenge based on changed capacity.
+
+## 2017-11-06 · Kernan v. Cuero · 16-1468
+
+### Judgment & Remedy
+
+**9–0 on both questions. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. The ground requiring enforcement of the original sentencing ceiling is rejected. The intervening California judgment remains in place subject to proceedings authorized by state law.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Per curiam | All nine join throughout. |
+
+### Holdings
+
+All nine Justices join each holding.
+
+**Effective relief after compliance.** A dispute over the punishment still to be served remains live under Article III when reversal can lift a federal constraint that produced the substitute state judgment and give the State a concrete opportunity to seek restoration of the earlier judgment.
+
+The March 16, 2017 mandate required resentencing on the original terms within 60 days. On May 11 California reinstated the charges, Cuero pleaded anew and the judge imposed 13 years and 4 months in place of 25 years to life. The State took no appeal and the federal court discharged the writ. Unlike *Calderon v. Moore*, compliance is complete. Unlike *Mancusi*, there is no pending state appeal concerning a substitute basis for the same term. And *Jimenez-Antunez* involved coordinated federal appeals that permitted direct restoration.
+
+Yet the plea and sentence implemented the very constraint California contests. Under *Eagles*, reversal can undo the effect of compulsory habeas relief. In *Trump v. IRAP* relief against expired measures could not affect independent successor policies. Here the State can ask the sentencing court to undo the dependent disposition once the federal command falls. California invokes *People v. Amaya* concerning judgments void on their face. Its application to this judgment is for the California courts. Neither the new plea nor the absence of an appeal establishes an independent settlement or an irrevocable bar. The parties dispute the remaining time. Under *Church of Scientology* and *Chafin*, uncertainty about ultimate success does not defeat the available partial relief.
+
+**Which decision governs.** Under 28 U.S.C. §2254(d)(1) the relevant decision is the March 21, 2007 adjudication of the plea claim. A later unexplained denial does not move that date when an intervening refusal to reconsider the same claim more probably explains it.
+
+Counsel specifically identified the due process question on direct review under *Wende*. The court found no arguable issue. Its March 6, 2008 collateral ruling expressly recognized the earlier merits review and rejected repetition. *Richter* presumes a merits disposition when a denial gives no reasons. *Johnson v. Williams* extends the presumption to a federal claim omitted from an explanation addressing other claims. As *Hinojosa* explains, the earlier stated ground can rebut that inference if it remains applicable. Unlike a defect confined to one county, the repetition ground remained available to the California Supreme Court on October 1, 2008. The ruling on withdrawal of a different plea answers a different issue. Under *Greene* and *Pinholster*, we test the direct-review result on the record and holdings then available.
+
+**The federal remedy.** Even assuming California broke a material promise inducing the plea, no holding then in force made it unreasonable to permit withdrawal before judgment instead of requiring performance of the original ceiling. The State’s decision neither contradicted a governing rule nor reached the opposite result on materially indistinguishable facts.
+
+On December 8, 2005 Cuero pleaded to two felonies, admitted a strike and obtained dismissal of a misdemeanor. The signed form stated a maximum of 14 years and 4 months. Whether that figure was a promise or described the charges as they stood, the judge’s later permission to add priors under California Penal Code §969.5 did not determine the bargain. We accept Cuero’s stronger reading for this decision.
+
+*Santobello* protects material promises that induce a plea. It left the state court a choice between performance before a different judge and withdrawal, even with renewed exposure to the original charge. *Mabry* recognizes that remedial choice. Cuero had made admissions, and the amendment exposed him to an estimated 64 years to life. Withdrawal cost him the very protection he valued. But the judge found no intervening impairment of the defense. Cuero could contest the charges and priors and require proof. He withdrew on March 27, 2006, pleaded to one felony with both strikes and received the agreed term on April 20.
+
+Under *Terry Williams* and *Richter*, a reasonable court could find restored choice adequate here. Separate views favoring the accused’s preference cannot establish a binding remedy. *Ricketts* gives effect to actual terms without turning state contract remedies into federal commands. The federal limit resolves this question even on assumed breach. The proper remedy on direct review falls outside the grant.
+
+### Precedent Treatment
+
+- *Eagles v. United States ex rel. Samuels* permits undoing compulsory federal relief after compliance.
+- *Mancusi v. Stubbs* confirms that obedience to the writ does not itself end review.
+- *Calderon v. Moore* involved a retrial still to come.
+- *United States v. Jimenez-Antunez* supplies the distinction between dependent and independent judgments, with different means of restoration here.
+- *Trump v. IRAP* distinguishes replacement measures unaffected by reversal.
+- *Church of Scientology* recognizes meaningful partial relief.
+- *Chafin* separates the power to grant relief from its ultimate success.
+- *Harrington v. Richter* supplies the rebuttable presumption and the reasonable-disagreement standard.
+- *Johnson v. Williams* applies that presumption to a claim omitted from an explanation of other rulings.
+- *Kernan v. Hinojosa* requires attention to whether the prior procedural ground still applies.
+- *Greene v. Fisher* fixes the cutoff for governing holdings.
+- *Cullen v. Pinholster* confines review to the state record.
+- *Williams v. Taylor* (Terry Williams) separates contradiction from unreasonable application.
+- *Santobello v. New York* preserves the remedial choice on which this decision turns.
+- *Mabry v. Johnson* confirms withdrawal as an available remedy.
+- *Ricketts v. Adamson* addresses agreement terms without dictating federal performance.
+- *Wilson v. Corcoran* confines habeas relief to federal wrongs and preserves independent grounds on return.
+
+### Law After Decision
+
+The constitutional duty to honor material plea promises continues. Where the accused could withdraw before judgment and defend against the amended charges without intervening impairment, the law established by March 21, 2007 allowed reasonable disagreement over the need for specific performance.
+
+### Procedure After Action
+
+The Ninth Circuit must resolve or remand the reserved, exhausted ineffective-assistance claim and any other certified question still properly before it. Each requires its own procedural inquiry, adjudication date and substantive standard. Under §2254(a) any relief must answer an independently established violation of federal law. California may seek any correction its law permits. Neither sentence follows automatically from reversal.
+
+## 2017-11-08 · Hamer v. Neighborhood Housing Services of Chicago · 16-658
+
+### Judgment & Remedy
+
+**9–0 to vacate and remand. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. The District Court’s summary judgment remains in place pending further appellate proceedings.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Ginsburg | Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+### Holdings
+
+Justice Ginsburg writes for all nine Justices on both questions.
+
+**Source of the limit.** Under *Henderson*, the jurisdictional inquiry concerns the source, function and settled treatment of the particular deadline. When 28 U.S.C. §2107(c) authorizes an extension, exceeding the duration fixed solely by Rule 4(a)(5)(C) does not deprive the court of appeals of jurisdiction. Only Congress can attach that consequence to the time for transferring adjudicatory authority between federal courts.
+
+We examine the particular restriction independently. Section 2107(a) gave Hamer thirty days from entry of judgment on September 14, 2015, through October 14. Under the first sentence of §2107(c) the district court may extend the time for good cause or excusable neglect on a motion filed no later than thirty days after the ordinary period expires. That number limits time to move. Counsel moved on October 8 for leave to withdraw and for time to obtain replacement counsel. The judge granted both requests that day. The only defect asserted here concerns duration.
+
+Respondents contend that an excessive extension leaves only the original statutory deadline. But in 1991 Congress replaced a statute whose duration limit accompanied excusable neglect based on failure to learn of judgment. It omitted that limit for an ordinary extension. In the next sentence it expressly restricted reopening to fourteen days from the order. Reopening requires lack of notice from the clerk or any party within 21 days of entry, no prejudice to any party and a motion within 180 days of entry or fourteen days of receiving notice, whichever comes first. *Bowles* enforces that statutory fourteen-day period even when the judge gives the wrong date. Reading the Rule’s distinct extension formula into the first sentence would allow the rulemakers to supply the missing jurisdictional restriction.
+
+**Enforcement.** The cap is a mandatory claim-processing rule. It binds the judge and requires enforcement when properly invoked, subject to any applicable exception. A party may waive a known objection by intentionally giving it up or forfeit it by failing to raise it in time. Loss of the objection gives the judge no license to exceed the Rule.
+
+The Rule selects the later of November 13, thirty days after the original deadline, and October 22, fourteen days after the order. November 13 thus controlled. The December 11 notice fell within the judge’s December 14 extension but violated the Rule. *Kontrick* and *Eberhart* found forfeiture after litigation through an adverse merits decision. Neither guarantees that every earlier objection is timely.
+
+Respondents were silent in the District Court and called the appeal timely in their December 30 docketing statement. The panel inquired December 31. On January 8 respondents requested dismissal or preservation for merits briefing. Contrary to the panel’s account, they acknowledged that circuit law appeared to make the cap nonjurisdictional but mandatory absent waiver or forfeiture. Prompt correction supports their explanation of mistake. It cannot alone establish that the objection remained available. The panel’s jurisdictional premise displaced that inquiry.
+
+*Bowles* removes reliance as a means of enlarging Congress’s reopening interval. The mistaken date here did not change the Rule. Whether a distinct equitable defense is available and applies remains open because an enforceable objection must first survive and the circumstances of actual reliance have yet to be determined. Classification alone neither creates nor forecloses such relief.
+
+### Precedent Treatment
+
+- *Henderson v. Shinseki* directs attention to the source, function and settled treatment of the precise deadline.
+- *Bowles v. Russell* continues to govern statutory reopening despite judicial misdirection.
+- *Kontrick v. Ryan* distinguishes limitations on procedure from adjudicatory power and recognizes forfeiture after merits adjudication.
+- *Eberhart v. United States* likewise preserves mandatory enforcement of a timely objection and recognizes its loss after merits adjudication.
+
+### Law After Decision
+
+The statutory periods for taking and reopening an appeal retain their independent force. Ordinary extensions authorized by §2107(c) remain subject to a binding rule of duration whose violation can be lost as a defense. An appellate court must distinguish a defect in compliance from a defect it must enforce on its own for want of power.
+
+### Procedure After Action
+
+The Seventh Circuit must determine from the actual filings whether respondents surrendered or forfeited the objection. As necessary it should address whether respondents needed a separate appeal from the extension order, whether any independent basis permits enforcement on the court’s initiative and any properly raised ground for equitable relief. The first two are distinct procedural questions outside the classification of the cap. The appeal proceeds to the merits if no valid ground for dismissal remains.
+
+## 2017-12-05 · Avenue Capital Management II, L.P. v. Schaden · 15-1389
+
+### Judgment & Remedy
+
+**9–0 to affirm on both counts. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. Dismissal with prejudice stands as to the officers under §10(b) and Rule 10b-5 and the managers under §20(a).
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kennedy | Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+### Holdings
+
+Justice Kennedy writes for a unanimous Court.
+
+**The transaction before the Court.** Whether the interests qualify as securities under §3(a)(10) of the Securities Exchange Act is an element of the claim. Under *Morrison*, the substantial federal claim invokes jurisdiction under §27. We review the dismissal independently under Civil Rule 12(b)(6).
+
+The purchasing funds present one joint investment-contract theory. The named management firm acquired no interest. Fortress forfeited separate consideration of its position, and the funds forfeited their arguments that the interests were stock or instruments commonly known as securities. They requested no plain-error review. Treating the groups together follows the presentation of this case and supplies no rule for combining holdings. The separate private-bargaining defense falls outside the question granted.
+
+**Dependence on the efforts of others.** Investors who retain practical power to oversee, replace and redirect the people managing the enterprise do not establish the required dependence merely by delegating daily operations to them. The question is what the whole arrangement gave the purchasers when they invested.
+
+Under *Howey*, an investment of money in a common enterprise must carry an expectation of profits from the essential entrepreneurial or managerial efforts of others. Assume the other elements here. The small parcels in *Howey* derived their practical investment value from a common growing and marketing operation the purchasers could not conduct themselves. In *Edwards*, an enforceable promise to pay a fixed return left the means of producing it with the operator. Power over that source of earnings differs from a right to receive money.
+
+In restructuring the Quiznos debt the Avenue funds acquired about 70% and the Fortress funds about 10% of QCE Parent LLC. Its board had exclusive management authority and chose and supervised the officers. Avenue could appoint seven managers and Fortress one. Each could remove its appointees without cause. Those eight were to select the chief executive as the ninth manager. Together the groups could rewrite the agreement even to transfer management to the members. Five observer positions, quarterly accounts, annual audited statements, Fortress’s access to the books and both groups’ experience investing in Quiznos made oversight and replacement practical.
+
+**Pleading and the two counts.** Under *Twombly* and *Iqbal*, the pleaded facts and incorporated terms must support a reasonable inference of dependence. Even accepting the alleged deception and the plan to rely entirely on professional operators, this arrangement does not support that inference.
+
+An investor may have votes that protect capital yet lack any realistic substitute for indispensable expertise. Misinformation can impede informed action. But the asserted deception about finances before the exchange did not itself disable the powers acquired. The combination of access, removal and amendment left the funds able to hire others or assume direction. The allegations supply no practical obstacle to those choices. This conclusion requires neither proof of how well the funds would manage nor a finding that their account of the exchange is improbable.
+
+Without a security on the theory presented, the complaint fails to state the alleged violation of §10(b) and Rule 10b-5. Under *Morrison* Part III, liability under §20(a) requires a violation by a controlled person. The only alleged predicate has therefore failed.
+
+### Precedent Treatment
+
+- *SEC v. W. J. Howey Co.* supplies the inquiry into the economic arrangement and the source of expected profits.
+- *SEC v. Edwards* preserves that inquiry despite a contractual entitlement to earnings.
+- *Landreth Timber Co. v. Landreth* retains its separate treatment of conventional stock.
+- *Bell Atlantic Corp. v. Twombly* requires facts supporting a plausible inference of the necessary element.
+- *Ashcroft v. Iqbal* applies that standard to the well-pleaded facts considered together.
+- *Morrison v. National Australia Bank* treats coverage as a merits issue and requires a primary violation for the dependent claim.
+
+### Law After Decision
+
+Effective direction of the enterprise can survive exclusive delegation of daily management. The complete arrangement controls without an ownership threshold or an exclusion for limited liability companies. Rights useful only for protection may have a different economic effect from the powers held together here.
+
+### Procedure After Action
+
+The federal action is concluded. The separate dismissal of the New York claims without prejudice remains undisturbed.
+
+## 2017-12-20 · In re United States · 17-801
+
+### Judgment & Remedy
+
+| Component | Disposition | Supporting | Opposing |
+|---|---|---|---|
+| Original writ | Denied, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Review of the Ninth Circuit’s denial | Vacate and remand with immediate transmission, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Disputed compilation and production | Defer pending prompt threshold rulings, 8–1 | Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | Stone-Zsela |
+
+The Clerk shall send this order and a certified copy of the judgment immediately under Rule 45.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Per curiam | Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. Stone-Zsela joins Parts I and II. |
+| Concurring in part and dissenting in part | Chief Justice Stone-Zsela | Alone. Agrees with both dispositions and immediate transmission, differs on the direction governing completion. |
+
+### Holdings
+
+**I. Scope of review and original relief.** All nine Justices join Parts I and II. Under 28 U.S.C. §1651(a) and Rule 20, an original writ requires exceptional circumstances warranting action in aid of this Court’s jurisdiction and the absence of adequate relief elsewhere. The Government has not justified the requested halt to all discovery and record expansion.
+
+The Ninth Circuit passed on completion of the agency record. Its refusal is reviewable under §1254(1). The later postponement of filing left an immediate compilation duty and an approaching deadline. Effective relief remains possible. Supplementation with outside material and discovery on claims apart from the Administrative Procedure Act lay outside the circuit ruling. District supervision, particular objections to disclosure and review of the completion ruling provide routes directed to the actual demands. On its own account the Government had yet to seek district review of the magistrate judge’s deposition ruling. The risk that one search may be irreversible does not justify the broader writ.
+
+**II. The burden of collection.** A court considering mandamus against an order reaching presidential advisory work must examine the concrete burden of identifying and collecting the material, separately from the consequences of disclosure. The court may deny relief upon a sound finding that any one requirement fails. To obtain a writ the applicant must show that it lacks an adequate alternative and has a clear and indisputable right. The court must also find issuance appropriate.
+
+We review the circuit’s legal premise independently. Under *Cheney*, an objection to intrusion on advisory functions need not await a formal claim of privilege. The Ninth Circuit considered the limits on custodians and properly rejected any blanket exemption for White House material. Neither the apparent exclusion of the President’s and Vice President’s own files nor the distinction between completing a record and taking discovery answered the objection to the search itself.
+
+The Government filed 14 public documents totaling 256 pages. The judge inspected 84 logged items privately and selected materials for inclusion. That inquiry supports concern about omissions. But the October 17 order reached materials considered by anyone advising Acting Secretary Duke orally or in writing, even if never passed on, as well as her inquiries and the answers and material underlying former Secretary Kelly’s February decision. Within the Justice Department and White House, personnel had to have given Duke input. Identifying even oral advisers and tracing their sources still required work. A logged White House memorandum gives the concern substance. Advice to a department head need not involve presidential functions, and aggregate figures for New York and California do not isolate this demand. The circuit had to ask which searches implicated those functions and whether narrowing could avert the intrusion. Private inspection comes after collection. As in *TC Heartland*, the incomplete legal inquiry requires reconsideration of entitlement to a writ. *Jicarilla* permits that correction without directing issuance.
+
+**III. Order of proceedings in these cases.** The eight Justices joining this Part hold that under §2106 the disputed completion work must await prompt decision of the pending threshold objections to the extent needed to determine whether that work remains necessary. This direction rests on the particular demand and pending motions.
+
+Section 706 of the Administrative Procedure Act and *Overton Park* call for review on the record before the decisionmaker. The judge may inquire into material actually considered and omitted. But the Government’s November 1 motion raises whether §701(a)(2) commits this action to agency discretion and whether 8 U.S.C. §1252(g) withdraws jurisdiction over a claim arising from a decision to commence proceedings, adjudicate cases or execute removal orders. *United States v. Texas* distinguished affirmative eligibility rules from nonenforcement and confined the latter statute to its named actions. That decision involved the 2014 framework. Reviewability of this rescission remains for the District Court.
+
+The plaintiffs sought a pause November 19. The next day the judge deferred filing and stayed discovery until noon December 22, yet required prompt compilation. These developments inform the remedy. Merely allowing time for an interim ruling in the circuit would leave open immediate resumption of a broad search that the pending defenses may eliminate. The motions are already before the judge. Prompt consideration protects the plaintiffs’ interest in timely relief while avoiding that work. Once the threshold need is resolved, the lower courts can confine any renewed demand to justified categories and hear objections before disclosure. Neither a general order of decision whenever reviewability is disputed nor a delay of preliminary relief follows.
+
+### Precedent Treatment
+
+- *Cheney v. United States District Court* supplies the conditions for mandamus and requires attention to the practical interference with presidential advisory work independently of privilege.
+- *TC Heartland* calls for reconsideration when an erroneous premise prevented a complete inquiry.
+- *United States v. Jicarilla Apache Nation* permits correction on review without immediate issuance of mandamus.
+- *Citizens to Preserve Overton Park v. Volpe* identifies the agency record relevant to review.
+- *United States v. Texas* supplies the distinction between affirmative policy criteria and ordinary enforcement choices.
+- *Mohawk Industries v. Carpenter* preserves ordinary means to protect particular communications before disclosure.
+
+### Law After Decision
+
+The practical burden of a compelled search can require examination even when the order concerns completion of an administrative record. Its extent depends on the work actually demanded. The specific deferral here is part of the corrective judgment. Further protection requires its own basis.
+
+### Separate Writings
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting in part.** The circuit should promptly consider narrower production and whether to await the threshold rulings. He would leave that choice to the circuit. *Cheney* requires attention to the actual burden without prescribing a fixed sequence. Under §§1651(a) and 2106 he would suspend compulsory compilation and production under the October 17 order as modified November 20 only until the circuit promptly rules on interim protection.
+
+Following *Nken*, the breadth of the demand beyond materials actually transmitted and the availability of narrowing make tailored relief sufficiently likely. With compilation already required and filing due in two days, sorting confidential advice is likely to precede effective review. No later ruling on privilege can undo the search. The plaintiffs’ own request for a pause supports brief protection. Their need for prompt provisional relief and the public interest in timely adjudication weigh against extending the restraint automatically through the threshold rulings. If the circuit declines further protection, the district judge should control scheduling and particular objections.
+
+### Procedure After Action
+
+The December 8 stay of discovery and record additions under the September 22, October 17 and November 20 orders ends on disposition. The Ninth Circuit shall immediately implement Part III and reconsider the petition in light of current proceedings. The District Court may proceed promptly with dismissal and preliminary relief. The December 20 setting alone establishes no ruling. The District Court’s separate discovery pause remains effective until noon December 22 unless modified.
+
+If completion remains necessary, reconsider scope and narrower means and allow the Government to present particular privilege objections before disclosure. The panel lacked a developed challenge to disclosure of a particular document. The District Court may certify an otherwise unappealable interlocutory order in writing under §1292(b) if it involves a controlling question of law, substantial ground for difference of opinion and a prospect that immediate appeal may materially advance termination. An application must be made within ten days after entry of the certified order. Appeal requires the circuit’s permission. Neither step itself stays proceedings, and the deferral of completion does not automatically continue through appeal. The circuit shall apply the mandamus requirements to any remaining demand. The lawfulness of rescission, individual claims of privilege and particular depositions fall outside this review.
+
+## 2018-01-08 · Tharpe v. Sellers · 17-6075
+
+### Judgment & Remedy
+
+**8–1 to vacate and remand. Supporting** — Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. **Opposing** — Thomas.
+
+The federal judgment remains closed. The conviction and death sentence stand. The Court declines to direct immediate certification or reopening.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Per curiam | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger throughout. Thomas joins Part I. |
+| Concurring in part and dissenting from the judgment | Thomas | Alone. Would affirm the refusal to certify. |
+
+### Holdings
+
+**I. The motion and the right to appeal.** All nine Justices join this Part. Under 28 U.S.C. §1254(1) the Court independently reviews the judicial denial of a certificate of appealability, allowing for the district judge’s discretion on reopening. A motion to remove a federal procedural bar to a previously pleaded claim never decided on its merits is a motion under Civil Rule 60, even when it invokes intervening law about proof of that claim.
+
+Under *Gonzalez v. Crosby* and *Buck*, courts must separate a new ground for release, new evidence supplementing the merits or an effort to relitigate adjudicated merits, each subject to §2244(b). Tharpe’s Rule 60(b)(6) motion challenges the federal default ruling on his existing juror-bias claim using the account already submitted. Invoking *Peña-Rodriguez* for that purpose requires no successive-application authorization.
+
+Section 2253(c)(1)(A) requires a certificate for this final refusal to revive a defaulted detention claim accompanied by an adverse assessment of prejudice. Under §2253(c)(2), *Buck* and *Miller-El v. Cockrell*, reasonable jurists must be able to debate both the constitutional claim under applicable habeas limits and whether refusal to reopen exceeded lawful discretion. Either independently conclusive barrier ends the inquiry. A nonfrivolous claim, a dissent or the possibility that another judge might have granted relief is insufficient.
+
+**II. The juror’s vote.** The eight Justices supporting the judgment join Parts II–IV. Reasonable jurists could debate whether clear and convincing evidence rebuts the state finding about juror Barney Gattie’s motive and whether a racially motivated death vote worked actual and substantial disadvantage. The panel demanded proof of ultimate effect where §2253(c) required consideration of debatability.
+
+The Georgia judge excluded evidence impeaching the verdict but separately considered it on default, attended the depositions and credited Gattie’s denial of racial motivation. Section 2254(e)(1) presumes that historical finding correct. In 1998 Gattie signed an account distinguishing Black people by race-based categories. He placed Tharpe outside the group he respected and explained that choosing between life and death would have mattered less had he put the victim’s family in the same category as Tharpe. That comparison expressly connected the distinction to his own vote.
+
+Gattie acknowledged signing but disputed the context and oath, described drinking and attributed his vote to the evidence and lack of remorse. The interviewers reported an oath and saw no apparent impairment. Ten other jurors denied racial discussion or influence in deliberations. The remaining affidavit alleged none. That evidence bears more directly on what others heard than on a reason Gattie might have kept to himself. A jurist could credit the detailed first account even at the heightened burden. Georgia required unanimity for death. One indispensable vote cast for that reason could have caused actual prejudice.
+
+The panel’s substantial-and-injurious-effect inquiry cannot replace certification or proof of default prejudice. Under *Brecht*, *Chapman* places on the State the burden of proving beyond a reasonable doubt that a properly reached, preserved constitutional trial error did not contribute to the verdict or sentence. Structural defects and rights with their own prejudice requirements follow their own rules. That rule leaves Tharpe’s own default burden intact.
+
+**III. Default and the remaining process.** A general rejection of procedural debate cannot sustain this denial where the concrete analysis turns on prejudice, the alternative exhaustion ground assumes a new claim and the disposition of a distinct cause argument remains unclear.
+
+Georgia found a default because no objection was raised on new trial or direct appeal. Even a biased vote cannot explain that omission. For an independent and adequate default, *Murray v. Carrier* requires cause and actual prejudice absent a recognized gateway. The original general assertion of counsel error lacked supporting particulars. Under *Edwards*, constitutionally ineffective assistance invoked as cause must itself survive any applicable procedural bar. Under *Davila*, the initial-review exception concerns substantial claims of ineffective assistance at trial or on a first appeal of right. Initial collateral review must have provided the first meaningful opportunity to raise the claim, and lack of counsel there or appointed counsel’s objectively unreasonable, material omission must have caused the default. It does not directly excuse default of the juror-bias claim.
+
+Objective unavailability of the facts is a different inquiry. Tharpe reports that Gattie denied preconceived views or acquaintance with the victims during jury selection. The circuit must examine the filings to determine whether this account was timely presented as cause and whether reasonable inquiry could have uncovered the facts earlier. Discovery in 1998 alone establishes neither. Later briefing cannot repair a forfeiture. Even reading the panel’s procedural conclusion to include cause, we cannot tell whether it rejected concealment as unavailable or as insufficient.
+
+The Georgia Supreme Court’s September 26 denial of a certificate on the second state petition and November 2 denial of reconsideration closed the route the panel suggested. Those procedural dispositions leave default intact. Under *Davila*, identify the evidence lawfully available and allow the parties to address any applicable restriction, including §2254(e)(2), before treating further inquiry as futile. Use of testimony for default does not itself authorize its use on the merits or establish a merits adjudication for §2254(d).
+
+**IV. Reopening and the scope of return.** The refusal to reopen must be assessed for debatable abuse of discretion on the whole history. Reasonable time under Rule 60(c)(1) is a requirement distinct from extraordinary circumstances under Rule 60(b)(6).
+
+The 2011 federal ruling rejected cause and prejudice. Failure to pursue Claim Three on appeal from the 2014 judgment weighs heavily. Tharpe could have challenged the assessment of proof the court had considered. But the practical value of that opportunity depends in part on what proof was legally available and how cause was presented. The district judge’s September 5, 2017 assessment of extraordinary circumstances itself discounted the first account. Unlike the independently unexplained delay in *Gonzalez*, the earlier omission does not conclusively resolve the combined inquiry even on Tharpe’s account. *Buck* found room for debate despite an omitted appeal. Its exceptional history and the State’s late defense there distinguish the direction to certify. Consider the asserted legal obstacles, the entire delay and the June 21, 2017 motion. A change of law does not restart time.
+
+The Sixth and Fourteenth Amendments’ guarantee of impartiality differs from a new means of proving bias. *Peña-Rodriguez* requires consideration on direct review of a sufficiently reliable, specific account of overt racial bias casting serious doubt on impartiality and tending to show significant racial motivation for a juror’s vote to convict. Reviewing evidence already considered for default leaves its extension to punishment and collateral proof outside today’s decision. If relief depends on a new evidentiary rule, the circuit must address Georgia’s timely *Teague* objection. Ask what precedent dictated when the judgment became final on October 19, 1992. A change in proof leaves substantive authority intact. Under *Whorton*, a new procedure must both avert an impermissibly large risk of inaccuracy and alter our understanding of bedrock procedure essential to fairness. The panel assumed retroactivity. Whether the motion needs such a rule depends on the use for which proof remains necessary.
+
+### Precedent Treatment
+
+- *Hohn* permits review of the judicial certificate denial.
+- *Gonzalez v. Crosby* distinguishes a procedural attack from a new application and recognizes independently disqualifying delay.
+- *Buck v. Davis* supplies the two certificate inquiries for this refusal, with a different basis for immediate certification there.
+- *Miller-El v. Cockrell* applies the debate standard in light of the eventual burden of proof.
+- *Brecht* preserves the *Chapman* rule for preserved ordinary trial error, distinct from default.
+- *Murray v. Carrier* distinguishes external impediments from professional error.
+- *Edwards v. Carpenter* preserves independent scrutiny of an assistance claim offered as cause.
+- *Davila v. Davis* permits return of an unresolved certificate issue and requires attention to lawful proof.
+- *Peña-Rodriguez v. Colorado* concerns the use of evidence on direct review and supplies no automatic basis to reopen a final judgment.
+- *Teague* requires attention to the law at finality when the State timely objects.
+- *Whorton v. Bockting* gives the two requirements for exceptional retroactive application of new procedure.
+
+### Law After Decision
+
+At certification, evidence of one juror’s personal reason for a vote essential to unanimity can make rebuttal of a state finding and related prejudice debatable even if other jurors heard nothing of that reason. Neither bias nor prejudice is presumed. Independent barriers to certification retain their force.
+
+### Separate Writings
+
+**Justice Thomas, concurring in part and dissenting from the judgment.** He agrees with Part I but would affirm. The panel’s express rejection of procedural debate fairly reaches cause. The original charge against counsel did not explain the omission. The state judge observed the witnesses, Gattie repudiated the racial explanation and the other jurors corroborated an account of deliberations free of racial discussion. The presumption in §2254(e)(1) gives substantial weight to that assessment.
+
+Even assuming timely presentation, debatable rebuttal, a substantial constitutional claim, cause, prejudice and a timely motion, he finds no debatable abuse of discretion. *Gonzalez* permits reliance on an independent failure to pursue available review. The federal court actually assessed the evidence in 2011. Tharpe could have appealed that ruling after judgment without first obtaining a new right to impeach the verdict. Even giving the discouraging state of the law its full weight, the unused opportunity and absence of the exceptional treatment by the State found in *Buck* permitted the judge to refuse reopening. *Peña-Rodriguez* does not erase that history.
+
+### Procedure After Action
+
+The Eleventh Circuit shall promptly reconsider the application. It may take either inquiry first and stop at any independently conclusive barrier. It must deny certification if either showing fails. If both are met, an authorized judge must issue a certificate specifying the juror-bias claim and the alleged abuse of discretion in refusing reopening. The circuit must then hear the appeal. Under the September 26 order in No. 17A330 the stay of execution terminates when this Court sends its judgment down. Further protection requires an independent showing.
+
+## 2018-01-10 · Wood v. United States · 15-2106
+
+### Judgment & Remedy
+
+| Component | Disposition | Supporting | Opposing |
+|---|---|---|---|
+| Securing the pad and inspecting the mats | Affirm dismissal on each theory, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Warning of separation | Affirm dismissal, 7–2 | Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger | Ginsburg and Sotomayor |
+| Reopening for discovery of permission | Affirm denial, 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+
+The jurisdictional dismissal under Civil Rule 12(b)(1) stands in full.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Breyer | Stone-Zsela, Kennedy, Thomas, Roberts, Kagan and Kruger throughout. Ginsburg and Sotomayor join Parts I, II and IV. |
+| Concurring in part and dissenting in part | Ginsburg | Sotomayor joins. Both would return only the warning theory. |
+
+### Holdings
+
+**I. The particular choice.** All nine Justices join Parts I, II and IV. Under 28 U.S.C. §§1346(b)(1) and 2680(a), the United States retains immunity for the exercise or failure to exercise a discretionary function susceptible by its nature to social, economic or political policy judgment, even if the discretion is abused. Each alleged omission must be examined separately.
+
+Under *Berkovitz*, a specific binding direction removes the choice whether to comply. Three affidavits denied the existence of any specifically applicable Navy precaution. The training instructions assigned civilian responsibilities. Wood identified no federal direction requiring the Navy to secure the top pad, conduct an additional inspection or give this warning. That answers only the first question.
+
+Under *Gaubert*, discretion entrusted by policy carries a presumption of policy grounding. The inquiry concerns the nature of the judgment without requiring proof of actual deliberation. *Minns* Part I preserves that distinction even in military operations. Under 10 U.S.C. §§372, 373 and 376 as in effect in 2012, civilian assistance had to accommodate military preparedness. Neither the general decision to allow civilian access nor the expense of ordinary care alone explains the particular omissions. As *Indian Towing* illustrates, negligent performance of an established safety undertaking may involve no policy choice even in the absence of a detailed directive.
+
+**II.A. Configuration.** The Navy’s choice whether to secure the mats as a landing surface for civilian bailout drills falls within the exception. On April 20, 2012, Norfolk sheriff’s instructors preparing an exercise at the Northwest Annex considered using a Navy mock ship. After an instructor jumped from the first story, Wood jumped about twenty feet from the second. The mats separated. Wood fell through and was left paraplegic.
+
+Fastening a loose pad can be routine upkeep. But these mats provided unstable starting footing for boarding practice and secondary protection for harnessed climbers. A secured landing for a jump from above would serve a different use. Deciding whether to equip and maintain the surface for that exercise alongside its naval use implicates training design and the facilities to be provided to civilians. The record identifies no failure to carry out an existing undertaking to maintain a secured landing surface.
+
+**II.B. Inspection.** The extent of additional Navy inspection is protected here. Civilian training placed pretraining inspection with a qualified range safety officer, Sergeant Ward. As *Varig Airlines* illustrates, government reliance on others for safety checks can embody a policy about the degree of direct federal oversight. A Navy inspection for suitability for this different exercise would change that allocation. The complaint in this setting concerns the extent of the check the Navy should add, distinct from careless performance of an assigned Navy inspection.
+
+**III. Warning.** Justice Breyer, joined by the Chief Justice and Justices Kennedy, Thomas, Roberts, Kagan and Kruger, holds that the choice whether to give instructors an additional Navy warning about separation under a jumper is protected as well.
+
+The Navy might know its equipment better than an instructor. A short warning could leave both the mats and the inspection assignment unchanged. But the safety significance of movement between the mats depends on the proposed exercise. The officer was responsible for supervising that exercise as well as examining the facility before use. To supply separate warnings the Navy would have to determine which departures from naval use to anticipate, which hazards to address directly and how far to supplement the trained officer’s assessment. That division of responsibility concerns the nature of federal support even if notice would cost almost nothing. The record discloses no lapse in delivering a warning already undertaken. The connection to supervision and use, beyond inspection alone, brings this omission within §2680(a).
+
+**IV. Permission and discovery.** Denying reopening under Rule 59(e) to discover whether Wood’s group had permission to use the ship was within the district judge’s discretion. Under the circuit’s jurisdictional procedure Wood bore the burden. We review statutory coverage independently and assume permission in her favor.
+
+The request form listed two other facilities. Although the District Court proceeded on unauthorized use, permission could affect the duty Virginia law imposes on an occupier without changing the Navy’s equipment, purpose or supervision arrangements. The policy inquiry thus proceeds on the same facts whichever way permission is resolved. Unlike the intertwined issue in *Kerns*, resolving the proposed factual dispute would not assist the jurisdictional inquiry.
+
+### Precedent Treatment
+
+- *Berkovitz v. United States* removes specifically prescribed conduct from protected choice.
+- *United States v. Gaubert* requires a connection between the particular judgment and protected policy even for operational decisions.
+- *Minns v. United States* controls through Part I. The divided treatment of execution allegations supplies no broader rule.
+- *Indian Towing Co. v. United States* distinguishes negligent performance of an established undertaking.
+- *United States v. Varig Airlines* supports reliance on an allocation of safety checks.
+- *Kerns*, a Fourth Circuit decision, concerned a disputed fact material to jurisdiction and the merits.
+- *Simmons v. Himmelreich* limits the effect of a dismissal resting solely on a statutory exception.
+
+### Law After Decision
+
+The exception protects choices about equipment, supervision and direct safety advice when their connection to policy appears from the facility’s use and the actual distribution of responsibilities. Military location alone supplies no such connection. A dismissal resting solely on §2680(a) does not trigger the judgment bar in §2676 against a separate action on the same subject against the responsible employee.
+
+### Separate Writings
+
+**Justice Ginsburg, joined by Justice Sotomayor, concurring in part and dissenting in part.** They would vacate only the disposition of the warning claim. Under *Gaubert* and *Minns* the Navy has explained its equipment configuration and its reliance on a qualified officer to inspect and direct the drill. Neither assignment by itself explains silence about a potentially concealed hazard of the Navy’s own equipment. The operator may be better placed to know that the mats can separate. Communicating that condition could leave the officer free to design, inspect and supervise the exercise.
+
+As *Indian Towing* illustrates, an operational lapse can be separated from the policy that led to an undertaking. The lower courts should determine whether this particular omission reflects a choice susceptible to policy judgment, without requiring written allocation of every warning or evidence of actual deliberation. If the exception does not apply, the court should address the remaining statutory requirements, including the analogous private duty under Virginia law required by *United States v. Olson*, and any necessary issues of breach, causation and damages. Discovery confined to permission would not answer the policy question.
+
+### Procedure After Action
+
+The action against the United States is concluded. The dismissal determines statutory coverage without adjudicating negligence under Virginia law.
+
+## 2018-01-17 · West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc. · Eighth Circuit No. 15-3468
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at submission and decision.
+
+### Judgment & Remedy
+
+**8–1 to affirm the vacatur and remand on the scheme claim under both provisions. Supporting** — Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. **Opposing** — Thomas. The Court rejects Medtronic’s alternative request for judgment on the complaint. The Eighth Circuit’s rejection of the two-year defense stands.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kagan | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kruger join throughout. |
+| Dissent | Thomas | Alone. Would reverse and remand for judgment for Medtronic on this theory. |
+
+### Holdings
+
+Justice Kagan writes for the eight Justices supporting affirmance on every proposition below.
+
+**The defense on the pleadings.** A party defending its judgment may rely on a preserved legal objection to the complaint that would sustain the same relief. The earlier denial of dismissal did not bind the Court of Appeals. As in *Avenue Capital*, the substantial Exchange Act claim invokes §27 jurisdiction and its legal sufficiency goes to the merits. The Court reviews the objection independently, accepting the well-pleaded facts and keeping the summary judgment evidence on timeliness apart.
+
+**Buying the deception.** An issuer can itself employ a scheme to defraud under Rule 10b-5(a) and engage in a deceptive practice under (c) by intentionally paying authors to publish particular distortions to mislead securities investors and procuring publication of those very distortions. If the authors made their own independent choice unconnected with the payment, this theory fails.
+
+Section 10(b) and the Rule reach indirect use of a deceptive device. The funds allege that Medtronic paid physicians to suppress adverse results for INFUSE and overstate the disadvantages of competing bone graft procedures. The complaint describes editorial intervention and publication of the slanted results. The alleged purchase and its execution distinguish the case from sponsorship, editorial assistance, a concealed financial conflict or a mistake in scientific judgment.
+
+The physicians could decide what to print. Under *Wright* and *Janus*, private assistance alone cannot make another’s words one’s own under (b). But the charge here is that Medtronic bought the exercise of that very discretion. As in *Kravitz*, the substance of the undertaking matters. In *Wharf* the seller itself offered a sham option. Here the issuer allegedly put its own plan into operation through the publications it commissioned. Requiring a second deception independently communicated by the issuer would exclude that indirect use of the device. The authors’ performance was the very object of the payments, beyond a foreseeable misuse of ordinary support.
+
+*Stoneridge* preserved a distinct action for culpable affirmative assistance to another’s fraud. The availability of that action neither establishes this claim nor requires a separate violation by the physicians to prove Medtronic’s own fraud. Only the scheme claim is before the Court.
+
+**Connection to purchases and reliance.** A purchaser must connect the material distortion procured by the issuer to the purchase. Reliance on the resulting report can suffice without knowledge of the payment or its purpose.
+
+Section 10(b) requires a connection with a securities purchase or sale and use of interstate means, the mails or a national securities exchange facility. The chief executive’s emphasis on clinical performance to potential investors helps explain why buyers might take the comparisons as evidence of commercial prospects. Under *Matrixx*, the source, content and setting must show a substantial likelihood that a reasonable investor would regard the information as significantly changing the total mix. The executive’s remarks supply context, without making the articles his statements.
+
+The funds allege direct reliance. A buyer might have credited the comparison precisely because the method used to produce it stayed hidden. That buyer relied on the very deception Medtronic allegedly arranged. Payment alone supplies no inference of reliance. Under *Basic* and *Halliburton*, a material public distortion can affect the price in a generally efficient market, and a buyer trading at that price after publication and before correction can rely through price without reading the report. Purchasers need not initially prove price distortion directly. A showing of no price effect or a trade independent of the deception defeats the corresponding inference. Personal reliance remains available.
+
+**Pleading and proof.** The pleaded purchase and performance defeat the categorical objection. A surviving claim remains subject to the plausibility rules of *Twombly* and *Iqbal*, the particularity requirements of Civil Rule 9(b) and Exchange Act §21D(b), and proof of the private action’s elements by a preponderance of the evidence.
+
+For any remaining challenge to the pleading of intent, *Tellabs* requires consideration of the allegations together with incorporated materials and matters properly subject to judicial notice. For each actor and act the particular facts must support a cogent inference of the required state of mind at least as compelling as the strongest plausible innocent explanation, including legitimate compensation for independent work. Equally speculative accounts fail. On motion the court must dismiss a deficient claim before discovery. Materiality alone cannot establish intent.
+
+Under *Dura*, the funds must give at least an intelligible account of actual economic loss and its causal link to the fraud and ultimately prove that the fraud proximately caused that loss. Reliance, an inflated purchase price or a later decline alone cannot establish that connection. Loss due solely to other causes is excluded.
+
+### Precedent Treatment
+
+- *Avenue Capital Management II v. Schaden* supplies the distinction between jurisdiction and legal sufficiency.
+- *Central Bank of Denver v. First Interstate Bank* continues to allow private recovery for affirmative substantial assistance with knowledge or severe recklessness as to both the fraud and the assisting role.
+- *Stoneridge Investment Partners v. Scientific-Atlanta* preserves that action despite §20(e) and permits reliance on the underlying fraud. The Court answers its separate primary-liability question for intentional procurement carried out as agreed.
+- *Wright v. Ernst & Young* continues to distinguish private approval from public responsibility.
+- *Janus Capital Group v. First Derivative Traders* retains issuance under one’s own authority or public adoption as the test under (b).
+- *Merrill Lynch v. Kravitz* supports examining what the defendant undertook and intended from the beginning.
+- *Wharf (Holdings) v. United International Holdings* illustrates a defendant’s own concealed deception in offering a security.
+- *Matrixx Initiatives v. Siracusano* supplies contextual materiality and separates it from intent.
+- *Basic v. Levinson* permits rebuttable reliance through an efficient market price.
+- *Halliburton v. Erica P. John Fund* (2014) preserves rebuttal of price effect and of reliance on that price.
+- *Bell Atlantic v. Twombly* requires facts supporting a plausible claim.
+- *Ashcroft v. Iqbal* applies that inquiry to the facts pleaded, apart from legal conclusions.
+- *Tellabs v. Makor Issues & Rights* supplies the comparative test for pleading fraudulent intent.
+- *Dura Pharmaceuticals v. Broudo* requires a fraud-caused loss distinct from reliance.
+- *Merck v. Reynolds* keeps discovery of the facts of the violation distinct from pleading sufficiency and the outside deadline.
+
+### Law After Decision
+
+Private primary liability under both scheme provisions reaches the issuer’s own intentional procurement carried out through publication, even where the authors retain final authority. The investor must trace the deception to the information used in trading. The existing rules for attribution, assistance, proof through price and recovery of loss remain in force.
+
+### Separate Writings
+
+Justice Thomas would reverse and direct judgment for Medtronic on the appealed theory. Under *Wright* and *Janus*, payment and editorial work cannot substitute for public responsibility for the authors’ assertions. In *Wharf*, the seller’s own sham undertaking reached the buyer. Here the only deception the funds encountered was the physicians’ account. Purchasing an exact falsehood strengthens the causal connection to that account, but treating successful inducement as primary fraud would let a plaintiff evade the speaker rule by alleging intentional assistance. Even proof of price impact under *Basic* would connect the purchase to the physicians’ statements alone. The distinct assistance action remains available on its own terms.
+
+### Procedure After Action
+
+The case returns to the district court on the appealed claim alone. It must address the outstanding five-year defense under 28 U.S.C. §1658(b)(2), measured from the alleged violation against the June 27, 2013 filing, and other preserved objections at the proper stage. The two-year question lies outside the grant. Under *Merck*, the earlier of actual or reasonably diligent discovery of the necessary facts, including those supporting fraudulent intent, starts that period. The defense bears that showing. Pleading sufficiency does not fix the date. The earlier of the two deadlines governs.
+
+## 2018-01-22 · Artis v. District of Columbia · No. 16-460
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+**7–2 on each claim to reverse and remand. Supporting** — Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. **Opposing** — Kennedy and Thomas. The retaliation and wrongful-discharge claims were timely filed. The common ground for dismissing the whistleblower claim also fails. The federal summary judgment on Title VII stands.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kruger | Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan join throughout. |
+| Dissent | Thomas | Kennedy joins throughout. Both would affirm all three dismissals. |
+
+### Holdings
+
+Justice Kruger writes for the seven Justices supporting reversal on each proposition.
+
+**Time remaining after dismissal.** For every claim within §1367(d), stop counting the unexpired limitations period while the claim is pending in federal court and for thirty days after dismissal, unless state law provides longer tolling. When the suspension ends, the claimant has the time remaining when the claim was asserted. Time already used stays used, and an expired claim stays barred.
+
+The Court decides this federal question independently. Congress directed that the period of limitations itself be tolled. As *Chardon* illustrates, the governing law determines the effect of an interruption, and stopping the running of a period is an ordinary use of that term. One verb governs the entire pendency and the thirty additional days. Congress prescribed when counting resumes without substituting a new deadline. Even a litigant with only one day left at filing receives thirty days to arrange the return to local court before that last day runs.
+
+The District would keep the bar from operating during the protected interval but let time run throughout it. That approach could avoid duplicate suits, as could the fixed refiling opportunity in the American Law Institute proposal on which the court below relied. It would also consume the very time Congress protected. How much the claimant lost would depend on how long the federal court took.
+
+Under *Jinks*, Congress may bind state courts to a time rule reasonably adapted to federal adjudication and lawful declination of related claims. Preserving unused time may postpone finality longer than a short grace period would. But local law still supplies accrual, ordinary duration and any longer tolling. Congress could keep federal proceedings from diminishing the local allowance for claims already asserted there. The Constitution does not demand the shortest effective interval. No serious constitutional doubt warrants departing from the text.
+
+**The three local claims.** Section 1367(d) covers claims asserted under subsection (a) and any other claim in the same action voluntarily dismissed at the same time as or after dismissal of a subsection (a) claim. Under subsection (e) the District counts as a State. Artis brought her Title VII claim on December 16, 2011. The three related local claims formed part of the same constitutional case. Under *City of Chicago* and *Allapattah*, power over those claims is distinct from the decision to keep them. After granting summary judgment on Title VII on June 27, 2014, the federal court could decline the local claims under subsection (c)(3). The claims remained covered. *Raygor* concerned a nonconsenting State’s immunity that took its claims outside subsection (a) in the first place.
+
+Artis refiled in Superior Court on August 25, 2014, 59 days after dismissal. Only 29 days counted. The parties agree that three years ran from November 2010 for retaliation under the District’s False Claims Act and for wrongful discharge. About 23 months remained when Artis filed in federal court. Both claims were timely. No longer local tolling is shown.
+
+The Whistleblower Protection Act uses the earlier of three years from violation or one year from first awareness. The January 2011 grievance is evidence bearing on awareness. It does not establish when Artis first knew of the alleged violation. Even a date early that January could leave fewer than 29 days at federal filing. The record therefore permits no final calculation for that claim.
+
+### Precedent Treatment
+
+- *Chardon v. Fumero Soto* illustrates suspension and leaves the effect of interruption to the law governing it.
+- *Jinks v. Richland County* establishes federal power to protect covered claims in state court. The filing there satisfied either computation. The Court now specifies how to count.
+- *City of Chicago v. International College of Surgeons* separates jurisdiction over related claims from discretionary retention.
+- *Exxon Mobil v. Allapattah Services* requires an independent original claim and applies the statutory limits on supplemental power.
+- *Raygor v. Regents of the University of Minnesota* continues to exclude state-law claims outside subsection (a) because of a nonconsenting State’s immunity.
+
+### Law After Decision
+
+State courts must exclude the entire protected interval when applying local limitations periods to covered claims. The second action retains its actual filing date. The thirty days mark the end of federal suspension even when a substantial portion of the local period remains.
+
+### Separate Writings
+
+Justice Thomas, joined by Justice Kennedy, would affirm. *Chardon* recognizes that an interruption can have different legal effects. Congress could keep the limitations bar inoperative throughout federal litigation and for thirty days afterward while ordinary time continued to pass. On that reading the claimant receives the later of the ordinary deadline and the end of the thirty days, subject to longer local protection. *Jinks* permits Congress to protect the move between forums. A fixed opportunity accomplishes that purpose without extending exposure for years beyond the federal proceeding. The dissent finds insufficient direction to impose that further consequence on state law. The two ordinary three-year periods expired in November 2013. Even accepting January 2011 awareness, the whistleblower period also expired before dismissal. Day 59 was too late for all three.
+
+### Procedure After Action
+
+The local courts must proceed on retaliation and wrongful discharge. For the whistleblower claim they must determine the controlling dates, whether time remained on December 16, 2011 and whether the balance covered the 29 chargeable days. Under *Oparaugo v. Watts*, the District must prove the bar unless it appears on the face of the claim. Other preserved defenses and the merits remain for local proceedings.
+
+## 2018-01-22 · District of Columbia v. Wesby · No. 15-1485
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+| Disposition | Vote | Supporting | Opposing |
+|---|---|---|---|
+| Enter judgment for Andre Parker and Anthony Campanale on federal false arrest under §1983 | 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+| Enter judgment for both officers and the District on common-law false arrest and for the District on negligent supervision | 7–2 | Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger | Ginsburg and Sotomayor would vacate and remand for further consideration. |
+| Set aside the dependent $680,000 compensatory award and require corresponding action below on the separate §1988 award against the two officers | 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger | — |
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Roberts | Kennedy, Thomas, Breyer, Kagan and Kruger throughout. Stone-Zsela joins Parts I and II. Ginsburg and Sotomayor join Parts I and III. |
+| Concurrence in part and dissent in part | Sotomayor | Alone. Agrees on federal immunity and setting aside the guests’ judgments. Opposes directed judgment on local law. |
+| Concurrence in part and dissent in part | Ginsburg | Alone. Agrees on federal immunity and setting aside the guests’ judgments. Would return the local claims for separate assessment. |
+
+### Holdings
+
+**I. The record on the two motions.** Justice Roberts writes for all nine. Rule 56 requires a separate examination of each motion, crediting the opposing party’s supported facts and reasonable inferences. Under *Tolan* and *White*, only conclusive objective proof displaces an otherwise reasonable account. Under *Ornelas* the Court gives grounded local inferences their due weight and independently decides constitutional sufficiency.
+
+Rule 15.2 requires timely correction of material factual assertions in the petition. As in *Carcieri*, the Court considers the supporting evidence together with the absence of timely contradiction. Silence supplies no evidence. The guests had challenged vacancy evidence below. Their opposition disputed the inference of vacancy, addressed the significance of scattering and accepted the absence of permission. They cannot now contradict the supported account that police received a vacancy report, smelled marijuana, observed scattering and obtained an admission and a denial of authority. They may contest what those facts establish. The Court puts aside the disputed description of the occasion drawn from damages testimony.
+
+Viewing the evidence favorably to the defendants on the guests’ motion, police encountered a large late gathering in a sparsely furnished house reported vacant. The movement on their arrival and reported concealment, where observed or conveyed, could reinforce concern about unauthorized use. Police then investigated the conflicting indications of permission. The guests’ account of innocent entry did not entitle them to judgment on any count.
+
+**II. Probable cause for each arrest.** Justice Roberts writes for Stone-Zsela, Kennedy, Thomas, Breyer, Kagan, Kruger and himself throughout Part II. The Court decides probable cause first under *Saucier* because the record permits decision and that ground governs the local as well as the federal claims.
+
+Under the Fourth Amendment a real invitation does not foreclose probable cause when the circumstances known before arrest give a prudent officer fair reason to believe each participant knew or should have known the inviter lacked authority and entry was unwanted. D.C. Code §22-3302 requires deliberate entry without authority against the lawful occupant’s will with actual or constructive knowledge. *Smith* gives weight to a genuine reasonable belief in permission. The special inference for posted or visibly secured premises is unavailable here, unlike the evidence of security in *Culp*. *Tillman* allows knowledge to be inferred from conduct.
+
+On the defense motion assume recent occupancy, working utilities, food, toiletries, chairs and a mattress. Credit the direct and relayed invitations and innocent movement. Still, 21 people were using the sparsely furnished common rooms of a private home late at night for drinking and paid dancing without a resident there to receive them. Police could reasonably believe that those joining the party encountered much the same scene on arrival. Each participated in the very use under investigation. As in *Pringle*, particular facts connected each person to the common activity. Attendance near another’s offense, paid entertainment alone or one person’s attempt to hide would supply no such inference about the rest.
+
+The circumstances suggested to the participants an improvised occupation of someone else’s home. The officers could infer a fair probability of culpable entry even allowing for the innocent possibility of a recent move. The inference holds without treating the home as actually vacant, crediting drug use or drawing an adverse inference from scattering.
+
+**II. The direction to arrest and the claims it resolves.** Under *Whiteley*, an officer may act on an arrest direction grounded in probable cause. The order cannot supply missing grounds. *Devenpeck* requires objective assessment of what was actually known at seizure.
+
+Parker contacted the absent supposed tenant, Peaches, who refused to return. Hughes, identified as the owner, confirmed lease negotiations but denied authorizing anyone’s presence. Parker relayed the denial to Sergeant Suber. After a briefing, Suber spoke to Peaches, who confirmed inviting the group, shifted explanations and ultimately acknowledged lacking permission. The calls confirmed a defect in the very authority invoked. The guests could be unaware of negotiations and still have reason to doubt the inviter’s authority from what was visible to them.
+
+Suber emphasized the absence of actual permission. Alone that would omit an element. The briefing, Parker’s report and Suber’s inquiry supplied the necessary grounds together. The direction could be followed without pooling uncommunicated observations. Parker investigated both sources. Campanale received the vacancy report, surveyed the house and heard the invitation accounts. Neither had reason to treat the investigated direction as groundless. The invitations confirmed a welcome from Peaches while leaving her apparent authority in doubt.
+
+The lawful arrests defeat the officers’ federal and local false-arrest liability and the District’s derivative liability. The negligent-supervision claim rests on Suber’s direction of these same arrests, with no independent injury. Its premise fails as well. The Court therefore directs defense judgment on each claim.
+
+**III. Independent federal ground.** Justice Roberts writes for Kennedy, Thomas, Ginsburg, Breyer, Sotomayor, Kagan, Kruger and himself. Even assuming insufficient cause, Parker and Campanale each have qualified immunity from personal damages under §1983. On March 16, 2008 reasonable officers could disagree in law about the force of this confirmed invitation and the adequacy of the investigated direction.
+
+Under *Hunter* the judge decides legal notice on the supported version favorable to the guests. Under *Saucier* a reasonable mistake of fact counts once in assessing the merits. The separate question is whether existing law made the violation apparent to a reasonable officer. *Hope* and *Brosseau* allow an obvious application of a settled rule to give fair warning without a prior case on identical facts.
+
+*Pringle* required a personal connection, but these arrests involved participation in a shared use of private property. *Smith*, *Culp* and *Tillman* did not make clear when such participation could outweigh a genuine invitation. The issue was how to infer the required knowledge, not whether the offense required it. Parker checked the supposed tenant’s claim against the owner’s denial. Campanale saw the premises, knew of the vacancy report and heard the claims of invitation. Even on that more limited information he was acting on a direction following inquiry. *Whiteley* gave neither officer clear warning that the direction was deficient or that he had to repeat the inquiry himself. That legal uncertainty suffices independently for both federal judgments.
+
+### Precedent Treatment
+
+- *Tolan v. Cotton* requires the nonmovant’s supported account on material factual disputes.
+- *White v. Pauly* preserves that rule for both the constitutional merits and fair warning.
+- *Ornelas v. United States* supplies independent review of ultimate constitutional sufficiency.
+- *Carcieri v. Salazar*, Part II, supports considering an uncorrected factual account with the evidence supporting it.
+- *Saucier v. Katz* permits reasoned choice of sequence and separates factual reasonableness from legal uncertainty.
+- *Maryland v. Pringle* applies by analogy to a joint use tied by particular facts to each participant.
+- *Devenpeck v. Alford* requires objective grounds actually known at seizure.
+- *Whiteley v. Warden* requires sufficient grounds at the source of the arrest direction.
+- *Hunter v. Bryant* assigns the legal immunity question to the judge on the proper assumed facts.
+- *Hope v. Pelzer* permits fair warning through an obvious application of established law.
+- *Brosseau v. Haugen* illustrates such warning without a factual duplicate.
+
+### Law After Decision
+
+A confirmed invitation bears on the guest’s belief in authority. Police may test it against the circumstances of a shared use apparent to each guest and the results of their investigation. The inference here depends on that combination. The federal immunity holding independently protects the two officers on the law at the time of arrest. The District prevails because the arrests were lawful.
+
+### Separate Writings
+
+Justice Sotomayor joins Parts I and III. Under *Saucier* she would stop with the personal defense. A common party can be an entirely lawful activity. The small compartment and accessible contraband in *Pringle* gave a particular link to the suspected crime. Here actual invitations were confirmed and the condition of the house was consistent with recent occupancy. Which facts each person saw and which facts reached each officer matter. The uncertainty of the law permits a federal decision without a constitutional ruling on those disputed inferences. She would return local liability, including any factual disputes over the grounds for each arrest, for separate consideration.
+
+Justice Ginsburg joins Parts I and III. She questions an account that leaves the police officers’ actual reasons out of consideration. *Whren* gives actual enforcement grounds a role when objective evidence calls into question the use of traffic authority for another investigation. *Devenpeck* permits objective grounds known at arrest. She would leave those decisions in their existing settings and examine Suber’s apparent emphasis on lack of permission alone. That explanation bears on whether the required knowledge was considered and on the care taken before directing the arrests.
+
+Both would have the lower courts consider each arrest and, if necessary, each officer’s actual good faith and objective reasonableness under *District of Columbia v. Minor*. They would assess the District’s responsibility and Suber’s care and causation independently. Personal federal immunity cannot decide those issues. Any recovery on surviving local claims would depend on that inquiry.
+
+### Procedure After Action
+
+The district court must enter judgment for petitioners on every appealed claim, set aside the dependent compensation and give effect to the loss of prevailing-party status in addressing the separate attorney’s fee award under §1988. The dismissals with prejudice as to three other officers and the official-capacity dismissals remain in force.
+
+## 2018-01-22 · National Association of Manufacturers v. Department of Defense · No. 16-299
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+**9–0 to reverse and direct dismissal of the petitions and dissolution of the stay. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. The Sixth Circuit lacked jurisdiction under either provision.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Sotomayor | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger join throughout. |
+
+### Holdings
+
+Justice Sotomayor writes for a unanimous Court on each question and both independent grounds under subparagraph (E).
+
+**The dispute and the grounds for review.** The Court reviews appellate jurisdiction independently. The Environmental Protection Agency and the Army Corps of Engineers jointly adopted the rule in 2015. The July 2017 proposal to rescind it and the November proposal to change its applicability date left the rule in place. The petitions remain pending under a nationwide stay. Under *Trump v. International Refugee Assistance Project*, effective relief remains available because a decision will determine whether those proceedings and that stay can continue.
+
+Although the grant identifies subparagraph (F), the Government’s alternative under (E) would sustain the same judgment. Under *Baldwin*, the Court may consider that argument. It was addressed below and fully briefed here. The Court assumes in the Government’s favor that this was action by the Administrator. Whether joint issuance alone would defeat review lies outside the question of what kind of act the agencies performed.
+
+**Permits.** Section 1369(b)(1)(F) gives the courts of appeals direct review of action issuing or denying a permit under §1342. A definition of the waters to which several programs apply does neither, even when it controls whether a discharger must seek a permit.
+
+The legal effect of the action matters. In *Crown Simpson*, EPA’s veto prevented the particular state permit from issuing under the statutory arrangements then in force. The veto accomplished a denial. The rule here resolves no application. It leaves for later decision whether a given discharge will be permitted and on what terms. As *Hawkes* illustrates, coverage can bind an agency and affect an owner immediately while leaving permission a separate matter. The Government’s reading would sweep in rules that supply a premise for later decisions whenever the premise could determine whether permitting authority exists. The statute identifies the permit decision itself.
+
+**Limitations.** Section 1369(b)(1)(E) requires action that itself approves or promulgates an effluent or other limitation under §1311, §1312, §1316 or §1345. The definition fails each requirement independently.
+
+First, the rule identifies receiving waters under §1362(7). An effluent limitation under §1362(11) restricts quantities, rates or concentrations of pollutants discharged from point sources. Other limitations may extend beyond those measures. But the definition itself imposes or approves no such restriction. As *Los Angeles County* explains, §1362(12) separately requires an addition of pollutants from a point source for the discharge at issue. Section 1311(a) prohibits unauthorized discharges. Drawing the boundary may alter obligations as decisively as lowering a ceiling. The prohibition and the measures implementing it still supply the restraint.
+
+Second, the definition was not promulgated as a limitation under any of the four named provisions. Citing §301, codified at §1311, among the authorities for a rule used across programs does not make it such a limitation. The Administrator’s general rulemaking authority under §501, codified at §1361(a), falls outside the list. *Du Pont* sustained review of actual industrywide effluent limits authorized by §301. General application poses no obstacle where a rule itself imposes an enumerated limit. Treating every definition used by §301 as a limitation under it would erase the separate source requirement.
+
+**Where review begins.** A challenge to this rule begins in district court under 28 U.S.C. §1331. Under *Decker*, a challenge to the validity of a listed agency action belongs directly in a court of appeals. That procedure requires filing within 120 days of the action, later only on grounds arising after the period. Section 1369(b)(2) bars later attacks in enforcement proceedings on actions reviewable through that route.
+
+These petitions challenge validity. Central review could reduce delay and conflicting decisions. But it would also carry the short filing period and the bar on later challenges to measures Congress did not list. Neither efficiency nor protective filings confer jurisdiction. The rule’s validity and the geographic coverage of particular waters lie outside this forum dispute.
+
+### Precedent Treatment
+
+- *Trump v. International Refugee Assistance Project* requires a continuing possibility of effective relief.
+- *Baldwin v. Reese* permits consideration of an included argument supporting the same judgment.
+- *Crown Simpson Pulp Co. v. Costle* continues to reach a veto that actually denies a permit.
+- *United States Army Corps of Engineers v. Hawkes Co.* distinguishes a binding determination of coverage from permission to discharge.
+- *Los Angeles County Flood Control District v. Natural Resources Defense Council* requires an addition from a point source to the receiving water for the discharge theory at issue.
+- *E. I. du Pont de Nemours & Co. v. Train* retains direct review of actual industrywide effluent limits promulgated under §301.
+- *Decker v. Northwest Environmental Defense Center* preserves review of listed actions and the separate district power to interpret existing requirements in enforcement suits.
+- The Sixth Circuit’s *National Cotton* cannot govern insofar as it is read to authorize review merely because a rule affects future permits.
+
+### Law After Decision
+
+A rule defining covered waters across programs falls outside both direct-review provisions when it settles no permit and imposes or approves no limitation under a listed authority. The special filing deadline and enforcement bar do not attach to this definition. Each district plaintiff must establish standing and satisfy the ordinary requirements of Administrative Procedure Act §§702 and 704, including final agency action for which review is available and no other adequate judicial remedy exists.
+
+### Procedure After Action
+
+The Sixth Circuit must dismiss the consolidated petitions for lack of jurisdiction and dissolve the nationwide stay resting on them. Orders in other proceedings remain undisturbed. Any request for independent interim relief requires its own showing.
+
+## 2018-02-20 · CNH Industrial N.V. v. Reese · No. 17-515
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at submission and decision.
+
+### Judgment & Remedy
+
+**Reverse on vesting and remand, 9–0. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. The Sixth Circuit shall direct summary judgment for CNH on the class claim to lifetime coverage under the 1998 agreement and set aside the declaration and any relief resting on it.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Per curiam | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+### Holdings
+
+All nine Justices join the Court’s holding.
+
+**Duration of retiree coverage.** The 1998 medical plan expired with the collective agreement in 2004. A court cannot use a special inference favoring lifetime benefits to create ambiguity any more than it can use one to resolve ambiguity.
+
+Under §301 of the Labor Management Relations Act and §§201(1) and 502(a)(1)(B) of the Employee Retirement Income Security Act, the class must establish a contractual promise. The statutory vesting rules for pensions do not extend to medical benefits. Under *Tackett*, Part I, a promise can survive a general end date expressly or by fair implication from the whole bargain. Established usage bears on meaning from the start. Admissible bargaining evidence may resolve a choice between reasonable meanings.
+
+The incorporated plan runs concurrently with the agreement. Article XV ran through May 2, 2004, with annual renewal absent timely written notice. The agreement expired in 2004 on this record. Other insurance ends at retirement, while medical coverage can begin then during the same term. Pension eligibility identifies which employees retiring after July 1, 1994 qualify. Both they and qualifying survivors receive real protection, subject to plan exclusions. No separate medical cutoff was needed. The cost letter limits additional contributions for alternative plans during the term.
+
+Reviewing each motion independently under Rule 56, that reading defeats the class motion. Even crediting the class evidence on CNH’s motion, it remains the only reasonable reading. Repeated language could carry a shared meaning. But the 1990 lifetime assurance copied to a union negotiator concerned a widow under an earlier arrangement. The parties renegotiated coverage for a distinct group. Continuity of negotiators and lifetime cost projections support expectations of continued coverage, consistent with renewals. Dropping the 1993 and 1995 caps in 1998 and distinguishing contributions in 2005 concern price. Taken together, these circumstances establish neither a shared usage giving the concurrent term a different meaning nor a triable dispute over duration. Unlike *Tackett*, Part II, the record permits judgment now.
+
+### Precedent Treatment
+
+- *M&G Polymers USA, LLC v. Tackett*, 574 U.S. 427 — Part I governs the initial inquiry into ambiguity. Part II required reconsideration of distinct trial findings about contributions and duration in the Apple Grove agreements.
+- *Litton* — accrued rights and obligations that survive under the bargain remain enforceable.
+- *Yard-Man* — the Sixth Circuit’s preference for lifetime coverage remains disapproved, including as a means of admitting bargaining evidence.
+
+### Law After Decision
+
+Ordinary contract principles continue to govern throughout the inquiry. The decision leaves intact benefits accrued during the term and rights independently secured under other agreements.
+
+### Procedure After Action
+
+On return, comparison of proposed changes premised solely on a continuing obligation under this agreement falls away. The standard for judging the reasonableness of changes to vested benefits lies outside the petition.
+
+## 2018-02-21 · Class v. United States · No. 16-424
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+**Reverse and remand on each claim, 9–0. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. The D.C. Circuit must hear the Second Amendment and due process objections on the existing record.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Thomas | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join throughout. |
+
+### Holdings
+
+All nine Justices join both holdings of the Court.
+
+**What the plea admits.** An unconditional federal guilty plea leaves open on direct appeal a preserved objection that the Constitution forbids conviction under the statute for the conduct admitted, when the objection can be decided on the existing record without contradicting the plea. That includes an objection to applying the law to this defendant.
+
+Under Part I of *United States v. Bishop* and *United States v. Stokes*, a plea dispenses with proof of guilt and ordinarily forecloses complaints about earlier steps in obtaining that proof. But *Menna* and *Blackledge* distinguish objections that would defeat the power to prosecute even accepting guilt as charged. *Bishop* applied that principle to congressional power under the Commerce Clause. The same distinction governs here. A constitutional label alone does not preserve a claim. The objection need not concern the court’s jurisdiction. *Broce* bars an attempt to reopen the facts contrary to the admissions.
+
+Class admits possessing three firearms in his Jeep in a parking lot within the statutory boundary. His Second Amendment argument about keeping firearms in a locked vehicle asks whether Congress could punish that possession at that location. He must rely on the record as it stands for the circumstances of storage. His due process objection accepts the location and asks whether the law gave adequate warning that the lot fell within the ban. Both questions survive.
+
+Finality does not require a different result. Criminal Rule 11(a)(2) lets a defendant, with the consent of the Government and the court, reserve specified adverse pretrial rulings in writing and withdraw the plea upon prevailing. That procedure preserves objections otherwise lost. Treating it as exclusive even when the plea leaves the issue intact would contradict *Bishop*.
+
+**What Class agreed to surrender.** Neither the agreement nor the plea hearing establishes an independent knowing and voluntary waiver of these appeals. Acknowledging the judge’s mistaken description of the agreement did not amount to choosing to give them up.
+
+We review that question independently. The writing addresses trial rights, specified sentencing appeals, collateral attacks subject to exceptions and challenges to forfeiture. Neither direct challenge to the conviction falls within those terms. Additions required a signed writing.
+
+The first warning about appeal allowed for exceptions. Later the judge told Class specifically that under the agreement he was giving up the right to appeal his conviction. Class said he understood. That direct answer deserves weight. But Rule 11(b)(1)(N) requires the court to explain waivers in the bargain. The judge purported to describe what the bargain already did and never asked Class separately to surrender these appeals. Understanding the description neither amended the agreement nor showed an independent decision to abandon review. Speaking up could have corrected the mistake. But Class had already presented both objections and obtained rulings. He seeks review of those rulings. His right to that review does not depend on proving an independent error at the hearing.
+
+### Precedent Treatment
+
+- *United States v. Bishop* and *United States v. Stokes*, Part I — the existing-record rule governs both challenges even though the constitutional source of the asserted limit differs.
+- *Menna v. New York* — a plea admitting guilt leaves room for a constitutional objection to conviction even on those facts.
+- *Blackledge v. Perry* — a challenge to the State’s power to bring the charge can survive the plea.
+- *United States v. Broce* — admissions continue to foreclose inconsistent factual litigation.
+
+### Law After Decision
+
+Courts must examine what adjudicating the particular claim would require and then give effect to any valid independent surrender of review. The decision preserves the distinction between claims surviving the plea by their nature and claims preserved by a conditional plea.
+
+### Procedure After Action
+
+The plea, conviction and sentence remain in place pending appellate review. The constitutional merits fall outside the grant and are for the Court of Appeals in the first instance on appeal.
+
+## 2018-02-21 · Digital Realty Trust, Inc. v. Somers · No. 16-1276
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+**Reverse and remand, 9–0. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. The Ninth Circuit shall direct the District Court to grant Digital Realty’s Rule 12(b)(6) motion on that count as pleaded.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kagan | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger join throughout. |
+| Concurrence | Thomas | Alone. Joins both holdings and the judgment. |
+| Concurrence | Sotomayor | Breyer joins. Both join the Court in full. |
+
+### Holdings
+
+All nine Justices join both holdings of the Court.
+
+**Who qualifies and what conduct is protected.** To obtain §21F(h)(1)(A) protection an individual, alone or with others, must by the time of retaliation have given the Commission information relating to a securities-law violation in the manner the Commission prescribes by rule. An employer may not discriminate against that person in employment because of a lawful act covered by any of the three clauses.
+
+Section 21F(a)(6) defines the protected person throughout the section. Subsection (h)(1)(A) separately identifies the acts for which an employer may not retaliate. Clause (i) covers providing information to the Commission in accordance with §21F. Clause (ii) covers initiating, testifying in or assisting in a Commission investigation or a judicial or administrative action based on or related to the information. Clause (iii) covers disclosures required or protected by Sarbanes-Oxley, the Exchange Act, 18 U.S.C. §1513(e) or another law, rule or regulation under Commission jurisdiction. Additional award conditions under subsection (b), including voluntary provision of original information leading to successful enforcement, govern awards alone.
+
+Clause (iii) does independent work. Suppose an employee reports internally and confidentially to the Commission and the employer fires the employee solely for the covered internal warning. Ignorance of the Commission report would defeat reliance on that report as the reason for discharge under clause (i). It leaves intact a claim under clause (iii) based on the employer’s actual reason. The employee must establish that causal connection.
+
+Some professionals must report internally first and can be dismissed before they qualify. *Lawson* recognizes separate protection under 18 U.S.C. §1514A for qualifying reports to supervisors or authorized investigators, including by covered contractors’ employees. That statute has its own enforcement process, ordinarily requiring a Labor Department complaint within 180 days. Clause (iii) incorporates protected disclosures. It leaves §21F’s definition of the person entitled to this additional remedy in place.
+
+**The Commission’s authority.** The Commission may specify how an individual reports and implement §21F within its statutory bounds. It cannot change the designated recipient. Rule 21F-2(b)(1) therefore cannot govern insofar as it dispenses with a report to the Commission.
+
+Under *Brand X*, Part I, a court determines independently whether Congress entrusted the agency with the particular choice, whether it exercised that authority through authorized means carrying the force of law and whether it stayed within the statute. Even assuming proper adoption, neither §21F(j)’s implementing power nor authority to prescribe the manner of reporting leaves the recipient open. The Commission’s concern about rapid retaliation has practical force. But the distinction between eligibility and protected acts gives all three clauses effect while respecting the definition.
+
+Reviewing the pleadings independently, we accept that Digital Realty fired vice president Paul Somers in 2014 shortly after he reported possible securities violations to senior management. Even assuming the internal disclosure qualified and caused his firing, he had never reported to the Commission. That omission defeats this count.
+
+The separate procedural objection to adoption of the rule was not raised below. The statutory limit resolves this appeal. With no submission to the Commission, the record presents neither a dispute over submission formalities nor a question about the connection required between two reports.
+
+### Precedent Treatment
+
+- *National Cable & Telecommunications Association v. Brand X Internet Services*, Part I — the courts independently enforce the statutory boundary even when the agency has implementing authority.
+- *Lawson v. FMR LLC*, Part I — Sarbanes-Oxley continues to protect qualifying internal reports under its own coverage and proof requirements.
+
+### Law After Decision
+
+Section 21F requires a Commission report by the time of the challenged action across all three clauses. The act that prompted the reprisal can differ from the act that established eligibility. The statutory limit controls contrary agency treatment of internal reporting alone.
+
+### Separate Writings
+
+**Thomas, concurring.** He joins both holdings. The enacted reporting conditions govern, as the concurrence he joined in *Lawson* explained. A committee’s account of legislative purpose has no force as the law Congress enacted. Nor can an agency’s preference for broader coverage supply statutory meaning. The express recipient and the distinct work performed by clause (iii) resolve this case.
+
+**Sotomayor, joined by Breyer, concurring.** Both join the opinion in full. They disagree with Justice Thomas about the value of legislative history. A court may consult reliable legislative materials to check its understanding of statutory language and purpose even when the text is sufficient. Such evidence cannot change the recipient Congress named.
+
+### Procedure After Action
+
+The interlocutory appeal ends. Proceedings on other claims continue on their own terms in the District Court.
+
+## 2018-02-21 · Murphy v. Smith · No. 16-1067
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+**Reverse on allocation and remand, 5–4. Supporting** — Ginsburg, Breyer, Sotomayor, Kagan and Kruger. **Opposing** — Stone-Zsela, Kennedy, Thomas and Roberts. The direction to charge $76,933.46 falls. The reduced judgment of $307,733.82, the $108,446.54 fee award, separate costs and the immunity ruling stand.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Sotomayor | Ginsburg, Breyer, Kagan and Kruger join throughout. |
+| Dissent | Chief Justice Stone-Zsela | Kennedy, Thomas and Roberts join throughout. All four would affirm the allocation instruction. |
+
+### Holdings
+
+Justice Sotomayor’s opinion for the Court controls throughout, joined by Ginsburg, Breyer, Kagan and Kruger.
+
+**How much the prisoner must pay.** In an action covered by 42 U.S.C. §1997e(d)(1), the court must apply a positive share of the prisoner’s money judgment to any §1988 fee assessed against the defendant. Under paragraph (2) the judge chooses that share up to the lesser of the fee and 25 percent of the judgment. If the fee is at most 150 percent of the judgment, the defendant must pay the balance.
+
+Section 1988(b) permits a reasonable fee. Paragraph (1) confines the fee to work directly and reasonably incurred in proving an actual violation of protected rights. The fee must bear a proportionate relation to the relief ordered or be directly and reasonably incurred in enforcing that relief. Paragraph (3) caps the hourly rate at 150 percent of the appointed-counsel rate under 18 U.S.C. §3006A. Paragraph (2) addresses payment after the fee is fixed.
+
+The first sentence requires use of a portion of the judgment, identifies its purpose and sets an upper limit. It leaves the size of that portion within the limit to the court administering the award. The second sentence directs the defendant to pay the excess. Both sources together satisfy the fee. The excess is what remains after the lawful deduction.
+
+The officers would have the court draw on the first source until the fee is paid or the limit reached. That reading allows a smaller payment when the entire fee fits below the ceiling. But nothing directs the court to take the greatest available amount even then. Unlike the prescribed installment percentage in *Bruce*, the percentage here limits the charge. The possibility of a small contribution and the absence of a prescribed formula cannot turn that ceiling into a command to exhaust the fund. The choice remains reviewable for abuse of discretion.
+
+Murphy’s fee exceeds a quarter but is below 150 percent of the judgment. The original charge lies within the numerical limits. Responsibility for a fee above the second threshold is outside this case.
+
+### Precedent Treatment
+
+- *Martin v. Hadix* — the service date controls the hourly ceiling. The separate payment question left open there is resolved here.
+- *Bruce v. Samuels* — its mandatory monthly filing-fee calculation follows an express percentage of income. The limit on a deduction from a judgment operates differently.
+
+### Law After Decision
+
+The prisoner must contribute, and the court may choose the maximum. The same discretion within the ceiling applies when the fee is small enough to be paid entirely from the judgment. The allocation changes who pays the fixed award.
+
+### Separate Writings
+
+**Chief Justice Stone-Zsela, joined by Kennedy, Thomas and Roberts, dissenting.** The four would affirm. In their view the first sentence of §1997e(d)(2) directs payment toward a debt the judge has already fixed under §1988. The debt sets the target. The quarter sets the stopping point if any debt remains. A portion can vary with the debt because a smaller fee calls for less than a quarter. The next sentence makes defendants responsible for the shortfall when fees are at most 150 percent of the judgment. Both sources may contribute, but the reference to the excess identifies the second source by what the first leaves unpaid. The rival reading would let the judge choose how much of the fixed sum to leave unsatisfied by the first source.
+
+The District Court’s $30,773.48 charge neither satisfies the fee nor exhausts the available quarter. The dissent would leave the existing remand in force and charge $76,933.46 to Murphy, $46,159.98 more than the original order. The officers would owe $31,513.08. Only the source of payment would change.
+
+### Procedure After Action
+
+The Seventh Circuit must consider any preserved objection to the District Court’s exercise of discretion under that standard. If the original $30,773.48 allocation stands, Smith and Fulk owe $77,673.06 in fees.
+
+## 2018-02-21 · Rubin v. Islamic Republic of Iran · No. 16-534
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, and Kruger participated at argument and decision. Justice Kagan took no part in the consideration or decision of the case.
+
+### Judgment & Remedy
+
+**Affirm, 8–0. Supporting** — Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger. Kagan took no part. The University of Chicago need not surrender the collection.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Ginsburg | Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Sotomayor and Kruger join throughout. |
+
+### Holdings
+
+All eight participating Justices join the Court’s holding.
+
+**Which property can answer for the judgment.** A §1605A judgment creditor proceeding under §1610(g) must identify another provision of §1610 that removes immunity from attachment in aid of execution or execution against the property sought. Paragraph (g)(1) permits resort to otherwise available property of the state or its agencies and instrumentalities despite their separate legal identities, to the extent stated below.
+
+Subject to applicable agreements and §§1610 and 1611, §1609 protects foreign-state property in the United States. *Bancec* generally respects the separate identity of government entities. Paragraph (g)(1) removes that obstacle regardless of the degree of state economic control, where profits go, management or direction by officials, whether the state alone benefits, or unfair advantage from access to American courts while avoiding obligations.
+
+The affirmative authorization of process expressly includes the state’s own property, even though that property ordinarily presents no problem of separate identity. But listing the full range, including interests held indirectly through a separate entity, identifies whose property can answer. The further direction to proceed as provided in this section points to §1610. Treating it as a reference back to the qualifying judgment repeats the express reference to §1605A. Limiting it to procedures would omit the section’s substantive conditions.
+
+In 2008 Congress also addressed §1605A judgments in §1610(a)(7) and (b)(3). A blanket exception would largely defeat that work. Under *Elahi*, subsection (a) requires commercial use here of the state’s particular property and a numbered ground. Subsection (b) requires commercial activity here by the qualifying agency or instrumentality owning property here and a numbered ground. Under paragraph (g)(2), federal regulation blocking the property does not itself confer immunity through the United States. Paragraph (g)(3) preserves judicial protection of third-party interests.
+
+Iran owns these tablets and fragments, lent to the University in 1937 for scholarly study. There is no separation to overcome. The adverse rulings on commercial use under §1610(a) and blocked assets under the Terrorism Risk Insurance Act stand outside the grant. No independent ground remains for reaching this collection.
+
+### Precedent Treatment
+
+- *First National City Bank v. Banco Para el Comercio Exterior de Cuba* (*Bancec*), 462 U.S. 611, 626–629 — §1610(g)(1) displaces the listed considerations for these judgments. The ordinary presumption of separate identity and its exceptions for agency and fraud or injustice otherwise remain.
+- *Ministry of Defense v. Elahi*, 546 U.S. 450 — the owner’s status and the different commercial connections in §1610(a) and (b) still control those routes.
+- *Republic of Argentina v. NML Capital, Ltd.* — postjudgment disclosure can identify assets. Authority to obtain information confers no right to seize them.
+- *Bank Markazi v. Peterson* — 22 U.S.C. §8772 displaced immunity for designated restrained financial assets subject to findings on ownership and third-party rights. Its reach remains confined to the specified property and proceeding.
+
+### Law After Decision
+
+A creditor with a §1605A judgment against the state can reach otherwise nonimmune property of a separate instrumentality through §1610(g). Each independent route to execution retains its own conditions. The grant excludes the question whether subsection (a) requires use by the sovereign itself. The court below found no such use by Iran and left the character of the University’s work undecided.
+
+### Procedure After Action
+
+The proceeding concerning this collection ends without remand. The unpaid $71.5 million judgment remains enforceable by independently authorized means.
+
+## 2018-02-26 · Castro v. U.S. Department of Homeland Security · Third Circuit No. 16-1339
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at submission and decision.
+
+### Judgment & Remedy
+
+**6–2–1 on both the legal screening standard and the required written explanation. Supporting vacatur and remand** — Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger. **Opposing** — Thomas and Roberts would sustain the jurisdictional dismissal of both challenges in live cases, without prejudice to independently cognizable claims. Stone-Zsela would defer decision pending current returns in the individual cases.
+
+The remand concerns the 28 families remaining after the May 13, 2016 dismissal of the Mejia Melgar family. The Court sets aside the common jurisdictional ruling. Each live petition may proceed only within the limits below.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kennedy | Ginsburg, Breyer, Sotomayor, Kagan and Kruger throughout. Thomas and Roberts join Parts I and II. |
+| Dissent | Chief Justice Stone-Zsela | Alone. Would require current information before deciding either question. |
+| Concurrence in part and dissent in part | Roberts | Thomas joins throughout. Would sustain the statutory exclusion on both objections. |
+| Separate dissent in part | Thomas | Alone. Also joins Justice Roberts’s opinion. |
+
+### Holdings
+
+Justice Kennedy writes for the Court. All eight Associate Justices join Parts I and II. The six supporting vacatur join every holding in Parts III and IV.
+
+**I. Present controversy.** Custody when a habeas petition is filed and a continuing injury that judicial relief can redress are separate requirements under *Spencer*. Exposure to compelled removal under a completed order is itself an injury. Ending reliance on that order can give effective partial relief even if another source of authority could support detention.
+
+The mothers and children from El Salvador, Guatemala and Honduras filed separately while held at Berks in Pennsylvania. They named the director there, satisfying *Padilla*’s immediate-custodian rule. The families challenge the orders issued after their entry in 2015. Each completed order supplies an existing basis for compulsory action against the person it names. The injury attacked is that exposure, which can outlast release from physical custody. The record contains no general withdrawal or replacement ending the controversy and identifies no family whose order has conclusively lost effect. As *Kernan* explains, the possibility that further proceedings may produce a similar result does not defeat effective relief.
+
+Four children received special immigrant juvenile classifications in late 2016. Their families left detention on conditional parole in September 2017. There was a government appeal and a stay by the Board of Immigration Appeals. As *Clark* illustrates, parole can leave an asserted power to restrain intact. Those developments do not establish that the orders lost force. Unlike the resettlement offers in *Kiyemba*, they leave the basis for deciding the common question intact. The Court therefore has a live dispute over the Third Circuit’s common jurisdictional ground for denying review to all 28 families. Deciding that ground requires no finding that all remain detained or that any particular removal is imminent. Whether a given petitioner can still obtain relief requires a current inquiry before adjudication of that petition.
+
+**I. Individual jurisdiction and intervening events.** Each petitioner must establish jurisdiction independently. Handling the petitions together cannot supply one family with another’s injury. The courts must obtain prompt current returns identifying each order, any execution, intervening action or stay, the petitioner’s location, the authority and restraint still asserted, the responsible official within judicial reach and available relief. Allow an answer and resolve material jurisdictional disputes before individual adjudication.
+
+Under *Endo*, transfer after proper filing can leave the writ effective against a reachable official able to give relief. For a person released or removed, identify a concrete remaining injury from this order that a court can remedy. A separate dispute over detention cannot preserve an otherwise spent challenge to removal. Under *al-Marri* and *Trump*, a Government relying on its own cessation must make it absolutely clear that the challenged restraint has ended, no effective relief from it remains and recurrence under that authority cannot reasonably be expected.
+
+Dismiss a moot matter and determine when review became unavailable. Under 28 U.S.C. §2106, *Munsingwear* and *Bancorp*, the party seeking to set aside an unreviewable judgment must justify that equitable relief. Consider responsibility for losing review, the advantage a party would retain from the judgment, and the public interest. As *al-Marri* shows, a change in custody alone supplies no automatic entitlement to vacatur.
+
+**II. What Congress withdrew.** Sections 1252(a)(2)(A) and (e) of Title 8 foreclose ordinary statutory review of both alleged screening errors. An order can have been issued against the right person even if the decision preceding it was legally defective.
+
+As *Reno v. American-Arab Anti-Discrimination Committee* explains, §1252(g) addresses decisions or actions to commence proceedings, adjudicate cases or execute removal orders. These petitions attack the authority of completed determinations, distinct from the choice whether to execute a valid order. The more specific expedited provisions control. The REAL ID Act made a proper petition to a court of appeals the ordinary exclusive means of reviewing removal orders despite §2241. Sections 1252(a)(1), (a)(5) and (b)(9) preserve the expedited regime. Paragraph (a)(2)(D) protects legal and constitutional questions on an otherwise authorized petition despite specified restrictions. It creates no petition here.
+
+Paragraph (a)(2)(A) expressly includes application of the expedited process to individuals and determinations of credible fear. Under (e)(2) and (5) a habeas court can determine alienage, whether an expedited order actually issued and whether it relates to this petitioner. The petitioner may also establish by a preponderance of the evidence that lawful permanent residence, admission as a refugee or asylum remains in force and warrants further inquiry. The families dispute none of those matters. Treating every objection to legal validity as an objection to issuance would erase both the limit on that inquiry and the express treatment of fear determinations. The earlier statutory constructions in *St. Cyr* and *Calcano-Martinez* cannot overcome that language.
+
+**II. Other statutory procedures.** The hearing under §1229a is the sole remedy provided by §1252(e)(4) for a finding that no expedited order issued against the petitioner or that qualifying protected status is established. The statutory inquiry does not extend to actual admissibility or entitlement to relief. Section 1252(e)(1) restricts equitable relief and bars class certification. Under (e)(3), suit in the United States District Court for the District of Columbia within 60 days of first implementation may challenge the constitutionality of the statute or implementing regulation, or the legality of an implementing regulation, written policy directive, written policy guideline or written procedure. These families contest the standard actually used and the records actually made in individual proceedings. Neither that procedure nor a general grant of federal jurisdiction supplies the omitted review.
+
+**II. Interim relief.** A court must identify its authority and decide any request for protection promptly on individual evidence. Section 1252(f)(1) restricts lower courts’ power to enjoin or restrain the operation of the provisions governing inspection, apprehension and removal. Its exception concerns application to an individual against whom proceedings under those provisions have begun. It confers no jurisdiction. Section 1252(b)(3)(B) concerns petitions for review.
+
+Under *Nken*, an authorized stay preserving effective review requires both a strong showing of likely success and likely irreparable harm before relief can be given. Removal alone is insufficient. Consider actual danger abroad and practical opportunities to pursue review and return if successful. Weigh substantial injury to other parties and the public interest, which merge when the Government opposes a stay. Timely enforcement and prevention of unlawful removal both matter. An injunction against removal under a final order requires clear and convincing evidence under §1252(f)(2) that the law forbids entry or execution of the order. The substance of the restraint controls.
+
+**III. The privilege and domestic restraint.** A person apprehended just inside the United States within hours of an entry without inspection and held here for expedited removal may invoke habeas corpus to test whether a legally erroneous screening standard or the absence of the required written analysis deprived the order of authority to support that restraint. Unless the privilege has been lawfully suspended or an adequate substitute provided, Article I, §9, cl. 2 forbids foreclosing that inquiry and effective correction.
+
+The families lacked entry papers and claimed no prior admission. Most apprehensions occurred within an hour and a mile of the border, apparently all within about six hours and four miles. *Knauff* recognizes broad political control of initial admission. *Mezei* sustained the security exclusion there, and *Landon* distinguishes a returning permanent resident. *Yamataya* reserved the case of a very recent clandestine entrant. Those considerations strongly support prompt examination and final executive determination of facts bearing on admission.
+
+The separate question is authority to restrain. Even at exclusion, *Nishimura Ekiu* distinguished inquiry into lawful authority from redetermination of executive findings. *Gegiow* tested the actual statutory ground on which the officer proceeded. Under *Boumediene*, status and the process used to determine it matter alongside actual control over the person and place and practical obstacles to review. Here American officials took custody in this country and held the families within reach of a local court. No foreign sovereign or conditions of combat impede a judge’s examination of the legal basis for that compulsion. The speed of apprehension leaves that inquiry fully practicable.
+
+**III. The object of the writ.** The court must be able to end compulsory reliance on an order that lacks the legal predicate Congress required. The families seek to set aside negative determinations and obtain further proceedings. Success could lead to continued detention. That possibility does not turn the challenge into a demand for admission.
+
+In *Munaf*, the petitioners sought American protection against a territorial sovereign’s prosecution without establishing an independent legal restraint on their delivery. Here the very statute authorizing American officers to compel removal supplies the asserted limit. General authority to examine these applicants cannot by itself supply the lawful negative determination needed to proceed against them. Using an ultimate-proof standard in place of the screening threshold could foreclose the further consideration Congress required. Omitting the statutory analysis could leave the order without the required basis or prevent effective review of it. Either defect, if material and still operative, goes to the authority for compelled removal. The court can discharge the petitioner from that order without directing admission or continued presence. A new examination is a possible response by the agency to the loss of that authority.
+
+**III. No adequate substitute.** Under *Boumediene*, the substitute must permit an independent judge to test the legal basis for restraint and correct material error effectively, taking account of the process already afforded. *Felker* sustained the restriction there because independent judicial consideration remained available.
+
+The families described gang or domestic violence. Asylum officers made negative credible-fear determinations, and immigration judges concurred on requested fresh review. Administrative review ended. The families allege that both levels demanded too much proof and the officers omitted the required analysis. The Department points to signed worksheets reciting the statutory test, findings including lack of a connection to a protected ground, and interview notes. The second examination could correct a mistake, but both officials could apply the same mistaken rule. Both act within the Executive. Neither the inquiry into issuance and status nor review of written implementation measures allows a court to correct these alleged individual errors. No suspension is invoked. The review and relief restrictions are unconstitutional as applied to the extent they preclude the individual inquiry and correction described here.
+
+**IV. The court’s task.** In each live proceeding under 28 U.S.C. §§2241 and 2243 the Government must promptly identify its actual authority and provide the supporting administrative record at both levels. The petitioner must identify a legal defect affecting that authority. Under *Boumediene* the judge must give notice of the material grounds, ensure meaningful access to counsel and an opportunity to contest the account, take focused evidence where necessary to determine what occurred and decide legal authority independently with reasons.
+
+*Screening standard.* Under §1225(b)(1)(B)(v), ask whether the officer and reviewing immigration judge tested for a significant possibility that the applicant could establish eligibility for asylum, taking account of credibility and the facts known to the officer. A positive screen leads to further consideration. Demanding ultimate proof at screening or applying another materially higher threshold can invalidate the negative determination. A signed worksheet reciting the proper test is evidence that it was used. The court must examine what was actually demanded. A lawful fresh determination can remove the continuing effect of an earlier error. A difference over credibility, the weight of testimony or the sufficiency of the link between feared harm and a protected ground under the correct test is outside this inquiry.
+
+*Written reasons.* Under §1225(b)(1)(B)(iii) the officer’s written record must summarize material facts, state other facts relied on, explain the conclusion in light of those facts and include the interview notes as an attachment. Examine the records together. Identifying a missing link on a form may tell the reader which element failed without explaining why. Conversely, the findings and attached notes may supply the necessary explanation. Later concurrence cannot create a missing officer record. Determine whether a failure materially affected the order’s legal basis or deprived the fresh review of its required foundation. The excerpts and competing accounts require individual examination below.
+
+**IV. Relief.** Deny the writ absent a material legal defect that still affects the authority to restrain. If either defect leaves the order without the required lawful determination, the judge must end reliance on that order to restrain and remove the petitioner, setting it aside as necessary. A conditional writ may allow prompt lawful correction within a definite reasonable time fixed for that case. At the deadline the court must enforce discharge from the defective restraint unless lawfully corrected. Independent lawful authority may support further proceedings or custody.
+
+Under *Ventura*, any necessary fresh screening and evaluation of the claim to protection belong to the agency. The two common objections do not trigger the automatic statutory hearing reserved for the findings in §1252(e)(4). Separate questions about juvenile status, detention duration and other individual claims lie outside this grant.
+
+### Precedent Treatment
+
+- *Spencer v. Kemna* distinguishes custody at filing from continuing injury and effective relief.
+- *Rumsfeld v. Padilla* supplies the immediate-custodian and forum requirements for domestic physical custody.
+- *Kernan v. Cuero* recognizes effective partial relief despite uncertainty about later proceedings.
+- *Clark v. Martinez* illustrates the continuing force of a restraint despite temporary parole.
+- *Kiyemba v. Obama* requires reconsideration when changed facts undermine the premise of the requested relief.
+- *Ex parte Endo* preserves relief after transfer where a reachable official retains effective authority.
+- *al-Marri v. Spagone* separates transfer from termination and requires attention to responsibility for loss of review.
+- *Trump v. International Refugee Assistance Project* applies the demanding cessation standard to challenged authority and its claimed replacement.
+- *United States v. Munsingwear* permits protection against the effects of an unreviewable judgment.
+- *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* places the equitable burden on the party seeking vacatur.
+- *Reno v. American-Arab Anti-Discrimination Committee* confines §1252(g) to the named acts and treats §1252(f)(1) as a limit on relief.
+- *INS v. St. Cyr* retains its reading of the earlier statutory channel, since modified by the REAL ID Act.
+- *Calcano-Martinez v. INS* distinguished legal authority from discretionary judgment under that earlier scheme. The later express withdrawal controls here.
+- *Nken v. Holder* distinguishes a stay preserving review from an injunction against removal.
+- *Knauff v. Shaughnessy* retains the political branches’ broad power over initial admission.
+- *Shaughnessy v. Mezei* retains its security-exclusion holding.
+- *Landon v. Plasencia* preserves the distinction between initial entry and a resident’s return.
+- *Yamataya v. Fisher* left the position of a very recent clandestine entrant open.
+- *Nishimura Ekiu v. United States* distinguishes review of authority from executive factfinding.
+- *Gegiow v. Uhl* supports scrutiny of the ground actually used to exclude.
+- *Boumediene v. Bush* extends to independent review and correction of these challenges to domestic restraint. Its military detention burden of proof remains specific to that setting.
+- *Munaf v. Geren* concerned protection from another sovereign without an independent legal limit on delivery. The asserted restriction here governs American compulsion itself.
+- *Felker v. Turpin* sustained a restriction that left actual judicial consideration available.
+- *INS v. Ventura* leaves questions of protection entrusted to the agency for its initial decision.
+
+### Law After Decision
+
+The expedited-removal statute limits ordinary review as written. For recent entrants taken and held here under completed orders, the Suspension Clause preserves individual judicial review and effective relief for material legal errors in the prescribed threshold or required written analysis that still support the restraint. A court tests the authority of the order without retrying credible fear or deciding entitlement to asylum. The separate rules governing the duration of custody retain their own terms.
+
+### Separate Writings
+
+Chief Justice Stone-Zsela would call for current returns before deciding either question. Custody when these petitions were filed establishes no particular order’s present force. The need to identify execution, stays, continuing restraint and effective relief precedes decision on the statutory and constitutional objections. He would vacate and return a case with materially disputed jurisdictional facts for those findings alone. For a moot case he would dismiss and apply *Bancorp* in light of how review became unavailable. If no controversy survived, neither question could be reached.
+
+Justice Roberts, joined by Justice Thomas, would sustain dismissal of both objections in live cases, without prejudice to independent claims. Even assuming these petitioners may invoke the writ to contest detention, they seek to undo the result of an admission examination and secure further consideration, possibly in continued custody. Officials had authority to screen them and did so at two levels. In the dissent’s view *Ekiu* and *Gegiow* permit inquiry into the officer’s power and the statutory grounds of exclusion without making a claim of excessive proof or inadequate explanation in the exercise of that power part of the indispensable remedy. *Munaf* distinguishes ending custody from securing governmental protection. *Boumediene* tested the ongoing predicate of prolonged military detention. The dissent would distinguish an actual detention challenge, an absence of proceedings or action against a person outside the authorized class. Its position rests on the remedy sought, without treating two executive examinations as a substitute for judicial review where the privilege requires it.
+
+Justice Thomas adds that apprehension almost immediately after an uninspected crossing, without prior admission or established domestic ties, matters to the scope of the historical remedy. Under *Knauff* and *Mezei* the political branches have special authority over the first examination for entry. Domestic custody removes the territorial objection to extending the writ abroad. It does not, in his view, give these applicants a constitutional right to renewed screening.
+
+### Procedure After Action
+
+The Third Circuit must return the matters for prompt individual jurisdictional inquiry and for the district court to set aside the dismissals to the extent necessary to hear both objections in live cases. Apply the terms of the earlier stays of removal and mandate separately. Any further interim protection requires an individual ruling.
+
+## 2018-02-27 · Jennings v. Rodriguez · No. 15-1204
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, and Kruger participated throughout. Justice Kagan participated at both arguments and took no part in the decision after withdrawing on November 10, 2017.
+
+### Judgment & Remedy
+
+The same votes apply separately to §1225(b)(1), §1225(b)(2), §1226(c) and §1226(a).
+
+| Disposition | Vote | Supporting | Opposing |
+|---|---|---|---|
+| Vacate the affected judgment, set aside statutory summary judgment and dissolve the permanent injunction with the appellate additions | 8–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger | — |
+| Return the surviving claims for prompt adjudication | 7–1 | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kruger | Thomas would dismiss the collective demand without prejudice to independent individual challenges |
+
+The disposition concerning §1231(a) and the refusal to require a prediction of eventual removal or future duration in every case stand. The Court declines to enter the requested class injunction itself. Completed hearings and existing individual release decisions retain their effect. Any new restraint requires independent lawful authority and process.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kruger | Kennedy, Ginsburg and Roberts throughout. Breyer and Sotomayor except V-B. Stone-Zsela except II-B and V-B. Thomas joins I, the §1252(g) ruling in II-A, III on the Court’s jurisdictional premise and V-B as an independent ground. |
+| Concurrence in part and in the judgment | Chief Justice Stone-Zsela | Alone. Would direct broader constitutional protection on remand. |
+| Concurrence in part and dissent in part | Thomas | Alone. Joins dissolution and opposes further adjudication of the collective demand. |
+| Concurrence | Ginsburg | Alone. Would extend review for other admitted persons and require effective renewal under §1226(a). |
+| Concurrence in part and in the judgment | Breyer | Alone. Would recognize a right to contest extraordinary prolongation across the four provisions. |
+| Concurrence in part and in the judgment | Sotomayor | Alone. Would extend review under §1226(c) and in specified circumstances the burdens under §1226(a). |
+
+### Holdings
+
+Justice Kruger delivers the opinion of the Court. The seven Justices supporting further proceedings join every holding with two exceptions. The six Associate Justices in that group join II-B. Kennedy, Thomas, Ginsburg, Roberts and Kruger join V-B. Thomas also joins I and the §1252(g) holding in II-A. Given the Court’s ruling on jurisdiction he joins III as well.
+
+**I. A live dispute.** A certified class can retain a live controversy when successive members face the challenged practice and changing the binding decree would alter the parties’ rights. Under *County of Maricopa*, changes in a representative’s circumstances alone need not end that controversy. Here the injunction still governs the officers and extends to future members. As in *Kernan*, effective partial relief suffices. The challenged authority has not expired as it did in *Trump*.
+
+The Court reviews the legal premises independently. Under *Wesby*, consider each motion for summary judgment separately, drawing reasonable supported inferences for the opponent. Review certification and the scope of equitable relief for abuse of discretion and subsidiary findings for clear error. The general objection to automatic hearings was preserved. The court below found forfeited the distinct proposal to exclude all permanent residents from §1225(b).
+
+**II-A. Review of custody apart from removal.** A challenge to the legal rules for continuing detention under each of the four provisions may proceed independently of review of a removal order when success leaves the removal process and its determinations intact. Section 1252(g) concerns decisions or actions to commence proceedings, adjudicate cases or execute removal orders. As *Reno v. American-Arab Anti-Discrimination Committee* explains, those are the named acts. This suit contests none of them.
+
+The Court must examine the withdrawal of jurisdiction in §1252(b)(9) despite the objection that the Government raised it too late. *Hamer* distinguishes judicial power from a procedural requirement the parties can forfeit. The REAL ID Act expressly reaches habeas corpus. Subject to expedited review, §1252(a)(5) channels review of removal orders to the court of appeals and (b)(9) gathers questions arising from actions taken or proceedings brought to remove a person into final-order review. That channel superseded the earlier order-review rules in *St. Cyr*. Paragraph (a)(2)(D) protects legal and constitutional claims on an authorized petition. It creates no petition.
+
+Custody can serve removal. But deciding whether the Government must justify months of continuing physical restraint requires no review of any step taken to secure or carry out a removal order. The detainees could lose every defense to removal and prevail here. Final review could come after the opportunity to challenge custody was lost, or a favorable outcome could leave no order to review. As *Illinois Council* illustrates, losing a practical avenue of review differs from the ordinary delay of using it. The text leaves this independent claim outside the consolidation rule.
+
+**II-B. Expedited proceedings and statutory discretion.** Section 1252(a)(2)(A) reaches the individual application and implementation of expedited removal, including the decision to use it and determinations of credible fear. It does not reach this claim accepting placement, screening and the findings and contesting continued physical restraint alone.
+
+The provisions are broader than a prohibition on reviewing orders. But even under §1225(b)(1), a hearing on the present need for confinement can leave each determination under the expedited procedure intact. The class challenges no directive or procedure implementing the examination. *Castro* concerned the legal force of completed orders. Section 1252(e) limits individual habeas review there to alienage, actual issuance against the petitioner and qualifying protected status. It separately permits challenges to the statutory system and specified written measures in the District of Columbia within 60 days of first implementation. The restriction on equitable relief concerning expedited orders and the bar on certification in actions under that subsection do not govern this independent suit. The constitutional correction of a defective order in *Castro* supplies no bond entitlement.
+
+Under *Kucana*, §1252(a)(2)(B)(ii) protects choices the immigration statute itself commits to discretion, except the grant of asylum under §1158(a). The legal duty to afford process can be tested without reconsidering discretionary parole or bond.
+
+**II-C. The actions available.** Under *Demore v. Kim*, §1226(e) preserves a challenge to the statutory or constitutional legality of the detention framework. Its protection of discretionary judgment and its bar on setting aside detention, release, bond and parole decisions foreclose reweighing a lawful choice in an individual case. A hearing requirement can be adjudicated without making any of those choices.
+
+Under *Chamber of Commerce v. Reich*, the prospective official-capacity claim against responsible officers proceeds under 28 U.S.C. §1331 and traditional equitable authority subject to statutory displacement. Section 702 of Title 5 waives immunity for this nonmonetary claim while preserving independent limits on relief. Neither that waiver nor the declaratory remedy under 28 U.S.C. §2201 supplies jurisdiction.
+
+For an individual writ under §§2241 and 2243 require custody at filing, a proper respondent and forum, applicable exhaustion, continuing injury and effective relief. Ordinarily, *Padilla* requires the immediate custodian and a district with authority over that official for a new challenge to domestic physical custody. Under *Castro* and *Demore*, examine actual continuing exposure, including any claimed power to resume detention. Rodriguez’s individual petition cannot support as an individual writ commands governing future members throughout the district.
+
+**III. Screening and further consideration of asylum.** For persons subject to §1225(b)(1)(B)(iii)(IV), detention continues through the final credible-fear determination and, on a negative determination, until removal. On a positive determination, clause (ii) requires detention for further consideration of the asylum application. Referral begins that consideration. Treating referral as the end of the command would take custody out of the very proceeding Congress specified. Six months supplies no different endpoint.
+
+**III. Other admission proceedings.** Under §1225(b)(2)(A), if the examiner finds an applicant seeking admission is not clearly and beyond doubt entitled to admission, the applicant must be detained for proceedings under §1229a. This direction excludes crewmen, persons subject to paragraph (1) and stowaways. The Attorney General may instead return a covered person arriving by land from contiguous foreign territory to that territory pending proceedings, whether the person arrived at a designated port or elsewhere. Here too the command extends through the proceeding for which Congress directed custody.
+
+A person arriving or present without admission ordinarily counts as an applicant under §1225(a)(1). Under §1101(a)(13)(C), a returning lawful permanent resident is treated as seeking admission only upon abandonment or relinquishment of that status, continuous absence exceeding 180 days, illegal activity after departure, departure during legal process seeking removal, commission of a §1182(a)(2) offense without subsequent relief under §1182(h) or §1229b(a), attempted entry outside a designated time or place, or lack of admission after inspection and authorization. The panel identified no returning resident in this subclass on whom to decide an exception’s application or the process due on return.
+
+**III. Parole during admission proceedings.** For both admission provisions, §1182(d)(5) permits discretionary temporary parole on conditions only after individual consideration for urgent humanitarian reasons or significant public benefit. Parole does not confer admission. When the Attorney General considers the purpose served, the person must return promptly to custody and the application proceeds on the ordinary terms. For a refugee the Attorney General must find compelling individual public-interest reasons for parole in place of refugee admission.
+
+Under §1184(f), a person intending to land to work on a United States vessel or an air carrier’s aircraft during a strike or lockout in the employer’s bargaining unit where the person intends to serve may receive parole only if the Attorney General finds it necessary for national security. That restriction does not apply if the employer documents to the Attorney General’s satisfaction at least a year’s employment before the strike or lawful lockout, qualified crew service for that employer at least once in each of three months in the preceding year and continuation of the same services.
+
+Those particular grounds for temporary liberty give no general right to bond after six months under either paragraph.
+
+**III. Mandatory custody under §1226(c).** For persons in the categories listed in §1226(c)(1), the Attorney General must take custody on release. This duty applies despite parole, supervision, probation or possible renewed arrest or imprisonment for the offense. The provision covers inadmissibility for an offense under §1182(a)(2), deportability under §1227(a)(2)(A)(ii) or (iii), (B), (C) or (D), deportability under §1227(a)(2)(A)(i) for an offense carrying an actual sentence of at least a year, and the terrorism grounds in §§1182(a)(3)(B) and 1227(a)(4)(B). The class excludes national-security detention.
+
+Subsection (a) expressly yields to (c). If (c) directed only the initial arrest, its strict release provision would have little work to do. Under (c)(2) the Attorney General may permit release upon determining under 18 U.S.C. §3521 that protection requires it for a witness, potential witness, person cooperating in a major criminal investigation or an immediate family member or close associate of any of them. The detainee must satisfy the Attorney General of safety to others and property and likely appearance at every scheduled proceeding. The procedure must consider offense severity. The limitation has no six-month expiration. *Demore* separately protects residents who contest whether this authority applies.
+
+**III. Discretionary custody under §1226(a).** Pending a decision on removal, the Attorney General may arrest and detain on a warrant. Outside subsection (c), the Attorney General may continue detention or permit release on bond of at least $1,500 with approved security and prescribed conditions, or on conditional parole. Work authorization remains limited to permanent residents and those otherwise entitled apart from removal proceedings. Subsection (b) permits revocation at any time, rearrest under the original warrant and renewed custody.
+
+Under the governing regulations and *Matter of Guerra*, the detainee can request ordinary review before an immigration judge and bears the initial burden of showing that release would pose no danger and that the detainee is likely to appear. A further determination requires a material change. A general power to choose release terms supplies no statutory schedule or new burden of proof.
+
+**III. The proposed common regime.** Neither paragraph of §1225(b) nor §1226(c) transfers detention to §1226(a) at six months. None of the four provisions requires automatic first or successive six-month hearings, clear and convincing Government proof on both risks, prescribed weight toward release for elapsed confinement or the decree’s uniform inquiry into alternatives. Independent protections under *Demore* continue to apply.
+
+A court can avoid serious constitutional difficulty only through a permissible reading of the statute. *Zadvydas* tied custody under §1231(a)(6) beyond the removal period to the reasonable prospect of accomplishing removal. *Clark* gave the same grant the same meaning for persons never admitted. After six months counted within the removal process, the detainee must give good reason to believe there is no significant likelihood of removal in the reasonably foreseeable future. The Government must then rebut that showing with sufficient evidence. Loss of that authority calls for effective supervised release absent an independent basis for custody.
+
+Here an examination or removal proceeding still being conducted can serve its purpose even when eventual removal cannot be predicted. Giving one post-order provision a uniform meaning does not merge these distinct grants. Identify the actual authority for each period, including during judicial review, giving effect to finality and any stay. The class definition alone cannot aggregate time under different provisions or restart a period of confinement.
+
+**IV. Disputed mandatory coverage.** Under *Demore* II-A and II-B, a lawful permanent resident who raises a legal or factual challenge to mandatory membership that is neither insubstantial nor made solely for delay is entitled to an individual assessment of danger and flight risk without waiting six months or showing unreasonable delay. The challenge must put mandatory membership itself in genuine dispute.
+
+The agency must address each independently sufficient ground. Accepting initial custody concedes no separate basis for continuing it. An established independent ground unaffected by the challenge can sustain mandatory coverage. If none applies, any detention requires another lawful source, such as §1226(a). The classification procedure under *Matter of Joseph* remains available, but substantial unlikelihood that the Government will prevail cannot be the sole test for access to risk review. Time for preparation or litigation and mixed motives alone do not make delay the sole purpose. Seeking discretionary relief after accepting coverage does not dispute membership.
+
+**IV. Prolonged mandatory custody.** The Fifth Amendment independently entitles a lawful permanent resident held continuously under §1226(c) for six months to a prompt individualized custody determination on request, without further showing. An earlier determination is due if the resident shows that categorical detention has already become unreasonably prolonged.
+
+Under *Demore* III, Congress can authorize reasonably brief categorical custody to initiate and conduct proceedings. *Carlson* recognizes custody incident to removal and *Flores* sustains temporary protective custody with avenues of release. Even so, *Jackson* requires a reasonable relationship between duration and purpose, and *Foucha* teaches that a basis sufficient to begin confinement can cease to justify it. A conviction may put a person in a category without showing a present need to dispense with individual judgment.
+
+Examine the course of proceedings, Government diligence, foreseeable extensions and material obstruction. Good-faith use of defenses and review is legitimate. Deliberately caused delay bears on the reasons detention has lasted and on present justification. Resolve disputed periods and credit continuous custody already established. Six months marks the right to demand a decision. It sets neither a deadline for completing removal proceedings nor a presumption of release.
+
+**IV. Proof, conditions and renewal.** At either hearing required by *Demore*, the Government must prove present danger by clear and convincing evidence or a substantial risk of flight by a preponderance of the evidence. A neutral adjudicator with power to grant effective release must order release on lawful conditions unless the Government establishes a current risk that reasonably available conditions cannot adequately address.
+
+Under *Demore* IV, the graver risk of error in preventive confinement on a prediction of harm warrants the greater assurance reflected in *Addington* and *Salerno*. Appearance serves the proceeding itself. The greater weight of the evidence must show a substantial flight risk. Requiring clear and convincing proof of flight as well would erase that distinction. A prior conviction is relevant. Confirmation of the category, repetition of the arrest decision or a requirement that the detainee disprove risk cannot supply the necessary current justification.
+
+Consider elapsed time in relation to the progress and purpose of the proceeding, without assigning a fixed weight toward release. Credit a prior determination that actually assessed continued detention under these standards. Material change or further prolongation remains open to meaningful review on request. An adequate decision does not expire automatically every six months. Even a proved risk cannot sustain custody that has lost its regulatory justification or outlasted a reasonable relation to the lawful proceeding.
+
+**IV. Access and enforcement.** A request right requires understandable notice and a practical way to seek and participate in review. Officials cannot rely on silence when the procedure is inaccessible. Under *Flores*, the adequacy of review on request depends on its actual availability. Language, literacy and difficulties obtaining legal assistance warrant examination here. Under the principle of *Lewis v. Casey*, identify the barrier, those affected and the correction needed. The evidence does not establish that every member needs an automatic hearing.
+
+Under *Ventura* and *Demore*, initial classification, timing and risk findings belong to the agency. A court hearing a proper individual petition can enforce the right under §2243. Give priority to overdue determinations. A conditional writ may set a definite, reasonably prompt period on the individual record for the responsible official to provide lawful review. Absent the required justification at the deadline, the court must enforce release on lawful terms unless independent authority supports custody. Where the Government has already failed to justify detention at the required hearing, effective relief must follow without indefinite new attempts at proof. As *Boumediene* and *Castro* illustrate, judicial review must permit actual correction of the unlawful restraint. Kim’s bond order rested on his record.
+
+**IV. The constitutional defense of this decree.** Respondents may defend relief within the judgment on the constitutional grounds briefed and reargued here. The existing rules of access can be tested in common. The record does not sustain the package of automatic hearings and uniform burdens for any of these groups. Neither the 404 days reported by respondents’ expert nor the Government’s 347 days, both means for a selected population, establishes anyone’s continuous time under a particular grant, the adequacy of prior process, present risk or the efficacy of conditions.
+
+Beyond the resident rules just stated, no majority agrees on a further constitutional trigger, allocation of proof or right to conditional release. The courts below must hear the surviving claims promptly on records identifying both the authority and the procedure actually available.
+
+- For other §1226(c) detainees examine status, coverage and whether the cause and duration of confinement still support reliance on a category. *Maricopa* requires consideration of alternatives under the state bail exclusion there. It supplies no general rule for federal immigration custody.
+- For §1226(a) examine any earlier hearing, the continuing effect of the initial burden and whether a person can obtain a current determination when prolongation undermines the earlier one.
+- For §1225(b)(1) distinguish screening from further asylum consideration. For (b)(2) identify the admission proceeding. In both examine present justification, duration, prior ties and actual access to parole. *Knauff* recognizes broad authority over first admission, *Mezei* sustained exclusion on security grounds and *Landon* distinguishes a returning resident. This record identifies no returning resident in the admission subclass. The precise protection for such a resident requires a properly presented case.
+
+**V-A. Loss of the basis for relief.** The claim that the injunction merely enforces duties Congress imposed fails with the statutory construction on which the decree rests. Individual rights under *Demore* cannot sustain the different terms of this collective injunction. The lower courts must set it aside.
+
+Section 1252(f)(1) expressly excepts this Court. That exception removes a restriction on judicial authority. It supplies neither jurisdiction, proof of a common entitlement nor equitable grounds for issuing the requested decree here.
+
+**V-B. Independent limit on the injunction.** Section 1252(f)(1) independently bars the lower courts from imposing this program across present and future members. The test is whether the decree enjoins or restrains the operation of the covered inspection, apprehension and removal provisions, regardless of the claim’s form or the parties’ identity. The individual exception concerns application to a particular person against whom proceedings under those provisions have begun.
+
+The Government objected at certification. *Rodriguez v. Hayes* distinguished enforcement of a statutory command from restraint of the statute’s operation. That premise of enforcement fails here. The objection and the loss of that premise suffice to reach the issue despite the claimed forfeiture and limited merits briefing. Consent cannot give a court the missing remedial power.
+
+As *Reno* and *Castro* explain, this is a limit on injunctions. The individual exception grants no jurisdiction. An order need not name anyone for release to restrain operation. This one requires officers to replace mandatory custody under §§1225(b) and 1226(c) with a different release procedure and to exercise §1226(a) discretion under compulsory new terms. Its commands extend beyond the application of the statute to any individual in proceedings. Section 1252(f)(2) concerns injunctions against removal under a final order, a different restraint under *Nken*.
+
+**V-C. Remaining remedies and representation.** A genuine declaration under §2201 may settle a common dispute over the governing procedure where independent jurisdiction, an actual controversy and a proper basis for discretionary relief exist. Section 1252(f)(1) addresses restraint, while (e)(1) expressly addresses declarations in its separate field. Examine actual effect. A compulsory order cannot evade the limit through its title.
+
+For each proposed class or subclass, require proof of numerosity, a material question capable of a common answer, typicality and adequate representation under Rule 23(a). Resolve disputed facts necessary to certification. Under *Dukes* and *Barnes*, generally applicable conduct must make a single injunction or corresponding declaration appropriate for the group as a whole under (b)(2). A common injury from the same procedural denial can support a declaration resolving that denial even when individual hearings must follow. Individual defenses remain available. Predominance under (b)(3) is a different requirement.
+
+Identify the responsible officers, continuing practice and members who can benefit. Separate status, statutory authority, prior process and present exposure. As *Amchem* illustrates, a shared objective cannot substitute for representatives capable of protecting each group. Length of detention alone cannot establish a common right across those differences. Whether a narrower coercive order enforcing an existing duty would restrict statutory operation depends on its terms and factual foundation. Hear the parties on §1252(f)(1), including forfeiture, before granting any new coercive class remedy.
+
+### Precedent Treatment
+
+- *County of Maricopa v. Lopez-Valenzuela* supports a continuing certified class controversy. Its bail holding remains specific to the state exclusion.
+- *Kernan v. Cuero* recognizes the sufficiency of effective partial relief.
+- *Trump v. International Refugee Assistance Project* concerned an expired policy. Here an operative decree remains.
+- *District of Columbia v. Wesby* requires separate treatment of opposing motions for summary judgment.
+- *Hamer v. Neighborhood Housing Services* distinguishes jurisdictional restrictions from procedural objections subject to forfeiture.
+- *Reno v. American-Arab Anti-Discrimination Committee* confines §1252(g) to the named acts and treats (f)(1) as a limit on relief. Its separate selection-claim rule remains confined to that setting.
+- *INS v. St. Cyr* retains the distinction between legal authority and discretionary judgment, subject to the REAL ID Act’s changes in review of removal orders.
+- *Shalala v. Illinois Council* distinguishes practical foreclosure of review from ordinary delay in a prescribed channel.
+- *Castro v. Department of Homeland Security* governs actual attacks on expedited orders, preserves effective correction of material legal defects and distinguishes the authority to enjoin. The present custody challenge stands apart.
+- *Kucana v. Holder* identifies statutory discretion as the subject of §1252(a)(2)(B)(ii).
+- *Demore v. Kim* controls review of legal authority, disputed coverage, duration, proof and effective relief in its existing scope. Today’s decision specifies practical access to that review and distinguishes repeated automatic hearings.
+- *Chamber of Commerce v. Reich* preserves prospective officer relief within the limits on jurisdiction, immunity and available remedies.
+- *Rumsfeld v. Padilla* supplies the ordinary domestic custodian and forum requirements.
+- *Zadvydas v. Davis* retains the removal-purpose limit and qualified presumption under §1231(a)(6).
+- *Clark v. Martinez* extends that statutory construction to the previously unadmitted under the same provision. It supplies no common clock across different grants.
+- *Carlson v. Landon* recognizes authority to detain incident to removal proceedings.
+- *Reno v. Flores* sustains the temporary juvenile arrangements there and permits a workable request procedure.
+- *Jackson v. Indiana* requires a continuing relationship between duration and lawful purpose.
+- *Foucha v. Louisiana* requires a current basis for confinement when its original predicate loses force.
+- *Addington v. Texas* informs the allocation of error in requiring proof of danger.
+- *United States v. Salerno* supports heightened proof of danger and attention to conditions of release.
+- *Lewis v. Casey* links the scope of a remedy to demonstrated barriers to access.
+- *INS v. Ventura* reserves initial agency determinations of unresolved matters committed to the agency.
+- *Boumediene v. Bush* supports the power to correct unlawful restraint effectively.
+- *Knauff v. Shaughnessy* preserves political control over first admission.
+- *Shaughnessy v. Mezei* retains its security-exclusion judgment.
+- *Landon v. Plasencia* distinguishes returning residents from first applicants.
+- *Nken v. Holder* identifies the particular restraint governed by §1252(f)(2).
+- *Wal-Mart Stores, Inc. v. Dukes* requires proof of commonality, appropriate representation and relief for the whole group.
+- *Barnes v. American Tobacco Co.* requires a connection between generally applicable conduct and an appropriate common remedy.
+- *Amchem Products, Inc. v. Windsor* requires adequate representation of materially different interests.
+
+### Law After Decision
+
+Courts can test this independent challenge to prolonged custody during removal proceedings. Each detention provision continues on its own terms. The resident’s statutory route to review of disputed mandatory coverage and constitutional route to review of prolonged detention each carry the current-risk requirements of *Demore*. Officials must make the opportunity to seek that review effective. Lower courts cannot impose this classwide replacement of statutory custody and release rules. Proper individual relief and a genuine common declaration remain available on their respective showings.
+
+### Separate Writings
+
+**Chief Justice Stone-Zsela.** He would decide the broader constitutional minimum now. A person held continuously in this country for six months pending proceedings under either part of §1225(b), §1226(c) or §1226(a), outside national-security detention, should receive prompt, neutral, individualized review on request. Any mandatory detainee could obtain it earlier by showing unreasonable prolongation. He would credit an earlier hearing only if it actually resolved the present prolonged-custody question under these standards. He would retain *Demore* II-B’s statutory protection at its present scope.
+
+The Fifth Amendment protects the person against physical confinement. Lack of permanent residence may bear on flight but cannot establish the current significance of an old conviction. Screening and entry control justify initial custody. Humanitarian or public-benefit parole answers a different question from whether custody remains necessary. The availability of parole without admission shows that a pending applicant can be at liberty without obtaining entry as a matter of law. *Mezei* sustained security exclusion and rejected temporary entry after exclusion. The Chief Justice would preserve that judgment and limit its reasoning insofar as it makes first-applicant status conclusive on prolonged domestic restraint. *Knauff* and *Landon* would continue to govern admission.
+
+Under §1226(a), an initial burden on the detainee and a requirement of changed personal circumstances can leave the Government’s justification untested. Both estimates show how long that problem can last. *Demore* supplies the six-month point. He would apply its clear and convincing standard to prediction of danger and require proof by a preponderance that a flight risk is substantial, without demanding that flight be more likely than appearance. If workable conditions meet the proved risk, release must follow. Custody must end when its regulatory basis fails.
+
+He would require usable notice and access, credit adequate process and examine actual progress, anticipated delay, diligence, obstruction and supervision without counting good-faith litigation against the detainee. Material change or further prolongation warrants meaningful renewed review on request, without an automatic cycle or a presumption of release. For overdue review he would set the shortest practicable period in the individual case and enforce conditional release at its end absent sufficient justification or other lawful authority. The loss of the statutory premise suffices to vacate this decree. He would take up the disputed limits of §1252(f)(1) and forfeiture below before any new class injunction.
+
+**Justice Thomas.** He would dismiss the collective demand. Even though custody is distinct from §1252(g)’s three acts, compulsory detention in service of removal and measures altering its procedures come within (b)(9)’s broader reference to any action taken to remove. His objection in *Calcano-Martinez* has added force after Congress expressly included habeas. For §1225(b)(1) the injunction would independently alter application and implementation protected by §1252(a)(2)(A)(iii) and (iv). *Demore* I protects a proper individual legality petition despite §1226(e), without deciding the later consolidation language. A final petition that comes too late could require testing the constitutional exclusion of a particular writ. As in his separate position in *Castro*, the right to review does not itself establish a right to additional procedure.
+
+On the Court’s jurisdictional ruling he would reverse the statutory holdings and enforce *Demore* within its binding scope. He retains his objections to its category and duration protections. Congress can use categories for proceedings conducted with reasonable dispatch, as his *Maricopa* dissent explains. Testing membership need not add individual risk as an element. Under *Knauff* and *Mezei* first applicants show no general right to temporary entry on bond. Ordinary discretionary review shows no universal defect. He leaves individual arbitrariness, delay and denial of required review open. He joins the independent objection to this decree, would reject equivalent coercion under a declaratory label and would foreclose recertification of the same undifferentiated class on this showing.
+
+**Justice Ginsburg.** She would extend *Demore* III and IV to other admitted persons in the same mandatory §1226(c) posture. As *Maricopa* shows, a category bearing on flight cannot by itself establish that an individual must remain in custody despite practical alternatives. She would keep the separate statutory coverage right limited to permanent residents. For §1226(a), she would require effective renewal upon a showing that the earlier decision has become stale, including through material prolongation, while awaiting evidence about actual hearings before imposing a timetable or new burden. For never-admitted persons she would examine continuing restraint separately from screening, reserving the trigger and release power in light of the distinct grounds for admission custody and available parole. Under *Dukes*, a proved common obstruction could justify a common declaration and, where authorized, an automatic opportunity as a cure.
+
+**Justice Breyer.** He would recognize an effective opportunity to contest the continuing justification for extraordinary domestic confinement under each provision. Under *Jackson*, *Maricopa* and the reasoning he joined in *Boumediene*, an eventual endpoint cannot restore liberty lost without effective review. Where custody rests on risk, the inquiry must reach current need and alternatives. Adequate earlier review counts. Examine dispatch, cause and prospective duration for mandatory detention, actual access to renewal under (a), and stage, ties and workable parole in admission proceedings. He would leave new proof rules and compulsory release into the country to developed records. His preference in *Demore* for placing heightened proof of safety and appearance on the resident concerned disputed classification alone. He enforces the Court’s burdens here. A proved common barrier may require more than notice, including an automatic opportunity. He would return the scope of any narrower injunction for full consideration below.
+
+**Justice Sotomayor.** She would extend *Demore* III and IV to persons held here under §1226(c) for ordinary removal on the same categorical premise of flight or danger, regardless of permanent residence. She retains II-B’s existing scope. Under *Maricopa*, a risk proxy can justify the start of custody without establishing continuing need in light of realistic conditions. Under §1226(a) a stale assessment requires effective renewal. Where prolonged custody has never received meaningful individual justification and a constitutional determination is required, she would impose the same two Government burdens. The court below should determine that predicate.
+
+Under *Castro*, control of entry does not preclude scrutiny of confinement. She would examine duration, parole access and continuing justification under each admission track before setting a release procedure. The documented barriers distinguish *Flores*. Under *Dukes*, proof that a group cannot invoke review despite intelligible notice could support common relief, including routine provision of hearings if necessary and authorized. She would permit consideration of narrower enforcement after briefing on §1252(f)(1).
+
+### Procedure After Action
+
+Under 28 U.S.C. §2106 the Ninth Circuit must return the case to the District Court to set aside the affected judgment and decree, give priority to review already due, require correction of established violations and decide the remaining constitutional and remedial claims under the standards above. The parties must be heard on the authority and factual basis for any replacement relief.
+
+## 2018-02-27 · Merit Management Group, LP v. FTI Consulting, Inc. · No. 16-784
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+**Judgment.** 9–0 to affirm the Seventh Circuit. Its reversal of judgment on the pleadings and direction for further proceedings stand. The banks’ participation alone does not entitle Merit to reinstatement of that judgment.
+
+**Supporting** — Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kagan | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kruger join throughout. |
+
+### Holdings
+
+All nine Justices adopt the following rule and its application in the opinion of the Court.
+
+**Which transfer is protected.** On the two securities grounds at issue, §546(e) bars a trustee from setting aside a transfer under §§544, 545, 547, 548(a)(1)(B) or 548(b) when the very transfer attacked meets the statutory conditions. The defendant must prove by a preponderance of the evidence that it preceded bankruptcy, was a settlement payment under §741(8) or connected with a securities contract under §741(7), and was made by, to or for the benefit of a covered entity.
+
+The listed entities are commodity brokers, forward contract merchants, stockbrokers, financial institutions, financial participants and securities clearing agencies. A covered sender or recipient need not retain a beneficial interest. Section 548(a)(1)(A) remains available for actual intent to hinder, delay or defraud creditors.
+
+Section 546(e) identifies the powers it limits and the transfer the trustee cannot avoid. Those references point to the same disposition. Under §101(54) a debtor can part with property indirectly. The court must identify the actual interest and disposition under the avoidance provision, whatever label the trustee uses. A step challenged in its own right gets its own test.
+
+In *Enron Creditors Recovery Corp. v. Alfa*, the law governing the 2001 payments required the protected party to make or receive the challenged payment. The 2006 Act governs this bankruptcy. It adds protection for a transfer benefiting a listed entity even when others make and receive it. It also reaches qualifying transfers connected to a securities contract independently of settlement. Merit correctly reads the relationships as alternatives. Each still concerns the transfer under attack. Protecting a wire cannot by itself protect a different disposition it helps accomplish.
+
+Merit urges equal finality across methods of holding securities. Congress specified the connections that warrant protection. A rule covering every payment routed through a bank would largely bypass §101(22)(A), which can qualify a customer as a financial institution when an institution specified there acts as its agent or custodian in connection with a securities contract. *Enron* likewise requires no showing that avoidance would disrupt other trades.
+
+**The disposition to Merit.** A defendant seeking judgment under Civil Rule 12(c) must establish the defense on the face of the pleadings and properly incorporated documents. On independent review, drawing reasonable inferences for FTI, the Court holds that the funding and escrow steps fail to establish the required connection.
+
+Valley View Downs agreed to buy all Bedford Downs stock for $55 million to resolve a racing-license contest. The closing statement identifies the buyer and the selling shareholders. FTI, the Centaur litigation trustee, challenges Valley View’s payment of about $16.5 million to Merit for its shares. Credit Suisse wired funds to Citizens Bank of Pennsylvania, which held and distributed them in escrow. Even accepting the banks’ status and assuming a qualifying transaction, those steps alone establish no listed sender, recipient or beneficiary of the purchase payment itself. That distinction sustains the Seventh Circuit’s result. Its description of the banks as conduits cannot impose a beneficial-ownership requirement.
+
+The parties accepted the transaction category for this review. Their references to the customer provision in briefing and argument did not present that independent basis for judgment. The Court leaves the classification, customer status and the availability of that argument on remand undecided.
+
+### Precedent Treatment
+
+- *Enron Creditors Recovery Corp. v. Alfa* (2013) — Its second holding on the challenged transfer, burden of proof, retention and market disruption extends to the 2006 amendments. Its settlement rule for early redemption of commercial paper stands.
+- *Barnhill v. Johnson*, 503 U.S. 393 — Its focus on the particular property interest informs the timing inquiry. Its honor date governs ordinary checks under §547(b).
+
+### Law After Decision
+
+The added beneficiary and securities-contract provisions broaden eligibility while preserving a separate inquiry for each disposition. The same defense governs transfers attacked through an eligible creditor under §544(b)(1) and those attacked for inadequate value and insolvency under §548(a)(1)(B).
+
+### Procedure After Action
+
+The case returns to the District Court. The transfer date and remaining avoidance elements fall outside the question granted. On its §548(a)(1)(B) theory, FTI must prove by a preponderance that Valley View transferred an interest in its property within two years before its October 2009 Chapter 11 filing, received less than reasonably equivalent value and was insolvent at transfer or became insolvent as a result. Inadequate value and insolvency are allegations.
+
+Shareholders received $47.5 million in 2007 and the $7.5 million held back in escrow in 2010. Distribution dates alone do not establish when Valley View parted with each interest. Identify its escrow rights under applicable law. Under §548(d)(1), date the transfer when it became effective against a good-faith purchaser from the debtor who could otherwise acquire a superior interest. If a prepetition transfer had yet to become effective against such a purchaser at commencement, treat it as made immediately before filing. An actual postfiling disposition falls outside both this prepetition claim and the defense.
+
+For any remaining §544(b)(1) claim, FTI must identify an actual unsecured creditor holding a claim allowable under §502 or disallowed only under §502(e) and establish that creditor’s right to avoid the transfer under Pennsylvania law, including its timing requirements. Resolve all properly available defenses.
+
+Only to the extent a transfer is avoided may FTI recover the property or, if the court orders, its value for the estate under §550. Determine separately whether Merit is the initial transferee, the person for whose benefit the transfer was made or a later transferee. Section 550(b) protects a later transferee taking for value in good faith without knowledge of avoidability and subsequent good-faith transferees from that protected transferee. The estate may obtain only one satisfaction.
+
+## 2018-02-27 · Patchak v. Zinke · No. 16-498
+
+### Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, and Kruger participated at argument and decision.
+
+### Judgment & Remedy
+
+**Affirm, 7–2. Supporting** — Stone-Zsela, Thomas, Ginsburg, Breyer, Sotomayor, Kagan and Kruger. **Opposing** — Kennedy and Roberts would reverse and remand. Section 2(b) forecloses the demand to set aside the acquisition.
+
+### Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Chief Justice Stone-Zsela | Ginsburg, Breyer, Sotomayor and Kruger join throughout. Thomas and Kagan join Part I and the judgment. |
+| Concurrence in part and in the judgment | Thomas | Breyer and Kagan join throughout on the independent jurisdictional ground. |
+| Concurrence | Breyer | Alone on the significance of §2(a). Joins both the Court’s opinion and the Thomas concurrence. |
+| Concurrence | Sotomayor | Alone. Joins the Court’s opinion throughout. |
+| Dissent | Kennedy | Roberts joins throughout. Both would reverse and remand. |
+
+### Holdings
+
+Chief Justice Stone-Zsela writes for the Court. All seven Justices supporting affirmance join Part I. The Chief Justice and Justices Ginsburg, Breyer, Sotomayor and Kruger join both holdings in Part II.
+
+**I. The pending action.** Section 2(b) lawfully changes the authority to entertain this pending challenge to the United States’ acquisition of the Bradley Property. The court must promptly dismiss it, including the same demand framed as an injunction against the Secretary.
+
+Patchak sued in 2008 to challenge Interior’s decision to take approximately 147 acres in Michigan into trust for the Match-E-Be-Nash-She-Wish Band of Pottawatomi Indians. He claimed no property right in the parcel. The United States took title in 2009. The casino opened in 2011. In 2012 this Court held his allegations of traffic and other injuries to his own use of nearby land sufficient at the pleading stage and within the interests the acquisition statute protects. It also held that federal law then permitted the suit. The acquisition remained in effect pending review. Restoring that review could give Patchak effective relief, so the dispute is live.
+
+Congress acted while that review was pending. Section 2(b) overrides contrary law, forbids filing or maintaining in federal court an action relating to this land, expressly includes actions pending on September 26, 2014, and requires prompt dismissal. Under *Landgraf*, the express direction settles timing subject to constitutional limits. *Plaut* protects a completed private judgment from legislative reopening. The acquisition’s legality was still before the courts.
+
+The Court independently determines coverage and constitutionality. Under *Klein*, Congress cannot prescribe the outcome under unchanged law. *Robertson* sustained a substitute rule leaving compliance to the judiciary. Under *Bank Markazi*, naming the dispute and making the result predictable bear on whether Congress decided the case. Neither settles the question. Here the prohibition on maintaining the action operates independently of the dismissal instruction. Judges must identify the property, examine the relief demanded and apply the new restriction. Its coverage here is plain. Congress requires no finding under the Indian Reorganization Act about the Band’s status in 1934.
+
+**II.A. Consent to suit against the United States.** Section 2(b) withdraws the consent that 5 U.S.C. §702 supplied for this pending federal action to undo the United States’ acquisition of the Bradley Property. That change alone sustains dismissal.
+
+Under *Manufacturers* and *Baldwin*, the Government may defend the same judgment on this preserved and fully argued alternative, which the Court of Appeals did not reach. Section 702 of the Administrative Procedure Act waives the United States’ immunity from suit in federal court for relief other than money damages when an agency or officer is alleged to have acted or failed to act in an official capacity or under color of legal authority. Section 702 preserves other restrictions on review and legal or equitable grounds for withholding relief. It also gives no authority to grant relief that another statute consenting to suit expressly or impliedly forbids. The Quiet Title Act confines adverse title claims and excepts Indian trust lands from its waiver. As the first *Patchak* decision held, that restriction left this nonowner free to invoke §702.
+
+The Gun Lake Act need not itself grant consent. Its specific prohibition of continued litigation despite contrary law directly displaces §702’s permission where the two overlap. Section 2(b) never mentions immunity and reaches beyond government defendants. But even with the dismissal instruction removed, one law would permit the very suit the later law forbids. *Eslin* permits withdrawal of consent during litigation. *Lynch* distinguishes that step from destroying an established right. As in *Roeder*, an amendment changing an immunity condition governs a pending controversy while judges decide its precise effect. The 2012 judgment on the former law stands.
+
+**II.B. The demand against the Secretary.** A plaintiff cannot preserve this statutory challenge after withdrawal of consent by alleging that the Secretary exceeded delegated authority and asking for an injunction undoing the same acquisition.
+
+*Reich* distinguishes federal-question jurisdiction, an equitable remedy against an officer and the Government’s consent to suit. Congress may displace the remedy. Under *Larson*, a court may restrain unauthorized conduct, but a decree requiring affirmative action by the sovereign or disposition of its property presents a different question. *Blue Fox* directs attention to what the decree would accomplish. Assume the Secretary exceeded the authority Congress gave the office. The United States already held title when Congress acted in 2014. An order undoing the acquisition would require the Government to relinquish that title. *Block* forecloses evasion of a specific statutory restriction by changing defendants. The operative restriction here comes from the new Act.
+
+The dissent sees only identification of a pending case followed by a prescribed result. Judicial review of the prohibition’s validity alone would leave that objection unanswered. But a court must also determine whether the requested relief depends on sovereign consent, whether the new law displaces that consent and whether an officer remedy survives. Those are real legal questions, just as the ownership and competing interests in *Bank Markazi* were real questions even where the likely answers were apparent. Their resolution requires neither a contested fact nor a decision on the old claim. Congress changed the terms on which the United States could be sued. That power supplies no answer to a legislative direction to adjudicate private rights.
+
+### Precedent Treatment
+
+- *Match-E-Be-Nash-She-Wish Band v. Patchak* (2012) retains its holdings on pleading, statutory interests and the waiver under the former law. The new Act supersedes the permission to proceed here.
+- *Landgraf v. USI Film Products* gives effect to Congress’s express coverage of pending actions subject to constitutional restraints.
+- *Plaut v. Spendthrift Farm* continues to protect completed private judgments. The 2012 ruling left this case pending.
+- *United States v. Klein* continues to forbid prescribing a judicial result under unchanged law.
+- *Robertson v. Seattle Audubon Society* permits a change of law that leaves application to the courts.
+- *Bank Markazi v. Peterson*, Parts I and II, supplies the requirement of independent application even in an identifiable dispute.
+- *National Association of Manufacturers v. Department of Defense* permits review of a preserved alternative within the question presented.
+- *Baldwin v. Reese* permits an argument supporting the same judgment without enlarging it.
+- *Eslin*, 183 U.S. 62, 64–66, permits ending sovereign consent while the suit is pending.
+- *Lynch v. United States* preserves the distinction between withdrawal of consent and extinguishment of substantive rights.
+- *Roeder v. Islamic Republic of Iran* applies to the change of a specific immunity condition while courts determine the operation of other law.
+- *Chamber of Commerce v. Reich* preserves prospective restraint of action beyond delegated authority subject to congressional displacement.
+- *Larson v. Domestic & Foreign Commerce Corp.* distinguishes restraint of unauthorized conduct from affirmative relief requiring disposition of the sovereign’s property.
+- *Department of the Army v. Blue Fox* requires examination of what the requested remedy would do.
+- *Block v. North Dakota* bars evasion through an officer suit. The Quiet Title Act remains exclusive for an adverse claimant.
+
+### Law After Decision
+
+A federal court hearing a statutory challenge to the Bradley Property acquisition that depends on §702 consent to undo federal trust title must apply §2(b) even if the action was pending when Congress acted. The court independently tests the constitutionality of the prohibition. The broader theory that §2(b) removes the subject from federal jurisdiction lacks a majority. Private litigation and a law foreclosing all judicial review of a constitutional claim fall outside this controversy. The grant concerns the bar to suit, leaving the independent effect of §2(a)’s ratification and the merits of the original acquisition outside the question decided.
+
+### Separate Writings
+
+**Justice Thomas, joined by Justices Breyer and Kagan, concurring in part and in the judgment.** Section 2(b) withdraws federal jurisdiction over this challenge. For Justices Thomas and Kagan that conclusion is sufficient, and they reserve the consent question. Justice Breyer accepts both grounds. *Arbaugh* requires a clear indication that Congress restricted judicial power. *Reed Elsevier* illustrates a mandatory filing condition and *Hamer* distinguishes a binding procedural rule from a jurisdictional limit. A direction to dismiss, standing alone, would be insufficient. Here the ban overrides other law and covers both filing and maintenance in federal court at every stage. A litigant can take no procedural step to cure it. Section 702 supplies no independent jurisdiction. A change of defendant or theory leaves this action subject to the same exclusion.
+
+The restriction also governs future suits. It operates whatever the answer under the acquisition statute. The judges still determine the land covered, the action’s relation to it and the constitutionality of the exclusion. *Robertson* permits substitution of a genuine legal rule. A jurisdictional label could not save a direction to decide the merits under unchanged law.
+
+Justice Breyer also explains why the two provisions belong together. Section 2(a) confirms the trust status of the land and ratifies the acquisition. The continuing exclusion in §2(b) gives that arrangement practical security beyond terminating an identifiable suit. A merely nominal prospect of future application could disguise a legislative decision. Here the continuing protection of the trust gives the rule independent work. This use of §2(a) assumes no finding about the Band in 1934 and does not depend on ratification alone defeating the claim.
+
+Justice Sotomayor agrees with the dissent’s objection to using a purported withdrawal of jurisdiction simply to decide a pending case. Her 2012 dissent distinguished divestiture of existing federal trust title from an injunction against a nuisance that leaves title intact. She accepts the Court’s 2012 construction as the starting point here. The subsequent Act withdraws the permission on which the demand for divestiture depends. In her view that genuine change answers the objection she and Justice Roberts raised in *Bank Markazi* to legal conditions that merely describe a predetermined result.
+
+**Justice Kennedy, joined by Justice Roberts, dissenting.** The unique parcel identifies the dispute already in court. Once the court recognizes it, dismissal follows. In *Robertson* a court still had to determine compliance with the new timber rules. In *Roeder* an independent bar to relief remained for adjudication. Even under *Bank Markazi*, a court could withhold the fund because of competing property rights. The possibility of future filings supplies no comparable task in this pending action. Every court must decide whether a restriction on its authority is valid. That inquiry alone cannot transform a legislated disposition into a law for judicial application. Congress can defeat a claim through mandatory dismissal as effectively as through a prescribed finding.
+
+Congress could withdraw consent. *Reich* shows why closing a forum and withdrawing consent remain distinct. Section 2(b) addresses the federal forum in the same terms regardless of defendant. In the dissent’s view, inferring withdrawal solely from that disputed prohibition would validate any directed dismissal of a suit against the Government. The reach of *Larson* would matter upon an actual withdrawal. Without one, the earlier §702 decision governs even given the relief sought. The dissent would reverse as to this pending case and remand for consideration of §2(a) before any remaining question of acquisition authority.
+
+### Procedure After Action
+
+The dismissal stands. The action ends without a remand or a judgment on the validity of the original acquisition. The United States continues to hold the property in trust for the Band.
