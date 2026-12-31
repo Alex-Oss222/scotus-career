@@ -1,11 +1,5 @@
 # OT2018 case index
 
-**+ = one of the 32 expressly listed simulated grants.** For those entries, the docket shown is the lower court’s own docket; it is not a historical Supreme Court identifier. Stone approval status is stated separately in Section II.
-
-105 matters: 105 MERITS; 7 chunks (15 matters each). Listed applications and petition-stage events: none. The supplied list controls membership and same-day order. Consolidated companions count once.
-
-Historical decision-calendar dates apply to cases without +. Dates for + entries come from the supplied case list. Nos. 26, 46, 103, 104 and 105 have assigned merits dates drawn from the OT2018 decision calendar. Nos. 103–105 close the term on June 27, 2019, after all previously scheduled matters, and assume expedited review. Their order on that date does not itself establish when a ruling becomes effective.
-
 | No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
 |---:|---|---|---|---|---|---|---|
 | 1 | OT_2018CHUNK1 | Mount Lemmon Fire District v. Guido | 17-587 | 2018-11-06 | Merits decision | MERITS | Employment law · ADEA employee minimum for political subdivisions |
