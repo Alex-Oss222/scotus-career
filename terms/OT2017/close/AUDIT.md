@@ -12,7 +12,7 @@ The Standing State candidate identifies both gaps. Sections 4, 6 and 7 of the St
 
 ## Inventory and effective dates
 
-The term checker found no errors. The seven possible history references are fragments of links to statutory or regulatory headings. All seven resolve. The lineage fields in all 85 Decision Records and three Admitted Source Records match their respective types. Repository history verification remains with the operator.
+The term checker passed with repository history reserved to the operator. All seven strings flagged as possible history references are parts of links to statutory or regulatory headings. Each resolves to its target in the candidate Holdings register. The ledger matches the case, event, result and lineage fields of all 85 Decision Records and three Admitted Source Records.
 
 - The 85 inventory rows match the manifest, Decision Records, Render Inputs, published chronology tables and entries by event, docket and date. The seven chunks contain 8, 14, 12, 14, 11, 12 and 14 events on 37 dates from October 24, 2017 through June 28, 2018.
 - The ledger and continuity note cover all 88 Records in effective order. On March 5 and May 29, decisions in different chunks used the same law entering that day.
@@ -25,7 +25,7 @@ All events had a quorum. Nine Justices decided 82 matters. Justice Kagan took no
 
 ### Accepted leftover barred from resolution
 
-The counted totals stated before opinion assignments in the Records and any balance they imply under Engine §8 are excluded from recount and editing in every Record, Render Input and published entry. No assignment is reopened. This accepted leftover does not prevent a close commit.
+The totals stated in the Records before each opinion assignment and any balance they imply under Engine §8 are an accepted leftover barred from resolution. They were neither recounted nor edited in any Record, Render Input or published entry. No opinion assignment was reopened. This finding does not prevent the close commit.
 
 ## Controlling law and continuity
 
