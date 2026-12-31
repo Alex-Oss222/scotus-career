@@ -1,0 +1,24 @@
+## 16. Class v. United States
+
+February 21, 2018 · 16-424 · Reconciled commitments
+
+All eight reverse and remand for direct review of both constitutional objections. The historical majority applied Menna, Blackledge and Broce to let each proceed and rejected the asserted waiver. Here Bishop/Stokes I, February 5, 1996, has already applied those authorities to a statute-of-conviction challenge outside double jeopardy or vindictive prosecution, without a written reservation. Its rule turns on constitutional power to punish the admitted conduct on the existing record. No dependence on a facial label or jurisdictional defect. The historical dissenting lineup establishes opposition to the reversal. The comparator does not separately describe each dissenter's treatment of the colloquy. Evaluate that alternative independently.
+
+Class accepts possession of three firearms in the Jeep at the Capitol Grounds lot. His Second Amendment theory tests legislative power over that possession on the available record, without adding a finding about locking. His notice challenge tests the law's geographic warning even accepting his location. Neither can contradict admissions, reopen factfinding or obtain reversal here on the merits. The absence of a conditional plea matters for otherwise relinquished objections. Rule 11(a)(2) provides consensual written reservation and withdrawal on success, neither of which follows from preservation by nature.
+
+The later warning about surrendering conviction appeals and affirmative response are substantial contrary evidence. But the judge described the supposed effect of an agreement that addressed trial, specified sentencing appeals, collateral proceedings and forfeiture separately. Its signed-addition clause was unsatisfied. Understanding that description after a qualified warning does not independently manifest intentional abandonment. Rule 11(b)(1)(N) explains agreed terms. Neither silence about the mistake nor failure to obtain a reservation forfeits objections already decided below. No challenge to plea validity or categorical exclusion of oral waiver elsewhere.
+
+**Historical departure:** Kennedy joined the historical dissent opposing review after this unconditional plea. Here he expressly joined Bishop I, allowing an existing-record attack on the constitutional power to criminalize admitted conduct despite no Rule 11(a)(2) reservation. Treating these two objections as inherently lost would cut that holding back to the Commerce Clause without a difference in the effect of the admissions. His Ruiz dissent join favors enforcing genuine limited waivers, but his Olano join requires an intentional surrender. The judge's misdescription supplied no independent choice. He reverses on both.
+
+**Historical departure:** Thomas also joined the historical dissent opposing reversal. His own Bishop I join supplies an intervening controlling distinction between admitted facts and legal power absent from the historical setting. Broce finality and his Bousley dissent's objection to reconstruction remain fully protected because neither appeal permits trying new facts. His Mezzanatto opinion enforces a waiver actually agreed to within its scope. Neither the terms nor assent to their inaccurate description supplies one here. He reverses on both. As in Davila he would withhold assent from reliance on Committee commentary as interpretive authority. Text and Bishop suffice for a common opinion.
+
+The remaining overlapping Justices confirm both aspects of their historical result.
+
+- Ginsburg's Libretti position gives a hearing response weight when the bargain and advice reinforce one another. Here their divergence precludes that inference.
+- Breyer's Bishop join protects both pure legal objections. Mezzanatto protects bounded bargains. The 1983 note can confirm the question was reserved without doing interpretive work necessary to the holding.
+- Roberts's Puckett join favors correction below. Class presented both legal challenges and seeks no relief for an unpreserved colloquy violation.
+- Sotomayor applies Davila's whole-record approach to both warnings. The accused need not correct the judge's description to keep an unwaived legal appeal.
+- Kagan's Hamer approach separates a rule's operation from an attributed consequence. A mechanism for preserving additional issues does not extinguish issues already surviving.
+- Kruger has no comparator. Her Hamer and Kernan joins support separating source, actual terms and remedy. Bishop supplies the direct-review rule. Consistent with that method, she would enforce a proved abandonment but finds none in these answers.
+
+Preserve the conviction, plea and sentence pending appellate consideration. Kernan adds no collateral remedy. No separate writing needed on a rationale confined to these grounds.
