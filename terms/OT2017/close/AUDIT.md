@@ -1,21 +1,20 @@
 # October Term 2017 close audit
 
-**One open issue prevents publication of the three trackers.** All 85 scheduled Court events are complete. No case stopped. The outstanding issue concerns circuit coverage at the opening of October Term 2018.
+All 85 scheduled Court events are complete. No matter stopped. All thirteen circuits have a sitting Circuit Justice at the opening of October Term 2018.
 
 ## Circuit coverage at opening
 
-The October 1, 2018 roster has eight Justices in the order fixed by the Composition register. The Kennedy seat is vacant. The September 21, 2015 order covers eleven circuits through Justices still serving. Justice Kennedy retired on July 31, 2018. Justice Gorsuch takes the oath on October 6, and the order allotting him the Eighth and Tenth Circuits takes effect October 19.
+Eight Justices sit on October 1, 2018. The Kennedy seat is vacant. Under the [October 1 interim allotment order](../records/interim-circuit-allotments_admitted-institutional-event_2018-10-01.md), Chief Justice Stone-Zsela serves as Circuit Justice for the Eighth and Tenth Circuits from October 1 through October 18, 2018. The September 21, 2015 order continues to govern the other eleven circuits, including the Chief Justice’s District of Columbia, Fourth and Federal Circuits.
 
-**The missing authority is Chief Justice Stone-Zsela’s designation of a sitting Justice for each of the Eighth and Tenth Circuits for October 1–18, 2018.** Neither the Composition register nor an Admitted Source Record supplies the interim allotments. Under Composition rules 5 and 9–12, a circuit does not pass with a seat. Substitution on an individual application under Engine §10 could not establish either general allotment.
-
-The Standing State candidate identifies both vacancies in circuit coverage. Sections 4, 6 and 7 of its template require a valid allotment for every circuit at opening before coordinated publication. The gap affects no scheduled October Term 2017 event.
+Justice Gorsuch takes the judicial oath on October 6. Under Composition rules 5, 9 and 10, a circuit assignment requires an order. His allotment of the Eighth and Tenth Circuits takes effect October 19.
 
 ## Calendar and public record
 
-The term checker passed. The seven apparent history references are fragments of statutory or regulatory headings. Each points to an existing Holdings heading. No actual commit reference requires resolution in the Records or close files. Repository history remains for the operator to verify.
+The term checker passed with repository history queries disabled. The seven apparent history references are fragments of statutory or regulatory headings. Each points to an existing Holdings heading. No actual commit reference requires resolution in the Records or close files. Repository history remains for the operator to verify.
 
 - The 85 inventory rows reconcile by caption, docket, chunk and date with the manifest, Decision Records, Render Inputs, published chronology tables and individual entries. The chunks contain 8, 14, 12, 14, 11, 12 and 14 events on 37 decision dates from October 24, 2017 through June 28, 2018. On March 5 and May 29 the events in adjoining chunks share the same beginning-of-day law.
-- The ledger reproduces the opening fields of all 88 Records in effective order. The Term Continuity Note carries the same results. The three additional dates concern *United States v. Microsoft Corp.* The March 23 enactment, the March 30 replacement warrant and motion, and the April 3 response are source admissions. The response confirms service without establishing a more precise service date. None adds a Court vote.
+- The ledger reproduces the opening fields of the 88 Records effective through June 28 in chronological order. The Term Continuity Note carries the same results. The three additional dates concern *United States v. Microsoft Corp.* The March 23 enactment, the March 30 replacement warrant and motion, and the April 3 response are source admissions. The response confirms service without establishing a more precise service date. None adds a Court vote.
+- The manifest lists the 89th Record separately. The October 1 Admitted Source Record supplies the two interim allotments in the opening Standing State for October Term 2018. The order carries no Court vote and leaves substantive law and the June 28 cutoff unchanged.
 - The seven runtime splits are current. Each Decision Record supplies its eleven public blocks once, in order and unchanged, to the proper Render Input. The published entries preserve the dispositions, scope of agreement, separate positions, mandates and next proceedings. The continuity and neutral projections carry the operative law, separate writings and procedural directions.
 
 ## Participation and authority
@@ -47,4 +46,4 @@ Holdings preserves the opening questions and records later treatment in 24 exist
 
 The referral practice carries forward unchanged. The 47 distinct opening docket entries comprise twelve unscheduled matters, two original proceedings before Special Masters, the separate *Wilson* petition in No. 17-5562 and 32 grants matching the October Term 2018 inventory. The Court retains jurisdiction in *Texas v. New Mexico and Colorado* and *Florida v. Georgia*. The two *Hernandez v. Sessions* cases involve different judgments and circuits. Completed writs and lower-court remands add no pending case here.
 
-READY FOR CLOSE COMMIT: NO
+READY FOR CLOSE COMMIT: YES

@@ -32,7 +32,7 @@ Eight Justices sit at the opening of the Term. The Kennedy seat is vacant.
 
 ## 2. Current Circuit Allotments
 
-The September 21, 2015 order governs the eleven circuits allotted to sitting Justices. The Composition register identifies no interim Circuit Justice for the Eighth or Tenth Circuit at the opening of the Term.
+The interim order covers the Eighth and Tenth Circuits through October 18, 2018. The September 21, 2015 order remains in force for the other eleven circuits.
 
 | Circuit | Allotted Justice | Effective date | Source |
 |---|---|---|---|
@@ -44,9 +44,9 @@ The September 21, 2015 order governs the eleven circuits allotted to sitting Jus
 | Fifth Circuit | Clarence Thomas, Associate Justice | September 21, 2015 | September 21 allotment order. |
 | Sixth Circuit | Elena Kagan, Associate Justice | September 21, 2015 | September 21 allotment order. |
 | Seventh Circuit | John G. Roberts Jr., Associate Justice | September 21, 2015 | September 21 allotment order. |
-| Eighth Circuit | No interim allotment recorded | — | Composition register, September 21, 2015 order and Kennedy’s retirement on July 31, 2018. |
+| Eighth Circuit | Alex-Lamar Stone-Zsela, Chief Justice | October 1, 2018 | Admitted Source Record, interim allotment order of October 1, 2018. |
 | Ninth Circuit | Leondra R. Kruger, Associate Justice | September 21, 2015 | September 21 allotment order. |
-| Tenth Circuit | No interim allotment recorded | — | Composition register, September 21, 2015 order and Kennedy’s retirement on July 31, 2018. |
+| Tenth Circuit | Alex-Lamar Stone-Zsela, Chief Justice | October 1, 2018 | Admitted Source Record, interim allotment order of October 1, 2018. |
 | Eleventh Circuit | Clarence Thomas, Associate Justice | September 21, 2015 | September 21 allotment order. |
 | Federal Circuit | Alex-Lamar Stone-Zsela, Chief Justice | September 21, 2015 | September 21 allotment order. |
 
