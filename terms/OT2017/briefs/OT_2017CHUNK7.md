@@ -2,7 +2,7 @@
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 71. Currier v. Virginia
+## 72. Currier v. Virginia
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -100,7 +100,7 @@ Affirm on consent or assume preclusion survives and address Virginia’s preserv
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 72. Ortiz v. United States
+## 73. Ortiz v. United States
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -220,7 +220,7 @@ Dismiss if this is constitutionally original review beyond the Court’s allocat
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 73. WesternGeco LLC v. ION Geophysical Corp.
+## 74. WesternGeco LLC v. ION Geophysical Corp.
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -320,7 +320,7 @@ Allow proved consequences of covered domestic supply without condemning foreign 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 74. Carpenter v. United States
+## 75. Carpenter v. United States
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -441,7 +441,7 @@ Assess the series and decide whether separate evaluation of the shorter return m
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 75. Abbott v. Perez
+## 76. Abbott v. Perez
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -548,7 +548,7 @@ Dismiss both appeals if the panel has yet to restrain the use of either map. If 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 76. Ohio v. American Express Co.
+## 77. Ohio v. American Express Co.
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -645,7 +645,7 @@ Affirm if an integrated transaction measure is indispensable and competitive har
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 77. Hernandez v. Sessions +
+## 78. Hernandez v. Sessions +
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -764,7 +764,7 @@ Dissolve if no live class or lawful route exists. Uphold risk-sensitive consider
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 78. National Institute of Family and Life Advocates v. Becerra
+## 79. National Institute of Family and Life Advocates v. Becerra
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -886,7 +886,7 @@ A court could credit the treatment or service connection, or hold the licensed s
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 79. Trump v. Hawaii
+## 80. Trump v. Hawaii
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -1008,7 +1008,7 @@ Resolve standing and reviewability before merits. Dismiss claims outside judicia
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 80. Janus v. American Federation of State, County, and Municipal Employees, Council 31
+## 81. Janus v. American Federation of State, County, and Municipal Employees, Council 31
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -1103,7 +1103,7 @@ Dismiss without reaching the merits only if the employees lacked an independentl
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 81. Florida v. Georgia
+## 82. Florida v. Georgia
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -1198,7 +1198,7 @@ Adopt the Report if the evidence forecloses useful relief or supports a disposit
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 82. Sause v. Bauer
+## 83. Sause v. Bauer
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -1290,7 +1290,7 @@ Affirm for either defendant if a necessary allegation is missing or if the prope
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 83. Sexton v. Beaudreaux
+## 84. Sexton v. Beaudreaux
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 
@@ -1383,7 +1383,7 @@ Reverse if a fair-minded state court could reject either Strickland element. Uph
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 84. North Carolina v. Covington
+## 85. North Carolina v. Covington
 
 **OT_2017CHUNK7 · OT2017 · MERITS**
 

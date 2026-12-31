@@ -2,7 +2,7 @@
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 34. Oil States Energy Services, LLC v. Greene’s Energy Group, LLC
+## 35. Oil States Energy Services, LLC v. Greene’s Energy Group, LLC
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -102,7 +102,7 @@ Affirm if issuing and correcting this exclusion are part of the same public func
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 35. SAS Institute Inc. v. Iancu
+## 36. SAS Institute Inc. v. Iancu
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -201,7 +201,7 @@ Reject review if relief requires reconsidering the threshold showing. If reviewa
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 36. Jesner v. Arab Bank, PLC
+## 37. Jesner v. Arab Bank, PLC
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -300,7 +300,7 @@ Affirm by declining judicial recognition against foreign corporations as a class
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 37. Larios-Reyes v. Lynch +
+## 38. Larios-Reyes v. Lynch +
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -402,7 +402,7 @@ Affirm if the generic offense always requires gratification or the State demonst
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 38. Murphy v. National Collegiate Athletic Association
+## 39. Murphy v. National Collegiate Athletic Association
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -524,7 +524,7 @@ A construction excluding this repeal must answer both authorization and licensin
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 39. Dahda v. United States
+## 40. Dahda v. United States
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -624,7 +624,7 @@ Affirm if the local authorization is complete without the additional sentence, o
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 40. McCoy v. Louisiana
+## 41. McCoy v. Louisiana
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -724,7 +724,7 @@ If counsel admitted only a subsidiary fact consistent with the chosen defense, *
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 41. Byrd v. United States
+## 42. Byrd v. United States
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -825,7 +825,7 @@ Affirm if the established record independently resolves admission on an availabl
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 42. United States v. Sanchez-Gomez
+## 43. United States v. Sanchez-Gomez
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -925,7 +925,7 @@ If neither representative treatment nor personal recurrence saves these claims, 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 43. Epic Systems Corp. v. Lewis
+## 44. Epic Systems Corp. v. Lewis
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -1052,7 +1052,7 @@ A court treating §1 as included may sustain both employees’ judgments on the 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 44. Upper Skagit Indian Tribe v. Lundgren
+## 45. Upper Skagit Indian Tribe v. Lundgren
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -1153,7 +1153,7 @@ Affirm on a properly reachable historical limit if it governs this parcel and pr
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 45. Ramirez v. Brown +
+## 46. Ramirez v. Brown +
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -1275,7 +1275,7 @@ If review is barred, vacate for jurisdictional dismissal without reaching admiss
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 46. Collins v. Virginia
+## 47. Collins v. Virginia
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 
@@ -1376,7 +1376,7 @@ Affirm if the bay lies outside protected domestic space and the vehicle exceptio
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 47. Lagos v. United States
+## 48. Lagos v. United States
 
 **OT_2017CHUNK4 · OT2017 · MERITS**
 

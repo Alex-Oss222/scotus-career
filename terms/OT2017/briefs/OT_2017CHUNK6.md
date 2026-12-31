@@ -2,7 +2,7 @@
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 59. Animal Science Products, Inc. v. Hebei Welcome Pharmaceutical Co.
+## 60. Animal Science Products, Inc. v. Hebei Welcome Pharmaceutical Co.
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -99,7 +99,7 @@ Affirm if the panel could treat the Ministry’s reasonable account as dispositi
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 60. Minnesota Voters Alliance v. Mansky
+## 61. Minnesota Voters Alliance v. Mansky
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -195,7 +195,7 @@ Affirm if the State’s observer standard reasonably confines the ban or plainti
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 61. Graham v. R.J. Reynolds Tobacco Co. +
+## 62. Graham v. R.J. Reynolds Tobacco Co. +
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -298,7 +298,7 @@ Affirm if the statutory scheme regulates a continuing market without protecting 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 62. Rosales-Mireles v. United States
+## 63. Rosales-Mireles v. United States
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -394,7 +394,7 @@ Affirm if the judgment reflects a permissible exercise of discretion despite the
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 63. Chavez-Meza v. United States
+## 64. Chavez-Meza v. United States
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -490,7 +490,7 @@ Affirm either by deciding the statutory duty or by assuming a contextual duty an
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 64. Lozman v. City of Riviera Beach
+## 65. Lozman v. City of Riviera Beach
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -586,7 +586,7 @@ Affirm on an independently sufficient preserved ground or adopt a probable-cause
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 65. Gill v. Whitford
+## 66. Gill v. Whitford
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -682,7 +682,7 @@ Failure to establish standing after a fair opportunity to present proof calls fo
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 66. Benisek v. Lamone
+## 67. Benisek v. Lamone
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -777,7 +777,7 @@ Vacate for application of *Kidd* if the errors in the merits analysis affected a
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 67. Wisconsin Central Ltd. v. United States
+## 68. Wisconsin Central Ltd. v. United States
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -872,7 +872,7 @@ Affirm if the liquid equity or the exercise mechanism qualifies as money under t
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 68. Lucia v. Securities and Exchange Commission
+## 69. Lucia v. Securities and Exchange Commission
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -966,7 +966,7 @@ An employee classification needs a material distinction from *Landry* concerning
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 69. Pereira v. Sessions
+## 70. Pereira v. Sessions
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 
@@ -1060,7 +1060,7 @@ Affirm if the reference identifies the type of paper independently of scheduling
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 70. South Dakota v. Wayfair, Inc.
+## 71. South Dakota v. Wayfair, Inc.
 
 **OT_2017CHUNK6 · OT2017 · MERITS**
 

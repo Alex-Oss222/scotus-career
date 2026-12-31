@@ -2,7 +2,7 @@
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 48. SEC v. Collyard +
+## 49. SEC v. Collyard +
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -96,7 +96,7 @@ Affirm on the character of the actual restraint or reverse as to the injunction 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 49. Lamar, Archer & Cofrin, LLP v. Appling
+## 50. Lamar, Archer & Cofrin, LLP v. Appling
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -193,7 +193,7 @@ Affirmance on a direct relationship to overall financial status would preserve t
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 50. Hughes v. United States
+## 51. Hughes v. United States
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -291,7 +291,7 @@ Affirm if the full record establishes only a legality check. Reverse for discret
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 51. Koons v. United States
+## 52. Koons v. United States
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -393,7 +393,7 @@ Affirm if the initial ranges served only to identify the controlling minima and 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 52. Masterpiece Cakeshop, Ltd. v. Colorado Civil Rights Commission
+## 53. Masterpiece Cakeshop, Ltd. v. Colorado Civil Rights Commission
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -514,7 +514,7 @@ Affirm if neither compelled expression nor nonneutral treatment is shown. If thi
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 53. Azar v. Garza
+## 54. Azar v. Garza
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -608,7 +608,7 @@ Leave the appellate order in place if the equities do not justify vacatur. Alter
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 54. Fratello v. Archdiocese of New York +
+## 55. Fratello v. Archdiocese of New York +
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -702,7 +702,7 @@ Affirm if the undisputed delegation and its exercise establish religious leaders
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 55. Sveen v. Melin
+## 56. Sveen v. Melin
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -797,7 +797,7 @@ Reverse and remand if the change is insubstantial or if a substantial adjustment
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 56. Husted v. A. Philip Randolph Institute
+## 57. Husted v. A. Philip Randolph Institute
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -892,7 +892,7 @@ Reverse the trigger ruling if Congress protected the complete sequence without p
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 57. China Agritech, Inc. v. Resh
+## 58. China Agritech, Inc. v. Resh
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 
@@ -987,7 +987,7 @@ Affirm to allow ordinary certification proceedings if personal timeliness suffic
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 58. Washington v. United States
+## 59. Washington v. United States
 
 **OT_2017CHUNK5 · OT2017 · MERITS**
 

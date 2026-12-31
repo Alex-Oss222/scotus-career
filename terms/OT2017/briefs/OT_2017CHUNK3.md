@@ -2,7 +2,7 @@
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 22. U.S. Bank N.A. v. Village at Lakeridge, LLC
+## 23. U.S. Bank N.A. v. Village at Lakeridge, LLC
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -101,7 +101,7 @@ If the designation merely rejected an amendable plan, the circuit lacked final-o
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 23. Seaside Farm, Inc. v. United States +
+## 24. Seaside Farm, Inc. v. United States +
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -203,7 +203,7 @@ Affirm if the claim requires deciding how prominently to identify unaffected sou
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 24. Cyan, Inc. v. Beaver County Employees Retirement Fund
+## 25. Cyan, Inc. v. Beaver County Employees Retirement Fund
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -304,7 +304,7 @@ Dismiss review if the proceeding lacks independent finality or a reviewable fede
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 25. Ayestas v. Davis
+## 26. Ayestas v. Davis
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -427,7 +427,7 @@ If administrative, vacate the exercise of appellate jurisdiction and require dis
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 26. Marinello v. United States
+## 27. Marinello v. United States
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -529,7 +529,7 @@ Affirm if corrupt interference with routine tax functions suffices. A strict pen
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 27. Hall v. Hall
+## 28. Hall v. Hall
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -630,7 +630,7 @@ If the actions remain distinct for appeal, reverse and hear the timely represent
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 28. Encino Motorcars, LLC v. Navarro
+## 29. Encino Motorcars, LLC v. Navarro
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -734,7 +734,7 @@ The Court can dismiss the writ without disturbing the first mandate. If the iden
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 29. Kisela v. Hughes
+## 30. Kisela v. Hughes
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -855,7 +855,7 @@ Restore judgment if the shot was reasonable even on Hughes’s account, or if th
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 30. Wollschlaeger v. Governor, State of Florida +
+## 31. Wollschlaeger v. Governor, State of Florida +
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -984,7 +984,7 @@ Under §1983, *Ex parte Young* and Rule 65(d), relief runs against officials res
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 31. Sessions v. Dimaya
+## 32. Sessions v. Dimaya
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -1086,7 +1086,7 @@ A statutory disposition would be sufficient if the offense failed *Rodriguez-Cas
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 32. Wilson v. Sellers
+## 33. Wilson v. Sellers
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 
@@ -1186,7 +1186,7 @@ Reverse and remand if the court of appeals used a materially incorrect rule. Evi
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 33. United States v. Microsoft Corp.
+## 34. United States v. Microsoft Corp.
 
 **OT_2017CHUNK3 · OT2017 · MERITS**
 

@@ -2,7 +2,139 @@
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 1. Kernan v. Cuero
+## 1. Trump v. International Refugee Assistance Project / Trump v. Hawaii
+
+**OT_2017CHUNK1 · OT2017 · MERITS**
+
+# SECTION I: NEUTRAL MODELING PACKET
+
+## A. CASE, RECORD, AND POSTURE
+
+* **Case Name:** Trump v. International Refugee Assistance Project, consolidated with Trump v. Hawaii
+* **Citation or Docket:** 16-1436; 16-1540
+* **October Term:** 2017
+* **Entry Stage and Event:** MERITS · Disposition on the papers of the two writs granted June 26, 2017.
+* **Simulated Event Date:** 2017-10-24 (supplied).
+* **Question Presented:** Do the writs still present a live controversy after the challenged provisions of Executive Order 13780 expired or were replaced, and, if not, should the judgments of the courts of appeals be vacated?
+* **Question Granted:** On June 26 the Court granted review in both, consolidated them with separate records and judgments, and directed expedited briefing on justiciability and the proper scope of preliminary relief, including the plaintiffs’ continuing stakes, implementation and expiration by provision, and relief still available. This event decides justiciability and the disposition of the judgments below.
+* **Court and Judgment Under Review:** The Fourth Circuit (857 F.3d 554, May 25, 2017) sustained Maryland’s nationwide preliminary injunction against §2(c) on Establishment Clause grounds. The Ninth Circuit (859 F.3d 741, June 12, 2017) sustained Hawaii’s restraints on §§2(c), 6(a) and 6(b) on statutory grounds and removed protection against internal reviews.
+* **Relief Requested:** The Government asks that both proceedings be dismissed as moot and both judgments vacated. The plaintiffs dispute mootness and oppose vacatur.
+* **Material Record:** On June 26 the Court stayed the §2(c) restraints except as to persons in a live visa or entry matter whom IRAP or HIAS actually assisted, accepted University of Hawaii students, and Dr. Elshikh’s mother-in-law, and stayed the §§6(a) and 6(b) restraints in full. Section 2(c)’s 90-day suspension expired September 24. The same day Presidential Proclamation 9645 followed the completed review and imposed conditional restrictions without a fixed end date on nationals of Chad, Iran, Libya, North Korea, Somalia, Syria, Venezuela and Yemen. Five of the original six countries remain covered. The fiscal 2017 limit under §6(b) ended with the fiscal year on September 30. The 120-day refugee pause under §6(a) expired October 24.
+* **Record Status and Support:** Both records are preliminary. No final judgment has been entered in either case. Argument set for the first sitting was removed from the calendar September 25, and the parties filed letter submissions on October 5 on the effect of the Proclamation and of expiration.
+* **Threshold, Preservation, and Vehicle Matters:** Each provision, each writ and each judgment requires separate attention. Mootness and vacatur are separate determinations.
+* **Intervening Proceedings:** Challenges to Proclamation 9645 proceed separately in the district courts. Its validity is not before the Court in these writs.
+* **Relevant Dates:** Grants and stay order June 26. Implementation June 29. Expirations September 24, September 30 and October 24.
+* **Participation Matter:** No case-specific simulated disqualification identified.
+
+## B. LAW ENTERING THE CASE
+
+* **Current Through:** Immediately before 2017-10-24. Adopted subject registers through June 26, 2017.
+* **Earlier Same-Term Decisions:** First listed matter.
+
+### Issue 1: Whether a controversy remains
+
+* **Controlling Simulated Law:** Article III requires a live controversy at every stage. The June 26 order applied *Already v. Nike* to voluntary cessation and stated that individual satisfaction and expiration present different questions. *Church of Scientology of California v. United States* permits decision while even partial relief remains.
+* **Material Other Authority:** *Burke v. Barnes*, 479 U.S. 361 (1987), treats a challenge to an expired measure as moot.
+* **Open Point:** Can anything under the expired provisions still operate against a person protected by the June 26 limits? Is the replacement policy the same conduct or a distinct one to be tested separately?
+
+### Issue 2: The judgments below
+
+* **Controlling Simulated Law:** 28 U.S.C. §2106 and *United States v. Munsingwear, Inc.*, 340 U.S. 36 (1950), give equitable authority, not an automatic rule. *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* (1994) dismissed and denied vacatur after a consensual settlement. *al-Marri v. Spagone* (2009) vacated where the Government’s own transfer prevented review. *Camreta v. Greene* (2011) vacated the adverse ruling where events outside the petitioner’s control prevented review. *Brewer v. Arizona Dream Act Coalition* (2016) vacated the judgment in a superseded preliminary-injunction appeal.
+* **Open Point:** Has the Government, which set the duration of the restrictions and issued their replacement, shown an equitable claim to vacatur? Does the preliminary posture matter?
+
+## C. DECISION-MATERIAL LITIGATION POSITIONS
+
+The Government contends that the original restrictions have ceased to operate, that the Proclamation rests on materially different findings and restrictions, and that challenges to it can proceed separately. It contends that temporary measures expired on the schedule fixed at the outset, while it diligently sought review.
+
+The plaintiffs contend that the administration has continued essentially the same policy through successive executive actions, that five of the original six countries remain subject to restrictions, that families remain separated, and that replacing a temporary restriction as review approaches could repeatedly evade review.
+
+## D. LAWFUL PATHS AND UNCERTAINTY
+
+Retain either writ if a concrete remnant of the expired provisions can still be remedied. Otherwise dismiss as moot, and separately either vacate the judgments and remand with directions to dismiss the challenges or leave the judgments in place. Each path reserves the validity of Proclamation 9645.
+
+## E. SOURCES
+
+* **Record:** [Docket 16-1436](https://www.supremecourt.gov/docket/docketfiles/html/public/16-1436.html) and [docket 16-1540](https://www.supremecourt.gov/docket/docketfiles/html/public/16-1540.html), predecision entries only. Executive Order 13780, 82 Fed. Reg. 13209. Presidential Memorandum of June 14, 82 Fed. Reg. 27965. Proclamation 9645, 82 Fed. Reg. 45161.
+* **Adopted law:** The June 26, 2017 Decision Record in these dockets and the earlier decisions named above.
+
+# SECTION II: STONE POSITION SUPPLEMENT
+
+## A. STATUS
+
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 31, 2026.
+* **Current-Through Baseline:** Adopted law through June 26, 2017. Record and law available immediately before 2017-10-24.
+* **Conditions:** Before dismissing, confirm that the original restrictions cannot resume against individuals who remained protected under the June 26 limits, giving particular attention to the Court’s treatment of the June 14 memorandum.
+
+## B. JUDGMENT AND REMEDY
+
+* **Stone's Controlled Judgment or Disposition:** The challenges to the preliminary restraints upon enforcement of Executive Order 13780 are dismissed as moot. The applications for vacatur are denied.
+* **Stone's Remedy and Remand Position:** The judgments below remain undisturbed within their existing preliminary scope. Nothing in this disposition expresses approval or disapproval of their reasoning, determines the validity of Presidential Proclamation 9645, or forecloses properly presented challenges to continuing governmental conduct.
+* **Remedial Reach:** Both Supreme Court proceedings and both applications for vacatur.
+* **Practical Relief:** Neither appellate judgment receives this Court’s endorsement.
+
+## C. ISSUE POSITIONS
+
+### Issue 1: Whether a controversy remains
+
+* **Question Stone Resolves:** Whether the Court may still decide the legality of the expired restrictions.
+* **Stone's Proposed Holding:** The expiration of the challenged provisions deprives this Court of authority to resolve their underlying statutory and constitutional validity.
+
+### Issue 2: The judgments below
+
+* **Question Stone Resolves:** Whether expiration entitles the Government to vacatur.
+* **Stone's Proposed Holding:** Expiration does not, by itself, establish an equitable entitlement to vacatur. The administration has failed to establish sufficient equitable grounds to eliminate the appellate judgments.
+* **Essential Reasoning and Record Application:** The executive branch exercised substantial control over the expiration and replacement of its own challenged policy. *Brewer* involved a preliminary injunction superseded through ordinary judicial adjudication. *al-Marri* supports examining who caused the loss of review and who would benefit from vacatur.
+* **Strongest Objection and Answer:** The restrictions carried expiration dates from the start, the Government diligently pursued review, and unreviewed judgments could constrain future presidential action. Expiration alone decides nothing about vacatur, and the judgments stand only within their preliminary scope.
+* **Boundary or Reserved Question:** The validity of Proclamation 9645. Make no finding that the administration deliberately manipulated judicial proceedings without sufficient evidence.
+
+## D. DIRECTED DISPOSITION AND LINEUP
+
+The user directs this disposition, vote, authorship and set of joins for this matter. They are the Court’s action, decided October 24, 2017, with the Opinion of the Court by Chief Justice Stone-Zsela. Short form: *Trump v. IRAP* (2017).
+
+| Justice | Mootness | Vacatur | Writing |
+|---|---|---|---|
+| Stone-Zsela | Dismiss | Deny | Author of the Opinion of the Court |
+| Ginsburg | Dismiss | Deny | Joins fully |
+| Sotomayor | Dismiss | Deny | Joins fully |
+| Kagan | Dismiss | Deny | Joins fully |
+| Kruger | Dismiss | Deny | Joins fully |
+| Breyer | Dismiss | Grant | Author, concurring in part and dissenting in part |
+| Kennedy | Dismiss | Grant | Joins Breyer |
+| Roberts | Dismiss | Grant | Joins Breyer |
+| Thomas | Dismiss | Grant | Joins Breyer |
+
+STONE-ZSELA, C. J., delivered the opinion of the Court, in which GINSBURG, SOTOMAYOR, KAGAN and KRUGER, JJ., joined, and in which KENNEDY, THOMAS, BREYER and ROBERTS, JJ., joined as to Parts I and II. BREYER, J., filed an opinion concurring in part and dissenting in part, in which KENNEDY, THOMAS and ROBERTS, JJ., joined.
+
+| Part | Subject | Vote |
+|---|---|---|
+| I | Factual background and procedural history | 9–0 |
+| II | Article III, expiration and mootness | 9–0 |
+| III | Equitable authority and responsibility for lost review | 5–4 |
+| IV | Denial of vacatur and disposition of both writs | 5–4 |
+
+Grounds supplied for the joins. The Records control wherever a description of an earlier decision differs from them.
+
+* **Ginsburg:** The administration’s control over the challenged policy, its duration and its replacement weighs against vacatur, consistent with Ginsburg’s controlling Maryland explanation of June 26.
+* **Sotomayor:** Meaningful judicial protection requires that successive executive restrictions not frustrate review while also erasing unfavorable appellate precedent.
+* **Kagan:** Joins on a narrow opinion that distinguishes *Camreta* because the administration exercised substantial control over the circumstances producing mootness, and that expressly reserves the legality of the replacement proclamation.
+* **Kruger:** Joins an opinion that examines separately whether each restriction expired, whether any continuing injury remains, whether the Government established an equitable entitlement to vacatur and whether challenges to the successor proclamation remain available. Kruger does not accept a finding of deliberate manipulation without sufficient evidence.
+* **Breyer, with Kennedy, Thomas and Roberts:** The restrictions contained expiration periods from the start, the administration diligently pursued appellate review, expiration of a temporary security measure does not establish voluntary abandonment of litigation, and unreviewed appellate judgments could improperly constrain future presidential action. Breyer wrote for vacatur in *Brewer*.
+
+# SECTION III: HISTORICAL COMPARATOR SUPPLEMENT
+
+## A. MERITS COMPARATOR
+
+* **Historical Outcome and Vote:** Both judgments vacated and remanded with instructions to dismiss the challenges as moot, No. 16-1436 on October 10, 2017 and No. 16-1540 on October 24, 2017. Justice Sotomayor dissented from vacatur and would have dismissed the writs as improvidently granted.
+* **Historical Opinion Structure:** Two per curiam orders.
+* **Historical Holding:** Once the challenged provisions expired by their own terms, neither appeal presented a live case or controversy. No view on the merits.
+* **Historical Sources:** [Docket 16-1436](https://www.supremecourt.gov/docket/docketfiles/html/public/16-1436.html) and [docket 16-1540](https://www.supremecourt.gov/docket/docketfiles/html/public/16-1540.html).
+
+---
+
+# STONE PRE-VOTE CASE BRIEF
+
+## 2. Kernan v. Cuero
 
 **OT_2017CHUNK1 · OT2017 · MERITS**
 
@@ -28,7 +160,7 @@
 ## B. LAW ENTERING THE CASE
 
 * **Current Through:** Immediately before 2017-11-06. Adopted subject registers through June 26, 2017. March 21, 2007 is the cutoff for clearly established law on the plea claim.
-* **Earlier Same-Term Decisions:** First listed matter.
+* **Earlier Same-Term Decisions:** *Trump v. International Refugee Assistance Project* / *Trump v. Hawaii*, October 24, 2017, on mootness and vacatur after an entry order expired.
 
 ### Issue 1: Power to disturb the sentence after compliance
 
@@ -102,7 +234,7 @@ Dismiss if an independent and unalterable judgment forecloses relief. Otherwise 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 2. Dunn v. Madison
+## 3. Dunn v. Madison
 
 **OT_2017CHUNK1 · OT2017 · MERITS**
 
@@ -200,7 +332,7 @@ If §2254(d) applies and neither ground is satisfied, reverse on this applicatio
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 3. Hamer v. Neighborhood Housing Services of Chicago
+## 4. Hamer v. Neighborhood Housing Services of Chicago
 
 **OT_2017CHUNK1 · OT2017 · MERITS**
 
@@ -298,7 +430,7 @@ If the cap marks the boundary of statutory power, affirm despite reliance. If th
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 4. Avenue Capital Management II, L.P. v. Schaden +
+## 5. Avenue Capital Management II, L.P. v. Schaden +
 
 **OT_2017CHUNK1 · OT2017 · MERITS**
 
@@ -396,7 +528,7 @@ Affirm if the pleaded arrangement defeats the inference of dependence despite ac
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 5. In re United States
+## 6. In re United States
 
 **OT_2017CHUNK1 · OT2017 · MERITS**
 
@@ -497,7 +629,7 @@ Affirm the denial if the panel adequately considered the actual order and no cle
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 6. Tharpe v. Sellers
+## 7. Tharpe v. Sellers
 
 **OT_2017CHUNK1 · OT2017 · MERITS**
 
@@ -599,7 +731,7 @@ Affirm if even crediting the disputed account, an independent barrier places ref
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 7. Wood v. United States +
+## 8. Wood v. United States +
 
 **OT_2017CHUNK1 · OT2017 · MERITS**
 

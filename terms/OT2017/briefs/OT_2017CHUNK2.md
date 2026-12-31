@@ -2,7 +2,7 @@
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 8. West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc. +
+## 9. West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc. +
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -98,7 +98,7 @@ Affirm the remand if the alleged commission and execution of the deception conne
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 9. National Association of Manufacturers v. Department of Defense
+## 10. National Association of Manufacturers v. Department of Defense
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -195,7 +195,7 @@ Affirm if defining permit authority is equivalent to deciding permits, or indepe
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 10. Artis v. District of Columbia
+## 11. Artis v. District of Columbia
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -293,7 +293,7 @@ A grace period leaves these original deadlines running and the day-59 filing too
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 11. District of Columbia v. Wesby
+## 12. District of Columbia v. Wesby
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -416,7 +416,7 @@ Probable cause on the guests’ best supported account warrants judgment for pet
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 12. CNH Industrial N.V. v. Reese
+## 13. CNH Industrial N.V. v. Reese
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -511,7 +511,7 @@ Sustain the class judgment only if ordinary interpretation and any properly cons
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 13. Murphy v. Smith
+## 14. Murphy v. Smith
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -607,7 +607,7 @@ Affirm if the first sentence determines the prisoner’s payment and the second 
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 14. Rubin v. Islamic Republic of Iran
+## 15. Rubin v. Islamic Republic of Iran
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -703,7 +703,7 @@ Affirm if another exception is required. Reverse and remand if (g) independently
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 15. Class v. United States
+## 16. Class v. United States
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -801,7 +801,7 @@ Reverse as to each preserved constitutional objection that can succeed without u
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 16. Digital Realty Trust, Inc. v. Somers
+## 17. Digital Realty Trust, Inc. v. Somers
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -897,7 +897,7 @@ Reverse if the definition fixes who can sue and forecloses a contrary rule. Affi
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 17. Castro v. U.S. Department of Homeland Security +
+## 18. Castro v. U.S. Department of Homeland Security +
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -1020,7 +1020,7 @@ Determine which orders still impose redressable restraints. A jurisdictional rem
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 18. Patchak v. Zinke
+## 19. Patchak v. Zinke
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -1118,7 +1118,7 @@ Affirm if Congress withdrew consent to this statutory challenge, or more broadly
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 19. Jennings v. Rodriguez
+## 20. Jennings v. Rodriguez
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -1265,7 +1265,7 @@ Dismiss only claims actually channeled away. If the statutes sustain the injunct
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 20. Merit Management Group, LP v. FTI Consulting, Inc.
+## 21. Merit Management Group, LP v. FTI Consulting, Inc.
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
@@ -1361,7 +1361,7 @@ Affirm if the amended text still requires a covered connection to the particular
 
 # STONE PRE-VOTE CASE BRIEF
 
-## 21. Texas v. New Mexico and Colorado
+## 22. Texas v. New Mexico and Colorado
 
 **OT_2017CHUNK2 · OT2017 · MERITS**
 
