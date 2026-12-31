@@ -44571,7 +44571,7 @@ A consular officer or, where appropriate, the Customs and Border Protection Comm
 
 ##### What supports dissolution even for the identified families?
 
-**Authority of the judgment:** The Court unanimously rejected the statutory grounds, removed protection for Chad and set aside relief for all persons with a bona fide United States relationship. Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger vacated the injunction in full, 7–2. No rationale for withdrawing family protection controls under *Marks*. Stone-Zsela, Breyer, Kagan and Kruger required initial findings before assessing likely purpose. Kennedy, Thomas and Roberts accepted the security explanation and rejected likely targeting. Withholding a determination pending findings and accepting the security explanation on this record do not entail each other. The six-Justice rule for examining selection remains controlling.
+**Authority of the judgment:** The Court unanimously rejected the statutory grounds, removed protection for Chad and set aside the blanket restraint based on a bona fide United States relationship. Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger vacated the injunction in full, 7–2. No rationale for withdrawing family protection controls under *Marks*. Stone-Zsela, Breyer, Kagan and Kruger required initial findings before assessing likely purpose. Kennedy, Thomas and Roberts accepted the security explanation and rejected likely targeting. Withholding a determination pending findings and accepting the security explanation on this record do not entail each other. The six-Justice rule for examining selection remains controlling.
 
 **Operative remedy or transition:** The Court vacated the appellate judgment and injunction at entry of judgment. The December 4 stay expired and the appellate stay ended without reviving either restraint. All nine directed immediate transmission under Rule 45(3) and prompt return through the Ninth Circuit. On renewed application determine current exposure and make Rule 52(a)(2) findings for each restraint on likely success, imminent irreparable injury, the balance of harms and the public interest, including consequences for screening. Consider implementation evidence relevant to the constitutional claim.
 
@@ -60223,7 +60223,7 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Proposition-level authority:** Justice Sotomayor’s Part III, unanimous on these standards.
 
-**Material application:** Examine each application, order, provider, number, period and type of information. The May 2 application barely connected the numbers to the crimes. Matching periods and trial authentication cannot resolve whether it supported reasonable reliance. Information from June 7 cannot supply earlier support. No qualifying precedent appears.
+**Material application:** Examine each application, order, provider, number, period and type of information.
 
 **Treatment of earlier authority:** *Leon* and *Skinner* govern judicial reliance. *Davis* involved corroboration without making any particular corroboration indispensable. *Krull* and *Birchfield* govern legislative reliance and *Katzin* reliance on precedent.
 
@@ -60233,11 +60233,13 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Proposition-level authority:** Justice Sotomayor’s Part III on the return, joined by Stone-Zsela, Ginsburg, Kagan and Kruger.
 
+**Material application:** The May 2 application barely connected the numbers to the crimes. Matching periods and trial authentication cannot resolve whether it supported reasonable reliance. Information from June 7 cannot supply earlier support. No qualifying precedent appears.
+
 ##### If admission still turns on a search, what findings must be made?
 
 **Holding:** Carpenter met his initial showing. The court must identify each source, combine the actual returns without double counting and determine what history they disclosed. Review historical facts for clear error and constitutional justification independently.
 
-**Proposition-level authority:** Justice Sotomayor’s Part IV, joined by Ginsburg, Breyer, Kagan and Kruger.
+**Proposition-level authority:** Justice Sotomayor’s Part IV, joined by Ginsburg, Kagan and Kruger, and by Breyer if reliance fails.
 
 **Material application:** MetroPCS produced records spanning 127 of 152 requested days. Sprint’s two of seven requested roaming days may fill gaps within that period. Attribution and eight plotted calls near four robberies warrant inquiry but leave the pattern across the series unresolved. Discovery access and the larger collection tendered unsuccessfully on appeal cannot supply findings.
 
@@ -93774,7 +93776,7 @@ An independent §2 claimant bears the burden under the totality without having t
 
 **Material application:** Municipal, precinct and compactness reasons explained the master’s choices without a binding racial share. The federal injunction did not forbid unrelated legislative changes. The five restorations were unnecessary to cure federal injuries. The validity of mid-decade changes under article II, §§3 and 5 of the state constitution belongs in a proper separate proceeding.
 
-**Operative remedy or transition:** Use of the master sustained 8–1. Restorations of House 36, 37, 40 and 41 in Wake and 105 in Mecklenburg and changes dependent solely on them reversed 8–1. The February 6 stay limited to those changes expired. An independent challenge needs its own claimant and vehicle. No independent injury was shown even without resolving disputed residence.
+**Operative remedy or transition:** Use of the master sustained 8–1. Restorations of House 36, 37, 40 and 41 in Wake and 105 in Mecklenburg and changes dependent solely on them reversed 8–1. The February 6 stay limited to those changes expired.
 
 ##### How must the court test practical electoral opportunity?
 
@@ -93792,7 +93794,7 @@ An independent §2 claimant bears the burden under the totality without having t
 
 **Proposition-level authority:** Per curiam, Part XI A, joined by all except Thomas.
 
-**Material application:** The record establishes no clearance determination. Neither use at the primary nor incorporation in a judicial decree supplies clearance.
+**Material application:** The record establishes no clearance determination.
 
 **Treatment of earlier authority:** *Perry v. Perez* supplies the independent source and limits of interim judicial authority.
 
@@ -93802,7 +93804,7 @@ An independent §2 claimant bears the burden under the totality without having t
 
 **Proposition-level authority:** Per curiam, Part XI B, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
 
-**Material application:** To depart from legislative choices under *Perry* on a new constitutional or §2 objection, require likely success in the particular district. For §2 examine feasible compact capacity to elect including dependable crossover support, cohesion, usual defeat by opposing blocs and unequal local opportunity in the total circumstances. Avoid a feature facing a substantial §5 objection showing a reasonable probability of failed clearance. Assertion alone is insufficient and probability above one half is unnecessary.
+**Material application:** Neither use at the primary nor incorporation in a judicial decree supplies clearance. To depart from legislative choices under *Perry* on a new constitutional or §2 objection, require likely success in the particular district. For §2 examine feasible compact capacity to elect including dependable crossover support, cohesion, usual defeat by opposing blocs and unequal local opportunity in the total circumstances. Avoid a feature facing a substantial §5 objection showing a reasonable probability of failed clearance. Assertion alone is insufficient and probability above one half is unnecessary.
 
 **Treatment of earlier authority:** *Shelby County* leaves coverage operative. *Lopez* controls nonuse and the scope of submission. *Branch* requires deferring constitutional adjudication of a new plan unable to operate pending clearance while allowing enforcement of the existing judgment.
 
@@ -93812,7 +93814,7 @@ An independent §2 claimant bears the burden under the totality without having t
 
 **Proposition-level authority:** Per curiam, Part XII and mandate, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. Temporary limits carried 7–2. Preservation of May 8 nominations, prompt coordination, necessary comparison and lawful authority carried 8–1. Thomas opposed deciding the appeal on the papers throughout.
 
-**Material application:** Require specific evidence or reliable forecasts of work, time and consequences for voters, candidates, connected ballots and administration. Consider narrower effective alternatives. The scale of transfers alone does not establish actual disruption. Proximity to the election creates no presumption. Give timely lawful state action priority and a meaningful first opportunity to cure a genuinely new violation. Explain any need to proceed immediately and specify the terms and endpoint of interim relief.
+**Material application:** Require specific evidence or reliable forecasts of work, time and consequences for voters, candidates, connected ballots and administration. Consider narrower effective alternatives. The scale of transfers alone does not establish actual disruption. Proximity to the election creates no presumption. Give timely lawful state action priority and a meaningful first opportunity to cure a genuinely new violation. Explain any need to proceed immediately and specify the terms and endpoint of interim relief. In Wake and Mecklenburg, an independent challenge needs its own claimant and vehicle. No independent injury was shown even without resolving disputed residence.
 
 **Operative remedy or transition:** Immediate mandate. Coordinate at once with election officials, make prompt findings and retain jurisdiction for relief at the earliest lawful election. Keep the House 43 and 107 proceedings separate. Preserve supported findings and the rejection of defenses, determine classification district by district, restrain future use on proof and enter judgment for the State on failed or evenly balanced proof subject to necessary adjoining work.
 
