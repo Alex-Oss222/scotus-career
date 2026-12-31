@@ -1,6 +1,6 @@
 # OT2017 Full-Term Event Manifest
 
-The [case index](../case-list.md) schedules **85 open MERITS events** on 37 dates from 2017-10-24 through 2018-06-28. The seven chunks contain 8, 14, 12, 14, 11, 12 and 14 events. The No. column preserves inventory order. Consolidated matters count once. Every matter is properly before the Court at its scheduled event regardless of the date below.
+The [case index](../case-list.md) schedules **85 MERITS events (eight completed, 77 open)** on 37 dates from 2017-10-24 through 2018-06-28. The seven chunks contain 8, 14, 12, 14, 11, 12 and 14 events. The No. column preserves inventory order. Consolidated matters count once. Every matter is properly before the Court at its scheduled event regardless of the date below.
 
 All twelve captions ending in “ +” are included as granted matters under [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up). Each retains the lower court’s docket and the assigned event date. Reporter citations identify the judgments below. The two original proceedings remain MERITS events. Event types are scheduling labels only. They prescribe no form, participation, vote or result. A per curiam label carries no historical division.
 
@@ -13,14 +13,14 @@ Each event takes the law effective immediately before its event date. Apply earl
 
 | Event date | Chunk | Case or matter | Citation or docket | Matter type | Date status or event type | Status | No. | Area of law | Scheduled stage |
 |---|---|---|---|---|---|---|---|---|---|
-| 2017-10-24 | OT_2017CHUNK1 | Trump v. International Refugee Assistance Project / Trump v. Hawaii | 16-1436; 16-1540 | MERITS | Merits decision | Open | 1 | Immigration and federal courts, mootness and vacatur after an entry order expired | Joint disposition on the papers |
-| 2017-11-06 | OT_2017CHUNK1 | Kernan v. Cuero | 16-1468 | MERITS | Per curiam decision on the papers | Open | 2 | Federal habeas, specific performance of a plea agreement | On the papers |
-| 2017-11-06 | OT_2017CHUNK1 | Dunn v. Madison | 17-193 | MERITS | Per curiam decision on the papers | Open | 3 | Capital habeas, memory loss and competence for execution | On the papers |
-| 2017-11-08 | OT_2017CHUNK1 | Hamer v. Neighborhood Housing Services of Chicago | 16-658 | MERITS | Merits decision | Open | 4 | Federal appellate procedure, time limit on extensions | After argument |
-| 2017-12-05 | OT_2017CHUNK1 | Avenue Capital Management II, L.P. v. Schaden + | 15-1389 | MERITS | Merits decision | Open | 5 | Securities, managerial control of LLC investments | Granted for merits review |
-| 2017-12-20 | OT_2017CHUNK1 | In re United States | 17-801 | MERITS | Per curiam decision on the papers | Open | 6 | Administrative procedure, mandamus over DACA record production | Mandamus request or review of denial |
-| 2018-01-08 | OT_2017CHUNK1 | Tharpe v. Sellers | 17-6075 | MERITS | Per curiam decision on the papers | Open | 7 | Capital habeas, racial bias and certification of a reopening appeal | On the papers |
-| 2018-01-10 | OT_2017CHUNK1 | Wood v. United States + | 15-2106 | MERITS | Merits decision | Open | 8 | Federal tort claims, military training facilities and civilian safety | Granted for merits review |
+| 2017-10-24 | OT_2017CHUNK1 | Trump v. International Refugee Assistance Project / Trump v. Hawaii | 16-1436; 16-1540 | MERITS | Merits decision | Completed: trump-v-international-refugee-assistance-project-and-trump-v-hawaii_disposition_2017-10-24.md | 1 | Immigration and federal courts, mootness and vacatur after an entry order expired | Joint disposition on the papers |
+| 2017-11-06 | OT_2017CHUNK1 | Kernan v. Cuero | 16-1468 | MERITS | Per curiam decision on the papers | Completed: kernan-v-cuero_merits_2017-11-06.md | 2 | Federal habeas, specific performance of a plea agreement | On the papers |
+| 2017-11-06 | OT_2017CHUNK1 | Dunn v. Madison | 17-193 | MERITS | Per curiam decision on the papers | Completed: dunn-v-madison_merits_2017-11-06.md | 3 | Capital habeas, memory loss and competence for execution | On the papers |
+| 2017-11-08 | OT_2017CHUNK1 | Hamer v. Neighborhood Housing Services of Chicago | 16-658 | MERITS | Merits decision | Completed: hamer-v-neighborhood-housing-services-of-chicago_merits_2017-11-08.md | 4 | Federal appellate procedure, time limit on extensions | After argument |
+| 2017-12-05 | OT_2017CHUNK1 | Avenue Capital Management II, L.P. v. Schaden + | 15-1389 | MERITS | Merits decision | Completed: avenue-capital-management-ii-lp-v-schaden_merits_2017-12-05.md | 5 | Securities, managerial control of LLC investments | Granted for merits review |
+| 2017-12-20 | OT_2017CHUNK1 | In re United States | 17-801 | MERITS | Per curiam decision on the papers | Completed: in-re-united-states_review_2017-12-20.md | 6 | Administrative procedure, mandamus over DACA record production | Mandamus request or review of denial |
+| 2018-01-08 | OT_2017CHUNK1 | Tharpe v. Sellers | 17-6075 | MERITS | Per curiam decision on the papers | Completed: tharpe-v-sellers_merits_2018-01-08.md | 7 | Capital habeas, racial bias and certification of a reopening appeal | On the papers |
+| 2018-01-10 | OT_2017CHUNK1 | Wood v. United States + | 15-2106 | MERITS | Merits decision | Completed: wood-v-united-states_merits_2018-01-10.md | 8 | Federal tort claims, military training facilities and civilian safety | Granted for merits review |
 | 2018-01-17 | OT_2017CHUNK2 | West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc. + | 15-3468 | MERITS | Merits decision | Open | 9 | Securities fraud, paid clinical publications and market reliance | Granted for merits review |
 | 2018-01-22 | OT_2017CHUNK2 | National Association of Manufacturers v. Department of Defense | 16-299 | MERITS | Merits decision | Open | 10 | Clean Water Act, forum for challenges to the definition of covered waters | After argument |
 | 2018-01-22 | OT_2017CHUNK2 | Artis v. District of Columbia | 16-460 | MERITS | Merits decision | Open | 11 | Supplemental jurisdiction, computation of state limitations periods | After argument |
@@ -120,16 +120,16 @@ These twelve matters remain open outside the 85 scheduled events. No OT2017 even
 
 ## Prior proceedings
 
-**Row 1 · 2017-10-24.** *Trump v. International Refugee Assistance Project* (16-1436) and *Trump v. Hawaii* (16-1540) are the two writs granted June 26, 2017. The June order directed expedited briefing and joint argument at the first sitting. Row 1 schedules a single consolidated disposition on the papers. Preserve separate records, judgments and stay terms. Check implementation and the separate expiration dates before disposition. The first-sitting direction adds no separate event. Row 80, *Trump v. Hawaii* (17-965), concerns the later proclamation and proceeds separately on 2018-06-26.
+**Row 1 · completed October 24.** Both June writs ended with mootness dismissals and denial of vacatur. Both interim stays ended separately. Row 80 concerns only the independent litigation over Proclamation 9645.
 
 - **Row 29 · Encino Motorcars, LLC v. Navarro (16-1362).** Reconcile the return with the OT2015 Decision Record in No. 15-415, June 20, 2016. The Court affirmed. Federal overtime claim 1 returned to the District Court, along with the state claims dismissed solely because it declined supplemental jurisdiction. The independent dismissals of claims 3, 5 and 7 stand. Establish what remains open under that mandate.
 - **Row 85 · North Carolina v. Covington (17-1364).** Reconcile the remedial appeal with both OT2016 Decision Records of June 5, 2017. No. 16-649 sustained 26 invalidations and returned House Districts 43 and 107 for limited findings. No. 16-1023 vacated the entire supplemental election order. Its map deadline, shortened terms, residency exception and special-election schedule do not revive. Distinguish the subsequent implementation order and check the scope of the February 6 partial stay.
 
 ## Participation checks for Run
 
-Under Engine §6, establish participation at argument or submission and again at decision. Check quorum and the applicable threshold. No case-specific recusal or nonparticipation is established at opening. Where the neutral field identifies no issue, use the seated roster. A note about a person outside that roster has no effect.
+Under Engine §6, establish participation at argument or submission and again at decision. Check quorum and the applicable threshold. All nine participated at both milestones in rows 1–8. The [participation table](../freeze/OT_2017CHUNK1_PREFLIGHT.md) records the checks. Where the neutral field identifies no issue, use the seated roster. A note about a person outside that roster has no effect.
 
-- **All 85 matters.** Apply the Part II screen for Justice Kruger’s prior representative work in neutral preflight at Run.
+- **Remaining 77 matters.** Apply the Part II screen for Justice Kruger’s prior representative work in neutral preflight at Run.
 - **Row 25 · Cyan, Inc. v. Beaver County Employees Retirement Fund (15-1439).** Separately check the California proceedings during Justice Kruger’s state Supreme Court service beginning January 5, 2015, before her September 21, 2015 federal oath. Establish what each California court did during that interval and whether she took part. Apply the same check to any other matter found to have been pending in a California state court during that service.
 - **Rows 15 and 20 · Justice Kagan.** Verify participation in *Rubin* (16-534) and *Jennings v. Rodriguez* (15-1204). The neutral fields flag historical nonparticipation in *Rubin* and a November 10, 2017 withdrawal after reargument in *Jennings*.
 - **Row 59 · Justice Kennedy.** Check *Washington v. United States* (17-269). The neutral field identifies a historical withdrawal in the clerk’s March 23, 2018 letter.
@@ -140,7 +140,7 @@ These are checks for Run. They establish neither a withdrawal here nor its reaso
 
 Reconcile these flags at Run in date order. Use only rules and procedural changes effective for the event. Related questions may require comparison without making one disposition depend on another.
 
-- **Rows 2, 6 and 7.** Check row 1 against *Kernan*’s intervening proceedings only for any relevant mootness or vacatur rule. Verify the limited December 8 stay for *In re United States* and the September 26 stay’s own expiration terms for *Tharpe*. *Kernan* and *Dunn* share the November 6 baseline.
+- **Rows 2, 6 and 7 · checked.** The California judgment in *Kernan* implemented a removable federal command. The expired measures in row 1 had no such continuing effect. The later two decisions state the respective terms of the orders in 17A570 and 17A330. The two November 6 decisions entered together.
 - **Rows 16, 18–20 and 22.** Distinguish *Class* on direct appeal from *Kernan* on collateral review. Check *Castro* against *Patchak* on restrictions on review and *Jennings* on detention. An attack on completed expedited removal orders differs from both. Verify the October 10 procedural order for the *Texas* exceptions.
 - **Rows 24, 26, 28 and 30.** Compare *Wood* with *Seaside Farm* on discretionary conduct, separating maintenance from warning design. Distinguish *Tharpe*’s reopening issue from *Ayestas*’s initial review and *Hamer*’s extension from the start of the appeal period in *Hall*. Check *Wesby* for the specificity of notice in *Kisela* on a different record.
 - **Rows 33–34.** Check *Kernan*, *Dunn* and *Tharpe* for any effect on attribution of state-court reasons in *Wilson*. Keep the separate petition apart. For *Microsoft*, check *In re United States*, the March 23 CLOUD Act and the March 30 replacement warrant. Establish effective law and the status of the earlier process before addressing the motion.
