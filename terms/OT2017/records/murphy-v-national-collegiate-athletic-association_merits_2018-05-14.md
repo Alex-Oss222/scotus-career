@@ -1,0 +1,171 @@
+**Case and dockets:** Murphy v. National Collegiate Athletic Association, Nos. 16-476, 16-477
+**Event and date:** OT2017 · Plenary merits review · 2018-05-14
+**Result:** Reversed and remanded in both dockets. Count I restraint dissolved and Count II independent disposition preserved, 9–0. No surviving §3702(1) ground for Count III, 5–4. Section 3702(2) survives for proceedings on Count IV, 5–4.
+**Version / lineage:** Original decision.
+
+## Record basis and continuity
+
+The argument and decision dates follow Section I.A and the term calendar. The [neutral packet](../freeze/OT_2017CHUNK4_NEUTRAL.md) for Murphy v. National Collegiate Athletic Association, A and E, supplies the procedural and factual record, relief sought and its source map. Use B–D with the [addendum](../freeze/OT_2017CHUNK4_PREFLIGHT.md), [opening rules](../entering-law/OT_2017CHUNK4.md), [effective changes through April 17](../entering-law/OT_2017CHUNK4_CURRENT.md) and [earlier published positions](../freeze/OT_2017CHUNK4_PRIOR_A.md) as the issue snapshots. [Earlier decisions this chunk](../entering-law/OT_2017CHUNK4_20180514.md). The cutoff is 2018-05-14. Only preceding dates supply entering law. [Participation](../freeze/OT_2017CHUNK4_PARTICIPATION.md) covers all nine at both milestones. Six make a quorum and five votes control. No change in roster, circuits or standing practice.
+
+The projection below supplies the decision kernel, including the complete controlling holdings, rules carried forward or changed, treatment, authority and mandate. Each separate position remains noncontrolling at its stated scope. The ruling enters the current term on 2018-05-14 at records/murphy-v-national-collegiate-athletic-association_merits_2018-05-14.md. The [validation](../freeze/OT_2017CHUNK4_VALIDATION.md) records the checks on the handoffs, final support, arithmetic and projection.
+
+## Adaptive audit annex
+
+The [independent assessments](../freeze/OT_2017CHUNK4_39_COMMITMENTS.md) and [reconciliation](../freeze/OT_2017CHUNK4_39_RECONCILED.md) are incorporated by Justice and component for the authorities, alternatives, historical comparison and limits. Kruger has no individual comparator. The Chief's authority is the approved Section II for this caption. Assignment and final joins are institutional inferences.
+
+**Posture and dependencies.** Both §1254(1) petitions, granted June 27, 2017, concern the same 2014 decree and reach the merits after the change of Governor. The pre-May 14 decisions through *Larios-Reyes* leave the [procedural rules](../entering-law/OT_2017CHUNK4_PROCEDURE.md), *New York*, *Printz/Mack*, *Condon* and the independent-operation test intact. *Wollschlaeger* VII confirms the need to match relief to the proved injury and responsible officials. Its state-law severance does not determine the [federal statute](../entering-law/OT_2017CHUNK4_TEXT.md). *Town of Chester* Parts I and III and the actual stake of each petitioner suffice for the common ruling. The Chief’s prior reservation about Part II requires no new choice. The complaint at ¶¶66–74 places NJSEA in III and NJTHA in IV. The definition and timing for former tracks follow the official text in I.E, §§1 and 6. Separate allegations have not become summary-judgment facts. Treat neither the prior 2012 injunction nor the state constitutional ruling as adjudicated by the federal merits ruling.
+
+**Chief Justice.** The December 31, 2026 approval survives comparison with both questions, the permission conferred, the official conduct, the decree and the available returns. He joins the threshold on the actual interests of both petitioners, authorization by selective repeal, invalidity of either prohibition as a restraint on state legislative permission, reversal and return of both cases, the severability standard, survival of the entire person clause on its own terms and the conditional return of the operator claim. He dissents from loss of the government conduct restrictions and the consequent disposition of III. He requires a separate inquiry into preservation, coverage and proof on each of III and IV. His vote to respect the independent state ground leaves II’s disposition intact. No compelled revival, new injunction, federal permission, change to the earlier decree, conclusion on a complete repeal, actual licensing, a distinct administrative act, the operator’s nexus, a lease or a particular advertisement. No correction, branch, discretionary enlargement or fallback.
+
+**Common positions before assignment.** An actual majority supports each holding. One Justice joins all, permitting a single signed opinion for both petitions with distinct majorities by part. On the common factual and statutory premises all eight Associates support review, the selective-permission reading, the distinction between existing venue regulation and issuance of a betting license, relief from I, respect for the independent refusal on II and removal of derivative mootness within appellate reach. On the broader scope of repeal and the decision to license, only Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger supply affirmative constitutional support. Ginsburg and Sotomayor accept the Court’s premise for remedy alone. The Chief joins the legislative ground at the scope given above. All apply the established severability standard. The two sets of five on the actual statutory consequences overlap in Breyer alone.
+
+**Reconciliation and fit by Justice.** Kennedy’s *New York*, *Printz* and *Franklin* positions distinguish preemption from legislation by command. His *NFIB* approach treats this private prohibition as tied to precisely the market the State could not authorize. Thomas applies his *Printz* and *NFIB* positions, tests only the dependencies needed to dispose of these claims under *Morales-Santana* and rejects a new unrestricted prohibition or isolated speech restraint. Roberts applies *Town of Chester* to the scope of the decree and his *Free Enterprise Fund* approach to independent operation. He finds a change in the statutory design once States may authorize wagering. Kagan’s *Franklin* position distinguishes a law impairing a protected federal right from mere state permission. Her *NFIB* positions distinguish the linked scheme here from independent choices. These four would end both federal claims. Their opposition to retaining public restrictions rests on the unity of the governmental program. They also oppose leaving a public ban standing by itself.
+
+Breyer’s *Printz* writing and *NFIB* IV preserve genuine state choice. His *Ayotte* III position supports the complete private rule. Reconciliation withdrew the provisional analogy from *Condon* to public severability. Federal power over conduct does not establish legislative willingness to keep the governmental prohibitions independently. His historical division and the integrated governmental paragraph support the public result and retention of the private verbs together. Ginsburg’s *Printz* and *Franklin* dissent joins and Sotomayor’s *Franklin* and *NFIB* positions support attention to the statutory options as a whole. The historical comparison confines both to conditional acceptance of the constitutional premise, as in their *NFIB* V.B joins. Ginsburg under *Ayotte* III and Sotomayor under *Morales-Santana* and *Wollschlaeger* VII would preserve all the direct controls. Kruger’s *Franklin* join distinguishes whose conduct is regulated. Her *Digital Realty* and *Wollschlaeger* VII positions support keeping the two separately operative conduct rules. She joins the full constitutional ground.
+
+**Historical departure:** Section 3702(2) survives and the private claim may proceed if properly live. The seven comparable positions as reconciled track the historical components. Of the historical votes against severability, only four are cast by members of this Court. With this roster Breyer supplies the fifth vote against the public restrictions and for preserving the private restriction. No changed individual premise or post-reconciliation move is required. The different statutory result follows from the composition and the votes of the Chief and Kruger to preserve the direct prohibitions.
+
+**Assignment.** Stone-Zsela 3, Kennedy 4, Thomas 3, Ginsburg 4, Breyer 4, Roberts 4, Sotomayor 4, Kagan 4, Kruger 4. Last counted — 2018-05-14 · McCoy v. Louisiana, No. 16-8255. One opinion for both dockets, counted once. The Chief assigns the common review and disposition of Counts I and II, the severability standard and the private rule and return of IV. On the public rule and disposition of III, Kennedy, the senior Associate supporting that judgment, assigns. In each case the assigning authority follows the judgment, including where the Chief withholds assent to additional grounds. All nine qualify for the common portions they fully join. The eight Associates qualify on the licensing application, the Chief and the six constitutional joiners on the legislative ground, and those six alone on the broader scope. For Count III the eligible group is Kennedy, Thomas, Breyer, Roberts and Kagan. For Count IV it is Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kruger. Each group’s highest and lowest counts differ by at most one. Its balance pool is therefore the full eligible group. For Kennedy this pool is informational. The sole eligible full author and whole-opinion pool member is Breyer.
+
+Both assign Breyer. For the Chief, his own separation of legislative power from direct liability and Kruger’s parallel treatment of operators fit the private portion, but each would preserve III. Neither can carry the opinion. Kennedy’s *New York* distinction between compulsion and workable independent measures favors an author able to give effect to the binding private disposition while explaining the public dependency he joins. His own total-inseverability view cannot do that. Breyer alone holds both positions and can preserve the law-or-compact limit while treating the public verbs as tied to government permission. No expansion or division among authors. Balance does not control Kennedy’s selection.
+
+**Final compatibility and continuity.** Each component retains its reconciled support. The two opinions disagreeing in part concern the different consequences for III and IV. The Chief’s writing speaks only to preserving the direct governmental restrictions and returning III on its own merits if properly live. Its joins by Ginsburg and Sotomayor rest on the assumed constitutional premise. Kennedy’s writing states the four-Justice objection to retaining the private program. Neither separate position controls. The two five-vote grounds directly settle their respective statutory questions. No synthesis of narrower opinions or general invalidation of the entire chapter. The new negative-command rule and surviving statutory coverage enter as set out below. Further proceedings concern only what remains live and properly available under the mandate.
+
+## Public Projection
+
+## Event
+
+**Murphy v. National Collegiate Athletic Association, Nos. 16-476, 16-477**
+
+October Term 2017. Argued December 4, 2017. Decided May 14, 2018. On writs of certiorari under 28 U.S.C. §1254(1).
+
+The Governor of New Jersey and other officials, and the New Jersey Thoroughbred Horsemen’s Association (NJTHA), seek reversal of a permanent injunction preventing implementation of New Jersey’s 2014 sports wagering law. The cases were argued under Governor Christie’s name. Governor Murphy succeeded him before decision.
+
+The sports organizations obtained summary judgment on Count I against the Governor and state gaming and racing officials. The District Court dismissed Counts II through IV as moot and gave a separate reason for declining to hear the state constitutional theory in II. Counts III and IV alleged violations by the New Jersey Sports and Exposition Authority (NJSEA), the public owner, and NJTHA, the operator, respectively. Neither was enjoined on those counts.
+
+The full Third Circuit affirmed. It held that the selective repeal authorized wagering and that Congress could prohibit the change without requiring the State to administer a federal program. It left licensing undecided. The officials and NJTHA dispute the statutory reading and Congress’s power to control repeal. The leagues defend the restraint, relying also on the parallel prohibition on operators. The United States urges the licensing ground and preservation of enforceable provisions.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger participated at argument and decision.
+
+## Public Action
+
+The Court reverses in both cases. Congress cannot require New Jersey to retain its restrictions. The federal prohibition on persons acting pursuant to governmental law or compact survives. The governmental prohibitions do not.
+
+## Judgment & Remedy
+
+The same judgment governs Nos. 16-476 and 16-477.
+
+| Disposition in each docket | Vote | Supporting | Opposing |
+| --- | --- | --- | --- |
+| Reverse the judgment on Count I, dissolve the 2014 injunction and deny the restraint on implementation | 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger | None |
+| Remove the derivative mootness ground for Counts II–IV within the scope of review, preserving the independent refusal to hear Count II | 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger | None |
+| Dispose of Count III against NJSEA for want of a surviving governmental prohibition | 5–4 | Kennedy, Thomas, Breyer, Roberts, Kagan | Stone-Zsela, Ginsburg, Sotomayor, Kruger would return the claim under the direct governmental restrictions |
+| Return Count IV against NJTHA for proceedings under the surviving private prohibition to the extent properly before the lower courts | 5–4 | Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kruger | Kennedy, Thomas, Roberts, Kagan would dispose of the claim for want of a surviving prohibition |
+| Remand for implementation of the judgments, leaving the separate 2012 decree intact | 9–0 | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger, each subject to the positions above | None |
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+| --- | --- | --- |
+| Opinion of the Court | Breyer | Kennedy, Thomas, Roberts and Kagan join except V. Kruger joins except IV. Stone-Zsela joins I-A, II-A, III and V. Ginsburg and Sotomayor join I-A, I-B, III and V, accepting the constitutional ruling as the premise for relief on Count I without joining Part II. |
+| Concurring in part and dissenting in part | Stone-Zsela | Ginsburg, Sotomayor and Kruger join in full on the governmental conduct prohibitions and Count III. Ginsburg and Sotomayor proceed on the Court’s constitutional premise. |
+| Concurring in part and dissenting in part | Kennedy | Thomas, Roberts and Kagan join in full on the private prohibition and Count IV. |
+
+## Holdings
+
+**I-A(1). Review and standing.** Justice Breyer writes for all nine Justices in this part. Federal courts may hear a qualifying sports organization’s claim for prospective relief from an alleged continuing federal violation by responsible state officials. The organization must show a concrete, actual or imminent injury to its own interests, fairly traceable to the challenged action and likely to be redressed by the requested relief. On independent review of summary judgment and the controlling legal questions, the record supports review in both cases.
+
+Section 1331 supplies federal jurisdiction. Section 3703 of the Professional and Amateur Sports Protection Act permits a civil action for an injunction in an appropriate federal district court by the Attorney General or an amateur or professional sports organization whose competitive game is alleged to form the basis of the violation. Section 3701 covers persons or governmental entities that sponsor, organize, schedule or conduct a competitive game with one or more athletes of the relevant class, as well as leagues or associations of those persons or entities.
+
+Under *Town of Chester v. Laroe Estates*, each distinct remedy requires standing supported at this stage by specific evidence. The leagues showed a threat to the reputation of their own games from association with expanded betting. NJTHA confirmed plans to begin betting at Monmouth Park on October 26, 2014. The exemption removed the state barrier. Restraining its implementation could reduce that exposure. The officials are bound by the injunction, and it directly obstructs NJTHA’s announced operation. Both seek its removal.
+
+*Ex parte Young* and *Verizon Maryland* require a real connection to the challenged conduct. General executive office alone is insufficient. Even if the repeal takes effect by itself, officials exercising actual regulatory oversight of the affected venues would continue to recognize the exemption. The suit seeks prospective federal relief against that continuing conduct.
+
+**I-A(2). What New Jersey authorized.** All nine join. A law that selectively removes a prohibition to give identified persons legal permission for sports wagering authorizes that activity by law under 28 U.S.C. §3702(1). The legal change controls over a disclaimer.
+
+The Act addresses lotteries, sweepstakes and other betting, gambling or wagering schemes based directly or indirectly, including by geographic reference, on one or more competitive games in which amateur or professional athletes participate or are intended to participate, or on their performances in those games. Subject to §3704, paragraph (1) addresses a governmental entity’s sponsorship, operation, advertising, promotion, licensing or authorization by law or compact of such a scheme.
+
+New Jersey selected bettors aged 21 or older at consenting Atlantic City casinos or gambling houses and qualifying racetracks, including certain former tracks. The law covers facilities holding running or harness race meetings with parimutuel wagering. For a former track it requires such a meeting in the 15 years before October 17, 2014, when the law took effect, and confines coverage to the premises where the racecourse stood. It kept the prohibition for collegiate events in New Jersey and games involving New Jersey college teams. The selection of age, place, consent and event gives permission to some while withholding it from others. Calling that change a repeal describes the means by which the legislature granted permission.
+
+**I-B. The competing license theory.** Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join. Under *Genesis HealthCare Corp. v. Symczyk*, a respondent may defend an unchanged decree on another ground. The licensing argument seeks the same restraint. An injunction against the owner or operator on a separate count would enlarge the decree.
+
+The 2014 law grants permission without issuing a sports wagering license. Existing regulation of the venues does not convert their licenses into wagering licenses. The exemption extends even to designated former tracks, depends on private consent at the premises and requires no new wagering permit. The statutory terms distinguish permission by law from a license to engage in the activity.
+
+**II-A. Congress cannot direct a State to keep its prohibitions.** Stone-Zsela, Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger join. Congress may not use its ordinary commerce power to require a State to maintain restrictions on private conduct. Section 3702(1) cannot bar this legislative permission, whether the asserted restraint is called a ban on authorization or a ban on licensing.
+
+*New York v. United States* held that Congress could not compel a State to regulate private parties under federal instructions by offering only the alternative of assuming their property and liabilities. The constitutional allocation of power protected by the Tenth Amendment also secures the State’s choice to change existing law. Congress controls the choice just as effectively by forbidding the change as by requiring enactment. The legislative restriction would be violated before anyone placed a bet. The absence of a duty to enforce a federal program answers the executive question in *Printz* and *Mack*. It leaves the legislative command in place. Treating an existing venue license as sufficient would exact the same legislative result.
+
+Article VI gives a valid federal rule priority over conflicting state law. Section 3702(2) independently regulates operators. A person can comply with that prohibition by refraining from the conduct even where the State has withdrawn its penalty. State permission supplies no defense to a federal violation. Enforcing the federal rule therefore requires no parallel prohibition in the state code. And unlike the regulation of the State’s own handling of data in *Reno v. Condon*, the disputed restriction governs the State’s law for others. It cannot support the Count I decree.
+
+**II-B. Scope of the legislative protection.** Kennedy, Thomas, Breyer, Roberts, Kagan and Kruger join. The prohibition on directing state policy applies to the State’s choice whether to authorize by law or compact or to license a private scheme. The line turns on control of the State’s decision to permit conduct, whatever the amount of state law repealed.
+
+Repeal can grant legal permission regardless of how much of a prohibition the State removes. Mere silence differs from changing the law to permit what it previously forbade. The distinction the United States proposes between complete and partial repeal would leave a State free to repeal everything while allowing Congress to dictate the restrictions it must retain if it chooses to permit less. That still places Congress in control of the legislative choice. Direct federal rules for regulated actors stand on their own authority. The licensing rule here concerns federal control of the State’s legislative choice.
+
+**III. What may be severed.** All nine join. Under *New York* and *Alaska Airlines v. Brock*, the Court preserves an independently operative remainder unless it is evident Congress would have rejected that remainder on its own. The inquiry concerns the work Congress gave each part in the enacted scheme. A court may neither supply a substitute program nor remove a condition to reach new conduct.
+
+Congress’s silence on severability creates no presumption that everything falls. The severability provision of the 2014 state law governs that law alone. *National Federation of Independent Business v. Sebelius* preserved an independently usable Medicaid offer under an express federal severability provision. The controlling question here is what each part of this federal statute can still do consistently with Congress’s design.
+
+*Printz* and *Mack* left independent dealer duties outside the officers’ case. Here the District Court treated the injunction on Count I as disposing of the need to consider the separate owner and operator claims. Once that reason falls away, the scope of the return depends on the surviving statutory grounds. The operator’s conduct remains a matter of allegation.
+
+**IV. Governmental conduct and Count III.** Kennedy, Thomas, Breyer, Roberts and Kagan join. The prohibitions on governmental sponsorship, operation, advertising and promotion in §3702(1) fall with its restrictions on governmental permission. Count III accordingly lacks a surviving governmental prohibition.
+
+The direct restraints could be read as instructions to a State conducting its own business. *Condon* illustrates the difference between such regulation and an order to govern others. The separate question is whether Congress would have enacted those instructions independently here. Paragraph (1) addresses as a single course of public policy both the government’s own provision of the scheme and its power to sanction the scheme through others. Every means by which the government could establish or support the market appears in the same coordinated prohibition.
+
+Once the State can sanction the scheme, an isolated restriction on the government’s own participation would leave it free to confer the very public backing Congress addressed alongside sponsorship and operation. That shift goes to the point of this governmental paragraph. The independent obligations of persons acting under public authority cannot restore its missing limits on what the government may sanction. It is evident Congress would not have kept just the remaining restrictions on the government in these circumstances. Its advertising and promotion terms accompany the same governmental activities and share their fate.
+
+**V-A. Persons acting under governmental law or compact.** Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kruger join. Section 3702(2) survives as written. Subject to §3704, a person who acts pursuant to the law or compact of a governmental entity may not sponsor, operate, advertise or promote a covered scheme. Sections 3701 and 3703 continue to define the actors and authorize civil injunctive enforcement.
+
+Paragraph (2) separately identifies the actor, the conduct and its connection to governmental authority. The State’s power to give permission leaves that paragraph with important work precisely where a person acts under public authority. Keeping the entire paragraph maintains the tie between advertising or promotion and the same regulated schemes.
+
+The opposing view is that Congress intended to block the creation of this market and would never have regulated only its authorized participants while leaving underground bookmakers beyond the provision’s reach. But Congress itself chose the connection to law or compact. The restriction still checks organized expansion through enterprises operating under governmental authority. In contrast to the loss of the core governmental choices in paragraph (1), every part of the enacted prohibition on persons can operate as Congress wrote it. There is no evident congressional rejection of that rule standing alone. Eliminating the qualifying connection would create a general betting ban that Congress did not enact.
+
+**V-B. Continuing terms and application.** The same five join. Section 3701 uses the definition of person in 1 U.S.C. §1. Governmental entities include States, their political subdivisions and entities or organizations exercising governmental authority within United States territory, including qualifying Indian tribes. State includes the District of Columbia, Puerto Rico, the Northern Mariana Islands, Palau and United States territories and possessions.
+
+Section 3704 continues to exclude the following schemes.
+
+- A scheme in operation in a State or other governmental entity to the extent that government conducted it at any time from January 1, 1976, through August 31, 1990.
+- A scheme in operation in a State or other governmental entity if a statute in force on October 2, 1991, authorized the scheme and a covered scheme other than one based on parimutuel animal racing or jai alai was actually conducted there under that government’s law at some time from September 1, 1989, through October 2, 1991.
+- A betting, gambling or wagering scheme conducted exclusively in casinos in a municipality, other than a lottery within the first exception, to the extent that the scheme or a similar one was authorized for operation there by the first anniversary of the chapter’s effective date, and commercial casino gaming operated there throughout the ten years ending on the effective date under a comprehensive system of state regulation authorized by the state constitution and applicable solely to that municipality.
+- Parimutuel animal racing and jai alai games.
+
+Subject to those exceptions the prohibition applies on Indian lands defined in §4(4) of the Indian Gaming Regulatory Act. The 2014 enactment alone establishes no exception. Its effect on state law likewise does not establish the connection of a particular person’s conduct to a governmental law or compact. That question requires the record of the actual or threatened conduct under Count IV.
+
+## Precedent Treatment
+
+- *Town of Chester v. Laroe Estates* requires standing supported by evidence at summary judgment for each distinct remedy.
+- *Ex parte Young* permits prospective federal relief against officials responsible for an alleged continuing violation.
+- *Verizon Maryland Inc. v. Public Service Commission of Maryland* permits the court to consider that claim without first finding an actual violation.
+- *Genesis HealthCare Corp. v. Symczyk* permits another ground for the same decree while keeping a new obligation against another defendant outside that defense.
+- *New York v. United States* extends to commands that States retain restrictions on private conduct. Its severability rule continues to govern independent statutory provisions.
+- *Printz v. United States* and *Mack v. United States* retain the limit on compulsory state executive administration and the distinction between the challenged duty and the independent obligations of others.
+- *Reno v. Condon* continues to permit direct regulation of state conduct within congressional power. It does not settle whether Congress meant particular conduct restrictions to survive.
+- *Alaska Airlines v. Brock* requires independent operation consistent with the congressional design.
+- *National Federation of Independent Business v. Sebelius* preserves the independently functioning Medicaid offer under the applicable express severability provision.
+
+## Law After Decision
+
+The protection of state legislative choice reaches a congressional order to retain state law as well as an order to enact it. Federal law may still govern actors directly and displace contrary state requirements. New Jersey may give effect to its 2014 repeal.
+
+Section 3702(1) ceases to operate. Section 3702(2) continues to govern all four forms of conduct tied to governmental law or compact, subject to the existing definitions, exceptions and civil remedy. State permission gives the operator no federal permission to take bets.
+
+## Separate Writings
+
+**Chief Justice Stone-Zsela, joined by Justices Ginsburg, Sotomayor and Kruger, concurring in part and dissenting in part.** They would preserve the restrictions on governmental sponsorship, operation, advertising and promotion and return Count III for consideration if it remains properly before the lower courts. Ginsburg and Sotomayor take the Court’s constitutional holding as the premise for deciding relief. The Chief Justice and Kruger join the legislative holding in Part II-A. Kruger also joins II-B.
+
+Under *New York*, each conduct prohibition can operate with its original subject, acts, exceptions and enforcement route. *Condon* illustrates why forbidding a government to run a scheme differs from dictating what its law must say about others. The surviving private prohibition reaches persons acting under law or compact, just where a State gives permission. Keeping the direct governmental rule alongside it therefore preserves parallel restraints on the principal paths to organized expansion. The public advertising and promotion terms remain tied to those transactions. The limits on underground activity follow from Congress’s chosen private predicate. Nothing makes it evident Congress would reject the two complete conduct prohibitions. A live claim against the public owner would still require proof of coverage, a violation or threat and entitlement to relief.
+
+**Justice Kennedy, joined by Justices Thomas, Roberts and Kagan, concurring in part and dissenting in part.** They would hold all of §3702 inseverable and dispose of Count IV on that ground. Under *New York* and *Alaska Airlines*, the ability to enforce words in isolation does not show that the remaining law would perform the function Congress assigned it. The prohibition on persons singles out the very market Congress sought to prevent States from creating. Once States are free to confer permission, retaining that prohibition would target approved activity while leaving underground activity outside it. Keeping only public restraints would instead let the State sanction competing private schemes. The four see no reason Congress would have made either choice independently.
+
+Deleting the governmental connection in paragraph (2) would enlarge federal regulation. Keeping advertising or promotion restrictions apart from their underlying transactions would also change the design. With neither prohibition surviving in their view, the definitions, exceptions and injunction provision would have no independent work here.
+
+## Procedure After Action
+
+In each docket the case returns under 28 U.S.C. §2106 for the Third Circuit to direct the District Court to dissolve the 2014 permanent injunction and enter judgment for the officials on Count I. The derivative mootness dispositions are to be set aside within the scope of appellate review. The independent refusal to hear the state constitutional claim in II remains in effect. To the extent III is before them, the lower courts must dispose of it for lack of a surviving governmental prohibition.
+
+On Count IV the lower courts must first determine what remains live, preserved and properly before them. For any such claim the leagues must establish standing for the particular relief, a proper defendant, statutory coverage including the required relationship to a governmental law or compact, an actual or threatened violation and entitlement to an injunction. The court must apply any applicable §3704 exception. The earlier injunction concerning the 2012 regime remains subject to its own proceedings.
+
+## Source Notes
+
+2014 N.J. Laws ch. 62, §§1–4, 6. Complaint, Oct. 20, 2014, ¶¶18–22, 40–44, 55–57, 66–74. *National Collegiate Athletic Assn. v. Governor of New Jersey*, 730 F.3d 208, 220–223 (3d Cir. 2013). *National Collegiate Athletic Assn. v. Christie*, 61 F. Supp. 3d 488 (D.N.J. 2014). Petition Appendix 110a–113a. *National Collegiate Athletic Assn. v. Governor of New Jersey*, 832 F.3d 389, 394–402 and nn.3, 7 (3d Cir. 2016). 28 U.S.C. §§3701–3704.

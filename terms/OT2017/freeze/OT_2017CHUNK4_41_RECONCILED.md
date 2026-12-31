@@ -1,0 +1,27 @@
+# 41 · McCoy v. Louisiana · 16-8255 · May 14, 2018
+
+## Reconciled commitments
+
+Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger reach the preserved personal-choice claim on direct review under §1257(a). Each reverses under §2106, sets aside all three convictions and death sentences and remands for retrial on all three charges if Louisiana proceeds. Each rejects a further inquiry into harmlessness. The contemporaneous protest identified the wrong outside the jury’s hearing. The new-trial motion renewed it and the state high court passed on it. Only question one is before the Court. Ordinary performance claims left to collateral review do not displace this claim.
+
+Section III, 584 U.S. 414, reports 6–3 reversal. Ginsburg, Roberts, Kennedy, Breyer, Sotomayor and Kagan supplied the six. Thomas joined the dissent emphasizing the surviving specific-intent defense and opposing initial resolution of structural error. *Delaware v. Cooke* (June 29, 2010) supplies controlling law here on the chosen objective, prevention and consequence. Applying those holdings explains both the six alignments and the departure.
+
+**Historical departure:** Thomas would reverse on all three counts despite his historical dissent because he joined all three unanimous holdings in *Cooke*. That decision makes the accused’s denial of the acts decisive even where counsel seeks a qualified guilty verdict and settles the new-trial consequence of actual contrary advocacy. English’s remaining dispute about degree leaves the same required finding that McCoy killed the victims. Thomas’s *Edwards* dissent join protects a competent choice even when counsel could improve the defense. His *Neder* opinion permits harmlessness review of a discrete jury omission, and his *Jae Lee* dissent demands real support for a hypothesized alternative after faulty advice. Neither can test or restore a decision already exercised and supplanted throughout trial. His *Weaver* join concerns a separate failure to preserve. The remedy question is therefore settled here before McCoy’s appeal, removing the dissent’s first-instance objection. His join reaches completed contrary advocacy, without automatic relief for an inquiry lapse or a subsidiary tactical concession.
+
+## Common application
+
+The competent accused expressly insisted on acquittal because he was elsewhere. Under *Cooke*, *Brookhart* and *Faretta* he controls that objective. *Jones v. Barnes* leaves counsel the means consistent with it. The court on notice must timely hear the accused and clarify the objective on the record. No particular formula is needed. The judge may direct counsel capable of pursuing the lawful objective and must replace counsel unable to do so. The pretrial dispute and trial protest provided opportunities to intervene. Leaving the choice to English failed that duty.
+
+Counsel could advise a concession to save McCoy’s life, could insist on proof and had no duty to present a known falsehood. Doubts about the alibi did not establish intended perjury. The State retained its burden. A lesser verdict was possible despite limits on diminished-capacity evidence. But identifying McCoy as the killer in opening and closing and seeking that verdict required the jury to reject the very defense he instructed. Even McCoy’s testimony could not supply advocacy for that objective. No guilty plea or abandonment of all adversarial testing is necessary. *Nixon*’s consulted but silent client remains subject to the ordinary assistance inquiry. Here the actual, preserved deprivation is structural under *Cooke*. The strength of the prosecution’s proof cannot restore the choice.
+
+## Other individual grounds
+
+- **Kennedy** retains reversal. His *Edwards* individual-capacity analysis concerns conducting one’s own trial. The actual contrary argument supplies the concrete impairment sought in his *Gonzalez-Lopez* dissent.
+- **Ginsburg** retains reversal. Under her *Gonzalez-Lopez* and *Cooke* joins even excellent performance cannot restore the protected choice. No jury finding could cure the displacement.
+- **Breyer** retains reversal. His *Nixon* and *Gonzalez* approaches preserve informed strategy and professional means. A request for conviction against the express objective crosses that boundary. His *Weaver* dissent explains the limits of verdict comparisons.
+- **Roberts** retains reversal. His *Jae Lee* regard for a demonstrated choice is satisfied contemporaneously. His *Gonzalez-Lopez* concern about actual difference is answered on the trial record. No plea fiction is required.
+- **Sotomayor** retains reversal under *Cooke*. Unlike the procedural violation addressed in *Davila*, loss of the defense was completed after notice. Her *Weaver* join preserves the direct and collateral distinction.
+- **Kagan** retains reversal. Her *Class* and *Jae Lee* joins direct attention to the client’s actual election. Her *Weaver* dissent join supports enforcing the lost process even where mitigation made the contrary choice professionally attractive.
+- **Kruger** has no individual comparator. Her *Weaver* opinion, *Class* join and the extract’s separation of right from remedy support applying the settled structural consequence to a preserved completed violation. No inference about prejudice from an unpreserved inquiry failure is needed.
+
+The numbered freeze’s limits on the grant and professional obligations remain intact. No further departure.

@@ -1,0 +1,7 @@
+# OT2017 · Additional grants and record limits
+
+**Larios-Reyes, April 30.** Granted merits review of the Fourth Circuit judgment, No. 15-2170. The supplied calendar and question replace a historical request for summary action. The plea, agency proceedings, Maryland decisions and release direction come from Section I.A, B and E. The possible dispositions in I.D are analytical choices. No current detention status is assumed. Review is ready under the ordinary categorical and agency-remand rules.
+
+**Ramirez, May 21.** Granted merits review of the Ninth Circuit judgment, No. 14-35633. Section I.A and E supply the entry history, approval and denial, district order on the cross-motions and appellate affirmance. The circuit did not analyze clause (i) separately. Under §14(4), I.C’s competing readings of §1252 are analytical alternatives for a court obliged to examine jurisdiction. Neither is represented as a preserved party submission. The grant and calendar supply the opportunity for decision. No later application, removal proceeding, filing, new legal argument by a party or fact about continued status is posited. No further factual premise is needed to test the review bar against the completed denial or to construe the admission requirement if review lies.
+
+The user supplies each scheduled event and full merits submission. Neither requires an invented argument date. Both use the preceding effective law specified in the neutral addendum. No source admission or substantive reconstruction follows from scheduling.
