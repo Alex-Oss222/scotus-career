@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Maritime Law
 

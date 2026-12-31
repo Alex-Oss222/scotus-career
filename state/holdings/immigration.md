@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Immigration
 
@@ -810,6 +810,33 @@ See [review of the general verdict and relief on the affected counts](../HOLDING
 
 **Treatment of earlier authority:** *Kungys* governs the form and purpose of disqualifying testimony.
 
+### Legal defects in a negative credible-fear determination
+
+#### Castro v. U.S. Department of Homeland Security — individual screening
+
+**Docket or dockets:** Third Circuit No. 16-1339, reported below at 835 F.3d 422.
+**Decided:** February 26, 2018.
+
+For the domestic restraint, limits on individual habeas and conditional relief in *Castro*, Third Circuit No. 16-1339, February 26, 2018, see Federal Courts: Habeas and Collateral Review.
+
+##### What standard must the officer and reviewing immigration judge actually apply?
+
+**Holding:** Under §1225(b)(1)(B)(v) the inquiry is whether, considering credibility and the facts known to the officer, there is a significant possibility the applicant could establish eligibility for asylum. A demand for ultimate proof or another materially higher threshold can invalidate a negative determination still supporting compelled removal. A positive screen calls for further consideration.
+
+**Proposition-level authority:** Part IV of Justice Kennedy’s opinion, joined by Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** A signed recital is evidence of the test used. Examine what each official demanded and whether lawful fresh review eliminated the effect of an earlier mistake. The court cannot retry credibility, weight or the adequacy of the connection to a protected ground under the right test.
+
+##### What written explanation must support the order?
+
+**Holding:** Section 1225(b)(1)(B)(iii) requires the officer to summarize material facts, state other facts relied on, explain the conclusion in light of those facts and attach interview notes. An omission warrants relief if it still materially impairs the legal basis for the order or deprives fresh review of its necessary foundation.
+
+**Proposition-level authority:** Part IV of Justice Kennedy’s opinion for the same six Justices.
+
+**Material application:** Read the findings and notes together. Identifying a missing element may leave the reason unexplained. The combined record may explain it, but a later concurrence cannot create an absent officer record. Both objections require examination of each petitioner’s record.
+
+**Treatment of earlier authority:** *Ventura* leaves any renewed screening and evaluation of eligibility for protection to the agency.
+
 ### Former-law eligibility after preenactment guilty pleas
 
 #### INS v. St. Cyr
@@ -955,6 +982,118 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 **Treatment of earlier authority:** The purpose-bound construction rejects both permanent-impossibility and agreement-only proxies. Calcano-Martinez and St. Cyr retain an effective independent review channel; their removal-merits and discretionary limits remain intact.
 
+### Detention during admission and removal proceedings and access to individual review
+
+#### Jennings v. Rodriguez — custody authority and hearings
+
+**Docket or dockets:** No. 15-1204.
+**Decided:** February 27, 2018.
+
+For review of custody apart from removal in *Jennings v. Rodriguez*, No. 15-1204, February 27, 2018, see Federal Courts: Habeas and Collateral Review. For the class decree and remand see Federal Courts: Immunities and Remedies.
+
+##### Does detention under §1225(b)(1) end at referral or after six months?
+
+**Holding:** Detention under §1225(b)(1)(B)(iii)(IV) continues through the final credible-fear determination and, if negative, until removal. After a positive screen clause (ii) requires detention for further consideration of asylum. Referral begins that consideration. Neither referral nor six months’ custody supplies an endpoint.
+
+**Proposition-level authority:** Justice Kruger’s Part III for all eight deciding Justices, Thomas accepting the Court’s jurisdictional premise. Kagan took no part in the decision.
+
+##### Whom must the Government hold for other admission proceedings?
+
+**Holding:** Under §1225(b)(2)(A) an applicant seeking admission whom the examiner finds not clearly and beyond doubt entitled to admission must be detained through §1229a proceedings. Crewmen, persons subject to paragraph (1) and stowaways are excluded. The Attorney General may instead return a covered land arrival to the contiguous foreign territory from which the person came pending proceedings, regardless of use of a designated port.
+
+**Proposition-level authority:** Justice Kruger’s Part III for all eight on the Court’s jurisdictional premise.
+
+**Limits and questions not reached:** Under §1225(a)(1) arrival or presence without admission ordinarily makes one an applicant. Section 1101(a)(13)(C) treats a returning lawful permanent resident as seeking admission only for abandonment or relinquishment of status, continuous absence over 180 days, illegal activity after departure, departure during legal process seeking removal, commission of a §1182(a)(2) offense without later relief under §1182(h) or §1229b(a), attempted entry outside a designated time or place, or lack of admission after inspection and authorization. No returning resident was identified in this subclass to decide individual coverage or process on return.
+
+##### When may the Executive parole applicants under either admission provision?
+
+**Holding:** Section 1182(d)(5) permits temporary discretionary parole on conditions after individual consideration for urgent humanitarian reasons or significant public benefit. It confers no admission or general entitlement to bond. Once the Attorney General considers the purpose served, the applicant must promptly return to custody and ordinary processing resumes.
+
+**Proposition-level authority:** Justice Kruger’s Part III for all eight on the Court’s jurisdictional premise.
+
+**Limits and questions not reached:** Parole of a refugee in place of admission as a refugee requires the Attorney General to find compelling individual public-interest reasons. Under §1184(f), one seeking to land for work on a United States vessel or an air carrier’s aircraft during a strike or lockout in the employer’s bargaining unit where service is intended needs a finding of national-security necessity. That restriction falls away if the employer documents to the Attorney General’s satisfaction at least one year of employment before the strike or lawful lockout, qualified crew service for that employer at least once in each of three months in the preceding year and continuation of the same services.
+
+##### Does §1226(c) require only initial arrest?
+
+**Holding:** The Attorney General must take covered persons into custody on release despite parole, supervision, probation or possible rearrest or imprisonment for the offense. Mandatory custody continues beyond arrest. Subsection (a) yields to subsection (c), whose special release provision has no six-month expiration.
+
+**Proposition-level authority:** Justice Kruger’s Part III for all eight on the Court’s jurisdictional premise.
+
+**Material application:** Section 1226(c)(1) covers inadmissibility under §1182(a)(2), deportability under §1227(a)(2)(A)(ii) or (iii), (B), (C) or (D), deportability under §1227(a)(2)(A)(i) for an offense with an actual sentence of at least a year, and terrorism grounds under §§1182(a)(3)(B) and 1227(a)(4)(B). National-security detention falls outside this class.
+
+**Limits and questions not reached:** Subsection (c)(2) permits release if the Attorney General determines under 18 U.S.C. §3521 that protection requires it for a witness, potential witness, cooperator in a major criminal investigation or an immediate family member or close associate of any of them. The person must satisfy the Attorney General of safety to people and property and likely appearance at each scheduled proceeding. The procedure must consider offense severity. Residents retain the separate rights to contest coverage and prolonged detention under *Demore*.
+
+##### What authority and ordinary review does §1226(a) provide?
+
+**Holding:** Pending a removal decision, the Attorney General may arrest and detain on a warrant and, outside subsection (c), continue custody or allow conditional parole or bond of at least $1,500 with approved security and prescribed conditions. Subsection (b) permits revocation at any time, rearrest under the original warrant and renewed detention.
+
+**Proposition-level authority:** Justice Kruger’s Part III for all eight on the Court’s jurisdictional premise.
+
+**Limits and questions not reached:** Work authorization is confined to permanent residents and those otherwise entitled apart from removal proceedings. Under the regulations and *Matter of Guerra* the detainee may request ordinary immigration-judge review and initially must show absence of danger and likely appearance. A further determination requires material change. The release power creates no statutory timetable or new burden of proof.
+
+##### Do these four provisions support a uniform six-month hearing regime?
+
+**Holding:** Neither paragraph of §1225(b) nor §1226(c) converts to §1226(a) after six months. None of the four statutes requires automatic initial or recurring six-month hearings, clear and convincing government proof of both risks, fixed weight toward release for time served or a uniform inquiry into alternatives. Avoidance of constitutional difficulty requires a permissible statutory reading.
+
+**Proposition-level authority:** Justice Kruger’s Part III for all eight on the Court’s jurisdictional premise.
+
+**Material application:** Identify the authority for each period, including judicial review, accounting for finality and stays. The class definition cannot aggregate different periods or restart confinement. A pending proceeding can still serve its purpose without a prediction of ultimate removal.
+
+**Treatment of earlier authority:** *Zadvydas* and *Clark* retain a separate rule under §1231(a)(6), including for previously unadmitted persons. After six months in that removal process, good reason to believe removal lacks a significant likelihood in the reasonably foreseeable future requires sufficient government rebuttal. If the prospect of removal no longer supports custody, provide effective supervised release absent independent authority.
+
+##### When may a lawful permanent resident demand an individual risk decision under §1226(c)?
+
+**Holding:** A legal or factual challenge to membership in a mandatory category that is neither insubstantial nor solely for delay opens individual review without a waiting period. Independently, the Fifth Amendment requires prompt review on request after six months of continuous §1226(c) detention without further showing. A resident who shows unreasonable prolongation is entitled to review earlier.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** Test each independently sufficient category. Acceptance of initial detention concedes no other ground. One established ground unaffected by the dispute can suffice. Without one, custody needs separate authority. Preparation, litigation or mixed motives alone do not establish sole delay. Seeking discretionary relief after accepting coverage does not contest membership.
+
+Resolve disputed periods and credit established continuous time. Examine the proceeding’s course, government diligence, foreseeable extensions and material obstruction. Good-faith defenses and review are legitimate. Deliberate delay bears on duration and justification. Six months gives access to a decision without further showing, with no presumption of release or deadline for removal.
+
+**Treatment of earlier authority:** *Demore* II-A, II-B and III preserve both routes. *Matter of Joseph* permits classification review but cannot require a showing that government success is substantially unlikely as the sole route to risk assessment. *Carlson* and *Flores* support brief initial custody. *Jackson* requires a continuing relation to purpose and *Foucha* a still-valid basis for confinement.
+
+##### What justifies continued custody after either required hearing, and when must review recur?
+
+**Holding:** At either required hearing the Government must establish present danger by clear and convincing evidence or a substantial risk of flight by a preponderance. The neutral adjudicator must have authority to release the person and must order release on lawful terms unless the Government proves a qualifying risk and shows that reasonably available conditions cannot adequately address it. Credit an earlier decision that actually applied these standards. Material change or further prolongation remains subject to meaningful review on request without automatic six-month renewal.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Limits and questions not reached:** Consider time in light of progress and purpose without fixed weight. Convictions matter but mere confirmation of category or arrest, or placing the burden on the detainee, cannot justify continued custody. Even proved risk cannot sustain confinement beyond a reasonable relationship to the proceeding or after its regulatory basis fails.
+
+**Treatment of earlier authority:** *Demore* IV preserves distinct burdens. *Addington* and *Salerno* support heightened assurance of danger. A preponderance suffices to establish a substantial risk of failure to appear.
+
+##### How must officials make required review available and how may a court enforce it?
+
+**Holding:** Officials must give understandable notice and a practical means to request and participate in review. Silence cannot defeat the right when the procedure is inaccessible. Identify the actual barrier, affected people and relief needed, including difficulties of language, literacy and obtaining legal help.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Operative remedy or transition:** Prioritize overdue decisions. In a proper individual proceeding under §2243 a conditional writ may set a definite, reasonably prompt deadline for lawful review. Enforce release on lawful terms absent the required justification at that time or independent custody authority. If the Government already failed to justify custody at the required hearing, give effective relief without indefinite further attempts at proof.
+
+**Treatment of earlier authority:** *Flores* requires workable access, *Lewis v. Casey* a remedy tied to demonstrated barriers and *Ventura* initial agency findings on classification, time and risk. *Boumediene* and *Castro* require effective judicial relief. Kim’s particular bond order remains specific to his case.
+
+### Means and alternatives when release depends on bond
+
+#### Hernandez v. Sessions — likely duties in setting bond
+
+**Docket or dockets:** Ninth Circuit No. 16-56829.
+**Decided:** June 25, 2018.
+
+##### What process is likely due when officials select or maintain a financial condition under §1226(a)?
+
+**Holding:** When officials find risk manageable on conditions and choose or maintain financial security, the class is likely to establish that Fifth Amendment due process requires consideration both of actual access to the security and of reasonably available less restrictive means to address appearance and safety. At the initial decision or an actual redetermination give a practical opportunity to supply information. Officials may test reliability and use the available information without awaiting a formal request.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III on both constitutional inquiries, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Kagan and Kruger. Thomas also joined the account of statutory choices.
+
+**Material application:** Consider resources, accessible backing, the effects of nonpayment, lower lawful sums, monitoring or supervision with or without bond and conditional parole as appropriate. An unattainable amount may prolong confinement without creating an incentive to appear. Matias’s $3,000 bond survived repeated review without financial inquiry. Hernandez’s first judge reported considering means. A later judge set $5,000 with monitoring after testimony that she could afford $1,500. Silence alone does not prove omission, but the policy permitted omission at each review.
+
+**Limits and questions not reached:** Section 1226(a) permits detention, conditional parole or bond of at least $1,500 with approved security and conditions. If the minimum is inaccessible, consider other lawful options. An officer finding lesser safeguards inadequate may impose an unaffordable amount. Neither the ordinary burden on danger and appearance nor the material-change requirement for further review shifts. Certification, deadlines as such and the statutory, bail and equal protection theories lay outside this review.
+
+**Treatment of earlier authority:** *Mathews* weighs the risk of avoidable confinement against the modest cost of inquiry during an existing decision. *Turner* illustrates the value of evidence of means without making affordability a condition of release. *Demore* supports practical safeguards without importing its mandatory-custody timetable or burdens.
+
+For *Hernandez v. Sessions*, Ninth Circuit No. 16-56829, June 25, 2018, see Federal Courts: Habeas and Collateral Review for class controversy and review and Federal Courts: Immunities and Remedies for scope of interim class relief.
+
 ### Mandatory pre-order detention: coverage, category disputes, duration and burdens
 
 #### Demore v. Kim - pre-order coverage and individual custody review
@@ -996,9 +1135,13 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 **Proposition-level authority:** Part III of Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter and Ginsburg; five direct joins.
 
+**Current-force modification:** *Jennings* requires understandable notice and a practical opportunity to request and participate in review. Resolve disputed periods, credit established continuous §1226(c) custody and give overdue determinations priority. Officials cannot rely on silence where the procedure is inaccessible.
+
 **Limits and questions not reached:** The six-month point is a constitutional procedural checkpoint, not a construction of section 1226(c), Zadvydas's post-removal-period presumption or a deadline for completing removal proceedings; on request it requires a prompt hearing without further showing, not release. Relevant circumstances for earlier unreasonable prolongation include the Government's diligence, the actual course of the proceedings, foreseeable developments that will extend them and materially obstructive conduct by the detainee. Good-faith use of available defenses and review is not misconduct; prolongation the detainee deliberately causes does not by itself require release but bears on why detention has lasted and whether continued custody is justified.
 
 **Treatment of earlier authority:** Jackson v. Indiana's requirement that the duration of confinement bear a reasonable relation to its purpose is extended to prolonged pre-order mandatory immigration custody. Foucha supplies the rule that a ground sufficient to begin confinement does not authorize continuing it once the justification has changed. Gilbert, Krimstock and Fairley are extended to prolonged immigration custody: an initial justification does not alone justify continuation. Zadvydas's recognition that prolonged immigration detention warrants scrutiny informs the checkpoint; its post-order removal-purpose limit, six-month presumption, burdens and supervised-release remedy remain confined to section 1231(a)(6).
+
+**Later-authority backlinks:** *Jennings v. Rodriguez*, No. 15-1204, February 27, 2018, Part IV on time credited and effective access to the resident’s hearing.
 
 ##### What the Government must prove at a required individualized custody hearing
 
@@ -1006,9 +1149,13 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 **Proposition-level authority:** Part IV of Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter and Ginsburg; five direct joins, reaching every hearing the decision requires.
 
+**Current-force modification:** *Jennings* requires credit for an adequate prior determination and meaningful review on request for material change or further prolongation. There is no automatic six-month renewal. A court may set a definite, reasonably prompt deadline on an individual writ and must enforce release on lawful terms absent timely justification or independent authority. A failed showing permits no indefinite retries.
+
 **Limits and questions not reached:** The hearing addresses current circumstances; prior convictions are relevant but not conclusive. A hearing that merely confirms the statutory category or ratifies the initial custody decision does not satisfy the Constitution. A detention order entered after such a hearing is not an unlimited entitlement to detain; changed circumstances or further prolongation remain reviewable. These burdens govern hearings this decision requires for section 1226(c) custody; other detention regimes retain their own standards, and post-order custody is governed by section 1231 and Zadvydas on their own terms. The release-pending-appeal allocation of 18 U.S.C. section 3143(b) does not govern this civil confinement.
 
 **Treatment of earlier authority:** Addington's allocation of the risk of error supports clear-and-convincing proof of danger without making its commitment standard general for every civil confinement. Salerno's governmental clear-and-convincing proof of dangerousness informs the danger standard; its pretrial regime is not otherwise transferred. Krimstock requires government to support a continuing deprivation before a neutral decisionmaker able to order release, and Cooper v. Oklahoma shows that a misallocated burden can place the consequences of uncertainty on the person facing a grave deprivation. Foucha's civil-commitment burden remains confined to that channel. Connecticut Department of Public Safety v. Doe is distinguished because a substantial category dispute or the duration safeguard makes current risk material.
+
+**Later-authority backlinks:** *Jennings v. Rodriguez*, No. 15-1204, February 27, 2018, Part IV on renewal and enforcement under either route to review.
 
 ##### What the vacatur and custody remand require
 
@@ -1053,9 +1200,54 @@ For review of the disputed criminal predicate in Leocal, November 9, 2004, No. 0
 
 **Proposition-level authority:** O'Connor's opinion of the Court, unanimous; all nine Justices join each proposition.
 
+**Current-force modification:** *Dimaya* preserves the distinction between force and injury and the exclusion of this offense. In matters properly open for decision, §16(b) cannot support aggravated-felony removal or the associated cancellation bar through 8 U.S.C. §1101(a)(43)(F). The separate §16(a) rule stands.
+
 **Material application:** Impaired driving’s risk of accidental or negligent injury does not establish the specified risk that force will be employed against another during the felony. The separately satisfied sentence requirement of §1101(a)(43)(F) cannot supply the missing crime-of-violence predicate.
 
 **Limits and questions not reached:** The same recklessness reservation and corrective immigration mandate govern both statutory routes.
+
+**Later-authority backlinks:** *Sessions v. Dimaya*, No. 15-1498, April 17, 2018, on the constitutional limit on using §16(b) in removal.
+
+### Vagueness of the residual crime-of-violence ground for removal
+
+#### Sessions v. Dimaya — aggravated-felony removal and cancellation
+
+**Docket or dockets:** No. 15-1498.
+**Decided:** April 17, 2018.
+
+For independent judicial review of the final order in *Sessions v. Dimaya*, No. 15-1498, April 17, 2018, see Federal Courts.
+
+##### What must the Government establish and what does the California residential burglary conviction show?
+
+**Holding:** Under 8 U.S.C. §§1229a(c)(3)(A), 1227(a)(2)(A)(iii) and 1101(a)(43)(F), the Government must prove deportability of an admitted person by clear and convincing evidence. This ground requires a post-admission conviction for a crime of violence under 18 U.S.C. §16, excluding a purely political offense, with imprisonment imposed for at least one year.
+
+**Proposition-level authority:** Justice Kruger’s Part I, unanimous.
+
+**Material application:** The 2007 conviction with a two-year sentence met the timing and sentence conditions. California Penal Code §459 reaches invited entry with criminal intent. Residential burglary lacks the element of using, attempting or threatening physical force against another’s person or property required by §16(a). The Board rejected generic burglary and made no finding of actual confrontation.
+
+**Treatment of earlier authority:** Under *Descamps* and *Mathis*, the information and abstract identify the alternative offense of residential burglary. An allegation of unlawful entry adds no element.
+
+##### Does §16(b) ask about characteristic risk, the least dangerous instance or the defendant’s actual acts?
+
+**Holding:** Section 16(b) asks whether a felony as ordinarily committed entails a substantial risk of the offender using physical force against another’s person or property during commission. The offense’s nature or reliable experience may show that risk without a force element or a numerical estimate. Neither one nonviolent example nor proof of the individual’s actual conduct answers the statutory question.
+
+**Proposition-level authority:** Justice Kruger’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *Leocal* distinguishes force during commission from resulting injury. *Rodriguez-Castellon* retains its ordinary-offense construction and exclusion of speculative escalation. *Nijhawan* permitted proof of a separately specified loss. No comparable circumstance here authorizes trying the acts underlying the conviction, even to avoid the constitutional question.
+
+##### May §16(b) establish deportability or the corresponding bar to cancellation through §1101(a)(43)(F)?
+
+**Holding:** The Fifth Amendment requires the same fair notice and protection against arbitrary enforcement as a penal law when an aggravated-felony classification exposes a lawful permanent resident to removal and bars cancellation. Every use of §16(b) through §1101(a)(43)(F) for these consequences is void for vagueness because the law leaves both the ordinary episode and the necessary degree of risk inadequately defined.
+
+**Proposition-level authority:** Justice Kruger’s Parts III and IV, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** An intruder might encounter resistance, while an invited entrant might intend fraud. Confining risk to the offender’s active force during commission and omitting comparisons with other crimes identify what to predict and when. They supply no standard for selecting a representative entry or judging how likely force must be. The defect reaches Dimaya even if his conviction is certain.
+
+**Limits and questions not reached:** Section 16(a), independent grounds and the civil burden survive. Other statutory uses of §16(b), qualitative assessments of risk on proved conduct, detention and the merits of separate charges remain outside the decision.
+
+**Operative remedy or transition:** Affirmed, 6–3. Apply the prohibition to properly open matters. Final orders remain subject to independent reopening requirements. The convictions and rejection of generic burglary stand. The Board must omit §16(b) from both determinations and allow Dimaya to contest any independent preserved charge, including two qualifying convictions for crimes involving moral turpitude outside one scheme under §1227(a)(2)(A)(ii). End proceedings if none survives. Otherwise consider any available application under §§1229a(c)(4) and 1229b(a). Dimaya must establish eligibility, including five years as a lawful permanent resident, seven years of continuous residence after admission in any status and no disqualifying aggravated felony, and merit favorable discretion.
+
+**Treatment of earlier authority:** *Jordan* supports full vagueness review while preserving its settled fraud rule. *Johnson v. United States* (2015) extends to these combined uncertainties and *Beckles* shows why specifying a dwelling cannot cure them. *Rodriguez-Castellon* loses force as affirmative authority for removal on ordinary risk here. Its exclusion, review and burden holdings and *Leocal*’s exclusions remain. *Moncrieffe* distinguishes eligibility from discretion, where admissible conduct evidence and equities may matter.
 
 ### Aggravated-felony removal for a lewd act involving a child
 
@@ -1070,6 +1262,8 @@ For review of the disputed criminal predicate in Leocal, November 9, 2004, No. 0
 
 **Proposition-level authority:** Ginsburg’s opinion of the Court, joined throughout by all except Thomas (eight).
 
+**Current-force modification:** *Dimaya* preserves the ordinary-offense construction and this exclusion but displaces affirmative reliance on the risk inquiry for deportability or the corresponding bar to cancellation under §1101(a)(43)(F). The review rule and burden of proof stand. The prohibition governs properly open cases and does not itself reopen final orders.
+
 **Material application:** Section 288(c)(1) reaches a willful lewd act upon or with a child aged fourteen or fifteen, with intent to arouse, appeal to or gratify sexual desires as specified in §288(a), by someone at least ten years older. California law reaches nonviolent touching and an offender’s inducement of a child to touch himself or herself. The age difference, risk of exploitation or injury, and possibility of resistance do not establish that physical force is a characteristic risk of accomplishing those acts.
 
 **Limits and questions not reached:** The Court decided the classification of this offense. It did not adjudicate an independent charge of child abuse under §1227(a)(2)(E)(i).
@@ -1078,7 +1272,44 @@ For review of the disputed criminal predicate in Leocal, November 9, 2004, No. 0
 
 **Treatment of earlier authority:** *Leocal v. Ashcroft* distinguishes the risk of using force in committing an offense from the risk of resulting harm. That distinction also governs an intentional offense. *James v. United States* and *Chambers v. United States* examined whether an encounter was characteristic or speculative under a different statute measuring the risk of injury.
 
+**Later-authority backlinks:** *Sessions v. Dimaya*, No. 15-1498, April 17, 2018, Parts II–IV on characteristic risk and vagueness.
+
 For judicial review and the Government’s burden, see [*Rodriguez-Castellon*, 733 F.3d 847 below, March 16, 2015, under Federal Courts](../HOLDINGS.md#who-decides-whether-the-conviction-fits-the-aggravated-felony-category-on-which-the-board-sustained-removal).
+
+### Sexual abuse of a minor by deliberate harmful contact
+
+#### Larios-Reyes v. Lynch — the Maryland third-degree sex offense
+
+**Docket or dockets:** Fourth Circuit No. 15-2170.
+**Decided:** April 30, 2018.
+
+##### Must sexually oriented touching intended to harm a child also be intended to arouse or gratify?
+
+**Holding:** Sexual abuse of a minor under 8 U.S.C. §1101(a)(43)(A) includes intentional, sexually oriented intimate touching to harm a child under fourteen by someone at least four years older. The Government need not establish an additional purpose of arousal or gratification. Every alternative under Maryland Criminal Law §3-307(a)(3) qualifies.
+
+**Proposition-level authority:** Justice Breyer’s opinion, unanimous on classification.
+
+**Material application:** Maryland requires those ages and intentional touching of either participant’s genital, anal or other intimate area for arousal, gratification or abuse of either participant. Ordinary affection between relatives or friends and accepted medical acts are excluded. A purpose of arousal or gratification gives the touching its sexual character. For abuse, *LaPin* requires a sexually oriented act intended to cause physical or other harm. Under 18 U.S.C. §§2244 and 2246(3) as understood in 1996, sexual contact even through clothing may be intended to abuse, humiliate, harass or degrade. That usage confirms that deliberate sexual mistreatment can consist in the harm itself.
+
+**Limits and questions not reached:** The decision concerns this contact offense and these ages. It leaves noncontact offenses, other age provisions and sentencing law open.
+
+**Treatment of earlier authority:** *Esquivel-Quintana* uses contemporaneous criminal statutes as evidence of meaning without importing every element. Its under-sixteen rule for intercourse abusive solely by age stands. The sentencing analogy in the Fourth Circuit’s *Diaz-Ibarra* supplies no general requirement of gratification.
+
+##### How must the Government establish that the conviction supports removal?
+
+**Holding:** Under §§1229a(c)(3)(A) and 1227(a)(2)(A)(iii) the Government must show deportability by clear and convincing evidence. The least conduct covered by the offense of conviction after admission must satisfy the federal definition. Sexual abuse under §1101(a)(43)(A) carries no minimum one-year sentence condition.
+
+**Proposition-level authority:** Justice Breyer’s opinion, unanimous on proof and the mandate.
+
+**Material application:** The comparison accepts the identification of subsection (a)(3) and covers all its purposes. A plea account cannot add a motive. Although *Bible* includes the buttocks among intimate areas, no state application extends the offense beyond *LaPin* to ordinary nonsexual discipline. The suspended 364-day sentence leaves the classification intact.
+
+**Operative remedy or transition:** The Fourth Circuit must reject the mismatch claim and deny the petition absent another preserved ground for relief, leaving the Board’s order effective. It must return any material unresolved matter requiring agency judgment to the Board. The release direction dependent on setting aside removal loses prospective force. Custody requires its own present authority.
+
+**Material judgment:** Eight Justices reversed. Chief Justice Stone-Zsela would vacate. All nine agreed on eliminating the circuit’s vacatur of removal and dependent release direction and on remand.
+
+**Treatment of earlier authority:** *Descamps* and *Mathis* allow conviction records to identify alternative elements requiring agreement, without selecting among factual means. Under *Duenas-Alvarez*, statutory text or authoritative construction can establish overbreadth directly. An unusual extension beyond corresponding elements requires an actual state application.
+
+For review of the disputed predicate, see Federal Courts. For the Board’s authority and when a court may complete the comparison, see Administrative Law. Both questions arise in *Larios-Reyes v. Lynch*, Fourth Circuit No. 15-2170, April 30, 2018.
 
 ### Age as the sole basis for sexual abuse of a minor
 
@@ -1399,6 +1630,64 @@ See also [review of the legal classification despite conceded inadmissibility](.
 
 **Treatment of earlier authority:** *Moncrieffe* requires comparison of what the conviction necessarily proves and separates eligibility from discretion. *Mellouli* rejects substantial overlap as a substitute for a federal condition. Under *City of Arlington* courts determine the scope of delegation independently. A reasonable agency choice made by authorized means controls only within that scope. *Matter of Bautista* is rejected to the extent it dispensed with the property-use condition.
 
+### Temporary Protected Status and the admission requirement for adjustment
+
+#### Ramirez v. Brown — status and admission
+
+**Docket or dockets:** Ninth Circuit No. 14-35633.
+**Decided:** May 21, 2018.
+
+##### Does a domestic grant of Temporary Protected Status supply admission to the United States?
+
+**Holding:** During protection, 8 U.S.C. §1254a(f)(4) treats the recipient as having and maintaining lawful nonimmigrant status wherever that condition matters under §§1255 and 1258. It supplies no admission. A person who entered without inspection needs an independent admission, parole or applicable statutory exception to adjust under §1255(a).
+
+**Proposition-level authority:** Part III–A of Justice Kruger’s opinion, joined by Chief Justice Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. Thomas and Roberts also joined on the premise of jurisdiction.
+
+**Material application:** Admission ordinarily requires lawful entry after inspection and authorization under §1101(a)(13)(A). An approved self-petition under the Violence Against Women Act provides a separate route under §1255(a). Otherwise that provision requires inspection and admission or parole. The applicant must also apply for adjustment, qualify for an immigrant visa, be admissible for permanent residence and have a visa immediately available on filing. The ultimate choice remains discretionary.
+
+**Limits and questions not reached:** Treating a person as having lawful status does not establish the prior admission that ordinarily precedes that status under §1184(a). Section 1258(a) separately addresses prior nonimmigrant admission and continuing status. Section 1255(b) expressly records permanent admission upon adjustment. Subsections (g) and (h)(1) deem the special immigrants in §1101(a)(27)(K) and (J), respectively, paroled for §1255(a). Temporary protection carries neither instruction.
+
+**Treatment of earlier authority:** *City of Arlington* requires courts to identify delegated choices independently. Discretion whether to adjust gives no controlling power over the legal definition of admission. Informal agency views carry persuasive weight only. The Court adopted the circuit distinction in *Serrano* and rejected the inference of admission in *Flores*.
+
+##### Did marriage to a citizen and an approved family petition remove the entry requirement?
+
+**Holding:** The immediate-relative exception to §1255(c)(2) leaves §1255(a)’s admission condition in force. On independent review of both summary judgment motions, the agency’s stated ground for denial satisfies 5 U.S.C. §706(2)(A).
+
+**Proposition-level authority:** Part III–B of Justice Kruger’s opinion, joined by Chief Justice Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. Thomas and Roberts joined this holding and remedy on the premise of jurisdiction.
+
+**Material application:** Subject to §1255(k), paragraph (c)(2) addresses unauthorized work before filing, unlawful status at filing and failure to maintain lawful status since entry. The last ground excuses technical lapses or those beyond the applicant’s fault. Paragraph (2) excepts immediate relatives and special immigrants under §1101(a)(27)(H)–(K). Paragraph (7) separately addresses present lawful nonimmigrant status for employment-based applicants. Ramirez’s marriage removed the paragraph (2) bar. His unauthorized entry and absence of parole or statutory substitute still defeated adjustment.
+
+**Limits and questions not reached:** The Court accepted application and visa availability and assumed inspection in Ramirez’s favor without finding a concession. The distinct inadmissibility question under §1182(a)(6)(A)(i) fell outside the grant.
+
+**Operative remedy or transition:** Reverse and remand, 7–2. The Ninth Circuit must direct the District Court to enter summary judgment for the federal defendants on the challenge under the Administrative Procedure Act. The adjustment denial, approved family petition and temporary protection remain intact.
+
+**Treatment of earlier authority:** *Kerry v. Din* preserves admission requirements independent of a family petition.
+
+For appealability, final agency action and district court jurisdiction in *Ramirez v. Brown*, Ninth Circuit No. 14-35633, May 21, 2018, see Federal Courts.
+
+### Time and place of the first hearing in a notice stopping physical presence
+
+#### Pereira v. Sessions — notice and the period for cancellation of removal
+
+**Docket or dockets:** No. 17-459.
+**Decided:** June 21, 2018.
+
+##### Does service of charges lacking a first hearing time or place stop the accrual of qualifying presence?
+
+**Holding:** A paper omitting either the time or the place of the first removal hearing does not itself stop accrual under 8 U.S.C. §1229b(d)(1)(A), even if personally served and without a showing of prejudice. The reference to a notice to appear under §1229(a) incorporates the paired requirements of §1229(a)(1)(G)(i).
+
+**Proposition-level authority:** Part II of Justice Kagan’s opinion, unanimous. All nine also joined Part III on the effect of the later notices.
+
+**Material application:** The May 31, 2006 form named the Boston court and a room but supplied no date or time. Filing added neither. The separate 2007 notice went to the street address instead of the post office box Pereira supplied and came back undelivered. The next setting in 2013 came more than ten years after entry on June 22, 2000. Without effective intervening service established, the Court left open whether later effective service can complete deficient notice.
+
+**Limits and questions not reached:** For ordinary cancellation, accrual ends on qualifying service or commission of a qualifying offense, whichever occurs first. The offense must be one described in §1182(a)(2) that makes the person inadmissible under that provision or removable under §1227(a)(2) or (4). The notice branch excepts §1229b(b)(2) applications by battered spouses or children. Section 1229(a)(2) presupposes a setting to change or postpone. Its exception for an undetained person who failed to supply a required address concerns notice of a change. Under §1229(b)(1) the first hearing ordinarily must allow at least ten days after service to secure counsel unless the person requests an earlier hearing in writing.
+
+**Operative remedy or transition:** The First Circuit judgment is reversed. It must return cancellation to the Board without the May 2006 cutoff. Reopening and conceded removability stand. Under §§1229a(c)(4)(A) and 1229b(b)(1), Pereira must establish ten years of continuous physical presence immediately preceding application, good moral character during that period, no disqualifying conviction under subparagraph (C) and exceptional and extremely unusual hardship from removal to a citizen or lawful permanent resident spouse, parent or child. The agency exercises discretion if he qualifies.
+
+**Treatment of earlier authority:** *Digital Realty* gives the incorporated statutory definition effect. The different wording for removal in a person’s absence addresses both initial and changed settings. *Martinez Gutierrez* retains the separate offense trigger.
+
+For reviewability in *Pereira v. Sessions*, No. 17-459, June 21, 2018, see Federal Courts. For the Board’s authority over scheduling, see Administrative Law.
+
 ### A child’s own admission, permanent residence and eligibility for cancellation
 
 #### Holder v. Martinez Gutierrez, 566 U.S. 583 (2012) — eligibility for cancellation
@@ -1487,6 +1776,45 @@ See also standing to seek an explanation of a spouse’s visa refusal in [Federa
 **Limits and questions not reached:** Din’s general assertion of bad faith and the pleaded description of payroll work did not plausibly show dishonest reliance. The Court left open further inquiry or relief for a properly explained but wholly unsupported charge or a particularized, plausible allegation of dishonesty.
 
 **Treatment of earlier authority:** *Mandel*’s limit on review once the Executive gives a legitimate good-faith reason extends to the citizen’s claim of marital liberty.
+
+### Judicial review and statutory limits of a class suspension of entry
+
+#### Trump v. Hawaii — officer review and limits of the entry power
+
+**Docket or dockets:** No. 17-965.
+**Decided:** June 26, 2018.
+
+##### Can a court review the general directive before officers decide individual applications?
+
+**Holding:** Section 1331 supplies jurisdiction to test the statutory and constitutional validity of the rule binding officers. Equity permits prospective relief against responsible officers acting beyond delegated power absent displacement by Congress. Section 702 of title 5 waives immunity for the nonmonetary claim subject to retained review limits.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Limits and questions not reached:** The rule binds officers before individual decisions. Deciding its legal force requires neither review of the President under the Administrative Procedure Act nor reconsideration of intelligence, an individual consular decision or the choice of applicants.
+
+**Treatment of earlier authority:** *Reich* applies to the officers carrying out this directive. *United States v. Texas* distinguishes a binding rule from future discretion. *Din* concerned reasons for an individual refusal.
+
+##### Does Proclamation 9645 satisfy the delegated power to restrict entry?
+
+**Holding:** Under 8 U.S.C. §1182(f), upon finding entry of a class detrimental to national interests the President may suspend entry for the period deemed necessary or impose appropriate restrictions. Neither an emergency nor a fixed sunset is required. The worldwide review and findings underlying Proclamation 9645 met that condition.
+
+**Proposition-level authority:** Justice Kagan’s Part II, unanimous.
+
+**Material application:** Defects in identification, information sharing and security presented risks individual screening might leave unresolved. Additional risks in Somalia, cooperation by Iraq, added screening for Iranian students and exchange visitors, reassessment every 180 days and Chad’s removal showed differentiated operation and actual review.
+
+**Limits and questions not reached:** Individual screening continues. Section 1187 governs visa-free travel without guaranteeing entry to visa holders. Section 1185(a)(1) does not enlarge the suspension power.
+
+**Treatment of earlier authority:** *Pereira* requires independent judicial determination of the boundaries of the delegation.
+
+##### Does the ban on nationality preferences in issuing immigrant visas defeat this suspension?
+
+**Holding:** Section 1152(a)(1)(A) bars independent nationality preferences among otherwise eligible immigrant visa applicants. Subparagraph (B) preserves choices of processing procedures and places. The prohibition leaves intact the distinct power to suspend entry of immigrants and nonimmigrants on the required finding.
+
+**Proposition-level authority:** Justice Kagan’s Part II, unanimous.
+
+**Limits and questions not reached:** Section 1201(g) requires withholding a visa when the requisite ineligibility appears. Section 1201(h) gives a visa holder no guarantee of admission. No separate discriminatory allocation was proved. The Court did not decide the legal basis for any particular refusal.
+
+For *Trump v. Hawaii*, No. 17-965, June 26, 2018, see Federal Courts: Justiciability for standing and continuing exposure, First Amendment for religious selection, and Federal Courts: Immunities and Remedies for reach and dissolution of the injunction.
 
 ### State licensing sanctions and federal verification of employment eligibility
 

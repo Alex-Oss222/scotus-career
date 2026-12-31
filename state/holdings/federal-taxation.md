@@ -1,10 +1,31 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Federal Taxation
+
+### Corrupt obstruction of a particular IRS action
+
+#### Marinello v. United States — tax obstruction
+
+**Docket or dockets:** No. 16-1144.
+**Decided:** March 21, 2018.
+
+##### What must the Government prove about the object of a corrupt endeavor under 26 U.S.C. §7212(a)?
+
+**Holding:** Under the omnibus clause of 26 U.S.C. §7212(a) the Government must prove beyond a reasonable doubt that the accused corruptly sought an unlawful advantage by intentionally trying to hinder a particular audit, investigation, targeted collection effort or comparable focused IRS action, using conduct tending to impede that work and connected to it in time, cause or logic. When the accused acted, the IRS action must have been pending and known to the accused or at least reasonably foreseeable to that person from facts then known, even before the action began.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Routine processing of returns and the general chance of detection supply no specific target. Concealment to keep unpaid taxes may accompany nonfiling or record violations under §7203. Foreseeability cannot substitute for intent to hinder the focused action. The Government need not establish actual prediction, formal notice, knowledge of probable effect or success.
+
+**Limits and questions not reached:** The Court did not decide the force or threat provision, the sufficiency of a bare omission as conduct or jury agreement on a means of obstruction.
+
+**Treatment of earlier authority:** *Aguilar* illustrates the connection to official work but its pendency and knowledge requirements govern §1503. *Arthur Andersen* illustrates advance obstruction while retaining actual contemplation for persuasion about evidence under §1512.
+
+For review of the proof, instruction and dependent sentence in *Marinello v. United States*, No. 16-1144, March 21, 2018, see Criminal Procedure.
 
 ### Bankruptcy fiduciaries’ filing and payment duties
 
@@ -1838,6 +1859,39 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 **Operative remedy or transition:** The full-time rule applies to services performed on or after April 1, 2005. The assessments for the residents’ full-time patient care in the second quarter of 2005 stand.
 
 For the general standard of review for Treasury regulations in *Mayo*, No. 09-837, January 11, 2011, see [Administrative Law](../HOLDINGS.md#whether-binding-treasury-regulations-receive-a-distinct-tax-specific-standard-of-review).
+
+### Railroad retirement tax on shares acquired through nonqualified options
+
+#### Wisconsin Central Ltd. v. United States — compensation and refunds
+
+**Docket or dockets:** No. 17-530.
+**Decided:** June 21, 2018.
+
+##### Did the value above the exercise price constitute money remuneration for either railroad retirement tax?
+
+**Holding:** For both employee and employer taxes under 26 U.S.C. §§3201 and 3221, §3231(e)(1) requires remuneration for service in money or an instrument usable directly in its place. Classification turns on what the employer furnished to discharge its obligation. The spread on these nonqualified options falls outside both bases because the railroads furnished equity that the employees had to sell to obtain money.
+
+**Proposition-level authority:** Justice Thomas’s opinion, joined by Stone-Zsela, Kennedy, Roberts and Kruger.
+
+**Material application:** Employees could pay the costs and keep the shares, direct the agent to sell enough to cover costs or have it sell everything and wire the balance. Even a single instruction for immediate payment involved both acquisition and sale. A buyer furnished the proceeds. A merchandise order, by contrast, itself pays for goods even if usable only at the company store. The railroads’ original tax treatment did not control independent review.
+
+**Limits and questions not reached:** Section 3231(e)(12) excludes remuneration attributable to the transfer of a share on exercise of a §422(b) incentive option or under a §423(b) employee stock purchase plan and to the recipient’s disposition of that stock. It can protect connected payments such as cash for a fraction of a share. Its inapplicability here leaves paragraph (1) to govern. An award obliging the employer to settle in cash fell outside the question.
+
+**Treatment of earlier authority:** *Quality Stores* retains its treatment of employment-based severance and the distinction between withholding and coverage under the Federal Insurance Contributions Act. Section 3121(a) expressly reaches the cash value of noncash benefits. An employment connection alone cannot satisfy the railroad statute’s additional monetary condition.
+
+For the effect of Treasury’s cross-reference in *Wisconsin Central Ltd. v. United States*, No. 17-530, June 21, 2018, see Administrative Law.
+
+##### What must the refund court determine separately for the employer and employee shares?
+
+**Holding:** Excluding the spread requires determination of each railroad’s recoverable overpayment under §§6402 and 7422 and 26 C.F.R. §31.6402(a)-2(a). An exception allowing recovery of employer tax does not itself permit recovery of employee tax withheld.
+
+**Proposition-level authority:** The same five Justices joined Justice Thomas’s refund directions.
+
+**Operative remedy or transition:** The Seventh Circuit judgment is reversed and all three suits remanded under 28 U.S.C. §2106. Honor the stipulations on transactions, amounts and filings for 2006–2013. Apply limitations, verify timely administrative claims on the prescribed form specifying return periods, detailed grounds, supporting facts and other required information, apply statutory credits and exclude amounts subject to mandatory credit under §31.3503-1.
+
+Under paragraph (a)(1)(ii), the employer generally must first repay or reimburse the employee or secure consent. It must also include a claim for the corresponding employee tax. These requirements fall away to the extent there was no withholding or, after reasonable efforts to repay, reimburse or obtain consent, the employee cannot be found or refuses consent.
+
+For tax actually collected, paragraph (a)(2) requires certification of repayment, reimbursement or written consent and retention of the applicable written receipt showing date and amount, reimbursement evidence or written consent. For collections before the claim year the employer must also retain a written statement from the employee and certify that it obtained one. The employee must state that any prior claim for credit or refund was rejected or none was made and that none will be made. Under paragraph (a)(1)(ii), an unrejected claim or use of the overcollection to claim an income-tax credit or refund, including a special refund, bars recovery of that earlier-year employee tax. Paragraph (a)(1)(iii) bars employer recovery by credit or refund of any Additional Medicare Tax under §3201(a), calculated under §3101(b)(2), deducted or withheld from an employee.
 
 ### Payroll taxes on compensation paid at involuntary separation
 

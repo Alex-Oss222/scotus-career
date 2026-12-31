@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Civil Rights
 
@@ -4124,6 +4124,25 @@ For jurisdiction, political questions, invitee immunity and the remand limits, s
 **Operative remedy or transition:** The D.C. Circuit was affirmed. The family’s TVPA claims against the Palestinian Authority and the Palestine Liberation Organization were dismissed because neither is a natural person.
 
 **Treatment of earlier authority:** *Kadic v. Karadzic* and *Doe v. Karadzic* recognized the statutory action under color of foreign law. *Abebe-Jira v. Negewo* recognized a distinct action for personal participation in or supervision of official torture. *Sosa v. Alvarez-Machain* distinguished Alien Tort Statute jurisdiction from a domestic cause of action. The enacted TVPA determines its own defendants.
+
+### Attribution of a retaliatory arrest to a municipality
+
+#### Lozman v. City of Riviera Beach — final authority and actual inducement
+
+**Docket or dockets:** No. 17-21.
+**Decided:** June 18, 2018.
+
+##### Must the arresting officer personally share the municipality’s retaliatory purpose under §1983?
+
+**Holding:** The plaintiff must prove by a preponderance that a municipal policy, a decision by a final policymaker or a settled practice actually caused the arrest in violation of the First Amendment. The officer may carry out the reprisal without knowing its purpose. An independent decision to arrest unconnected to the policy defeats causation.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Identify final authority for the specific function under state and local law, including usage with legal force. Council membership, control of the meeting, employment and power to reverse a decision do not themselves establish that authority. Neither one member’s hostility nor employees’ collective knowledge establishes the City’s purpose. A direction to remove Lozman alone would not necessarily show that the City procured his arrest.
+
+**Treatment of earlier authority:** *Monell* and *Los Angeles County v. Humphries* require municipal causation for damages as well as prospective relief. *McMillian* ties authority to the function. *Connick* governs the different claim of failure to train. *Gibson* distinguishes an employee’s lack of personal awareness from absence of injury. *Fairley* requires identifying the injury resolved by an employee verdict. *Hartman* requires actual inducement of a prosecution even where probable cause exists. Its distinction between power and causation applies here, but the presumption of independent prosecutorial judgment does not automatically extend to an officer.
+
+For the elements of retaliation and lawful grounds for the same arrest in *Lozman v. City of Riviera Beach*, No. 17-21, June 18, 2018, see First Amendment. For instructional review and remand see Federal Courts.
 
 ### Municipal liability and final policymaking
 

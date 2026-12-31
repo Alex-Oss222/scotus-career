@@ -1,10 +1,31 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Constitutional Structure
+
+### Legislation barring a pending challenge to a federal trust acquisition
+
+#### Patchak v. Zinke — legislative power and pending suits
+
+**Docket or dockets:** No. 16-498.
+**Decided:** February 27, 2018.
+
+##### Did Congress exercise judicial power by requiring prompt dismissal of this pending suit?
+
+**Holding:** Section 2(b) of the Gun Lake Trust Land Reaffirmation Act validly changes the law governing this statutory challenge. Its prohibition on filing or maintaining in federal court an action relating to the Bradley Property operates independently of its dismissal instruction, overrides contrary law and expressly reaches suits pending on September 26, 2014. The courts must apply it to this demand, even when the plaintiff seeks an injunction against the Secretary.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, joined by Thomas, Ginsburg, Breyer, Sotomayor, Kagan and Kruger. Five joined the controlling ground concerning withdrawal of consent in Part II.
+
+**Material application:** Restoration of review could still help Patchak. Judges independently decide constitutionality and coverage by identifying the parcel, examining the relief sought and applying the new restriction. Congress prescribed no finding about federal jurisdiction over the Band in 1934. The 2012 decision permitted further litigation and left the acquisition’s validity pending.
+
+**Limits and questions not reached:** The grant excluded due process, the merits of the acquisition and the independent effect of §2(a)’s ratification. The Court did not decide the limits on legislation governing private litigation or foreclosing all review of a constitutional claim.
+
+**Treatment of earlier authority:** *Landgraf* gives effect to express temporal reach within constitutional bounds. *Plaut* protects completed private judgments. *Klein* forbids prescribing a result under unchanged law. *Robertson* permits substitution of a rule for judicial application. Under *Bank Markazi*, Parts I and II, specificity and predictability matter but neither alone decides whether Congress exercised judicial power.
+
+For withdrawal of consent and the officer remedy in *Patchak v. Zinke*, No. 16-498, February 27, 2018, see Federal Courts: Immunities and Remedies.
 
 ### Legislation changing execution law for one pending dispute
 
@@ -112,6 +133,72 @@ For the other questions in *United States v. Alaska*, April 21, 1992, No. 118, O
 
 **Treatment of earlier authority:** The October 6, 1975 decree, 423 U.S. 1, is supplemented under retained jurisdiction. The February 25, 1986 Massachusetts boundary decision, 475 U.S. 89, is implemented without reopening its classifications.
 
+### Congressional control of state repeal and the remaining sports wagering prohibitions
+
+#### Murphy v. National Collegiate Athletic Association — legislative choice and severability
+
+**Docket or dockets:** Nos. 16-476 and 16-477.
+**Decided:** May 14, 2018.
+**Companion or consolidated matters:** The state officials and the New Jersey Thoroughbred Horsemen’s Association challenged the same 2014 injunction. The holdings and component dispositions apply in both dockets.
+
+##### Did New Jersey authorize or license sports wagering by selectively repealing its prohibitions?
+
+**Holding:** A selective repeal that grants identified persons legal permission to wager authorizes the activity by law under 28 U.S.C. §3702(1) despite a disclaimer. Existing licenses to operate the affected venues did not make this permission a license to conduct sports wagering.
+
+**Proposition-level authority:** Justice Breyer’s Part I-A(2) on authorization, unanimous. All eight Associate Justices joined Part I-B on licensing.
+
+**Material application:** New Jersey selected bettors aged 21 or older at consenting venues, limited to Atlantic City casinos or gambling houses and qualifying racetracks. Tracks had to hold running or harness meetings with parimutuel wagering. For a former track, the exemption applied only on the former racecourse premises and only if such a meeting took place in the fifteen years before the law took effect on October 17, 2014. Collegiate events in New Jersey and games involving its college teams remained prohibited. The choices of person, place and event conferred permission without requiring a new permit.
+
+##### May Congress forbid a State to change its law to permit private wagering?
+
+**Holding:** Congress may not use its ordinary commerce power to dictate that a State retain restrictions on private conduct. Section 3702(1) of the Professional and Amateur Sports Protection Act cannot foreclose this legislative permission under either the authorization or licensing language. The constitutional protection extends to the State’s decision whether to authorize by law or compact or to license a private scheme, however much of the prohibition it repeals.
+
+**Proposition-level authority:** Justice Breyer’s Part II-A, joined by Chief Justice Stone-Zsela and Justices Kennedy, Thomas, Roberts, Kagan and Kruger. Breyer, Kennedy, Thomas, Roberts, Kagan and Kruger joined the broader holding in Part II-B on the extent of repeal and the decision to license.
+
+**Material application:** The command would bind the legislature before anyone placed a bet. Silence differs from changing the law to allow conduct once forbidden. Under Article VI a valid federal rule for operators prevails over conflicting requirements. An operator can obey it by refraining from wagering even after the state penalty disappears.
+
+**Operative remedy or transition:** Reversed and remanded in both cases, 9–0. The Third Circuit must direct dissolution of the 2014 injunction and judgment for the officials on Count I. Set aside the derivative mootness dispositions on Counts II through IV within the scope of review. The independent refusal to hear Count II’s state constitutional theory stands. The separate 2012 decree remains intact.
+
+**Treatment of earlier authority:** *New York v. United States* extends to a prohibition on legislative change. *Printz* and *Mack* protect against compelled executive administration. A legislative command still fails even without an enforcement duty. *Reno v. Condon* permits direct regulation of a State’s own conduct within congressional power.
+
+##### What determines whether the remaining restrictions can stand independently?
+
+**Holding:** A court must preserve an independently functioning remainder consistent with the statutory design unless Congress would evidently have rejected it on its own. Silence on severability creates no presumption against preservation. A court cannot supply a substitute program or remove a condition to enlarge coverage.
+
+**Proposition-level authority:** Justice Breyer’s Part III, unanimous.
+
+**Material application:** New Jersey’s severability clause concerns its own enactment. The separate claims against the owner and operator depended for their disposition on which federal restrictions survive.
+
+**Treatment of earlier authority:** *New York* and *Alaska Airlines* require independent operation consistent with statutory design. *National Federation of Independent Business v. Sebelius* preserved an independently workable Medicaid offer under an express federal clause. *Printz* and *Mack* left separate dealer duties outside the officers’ case.
+
+##### Do any governmental prohibitions in §3702(1) survive for Count III?
+
+**Holding:** The restrictions on governmental sponsorship, operation, advertising and promotion are inseparable from the invalid restraints on governmental authorization and licensing. Section 3702(1) ceases to operate.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, joined by Kennedy, Thomas, Roberts and Kagan.
+
+**Material application:** Congress treated provision of the scheme by government and public backing through permission as a single policy. Leaving only restraints on government participation would defeat that design. Direct regulatory power under *Condon* does not settle severability.
+
+**Operative remedy or transition:** By five votes to four, dispose of Count III against the New Jersey Sports and Exposition Authority to the extent before the lower courts for lack of a surviving governmental prohibition.
+
+##### What restriction remains enforceable against persons acting under governmental law or compact?
+
+**Holding:** Section 3702(2) survives in full. Subject to §3704, a person acting pursuant to a governmental entity’s law or compact may not sponsor, operate, advertise or promote a lottery, sweepstakes or other betting, gambling or wagering scheme based directly or indirectly, including by geographic reference, on competitive games involving actual or intended amateur or professional athletic participation or on athletes’ performances in those games. State permission alone neither establishes the required connection for a particular act nor authorizes it under federal law.
+
+**Proposition-level authority:** Justice Breyer’s Parts V-A and V-B, joined by Chief Justice Stone-Zsela and Justices Ginsburg, Sotomayor and Kruger.
+
+**Material application:** Congress separately identified the person, conduct and link to governmental authority, giving the provision work even where a State permits betting. Section 3701 incorporates the definition of person in 1 U.S.C. §1. Governmental entities include States, political subdivisions and entities or organizations exercising governmental authority within United States territory, including qualifying Indian tribes. State includes the District of Columbia, Puerto Rico, the Northern Mariana Islands, Palau and United States territories and possessions.
+
+**Limits and questions not reached:** Section 3704 preserves four exceptions. The first covers a scheme in operation in a State or other governmental entity to the extent that government conducted it at any time from January 1, 1976, through August 31, 1990. The second covers a scheme operating in a State or other governmental entity if a statute in force on October 2, 1991, authorized the scheme and a covered scheme other than one based on parimutuel animal racing or jai alai actually operated there under that government’s law between September 1, 1989, and October 2, 1991, inclusive.
+
+The third covers betting, gambling or wagering schemes conducted exclusively in a municipality’s casinos, apart from a lottery within the first exception, to the extent the same or a similar scheme was authorized there by the first anniversary of the chapter’s effective date. Commercial casino gaming must have operated there throughout the ten years ending on that effective date under comprehensive state regulation authorized by the state constitution and applicable solely to that municipality. The fourth excludes parimutuel animal racing and jai alai. Subject to these exceptions, the prohibition applies on Indian lands as defined in §4(4) of the Indian Gaming Regulatory Act. The 2014 law alone establishes no exception.
+
+**Operative remedy or transition:** The Attorney General or a qualifying sports organization whose competitive game allegedly forms the basis of the violation may seek an injunction in an appropriate federal district court under §3703. Organizations include persons or governmental entities sponsoring, organizing, scheduling or conducting such a game with at least one athlete of the relevant class, and their leagues or associations.
+
+By five votes to four, return Count IV against the operator for determination of what remains live, preserved and properly before the lower courts. The leagues must establish standing for the particular relief, a proper defendant, coverage including the governmental connection, an actual or threatened violation and entitlement to an injunction. Apply any §3704 exception. The allegations establish no violation by themselves.
+
+For standing and prospective relief, see Federal Courts: Justiciability. For alternative grounds to defend the existing restraint, see Federal Courts. Both questions arise in *Murphy v. National Collegiate Athletic Association*, Nos. 16-476 and 16-477, May 14, 2018.
+
 ### Federal incentives and compulsory state administration
 
 #### New York v. United States, 505 U.S. 144 (1992)
@@ -182,6 +269,8 @@ For the ripe-review holding in *New York v. United States*, June 19, 1992, Nos. 
 
 **Proposition-level authority:** O'Connor's opinion of the Court, joined by Scalia, Kennedy, Souter, and Thomas: five of nine, controlling. Stone-Zsela agrees separately without a formal join.
 
+**Current-force modification:** *Murphy* extends the protection of legislative choice to a federal command under the commerce power that a State retain its restrictions on private conduct. It protects the choice whether to authorize or license a private scheme regardless of the extent of repeal. Federal law may still regulate the actors directly.
+
 **Material application:** The compulsory 1996 mechanism leaves no lawful way for New York to decline federal program responsibility: the State must arrange disposal under federal instructions or take private generators' waste and assume liability for all damages directly or indirectly incurred through failure to take prompt possession. New York joined no compact.
 
 **Limits and questions not reached:** Actual compact duties, direct regulation of state market activity, and distinct constitutional bases for state-court duties and judicial enforcement of federal law remain reserved. Garcia's generally applicable regulation of state activities survives; traditional-governmental-function immunity is not revived.
@@ -201,6 +290,8 @@ For the ripe-review holding in *New York v. United States*, June 19, 1992, Nos. 
 - Testa v. Katt, 330 U.S. 386 (1947): distinguished; the Supremacy Clause's duties for state judges remain intact.
 - West Virginia ex rel. Dyer v. Sims, 341 U.S. 22 (1951): distinguished in the asserted compact/estoppel setting; this Court decides no duty under a compact New York actually joined.
 - National League of Cities v. Usery, 426 U.S. 833 (1976): not revived; Garcia's rejection of traditional-governmental-function immunity remains effective.
+
+**Later-authority backlinks:** *Murphy v. National Collegiate Athletic Association*, Nos. 16-476 and 16-477, May 14, 2018, Parts II-A and II-B on prohibitions against changing state law.
 
 ##### Whether the remaining monetary and access incentives deny New York a republican form of government
 
@@ -741,6 +832,49 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 
 For Illinois's separate ground in *MeadWestvaco*, No. 06-1413, April 15, 2008, see [the unpreserved assessment based on Lexis's activities](../HOLDINGS.md#could-illinois-defend-the-assessment-for-the-first-time-on-the-basis-of-lexiss-own-activities).
 
+### Remote sellers meeting alternative revenue or transaction thresholds
+
+#### South Dakota v. Wayfair, Inc. — collection duties and proof of substantial nexus
+
+**Docket or dockets:** No. 17-494.
+**Decided:** June 21, 2018.
+
+For review of the federal defense in *South Dakota v. Wayfair, Inc.*, No. 17-494, June 21, 2018, see Federal Courts.
+
+##### Does physical absence defeat collection, and do the sellers’ admissions establish a sufficient connection?
+
+**Holding:** Substantial nexus for sales-tax collection exists when the seller deliberately and regularly serves the State’s market through economically substantial transactions. Physical presence is relevant but unnecessary. Accidental, isolated or incidental transactions do not suffice. Admitting satisfaction of one or both South Dakota thresholds without identifying which or supplying further facts establishes statutory coverage here but neither establishes nor defeats nexus. Neither figure creates a constitutional presumption or safe harbor.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Section 1 of 2016 S.B. 106 covers sales of tangible personal property, electronically transferred products or services for delivery into South Dakota by sellers without physical presence on the same terms as local sellers under chapters 10-45 and 10-52. In the current or preceding calendar year, gross revenue from covered sales must exceed $100,000 or there must be at least 200 separate covered transactions. Exactly $100,000 alone falls short. Each of Wayfair, Overstock and Newegg admitted enough about 2015 to show coverage in 2016. Directed delivery supports market service. One sale could satisfy the revenue test and many small sales could satisfy the count. The State cannot combine inferences as though each admitted both or substitute national size or estimated sales for evidence.
+
+**Limits and questions not reached:** The parties agreed the State could tax the sales. The categorical defense did not present the independent validity of either threshold. Congress may change Commerce Clause constraints by valid legislation subject to due process. Until then courts enforce them.
+
+**Treatment of earlier authority:** *Quill* had already displaced *Bellas Hess* as to physical presence for collection under both clauses, including sales by mail or common carrier. Purposeful continuous solicitation and a duty rationally related to market benefits can satisfy due process. The distinct *Complete Auto* requirements of substantial nexus, fair apportionment, nondiscrimination and fair relation to state services all remain. *Quill*’s sales and solicitation illustrated sufficiency without prescribing a number. Part IV protects reliance through applicable time limits, notice, independent defenses and lawful remedies without permanent immunity. *Capital One Bank* likewise examines each taxpayer’s actual business during the relevant period for a tax on its own income. *Prudential Insurance* preserves congressional authority to alter the Commerce limits.
+
+##### How may a seller with substantial nexus show an excessive collection burden?
+
+**Holding:** The seller must first show that actual requirements in operation or a sufficiently imminent burden create a substantial obstacle to interstate collection or market participation. The State must then show that the requirements reasonably serve legitimate revenue and enforcement interests. It must also show that reasonably available alternatives imposing substantially smaller burdens would serve those interests inadequately.
+
+**Proposition-level authority:** The same eight Justices joined Justice Kennedy on the burden inquiry and its availability on remand.
+
+**Material application:** Serious expense, overlapping demands or materially inconsistent requirements may suffice before a penalty or market exit. Ordinary bookkeeping, speculation and conjectural costs do not. Membership in the Streamlined Sales and Use Tax Agreement and available software bear on costs and alternatives. No trial established these sellers’ burdens. Legislative findings and competing assertions could not resolve them.
+
+**Treatment of earlier authority:** *Quill* Part III adapts *Pike* to collection while preserving the independent nexus inquiry. *Capital One Bank* did not extend this collection protection to a bank’s own income tax.
+
+##### What may the State pursue after the sellers’ judgment falls?
+
+**Holding:** The summary judgment for the sellers must be set aside along with the dependent judicial injunction. Filing the declaratory action independently restrained enforcement under §3 throughout its pendency, including as to other taxpayers, except those affirmatively consenting or voluntarily remitting and those whose obligation a prior judgment established as valid. Section 5 bars retroactive remittance. Under §6, when the restraint ends generally or for a particular taxpayer, the State must assess and apply the tax to those affected from that date forward.
+
+**Proposition-level authority:** Justice Kennedy and the same seven joining Justices govern the terms of return. All nine voted to vacate and remand. The vote permitting further consideration of available Commerce Clause defenses was 8–1.
+
+**Operative remedy or transition:** The state courts must honor the admissions and apply state preservation rules. On any live nexus issue they must examine each seller’s course and scale of business in the relevant period, then apply the separate burden inquiry if properly raised and reached. Declaration, dissolution and prospective registration remain for state adjudication. The April 28, 2016 filing preceded the May 1 effective date.
+
+Sections 2 and 4 allow suit without prior audit or collection, give it priority over other suits on the same question and require expedition. The preference for dismissal or summary judgment permits further proceedings if neither suffices, with any discovery limited by subdivisions 15-6-73(2) and (4). Fee authorizations do not apply to the action or appeal. A state appeal lies only to the state supreme court and must be expedited.
+
+Section 7 directs complying taxpayers, including voluntary payers, to chapter 10-59 for recovery of tax, penalties or interest. Voluntary compliance during the restraint bars recovery for physical absence while preserving other grounds such as factual or computational error. Later invalidation gives purchasers no overcollection claim against a remitting seller. Any use-tax obligation survives absent offsetting remittance.
+
 ### State-tax collection and interstate commerce
 
 #### Quill Corp. v. North Dakota, 504 U.S. 298 (1992)
@@ -1230,6 +1364,37 @@ For the other questions in Northwest Airlines, Inc. v. County of Kent, 1994-01-2
 
 **Later-authority backlinks:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County, May 27, 1998, holdings 1-4: resolves the genuine-public-facility question, preserves the private-service and government-purchase limits, and requires independent classification and evaluation of the diversion charge and remaining Commerce Clause scrutiny.
 
+### Administrative cancellation of issued patent claims and the jury right
+
+#### Oil States Energy Services, LLC v. Greene’s Energy Group, LLC — constitutional authority in inter partes review
+
+**Docket or dockets:** No. 16-712.
+**Decided:** April 24, 2018.
+
+For review of the Board’s final authority in *Oil States Energy Services, LLC v. Greene’s Energy Group, LLC*, No. 16-712, April 24, 2018, see Administrative Law.
+
+##### May Congress authorize the Patent Office to cancel an issued claim without the owner’s consent?
+
+**Holding:** Article III permits the Office, subject to judicial review, to reconsider and cancel claims for lack of novelty or obviousness under 35 U.S.C. §§102 and 103 on patents or printed publications under §311(b). Reexamination of the statutory conditions on the federal grant of exclusion concerns a public right, even when an accused infringer presents the challenge.
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, joined by all except Roberts.
+
+**Material application:** The Office controls institution. A joint request ends review as to that petitioner unless the Office has already decided the merits. After the last petitioner leaves, the Office may terminate or finish review under §317(a). Cancellation releases everyone from the exclusion. The Board cannot adjudicate infringement, award damages or settle private title. Preliminary district court construction left anticipation unresolved by final judgment.
+
+**Limits and questions not reached:** The grant excluded amendment and claim construction. No independent challenge concerned retroactivity, procedural fairness or compensation.
+
+**Treatment of earlier authority:** Section 261 and *Florida Prepaid* preserve patent property. *Stern* and *Wellness* protect independent private damages and title adjudications that appellate review alone could not validate. *McCormick* protected original claims after abandoned reissue under a statute lacking this express cancellation power.
+
+##### Must a jury determine disputed facts underlying cancellation?
+
+**Holding:** The Seventh Amendment permits the Board to decide the facts needed to reconsider this public grant without a jury, even assuming a comparable judicial revocation proceeding carried a jury right. The petitioner bears the preponderance burden under §316(e).
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, joined by all except Roberts.
+
+**Operative remedy or transition:** Affirmed on both constitutional questions for claims 1 and 22, 8–1. The Board’s findings based on the Canadian publication and denial of amendment stand. After appellate review ends the Director must issue and publish the cancellation certificate under §318(b). The Court gave no direction in the infringement action.
+
+**Treatment of earlier authority:** *Atlas Roofing* and *Granfinanciera* permit nonjury decision of a properly entrusted public right while preserving jury protection for private legal claims. *Markman* retains judicial construction and jury determination of disputed infringement facts in damages litigation. *Microsoft v. i4i* retains clear and convincing proof of facts establishing civil invalidity under §282.
+
 ### Legislative reopening of final judgments
 
 #### Plaut v. Spendthrift Farm, Inc.
@@ -1336,6 +1501,35 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 **Operative remedy or transition:** Affirm the military appellate judgments for Edmond, Lazenby, Leaver, Leonard, Nichols and Venable, 9–0 each. No defect requiring fresh Article 66 review is established.
 
 **Treatment of earlier authority:** Buckley preserves officer status for significant adjudicative duties. Morrison and Freytag require the actual office inquiry without a universal single-factor rule. Ryder's fresh Article 66 fact-and-sentence adjudication remedy remains for qualifying timely substantial defects; Article 67 review is no substitute, but the defect premise is absent here.
+
+### Concurrent military appellate and commission court service
+
+#### Ortiz v. United States — simultaneous judicial service
+
+**Docket or dockets:** No. 16-1423.
+**Decided:** June 22, 2018.
+
+##### Does presidential appointment to the commission court extinguish an existing statutory assignment to that court?
+
+**Holding:** An assignment under 10 U.S.C. §950f(b)(2) to the Court of Military Commission Review continues after the President appoints the same military judge under §950f(b)(3) with Senate consent. It supplies the authorization by law that §973(b)(2)(A) excepts from its prohibition even assuming the position is a civil office within clause (ii).
+
+**Proposition-level authority:** Justice Thomas’s Part II, joined by the other seven Associate Justices. Stone-Zsela joined the judgment alone on this question.
+
+**Material application:** The Secretary assigned Mitchell in 2014. His 2016 appointment added authority to perform the same functions. Neither cancellation of the assignment nor automatic termination of his military service followed.
+
+##### Did the second office invalidate Mitchell’s participation in Air Force appellate review?
+
+**Holding:** The Appointments Clause permits continued service in the original military appellate office when a second appointment with Senate consent gives the judge no authority over that court or its members and leaves its supervision and review intact.
+
+**Proposition-level authority:** Justice Thomas’s Part III, unanimous.
+
+**Material application:** Even assuming principal status on the commission court, Mitchell gained no authority over the Air Force court. The Judge Advocate General retained administrative authority and the Court of Appeals for the Armed Forces retained legal review.
+
+**Operative remedy or transition:** Affirmed, 9–0. The Court denied a new panel. The conviction and sentence of two years’ confinement, dishonorable discharge, total forfeitures and reduction to E-1 stand.
+
+**Treatment of earlier authority:** *Weiss* permits germane military assignments. *Edmond* tests supervision office by office. The new adjudication required by *Ryder* and *Lucia* for a timely established appointment defect presupposes a defect on the deciding panel.
+
+For *Ortiz v. United States*, No. 16-1423, June 22, 2018, see Federal Courts for appellate jurisdiction.
 
 ### Airline preemption and voluntary contracts
 
@@ -4157,6 +4351,47 @@ For the award on a first private placement, see [Federal Courts: Immunities and 
 
 For Hatter's confined review holding concerning the earlier no-quorum affirmance, see Federal Courts, this case, May 21, 2001, No. 99-1978.
 
+### Appointment of SEC hearing judges and replacement of a defective hearing
+
+#### Lucia v. Securities and Exchange Commission — inferior officers and renewed adjudication
+
+**Docket or dockets:** No. 17-130.
+**Decided:** June 21, 2018.
+
+For preservation of the constitutional and statutory objections in *Lucia v. Securities and Exchange Commission*, No. 17-130, June 21, 2018, see Administrative Law.
+
+##### Who must appoint the Commission’s administrative law judges?
+
+**Holding:** SEC administrative law judges occupy continuing statutory offices with significant federal authority under Commission supervision. They are inferior officers under Article II, §2, cl. 2. The Commissioners collectively have appointment authority under 5 U.S.C. §3105. Staff selection, delegation of hearing functions and assignment to a case cannot supply their missing act of appointment.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, unanimous.
+
+**Material application:** Under 5 U.S.C. §§3105, 556 and 557 and SEC Rules 110, 111, 360, 410 and 411, a judge directs proceedings, controls compulsory process, rules on evidence, examines witnesses, finds facts and issues an initial decision. The Commission controls finality even without review. Its confined grant of jurisdiction, rules and direction of further proceedings establish subordination. Its return of the case to Elliot for firsthand findings shows the importance of the authority exercised in shaping the record.
+
+**Treatment of earlier authority:** *Buckley* requires significant federal authority. *Freytag* and *Landry* establish that substantial discretionary hearing duties suffice even without independent power of final decision. *Edmond* examines supervisory powers together and distinguishes assignment from appointment. *Free Enterprise Fund* identifies the Commissioners collectively as the head of a department.
+
+##### Can review of the record or later ratification substitute for a lawful hearing?
+
+**Holding:** On this timely direct challenge, 15 U.S.C. §80b-13(a) requires setting aside the entire order without proof that the result would change. Continued enforcement requires a new evidentiary hearing before a lawful adjudicator with an opportunity to present and contest proof, independent findings and a fresh Commission decision.
+
+**Proposition-level authority:** Part III of Justice Roberts’s opinion, unanimous.
+
+**Material application:** Elliot’s service, independent Commission review and the November 30, 2017 ratification naming him could not replace the exercise of authority that created the record. Even a different judge’s reconsideration of that record alone would leave the defect intact. The prospective validity of the ratification lay outside the question.
+
+**Operative remedy or transition:** The Court reversed and remanded for the D.C. Circuit to set aside the order against both petitioners, including the industry bar and $300,000 in penalties. It denied dismissal because the charges survive and no obstacle to lawful adjudication was shown. The Commission may discontinue enforcement or begin anew.
+
+**Treatment of earlier authority:** *Ryder* protects timely direct challengers. *Landry* requires replacement of the hearing itself. In *Legi-Tech*, lawful reconsideration and authorization on the existing investigation actually repeated the defective act.
+
+##### May the Commission give the renewed hearing to Elliot if he has since been validly appointed?
+
+**Holding:** Under 28 U.S.C. §2106 the Commission may conduct the new hearing itself or assign it to a different constitutionally appointed administrative law judge. Section 3105 requires rotation among eligible judges so far as practicable.
+
+**Proposition-level authority:** Part IV of Justice Roberts’s opinion, joined by Kennedy, Thomas, Kagan and Kruger. The requirement to exclude Elliot carried 5–4. All nine joined the order setting aside the sanctions, preserving the charges and requiring fresh adjudication if enforcement continues.
+
+**Material application:** Elliot twice evaluated the very proof requiring a fresh decision, the second time at the Commission’s specific request for his firsthand assessment. A new judge was available to make those judgments for the first time. The Commission had not conducted the defective hearing.
+
+**Limits and questions not reached:** This direction protects independent reconsideration here. Prior adjudication alone establishes neither bias nor a general duty to reassign on remand. *Landry* left the choice of substitute unspecified.
+
 ### Appointment of administrative hearing officers and lawful rehearing
 
 #### Landry v. Federal Deposit Insurance Corporation
@@ -4196,6 +4431,31 @@ For Hatter's confined review holding concerning the earlier no-quorum affirmance
 **Treatment of earlier authority:**
 
 - Ryder v. United States: its timely direct-challenge protection is applied, and its reserved question about a different review structure is resolved against cure through Board reconsideration of this existing hearing record. Other cure settings remain outside this holding.
+
+### Federal tobacco regulation and common findings of negligence and product defect
+
+#### Graham v. R.J. Reynolds Tobacco Co. — federal preemption
+
+**Docket or dockets:** Eleventh Circuit No. 13-14590, reported below at 857 F.3d 1169.
+**Decided:** June 14, 2018.
+
+For preservation and review of the defense in *Graham v. R.J. Reynolds Tobacco Co.*, Eleventh Circuit No. 13-14590, June 14, 2018, see Federal Courts.
+
+##### Did federal tobacco law require new proof specific to the brand smoked for either negligence or strict liability?
+
+**Holding:** Federal tobacco law permits the estate to rely on the *Engle* findings of negligence and product defect without new proof specific to the brand on either claim. Neither duty conflicts with a federal command or frustrates a federally protected choice, even assuming that liability for every sale would make continued marketing impractical.
+
+**Proposition-level authority:** Justice Sotomayor’s unanimous opinion on both claims.
+
+**Material application:** A damages verdict enforces the duty on which recovery depends. The 1965 enactment precluded laws prescribing specific package or advertising warnings. The later 15 U.S.C. §1334(b) reaches smoking-and-health duties imposed by common law on advertising or promotion of cigarettes in federally compliant packages, including demands for additional warnings and prohibitions on messages because they neutralize a federal warning. This jury decided class membership and causation individually. Recovery depended on defect and breach of care without requiring a different warning or advertisement.
+
+The uniform warning and advertising rules in §§1331, 1333 and 1334 and the reporting provisions assume a market but require no design or volume of sales. Neither the rules for smokeless tobacco nor grant conditions encouraging restrictions on sales to minors protect the sales at issue. Division A, §4(a)(2) of the 2009 Tobacco Control Act leaves this pending action unaffected.
+
+**Limits and questions not reached:** The market effect was assumed for argument. The grant excluded due process and the precise preclusive effect of the Florida findings.
+
+**Operative remedy or transition:** Affirmed on both theories. The estate retains $550,000 against Reynolds and $275,000 against Philip Morris.
+
+**Treatment of earlier authority:** *Cipollone* requires examining the underlying duty under the law for the relevant period. *Altria* requires an operative federal policy. *Geier* recognizes independent conflict despite an express preemption provision where a regulatory program deliberately preserves alternatives, as during the transition among vehicle restraints. *Williamson* distinguishes mere permission. *Bartlett* bars treating withdrawal or payment of damages as compliance with conflicting duties. *FDA v. Brown & Williamson* limits the earlier delegation over tobacco as customarily marketed and confers no immunity from this liability.
 
 ### Federal preemption of cigarette advertising restrictions
 
@@ -4807,6 +5067,39 @@ For the Organic Act standard and statutory religious-burden inquiry in Guerrero,
 **Later-authority backlinks:** [*Kansas v. Nebraska and Colorado*, No. 126, Original, February 24, 2015, Part IV](../HOLDINGS.md#whether-a-shared-modeling-error-permits-correction-of-imported-water-accounting) (imported-water accounting after 2006).
 
 The finite recommittal and conditional-dismissal holding is under Federal Courts: Immunities and Remedies, Kansas v. Nebraska, May 19, 2003, No. 126, Original.
+
+### Federal enforcement of deliveries under the Rio Grande Compact
+
+#### Texas v. New Mexico and Colorado — scope of the federal claim
+
+**Docket or dockets:** No. 141, Original.
+**Decided:** March 5, 2018.
+
+For jurisdiction, federal injury and disposition of the exceptions in *Texas v. New Mexico and Colorado*, No. 141, Original, March 5, 2018, see Federal Courts.
+
+##### May the United States seek equitable enforcement without an apportioned share?
+
+**Holding:** In Texas’s pending enforcement suit the United States may enforce the Rio Grande Compact in equity against New Mexico to the extent the alleged breach threatens federal performance of the connected contractual and treaty deliveries. The United States operates the Rio Grande Project, supplies irrigation districts in both States under contract and delivers water to Mexico. It needs no allocation of its own in these circumstances, where Texas seeks and supports substantially the same protection.
+
+**Proposition-level authority:** Justice Breyer for a unanimous Court.
+
+**Material application:** Under Articles IV and V a 1948 resolution moved the measurement point from San Marcial to Elephant Butte Reservoir effective in 1949. Article I(k) and (l) link usable water and storage to district irrigation and deliveries to Mexico. The United States still delivers the water downstream. Measurement inside New Mexico cannot alone resolve whether later interference defeats the division. Reclamation remedies would leave the alleged Compact breach unanswered.
+
+**Limits and questions not reached:** Neither participation, an operating interest nor congressional consent alone confers general enforcement power. Contracts supply no missing Compact duty or percentage. The Court left separate contract rights, intended-beneficiary status, independent suit, enlargement of the dispute, conflict with Texas and settlement authority undecided.
+
+**Treatment of earlier authority:** *Texas v. New Mexico* requires enforcement of the bargain on the terms Congress accepted in 1939. *South Carolina v. North Carolina* recognizes distinct operational interests and *Alabama v. North Carolina* allows authorized representation of States, both on participation. *Nebraska v. Wyoming* supports examining interference with apportionment involving unallocated storage apart from contract claims.
+
+##### Must the United States show that Mexico has already received too little water?
+
+**Holding:** Article XVI preserves the treaty duty without confining the federal claim to an actual Mexican shortfall. Threatened depletion of the common supply can impair performance for both the districts and Mexico while treaty deliveries continue.
+
+**Proposition-level authority:** Justice Breyer for a unanimous Court.
+
+**Material application:** Articles I and II of the 1906 Convention ordinarily require 60,000 acre-feet annually for Mexico. Extraordinary drought or serious accident to the American irrigation system reduces that obligation in proportion to the reduction in deliveries under that system.
+
+**Operative remedy or transition:** Colorado’s first exception seeking a treaty-only limit was overruled. The United States may pursue both connected aspects of its claim.
+
+**Treatment of earlier authority:** *Sanitary District of Chicago* supports federal equitable protection of treaty performance where the deliveries draw on the same supply.
 
 ### Enforcement and accounting under the Republican River Compact
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Administrative Law
 
@@ -1836,6 +1836,29 @@ See also [division of capacity, dates and assurances](../HOLDINGS.md#allocation-
 
 For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Federal Courts, “Standing to challenge a biological consultation constraint,” and Environmental Law, “Endangered Species Act citizen-suit channels,” for the separate constitutional and citizen-suit holdings.
 
+### Timing of agency record completion in the DACA rescission litigation
+
+#### In re United States — disputed compilation and production
+
+**Docket or dockets:** No. 17-801.
+**Decided:** December 20, 2017.
+
+For the original writ and the circuit’s duty to examine the burden of searching for presidential advisory material, see Federal Courts: Immunities and Remedies.
+
+##### Must the disputed record work in the five California rescission suits await threshold decisions?
+
+**Holding:** Under 28 U.S.C. §2106, the disputed compilation and production must await prompt threshold decisions to the extent necessary to determine whether the work is still needed. Section 706 of the Administrative Procedure Act permits inquiry into omitted material actually considered. The breadth of this search and pending potentially dispositive motions warrant deferral here.
+
+**Proposition-level authority:** Per curiam, Part III, joined by Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger, 8–1.
+
+**Material application:** Delaying filing left compulsory collection in place. The District Court must consider as needed whether §701(a)(2) commits rescission to agency discretion and whether 8 U.S.C. §1252(g) withdraws jurisdiction over a claim arising from a decision to commence proceedings, adjudicate cases or execute removal orders.
+
+**Limits and questions not reached:** The Court imposed no general order of decision and left rescission’s reviewability and validity open. The direction permits prompt consideration of dismissal and preliminary relief.
+
+**Operative remedy or transition:** The District Court’s separate discovery pause ran to noon on December 22 unless modified. If completion remains necessary, reconsider scope and narrower means and permit specific privilege objections before disclosure. Under §1292(b) the district judge may certify an otherwise unappealable interlocutory order in writing if it involves a controlling legal question presenting substantial ground for difference of opinion and immediate appeal may materially advance termination. Application within ten days of entry and circuit permission are required. Neither step stays proceedings by itself. Deferral does not automatically extend through appeal.
+
+**Treatment of earlier authority:** *Overton Park* directs review to the record before the decisionmaker. *United States v. Texas* distinguished affirmative eligibility criteria from ordinary nonenforcement and limited §1252(g) to the named actions. Its treatment of the 2014 framework did not resolve reviewability here.
+
 ### Administrative review of the deferred action memorandum
 
 #### United States v. Texas — review of the November 2014 framework
@@ -2328,6 +2351,42 @@ For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-2
 
 **Later-authority backlinks:** [Kappos v. Hyatt, April 18, 2012](../HOLDINGS.md#how-does-the-district-judge-decide-facts-when-new-evidence-supplements-the-patent-record) — review of supplemented and unchanged findings.
 
+### Review of constitutional objections to final patent cancellation
+
+#### Oil States Energy Services, LLC v. Greene’s Energy Group, LLC — judicial review
+
+**Docket or dockets:** No. 16-712.
+**Decided:** April 24, 2018.
+
+##### May a patent owner challenge the Board’s constitutional power to decide patentability finally?
+
+**Holding:** On appeal from the final decision under 35 U.S.C. §§141–144 and 319, a court independently decides a preserved constitutional challenge to the Board’s final authority even if review began properly and the patent findings are free from error.
+
+**Proposition-level authority:** Justice Thomas’s opinion of the Court, joined by all except Roberts.
+
+**Treatment of earlier authority:** *Cuozzo* bars ordinary attacks on the preliminary showing and left independent constitutional injury open. *Dickinson v. Zurko* retains whole-record review of agency findings under the Administrative Procedure Act.
+
+For Article III, the jury right and cancellation of both claims in *Oil States Energy Services, LLC v. Greene’s Energy Group, LLC*, No. 16-712, April 24, 2018, see Constitutional Structure.
+
+### Review of omissions from a final patent decision
+
+#### SAS Institute Inc. v. Iancu — appeal from partial adjudication
+
+**Docket or dockets:** No. 16-969.
+**Decided:** April 24, 2018.
+
+##### Can a court review the Board’s omission of claims without reconsidering institution?
+
+**Holding:** Under 35 U.S.C. §319 a court may independently test a final written decision for compliance with §318(a) if the challenge requires no reconsideration of the preliminary showing. Section 314(d) continues to protect the Director’s decision whether to institute review.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Thomas, Roberts and Kruger. Ginsburg, Breyer, Sotomayor and Kagan also accepted review of the final duty.
+
+**Material application:** SAS could accept every preliminary finding and still challenge the omissions. Seeking rehearing of the final omissions and renewing the objection on appeal preserved it without seeking reconsideration of institution.
+
+**Treatment of earlier authority:** *Cuozzo* bars an ordinary challenge to the initial showing even on final appeal. The work needed to cure a distinct final defect does not turn its review into reconsideration of that showing.
+
+For the claims requiring decision and the scope of remand in *SAS Institute Inc. v. Iancu*, No. 16-969, April 24, 2018, see Business and Commercial Law.
+
 ### Judicial review of institution and cancellation in inter partes review
 
 #### Cuozzo Speed Technologies, LLC v. Lee — judicial review of the Patent Office
@@ -2351,9 +2410,13 @@ See also [the method for construing unexpired claims and the limits on amendment
 
 **Proposition-level authority:** Justice Kagan’s Part II, joined by all except Sotomayor.
 
+**Current-force modification:** The bar on reconsidering the preliminary showing stands. *Oil States* permits final review of a preserved constitutional objection to the Board’s power to cancel claims. *SAS Institute* permits review of omissions from the final decision when no reassessment of the preliminary showing is needed.
+
 **Material application:** Garmin specified a combination of prior art against claim 17. Whether that showing sufficed to begin review of claims 10 and 14 could not be examined for compliance or prejudice.
 
 **Limits and questions not reached:** Independent constitutional injury, inadequate notice in the final adjudication and action beyond the power to conduct this kind of review present distinct questions left open.
+
+**Later-authority backlinks:** *Oil States Energy Services, LLC v. Greene’s Energy Group, LLC*, No. 16-712, and *SAS Institute Inc. v. Iancu*, No. 16-969, April 24, 2018, on independent objections to final adjudication.
 
 ### New evidence and judicial findings in patent application actions
 
@@ -2678,6 +2741,25 @@ The Court does not newly decide the officer/director, equity, asset-control, gen
 - FDA v. Brown & Williamson Tobacco Corp. requires agency authority to fit the connected enacted scheme. Its tobacco-specific result supplies no universal major-questions rule or new mining exemption.
 - Christensen v. Harris County preserves statutory authority, interpretive weight and textual fit as distinct inquiries. It does not convert every current agency interpretation into a binding or temporally valid rule.
 - Greenwich Collieries and Allentown Mack retain their particular adjudicatory-burden and review rules. The Court does not import them into the ungranted procedural-rule litigation or decide a new control presumption here.
+
+### Presentation of distinct objections to the selection of an agency judge
+
+#### Lucia v. Securities and Exchange Commission — objections available on review
+
+**Docket or dockets:** No. 17-130.
+**Decided:** June 21, 2018.
+
+##### Did the Article II objection preserve a separate challenge to the publication of a personnel delegation?
+
+**Holding:** Under 15 U.S.C. §80b-13(a) a reviewing court may consider an objection urged before the Commission or omitted on reasonable grounds. A preserved constitutional objection to staff appointment permits independent review of officer status. It does not by itself preserve an objection to the means of delegating authority to fill even a position staff could lawfully fill.
+
+**Proposition-level authority:** Part I of Justice Roberts’s opinion, unanimous.
+
+**Material application:** Both petitioners pursued the Article II objection on direct review. They neither presented a distinct challenge under the published-order or rule requirement of 15 U.S.C. §78d-1(a) nor showed reasonable grounds for omission. Even publication could not confer constitutionally withheld appointment power.
+
+**Limits and questions not reached:** The grant excluded removal protections and the merits of the fraud findings and sanctions.
+
+For the office, lawful appointment and replacement hearing in *Lucia v. Securities and Exchange Commission*, No. 17-130, June 21, 2018, see Constitutional Structure.
 
 ### Issue exhaustion in Social Security Appeals Council review
 
@@ -3571,6 +3653,25 @@ For [the family-specific group and motive inquiries](../HOLDINGS.md#what-the-boa
 
 For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, see [Immigration](../HOLDINGS.md#does-fedorenko-require-the-board-to-disregard-coercion-when-applying-the-inas-persecutor-bar).
 
+### Agency scheduling practice and statutory service of hearing notice
+
+#### Pereira v. Sessions — authority to dispense with an initial setting
+
+**Docket or dockets:** No. 17-459.
+**Decided:** June 21, 2018.
+
+##### May the Board treat service of charges alone as the event that stops time for cancellation?
+
+**Holding:** Congress fixed the notice condition in 8 U.S.C. §§1229(a) and 1229b(d)(1)(A). The Board lacks authority to dispense with the schedule. The practicability provision of 8 C.F.R. §1003.18(b) governs administration and cannot change that condition.
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, unanimous.
+
+**Material application:** Difficulty coordinating the charging office with the court calendar and the possibility that delay will extend qualifying time explain the practice. They cannot give unscheduled charges the statutory effect of notice. *Matter of Camarillo* is rejected to that extent.
+
+**Treatment of earlier authority:** *Brand X* binds courts to a reasonable, reasoned choice within an actual delegation made through authorized means. *City of Arlington* requires courts to identify the choice, its limits and those means independently, weighing the agency’s account of its powers for its persuasive force. *Martinez Gutierrez* found delegated choice about attributing parental time to a child. Here, as in *Esquivel-Quintana*, the statute supplies the boundary.
+
+For the first hearing information required and the cancellation remand in *Pereira v. Sessions*, No. 17-459, June 21, 2018, see Immigration. For reviewability, see Federal Courts.
+
 ### Delegated choice in calculating residence for immigration relief
 
 #### Holder v. Martinez Gutierrez, 566 U.S. 583 (2012) — delegated choice in computing residence
@@ -3587,6 +3688,25 @@ For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, 
 **Proposition-level authority:** Kagan’s opinion for all eight Associate Justices on delegated interpretive choice. Stone-Zsela joined the individual computations and judgments.
 
 **Treatment of earlier authority:** *INS v. Aguirre-Aguirre* recognizes the Board’s delegated judgment within statutory bounds. *Negusie v. Holder* requires attention to whether the Board actually made a reasoned choice or mistakenly believed precedent compelled it. *Brand X* and *Home Concrete* preserve the authority of a binding judicial construction until a court reconsiders it or Congress changes the law.
+
+### Agency discretion and remand after classification of an intimate-contact offense
+
+#### Larios-Reyes v. Lynch — scope of the Board’s authority
+
+**Docket or dockets:** Fourth Circuit No. 15-2170.
+**Decided:** April 30, 2018.
+
+##### May the reviewing court finish the comparison under the proper definition of sexual abuse?
+
+**Holding:** The court must ordinarily return an unresolved material issue entrusted to the agency when it still requires agency judgment. It may decide the classification the Board made on the same statutory ground when the law and established record leave the Board no further choice. Neither the statute nor the single member’s decision here establishes authority to prescribe a different generic crime.
+
+**Proposition-level authority:** Justice Breyer’s opinion, unanimous on the rule and instructions.
+
+**Material application:** Comparing age limits for intercourse did not answer the question about touching. The Board had already decided the aggravated-felony ground on the identified conviction. Applying the proper definition required neither a new ground for removal nor findings about actual motive.
+
+**Treatment of earlier authority:** *City of Arlington* requires delegation of the particular choice. *INS v. Ventura* protects initial agency judgment where needed. *Gonzales v. Thomas* permits completion of a comparison that leaves no lawful choice to the agency.
+
+For independent review of the criminal removal predicate, see Federal Courts. For the Maryland elements and disposition of the petition, see Immigration. Both questions arise in *Larios-Reyes v. Lynch*, Fourth Circuit No. 15-2170, April 30, 2018.
 
 ### Agency authority over the age element of an aggravated felony
 
@@ -4747,6 +4867,29 @@ For damages and election of forum, see [Federal Courts: Immunities and Remedies]
 **Operative remedy or transition:** The Court reversed and remanded for a new certification determination for 1999–2000 using fiscal 1998 figures. If the recalculated disparity exceeds 25 percent, New Mexico cannot offset federal Impact Aid on equalization grounds for that year. The Secretary must address resulting allocations for the plaintiff districts through program procedures.
 
 **Treatment of earlier authority:** Mead and Brand X leave technical administration to the Secretary within the delegation and require courts to enforce Congress’s choice of the unit of comparison.
+
+### Treasury’s reference to federal wages in defining railroad compensation
+
+#### Wisconsin Central Ltd. v. United States — scope of the payroll tax regulation
+
+**Docket or dockets:** No. 17-530.
+**Decided:** June 21, 2018.
+
+##### Could Treasury’s reference to wages bring readily marketable shares into the railroad tax base?
+
+**Holding:** Section 3231(e)(1) resolves the monetary character of the benefit, leaving Treasury no power to count these shares as money on account of marketability. The reference to Federal Insurance Contributions Act wages in 26 C.F.R. §31.3231(e)-1(a) preserves the specific railroad limits.
+
+**Proposition-level authority:** Justice Thomas’s opinion, joined by Stone-Zsela, Kennedy, Roberts and Kruger.
+
+**Independent alternative holding:** The regulatory cross-reference itself makes no choice to treat readily saleable property as a monetary payment.
+
+**Proposition-level authority for alternative holding:** The same five Justices joined Justice Thomas on this independent ground.
+
+**Material application:** The Railroad Retirement Board’s broader practice in administering benefits cannot enlarge Treasury’s authority over the tax.
+
+**Treatment of earlier authority:** Under *Brand X* and *City of Arlington*, Part I of each, courts independently determine the delegated choice, its boundaries, the authorized means and their actual use. Uncertainty alone confers no authority. The agency’s account of its authority carries persuasive weight according to its reasons. A reasonable choice within the delegation binds when made by authorized means with proper procedure and reasoned explanation. *Mayo Foundation* applies that inquiry to Treasury. Section 7805(a) supported drawing the line between full-time work and service incidental to study within the student exception there.
+
+For payment through the three exercise methods and the individual refund requirements in *Wisconsin Central Ltd. v. United States*, No. 17-530, June 21, 2018, see Federal Taxation.
 
 ### Judicial review of Treasury regulations
 

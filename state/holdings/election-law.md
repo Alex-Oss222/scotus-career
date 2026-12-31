@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Election Law
 
@@ -782,6 +782,73 @@ See also [pleading and amending the voting claim](../HOLDINGS.md#what-allegation
 **Proposition-level authority:** Kagan’s opinion for eight Justices, including Kennedy. Thomas dissented.
 
 **Limits and questions not reached:** The Court decides no future request for changed instructions or challenge to the Commission’s decision.
+
+### Inactivity and selection for removal from federal voting rolls
+
+#### Husted v. A. Philip Randolph Institute — Ohio’s Supplemental Process
+
+**Docket or dockets:** No. 16-980.
+**Decided:** June 11, 2018.
+
+##### Who may enforce the National Voter Registration Act privately and when?
+
+**Holding:** Under 52 U.S.C. §20510(b) an aggrieved person may seek declaratory or injunctive relief in an appropriate federal district court if the State fails to remedy the violation within 90 days of the chief state election official’s receipt of written notice. For a violation within 120 days before a federal election the period is 20 days from receipt. If the violation occurs within 30 days before that election the person may sue without notice.
+
+**Proposition-level authority:** Justice Kagan’s opinion for Ginsburg, Breyer, Sotomayor, Kagan and Kruger, who join each holding.
+
+**Material application:** The practice continued after violation letters in December 2015 and February 2016. The private route for the April 6 suit was uncontested.
+
+**Treatment of earlier authority:** *Voting Rights Coalition v. Wilson* preserves the Attorney General’s separate authority under §20510(a).
+
+##### What federal restrictions govern the State’s choice of a registration procedure?
+
+**Holding:** A congressional-election procedure enacted under Article I, §4 displaces state practice to the extent of conflict without a special presumption favoring the State. States retain authority under Article I, §2 and the Seventeenth Amendment to assess qualifications through independent checks within federal procedures.
+
+**Proposition-level authority:** Justice Kagan for the same five Justices.
+
+**Limits and questions not reached:** Section 20507(a)(3)–(4) permits removal on request, under state law for criminal conviction or mental incapacity, or under the required general program of reasonable effort to remove those ineligible by death or a change of residence. Maintenance must be uniform, nondiscriminatory and consistent with the Voting Rights Act. Residence removals must satisfy subsections (b), (c) and (d). Systematic removal programs must finish at least 90 days before a federal primary or general election under (c)(2), subject to corrections and removals on request, for death or under state law for conviction or mental incapacity.
+
+**Treatment of earlier authority:** *Inter Tribal Council* governs conflicting congressional-election procedures and preserves independent checks. *Voting Rights Coalition* distinguishes the national power under *Burroughs* to protect popular presidential elections once chosen. *Murphy*’s limit on commands to state legislatures under the ordinary commerce power leaves these election powers intact.
+
+##### May Ohio select recipients of its confirmation notice by two years of inactivity?
+
+**Holding:** Section 20507(b)(2) forbids Ohio to use abstention during those two years to put a voter into a process resulting in removal. Nonvoting remains a cause even if other events are necessary and later opportunities to respond or vote could avert cancellation. The statutory exception for subsequent nonvoting cannot authorize the earlier selection.
+
+**Proposition-level authority:** Justice Kagan for the same five Justices.
+
+**Material application:** Voting, registration activity or an address update would avert selection. A voter who stayed put might have no reason for new registration contact, so abstention alone could expose that voter to cancellation after an unanswered card and four further inactive years spanning two federal general elections. Even evidence of a move from the sequence as a whole cannot justify the forbidden first step.
+
+**Limits and questions not reached:** The rule addresses programs producing removal and leaves ordinary inquiries apart from them untouched. Reasonable efforts concern actual ineligibility. Ohio may choose lawful information sources without satisfying a separate judicial test of predictive accuracy.
+
+##### When may subsequent nonvoting count toward removal for a change of residence?
+
+**Holding:** After lawful selection, §20507(b)(2) permits use of (c) and (d) if the voter neither notifies the registrar in person or writing nor answers the notice over a period covering at least two consecutive federal general elections and neither votes nor appears to vote in those elections. Under (d)(1), absent written confirmation of a move outside the jurisdiction, removal requires both failure to answer a conforming notice and no vote or appearance to vote, with address correction if necessary, in any election from notice through the day after the second ensuing federal general election.
+
+**Proposition-level authority:** Justice Kagan for the same five Justices.
+
+**Limits and questions not reached:** Under the optional postal method in (c)(1), information from Postal Service licensees indicating a move within the jurisdiction requires an update and forwardable notice with a prepaid, preaddressed verification or correction form. An apparent move outside requires the (d)(2) notice. That forwardable mailing must include a prepaid, preaddressed return card for the current address and instruct those remaining within the jurisdiction to return it by the mail-registration deadline, measured before the election by the shorter of 30 days and the state period. The notice must explain that failure to return the card may require address confirmation or affirmation before voting in a federal election during the full interval and that failure to vote then will lead to removal. Those moving outside must receive information on remaining eligible. The registrar must correct records from address information obtained under (d). Subsection (e)’s voting protections after nonreturn remain independently effective.
+
+##### Does the Help America Vote Act permit Ohio’s earlier use of abstention?
+
+**Holding:** The Help America Vote Act directs removal when the voter leaves the notice unanswered and does not vote in two consecutive federal general elections, subject to compliance with the National Voter Registration Act. Nonresponse supplies an additional cause under the prohibition on removal solely for nonvoting but cannot defeat §20507(b)(2)’s broader protection.
+
+**Proposition-level authority:** Justice Kagan for the same five Justices.
+
+**Limits and questions not reached:** Section 21083(a)(4)(A) and (B) require reasonable efforts to remove ineligible voters and safeguards against removing eligible voters by mistake. Section 21145 preserves the National Voter Registration Act except as §21083(b) specifically provides for mail registrants. That exception does not cover Ohio’s selection for address confirmation.
+
+##### How far must relief for the unlawful selection extend?
+
+**Holding:** Claimants must prove the reach of the common violation. Relief must protect those subject to it unless Ohio shows a narrower remedy fully cures the harm. Independent lawful grounds for removal remain effective.
+
+**Proposition-level authority:** Justice Kagan for the same five Justices.
+
+**Limits and questions not reached:** The grant excluded form sufficiency, voluntary cessation on the form claims and discriminatory administration. The separate nonuniformity argument was forfeited on appeal.
+
+**Operative remedy or transition:** The Sixth Circuit is affirmed on selection. Its remand, rejection of mootness on the notice claims and requirement of information for voters moving out of State stand. The lower courts must identify affected registrations, causation, independent grounds and continuing injuries, and address remaining notice matters consistently with those decisions. Declaratory relief must fit the violation. Additional permanent restraint requires proof of remaining irreparable injury, inadequate legal remedies, a favorable balance of hardships and consistency with the public interest. Ohio must have a timely opportunity to choose effective lawful means.
+
+**Treatment of earlier authority:** *Anderson v. Spear* governs the reach of common relief. *eBay* supplies the injunction requirements and *Monsanto* directs attention to harm after other relief. *Blackwell*, applied in *Ohio Democratic Party*, preserves the State’s remedial choice. That decision’s equal protection and Voting Rights Act analyses address different claims.
+
+For the registration organization’s standing and prospective suit in *Husted v. A. Philip Randolph Institute*, No. 16-980, June 11, 2018, see Federal Courts: Justiciability.
 
 ### Required state instructions on the Federal Form for voter registration
 
@@ -5000,6 +5067,125 @@ An independent §2 claimant bears the burden under the totality without having t
 
 **Treatment of earlier authority:** *Growe* protects timely state action. *Reynolds* and *Purcell* require separate attention to timing and practical burdens. The merits judgment does not revive the supplemental order. See [the vacatur and conditions for accelerated relief](../HOLDINGS.md#special-elections-and-shortened-terms-after-a-districting-injunction) in *North Carolina v. Covington*, No. 16-1023, June 5, 2017.
 
+### Enforcing racial-assignment decrees against replacement legislative maps
+
+#### North Carolina v. Covington — enforcement and lawful use of replacement districts
+
+**Docket or dockets:** No. 17-1364.
+**Decided:** June 28, 2018.
+
+##### What must a replacement remedy and how is compliance reviewed?
+
+**Holding:** Identify the people and areas included or excluded by each binding racial requirement already adjudicated, determine which material selections survive in substance and explain how the remedy undoes them. Compare predecessor lines, alternatives and actual explanations. Neither renewed bad faith nor electoral loss is required. An instruction against use of racial data may leave the old selection in place. Similar racial shares and a weak explanation alone neither prove continuity nor shift the burden on a new claim.
+
+**Proposition-level authority:** Per curiam, Part II, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Review subsidiary findings on instructions, geography, testimony and explanations for clear error. Decide compliance, constitutional significance and remedial limits independently. The State cannot reopen rejected defenses.
+
+**Treatment of earlier authority:** *Covington* No. 16-649, Parts I–IV and VI, governs the particular selections and scope of enforcement. The injunction against the 26 invalidated 2011 districts continues. The 2016 election stands. The accelerated timetable, shortened terms, residency exception and special election in No. 16-1023 remain vacated.
+
+##### When may further findings be taken and what does a new claim require?
+
+**Holding:** Under §2106 a court may return concrete, timely evidence left unevaluated under the right standard for findings after hearing both sides. Failure of proof requires judgment against the burdened party. Review subsidiary electoral findings for clear error, classification and justification independently and equitable choice for abuse of discretion.
+
+**Proposition-level authority:** Per curiam, Part III, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** A new assignment claim requires fair presentation by an affected voter and an opportunity to respond. The voter must prove by a preponderance that a binding racial condition materially controlled inclusion or exclusion through the racial composition of identifiable areas in that district. The condition may be inferred without admission, numerical instruction, rival map or conflict with traditional considerations. Awareness, a target or predominance alone is insufficient. Electoral loss is unnecessary. An even balance favors the State.
+
+**Limits and questions not reached:** On proof the State must establish a compelling interest and narrow tailoring. Assuming statutory compliance compelling, require strong evidence at enactment of local risk and fit of the selection without demanding certain liability or a unique map. Independent dilution and Voting Rights Act §2 claims were outside this enforcement appeal.
+
+**Treatment of earlier authority:** *Gill* distinguishes missing findings from failed proof. *Bethune-Hill*, *Cooper* and *Covington* require examination of actual assignments and allow inference from neighborhood choices and competing explanations.
+
+##### What survived in Senate 21, and could the court direct unconditional use?
+
+**Holding:** Adding Hoke left in place the Cumberland selections around Fayetteville that implemented the earlier minimum. The court could require removal of the extension and reduce the splits. Earlier losses by Black candidates together with the changed electorate required a practical electoral comparison before final implementation.
+
+**Proposition-level authority:** Per curiam, Part IV on incomplete cure and the basis for removal, joined by all except Thomas. Part X on the required comparison, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The horseshoe still took the identified predominantly Black communities and bypassed neighboring white areas. Hoke’s coverage did not justify the Cumberland cuts. The earlier losses alone establish neither voter preferences nor usual defeat.
+
+**Operative remedy or transition:** Finding and basis for removal affirmed 8–1. Unconditional implementation vacated and returned for findings 7–2.
+
+##### Did the State cure Senate 28 by removing the High Point arm?
+
+**Holding:** The Greensboro divisions independently preserved the adjudicated selection. The court could adopt the master’s change confining the district almost entirely to Greensboro and make necessary adjoining adjustments.
+
+**Proposition-level authority:** Per curiam, Part V, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor. Affirmed 5–4 subject to lawful implementation.
+
+**Material application:** The replacement followed the earlier district model, taking every majority-Black voting district in Greensboro while bypassing white areas and extending east. Senator Robinson’s testimony and the geographic comparison located the retained choice. Compactness alone would not justify substitution.
+
+##### Did the Sampson protrusion in House 21 require removal?
+
+**Holding:** Undoing the substitution of Duplin for Pender territory and improving the Wayne portion left a material selection of Clinton neighborhoods serving the same binding majority requirement. A single instruction may control several choices even where one boundary did not cause another and the earlier judgment did not separately decide the local line.
+
+**Proposition-level authority:** Per curiam, Part VI, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor. Removal and necessary adjoining changes affirmed 5–4 subject to lawful implementation.
+
+**Material application:** The former line took 46.15 percent of Clinton’s residents and 72.67 percent of its Black voting-age population. Kirby identified the predominantly Black neighborhoods included and the adjacent white neighborhoods excluded. The line survived. Bell’s announced retirement weakened the residence explanation. The figures and testimony supported the inference without shifting the burden.
+
+##### What comparison was missing for House 57 and the dependent Guilford changes?
+
+**Holding:** Final substitution requires findings connecting the original transfers from House 58 and 60 to create a third majority in 57 with selections surviving in substance. A changed outline, resemblance to Senate 28, neighborhood evidence and a higher Black voting-age share warrant inquiry without identifying the continuing effect of those particular transfers.
+
+**Proposition-level authority:** Per curiam, Part VII, joined by all except Thomas.
+
+**Material application:** The master retained the replacement boundaries of 58 and 60. Compare the transfers and present selections on the existing record. Explain the surviving choice and its cure. Literal reversal of every transfer is unnecessary.
+
+**Operative remedy or transition:** Final authorization for the House 57 substitution and dependent changes in 59, 61 and 62 vacated and remanded, 8–1. Cure established continuity. Otherwise restore lawful legislative choices subject to necessary adjoining work and independently justified relief on a properly presented new claim.
+
+##### Could the master act without another legislative attempt and restore five districts on state-law grounds?
+
+**Holding:** The General Assembly’s August 2017 enactment gave the State its opportunity to act. No second legislative attempt was required. Risk to the primary permitted immediate judicial work on incomplete cures. The master could consult racial data to check compliance. State districting policy may guide necessary federal relief but cannot independently justify compulsory restorations under the state constitution.
+
+**Proposition-level authority:** Per curiam, Part VIII, joined by all except Thomas.
+
+**Material application:** Municipal, precinct and compactness reasons explained the master’s choices without a binding racial share. The federal injunction did not forbid unrelated legislative changes. The five restorations were unnecessary to cure federal injuries. The validity of mid-decade changes under article II, §§3 and 5 of the state constitution belongs in a proper separate proceeding.
+
+**Operative remedy or transition:** Use of the master sustained 8–1. Restorations of House 36, 37, 40 and 41 in Wake and 105 in Mecklenburg and changes dependent solely on them reversed 8–1. The February 6 stay limited to those changes expired.
+
+##### How must the court test practical electoral opportunity?
+
+**Holding:** Where the record shows material risk, compare minority voters’ actual ability to nominate and elect preferred candidates under the proposed cure and workable lawful alternatives, including in necessarily changed adjoining districts. Follow the voters across district numbers. Preserve legally required opportunity without a numerical floor or ceiling.
+
+**Proposition-level authority:** Per curiam, Part IX, joined by all except Thomas. Part X’s directions on implementation were joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Compare House 57 and 61 together before use. The master shifted 48,789 residents of all ages and races from legislative 57 to proposed 61. Proposed Black voting-age shares were 38.4 and 40.3 percent respectively. Neither compactness nor reduced concentration resolves opportunity. Require comparison in Senate 21 and assess risk in Senate 28 and House 21, accounting for constituency changes and incumbency in earlier victories below a majority.
+
+**Limits and questions not reached:** Examine the decisive stage, actual preferences, cohesion, eligibility, participation, opposing blocs, reliable crossover support and reliance on incumbency. No particular study or open-seat forecast is compulsory. A majority may remain or be created and is required when law and evidence demand it. Dependable equal opportunity below half requires no crossing in either direction. Limits on the master’s use of election returns and absence of an independent statutory claim leave the panel responsible for comparison and replacement of an inadequate cure.
+
+##### What authority permits use while preclearance remains unresolved?
+
+**Holding:** Covered state choices require advance clearance under §5 of the Voting Rights Act. If an election requires lines pending clearance, only a necessary independent judicial plan may operate temporarily. Begin with legislative policy, preserve lawful choices and existing adjudications, justify departures district by district and yield to a lawful superseding arrangement.
+
+**Proposition-level authority:** Per curiam, Part XI A, joined by all except Thomas.
+
+**Material application:** The record establishes no clearance determination.
+
+**Treatment of earlier authority:** *Perry v. Perez* supplies the independent source and limits of interim judicial authority.
+
+##### How must the panel identify permissible interim lines?
+
+**Holding:** Identify covered changes, the lawful practice actually in force and the precise scope of submission and clearance. Bar uncleared covered state choices. Only the designated process may decide whether the jurisdiction proves by a preponderance absence of prohibited purpose and preservation of practical electoral ability against the lawful benchmark. An invalidated map supplies no automatic benchmark.
+
+**Proposition-level authority:** Per curiam, Part XI B, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Neither use at the primary nor incorporation in a judicial decree supplies clearance. To depart from legislative choices under *Perry* on a new constitutional or §2 objection, require likely success in the particular district. For §2 examine feasible compact capacity to elect including dependable crossover support, cohesion, usual defeat by opposing blocs and unequal local opportunity in the total circumstances. Avoid a feature facing a substantial §5 objection showing a reasonable probability of failed clearance. Assertion alone is insufficient and probability above one half is unnecessary.
+
+**Treatment of earlier authority:** *Shelby County* leaves coverage operative. *Lopez* controls nonuse and the scope of submission. *Branch* requires deferring constitutional adjudication of a new plan unable to operate pending clearance while allowing enforcement of the existing judgment.
+
+##### Which arrangements may continue through the general election?
+
+**Holding:** Preserve lawful operation of unstayed federal arrangements only pending urgent findings. Before further use identify actual nominating constituencies and weigh continued injury against supported consequences of changing lines. Preserve primary constituencies through November 6 where lawful and where immediate disruption outweighs the benefits of change. Temporary protection alone cannot authorize further use in Guilford.
+
+**Proposition-level authority:** Per curiam, Part XII and mandate, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. Temporary limits carried 7–2. Preservation of May 8 nominations, prompt coordination, necessary comparison and lawful authority carried 8–1. Thomas opposed deciding the appeal on the papers throughout.
+
+**Material application:** Require specific evidence or reliable forecasts of work, time and consequences for voters, candidates, connected ballots and administration. Consider narrower effective alternatives. The scale of transfers alone does not establish actual disruption. Proximity to the election creates no presumption. Give timely lawful state action priority and a meaningful first opportunity to cure a genuinely new violation. Explain any need to proceed immediately and specify the terms and endpoint of interim relief. In Wake and Mecklenburg, an independent challenge needs its own claimant and vehicle. No independent injury was shown even without resolving disputed residence.
+
+**Operative remedy or transition:** Immediate mandate. Coordinate at once with election officials, make prompt findings and retain jurisdiction for relief at the earliest lawful election. Keep the House 43 and 107 proceedings separate. Preserve supported findings and the rejection of defenses, determine classification district by district, restrain future use on proof and enter judgment for the State on failed or evenly balanced proof subject to necessary adjoining work.
+
+**Treatment of earlier authority:** *Purcell* requires concrete support for predicted disruption. *Benisek* recognizes disruption from separating nomination and election constituencies. *Growe* protects timely lawful state action.
+
+For *North Carolina v. Covington*, No. 17-1364, June 28, 2018, see Federal Courts for jurisdiction and continuing injury.
+
 ### Crossover voting and the necessity of dividing a county under the Voting Rights Act
 
 #### Bartlett v. Strickland, 556 U.S. 1 (2009)
@@ -5712,6 +5898,49 @@ See also [personal standing after a challenged legislative district assignment (
 **Limits and questions not reached:** The voters need not show predominant intent, complete exclusion, a prescribed vote share or a statewide alternative map. The county split, the prior vote margin and the timing of the new lines establish no injury by themselves. Population and state constitutional rulings were undisturbed. There was no judgment on a separate Voting Rights Act claim.
 
 **Treatment of earlier authority:** *Vieth v. Jubelirer* supplies the elements and burdens. *Martinez v. Bush* distinguishes local political capacity from a statutory minority-opportunity claim. *Duckworth* requires a feasible lawful comparator, and *League of United Latin American Citizens v. Perry* permits use of a judicial map on evidence of lawful operation, without a presumption in its favor.
+
+### Equal protection and individual partisan impairment under Wisconsin’s Assembly map
+
+#### Gill v. Whitford — adjudication of surviving claims
+
+**Docket or dockets:** No. 16-1161.
+**Decided:** June 18, 2018.
+
+For direct appeal in *Gill v. Whitford*, No. 16-1161, June 18, 2018, see Federal Courts. For standing, vacatur and proof on return see Federal Courts: Justiciability. For the scope of any cure see Federal Courts: Immunities and Remedies.
+
+##### May the panel adjudicate unequal electoral treatment because of political affiliation or activity?
+
+**Holding:** Once jurisdiction is established, the panel must decide each surviving personal claim under *Vieth* and *Committee for a Fair and Balanced Map*. It must hear both sides on the governing rule and give each a fair opportunity to answer any materially different ground. Ordinary procedures govern that opportunity and any further merits evidence.
+
+**Proposition-level authority:** Part III A of Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** The dispute about the opportunity to meet the discarded standard warrants no additional relief against the vacated judgment.
+
+**Treatment of earlier authority:** *Davis v. Bandemer* and *Vieth* establish adjudicability. *Committee for a Fair and Balanced Map* applies the governing law to the individual voter.
+
+##### What must a voter prove on a surviving claim?
+
+**Holding:** The voter must prove by a preponderance an existing or demonstrably attainable practical ability under ordinary conditions to organize, participate, nominate or elect, individually or in lawful coalition, and a concrete, material impairment of that ability. The voter must also show by a preponderance that imposing disadvantage because of political affiliation or activity substantially motivated the assignment and that the lines materially contributed to the impairment.
+
+**Proposition-level authority:** Part III B of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Knowledge of political effects and incidental advantage alone cannot establish purpose. The forbidden purpose need not predominate. A practical loss need not amount to exclusion, electoral defeat, a particular vote share or durable statewide entrenchment.
+
+**Treatment of earlier authority:** *Vieth* requires all four findings. Neither the *Bandemer* plurality nor a finding of lasting, unjustified partisan disadvantage substitutes for them.
+
+##### How must the court assess the comparison and Wisconsin’s defense?
+
+**Holding:** Capacity, impairment and causation require a lawful, feasible comparison justified independently of partisan gain. After proof of all four elements, Wisconsin bears the burden of proving by a preponderance that actual, independent lawful priorities would have led to materially the same decision without the prohibited purpose.
+
+**Proposition-level authority:** Part III B of Chief Justice Stone-Zsela’s opinion for the same seven Justices.
+
+**Material application:** A local comparison suffices unless feasibility requires more. Keeping Sheboygan together supplies an independent reason to examine different lines. Establish lawful operation and practical effect by accounting for population requirements, geography, voting protections, genuine state priorities and necessary neighboring changes. Examine assumptions and uncertainty, including turnout, voter behavior and candidate strength. No particular statistical method governs.
+
+**Limits and questions not reached:** Traditional criteria bear on feasibility, purpose and actual reasons. Even compliance requires inquiry into possible pretext. Genuine choices about representation remain permissible. The voter need not refute every possible justification. Merely conceivable reasons, partisan gain, incumbent protection or agreement between parties cannot alone justify the proved injury.
+
+**Operative remedy or transition:** The officials receive judgment if the voter’s merits proof fails or Wisconsin establishes its defense.
+
+**Treatment of earlier authority:** *Committee for a Fair and Balanced Map* requires the independent comparison and proof of actual lawful priorities. *Vieth* continues to allocate the burdens.
 
 ### Partisan equal protection in the Illinois congressional plan
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Environmental Law
 
@@ -580,6 +580,12 @@ The facial statutory ruling depends on meaningful preservation of existing activ
 - **Allentown Mack Sales & Service, Inc. v. NLRB:** Its whole-record evidentiary rule is not extended to decide the arbitrary-and-capricious question absent from this grant.
 
 For prospective ownership of cooperative improvements in Public Lands Council v. Babbitt, No. 98-1991, May 15, 2000, see Property and Economic Rights — Prospective title to cooperative grazing improvements.
+
+### Review of the federal definition of covered waters
+
+#### National Association of Manufacturers v. Department of Defense — forum for review
+
+For whether the 2015 definition constitutes a permit decision or a limitation subject to direct appellate review, see *National Association of Manufacturers v. Department of Defense*, No. 16-299, January 22, 2018, under Federal Courts. For the effect of proposals to rescind or postpone the rule on the continuing controversy, see the same decision under Federal Courts: Justiciability.
 
 ### Clean Water Act jurisdiction over isolated waters
 

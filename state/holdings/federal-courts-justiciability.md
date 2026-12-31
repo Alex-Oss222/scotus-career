@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Federal Courts: Justiciability
 
@@ -284,6 +284,25 @@ See also [vacatur of the two unreviewable judgments](../HOLDINGS.md#whether-the-
 **Limits and questions not reached:** Article III foreclosed decision of the constitutionality of the different petition routes for independent candidates and minor parties.
 
 **Treatment of earlier authority:** *Hart v. Gwadosky* and *Spencer v. Kemna* require recurrence for the same claimant as well as a dispute too short for full review. *Belitskus v. Pizzingrilli* requires claimant-specific evidence. *Norman v. Reed* and *Marcus v. Iowa Public Television* involved continuing organizational interests, and the candidate in *Chandler v. Miller* had an established intention to run again.
+
+### Continuing disruption of voter registration services
+
+#### Husted v. A. Philip Randolph Institute — the registration organization’s suit
+
+**Docket or dockets:** No. 16-980.
+**Decided:** June 11, 2018.
+
+##### May a registration organization obtain prospective review of the State’s continuing selection practice?
+
+**Holding:** An organization has standing when the challenged removal process threatens concrete disruption of its existing registration work and the requested relief would likely reduce that harm. One plaintiff with standing for each common remedy suffices. Under 28 U.S.C. §1331 the responsible election official may be sued for prospective relief from the alleged continuing federal violation.
+
+**Proposition-level authority:** Justice Kagan’s opinion for Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** From accounts of removals and ongoing outreach, the Court inferred that the Northeast Ohio Coalition for the Homeless must repeat work for voters it had already registered. A new card left the selection practice in place. Either a declaration of the Secretary’s duty or effective restraint would reduce the threat, independently of Harmon’s claim.
+
+**Treatment of earlier authority:** *Valle del Sol* distinguishes operational harm from spending to oppose a policy. *Town of Chester* requires standing remedy by remedy. *Murphy* connects the injury to the official’s duties. *Ex parte Young* permits prospective relief against that official and *Verizon Maryland* permits review before the merits are established.
+
+For the federal limits on selecting inactive voters and relief for affected registrations in *Husted v. A. Philip Randolph Institute*, No. 16-980, June 11, 2018, see Election Law.
 
 ### Continuing review of the Ohio voting calendar
 
@@ -704,6 +723,29 @@ For municipal attribution, the two Establishment Clause grounds, and relief, see
 **Limits and questions not reached:** The holding accepts the individualized filed account together with the trial findings and established municipal practice, without creating a general rule that an advocate's assertion proves posttrial standing. No unnamed behavioral finding is assigned to Feldman. Because his claim supports shared prospective relief, the Court does not decide the other merits plaintiffs' separate standing or personal remedies, and does not revive Orza's dismissed claim.
 
 **Treatment of earlier authority:** *Lujan* supplies personal injury, causation, redressability, and stage-appropriate proof. *Valley Forge* retains its bar on abstract constitutional objections. *Ingebretsen* creates no automatic standing to challenge a municipal seal.
+
+### Continuing exposure to an expedited removal order after release
+
+#### Castro v. U.S. Department of Homeland Security — continuing injury
+
+**Docket or dockets:** Third Circuit No. 16-1339, reported below at 835 F.3d 422.
+**Decided:** February 26, 2018.
+
+##### Could the Court decide the common bar to review before obtaining a fresh return for every family?
+
+**Holding:** A completed order exposing a petitioner to compulsory removal supplies a concrete injury that ending reliance on that order can redress even if custody has ended or other authority could support it. The Court could decide the common jurisdictional ground where no general change had removed the exposure and no family’s order had conclusively lost effect. Each petitioner must independently establish a live controversy before individual adjudication.
+
+**Proposition-level authority:** Part I of Justice Kennedy’s opinion, joined by Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The families filed in custody in Pennsylvania against the director at Berks. Special immigrant juvenile classifications for four children, conditional parole of their families, an appeal and an administrative stay did not establish that the orders ceased to operate. The Court needed no finding of continuing physical custody or imminent removal for every family.
+
+**Operative remedy or transition:** Obtain prompt individual returns showing the order, any execution, subsequent changes or stays, location, present restraint, asserted authority, reachable responsible official and available relief. Allow answers and resolve disputed jurisdictional facts. After release or removal require a remediable injury from that order. A separate detention dispute cannot sustain the petition. Where the Government relies on voluntary cessation it must make absolutely clear that the restraint has ended, no effective relief remains and recurrence under that authority cannot reasonably be expected.
+
+Dismiss moot matters and determine when review was lost. Under §2106 the party seeking vacatur must justify it in equity in light of responsibility for loss of review, any continuing advantage from the judgment and the public interest. Transfer alone does not entitle a party to vacatur.
+
+**Treatment of earlier authority:** *Spencer* separates custody at filing from continuing injury. *Padilla* governs the original custodian and forum. *Endo* preserves relief after transfer through a reachable official able to act. *Kernan* recognizes partial relief, and *Clark* the possibility of restraint after parole. Unlike *Kiyemba*, later developments left the common dispute intact. *al-Marri* and *Trump v. International Refugee Assistance Project* govern cessation. *Munsingwear* and *Bancorp* govern equitable relief from an unreviewable judgment.
+
+For review of the two legal defects and relief in *Castro*, Third Circuit No. 16-1339, February 26, 2018, see Federal Courts: Habeas and Collateral Review and Immigration.
 
 ### Land-use injuries from federal acquisition of tribal trust land
 
@@ -1324,6 +1366,48 @@ See also [competitive harm, efficiencies and divestiture](../HOLDINGS.md#primary
 
 **Treatment of earlier authority:** *FTC v. Phoebe Putney* likewise recognizes the availability of effective relief after closing in a pending §13(b) action.
 
+### Partial commutation and the continuing possibility of a shorter term
+
+#### Koons v. United States — Putensen’s continuing imprisonment
+
+**Docket or dockets:** No. 17-5716.
+**Decided:** June 4, 2018.
+
+##### Does a commutation end a prisoner’s challenge when he seeks a further reduction?
+
+**Holding:** A prisoner who continues serving a commuted term retains a live Article III controversy if success on the claim could shorten that term further. An objection that §3582(c)(2) gives the court no power to reduce a commuted term goes to the merits.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Material application:** The President reduced Putensen’s sentence from 264 to 188 months. He sought less than 188 months.
+
+**Limits and questions not reached:** Even assuming power to reduce the term, Putensen failed the statutory requirement concerning the basis of his sentence. The independent effect of clemency on an otherwise eligible prisoner’s claim lay outside the grant.
+
+**Treatment of earlier authority:** *Lucas v. Johnson* requires identifying the relief still available after commutation. Clemency there exhausted the relief sought on the death-only claims. The restraints in *Sanchez-Gomez* had ended. *Kernan v. Cuero* preserves review where success could still affect punishment.
+
+For the effect of mandatory minimums and assistance motions on eligibility in *Koons v. United States*, No. 17-5716, June 4, 2018, see Criminal Procedure: Sentencing and Capital Punishment.
+
+### Effective relief after compliance with a federal resentencing mandate
+
+#### Kernan v. Cuero — continued controversy over punishment
+
+**Docket or dockets:** No. 16-1468.
+**Decided:** November 6, 2017.
+
+For the state merits decision and the remedy for an assumed breach of the first plea, see Federal Courts: Habeas and Collateral Review.
+
+##### Did a new plea, resentencing and discharge of the writ end California’s challenge to the federal command?
+
+**Holding:** The dispute over punishment still to be served remains live if reversal can remove the federal constraint that produced the substitute state judgment and afford the State a concrete opportunity to seek restoration of the earlier judgment. Article III requires neither automatic reinstatement nor assured success in state court.
+
+**Proposition-level authority:** Per curiam, unanimous.
+
+**Material application:** California implemented the conditional writ by taking a new plea and imposing 13 years and 4 months in place of 25 years to life. Neither the plea nor the absence of a state appeal established an independent settlement or irrevocable bar. California could ask its sentencing court to undo the dependent judgment. The availability of relief under state law and the time remaining were unsettled.
+
+**Operative remedy or transition:** Dismissal denied.
+
+**Treatment of earlier authority:** *Eagles* permits relief from the effects of compelled compliance. *Mancusi* involved a pending state appeal and *Calderon v. Moore* a retrial yet to occur. *Jimenez-Antunez* allowed direct restoration through related appeals, while *Trump v. IRAP* involved independent successor measures. *Church of Scientology* recognizes partial relief and *Chafin* separates available relief from ultimate success.
+
 ### Mootness after a child’s return under the Hague Convention
 
 #### Chafin v. Chafin, 568 U.S. 165 (2013) — effect of compliance and expense awards
@@ -1348,6 +1432,35 @@ See also [competitive harm, efficiencies and divestiture](../HOLDINGS.md#primary
 **Operative remedy or transition:** The Court vacated the Eleventh Circuit’s dismissal and remanded for expedited merits review, including any preserved expense challenge. It left the child’s placement in effect. For stays pending a return appeal, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-should-a-court-decide-a-stay-pending-appeal-of-a-convention-return-order).
 
 **Treatment of earlier authority:** *Church of Scientology v. United States* and *Calderon v. Moore* preserve jurisdiction when even partial relief remains after compliance. *Abbott v. Abbott* distinguishes determining the custody forum from awarding custody. The Eleventh Circuit’s *Bekier v. Bekier* cannot support automatic dismissal upon departure.
+
+### Mootness of joint challenges to expired pretrial restraints
+
+#### United States v. Sanchez-Gomez — personal and representative relief
+
+**Docket or dockets:** No. 17-312.
+**Decided:** May 14, 2018.
+
+##### May criminal defendants continue to challenge a district’s restraint policy after their own cases end?
+
+**Holding:** A prospective challenge to a pretrial restraint becomes moot when even partial effective relief is unavailable to the defendant, absent an authorized representative interest or an applicable exception. Consolidation of criminal appeals, common counsel, a district-wide demand and continued application to others create no power to represent future defendants.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela for a unanimous Court.
+
+**Material application:** All four prosecutions ended before appellate decision. No appearances or redressable consequences remained. Civil Rule 23 supplied no procedure in these prosecutions and nobody sought certification.
+
+**Treatment of earlier authority:** *Loughner* ties relief to the particular order and *Juvenile Male* requires a redressable consequence. *Gerstein* involved a civil class. Under *Alvarez*, a diligent claimant with initial standing whose claim may expire before decision can seek consideration of certification as of an earlier date. That requires a preserved request while a named claim was live, pending certification or review and a qualifying Rule 23 class with members retaining a stake. Decision of class rights requires valid certification and a continuing dispute.
+
+##### Did possible restoration of the policy or reports of later shackling preserve the appeals?
+
+**Holding:** A claim evading full review because of its short duration requires a reasonable expectation that the same claimant will face the same action again. The party relying on voluntary cessation must make it absolutely clear the challenged injurious conduct cannot reasonably recur. Failure to establish cessation leaves personal exposure a separate question.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela for a unanimous Court.
+
+**Material application:** Assume short duration and an intention to restore the policy withdrawn after the panel decision. Morales and Ring showed no prospect of return. Even crediting reports of later prosecutions and restraints for Sanchez-Gomez and Patricio-Guzman, both later cases had ended. The prospect of another offense, apprehension, prosecution in the same district and detention for an appearance under the same practice remained conjectural. Confirming the reports would not alter that conclusion.
+
+**Treatment of earlier authority:** *Spencer* requires personal recurrence. *Turner* involved repeated enforcement of a continuing obligation. *Lane* cautions against anticipating new offenses and *O’Shea* illustrates the contingencies of future prosecution in the standing context. *Laidlaw* supplies the burden on withdrawal and *Already* relates the protection against recurrence to actual exposure.
+
+For vacatur of the appellate judgment and treatment of the district orders in *United States v. Sanchez-Gomez*, No. 17-312, May 14, 2018, see Federal Courts: Immunities and Remedies.
 
 ### Mootness of appeals from superseded pretrial medication orders
 
@@ -1677,6 +1790,55 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Civ
 
 **Later-authority backlinks:** South Carolina Act No. 184, effective January 1, 1994: offense-date classification and savings/transition terms; no later mootness, completed hearing, judgment vacatur or displacement of the federal holding is established.
 
+### Mootness after return and independent replacement of a warrant
+
+#### United States v. Microsoft Corp. — continuing enforceability of the first demand
+
+**Docket or dockets:** No. 17-2.
+**Decided:** April 17, 2018.
+
+##### Did a controversy survive return of the warrant for communications stored in Dublin?
+
+**Holding:** A challenge to compulsory process becomes moot when the demand ends, independent process replaces it, relief against the first demand could no longer redress any consequence even in part and no qualifying prospect of repetition remains. A statutory change alone does not establish that existing process or sanctions ended.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Material application:** Effective March 23, 2018, 18 U.S.C. §2713 requires electronic communication and remote computing service providers to meet chapter 121 preservation, backup and disclosure duties for covered information within their possession, custody or control wherever stored. The December 2013 warrant was returned and a magistrate issued independent process on March 30. No compelled Dublin production, surviving sanction or accrued penalty appeared. A conditional assurance alone would have been inadequate. Statutory change, return and actual replacement made it absolutely clear that the old compulsion could not reasonably recur.
+
+**Limits and questions not reached:** Article III foreclosed the former territorial question and application of the new law to outstanding process. The replacement warrant and any comity objection lie outside this proceeding.
+
+**Treatment of earlier authority:** *Decker* requires examination of surviving relief. *In re United States* involved continuing collection and *Church of Scientology* possible return or destruction. *Loughner* governs independent replacement. In *Jimenez-Antunez* and *Cuero*, relief could undermine a successor judgment. *Korab* and the two *Trump* cases require comparison of actual restraints despite the same objective. *Already* places the recurrence burden on the Government. Neither duration too short for full review nor expected repetition against Microsoft was shown under *Risen*. *RJR Nabisco* places territorial reach on the merits.
+
+For disposition of the judgments in *United States v. Microsoft Corp.*, No. 17-2, April 17, 2018, see Federal Courts: Immunities and Remedies.
+
+### Mootness of entry and refugee injunctions after expiration and replacement
+
+#### Trump v. International Refugee Assistance Project and Trump v. Hawaii — expiration of the restrictions
+
+**Docket or dockets:** Nos. 16-1436 and 16-1540.
+**Decided:** October 24, 2017.
+**Companion or consolidated matters:** The Court considered both writs together on separate records. Both injunctions reached §2(c) of Executive Order 13780. Only Hawaii’s reached §§6(a) and 6(b).
+
+For the separate requests to vacate the appellate judgments, see Federal Courts: Immunities and Remedies.
+
+##### Did any challenge to the preliminary restraints on entry and refugee admissions remain live?
+
+**Holding:** Both controversies ended when even partial relief against the old measures could no longer affect the parties and the Government made it absolutely clear that the challenged conduct could not reasonably be expected to recur. A replacement that preserves the same actionable barrier can leave a controversy live. Even a measure too brief for full review must reasonably be expected to recur against the same complaining party to satisfy the repetition exception.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Parts I and II, unanimous.
+
+**Material application:** The June 14 memorandum postponed the start of one worldwide review. The June 26 stays allowed §2(c) to take effect where the injunctions lifted. The 72-hour implementation interval did not extend the suspension. The 90 days ended September 24 even for clients, students and family members protected from enforcement. Neither later loss of protection nor a continuing need for entry started a new period.
+
+Section 6(b) suspended admissions above 50,000 unless the President found further admissions in the national interest. It ended with the fiscal year on September 30. The 120-day pause under §6(a) ended October 24. The exception for applicants formally scheduled for transit before effectiveness and the Secretaries’ joint power to permit individual entry in the national interest without threat to security or welfare concerned that pause alone. Although travel could resume at the end of the pause, decisions for applicants other than stateless persons still required a joint finding of adequate country safeguards by the Secretaries of State and Homeland Security and the Director of National Intelligence. Section 2 of Executive Order 13815 ended that remaining condition on October 24.
+
+Completed reviews and actual implementation showed that the old restrictions had ended. Proclamation 9645 changed country and visa classifications, exceptions, waivers and continuing review. Overlap in five countries and continuing family or religious injuries did not make relief against the old rules effective against the new proclamation, fiscal policy or refugee precautions.
+
+**Limits and questions not reached:** Article III foreclosed the constitutional and statutory merits and the breadth of preliminary relief. The grants excluded the validity of Proclamation 9645. Independent challenges to continuing conduct remain available.
+
+**Operative remedy or transition:** Dismiss both challenges as moot, 9–0. Each June 26 stay ended upon disposition of its writ.
+
+**Treatment of earlier authority:** The June 26 order left duration open. *Church of Scientology* requires consideration of partial relief. *Korab* directs comparison of the actual barriers. *Already* sets the Government’s burden after voluntary cessation. *Risen* requires a reasonable expectation of repetition for the same party as well as insufficient time for full review.
+
 ### Mootness and settlement vacatur
 
 #### U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership, 513 U.S. 18
@@ -1690,6 +1852,8 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Civ
 
 **Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
 
+**Current-force modification:** *Azar* extends the distinction between merits and disposition to an order entered in a live federal appeal when the controversy ends before a timely petition for direct review. The applicant still bears the equitable burden. The authority does not reopen judgments after ordinary review has ended.
+
 **Limits and questions not reached:** The Court neither enforces the settlement nor supplies a ruling on bankruptcy priority, plan confirmation or the former automatic-stay dispute. The authority under §2106 to make an equitable disposition of a judgment lawfully before an appellate court differs from authority to reopen a completed judgment after the ordinary review process has ended. This decision does not create a new collateral reopening procedure, displace independently applicable Rule 60 requirements, or make a settlement agreement itself sufficient grounds for vacatur.
 
 **Treatment of earlier authority:**
@@ -1697,6 +1861,8 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Civ
 - *Walling v. James V. Reuter, Inc.*, 321 U.S. 671 (1944), applies the distinction between inability to complete merits review and authority to make an appropriate disposition of the judgments before the Court.
 - *United States v. Munsingwear, Inc.*, 340 U.S. 36 (1950), confirms §2106 dispositional authority when appellate merits review becomes unavailable; it does not make every available disposition mandatory.
 - *Kokkonen v. Guardian Life Insurance Co. of America*, 511 U.S. 375 (1994), is distinguished: jurisdiction over a new settlement-enforcement controversy is different from disposition of a judgment already lawfully under review.
+
+**Later-authority backlinks:** *Azar v. Garza*, No. 17-654, June 4, 2018, Part III on mootness during the period for seeking direct review.
 
 ##### Voluntary settlement ordinarily does not justify vacatur
 
@@ -1888,6 +2054,23 @@ See also [municipal coverage and fair notice](../HOLDINGS.md#constitutional-prot
 **Holding:** Paying Chicago’s fines gave Discount Inn a concrete stake in contesting the assessments. The failure to tie an aggregate sum to particular conduct bears on the sufficiency of the excessiveness claim.
 
 **Proposition-level authority:** Justice Thomas’s unanimous opinion of the Court, Part I.
+
+### Proposed changes to the definition of covered waters
+
+#### National Association of Manufacturers v. Department of Defense — continuing controversy
+
+**Docket or dockets:** No. 16-299.
+**Decided:** January 22, 2018.
+
+##### Did proposals to rescind the 2015 rule or to change its applicability date moot the forum dispute?
+
+**Holding:** The July and November 2017 proposals left the rule in force. Effective relief remained available because a decision on jurisdiction would determine whether the consolidated petitions and the nationwide stay could continue.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *Trump v. International Refugee Assistance Project* makes the continued availability of effective relief decisive.
+
+For the reviewing court and the disposition of the stay, see *National Association of Manufacturers v. Department of Defense*, No. 16-299, January 22, 2018, under Federal Courts.
 
 ### Intervening statutory change and mootness
 
@@ -2179,6 +2362,25 @@ For the equitable disposition in this case, see [Federal Courts: Immunities and 
 **Limits and questions not reached:** Because Article III jurisdiction remains unproved, the Court reserves statutory appealability, decree scope and monitoring, jurisdiction and due process under Rule 60(b)(4), reconsideration under Rule 59(e) and prospective modification under Rule 60(b)(5).
 
 **Treatment of earlier authority:** *Federal Express* requires comparing independent access and uses. *Church of Scientology* preserves review when effective relief remains after production. *Wittman* preserves district orders where only appellate standing fails. *Arizonans for Official English* permits relief from decisions made without jurisdiction. *Bancorp* requires the separate equitable inquiry for judgments valid when entered.
+
+### Injury to sports organizations from prospective wagering
+
+#### Murphy v. National Collegiate Athletic Association — standing and prospective relief
+
+**Docket or dockets:** Nos. 16-476 and 16-477.
+**Decided:** May 14, 2018.
+
+##### Could the leagues seek an injunction against state officials and could both sets of petitioners challenge it?
+
+**Holding:** Under 28 U.S.C. §§1331 and 3703 an amateur or professional sports organization whose game allegedly forms the basis of the violation may seek a federal injunction from an alleged continuing violation by the officials responsible for it. At summary judgment each distinct remedy requires specific evidence of concrete actual or imminent injury to the claimant, fairly traceable to the conduct and likely to be redressed by that remedy. Regulatory responsibility for continuing recognition of an exemption can supply the necessary connection even when the repeal operates by itself. Holding general executive office alone cannot.
+
+**Proposition-level authority:** Justice Breyer’s Part I-A(1), unanimous in both cases.
+
+**Material application:** The New Jersey Thoroughbred Horsemen’s Association announced plans to begin wagering at Monmouth Park under the exemption. That threatened the leagues’ reputational interests in their own games. Restraining implementation could reduce that exposure. Officials exercising regulatory oversight of the venues were bound by the injunction, which also obstructed the Association’s plans as operator. Both the officials and the Association had a stake in lifting it.
+
+**Treatment of earlier authority:** *Town of Chester* requires standing for each distinct remedy. *Ex parte Young* permits prospective relief against responsible officials. *Verizon Maryland* allows adjudication without first establishing that the alleged violation occurred.
+
+For the scope of the defense of the decree, the restrictions on legislative permission and the surviving claims under the sports wagering statute in *Murphy v. National Collegiate Athletic Association*, Nos. 16-476 and 16-477, May 14, 2018, see Federal Courts and Constitutional Structure, respectively.
 
 ### Standing for separate and identical demands on intervention
 
@@ -2550,6 +2752,27 @@ See also a citizen’s right to an explanation of a spouse’s exclusion in [Imm
 **Proposition-level authority:** Breyer’s opinion, Part I, unanimous. All nine agreed that jurisdictional dismissal of Count 2 was error.
 
 **Limits and questions not reached:** Whether the Fifth Amendment entitles Din to process and whether she has already received it go to the merits. The Ninth Circuit’s decision on Count 2 reached standing only.
+
+### Family injury from a general suspension of entry
+
+#### Trump v. Hawaii — standing and continuing exposure
+
+**Docket or dockets:** No. 17-965.
+**Decided:** June 26, 2018.
+
+##### When can residents challenge an entry restriction affecting relatives abroad?
+
+**Holding:** Residents have standing to challenge a suspension that concretely impedes reunification when removing that barrier would likely improve their prospects even though further official discretion remains. These family interests also fall within the immigration statute’s protection.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Material application:** The pending matters of Dr. Elshikh’s brothers-in-law and Doe 1’s son-in-law supported both claims. A later account of a mother’s refusal could neither supply initial standing nor establish the reason. Relief requires current exposure, including inquiry into Doe 2’s mother.
+
+**Limits and questions not reached:** Proclamation 9723 removed Chad effective April 13, leaving no live restriction or reasonable prospect of recurrence there. The controversy continued over Iran, Libya, Somalia, Syria and Yemen under §§2(b), (c), (e), (g) and (h) of Proclamation 9645. North Korea and Venezuela were outside the injunction.
+
+**Treatment of earlier authority:** *Lujan* requires injury and likely redress. *Din* recognizes relief from an obstacle despite later discretion.
+
+For *Trump v. Hawaii*, No. 17-965, June 26, 2018, see Immigration for officer review and limits of the entry power, First Amendment for religious selection, and Federal Courts: Immunities and Remedies for reach and dissolution of the injunction.
 
 ### Parents’ standing to restore a minor’s interrupted treatment
 
@@ -3328,6 +3551,39 @@ The Court decides a legal dismissal and orders no current operational relief. A 
 **Treatment of earlier authority:** Arizonans and Bennett retain the continuing-case and stage-of-proof requirements. Ohio Forestry is distinguished at its absence of a concrete project authorization; its independent jurisdictional and review conditions remain intact.
 
 Related questions in Newton County Wildlife Association v. Rogers, 1998-09-28, dockets 97-774; Eighth Circuit Nos. 96-1994 and 96-3463, appear under Administrative Law — APA review of Forest Service sale authorizations under the MBTA.
+
+### Mootness of individual access relief during separate class proceedings
+
+#### Azar v. Garza — individual and representative interests
+
+**Docket or dockets:** No. 17-654, filed as *Hargan v. Garza*.
+**Decided:** June 4, 2018.
+
+##### Did Doe’s demand for an injunction survive the procedure or support dismissal of the wider litigation?
+
+**Holding:** An individual injunction claim becomes moot when no effective relief remains even in part, absent an applicable exception. Repetition evading review requires both insufficient time for full litigation and a reasonable expectation that the same claimant will face the injury again. A timely request for class treatment does not transform an order securing access for one person into class relief.
+
+**Proposition-level authority:** Parts I and II.A of the per curiam opinion, unanimous.
+
+**Material application:** Doe obtained the abortion on October 25, 2017. Even assuming pregnancy too short for full review, renewed exposure while pregnant, under eighteen and subject to the restriction in federal custody was speculative. The October mandate reached her alone. The March 30, 2018 class order and April 16 amendment naming Doe and Roe as representatives lay outside it.
+
+**Limits and questions not reached:** Article III foreclosed constitutional review on the personal demand. The petition excluded the policy’s validity, certification and its effective date, other minors’ interests and distinct disclosure, retaliation or damages claims.
+
+**Material judgment:** All nine Justices found the personal dispute moot and denied dismissal beyond it.
+
+**Treatment of earlier authority:** *Loughner* tests available relief against the particular restraint. *Alvarez* preserves a timely representative request separately from the claimant’s personal remedy.
+
+##### Was an inquiry into certification necessary before disposing of the individual order?
+
+**Holding:** A court must distinguish a redressable consequence of the challenged restraint from a request to represent others. Even a live class controversy could not keep Doe’s individual access order operative. Its disposition required no certification inquiry on remand.
+
+**Proposition-level authority:** Part II.B of the per curiam opinion, joined by Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Doe sought certification on October 18 while her claim was live. Completion left no consequence of the restraint that this order could remedy.
+
+**Treatment of earlier authority:** *Juvenile Male* requires redressable consequences. *Already* concerns voluntary cessation by a defendant. Here the claimant obtained relief. In *Alvarez*, class interests could have sustained the judgment under review. Under *Gerstein*, *Alvarez* and *Sanchez-Gomez*, a court may consider certification as of an earlier date for an inherently brief claim that may expire before a certification decision. A claimant with standing at the outset must request certification before the personal claim expires, preserve the request and pursue it diligently. The court must still have the certification issue properly before it in the first instance or on review. The class must satisfy Civil Rule 23 and its members must retain a stake. Deciding class rights requires valid certification, adequate representation and a continuing controversy.
+
+For equitable disposition of the October order in *Azar v. Garza*, No. 17-654, June 4, 2018, see Federal Courts: Immunities and Remedies.
 
 ### Mootness of an appeal from preliminary protection for Texas providers
 
@@ -4192,6 +4448,25 @@ For the treatment of the absent sovereigns and the disposition of the fund, see 
 
 **Material application:** Arelma and the Philippine National Bank remained parties. Their interests sufficed for review, leaving open whether the dismissed Republic and its Commission could obtain review independently.
 
+### Standing to restore passage to treaty fisheries
+
+#### Washington v. United States — injury to the Tribes and review of the decree
+
+**Docket or dockets:** No. 17-269. Ninth Circuit No. 13-35474, Western District of Washington treaty fishing subproceeding 01-1.
+**Decided:** June 11, 2018.
+
+##### Do other causes of declining harvests or an elapsed deadline defeat review?
+
+**Holding:** The Tribes’ own injury supports both a declaration and an injunction restoring passage. Removing obstacles under Washington’s control can improve their fishing opportunity despite other causes of loss. The decree continues to bind the State after an earlier deadline, preserving review of both forms of relief under 28 U.S.C. §1254(1).
+
+**Proposition-level authority:** Part I of Justice Breyer’s opinion for all eight participating Justices. Kennedy took no part.
+
+**Material application:** The Court independently reviews treaty meaning, dismissal of the waiver defense and each summary judgment motion. Trial findings receive clear-error review, legal premises independent review and the choice of equitable relief review for abuse of discretion.
+
+**Treatment of earlier authority:** *Town of Chester* and *Texas v. New Mexico and Colorado* permit reliance on a party still pressing an identical demand but require standing for added relief. *Murphy* requires proof linking the injury, defendants and relief. *Upper Skagit* concerned a tribe defending title. *Masterpiece Cakeshop* permits review of a continuing command.
+
+For the treaty right and waiver in *Washington v. United States*, No. 17-269, June 11, 2018, see Federal Indian Law. For the scope and timing of the passage order, see Federal Courts: Immunities and Remedies.
+
 ### Standing to challenge a tribal damages judgment and purchase option
 
 #### Plains Commerce Bank v. Long Family Land & Cattle Co., 554 U.S. 316 (2008) — injury from tribal relief
@@ -4312,6 +4587,25 @@ See also [candidate and party gifts and equal treatment](../HOLDINGS.md#personal
 **Treatment of earlier authority:** Maine Right to Life supplies review of a recurring speech controversy without mandatory use of an optional advisory procedure. Akins concerns a distinct informational-standing injury and does not displace this speaker’s own-injury basis.
 
 For the political-committee and expenditure coverage holdings in North Carolina Right to Life v. Bartlett, May 1, 2000, review of 168 F.3d 705 (no Supreme Court docket supplied), see Election Law — Political-committee and independent-issue-expenditure coverage.
+
+### Deterrence of political expression by polling officials
+
+#### Minnesota Voters Alliance v. Mansky — continuing injury
+
+**Docket or dockets:** No. 16-1435.
+**Decided:** June 14, 2018.
+
+##### Could a voter obtain prospective relief even though officials had to allow him to vote?
+
+**Holding:** A voter who continues to restrict his protected expression in response to a credible threat of enforcement has standing to seek prospective relief against the officials responsible. His standing suffices for relief identical to that sought by the other plaintiffs.
+
+**Proposition-level authority:** Part I of Justice Kruger’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Roberts and Kagan.
+
+**Material application:** On independent review of the dismissal, Cilek’s declaration showed continuing self-censorship. Election judges were to request concealment or removal of covered insignia and record refusals for referral. The prospect of civil penalties persisted even if the voter cast a ballot. Resolving accounts of two earlier encounters was unnecessary.
+
+**Treatment of earlier authority:** *Lujan* requires personal injury traceable to the defendants and redressable by judicial relief. *Susan B. Anthony List v. Driehaus* recognizes injury from a credible threat. *Town of Chester* permits one plaintiff to establish standing for identical relief.
+
+For the wearing prohibition and severance in *Minnesota Voters Alliance v. Mansky*, No. 16-1435, June 14, 2018, see First Amendment. For the reach of relief see Federal Courts: Immunities and Remedies.
 
 ### Pre-enforcement injury and ripeness in challenges to campaign-speech proceedings
 
@@ -5452,6 +5746,48 @@ For the denial of equitable vacatur in Peavy, decided April 7, 2003, Fifth Circu
 
 The independent injunction and collateral-fee holding is under Federal Courts: Immunities and Remedies, Altman, May 19, 2003, judgment below 245 F.3d 49.
 
+### Pre-enforcement challenges to professional discipline for questions and chart entries
+
+#### Wollschlaeger v. Governor, State of Florida — injury to clinicians
+
+**Docket or dockets:** Eleventh Circuit No. 12-14009.
+**Decided:** April 16, 2018.
+
+##### When may clinicians challenge restrictions on asking about firearms and recording answers before discipline begins?
+
+**Holding:** Curtailing intended, arguably protected clinical communications because of a credible threat of professional discipline creates a present injury fit for review against officials able to impose or pursue the sanction. A clinician may show a credible risk of being charged with knowingly recording irrelevant information while disputing that knowledge.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous on inquiries. All except Thomas joined Part II on recording.
+
+**Material application:** Florida Statutes §§790.338(8) and 456.072(1)(nn) and (2) authorized professional discipline. Section 395.1055 addressed facilities. The Board committee treated violations as grounds for discipline at the time of filing. A regular intake question could prompt a charge that the doctor had made no good-faith relevance judgment, even though a doctor could sincerely find the question relevant for every patient. Routinely entering all answers could prompt a distinct charge that a doctor recognized an answer’s irrelevance when received and deliberately recorded it. An objection to recording, the enforcement position and actual changes in practice supported that risk. Later correspondence corroborated exposure without binding the Board to refrain.
+
+**Treatment of earlier authority:** *Conant* recognizes the immediate loss of clinical exchanges. *Driehaus* requires arguable coverage and credible risk without an admission of intent or prior prosecution. Licensing sanctions take this case beyond its reservation about administrative burdens alone. Under *Wesby* each summary judgment motion required separate favorable inferences for its opponent. Crediting the reported concerns on the physicians’ motion required no findings on individual accusations.
+
+For the validity of the two restrictions in *Wollschlaeger*, Eleventh Circuit No. 12-14009, April 16, 2018, see First Amendment. For officials and beneficiaries covered by the injunction, see Federal Courts: Immunities and Remedies.
+
+### Pre-enforcement review of compulsory pregnancy-center notices
+
+#### National Institute of Family and Life Advocates v. Becerra — injury before enforcement
+
+**Docket or dockets:** No. 16-1140.
+**Decided:** June 26, 2018.
+
+##### Do notice and an opportunity to cure eliminate the present speech injury?
+
+**Holding:** A covered center repeatedly obliged to deliver the State’s message or risk civil liability may seek prospective relief against enforcing officials before suit. Under 28 U.S.C. §1254(1) the Court reviews denial of preliminary relief for abuse of discretion, facts for clear error and constitutional questions independently.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, unanimous.
+
+**Material application:** California Health and Safety Code §123471(a) covers §1204 licensed facilities and §1206(h) intermittent clinics operating under primary care clinics, primarily offering family planning or pregnancy services. Subsection (b) covers unlicensed facilities primarily offering pregnancy services without a licensed medical provider on staff or under contract providing or directly supervising all services. The verified allegations place Pregnancy Care Clinic in (a) and Fallbrook Pregnancy Resource Center, offering free self-tests and online outreach, in (b).
+
+Each category requires at least two qualifying activities. Offering obstetric ultrasound, sonography or prenatal care counts as one. Offering pregnancy tests or diagnosis counts as another. Advertising or soliciting with offers of prenatal sonography, pregnancy testing or pregnancy options counseling counts separately, as does collecting client health information through staff or volunteers. Licensed facilities may also count providing or counseling about contraception and offering abortion. Subsection (c) exempts clinics directly conducted, maintained or operated by the United States or its departments, officers or agencies and licensed primary care clinics enrolled in both Medi-Cal and Family PACT.
+
+Section 123473 imposes $500 for a first offense and $1,000 for each subsequent offense. Before suit an authorized official must give reasonable notice of the violation, warn of liability unless cured within 30 days from sending notice and verify failure to cure within that period. The recurring pressure to comply persists.
+
+**Treatment of earlier authority:** *Wollschlaeger* and *Rounds* permit relief for the speaker’s own injury independent of injury to a patient.
+
+For *National Institute of Family and Life Advocates v. Becerra*, No. 16-1140, June 26, 2018, see First Amendment for licensed, advertising and on-site disclosures and Federal Courts: Immunities and Remedies for speakers and officers covered by interim relief.
+
 ### Pre-enforcement injury from threatened registration penalties
 
 #### Conant v. Walters — threatened clinical-speech penalty
@@ -6387,6 +6723,25 @@ For proportionality and disposition of the fund in this case, November 15, 2004,
 
 **Treatment of earlier authority:** Austin v. United States, June 28, 1993, is applied to punitive deprivation of the claimant’s own protected interest despite the proceeding’s civil form.
 
+### A beneficiary asserting the deceased insured’s contractual right
+
+#### Sveen v. Melin — standing to contest revocation on divorce
+
+**Docket or dockets:** No. 16-1432.
+**Decided:** June 11, 2018.
+
+##### May a former spouse invoke the insured’s Contract Clause right against statutory displacement of her designation?
+
+**Holding:** A beneficiary facing loss of the proceeds may assert the insured’s right when she seeks enforcement of the specific payment direction naming her and death prevents him from enforcing it as payment falls due.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** The rival claims to the deposit survived the insurer’s exit. The children risked losing their award as contingent beneficiaries. Melin could recover the same fund by defeating statutory revocation. The instruction itself connected her to Sveen for this purpose regardless of their preferences after divorce.
+
+**Treatment of earlier authority:** *Murphy v. National Collegiate Athletic Association* requires a concrete, traceable injury the requested relief can redress. *Powers* also requires a close relationship and a real obstacle to the right-holder’s own suit. The actual designation distinguishes *Kowalski*’s unidentified future clients.
+
+For revocation and impairment of the payment promise in *Sveen v. Melin*, No. 16-1432, June 11, 2018, see Property and Economic Rights.
+
 ### Attorneys asserting unidentified future clients’ rights
 
 #### Kowalski v. Tesmer, 543 U.S. 125
@@ -6729,6 +7084,25 @@ See also [the required panel and direct appeal](../HOLDINGS.md#direct-review-of-
 
 **Treatment of earlier authority:** *Alabama Legislative Black Caucus* requires a personal connection to the challenged district assignment.
 
+### Continued use of challenged assignments after the proposed election timetable lapses
+
+#### Benisek v. Lamone — direct review and personal injury
+
+**Docket or dockets:** No. 17-333.
+**Decided:** June 18, 2018.
+
+##### Could the voters still seek review of the refusal to change their districts before the election?
+
+**Holding:** The three-judge court’s denial of an injunction was directly reviewable under 28 U.S.C. §§1253 and 2284. Continued use of the assignments and the possibility of effective relief kept the motion live after the voters’ proposed dates passed. At this stage, likely disruption of a voter’s own political work traceable to the assignment and susceptible to relief by redrawing the lines suffices.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court.
+
+**Material application:** Evidence of transfers and political activity supported that showing for voters who remained in the Sixth District. Voters moved to the Eighth had to show injury from their own reassignment. Former residence in the Sixth alone would not suffice.
+
+**Treatment of earlier authority:** *Kidd v. Cox* supplies the personal injury inquiry. *Shapiro v. McManus* established that the claim was substantial enough to require referral to three judges.
+
+For denial and reconsideration of interim relief in *Benisek v. Lamone*, No. 17-333, June 18, 2018, see Federal Courts: Immunities and Remedies.
+
 ### Personal injury and substantiality of a districting retaliation claim
 
 #### Shapiro v. McManus — the voters’ injury and substantial federal claim
@@ -6747,6 +7121,53 @@ See also [the tribunal, route of review and referral order](../HOLDINGS.md#refer
 **Limits and questions not reached:** The Court did not decide ordinary pleading sufficiency, proof, the availability of a particular remedy or the constitutionality of the map.
 
 **Treatment of earlier authority:** *Kidd v. Cox* permits the targeted assignment itself to constitute retaliation if it would materially burden or deter a person of ordinary firmness. No silence or second act is necessary, but changed audience or reduced electoral prospects alone do not suffice. Failure of proof in *Kidd* and abandonment of that claim in *Duckworth* left the theory available.
+
+### Trial proof of personal injury from Wisconsin Assembly district assignments
+
+#### Gill v. Whitford — standing, local findings and additional proof
+
+**Docket or dockets:** No. 16-1161.
+**Decided:** June 18, 2018.
+
+For direct review in *Gill v. Whitford*, No. 16-1161, June 18, 2018, see Federal Courts. For the merits of any surviving challenge see Election Law. For relief after a proved violation see Federal Courts: Immunities and Remedies.
+
+##### Could statewide partisan disadvantage support the decree without proof of personal injury from particular assignments?
+
+**Holding:** For every district independently challenged and each remedy sought, at least one affected voter must prove actual or imminent personal injury fairly traceable to the assignment and likely to be redressed by that remedy. Standing must exist at filing, continue through the litigation and be supported by proof sufficient at trial. Review is independent, with clear-error review of subsidiary findings.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, unanimous.
+
+**Material application:** Even a deliberate, persistent disparity between votes and seats or reduced caucus strength cannot alone identify a loss to Whitford in District 76 or Donohue in District 26 and show how changing lines would help. Dividing voters may impede collective action and concentrating supporters may impair influence even if they still elect their candidate. A distinct organizing burden could extend across districts, but Whitford’s political work showed no such obstacle and the voters proved no independent burden of that kind supporting the decree.
+
+**Limits and questions not reached:** Residence and affiliation identify exposure. Injury requires more, though it requires neither proof of discriminatory purpose nor defeat of the State’s defense. One voter may support shared relief for the same injury. Common maps and testimony can serve several voters without individual testimony or separate trials. Statewide comparisons, forecasts and returns can show coordination, illuminate purpose and explain local changes.
+
+**Operative remedy or transition:** Vacated the entire judgment, 9–0, including liability, the prohibition on further use of Act 43 and the replacement command. The stay has no remaining object. Act 43 remains operative subject to further lawful proceedings.
+
+**Treatment of earlier authority:** *Lujan* governs personal injury and proof at each stage. *Kidd* requires continuing exposure and likely relief for future elections. *Committee for a Fair and Balanced Map* requires an affected voter in each challenged district.
+
+##### Did a completed trial require immediate dismissal despite unevaluated local evidence?
+
+**Holding:** Under 28 U.S.C. §2106, a return for findings can be necessary when the trial court used the wrong measure and left material evidence of individual injury unexamined. A preserved claim tried in support of broader relief may warrant narrower relief.
+
+**Proposition-level authority:** Part II A of Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Donohue, Johnson, Mitchell and Wallace alleged local injury. Donohue’s stipulated assignment and affiliation tied her to Sheboygan’s division between Districts 26 and 27. An estimate of 54 to 56 percent Democratic support in a united city district and the observed 51.3 percent Republican vote in District 26 in 2012 cannot simply be subtracted. The panel must assess whether the particular comparison reliably shows diminished opportunity and likely relief for Donohue. Proof that the election winner would change is unnecessary.
+
+**Operative remedy or transition:** Remanded 8–1. Identify each challenge preserved and tried, hear both sides on the trial record for each assignment and remedy, and find injury, traceability, probable redress and a continuing stake. Dismiss without prejudice each challenge lacking a voter with standing.
+
+**Treatment of earlier authority:** *Committee for a Fair and Balanced Map* requires findings on timely proof. *Martinez v. Bush* concerned a conceded failure of proof, unlike the unexamined local evidence here.
+
+##### When may the panel take more evidence of standing?
+
+**Holding:** Only after hearing both sides on the existing record and identifying a specific deficiency of which the voters lacked fair notice may the panel receive additional proof through ordinary procedures. It must confine proof to that deficiency and afford Wisconsin a fair opportunity to answer.
+
+**Proposition-level authority:** Part II B of Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Wisconsin’s early objection gave notice of the basic challenge to statewide standing. Neither the mistaken measure nor the timing of the merits standard shows lack of notice of a particular defect. The trial proof controls issues fairly contested.
+
+**Limits and questions not reached:** Further proof may establish a stake that already existed on a preserved claim. It cannot supply a missing stake retroactively, introduce a new injured plaintiff, restore an abandoned claim or change the injury asserted.
+
+**Treatment of earlier authority:** *Summers* bars saving an existing judgment with belated proof. After vacatur, *Alabama Legislative Black Caucus* on identification of affected members and *Brumfield* on intervenors’ exposure support the limited opportunity to establish an existing stake.
 
 ### Voter standing to contest the Illinois congressional lines
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Bankruptcy
 
@@ -214,6 +214,41 @@ See also [the loss of a real opportunity for payment](../HOLDINGS.md#standing-to
 
 **Treatment of earlier authority:** United States v. Ron Pair Enterprises supplies adherence to operative Code text unless demonstrably at odds with congressional intent. The Ninth Circuit's categorical CHG International construction is rejected; no Supreme Court precedent is overruled.
 
+### Protection of a securities transfer completed through intermediaries
+
+#### Merit Management Group, LP v. FTI Consulting, Inc.
+
+**Docket or dockets:** No. 16-784.
+**Decided:** February 27, 2018.
+
+##### Which transfer must qualify under the securities provisions of 11 U.S.C. §546(e) as amended in 2006?
+
+**Holding:** To defeat avoidance under §§544, 545, 547, 548(a)(1)(B) or 548(b), the defendant must prove by a preponderance that the transfer attacked preceded bankruptcy, was made by, to or for the benefit of a covered entity and qualified either as a settlement payment under §741(8) or as a transfer connected with a securities contract under §741(7). A covered sender or recipient need not retain a beneficial stake. Protection of a component alone does not protect the larger transfer.
+
+**Proposition-level authority:** Justice Kagan for a unanimous Court.
+
+**Material application:** The court identifies the property interest and the actual disposition under the avoidance provision. Section 101(54) includes indirect dispositions regardless of the trustee’s label. A separately challenged step must qualify in its own right. The listed parties are commodity brokers, forward contract merchants, stockbrokers, financial institutions, financial participants and securities clearing agencies.
+
+**Limits and questions not reached:** The defense leaves §548(a)(1)(A) available for actual intent to hinder, delay or defraud creditors.
+
+**Treatment of earlier authority:** *Enron Creditors Recovery Corp. v. Alfa* extends to the amended statute on identification of the transfer, proof, lack of a retention requirement and absence of any need to show market disruption. Its early-redemption holding stands. Congress added the beneficiary relationship and an independent securities-contract route.
+
+##### Did the funding and escrow arrangements establish the defense on the pleadings?
+
+**Holding:** A Rule 12(c) judgment for the defendant requires the pleadings and properly incorporated documents to establish the defense with reasonable inferences drawn for the trustee. The banks’ roles in funding and distributing the proceeds failed to establish a covered sender, recipient or beneficiary of the purchase payment itself.
+
+**Proposition-level authority:** Justice Kagan for a unanimous Court.
+
+**Material application:** FTI attacked Valley View’s payment of about $16.5 million to Merit for Bedford Downs stock. Credit Suisse sent money to Citizens Bank of Pennsylvania for escrow and distribution. Even assuming the transaction qualified and both banks were covered, those steps did not establish the required relationship.
+
+**Limits and questions not reached:** The Court left the transaction category, customer status and availability of a customer argument on remand open. Section 101(22)(A) can qualify a customer when a specified institution acts as agent or custodian in connection with a securities contract. The parties had not presented that basis for judgment.
+
+**Operative remedy or transition:** The Seventh Circuit’s reversal of judgment for Merit was affirmed. On remand FTI must prove by a preponderance under §548(a)(1)(B) that Valley View transferred an interest in its property within two years before the October 2009 petition and received less than reasonably equivalent value. FTI must also prove by a preponderance that Valley View was insolvent when it transferred that interest or became insolvent as a result. Determine Valley View’s rights in escrow under applicable law. The 2007 and 2010 distributions alone do not establish transfer dates. Under §548(d)(1) use the date the disposition became effective against a good-faith purchaser from the debtor who could otherwise obtain a superior interest. Treat a prepetition transfer still ineffective against such a purchaser at filing as made immediately before filing. A truly postpetition disposition falls outside both this claim and §546(e).
+
+For any surviving §544(b)(1) theory, identify an actual unsecured creditor with a claim allowable under §502 or disallowed only by §502(e) and establish that creditor’s right to avoid under Pennsylvania law, including its time limits. Resolve available defenses. Under §550 the estate may recover only to the extent of avoidance, in property or by court order its value, with one satisfaction. Determine whether Merit was the initial transferee, beneficiary or a later transferee. Section 550(b) protects a later transferee taking for value in good faith without knowledge of avoidability and subsequent good-faith transferees from that protected party.
+
+**Treatment of earlier authority:** *Barnhill v. Johnson* directs attention to the interest transferred. Its honor date for an ordinary check under §547(b) does not date this escrow transfer.
+
 ### Early redemption of commercial paper through the securities settlement system
 
 #### Enron Creditors Recovery Corp. v. Alfa, S.A.B. de C.V.
@@ -235,9 +270,13 @@ See also [the loss of a real opportunity for payment](../HOLDINGS.md#standing-to
 
 **Proposition-level authority:** Kagan’s opinion of the Court. All nine Justices adopt this rule; Stone-Zsela, Scalia, Thomas, Roberts and Sotomayor join the application and mandate in full. Kennedy, joined by Ginsburg and Breyer, joins the rule and would affirm on Chase’s agency.
 
+**Current-force modification:** *Merit Management* extends the challenged-transfer inquiry and burden of proof to the 2006 text. A transfer benefiting a covered entity may qualify even if neither party is covered, and connection with a securities contract is an alternative to settlement. Neither addition governs the 2001 payments.
+
 **Material application:** J.P. Morgan paid the holders through the Depository Trust Company and delivered the notes to Chase as Enron’s paying agent. Those facts establish settlement but do not alone establish coverage of each challenged payment. The Court vacated the judgments for Alfa and both ING funds on both claims and remanded. The courts must determine which transfers are challenged and decide any properly available basis for covered status separately for each. Where the defense fails, they decide the remaining elements and defenses before ordering any recovery.
 
 **Treatment of earlier authority:** *Union Bank v. Wolas* concerned the ordinary-course preference defense, and *BFP v. Resolution Trust Corp.* concerned foreclosure value. Neither adds a condition to this settlement defense.
+
+**Later-authority backlinks:** *Merit Management Group, LP v. FTI Consulting, Inc.*, No. 16-784, February 27, 2018, on the amended defense and intermediary transfers.
 
 ### Preference transfer timing
 
@@ -551,6 +590,35 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 **Treatment of earlier authority:** Granfinanciera's preservation principle bars deciding the unpreserved confirmation argument; no general confirmed-plan/setoff priority rule follows.
 
+### Oral representations about a single asset and discharge of a debt
+
+#### Lamar, Archer & Cofrin, LLP v. Appling
+
+**Docket or dockets:** No. 16-1215.
+**Decided:** June 4, 2018.
+
+##### When does a statement about one asset concern financial condition under 11 U.S.C. §523(a)(2)?
+
+**Holding:** A statement about one asset concerns financial condition when what it communicates in context bears directly on the debtor’s overall financial position, including the means to meet obligations. The existence, amount or availability of a single resource can supply that connection without a complete account, proof of solvency or a promise to apply the asset to a particular debt. Inducing an expenditure alone does not supply it.
+
+**Proposition-level authority:** Justice Kruger for a unanimous Court.
+
+**Material application:** Appling told his lawyers in March that he expected about $100,000, enough to cover $60,819.97 in fees and further services. In November he told them the refund had yet to arrive, leaving the amount unaltered. He had already received and spent $59,851. The second statement held out funds as still available in the future. Each communicated his means to pay.
+
+**Treatment of earlier authority:** *Rembert* separates willingness from capacity to repay. Under *Rembert* and *Village at Lakeridge*, courts independently determine statutory meaning and review findings about the representations, receipt of funds, intent and reliance for clear error.
+
+##### Can proof of intentional deceit and justifiable reliance overcome the absence of a writing?
+
+**Holding:** Subparagraph (A) covers false pretenses, false representations and actual fraud but excludes statements about the financial condition of the debtor or an insider. For such a statement, (B) requires use of a materially false writing that the debtor caused to be made or published with intent to deceive and on which the creditor reasonably relied. In either case the creditor must prove that the qualifying conduct obtained money, property, services or an extension, renewal or refinancing of credit.
+
+**Proposition-level authority:** Justice Kruger for a unanimous Court.
+
+**Material application:** Both statements to the firm were oral. A return seeking $60,718 from the tax authorities did not document the representation to the firm. The judge found intentional deceit and actual, justifiable reliance in continuing work and delaying collection, treating the delay as an extension of credit. Those findings cannot satisfy (B).
+
+**Operative remedy or transition:** Affirm the Eleventh Circuit’s reversal and remand. The Bankruptcy Court must give effect to discharge of the full $104,179.60 fee judgment as against this claim. Neither statement supports personal collection.
+
+**Treatment of earlier authority:** *Grogan* places the preponderance burden on the creditor. Under *Field*, inducing deceit under (A) requires actual reliance justifiable given the recipient’s knowledge, abilities and circumstances. Known or personally obvious falsity defeats justification. An encountered warning may require inquiry despite the absence of a general duty to investigate. *In re Cohen* includes all enforceable liability arising from a qualifying acquisition. *Husky* requires that connection. Neither a judgment amount nor later spending alone establishes it.
+
 ### Fraud discharge exceptions
 
 #### Field v. Mans, 516 U.S. 59
@@ -818,6 +886,29 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 - Dewsnup v. Timm: preserves its bounded Chapter 7 §506(d) lien holding; it supplies no universal valuation rule.
 - Nobelman v. American Savings Bank: preserves protection of the specified principal-residence mortgage rights without extending it to this truck.
 - BFP v. Resolution Trust Corp.: preserves independent §548 valuation under realistically comparable forced-sale conditions; the different proposed transaction here requires the §506(a) retention measure. No foreclosure-price safe harbor is adopted.
+
+### Review of an assigned claim purchase under a nonstatutory insider test
+
+#### U.S. Bank N.A. v. Village at Lakeridge, LLC — review of the transaction
+
+**Docket or dockets:** No. 15-1509.
+**Decided:** March 5, 2018.
+
+##### Who decides whether the buyer and seller of the claim dealt at arm’s length?
+
+**Holding:** Under the Ninth Circuit’s assumed test for insider status, the appellate court reviews the legal criteria independently but reviews the bankruptcy judge’s inference about arm’s-length dealing for clear error, even on agreed facts. Civil Rule 52(a)(6), applied through Bankruptcy Rules 7052 and 9014(c), requires due regard for credibility and a definite and firm conviction of mistake on the whole record to overturn a factual finding.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Material application:** The circuit required both a relationship comparable to a listed insider’s and a transaction on less than arm’s-length terms. The judge credited an investment motive and assessed the inquiry appropriate to a $5,000 risk. Those findings supported reading the order as deciding the transaction question despite the steep discount, private approach and later offers. An appellate court may not supply a missing finding or transform marketing, negotiation or valuation into legal conditions.
+
+**Limits and questions not reached:** The Court left open the proper insider test, review of the relationship comparison, succession by assignment, bad faith and whether the judge actually misappraised the sale.
+
+**Operative remedy or transition:** Affirm the Ninth Circuit. Rabkin, the sole member of the impaired unsecured class, supplied its acceptance. Under 11 U.S.C. §1129(a)(10), impairment of any class of claims requires acceptance from at least one impaired class of claims after disregarding insider votes. That condition applies even to confirmation over objection under §1129(b). Other confirmation requirements remain.
+
+**Treatment of earlier authority:** *Buford* looks to the work involved in applying settled criteria. Under *Teva*, decisive factual findings retain protection. Appraising this bargain yields little of the general guidance that warrants independent review of reasonable suspicion and nonwarrant probable cause under *Ornelas*.
+
+For finality of the eligibility determination in *U.S. Bank N.A. v. Village at Lakeridge, LLC*, No. 15-1509, March 5, 2018, see Federal Courts.
 
 ### Credit bidding in a nonconsensual Chapter 11 plan sale
 

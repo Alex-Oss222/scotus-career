@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -43,6 +43,47 @@
 - Graham v. Connor, 490 U.S. 386 — applied; the specific Fourth Amendment source governs its covered conduct and is not displaced by a dominant-character theory.
 - Parratt v. Taylor, 451 U.S. 527 — distinguished; postdeprivation procedural remedies do not answer the distinct seizure claim.
 - Hudson v. Palmer, 468 U.S. 517 — confined to its prison setting for the relevant coverage proposition; no rule excluding possession of a home follows.
+
+### Privacy and proof of search authority for a driver omitted from a rental agreement
+
+#### Byrd v. United States
+
+**Docket or dockets:** No. 16-1371.
+**Decided:** May 14, 2018.
+
+##### Can a driver left off the rental agreement assert privacy in the car or its contents?
+
+**Holding:** A driver using the car with the authorized renter’s permission must establish legitimate personal possession and control. Neither permission nor omission from the agreement settles the question. Examine the driver’s power to exclude, the owner’s retained rights, any effective termination of possession and any theft, fraud or comparable wrong in obtaining or keeping the car.
+
+**Proposition-level authority:** Justice Sotomayor for a unanimous Court.
+
+**Material application:** Sole use and storage of belongings support control. Loss of coverage or exposure to liability under the agreement does not show that the owner ended possession. No finding established a sham rental, and later discovery of drugs cannot establish one.
+
+**Limits and questions not reached:** Ordinary preservation rules govern both the Government’s new fraud argument and Byrd’s new theory of a further transfer of lawful custody. Any preserved privacy claim in closed luggage requires independent proof of ownership or lawful control and steps to maintain privacy, accounting for any disclaimer. The location of the laundry bag in the trunk shows neither ownership nor closure. Lawful search authority may reach even a protected container.
+
+**Treatment of earlier authority:** *Rakas* requires a personal interest. *Wellons* applies it separately to the rental car and luggage and forecloses the Third Circuit’s categorical rule in *Kennedy*.
+
+##### How must the courts assess the initial inspection and the resumed search?
+
+**Holding:** The Government must justify each warrantless search on the circumstances lawfully available when it occurred. Personal entitlement is a merits issue, so a court may first resolve a preserved, dispositive probable-cause defense.
+
+**Proposition-level authority:** Justice Sotomayor for a unanimous Court.
+
+**Material application:** Test the reach of Byrd’s report of a marijuana cigarette together with other lawful information when officers opened the trunk and searched the bag. The armor found then, ensuing flight and later heroin statement cannot justify earlier acts. A trooper’s testimony and opposition to review alone do not show preservation. Assess any consent in light of the officers’ claim that they needed none. Byrd’s offer to retrieve the cigarette himself gave no general permission.
+
+**Treatment of earlier authority:** *Ornelas* requires independent review of probable cause, clear-error review of historical facts and due weight to grounded inferences. Under *Labron*, ready mobility and probable cause to find evidence or contraband suffice without additional urgency. *Ross* and *Acevedo* confine the search to supported places and containers capable of holding the object. *Robinette* requires voluntary choice in context and *Bumper* excludes mere submission to authority. The scope turns on what a reasonable person would understand from the exchange.
+
+##### May reliance on the circuit’s driver-list rule defeat suppression?
+
+**Holding:** A circuit rule incompatible with controlling law at the time of the search cannot sustain an officer’s reliance. Byrd must trace each item to an invasion of his rights. The Government must establish a ground to admit connected evidence or the court must exclude it.
+
+**Proposition-level authority:** Justice Sotomayor for a unanimous Court.
+
+**Material application:** Trace the armor, flight and apprehension, statement and discovery of heroin in sequence. Independent source requires actual untainted acquisition, attenuation requires a causal break beyond voluntariness, and inevitable discovery requires proof by a preponderance that a lawful course would have produced the evidence.
+
+**Operative remedy or transition:** Vacate and remand for the Third Circuit to decide the preserved vehicle-search issues, with necessary factfinding in the District Court. A supported ground may sustain admission. The stop and its duration are outside the mandate. Success on the reserved suppression issue allows withdrawal of the conditional plea under Criminal Rule 11(a)(2).
+
+**Treatment of earlier authority:** *Katzin*, Parts II and III–A, governs causation and admission item by item. Under *Pineda-Moreno* and *Davis*, any preserved reliance defense requires objectively reasonable reliance on then-binding authority specifically permitting the act that produced the evidence. *Wellons* already controlled in September 2014 and requires remand where personal interests and grounds for admission remain unsettled.
 
 ### Personal Fourth Amendment rights
 
@@ -1125,6 +1166,38 @@ For the other questions in Ohio v. Robinette, No. 95-891, decided November 18, 1
 **Material application:** Subsection (g) required vehicles made after December 31, 1955 to have a foot-brake-actuated red or amber light visible for 100 feet in normal sunlight. Subsection (d) required red rear lights visible for 500 feet under normal atmospheric conditions. State law as construed permitted a single functioning brake light. The lack of a controlling interpretation of the interaction in 2009 did not by itself justify the stop.
 
 **Operative remedy or transition:** The North Carolina judgment was affirmed, 7–2. The denial of suppression and the judgment on the conditional guilty plea stand.
+
+### Territorial excess in an otherwise complete wiretap order
+
+#### Dahda v. United States — facial sufficiency under Title III
+
+**Docket or dockets:** No. 17-43.
+**Decided:** May 14, 2018.
+**Companion or consolidated matters:** One petition presented the judgments against Los Dahda and Roosevelt Dahda.
+
+##### When can a court disregard language extending a wiretap beyond the issuing court’s territory?
+
+**Holding:** Under 18 U.S.C. §2518(10)(a)(ii), an ineffective territorial enlargement leaves a wiretap order sufficient on its face for a lawful local interception only if the separate excess can be disregarded and the remaining writing independently authorizes the interception without supplying or changing a required term. Later compliance cannot cure a missing particular.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, unanimous.
+
+**Material application:** Section 2518(3) generally limits interception to the court’s territory. A federal court acting within its jurisdiction may authorize use of a mobile interception device elsewhere in the United States. The listening posts were fixed. Assuming the added nationwide sentence exceeded the Kansas court’s authority, each of the nine orders still supplied the particulars required here by subsection (4), including the person if known, the facility or place, the communications and offense, the intercepting agency, the official authorizing the application, the duration and whether authority ended on first acquisition. The subsection (5) directions for prompt execution, minimization of unrelated interceptions and termination on achieving the objective or reaching the statutory limit also remained intact.
+
+**Limits and questions not reached:** The Court accepted the parties’ premise that listening in Kansas sufficed when a phone traveled. A court cannot discard the only duration term and supply another. Initial authority lasts only as long as necessary. Its thirty-day ceiling runs from the earlier of the first interception and the tenth day after entry of the order. Each extension requires a new application and findings and lasts only as necessary for up to thirty days.
+
+##### Does a facial challenge require proof that the defect undermines a central statutory safeguard?
+
+**Holding:** A court tests the written grant under clause (ii) without separately ranking the importance of the safeguard. Clause (i) concerns unlawful interception and clause (iii) departures from the order in execution. An aggrieved person seeking suppression of wire or oral communications or their fruits must establish the ground invoked and its bearing on the evidence.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, unanimous.
+
+**Material application:** The valid local grants supported monitoring ten phones from Kansas. The added language gave no authority for the Missouri post to monitor target phone 7 in California. No material from the Missouri post was introduced or identified as a source of trial evidence. The facial challenge fails independently of how the two disputed messages are classified.
+
+**Operative remedy or transition:** Both judgments affirmed on suppression. Both convictions stand. The mandates to reconsider Los Dahda’s fine and redetermine drug quantity for Roosevelt Dahda’s sentence remain effective.
+
+**Treatment of earlier authority:** *United States v. Giordano* concerns application authority under clause (i). Its inquiry into the importance of that protection does not govern clause (ii). *In re Askin* distinguishes statutory coverage from derivation and entitlement to relief under §§2515 and 2518.
+
+For the new defense of the same judgments in *Dahda v. United States*, No. 17-43, May 14, 2018, see Federal Courts.
 
 ### Cordless interception and testimonial just cause
 
@@ -2455,6 +2528,57 @@ No general right in curbside garbage, rule for a collector's private inspection,
 - Ornelas preserves independent review of legal application with appropriate deference to supported facts and reasonable inferences.
 - Knowles and Wyoming v. Houghton retain their separate roadside and automobile rules; neither supplies residential investigative authority here.
 
+### Entry into a residential parking bay to search a motorcycle
+
+#### Collins v. Virginia
+
+**Docket or dockets:** No. 16-1027.
+**Decided:** May 29, 2018.
+
+##### Did the home’s protected surroundings include the upper parking bay?
+
+**Holding:** The Fourth Amendment protects the area immediately surrounding a home that forms part of domestic life, called the curtilage. The upper bay here qualifies despite an open approach and visibility from the street. Collins’s own residential interest supports his challenge regardless of his interest in the motorcycle.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** The photographs allowed independent classification even accepting Virginia’s objection and the trial finding on visibility. Beyond the front walk and front wall, the house and brick walls enclosed three sides of a bay connected to the side door. Sheltering a covered motorcycle there was an ordinary domestic use.
+
+**Treatment of earlier authority:** *Dunn* examines proximity, enclosure, use and screening. *Redmon* focuses on actual access and use at the site. *Byrd* requires a personal interest, established here by Collins’s use of the home.
+
+##### Did automobile search authority or permission to approach the house authorize the inspection?
+
+**Holding:** The automobile exception confers no authority to enter a home or its curtilage to reach a vehicle. Investigative use beyond the invitation to ordinary callers requires a warrant, consent or a separate exception authorizing entry.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** Even assuming visitors could approach the side door, lifting a cover to check concealed identifiers exceeded that permission. A later knock was a separate visit. The Court assumed ready mobility and an inspection within the scope allowed on lawful access.
+
+**Treatment of earlier authority:** *Carman* allows a customary side approach to seek conversation. *Jardines* permits approaching, knocking, waiting briefly, asking questions, observing what is apparent and leaving absent further permission. *Labron* and *Dyson* require no added urgency to search an accessible, readily mobile vehicle on probable cause. *Ross* limits the search to places capable of holding its object. *Kilgore* involved private parking without deciding authority to cross a protected boundary.
+
+##### What must Virginia establish to sustain admission or the conviction?
+
+**Holding:** First determine which alternative grounds state procedure permits. If urgency remains available, Virginia must establish probable cause and specific facts known before entry showing a reasonable, real risk of loss or removal during the time needed for a warrant. Necessity must justify the intrusion and its scope. Mobility alone is insufficient.
+
+**Proposition-level authority:** Part III–A of Justice Sotomayor’s opinion, unanimous, including the exclusion and harmlessness instructions.
+
+**Material application:** Respect existing findings. Weigh the evasions, recent questioning and denial and potential concealment against actual warrant delay. Collins’s later return, change of clothes and possession of the key cannot justify entry. The intermediate court relied on urgency although neither the Commonwealth nor the trial judge invoked it at trial. The mandate supplies no new ground or automatic hearing.
+
+**Operative remedy or transition:** If entry was unlawful, exclude evidence obtained through exploitation unless Virginia establishes a basis for admission. For constitutional error in admission, set aside the conviction unless the Commonwealth shows beyond a reasonable doubt that the evidence made no contribution to the verdict. Virginia may retry the case using admissible evidence.
+
+**Treatment of earlier authority:** *Kirk* and *King* require independent entry authority and necessity at the time. *Chapman* supplies the State’s harmlessness burden.
+
+##### How must the state courts review an asserted emergency and trace the evidence?
+
+**Holding:** A lawful request for cooperation can precede an emergency even if the response was foreseeable. Officers cannot rely on urgency created by their own Fourth Amendment violation or objective threat of one. Collins must connect each item to the personal violation. Virginia must justify admission of connected items.
+
+**Proposition-level authority:** Parts III–B and IV of Justice Sotomayor’s opinion, joined by Kennedy, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Separate street observations from identification and confirmation of theft. Trace the later observations, admission of purchase without title, basis for arrest and recovery of the key. Independent source requires actual untainted acquisition, attenuation requires a causal break beyond voluntariness, and inevitable discovery requires proof by a preponderance of a lawful course that would have yielded the evidence.
+
+**Material judgment:** Reverse on the automobile ground, 8–1, and remand to the Supreme Court of Virginia for further review of suppression and the conviction, 9–0. Chief Justice Stone-Zsela joined Parts I, II and III–A and would vacate.
+
+**Treatment of earlier authority:** *King* and *Ornelas* require clear-error review of historical facts, credibility and factual inferences, due weight to grounded practical inferences and independent review of constitutional sufficiency. *Katzin* and *Byrd* require personal causal tracing. Under *Davis* and *Pineda-Moreno*, any preserved reliance defense requires objectively reasonable reliance on then-binding authority specifically authorizing the act producing the evidence. Permission to search an accessible vehicle cannot justify entry. *Kirk* and *King* support reversal on the resolved federal ground with remaining issues returned for decision. In *Byrd* the personal interest remained unresolved.
+
 ### Investigative use of a home’s front porch
 
 #### Florida v. Jardines, 569 U.S. 1 (2013)
@@ -2837,6 +2961,71 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 **Operative remedy or transition:** Affirmed. The records remain admissible and Davis’s convictions stand.
 
 **Treatment of earlier authority:** *Leon* and *Skinner* distinguish reasonable reliance from the validity of the authorization. *Guerrero* involved a subpoena without the necessary judicial direction. The possibility of obtaining other process cannot supply that direction.
+
+### Overlapping carrier histories and the order of suppression review
+
+#### Carpenter v. United States
+
+**Docket or dockets:** No. 16-402.
+**Decided:** June 22, 2018.
+
+##### When does compulsory production by several carriers search a person’s movements?
+
+**Holding:** The Fourth Amendment protects a user when compelled returns taken together materially reconstruct an otherwise private history of that person’s movements. The challenger must prove personal use and reconstruction. A supported showing that the production may reveal that history requires the Government to identify and supply the process and returns or competent evidence of their contents, subject to ordinary protections. The ultimate burden remains with the challenger.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous.
+
+**Material application:** Consider frequency, duration, continuity, gaps, precision and the places and patterns revealed. There is no fixed duration. Circumstantial proof of use can suffice. Subscription is neither indispensable nor conclusive.
+
+**Treatment of earlier authority:** *Guerrero* and *United States v. Davis* govern proof of the history. *Jones* protects linked movements without physical attachment. *Smith* on dialed numbers and *Miller* on bank transactions do not make automatic network connections a voluntary disclosure of travel.
+
+##### Could these statutory orders authorize such a search?
+
+**Holding:** Absent a recognized exception, a neutral judge must give particular authorization on probable cause supported by oath or affirmation. A statutory order may do so. These orders under 18 U.S.C. §2703(c) and (d) could not.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, unanimous.
+
+**Material application:** The unsworn applications produced findings only of specific and articulable facts giving reasonable grounds to believe the information relevant and material to an ongoing criminal investigation. Neither judge found probable cause. No exception was established.
+
+**Treatment of earlier authority:** *Davis* requires the judicial determination itself regardless of additional facts in an application. Variable precision bears on reconstruction alone.
+
+##### Which reliance defenses may support admission before resolution of the search issue?
+
+**Holding:** The Government must establish objectively reasonable reliance when the officers acted. Judicial reliance requires execution within the particular direction and fails for knowing or reckless deception, abandonment of neutrality, plainly inadequate support or a facially evident defect. Absence of an oath alone need not defeat reliance on an express statutory order. Legislative reliance independently requires actual statutory authority and fails for obvious invalidity or wholesale abandonment of legislative responsibility. Reliance on precedent requires binding authority then specifically permitting the act and evidence traced to it.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, unanimous on these standards.
+
+**Material application:** Examine each application, order, provider, number, period and type of information.
+
+**Treatment of earlier authority:** *Leon* and *Skinner* govern judicial reliance. *Davis* involved corroboration without making any particular corroboration indispensable. *Krull* and *Birchfield* govern legislative reliance and *Katzin* reliance on precedent.
+
+##### What must the Sixth Circuit decide first?
+
+**Holding:** The Sixth Circuit must first review the District Court’s statutory reliance ground and any properly presented judicial reliance ground on the existing record of the 2011 acquisitions. Necessary findings may be obtained below without reopening the Government’s justification.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III on the return, joined by Stone-Zsela, Ginsburg, Kagan and Kruger.
+
+**Material application:** The May 2 application barely connected the numbers to the crimes. Matching periods and trial authentication cannot resolve whether it supported reasonable reliance. Information from June 7 cannot supply earlier support. No qualifying precedent appears.
+
+##### If admission still turns on a search, what findings must be made?
+
+**Holding:** Carpenter met his initial showing. The court must identify each source, combine the actual returns without double counting and determine what history they disclosed. Review historical facts for clear error and constitutional justification independently.
+
+**Proposition-level authority:** Justice Sotomayor’s Part IV, joined by Ginsburg, Kagan and Kruger, and by Breyer if reliance fails.
+
+**Material application:** MetroPCS produced records spanning 127 of 152 requested days. Sprint’s two of seven requested roaming days may fill gaps within that period. Attribution and eight plotted calls near four robberies warrant inquiry but leave the pattern across the series unresolved. Discovery access and the larger collection tendered unsuccessfully on appeal cannot supply findings.
+
+**Treatment of earlier authority:** *Guerrero* requires findings after rejection of the categorical business-records premise. The evidence of 5,803 calls over 67 days in *Davis* established recurrence on that record.
+
+##### How does a defect in admission affect the convictions?
+
+**Holding:** Carpenter must connect each item, including derivative proof, to an invasion of his own rights. Exclude affected evidence and its fruits unless the Government establishes admissibility. Trace any actual independent source or break in causation. The Government must prove inevitable lawful discovery by a preponderance. Possible access to other process is insufficient. Section 2708 limits purely statutory violations to statutory remedies.
+
+**Proposition-level authority:** Justice Sotomayor’s Part V, joined by Stone-Zsela, Ginsburg, Kagan and Kruger.
+
+**Operative remedy or transition:** Vacated as to Carpenter and remanded, 5–4. Sanders’s judgment stands. For each of six robbery and five firearm convictions the Government must show beyond a reasonable doubt that constitutional trial error contributed nothing to the verdict. Compare the maps and the use of proximity in closing with the testimony of seven accomplices incident by incident. Reinstate affirmance on unaffected and harmless counts. Set aside the others for possible retrial on admissible evidence and adjust the sentence as necessary.
+
+**Treatment of earlier authority:** *Guerrero* supplies tracing and the statutory distinction. *Chapman* requires harmlessness on direct review even when sufficient evidence remains.
 
 ### Vehicle trackers, reliance on precedent and defendant-specific suppression
 
@@ -4505,6 +4694,53 @@ See also [causation and damages for a shooting after an unlawful entry](../HOLDI
 **Operative remedy or transition:** The statutory objection supplies no independent suppression ground; reversal and remand rest on lawful execution under both governing sources.
 
 **Treatment of earlier authority:** Miller v. United States supplies the common-law background, and Sabbath v. United States supplies the codification method while retaining its rules concerning breaking and unsupported danger. United States v. Ramirez is extended from its supported statutory danger exception to the destruction application it left unresolved. Wilson and Richards inform the historical protection and particularized threshold rather than themselves incorporating every constitutional exception into section 3109.
+
+### Probable cause for unlawful entry despite a confirmed invitation
+
+#### District of Columbia v. Wesby — arrest, personal immunity and local liability
+
+**Docket or dockets:** No. 15-1485.
+**Decided:** January 22, 2018.
+
+For the opposing summary judgment motions and the record under Rule 15.2, see *District of Columbia v. Wesby*, No. 15-1485, January 22, 2018, under Federal Courts.
+
+##### Did police have probable cause to believe each guest knew or should have known that the invitation lacked authority?
+
+**Holding:** A genuine invitation bears on belief in permission. Even with an invitation, the Fourth Amendment permits arrest when facts known at seizure give a prudent officer fair reason to believe each guest deliberately entered without authority against the lawful occupant’s will and knew or should have known it. Under D.C. Code §22-3302 the common use apparent to each guest, together with the investigation of authority here, supported that inference for each participant.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Kagan and Kruger.
+
+**Material application:** Even crediting direct and relayed invitations, recent occupancy, working utilities, signs of habitation and innocent movement, the police could infer that each guest saw much the same scene on arrival. Twenty-one people shared sparsely furnished rooms in a private house late at night for drinking and paid dancing, with no resident present to receive them. The owner denied permission and the inviter ultimately conceded she lacked it. The guests could have reason to doubt her authority without knowing about lease negotiations.
+
+**Limits and questions not reached:** The inference requires no finding of actual vacancy, drug use or flight. Mere proximity to someone else’s offense, paid entertainment alone or one guest’s concealment cannot supply the necessary link for others. The special inference for posted or visibly secured premises was unavailable.
+
+**Treatment of earlier authority:** *Pringle* permits an inference from joint activity tied by particular facts to each person. *Smith* gives weight to a genuine reasonable belief in permission. *Culp* involved evidence of security lacking here. *Tillman* permits an inference of knowledge from conduct. Under *Saucier*, deciding probable cause first was appropriate because the record allowed decision and that question governed both federal and local liability.
+
+##### Could Parker and Campanale act on Sergeant Suber’s direction, and could either be liable for federal damages?
+
+**Holding:** Both officers could rely on a direction supported by probable cause at its source. An order alone cannot fill gaps in the grounds for arrest. The officers’ briefing, Parker’s report of the owner’s denial and Suber’s own inquiry supported every element despite Suber’s emphasis on lack of permission alone. The lawful arrests defeat the §1983 false-arrest claims.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Kagan and Kruger.
+
+**Material application:** Parker checked both accounts. The supposed tenant declined to return and the owner confirmed negotiations but denied permission. Suber spoke directly with the inviter, who confirmed the invitations, shifted explanations and admitted lacking permission. Campanale knew of the vacancy report, had seen the house and heard the invitation accounts. Neither officer had reason to regard the investigated direction as groundless.
+
+**Treatment of earlier authority:** *Devenpeck* calls for objective assessment of facts actually known at seizure. *Whiteley* requires sufficient grounds for the direction. The finding here requires no pooling of uncommunicated information.
+
+**Independent alternative holding:** Even assuming insufficient cause, each officer has qualified immunity from personal damages under §1983. On March 16, 2008, reasonable officers could disagree about the legal force of a confirmed invitation in these circumstances and the adequacy of the investigated direction. Even on Campanale’s more limited knowledge, the law gave neither officer fair warning of a defect or a duty to repeat the inquiry.
+
+**Proposition-level authority for alternative holding:** Part III of Justice Roberts’s opinion, joined by Kennedy, Thomas, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Limits, remedy, transition, or precedent treatment:** Under *Hunter* the judge decides legal notice on the supported facts favorable to the guests. *Saucier* counts a reasonable factual mistake once on the merits and treats legal uncertainty separately. *Hope* and *Brosseau* allow an obvious application of settled law to give fair warning without identical facts. Neither *Pringle* nor the local cases made clear when shared activity could outweigh an actual invitation, and *Whiteley* gave no clear warning against following this direction. The federal defense resolves only personal damages.
+
+##### What follows for the local claims and the awards?
+
+**Holding:** Lawful arrests defeat common-law false arrest against the officers and the District’s derivative liability. The negligent-supervision claim against the District also fails because it rests on the same lawful direction with no independent injury.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Kagan and Kruger.
+
+**Material judgment:** The Court reversed and remanded. All nine directed judgment for Parker and Campanale on federal false arrest. The seven joining Part II directed judgment for both officers and the District on local false arrest and for the District on negligent supervision.
+
+**Operative remedy or transition:** All nine required the district court to set aside the dependent $680,000 award and account for the guests’ loss of prevailing-party status in addressing the separate §1988 fee award against the officers. Dismissals with prejudice as to three other officers and the official-capacity dismissals remain intact.
 
 ### Whether a factually supported common-possession inference supplies personal arrest probable cause
 

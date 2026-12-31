@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Business and Commercial Law
 
@@ -939,6 +939,39 @@ Section 1962(a)’s separate income, participation and investment conditions rem
 - Allied-Bruce Terminix Cos. v. Dobson, January 18, 1995: preserves attention to actual multistate commercial operation and its reserved constitutional ceiling; the FAA’s broader involving-commerce wording is not substituted for §1962(a).
 - United States v. Harris, April 27, 1995: preserves protection of an interstate transportation instrumentality against direct forcible taking when the offense requires proof of the particular vehicle’s interstate connection, and refuses to make remote vehicle history alone conclusive; this decision instead concerns the enterprise’s own present interstate operations.
 
+### Effective investor control after delegation of daily management
+
+#### Avenue Capital Management II, L.P. v. Schaden — investment contracts and control-person liability
+
+**Docket or dockets:** Tenth Circuit No. 15-1389, reported below at 843 F.3d 876.
+**Decided:** December 5, 2017.
+
+For jurisdiction over the Exchange Act claim, see Federal Courts.
+
+##### Does delegation of daily operations establish dependence on others when purchasers can replace managers and redirect the enterprise?
+
+**Holding:** Under Exchange Act §3(a)(10), an investment of money in a common enterprise must carry an expectation of profits from others’ essential entrepreneurial or managerial efforts to qualify as an investment contract. Delegation alone does not establish dependence when the arrangement at investment gives the purchasers practical power to oversee, replace and redirect management.
+
+**Proposition-level authority:** Justice Kennedy for a unanimous Court.
+
+**Material application:** The Avenue and Fortress funds acquired about 70% and 10% of QCE Parent LLC. Together they could appoint eight managers, remove their appointees without cause and amend the agreement to take over management. Those managers would select the chief executive as the ninth. Observer seats, financial reports, audits, Fortress’s access to books and experience with Quiznos made those powers usable despite the board’s exclusive management authority.
+
+**Limits and questions not reached:** The Court assumed the other investment-contract elements. Votes that merely protect capital may leave buyers dependent on irreplaceable expertise. No percentage, company form or general aggregation rule controls. The management firm acquired no interest. The funds preserved only their joint theory. Fortress’s separate position and the theories that the interests were stock or commonly known as securities were forfeited without a request for plain-error review. The private-bargaining defense lay outside the grant.
+
+**Treatment of earlier authority:** *Howey* asks who supplies the efforts producing profits under the whole economic arrangement. *Edwards* distinguishes an enforceable right to earnings from control of their source. *Landreth* retains its separate rule for conventional stock.
+
+##### Did the complaint plausibly allege a primary securities violation or a predicate for control-person liability?
+
+**Holding:** Accepting the alleged financial deception and intended complete delegation, the facts and incorporated terms disclosed no practical impediment to replacing managers or assuming control. The complaint therefore failed to plead a security on the theory presented. Failure of the only alleged primary violation under §10(b) and Rule 10b-5 also defeated liability under §20(a).
+
+**Proposition-level authority:** Justice Kennedy for a unanimous Court.
+
+**Material application:** Misinformation may frustrate oversight. Deception before the exchange did not itself disable the governance rights acquired here. The funds needed no proof of how well they would manage.
+
+**Operative remedy or transition:** Affirm dismissal with prejudice of both federal counts against the officers and managers respectively. The New York claims remain dismissed without prejudice.
+
+**Treatment of earlier authority:** *Twombly* and *Iqbal* require facts that together support a plausible inference of the missing element. Part III of *Morrison* requires a violation by a controlled person.
+
 ### Securities liability for negotiated acquisitions
 
 #### Gustafson v. Alloyd Co.
@@ -1640,6 +1673,39 @@ The regulation retains material home-state loan-class restrictions, including lo
 Independent procedural challenges and section 43's distinct notice, comment, publication and exception provisions are preserved as stated under Administrative Law, Agency interpretation, policy change and antecedent transactions.
 
 **Operative remedy or transition:** The California Supreme Court's judgment sustaining judgment on the pleadings for Citibank is affirmed, 9-0. The Court orders no evidence-taking, agency action, damages, restitution, injunction, class certification or special transition, and resolves no separate compatible-contract defense or related petition.
+
+### Constitutional authority to cancel patent claims in inter partes review
+
+For whether Article III and the Seventh Amendment allow the Patent Office to cancel patent claims on the basis of prior publications, see *Oil States Energy Services, LLC v. Greene’s Energy Group, LLC*, No. 16-712, April 24, 2018, under Constitutional Structure. For review of the Board’s power on appeal from cancellation, see Administrative Law.
+
+### Completeness of the final decision in inter partes review
+
+#### SAS Institute Inc. v. Iancu — claims requiring adjudication and relief for omissions
+
+**Docket or dockets:** No. 16-969.
+**Decided:** April 24, 2018.
+
+For judicial review of omissions in *SAS Institute Inc. v. Iancu*, No. 16-969, April 24, 2018, see Administrative Law.
+
+##### Which claims must the Board decide after the Director institutes review?
+
+**Holding:** Once review begins and remains undismissed, 35 U.S.C. §318(a) requires a patentability decision on every challenged claim in the petition still at issue and every new claim added under §316(d). The Director may decline the entire petition but cannot narrow that duty by selecting claims for review. The petitioner must prove unpatentability by a preponderance under §316(e). A merits determination of insufficient proof suffices.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Thomas, Roberts and Kruger.
+
+**Material application:** The petitioner specifies each claim and ground under §312(a)(3). A reasonable likelihood of success on at least one claim permits institution under §314(a). Sections 316(a)(2) and (4) authorize standards for that showing and procedures for review. Neither those powers, §316(b)’s directions concerning economic effects, patent integrity, efficiency and timing, nor §315(e)’s claim-specific relitigation limits confer selection authority. The regulation at 37 C.F.R. §42.108(a) fails to the extent it permits omission.
+
+**Limits and questions not reached:** Disposition of alternative grounds and precise consequences in later litigation fell outside the grant. No voluntary withdrawal was presented.
+
+**Treatment of earlier authority:** *City of Arlington* requires independent identification of the delegated decision. *Cuozzo* permits choice of a construction method within the assigned task. The Court rejects the Federal Circuit’s *Synopsys* rule permitting the Office to limit final decision to a selected subset.
+
+##### Must the Director make a fresh institution choice after omission of seven claims?
+
+**Holding:** Under §§318 and 319 and 28 U.S.C. §2106 the Board must complete this proceeding while preserving independently sustained determinations. A fresh election would reopen the choice protected by §314(d). Reporting preliminary exclusions alone cannot discharge the final duty.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Thomas, Roberts and Kruger. All nine preserved the independent portions of the judgment.
+
+**Operative remedy or transition:** Reverse in part and remand, 5–4. The Federal Circuit must return claims 2 and 11 through 16 to the Board for notice and a fair opportunity for both parties to address the prior art for claim 2 and corresponding structure for claims 11 through 16, followed by merits decisions if review remains undismissed. Ordinary appeal remains available. The affirmed constructions and obviousness findings on claims 1, 3 and 5 through 10 stand, as does the separate vacatur and remand on claim 4 for an opportunity to address the changed construction, 9–0.
 
 ### Claim construction and amendments in inter partes review
 
@@ -3866,6 +3932,10 @@ For what the district court must decide before restraining those transmissions, 
 
 **Later-authority backlinks:** *Chadbourne & Parke LLP v. Troice*, Nos. 12-79, 12-86 and 12-88, February 26, 2014 — [whose investment decision supplies the covered transaction](../HOLDINGS.md#whose-decision-to-buy-or-sell-a-covered-security-must-the-deception-affect).
 
+### State forum for a federal Securities Act class action
+
+For whether §77v(a) permits state jurisdiction over a covered class asserting federal claims alone and the effect of §77p(c) on that construction, see *Cyan, Inc. v. Beaver County Employees Retirement Fund*, No. 15-1439, March 20, 2018, under Federal Courts.
+
 ### Securities class-action preclusion and uncovered certificates of deposit
 
 #### Chadbourne & Parke LLP v. Troice, 571 U.S. 377 (2014) — connection to a covered transaction
@@ -5291,6 +5361,29 @@ See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-h
 
 **Operative remedy or transition:** Both certified judgments refusing dismissal on the asserted repose ground were affirmed. On remand the district court must determine survival at succession by institution, offering and sale, apply appointment, accrual and state-period facts to each claim, and adjudicate any surviving claims and preserved defenses.
 
+### A later Exchange Act class complaint within repose but outside limitations
+
+#### China Agritech, Inc. v. Resh — the third investor action
+
+**Docket or dockets:** No. 17-432.
+**Decided:** June 11, 2018.
+
+##### Was the new class complaint timely under 28 U.S.C. §1658(b)?
+
+**Holding:** The deadline for an Exchange Act fraud action is two years after discovery or five years after the violation, whichever falls first. The defense must establish when the investor actually discovered, or reasonable diligence would have revealed, the necessary facts including those supporting fraudulent intent, whichever came first. Under Civil Rule 3 a new complaint asserting identical claims commences its own action.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for Kennedy, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger. Sotomayor joined the judgment alone.
+
+**Material application:** On the agreed dates of November 12, 2009 for the violation and February 3, 2011 for discovery, *Dean* and *Smyth* were timely. Resh filed June 30, 2014, within five years but outside two. The parties agreed that covered individual claims were then timely. Neither earlier complaint saved the third class action.
+
+**Limits and questions not reached:** Under 15 U.S.C. §78u-4(a)(3), publication is generally required within 20 days after filing. Publication starts a 60-day period for members to apply to lead and ordinarily a 90-day period for the court to select the most adequate plaintiff, subject to consolidation. Two opportunities for competing applications supported early presentation despite deferred selection. Declining to apply caused no statutory forfeiture.
+
+**Operative remedy or transition:** The Ninth Circuit is reversed, 8–1, and must consider the preserved appellate arguments it left unresolved, including any independent ground for avoiding dismissal.
+
+**Treatment of earlier authority:** *Merck* governs discovery and preserves the five-year limit. *ANZ Securities* distinguishes a new complaint from a pending suit. Its enforcement of the Securities Act’s separate three-year repose period stands.
+
+For finality and the limits of tolling for a new class suit in *China Agritech, Inc. v. Resh*, No. 17-432, June 11, 2018, see Federal Courts.
+
 ### Class complaints and repose for a purchaser’s separate Securities Act action
 
 #### California Public Employees’ Retirement System v. ANZ Securities, Inc.
@@ -5318,6 +5411,47 @@ See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-h
 
 **Operative remedy or transition:** The Court affirmed dismissal of the challenged individual §11 claims. The rest of the litigation and the consequences of exclusion from the settlement remain undisturbed.
 
+### An issuer’s purchase of misleading clinical reports
+
+#### West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc. — primary securities fraud
+
+**Docket or dockets:** Eighth Circuit No. 15-3468, reported below at 845 F.3d 384.
+**Decided:** January 17, 2018.
+
+For review of the preserved objection to the complaint, see *West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc.*, Eighth Circuit No. 15-3468, January 17, 2018, under Federal Courts.
+
+##### Can an issuer commit primary fraud by paying independent authors to publish particular distortions?
+
+**Holding:** An issuer can itself employ a fraudulent scheme under Rule 10b-5(a) and engage in a deceptive practice under (c) by intentionally buying the publication of specific distortions to deceive securities investors and procuring their publication as agreed. The authors may retain final editorial authority. The claim requires neither a second deception communicated by the issuer nor a separate violation by the authors.
+
+**Proposition-level authority:** Justice Kagan’s opinion for eight Justices, all except Thomas.
+
+**Material application:** The funds alleged that Medtronic paid physicians to suppress adverse INFUSE results and exaggerate the drawbacks of competing bone graft procedures, intervened in editing and obtained the very comparisons it bought. That allegation defeats the categorical objection to liability. Sponsorship, editorial help, an undisclosed conflict, scientific error or foreseeable misuse of support alone would be insufficient. An independent editorial decision unconnected to the payment defeats this theory.
+
+**Treatment of earlier authority:** *Kravitz* directs attention to what the defendant undertook and intended at the outset. Like the sham option in *Wharf*, the performed bargain can be the defendant’s own deception. *Wright* and *Janus* continue to require issuance under one’s own authority or public adoption for responsibility for another’s words under (b). *Central Bank* and *Stoneridge* preserve a separate private claim despite §20(e) for affirmative substantial assistance with knowledge or severe recklessness as to the fraud and the assisting role, with reliance on the underlying fraud. The Court answers the primary-liability question left open in *Stoneridge* only for the executed bargain here.
+
+##### Must the purchaser know about the payment to establish reliance?
+
+**Holding:** Reliance on the material distortion the issuer procured suffices without awareness of the payment or its purpose. Payment alone creates no inference of reliance. Section 10(b) requires use of the mails, interstate means or a national securities exchange facility in connection with a purchase or sale of securities.
+
+**Proposition-level authority:** Justice Kagan’s opinion for eight Justices, all except Thomas.
+
+**Material application:** The funds alleged direct reliance on clinical comparisons bearing on commercial prospects. The chief executive’s emphasis on clinical performance supplied context without making the articles his own.
+
+**Treatment of earlier authority:** *Matrixx* asks whether source, content and setting show a substantial likelihood that a reasonable investor would find the total mix of information significantly altered. Under *Basic* and *Halliburton* (2014), a purchaser trading at a generally efficient market price after material public deception and before the truth emerged may rely through price without reading the report or initially proving price impact directly. Proof of no price effect or of an independent trading decision defeats the corresponding inference. Direct reliance remains available.
+
+##### What remains to plead and prove on the scheme claim?
+
+**Holding:** The claim must satisfy Civil Rule 9(b), Exchange Act §21D(b) and ordinary plausibility requirements. For each actor and act, particular facts must support a cogent inference of the required intent at least as strong as the most compelling plausible innocent account. On motion, a deficient claim must be dismissed before discovery. The funds must explain their actual economic loss and its causal connection to the fraud and prove all elements, including proximate causation of that loss, by a preponderance of the evidence.
+
+**Proposition-level authority:** Justice Kagan’s opinion for eight Justices, all except Thomas.
+
+**Limits and questions not reached:** The grant covered only the appealed scheme claim. The Eighth Circuit’s rejection of the two-year defense stands. Under *Merck*, the defense must show when the necessary facts, including facts supporting intent, were discovered or would have been discovered with reasonable diligence, whichever came first. Pleading sufficiency does not set that date.
+
+**Operative remedy or transition:** The Court affirmed vacatur of summary judgment and remand on that claim alone. The district court must consider preserved objections, including the five-year period in 28 U.S.C. §1658(b)(2) measured from the alleged violation against the June 27, 2013 filing. The earlier of the discovery and five-year deadlines controls.
+
+**Treatment of earlier authority:** *Twombly* and *Iqbal* require plausible facts apart from legal conclusions. *Tellabs* requires comparing the allegations as a whole, incorporated materials and properly noticeable matters with innocent explanations such as legitimate compensation for independent work. Equally speculative accounts fail. *Matrixx* keeps materiality distinct from intent. Under *Dura*, reliance, purchase-price inflation or a later decline alone cannot establish loss causation. Loss due solely to other causes is excluded.
+
 ### Private securities-fraud claims against suppliers to an issuer
 
 #### Stoneridge Investment Partners, LLC v. Scientific-Atlanta, Inc., 552 U.S. 148 (2008)
@@ -5331,9 +5465,13 @@ See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-h
 
 **Proposition-level authority:** Parts I and II of Kennedy’s opinion, joined by all eight participants. Breyer did not participate.
 
+**Current-force modification:** *Medtronic* answers part of the reserved question of primary liability. An issuer’s intentional purchase of particular distortions to deceive investors, followed by publication as agreed, can itself violate Rule 10b-5(a) and (c). The distinct requirements for culpable assistance remain in force.
+
 **Material application:** Reciprocal purchases and documents allegedly designed to disguise their connection could constitute affirmative assistance. Routine sales, negligence and silence without a duty do not suffice. The Court left open the full scope of primary liability for commercial conduct.
 
 **Treatment of earlier authority:** *Central Bank of Denver* recognizes private liability for culpable affirmative assistance. *Wright v. Ernst & Young* distinguishes concealed assistance from authorship of a public representation. The 1995 grant of express enforcement power to the SEC in §20(e) neither created nor displaced the private claim.
+
+**Later-authority backlinks:** *West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc.*, Eighth Circuit No. 15-3468, January 17, 2018, on the issuer’s own deception and reliance on what it procured.
 
 ##### What must purchasers plead and prove against each supplier?
 
@@ -5653,6 +5791,27 @@ For Grokster's current-version evidence and cross-motion ruling, No. 04-480, dec
 **Operative remedy or transition:** The Court reversed only the single-component ruling and remanded. The separate §271(a) ruling, invalidity judgments on four other patents and vacatur of the worldwide award stand. On remand the Federal Circuit must reconsider damages on supported liability and preserved proof. The aggregate verdict makes no separate finding for any subset. Give effect to the finding that Promega conceded inability to rely on a subset when opposing judgment as a matter of law. Determine its legal effect and any remaining use of domestic primer evidence covering only some Identifiler kits. Distinguish grounds raised and renewed under Rule 50, timely Rule 59 requests and separately preserved legal errors. A new trial is not automatic.
 
 **Treatment of earlier authority:** *Deepsouth* retains its territorial limit beyond Congress’s extension. *Microsoft* requires actual domestic supply of the components used abroad. *Unitherm* governs preservation and relief on sufficiency challenges. *Samsung* illustrates the importance of the actual submission and preserved grounds for an undivided award.
+
+### Profits on overseas contracts lost through domestic component supply
+
+#### WesternGeco LLC v. ION Geophysical Corp. — territorial reach of patent damages
+
+**Docket or dockets:** No. 16-1011.
+**Decided:** June 22, 2018.
+
+##### May profits lost on foreign work measure the injury from domestic infringement under 35 U.S.C. §271(f)(2)?
+
+**Holding:** Section 284 permits compensation for profits proved lost on foreign contracts as a legally attributable result of domestic infringement under §271(f)(2). The infringement supplies the domestic focus of the compensation provision even assuming §284 has no independent foreign reach. Section 284 requires compensation adequate for the infringement, with a reasonable royalty for the infringer’s use as the minimum.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for eight Justices, all except Breyer.
+
+**Material application:** Paragraph (2) covers unauthorized supply or causing supply in or from the United States of even one component, uncombined in whole or in part, specially made or adapted for the invention, neither a staple article nor a commodity suitable for substantial noninfringing use. The supplier must know of the special manufacture or adaptation and intend a combination abroad that would infringe here. Customers used the very DigiFIN components ION supplied from the United States to assemble competing systems overseas.
+
+**Limits and questions not reached:** The patentee need not hold an exclusive right to conduct surveys abroad. The loss turns on whether the prohibited supply diverted the ten survey contracts, taking account of customer choices, lawful substitutes and other competitive advantages. Foreign use alone does not establish loss. The grant left general proximate cause and evidentiary sufficiency open.
+
+**Treatment of earlier authority:** *Morrison* and *RJR Nabisco* require separate territorial analysis of the remedy and the violation. *Deepsouth* retains force beyond Congress’s extension. *Microsoft* concerned copies made abroad. The quantitative rule in *Life Technologies* governs paragraph (1).
+
+For *WesternGeco LLC v. ION Geophysical Corp.*, No. 16-1011, June 22, 2018, see Federal Courts: Immunities and Remedies for review of the undivided award.
 
 ### Obvious combinations of known mechanical components
 

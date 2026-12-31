@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -458,6 +458,41 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 **Operative remedy or transition:** The five who joined Parts II and III vacated the Fifth Circuit’s full-loss mandamus judgment and remanded for the sentencing court to hear proof and set a new amount. Roberts, Scalia and Thomas would deny mandamus. Sotomayor would affirm. The separate Wright judgment was outside the petition.
 
 **Treatment of earlier authority:** Dolan v. United States preserves both the mandatory obligation and the opportunity to contest the valuation. It prescribes no allocation formula.
+
+### Restitution for a lender’s private investigation and bankruptcy expenses
+
+#### Lagos v. United States
+
+**Docket or dockets:** No. 16-1519.
+**Decided:** May 29, 2018.
+
+##### Does later use by prosecutors bring the victim’s own investigative bills within mandatory restitution?
+
+**Holding:** In cases covered by the Mandatory Victims Restitution Act, 18 U.S.C. §3663A(b)(4) requires reimbursement of lost income and necessary child care, transportation and other expenses incurred participating in the Government’s criminal investigation or prosecution of the offense or attending related criminal proceedings. Costs of an independent inquiry for the victim’s own purposes remain outside that provision even when prosecutors later use the results.
+
+**Proposition-level authority:** Parts I and II–A of Justice Thomas’s opinion, unanimous.
+
+**Material application:** Identify the activity generating each charge and when it arose. GE Capital’s professional bills arose in producing information on false receivables before delivery to the Government.
+
+**Limits and questions not reached:** No separate transmission cost, independent inquiry undertaken at official invitation or request, or professional services in a qualifying activity were shown. Coverage in those circumstances, including for attorney fees, remains open.
+
+**Treatment of earlier authority:** The Court follows the distinction in *Papagno* between conducting a separate investigation and assisting public investigators and rejects reliance on *Phillips* to reimburse independent work because of its later use.
+
+##### Must officials compel or formally request a victim’s participation?
+
+**Holding:** A victim may participate voluntarily in an existing governmental criminal investigation or prosecution. Section 3663A(b)(4) imposes no universal requirement of compulsion or formal request for that participation.
+
+**Proposition-level authority:** Part II–B of Justice Thomas’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. Chief Justice Stone-Zsela joined the remaining parts and the judgment on both expense categories.
+
+##### Are bankruptcy collection expenses reimbursable because they reduced the loan loss?
+
+**Holding:** A creditor’s pursuit of payment in civil bankruptcy proceedings falls outside §3663A(b)(4) even if fraud caused the bankruptcy and collection reduced the loss. Under §§3663A(a)(2) and 3664(e) the Government must prove direct and proximate loss by a preponderance. Causation, necessity and §3664(f)(1)(A)’s full-payment requirement supply no independent coverage for mitigation costs.
+
+**Proposition-level authority:** Part III of Justice Thomas’s opinion, unanimous.
+
+**Operative remedy or transition:** Reverse and remand on each category, 9–0. The Fifth Circuit must return the case solely to reduce restitution by $4,896,469.73 from $15,970,517.37 to $11,074,047.64 in unpaid principal. The figures in the judgment control. Disputes over the underlying schedules and statements fall outside the grant. The District Court may neither revalue the loss nor reclassify the same bills. The six convictions and remainder of the judgment stand.
+
+**Treatment of earlier authority:** Under *Robers*, the lost property is the money advanced. Paragraph (1) requires return first. If impossible, impracticable or inadequate, use the greater value at loss or sentencing less the value of each part when returned. Ordinary liquidation proceeds thus reduce principal. The separate fee remand in *Robers* settled no question under paragraph (4).
 
 ### Restitution for mortgage fraud after foreclosure and sale
 
@@ -4676,9 +4711,13 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Proposition-level authority:** Stevens’s unanimous opinion of the Court.
 
+**Current-force modification:** The broader example of a comparable reduction governs the 2008 text. Under Amendment 759 to §1B1.10(b)(2), a comparable reduction below the amended minimum requires an original below-range sentence attributable to a qualifying Government motion for substantial assistance. Time served remains the absolute floor.
+
 **Limits and questions not reached:** The governing version of §1B1.10 determines the extent of the comparable reduction. The 2008 statement generally disfavors a further reduction after an original nonguidelines sentence based on §3553(a) and *Booker*. That provision creates no independent advisory-variance power.
 
 **Treatment of earlier authority:** *Stinson* requires attention to the Commission’s delegated authority. Congress authorized it under 28 U.S.C. §994(u) to set the extent of retroactive reductions and expressly made consistency with its applicable policy statement a condition of §3582(c)(2) relief.
+
+**Later-authority backlinks:** *Hughes v. United States*, No. 17-155, June 4, 2018, on the narrower exception governing the permissible extent of a reduction.
 
 ##### How does the sentencing court choose among the reductions the policy statement permits?
 
@@ -4709,9 +4748,13 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Kennedy, Ginsburg and Kagan. Sotomayor agreed that Freeman was eligible on the terms of his agreement and concurred in the judgment. Five directly joined the sentencing-record inquiry.
 
+**Current-force modification:** *Koons* extends the distinction between calculation and actual use to a drug range wholly displaced by a statutory minimum followed by relief for substantial assistance. Courts examine both the starting term and the measure of the reduction. The later instruction to disregard the minimum in calculating an amended range cannot establish earlier reliance.
+
 **Material application:** The parties estimated level 19 and criminal-history category IV. They retained the right to contest the history calculation and deleted a proposed waiver of a criminal-history departure. The court independently adopted the presentence calculation of 46–57 months. The agreed 106 months equaled the bottom of that range plus a mandatory consecutive 60 months. That record established actual reliance although the parties had made no promise to recalculate the agreed term after an amendment. Disagreement with the estimate alone would not have allowed withdrawal. Rejection of the agreed disposition would have.
 
 **Treatment of earlier authority:** *United States v. Booker* and *United States v. Fanfan* retain binding ranges supported by constitutionally established facts, subject to authorized departures. The duty to calculate the range does not determine whether it actually set the length of a fixed sentence.
+
+**Later-authority backlinks:** *Koons v. United States*, No. 17-5716, June 4, 2018, on whether a displaced range helped determine the sentence.
 
 ##### What reduction may the court grant on Freeman’s motion?
 
@@ -4722,6 +4765,113 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Operative remedy or transition:** The Court reversed and remanded. Amendments 706 and 713 reduced the drug range to 37–46 months. The §924(c) firearm term remains 60 consecutive months. The district court may retain the agreed 106 months or reduce the total within 97–106 months, subject to time served. The plea and convictions stand.
 
 **Treatment of earlier authority:** *Dillon v. United States* governs this limited modification and confines discretion to the relief the retroactive amendment and policy statement authorize.
+
+### Judicial reliance on a sentencing range when accepting a fixed plea term
+
+#### Hughes v. United States
+
+**Docket or dockets:** No. 17-155.
+**Decided:** June 4, 2018.
+
+##### Which opinion in Freeman controls eligibility for a reduction under a binding plea agreement?
+
+**Holding:** Justice Breyer’s opinion in *Freeman* governs both the inquiry into the basis of the sentence and its application. Chief Justice Stone-Zsela and Justices Kennedy, Ginsburg and Kagan joined him on both, giving the opinion a direct majority.
+
+**Proposition-level authority:** Justice Breyer, joined by Kennedy, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Because five Justices agreed in *Freeman*, the Court had no occasion to choose between rationales neither of which includes the other.
+
+**Treatment of earlier authority:** *Marks* addresses judgments lacking majority reasons. It gives no priority to a separate concurrence over the *Freeman* majority.
+
+##### How may a defendant prove that a range omitted from a fixed-term agreement helped determine the sentence?
+
+**Holding:** Under 18 U.S.C. §3582(c)(2) the defendant must show that the applicable range later lowered retroactively actually helped the judge select the term at acceptance under Criminal Rule 11(c)(1)(C) or at imposition. Courts independently examine the agreement, calculation and contemporaneous reasons. Neither general mention of the Guidelines, private bargaining alone nor calculation solely to check legality suffices. Neither a written link nor an exact numerical match is required.
+
+**Proposition-level authority:** Justice Breyer, joined by Kennedy, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** The judge accepted 180 months before resolving the firearm objection but explained that the resulting range of 188 to 235 months matched his advance calculation. He evaluated disparity while free to reject the bargain and invoked that assessment again at imposition. His explanation proved actual use despite independent charging concessions. Proximity to the range and Hughes’s allegations about negotiations could not alone do that work.
+
+**Treatment of earlier authority:** *Freeman* permits proof outside the writing even though acceptance binds the judge. *Booker* and *Fanfan* keep ranges based on constitutionally established facts binding subject to lawful departures. Section 3553(b)(1) permits departure for a circumstance inadequately considered in kind or degree by the Commission and warranting a different sentence. Guidelines §6B1.2(c) requires assessment and specific reasons to accept an outside term. Those duties explain why calculation alone proves little. Calling the Guidelines advisory gives no departure authority.
+
+##### How far may the District Court reduce the stipulated term?
+
+**Holding:** Under 28 U.S.C. §994(u) and Guidelines §1B1.10 the court substitutes only the listed retroactive amendment and preserves unaffected Guidelines determinations without freezing the agreed term. After Amendment 759, a comparable reduction below the amended minimum requires an original below-range term resulting from a qualifying Government motion for substantial assistance. Time served remains an absolute floor.
+
+**Proposition-level authority:** Justice Breyer, joined by Kennedy, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** Amendments 782 and 788 reduced the range to 151 to 188 months retroactively. No assistance motion supported the original below-range term.
+
+**Operative remedy or transition:** The Court reversed and remanded, 6–3. The Eleventh Circuit must return the motion to the District Court to decide the amount alone. It may keep 180 months on Count One or reduce it no lower than the greater of 151 months and time served. The requested 150 months are unavailable. The court must consider applicable §3553(a) factors and the nature and seriousness of danger to any person or the community. It may consider the charging concessions and later conduct. The plea, convictions and concurrent 120 months on Count Three stand.
+
+**Treatment of earlier authority:** *Dillon* confines modification to relief authorized under the governing policy. Its broader example concerned the 2008 statement. Challenges to the original calculation or departure require a different proceeding.
+
+### Retroactive drug amendments after a statutory minimum displaced the entire range
+
+#### Koons v. United States — substantial assistance and the basis of the sentence
+
+**Docket or dockets:** No. 17-5716.
+**Decided:** June 4, 2018.
+
+For the continuing controversy after Putensen’s commutation in *Koons v. United States*, No. 17-5716, June 4, 2018, see Federal Courts: Justiciability.
+
+##### Does authority to reward substantial assistance require renewed use of a displaced drug range?
+
+**Holding:** When the statutory minimum exceeds the entire drug range it supersedes that range under Guidelines §§5G1.1(b) and 5G1.2 as applicable. Under 18 U.S.C. §3553(e) a Government request or consent permits a lower term for substantial assistance in investigating or prosecuting another offender. The judge decides the amount consistently with Commission guidance without having to measure it from the displaced range.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Material application:** The Government sought authority to cross the minimum for each prisoner. Section 5K1.1 supplies illustrative considerations, including the usefulness and importance of the assistance, its nature, extent and timeliness, truthfulness, completeness and reliability, and injury, danger or risk to the defendant or family. No showing on every consideration is required. The Government’s evaluation carries substantial weight, especially when valuation is difficult. Assistance differs from accepting responsibility for one’s own conduct.
+
+**Limits and questions not reached:** None of the judges deliberately used the displaced range to measure assistance. Whether a judge may do so remains open.
+
+**Treatment of earlier authority:** *Booker* and *Fanfan* preserve binding ranges based on constitutionally established facts subject to lawful departures. Under *Melendez* the substance of the motion controls. No second paper or set words are necessary, but a request confined to a Guidelines departure is insufficient.
+
+##### Can a later change to the drug table support a reduction when the original calculation served only to identify the governing minimum?
+
+**Holding:** On independent review under 18 U.S.C. §3582(c)(2) the defendant must show that the range later lowered retroactively helped determine the term imposed, even if other considerations also contributed. Trace both the starting term and the assistance reduction. Neither required calculation, numerical overlap nor §1B1.10(c)’s instruction to calculate the amended range without the overriding minimum in qualifying assistance cases establishes actual use at sentencing.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court on all five motions.
+
+**Material application:** Koons and Feauto received reductions of 25 and 45 percent from 240 months, yielding 180 and 132 months. Gardea received 84 months after a 30 percent reduction from 120. The judge for Putensen treated life as 406 months and reduced it by 35 percent to 264. For Gutierrez the judge increased 240 to 300 for additional conduct and subtracted 108 for assistance. Criticism of the Guidelines explained the increase without tying either figure to the former 188 to 235 months. Amendment 780 governs recalculation. Amendments 782 and 788 retroactively lowered the drug ranges while leaving minimums and assistance measures intact.
+
+**Limits and questions not reached:** The decision concerns ranges wholly below the minimum. Whether the minimum itself constitutes the sole sentencing range and the broader delegation objections were outside the grant. Challenges to original authority, including the increase for Gutierrez, require another proceeding.
+
+**Operative remedy or transition:** Affirm all five denials without remand. The existing terms stand, including Putensen’s commuted 188 months.
+
+**Treatment of earlier authority:** The Court extends *Freeman*’s distinction between calculation and actual use to sentences following statutory displacement and assistance. *Dillon* and 28 U.S.C. §994(u) allow Commission policy to govern the extent of authorized relief without supplying statutory eligibility. Under *Dahda* the Government could defend the same judgment on the record-supported ground accepted below despite having argued for eligibility.
+
+### Relative placement and reasons for a partial reduction under §3582(c)(2)
+
+#### Chavez-Meza v. United States — selection of the reduced term
+
+**Docket or dockets:** No. 17-5639.
+**Decided:** June 18, 2018.
+
+For preservation and statutory review in *Chavez-Meza v. United States*, No. 17-5639, June 18, 2018, see Criminal Procedure.
+
+##### Must the judge preserve the original sentence’s relative position within the amended range?
+
+**Holding:** Under 18 U.S.C. §3582(c)(2), the judge may grant all, part or none of the authorized reduction without separately justifying a change in relative placement. The judge must weigh applicable §3553(a) considerations and the nature and seriousness of danger to any person or the community. Conduct since sentencing may also be considered.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, joined by Stone-Zsela, Thomas, Ginsburg, Breyer and Kruger.
+
+**Material application:** The range of 135 to 168 months had determined both concurrent terms. Amendment 782 lowered that range to 108 to 135 months. Section 1B1.10 ordinarily bars reduction below the amended minimum. It permits a comparably lower term for a below-range original sentence based on a government motion for substantial assistance. Time served is an absolute floor. The original 135 months was the former minimum, so the judge could retain it or reduce to no less than 108 months or time served, whichever was greater.
+
+**Treatment of earlier authority:** *Hughes* and *Koons* require actual reliance on the lowered range. *Dillon* requires substitution of the listed amendment alone and separates authority from choice. Under *Booker*, declining a further reduction increases neither constitutionally established binding limit.
+
+##### Did the record explain the reduction to 114 months when the defendant requested 108?
+
+**Holding:** Even assuming the record must disclose a reasoned choice as clearly as the contextual explanation considered in *Rita*, the original individualized reasons, the motion, the judge’s express certification and the actual use of the amended range together suffice.
+
+**Proposition-level authority:** Part III of Justice Roberts’s opinion for the same six Justices.
+
+**Material application:** The same judge had explained the need for substantial punishment by reference to the methamphetamine quantity and its destructive effects. The motion raised the former minimum and prison coursework. The parties disclosed a telephone sanction that the Government agreed did not disqualify the defendant. The judge certified consideration of the motion, policy statement and applicable statutory factors on Form AO 247 and granted 21 of the 27 months requested. The choice was intelligible without assigning a weight to any particular item.
+
+**Limits and questions not reached:** The decision establishes no general requirement of fresh reasons. A form cannot cure affirmative indications of legal error or neglect of a required consideration.
+
+**Operative remedy or transition:** Affirmed. Both concurrent 114-month terms stand and the balance of the judgment remains effective.
+
+**Treatment of earlier authority:** *Rita* informs the contextual inquiry. Section 3553(c) requires reasons in open court at original sentencing, including reasons for the chosen point in a range wider than 24 months. The amended range’s 27-month span does not turn modification into a new sentencing.
 
 ### Appellate review of a sentence within a stated Guidelines range
 
@@ -4761,6 +4911,39 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Operative remedy or transition:** The convictions stand. The Fourth Circuit’s affirmance of the 33-month term was vacated. It may affirm after reviewing the full sentencing record under the applicable statutory standards. If the record leaves the decision unreviewable and the error warrants relief under §3742(f), it must remand for resentencing with reasons given in open court.
 
 **Treatment of earlier authority:** *Koon v. United States* directs courts to the Guidelines, policy statements and commentary to distinguish forbidden or discouraged factors, factors already accounted for and circumstances sufficiently unusual to allow departure. The appellate standard is subject to amended §3742(e), which requires independent review of the departure determinations Congress designated.
+
+### Resentencing after double counting a prior assault sentence
+
+#### Rosales-Mireles v. United States — the new sentencing decision
+
+**Docket or dockets:** No. 16-9493.
+**Decided:** June 18, 2018.
+
+For relief under Rule 52(b) and the mandate in *Rosales-Mireles v. United States*, No. 16-9493, June 18, 2018, see Criminal Procedure.
+
+##### What establishes the binding range after vacatur?
+
+**Holding:** Under 18 U.S.C. §§3553 and 3742(f)(1) and (g), the judge must count the assault sentence once and establish the lawful range anew. Apply the Guidelines and congressional amendments effective at original sentencing unless comparing the complete manuals on identical lawful facts shows a retrospective increase in the binding range. In that event use the offense-period manual.
+
+**Proposition-level authority:** Part IV.A of Justice Breyer’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Each fact needed to increase either binding limit, including a prior conviction’s existence, identity, qualifying history or chronology, requires the applicable federal grand-jury allegation absent lawful waiver. It must also be found unanimously by a jury beyond a reasonable doubt, validly admitted as an element or found beyond a reasonable doubt by the judge after valid jury waiver. The judge classifies established facts and must withhold unsupported increases.
+
+**Limits and questions not reached:** The numerical comparison, silence about the report, ordinary sentencing concessions and the reentry plea alone cannot establish a missing aggravating element. New aggravated proceedings require independent charging and procedural authority.
+
+**Treatment of earlier authority:** *Booker* and *Molina-Martinez* preserve binding limits resting on constitutionally established facts. *Peugh* governs the comparison of manuals.
+
+##### When may the judge depart, and how must the new term be selected and explained?
+
+**Holding:** Subject to statutory limits the binding range governs. For departure, §3742(g)(2) requires affirmative identification of the specific ground in the original written reasons and a determination of permissibility by the remanding circuit. Under §3553(b)(1), a circumstance inadequately considered in kind or degree by the Commission must warrant the different term, subject to the same constitutional constraints.
+
+**Proposition-level authority:** Part IV.B of Justice Breyer’s opinion for the same eight Justices.
+
+**Limits and questions not reached:** Oral remarks cannot alone preserve a ground. Neither general sentencing purposes nor policy disagreement gives independent departure authority.
+
+**Operative remedy or transition:** Use §3553(a) to choose among authorized terms. Under §3553(c) give reasons in open court showing how the court treated material supported requests. Explain the particular point chosen if the range spans more than 24 months. State specific departure reasons both orally in open court and in writing. The judge may again choose 78 months on a lawful basis with adequate reasons.
+
+**Treatment of earlier authority:** Under *Koon*, consult the Guidelines, policy statements and official commentary. Forbidden factors cannot support departure. An unaccounted-for encouraged factor may qualify. A discouraged factor or an encouraged factor already counted requires exceptional degree or another supported distinction. A factor covered by the guideline and adjustments must be present to a degree substantially beyond the ordinary case. Assess an unmentioned factor in light of both the specific guideline’s design and the full scheme. Such departures should be highly infrequent, and rarity alone is inadequate. *Pepper* permits reliable current information within the mandate.
 
 ### Resentencing after correction of an erroneous criminal history score
 
@@ -5593,7 +5776,7 @@ See also [presentation, collateral effect and the certificate of appealability](
 
 **Proposition-level authority:** Stone-Zsela’s opinion of the Court, joined by Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Seven joined the constitutional holding. The judgment requiring resentencing was unanimous.
 
-**Current-force modification:** *Welch* gives this substantive Fifth Amendment rule retroactive effect in an available collateral proceeding challenging a final sentence. Filing and certificate requirements remain. Three qualifying convictions for offenses on different occasions under the surviving provisions defeat relief on this ground.
+**Current-force modification:** *Welch* gives this substantive Fifth Amendment rule retroactive effect in an available collateral proceeding challenging a final sentence. Filing and certificate requirements remain. Three qualifying convictions for offenses on different occasions under the surviving provisions defeat relief on this ground. *Dimaya* extends the constitutional rule against the combined uncertainties of selecting an ordinary offense and measuring its risk to §16(b) as incorporated for aggravated-felony removal and the associated bar to cancellation. Final removal orders remain subject to separate reopening requirements.
 
 **Material application:** Minnesota possession of a short-barreled shotgun is neither an enumerated offense nor one with an element of using, attempting or threatening physical force against another. Without that conviction, Johnson had only two qualifying predicates.
 
@@ -5603,7 +5786,7 @@ See also [presentation, collateral effect and the certificate of appealability](
 
 **Treatment of earlier authority:** *James v. United States* is overruled as to its residual classification of Florida attempted burglary. Its distinction between classifying an offense and identifying a conviction survives. *Begay* and *Chambers* continue to exclude the impaired-driving and failure-to-report offenses they addressed. Their residual comparisons no longer determine eligibility, while legally distinct offenses must still be distinguished. *Sykes*’s judgment excluding Indiana simple flight stands, while its residual methodologies are superseded. *Taylor*’s elements-based classification and *Shepard*’s limits on conviction records remain applicable. *Gatewood*, *Alleyne* and *Descamps* require proper charging and unanimous jury proof beyond a reasonable doubt of every indispensable historical predicate fact, subject to valid element admission and lawful waiver. A lawful jury waiver preserves the charge and proof standard.
 
-**Later-authority backlinks:** *Welch v. United States*, No. 15-6418, April 18, 2016, on [retroactivity and the certificate of appealability](../HOLDINGS.md#collateral-effect-of-invalidating-the-armed-career-criminal-act-residual-clause).
+**Later-authority backlinks:** *Welch v. United States*, No. 15-6418, April 18, 2016, on [retroactivity and the certificate of appealability](../HOLDINGS.md#collateral-effect-of-invalidating-the-armed-career-criminal-act-residual-clause). *Sessions v. Dimaya*, No. 15-1498, April 17, 2018, on the incorporated removal ground.
 
 ### Vagueness of the former binding career-offender guideline
 

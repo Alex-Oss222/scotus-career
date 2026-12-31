@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Federal Indian Law
 
@@ -563,6 +563,45 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 
 **Later-authority backlinks:** [Michigan v. Bay Mills Indian Community — immunity from a direct state regulatory injunction](../HOLDINGS.md#may-michigan-sue-the-tribe-itself-to-close-a-commercial-gaming-operation-alleged-to-be-outside-indian-lands), No. 12-515, May 27, 2014.
 
+### Tribal immunity and private suits to determine title to land
+
+#### Upper Skagit Indian Tribe v. Lundgren
+
+**Docket or dockets:** No. 17-387.
+**Decided:** May 21, 2018.
+
+##### Could Washington bind the Tribe on the strength of its authority over the parcel or its decision about prior title?
+
+**Holding:** Jurisdiction over land alone cannot defeat tribal immunity from a private decree settling title against a tribe with a substantial deed claim. Neither statutory land-tax authority nor a conclusion that the plaintiff acquired title before the tribal purchase establishes power to bind the tribe.
+
+**Proposition-level authority:** Part I of Justice Kagan’s opinion, joined by all except Thomas.
+
+**Material application:** The named and served Tribe claimed the strip under its deed and survey. Rejecting that interest for joinder purposes on adverse-possession grounds assumed authority to adjudicate ownership. The state party determination therefore supplied no independent ground supporting the final judgment. The preserved federal immunity question was subject to independent review.
+
+**Treatment of earlier authority:** *Lewis v. Clarke* looks to whom the decree binds. *Yakima* construed authority to tax qualifying allotted fee land by value, excluding a sales excise. *Sherrill* distinguishes the power to tax from the power to sue. *Pimentel* cautions against discounting a sovereign’s substantial interest by predicting defeat.
+
+##### Must the state court consider a distinct territorial limit on immunity?
+
+**Holding:** First determine whether immunity extends to this direct title action. If it does, binding the Tribe requires unequivocal congressional authorization or clear tribal consent covering forum, claim and relief. Washington must decide whether its preservation rules allow the separate contention that local title adjudication falls outside immunity when a sovereign acquires land in another sovereign’s territory. If available, that contention must be decided there first.
+
+**Proposition-level authority:** Part II of Justice Kagan’s opinion, joined by all except Thomas.
+
+**Limits and questions not reached:** No governing statutory authorization appears. Purchase alone supplies no consent. The territorial question remains open, as does the position of an involuntary private claimant unable to bargain and lacking other recourse. Hardship alone supplies no exception.
+
+**Treatment of earlier authority:** *Kiowa* and *Bay Mills* protect against direct contract and state injunction suits involving off-reservation commerce. *Bay Mills* preserves the involuntary claimant question. *C & L Enterprises* involved consent to judicial enforcement. *Georgia v. Chattanooga* concerned condemnation of another State’s land and *Permanent Mission of India* applied an express foreign-state property exception. Neither resolves tribal immunity here. *Genesis HealthCare* permits defense of the same decree without a cross-petition. Under *Matal v. Tam*, preservation of this late ground remains a separate issue.
+
+##### If immunity bars a decree against the Tribe, may the neighbors proceed without it?
+
+**Holding:** Washington must assess any proposed suit without the Tribe under its Civil Rule 19 while respecting the substantial deed claim before deciding ownership.
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, joined by all except Thomas.
+
+**Material application:** Joinder is required if complete relief among remaining parties is impossible, or absence may impair protection of a claimed related interest or expose another party to a substantial risk of multiple or inconsistent obligations. Join a required party if feasible. Otherwise consider prejudice to the Tribe and others, ways to reduce it by tailoring relief, adequacy of a judgment and availability of an adequate remedy after dismissal.
+
+**Operative remedy or transition:** Vacate and remand, 8–1, without directing dismissal. Washington may return to title if the suit can proceed against the Tribe. If immunity bars that course, it must determine whether anything can fairly proceed in the Tribe’s absence.
+
+**Treatment of earlier authority:** *Pimentel* applied federal joinder law and supplies an analogy without prescribing the state disposition.
+
 ### Tribal immunity and personal liability of an indemnified employee
 
 #### Lewis v. Clarke
@@ -701,6 +740,47 @@ The original federal coal reservations, and the Tribe's succession to them, do n
 - Minnesota v. Mille Lacs Band preserves instrument-specific rights; no unexamined treaty right is extinguished here.
 
 For the other questions and complete operative scope in El Paso Natural Gas Co. v. Neztsosie, 1999-05-03, No. 98-6; judgment below, 136 F.3d 610, see Federal Courts.
+
+### Treaty fishing rights and state barriers to migrating salmon
+
+#### Washington v. United States — the Stevens Treaties
+
+**Docket or dockets:** No. 17-269. Ninth Circuit No. 13-35474, Western District of Washington treaty fishing subproceeding 01-1.
+**Decided:** June 11, 2018.
+
+##### Do the treaties guarantee a harvest sufficient for a moderate living?
+
+**Holding:** The Tribes share the available harvest. The tribal share cannot exceed 50 percent and may be reduced when a smaller share meets tribal needs. That measure of allocation creates no minimum supply the State must produce regardless of the reason for a decline.
+
+**Proposition-level authority:** Part II-A of Justice Breyer’s opinion for all eight participating Justices. Kennedy took no part.
+
+**Treatment of earlier authority:** *Fishing Vessel* governs division of available fish. The Court rejects the Ninth Circuit’s broader assurance of production.
+
+##### When do Washington’s road culverts interfere with the reserved right?
+
+**Holding:** Washington violates the treaties when it builds or maintains culverts that impede migration and thereby reduce fish otherwise available for tribal harvest at usual and accustomed places. The Tribes may prove actual loss from connected obstructions, including partial barriers, by linking them to productive waters serving the runs. Neither a count of lost fish, a threshold for each river nor additional proof of substantial degradation or loss of livelihood is necessary.
+
+**Proposition-level authority:** Part II-B of Justice Breyer’s opinion, joined by Stone-Zsela, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The 2007 evidence showed adults cut off from spawning waters and young fish impeded on their way to sea. Even crediting overlapping barriers, other causes and uncertain yields, no reasonable inference supported zero loss across the connected waters. Article VI binds the State to preserve the practical use reserved in provisions such as Article III of the Treaty of Medicine Creek, even if others also suffer and repair costs money.
+
+**Limits and questions not reached:** Declining stocks alone do not establish interference. The treaties impose no general duty to manage habitat. The Court assumed preservation of the partial-barrier objection. Road needs bear on relief. The barriers served no conservation function and were not shown essential to road service.
+
+**Operative remedy or transition:** The Tribes prevail on summary judgment and Washington’s motion fails. The August 23, 2007 amended declaration stands, 7–1.
+
+**Treatment of earlier authority:** *Mille Lacs* gives effect to retained uses as the Tribes reasonably understood them while accommodating lawful, necessary, nondiscriminatory conservation measures. *Winans* extends from physical exclusion of fishers to obstruction of the fish’s return. *Wesby* and *Fratello* require separate consideration of the motions with reasonable inferences for each opponent.
+
+##### Did federal involvement in the road work waive enforcement?
+
+**Holding:** Even assuming federal design assistance, funding, permits, acquiescence and state reliance, federal engineers lacked authority to surrender tribal rights. The conduct showed neither clear federal displacement nor intentional abandonment of federal enforcement. Even a defense good against the United States alone would leave the Tribes’ own demand for identical relief intact.
+
+**Proposition-level authority:** Part III of Justice Breyer’s opinion for all eight participants, affirming rejection of waiver 8–0. Thomas joined on the premise that the interference claim lies.
+
+**Limits and questions not reached:** Washington dropped estoppel and abandoned monetary recoupment on appeal. A new unreasonable-delay defense and the separate denial of federal repairs on standing and immunity grounds were outside the grant.
+
+**Treatment of earlier authority:** *Mille Lacs* requires clear displacement. *Sherrill* supplies the analogy separating survival of the right from the weight of actual reliance prejudice, expense and third-party interests in shaping relief. Its tax holding stands.
+
+For standing and continuing review in *Washington v. United States*, No. 17-269, June 11, 2018, see Federal Courts: Justiciability. For the scope and timing of the passage order, see Federal Courts: Immunities and Remedies.
 
 ### The combined removal order did not terminate the reserved use rights
 

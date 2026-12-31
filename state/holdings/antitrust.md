@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Antitrust
 
@@ -533,6 +533,37 @@ Equipment competition remains relevant evidence.
 **Operative remedy or transition:** The trial judge excluded Leegin’s evidence about competitive effects and instructed the jury that a price-floor agreement was automatically unlawful. Its finding of agreement therefore did not resolve competitive harm. The Court reversed the Fifth Circuit and set aside the verdict and resulting treble-damages award. On remand both sides may offer effects evidence. Any damages award requires proof of liability under the rule of reason and injury caused by the anticompetitive restraint.
 
 **Treatment of earlier authority:** *Business Electronics Corp. v. Sharp Electronics Corp.* distinguishes termination of a dealer from an agreement fixing what dealers will charge.
+
+### Direct proof of impaired fee competition for credit-card purchases
+
+#### Ohio v. American Express Co.
+
+**Docket or dockets:** No. 16-1454.
+**Decided:** June 25, 2018.
+
+##### What direct proof meets the initial burden against a network’s restrictions on merchant steering?
+
+**Holding:** Under §1 of the Sherman Act, direct proof that vertical agreements substantially suppress actual fee competition between networks for the same purchases suffices at the first stage of the rule of reason if the inference survives consideration of the interaction between merchants and cardholders. Even treating the completed transaction as one product, plaintiffs need not also quantify an increase in combined price, prove a decline in total transactions or negate specific benefits at the outset.
+
+**Proposition-level authority:** Justice Breyer’s opinion, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** Prior campaigns showed buyers would shift cards when merchants could share savings. Amex restricted preferences, incentives and comparisons across brands. After rival settlements, accepting merchants still accounted for over 90 percent of credit-card dollar volume. That measures coverage. The campaigns supplied evidence of diversion. Together the findings showed substantial insulation from fee competition despite rewards, wider acceptance and aggregate growth.
+
+**Limits and questions not reached:** Higher merchant charges alone are inconclusive. An integrated product was assumed for decision. The indirect market-power theory lay outside the grant.
+
+**Treatment of earlier authority:** *Leegin* permits direct proof of injury to interbrand competition. *California Dental* requires inquiry sufficient to test plausible competing explanations.
+
+##### Who must prove the competitive benefits, alternatives and ultimate restraint?
+
+**Holding:** Amex must substantiate benefits attributable to the restrictions themselves, including benefits to cardholders in the linked transactions. Plaintiffs retain the burden to establish unreasonable restraint by a preponderance. If benefits are proved, consider the answers to them and weigh the remaining material effects on competition. A proposed alternative must be practical and substantially less restrictive. It must restore appreciable rivalry and preserve each proved benefit about as effectively without significantly greater expense.
+
+**Proposition-level authority:** Justice Breyer for the same six Justices.
+
+**Material application:** Examine whether merchants can divert purchases after benefiting from investments that attract customers and whether the terms protect rewards, acceptance or demand. Proof that steering works cannot alone establish comparable protection from a narrower restriction. Amex need not rule out every conceivable alternative.
+
+**Operative remedy or transition:** Vacated and remanded, 6–3. Neither liability nor the decree was reinstated. The Second Circuit must review rejection of the claimed benefits, remaining alternatives issues and preserved objections, testing findings for clear error, law independently and any decree for abuse of discretion. Obtain further findings only as needed. Enter judgment for Amex if ultimate proof fails. Otherwise require prospective injury where necessary and tailor relief to the demonstrated need to prevent these restraints.
+
+**Treatment of earlier authority:** *American Needle* and *United States v. Microsoft* distinguish benefits of a joint product from those of a particular restriction. *Professional Engineers* excludes avoidance of price rivalry for its own sake. *O’Bannon* supplies the effectiveness and cost comparison.
 
 ### Distributor participation in a horizontal agreement on retail prices
 

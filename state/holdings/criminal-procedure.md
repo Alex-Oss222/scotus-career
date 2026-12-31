@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Criminal Procedure
 
@@ -531,6 +531,43 @@ See also [the distinction between territorial and retained tribal authority](../
 **Operative remedy or transition:** Denial of both motions affirmed. The conspiracy and Travel Act acquittals remain final. Subject to independent defenses, the Government may retry Bravo and Martínez on their respective §666 counts, proving every element beyond a reasonable doubt, including a corrupt exchange under the First Circuit’s mandate. A gratuity alone falls short.
 
 **Treatment of earlier authority:** *Abney* permits immediate review of a colorable double-jeopardy objection. *Dixon* preserves *Ashe*’s protection of necessary findings separately from offense identity. Under *Schiro* and Part I of *Yeager*, the accused must show necessity from the charges, evidence, argument, instructions and completed verdicts. A rational alternative defeats necessity and deadlock supplies no answer. *Dunn* forbids guessing at mistake or leniency. *Powell* applies by analogy where the inconsistency survives vacatur. *Smith* and *Evans* preserve each acquittal on its own count even after legal error. The First Circuit found sufficient evidence of an exchange, so *Burks* poses no independent bar.
+
+### Agreed severance and facts resolved by acquittal
+
+#### Currier v. Virginia
+
+**Docket or dockets:** No. 16-1348.
+**Decided:** June 22, 2018.
+
+##### Does agreeing to try the firearm charge later surrender the effect of the intervening acquittals?
+
+**Holding:** Agreeing to try a firearm charge requiring proof of a prior felony separately permits the agreed sequence of trials. That choice alone leaves intact the protection the Fifth Amendment’s Double Jeopardy Clause, applicable to the States through the Fourteenth, gives a fact necessarily decided for the accused.
+
+**Proposition-level authority:** Justice Kruger’s Part I, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Trying burglary and grand larceny first kept similar prior convictions from the jury. Consent to that arrangement did not show agreement to redetermine any fact the acquittals settled.
+
+**Treatment of earlier authority:** *Class* distinguishes an inherent consequence of a procedural choice from a further surrender. The election discussed by the *Jeffers* plurality led to conviction.
+
+##### How must the two submissions be compared?
+
+**Holding:** The defendant must show from the first charges, proof, arguments, instructions and completed verdicts that no rational basis for acquittal is consistent with an ultimate fact the later prosecution actually required the jury to find beyond a reasonable doubt. Distinct elements alone do not answer that inquiry. New proof cannot reopen a necessary determination. Evidentiary overlap alone does not require exclusion.
+
+**Proposition-level authority:** Justice Kruger’s Part II, unanimous.
+
+**Treatment of earlier authority:** *Ashe* protects necessary findings and *Schiro* puts the showing on the accused. *Yeager* confines the inquiry to completed verdicts. The inconsistency addressed in *Bravo-Fernandez* was absent. *Dixon* preserves issue preclusion without a common-conduct bar. *Dowling* and *Felix* permit overlapping evidence on distinct issues.
+
+##### Could Virginia prove possession and use the disputed identity evidence without contradicting either acquittal?
+
+**Holding:** Even giving both acquittals full effect, Virginia could establish Currier’s later knowing and intentional possession or transport without establishing participation in either property crime. Neither the prosecution nor its use of identity evidence required redetermination of a settled fact.
+
+**Proposition-level authority:** Justice Kruger’s Part III, joined by Stone-Zsela, Kennedy, Thomas and Roberts. These five affirmed on this ground, 5–4.
+
+**Material application:** A possible route to conviction would not suffice if the actual submission required contradiction. The first jury could place Currier in the truck without finding that he helped at the house. The testimony and DNA from cigarette butts bore on identity. The instructions required qualifying felony status and knowing and intentional possession or transport. The argument went beyond carrying a locked safe to handling and moving the guns after it was opened elsewhere.
+
+**Operative remedy or transition:** The firearm conviction and five-year sentence stand. Both acquittals remain final.
+
+**Treatment of earlier authority:** Under *Yeager* Virginia could defend the same judgment on this alternative without a cross-petition. The completed verdicts and single conviction permitted decision without new credibility findings.
 
 ### Jury progress reports, deadlock and retrial on multiple homicide grades
 
@@ -1781,6 +1818,49 @@ No precedent is overruled.
 **Operative remedy or transition:** Six Justices reverse the Second Circuit’s new-trial judgment on both counts and remand for separate determinations of prejudice and discretionary correction. No verdict is conclusively reinstated and neither count receives an automatic new trial.
 
 **Treatment of earlier authority:** *Olano* separates the requirements of Rule 52(b), *Dominguez Benitez* supplies the probability required for prejudice, and *Cotton*, *Puckett* and *Johnson* preserve ordinary forfeiture review for serious or constitutional errors. *Hedgpeth* allows examination of an identifiable invalid theory without importing its collateral-review burden. *Neder* permits evaluation of an omitted element under the standard for preserved error. *Sullivan v. Louisiana* concerned a defective reasonable-doubt instruction that impaired every finding.
+
+### Discretion to remedy a plain Guidelines error risking excess confinement
+
+#### Rosales-Mireles v. United States — the fourth requirement of Criminal Rule 52(b)
+
+**Docket or dockets:** No. 16-9493.
+**Decided:** June 18, 2018.
+
+For the binding range, departures and reasons on resentencing in *Rosales-Mireles v. United States*, No. 16-9493, June 18, 2018, see Criminal Procedure: Sentencing and Capital Punishment.
+
+##### Must an error shock the conscience or reflect badly on the judge before a reviewing court can grant relief?
+
+**Holding:** No. A defendant who has established plain, forfeited error affecting substantial rights must still persuade the court that leaving it in place would seriously impair the fairness, integrity or public reputation of judicial proceedings. Any one of those consequences permits relief, even for an honest mistake. Review of the standard is independent. The exercise of discretion is reviewed for abuse.
+
+**Proposition-level authority:** Part I of Justice Breyer’s opinion, unanimous.
+
+**Material application:** The Fifth Circuit required shock, disgrace or judicial blame and relied on that demand along with overlap of the ranges. The heightened requirement affected the decision.
+
+**Limits and questions not reached:** Inaction forfeited the scoring objection. The findings of error, plainness and prejudice stand. Review excluded the separate question of substantive reasonableness.
+
+**Treatment of earlier authority:** *Olano* distinguishes inaction from intentional relinquishment of a known right. *Olano*, *Puckett* and *Molina-Martinez* require an independent final inquiry after prejudice.
+
+##### What weight does a real risk of needless imprisonment carry?
+
+**Holding:** Relief is ordinarily warranted when a plain miscalculation of the binding Guidelines range affects substantial rights and creates a real risk of unnecessary custody. The defendant retains the burden on the particular record. Prejudice alone creates no presumption, and no second error is required.
+
+**Proposition-level authority:** Part II of Justice Breyer’s opinion, joined by Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The same evidence can show both a reasonable probability of a different result and the seriousness of allowing that result to stand. Liberty and evenhanded enforcement of binding limits weigh especially heavily when the court can restore the choice without retrying guilt. The circumstances of the missed objection and real obstacles to reconstructing the proceeding can affect that assessment.
+
+**Treatment of earlier authority:** *Molina-Martinez* gives heavy weight to unnecessary imprisonment. Overlap alone cannot justify accepting that risk.
+
+##### Could the Fifth Circuit refuse relief for counting the same assault sentence twice?
+
+**Holding:** Refusal exceeded lawful discretion. The inflated history both removed lawful choices and affected consideration of leniency. The serious risk of avoidable excess custody left no reasonable basis for refusal on this record.
+
+**Proposition-level authority:** Part III of Justice Breyer’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** At offense level 21, counting four points instead of two under §4A1.1(b) produced 13 points in category VI and 77 to 96 months instead of 11 points in category V and 70 to 87 months. The court selected 78. Concerns about violence, aliases and public safety and the judge’s stated unwillingness to go lower addressed departure under §4A1.3 on the inflated history. Rejecting 41 months established no independent choice over the lost ordinary options of 70 through 76. Other conduct suggested at most an unused departure. Overlap and counsel’s ordinary inaction without evidence of strategy added too little to sustain refusal.
+
+**Operative remedy or transition:** Reversed as to sentence and remanded, 8–1. The Fifth Circuit must vacate the sentence and return the case for resentencing. The conviction stands.
+
+**Treatment of earlier authority:** *Williams* distinguishes legal availability from actual selection. *Cotton* and *Rita* allow consideration of uncontroverted proof without supplying a missing finding. In *Molina-Martinez* the circuit still had to exercise discretion. Here it had already refused on an impermissible basis.
 
 ### Prejudice from a forfeited sentencing error when the ranges overlap
 
@@ -3619,6 +3699,35 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 **Operative remedy or transition:** The Court vacated the Tenth Circuit’s judgment as to Count II and remanded, 8–1. That conviction may stand if the applicable error standard permits. If relief is due, the identification evidence allows retrial and the sentence must reflect the lawful disposition of that count. Counts I, III and IV stand.
 
 **Treatment of earlier authority:** *Chapman*, *California v. Roy* and *Neder* direct harmless-error review to the actual verdict. *Black* and *Skilling* distinguish an invalid legal theory from inadequate evidence on a lawful theory. *Hedgpeth v. Pulido* permits reliable inferences from the trial as a whole, and *Burks* allows retrial after instructional error on sufficient evidence.
+
+### Constitutional objections on direct appeal after an unconditional plea
+
+#### Class v. United States
+
+**Docket or dockets:** No. 16-424.
+**Decided:** February 21, 2018.
+
+##### Which challenges to the statute of conviction survive an unconditional federal guilty plea?
+
+**Holding:** A defendant may pursue on direct appeal a preserved constitutional claim that the statute cannot lawfully punish the admitted conduct, including a challenge to its application to that defendant, if the existing record permits decision without contradicting the plea. The objection need not be jurisdictional. A constitutional objection to an earlier step in proving guilt ordinarily falls with the plea.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Material application:** Class admitted possessing the firearms in a vehicle in a lot on the Capitol Grounds. He could question both Congress’s authority under the Second Amendment to punish that possession and whether the law gave fair notice that the prohibition reached the lot. His claim that he kept the firearms in a locked vehicle must rest on the existing record.
+
+**Limits and questions not reached:** With court and government consent, Criminal Rule 11(a)(2) permits written reservation of specified adverse pretrial decisions and withdrawal of the plea upon success. It preserves review that the plea might otherwise foreclose. Neither of these claims required that procedure.
+
+**Treatment of earlier authority:** Part I of *United States v. Bishop* and *United States v. Stokes* applies beyond the Commerce Clause. *Menna* and *Blackledge* preserve objections to the power to convict even taking guilt as charged. *Broce* precludes reopening facts inconsistent with the admissions.
+
+##### Did the agreement or the plea hearing independently waive review of either objection?
+
+**Holding:** On independent review, neither claim fell within the written waivers. A defendant’s acknowledgment that he understood a judge’s mistaken description of the agreement did not establish a separate knowing and voluntary surrender of these appeals.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Material application:** The writing addressed trial rights, specified sentencing appeals, collateral review subject to exceptions and forfeiture. Additions required a signed writing. The judge purported to explain the existing bargain under Rule 11(b)(1)(N) and never asked Class to abandon these claims separately. Having obtained decisions on both, Class could seek review without establishing a separate hearing error.
+
+**Operative remedy or transition:** Reversed on both claims and remanded to the D.C. Circuit for direct review on the existing record. The constitutional merits were outside the grant. The plea, conviction and sentence remain in effect pending review.
 
 ### Pleas, cumulative punishment, identifications and booking evidence
 
@@ -7428,6 +7537,45 @@ See also [the continuing stake in reinstatement of the original judgment](../HOL
 
 **Treatment of earlier authority:** The Court extends *Gonzalez-Lopez*’s structural remedy to this entire stage. Under *Fulminante* the defect shaped the proceeding itself. *Neder* and *Davila* permit assessment of discrete instructional and plea errors. *Chapman* places the burden of proving constitutional harmlessness beyond a reasonable doubt on the prosecution when such review is available.
 
+### A concession of lesser homicide over an express denial of the killings
+
+#### McCoy v. Louisiana
+
+**Docket or dockets:** No. 16-8255.
+**Decided:** May 14, 2018.
+
+##### May counsel urge conviction of a lesser homicide over the accused’s express insistence on acquittal?
+
+**Holding:** Under the Sixth Amendment as applied to the States through the Fourteenth, a competent accused who expressly denies the acts and directs counsel to seek acquittal on that basis decides the objective. Counsel may recommend conceding guilt and select lawful means consistent with the defense chosen. Counsel may not seek a lesser conviction requiring the jury to find that the accused committed the very acts he denies.
+
+**Proposition-level authority:** Justice Kruger’s opinion, unanimous on all three counts.
+
+**Material application:** Counsel identified McCoy as the killer in opening and closing while contesting intent to spare him a death sentence. Counsel could demand proof of identity without endorsing the alibi. Doubts about the alibi did not establish intended perjury, and counsel need not present known falsehoods.
+
+**Treatment of earlier authority:** *Delaware v. Cooke* governs a lesser homicide verdict just as it governed a guilty-but-mentally-ill verdict. *Brookhart* limits counsel’s concessions and *Faretta* protects the accused’s personal choice of defense. *Jones v. Barnes* leaves the means to counsel. Under *Florida v. Nixon*, silence after adequate consultation with continued adversarial representation leaves the strategy subject to *Strickland*’s requirements of deficient performance and a reasonable probability of a different result.
+
+##### What must a trial judge do on learning of the conflict?
+
+**Holding:** A judge on notice of a proposed concession contrary to the accused’s objective must hear the accused in time to prevent it, clarify the objective on the record and secure representation consistent with the lawful choice. The judge may direct counsel to pursue it if able and otherwise must appoint counsel who can.
+
+**Proposition-level authority:** Justice Kruger’s opinion, unanimous.
+
+**Material application:** At the latest, McCoy’s protest during opening made clear that the disagreement concerned the verdict to seek. The judge allowed counsel to proceed.
+
+**Limits and questions not reached:** *Cooke* prescribes no particular form of inquiry. The consequence of failing to inquire alone remains open.
+
+##### Is harmless-error review available after counsel actually advocates guilt against that express choice?
+
+**Holding:** On preserved direct review, actual advocacy of guilt in place of the expressly chosen defense of innocence is structural error. Each affected count requires a new trial without an inquiry into harmlessness or proof that acquittal was probable.
+
+**Proposition-level authority:** Justice Kruger’s opinion, unanimous on the violation and remedy.
+
+**Material application:** The State’s continuing burden, argument over degree and McCoy’s own alibi testimony could not restore the advocacy for acquittal that counsel withheld on each killing.
+
+**Operative remedy or transition:** Reversed and remanded. All three convictions and death sentences are set aside. Louisiana may retry each charge. Any renewed conflict must be resolved before a contrary concession.
+
+**Treatment of earlier authority:** *Cooke* requires retrial for actual contrary advocacy. *Weaver* addresses a distinct claim of ineffective assistance for failing to preserve an objection. McCoy objected in time and directly challenged the concession.
+
 ### A defense concession over the accused’s express decision to maintain innocence
 
 #### Delaware v. Cooke, reviewing *Cooke v. State*, 977 A.2d 803 (Del. 2009)
@@ -7566,6 +7714,27 @@ For Nelson’s Thirteenth Amendment enforcement holding, decided October 15, 200
 **Treatment of earlier authority:** Martin Linen and Smalis protect a completed insufficiency ruling from renewed adjudication; Fong Foo preserves an actual acquittal despite legal error; Scott distinguishes rulings unrelated to factual guilt.
 
 The independent habeas eligibility rule and reasonable-state-assessment holding are under Federal Courts: Habeas and Collateral Review, this case, No. 02-524, decided May 19, 2003.
+
+### Appeal from a sentence reduction ordered without a hearing
+
+#### Chavez-Meza v. United States — preservation and statutory review
+
+**Docket or dockets:** No. 17-5639.
+**Decided:** June 18, 2018.
+
+##### Could the defendant challenge the explanation on appeal without first seeking clarification?
+
+**Holding:** A defendant may obtain independent review under 18 U.S.C. §3742(a)(1) of an alleged failure to perform a legal duty in deciding a reduction motion. Criminal Rule 51(b) protects a party who had no opportunity to object when the decision issued.
+
+**Proposition-level authority:** Part I of Justice Roberts’s opinion, joined by Stone-Zsela, Thomas, Ginsburg, Breyer and Kruger.
+
+**Material application:** Rule 43(b)(4) permitted the written order without a hearing. Chavez-Meza could first object on appeal because the claimed omission would make the decision contrary to law and he had no opportunity to object when the judge issued it.
+
+**Limits and questions not reached:** Review of the discretionary amount itself lay outside the question presented.
+
+**Treatment of earlier authority:** *Rita* requires identification of a statutory ground for appeal.
+
+For the extent of reduction and sufficiency of the explanation in *Chavez-Meza v. United States*, No. 17-5639, June 18, 2018, see Criminal Procedure: Sentencing and Capital Punishment.
 
 ### Notice and appellate review
 
@@ -8287,6 +8456,41 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 **Operative remedy or transition:** The judgment is reversed and remanded. The district court must inspect the actual judgment and conditional plea and vacate the count and dependent punishment based solely on the Japanese conviction; any distinct remaining proceeding requires its own lawful basis.
 
 **Treatment of earlier authority:** Beecham and Jones select the convicting jurisdiction's restoration law only after the predicate falls within the statutory category. Caron's retained-firearm-restriction rule continues to govern qualifying domestic convictions; neither decision determines the antecedent foreign-predicate issue.
+
+### Review of proof and instructions after construction of the tax obstruction felony
+
+#### Marinello v. United States — review of count one
+
+**Docket or dockets:** No. 16-1144.
+**Decided:** March 21, 2018.
+
+For the elements of the corrupt endeavor under §7212(a) in *Marinello v. United States*, No. 16-1144, March 21, 2018, see Federal Taxation.
+
+##### What review of the proof must precede a possible retrial?
+
+**Holding:** Independent review of the statutory issue decided below requires reversal of the appellate judgment applying a general tax-administration standard. Before retrial the circuit must determine the scope and preservation of the sufficiency challenge from the appeal and the grounds and timing of the Rule 29 motions, including the postverdict motion, and resolve available claims.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The initial motion’s grounds were uncertain. Marinello lacked knowledge of the 2004 inquiry. Advice against destroying records in 2005 supported an inference of concealment without giving notice of an investigation. The 2009 reopening and the timing of his conduct and knowledge require review on the complete trial record.
+
+**Operative remedy or transition:** On ordinary review ask whether a rational jury could find each lawful element beyond reasonable doubt on all admitted evidence, including any erroneously admitted, drawing rational inferences for the Government. Apply Rule 52(b) to a forfeited objection. Insufficiency warranting relief requires acquittal.
+
+**Treatment of earlier authority:** *Wells* permits review of statutory meaning despite distinct obstacles to relief. *Fowler* requires inquiry into preservation. *Jackson* reserves rational competing inferences to the jury, *McDaniel* includes all admitted proof and *Musacchio* measures it against the lawful elements. *McDonnell* requires review of available sufficiency claims before retrial. *Burks* forecloses retrial after relief for insufficient evidence.
+
+##### What follows from the instruction permitting conviction without a connection to focused IRS work?
+
+**Holding:** The instruction omitted the required connection, an error plain under the law governing direct review. Under Rule 30(d), objecting to differing means and seeking a special verdict did not identify that omission before deliberations. The later motion left the error forfeited without apparent intentional waiver.
+
+**Proposition-level authority:** Justice Kennedy’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Neither the general verdict allowing eight possible means nor the nonfiling convictions necessarily established the connection. If the felony survives sufficiency review, determine whether the instruction issue was fairly raised on appeal and circuit practice permits review. If so, apply Rule 52(b) to the charge, arguments, competing evidence and actual findings. Marinello ordinarily must show a reasonable probability of a different felony verdict. Relief remains discretionary and requires serious harm to the fairness, integrity or public reputation of judicial proceedings.
+
+**Operative remedy or transition:** Trial error warranting relief on sufficient proof permits a new trial with proper instructions. Otherwise sustain count one absent another ground. If it falls, remove its 36-month term and align dependent sentencing with convictions sustained or obtained on retrial.
+
+**Material judgment:** Reverse as to count one and dependent punishment, 7–2. Chief Justice Stone-Zsela favored vacatur and Thomas affirmance. Remand to the Second Circuit, 8–1 with Thomas opposed. Counts two through nine and their independent concurrent twelve-month nonfiling terms stand, 9–0.
+
+**Treatment of earlier authority:** *Shaw* separates appellate availability, preservation and effect on the verdict. *Olano* and *Johnson* distinguish forfeiture from waiver and prejudice from discretionary relief for an omitted element. *Henderson* measures plainness when the appeal is decided. *Marcus* requires more than possible reliance on an invalid route. *Griffin* concerns weak proof on a legally valid route. *Neder* places the harmlessness burden on the Government for preserved error.
 
 ### Knowing corrupt persuasion and contemplated official proceedings
 

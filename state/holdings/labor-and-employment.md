@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Labor and Employment
 
@@ -2807,6 +2807,27 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 
 **Treatment of earlier authority:** Varity's fiduciary and individual-equity holdings remain separate from §510. Mertens preserves the equitable category limit when §502(a)(3) supplies relief; coverage does not itself authorize compensatory damages.
 
+### Ambiguity and the duration of retiree medical coverage
+
+#### CNH Industrial N.V. v. Reese
+
+**Docket or dockets:** No. 17-515.
+**Decided:** February 20, 2018.
+
+##### Could the 1998 agreement reasonably be read to guarantee lifetime coverage for retirees and surviving spouses?
+
+**Holding:** The incorporated medical plan expired with the collective agreement in 2004. Under Labor Management Relations Act §301 and ERISA §§201(1) and 502(a)(1)(B), lifetime coverage requires an express contractual promise or one fairly implied from the entire bargain. Courts may consider established usage from the outset and admissible bargaining evidence to choose between reasonable meanings. They may neither create nor resolve ambiguity by favoring lifetime coverage.
+
+**Proposition-level authority:** Unanimous per curiam opinion on summary review.
+
+**Material application:** The plan and agreement ran together through May 2, 2004, with annual renewal under Article XV absent timely written notice. The agreement expired that year. Pension eligibility identified qualifying employees retiring after July 1, 1994. Retirees and qualifying survivors could receive protection during the term, subject to exclusions, without a separate medical end date. The alternative-plan letter limited additional contributions during the term. The 1990 lifetime assurance concerned a widow under an earlier arrangement. The parties renegotiated for a distinct group. Even crediting the class evidence on CNH’s motion, continuity of negotiators and lifetime cost projections supported expectations consistent with renewal. Changes to contribution caps concerned price. Together these circumstances showed no shared usage displacing the concurrent term and created no triable dispute over duration.
+
+**Limits and questions not reached:** ERISA’s pension vesting rules do not cover medical benefits. Rights accrued during the term and rights independently secured by other agreements remain intact. The standard for judging changes to vested benefits lay outside the petition.
+
+**Operative remedy or transition:** The Court summarily reversed on vesting and remanded for the Sixth Circuit to direct summary judgment for CNH on the class claim under the 1998 agreement and to set aside the declaration and dependent relief. Proposed changes premised solely on that continuing obligation require no comparison.
+
+**Treatment of earlier authority:** *Tackett*, Part I, forecloses the Sixth Circuit’s *Yard-Man* inference even as a means to admit bargaining evidence. Part II required reconsideration of different trial findings about contributions and duration. Separate review of each Rule 56 motion permits judgment here. *Litton* preserves accrued rights and obligations that survive under the bargain.
+
 ### Duration of retiree health benefits under collective bargaining agreements
 
 #### M&G Polymers USA, LLC v. Tackett, 574 U.S. 427 (2015)
@@ -3359,6 +3380,37 @@ Duffy v. Wolle, Eighth Circuit No. 96-3210; no separate Supreme Court docket sup
 
 Related questions in United States ex rel. McKenzie v. BellSouth Telecommunications, Inc., 1998-09-28, dockets 97-850, appear under Federal Courts — False Claims Act public disclosure and original-source jurisdiction.
 
+### Commission reporting and retaliation for internal securities disclosures
+
+#### Digital Realty Trust, Inc. v. Somers
+
+**Docket or dockets:** No. 16-1276.
+**Decided:** February 21, 2018.
+
+##### When does Exchange Act §21F protect an employee against retaliation for an internal report?
+
+**Holding:** By the time of the reprisal the individual, alone or with others, must have given the Securities and Exchange Commission information relating to a securities-law violation in the manner prescribed by rule. Section 21F(h)(1)(A) then forbids employment discrimination because of any lawful act within its three clauses, even when the act prompting the reprisal differs from the qualifying report.
+
+**Proposition-level authority:** Justice Kagan for all nine Justices.
+
+**Material application:** Clause (i) covers giving information to the Commission under §21F. Clause (ii) covers initiating, testifying in or assisting a Commission investigation or a judicial or administrative action based on or related to the information. Clause (iii) covers disclosures required or protected by Sarbanes-Oxley, the Exchange Act, 18 U.S.C. §1513(e) or another law, rule or regulation within the Commission’s jurisdiction. An employer unaware of the Commission submission may still retaliate because of a covered internal report. The employee must establish that causal link.
+
+**Limits and questions not reached:** The additional conditions for an award, including voluntary submission of original information leading to successful enforcement, govern awards alone. The Court left open submission formalities and any required relationship between two reports.
+
+**Treatment of earlier authority:** Part I of *Lawson v. FMR LLC* preserves independent protection under 18 U.S.C. §1514A for qualifying internal reports, including those by covered contractors’ employees. Its own procedures ordinarily require a Labor Department complaint within 180 days.
+
+##### Can the Commission dispense with the statutory recipient by rule?
+
+**Holding:** Section 21F(a)(6) fixes the recipient throughout §21F. Neither authority to prescribe the manner of reporting nor the implementing power in §21F(j) authorizes the Commission to dispense with that requirement. Rule 21F-2(b)(1) cannot govern to the extent it permits internal reporting alone.
+
+**Proposition-level authority:** Justice Kagan for all nine Justices.
+
+**Material application:** Even assuming a protected internal warning and discharge because of it, Somers had made no Commission report. The separate procedural objection to adoption of the rule was unpreserved and unnecessary to decision.
+
+**Operative remedy or transition:** The Ninth Circuit’s interlocutory judgment was reversed. On remand it must direct the District Court to dismiss the Dodd-Frank retaliation count as pleaded under Rule 12(b)(6). The other claims remain separate.
+
+**Treatment of earlier authority:** Part I of *Brand X* requires courts to determine independently whether Congress delegated the particular choice, whether the agency used an authorized procedure carrying the force of law and whether it kept within the statutory boundary.
+
 ### Whistleblower retaliation by a public company’s private contractors
 
 #### Lawson v. FMR LLC, 571 U.S. 429 (2014)
@@ -3900,6 +3952,60 @@ See Federal Courts: Justiciability on [the relief still available after producti
 
 **Operative remedy or transition:** The Second Circuit’s judgment is vacated. The district court must deny the FAA motion and proceed with the ADEA claims unless a distinct legal basis to enforce the agreement was properly presented and preserved. Only if that basis and effective access are established must the court enforce the submission and stay the judicial claims under that authority.
 
+### Mandatory separate arbitration and joint pursuit of employment claims
+
+#### Epic Systems Corp. v. Lewis — employment exclusion and concerted activity
+
+**Docket or dockets:** Nos. 16-285, 16-300 and 16-307.
+**Decided:** May 21, 2018.
+**Companion or consolidated matters:** *Ernst & Young LLP v. Morris*, No. 16-300, and *National Labor Relations Board v. Murphy Oil USA, Inc.*, No. 16-307, argued with *Epic Systems* and decided in one opinion.
+
+##### Does the Federal Arbitration Act authorize enforcement of a promise required to keep a job?
+
+**Holding:** For a worker within the Act’s asserted commerce reach, an arbitration promise required to obtain or retain employment falls within the employment contract excluded by §1. The court must resolve coverage before applying federal delegation or separability rules. Sections 2–4 supply no enforcement authority for these promises.
+
+**Proposition-level authority:** Part II–B of Justice Ginsburg’s opinion, unanimous. Exclusion independently defeats both wage motions under the Act and the federal arbitration defense in *Murphy Oil*.
+
+**Material application:** Continued work signified assent at Epic. Ernst & Young required its exclusive program and Murphy Oil required each of its forms. The work supplied the asserted commerce connection. Work outside that reach would supply no §2 basis here either.
+
+**Limits and questions not reached:** Exclusion alone leaves validity to other law. The proponent must show independent enforcement authority timely invoked, preserved and still available. The Court need not resolve a conflict between federal commands or apply §2’s saving clause.
+
+**Treatment of earlier authority:** *Circuit City* reaches nontransportation workers and applies to continued work. *Waffle House* applies exclusion even against an asserted restriction on public enforcement. *Rent-A-Center* covers separate mandatory forms and express delegation. *Nitro-Lift* requires deciding coverage first. *Gilmer* involved independent securities registration. *Concepcion* concerns an evenhanded defense to an effectively exculpatory waiver in a covered consumer transaction.
+
+##### May employers require advance surrender of all joint pursuit of common employment claims?
+
+**Holding:** Requiring employees protected by §7 of the National Labor Relations Act to surrender every otherwise available means of pursuing a common employment claim together as a condition of work violates §8(a)(1). The restriction is unenforceable. Maintaining it interferes with concerted activity for mutual aid even without retaliation.
+
+**Proposition-level authority:** Parts IV–A and IV–B of Justice Ginsburg’s opinion, joined by Chief Justice Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger. Six Justices independently held the restraints in both wage agreements invalid under the labor statute. Part IV also governs both *Murphy Oil* forms.
+
+**Material application:** Inviting coworkers to join a wage demand and pursuing it together are protected even when consultation, shared expenses and common counsel remain available. Epic’s waiver and Ernst & Young’s combined exclusivity and separate-proceedings requirements each barred that step everywhere.
+
+**Limits and questions not reached:** Employees may refrain subject to authorized union-membership conditions under §8(a)(3). A class allegation alone need not establish concerted activity. Tribunals retain authority over joinder and Rule 23 certification. Section 7 creates no right to class arbitration. The alternative Fair Labor Standards Act and Norris-LaGuardia questions were outside the grants.
+
+**Operative remedy or transition:** Affirm both wage judgments, 9–0 each. In No. 16-285 deny dismissal and compulsion. Epic’s fallback allows covered class, collective and representative claims in court. In No. 16-300 reinstate the action and deny federal compulsion. The district court may consider severance and enforcement of the remainder only if Ernst & Young establishes an independent source of enforcement timely invoked, preserved and still available. Address any still material, preserved wage-law, Norris-LaGuardia or employer-waiver objections. Otherwise proceed in court. Epic’s individual-relinquishment argument and the challenge to Morris’s and McDaniel’s employee coverage remain waived.
+
+**Treatment of earlier authority:** *Eastex* protects resort to outside institutions and *National Licorice* reaches compulsory restraints on grievance activity. *14 Penn Plaza* preserves clear collective choice of forum with effective access to statutory age-discrimination relief. *Stolt-Nielsen* requires contractual authority for class arbitration. Under *Genesis HealthCare* and 29 U.S.C. §216(b), a worker with a live claim may seek notice to similarly situated employees. Only filing written consent makes another worker a party.
+
+##### How must courts review the Board’s findings and authority?
+
+**Holding:** Under §10(c) the General Counsel must prove an unfair practice by a preponderance. Under §10(e) and (f) the reviewing court decides the legal rule independently and sustains its application when substantial evidence supports it on the whole record. A court may consider an objection omitted before the Board only if extraordinary circumstances excuse the omission.
+
+**Proposition-level authority:** Part III of Justice Ginsburg’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Southern New England Telephone* requires consideration of contrary proof. Under *City of Arlington*, courts identify delegated choices and authorized means. Reasonable choices within that authority govern. Section 10 delegates adjudication and remedial powers over unfair practices. Courts retain authority over the arbitration statute’s reach and judicial procedure.
+
+##### Did Murphy Oil’s revised assurances cure the restraint on joint pursuit?
+
+**Holding:** Substantial evidence supports the finding of interference in both forms. The original required individual proceedings. The revision protected agency charges and promised freedom from retaliation but retained the employer’s power to invoke the waiver and seek dismissal of collective litigation.
+
+**Proposition-level authority:** Part IV–C of Justice Ginsburg’s opinion, joined by Chief Justice Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Operative remedy or transition:** In No. 16-307 reverse in part, 6–3, and remand for enforcement of the terms requiring Murphy Oil to cease maintaining both restraints, rescind or revise them and notify affected workers. Preserve the separate Board-access relief for the original form alone, the denial of liability and expenses for seeking compulsion and the Alabama wage judgment.
+
+**Treatment of earlier authority:** *BE&K* distinguishes reasonably based petitioning from claims of an independently unlawful objective. Petitioning liability was outside the grant.
+
+For appealability and consideration of coverage in *Epic Systems Corp. v. Lewis*, Nos. 16-285, 16-300 and 16-307, May 21, 2018, see Federal Courts.
+
 ### Federal enforcement of arbitration forms required for hiring
 
 #### Rent-A-Center, West, Inc. v. Jackson, 561 U.S. 63 (2010)
@@ -3913,9 +4019,13 @@ See Federal Courts: Justiciability on [the relief still available after producti
 
 **Proposition-level authority:** Unanimous opinion of the Court by Roberts.
 
+**Current-force modification:** *Epic Systems* extends the employment exclusion to an arbitration promise required for continued work on the same terms as one required at hiring. Exclusion leaves enforcement dependent on other applicable authority.
+
 **Limits and questions not reached:** The Court left open who would decide an unconscionability challenge under an express delegation in an agreement within the Act.
 
 **Treatment of earlier authority:** *Circuit City Stores v. Adams* supplies the exclusion for nontransportation employment. The employment-contract holding of *EEOC v. Waffle House* applies to an employee suing on his own behalf independently of the Commission's nonparty enforcement right in that case. *Gilmer v. Interstate/Johnson Lane Corp.* concerned a distinct exchange-registration undertaking. The delegation rule in *First Options of Chicago v. Kaplan* and the separability rule in *Buckeye Check Cashing v. Cardegna* presuppose FAA coverage when a party invokes the Act to compel arbitration.
+
+**Later-authority backlinks:** *Epic Systems Corp. v. Lewis*, Nos. 16-285, 16-300 and 16-307, May 21, 2018, Part II.B on mandatory promises to obtain or retain employment.
 
 ##### What must the district court do with the employer's motion and Jackson's §1981 action?
 

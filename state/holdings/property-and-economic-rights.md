@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Property and Economic Rights
 
@@ -65,6 +65,39 @@ For reviewability of the original categorical-prohibition period, see Lucas v. S
 **Proposition-level authority:** Part II of Justice Thomas’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Kagan and Kruger.
 
 **Operative remedy or transition:** The Tucker Act judgment is affirmed, 8–1. The United States must pay $4,217,887.93 plus the interest awarded and may retain the restriction upon payment.
+
+### Divorce and a revocable life insurance designation made before enactment
+
+#### Sveen v. Melin — effect of divorce on the payment promise
+
+**Docket or dockets:** No. 16-1432.
+**Decided:** June 11, 2018.
+
+##### What becomes of the designation under Minnesota’s divorce rule?
+
+**Holding:** Minnesota Statutes §524.2-804, subdivisions 1–4 (2002), revokes a revocable spousal designation upon dissolution or annulment unless a controlling provision directs otherwise. The instrument then operates as though the former spouse died immediately before that event.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** Neither the 1998 designation nor the 2007 divorce decree embodying the complete property agreement provided for Melin to retain priority through divorce. The District Court found no clear and convincing proof of a reciprocal oral agreement. There was no revival or new designation.
+
+**Limits and questions not reached:** Express terms in a governing instrument executed before dissolution or annulment may preserve the designation, except in a trust instrument under §501B.90. A court order, a qualified or nonqualified retirement plan document or the parties’ property division contract may also do so. The contract may precede or follow marriage, dissolution or annulment. Remarriage to one another or nullification of the dissolution or annulment restores provisions revoked solely by this section. Other changed circumstances revoke only as this section or §524.2-803 provides. The grant excluded the proof of the oral bargain and the effect of an independently enforceable agreement.
+
+##### Does applying that default to this earlier private policy substantially impair the contract?
+
+**Holding:** Substituting a different payee changes the insurer’s promise to honor the insured’s choice even though the designation was revocable and the amount remains the same. Under Article I, §10, clause 1, the impairment is insubstantial here because divorce gave occasion to reconsider the gift, the decree could preserve the designation and the insured could restore it unilaterally on the same terms through the ordinary designation process.
+
+**Proposition-level authority:** Part III of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** On independent review with reasonable inferences for Melin, she could lose priority entirely at death even if Sveen never learned of the change. But giving effect to the next designation at divorce reasonably reflected likely choices, and Sveen could again name Melin without new coverage or his children’s consent. The result requires no finding of actual notice or either spouse’s wishes.
+
+**Limits and questions not reached:** Only substantial impairment calls for a significant and legitimate public purpose and a reasonable, appropriate adjustment, with latitude for legislative judgment on private contracts. This policy carried no competing federal benefits priority.
+
+**Operative remedy or transition:** The Eighth Circuit is reversed and must give effect on remand to the children’s summary judgment and direct distribution of the deposit to Ashley and Antone Sveen as contingent beneficiaries.
+
+**Treatment of earlier authority:** *Wesby* governs summary judgment review. *General Motors v. Romein* requires an actual undertaking, supplied here by the payment promise. *Energy Reserves Group* requires substantial disruption of the bargain and reasonable expectations at formation. Under *Texaco v. Short* the burden of preserving an interest matters. The Court rejects *Whirlpool*’s inference of substantiality from displacement of the prior default alone. *Egelhoff* preserves ERISA §514 preemption of state substitution of a covered plan beneficiary. *Hillman* preserves federal employee life insurance priority against state recovery of the proceeds’ value on divorce.
+
+For Melin’s standing to assert the insured’s right in *Sveen v. Melin*, No. 16-1432, June 11, 2018, see Federal Courts: Justiciability.
 
 ### Contract obligations and retroactive economic legislation
 
@@ -558,6 +591,41 @@ For the other questions in Nebraska v. Wyoming, decided May 30, 1995, No. 108, O
 - Nebraska v. Wyoming, April 20, 1993: applies distinct enforcement and modification burdens; modification requires clear and convincing real and substantial injury. Its Inland Lakes acquiescence alternative is not generalized here.
 
 **Later-authority backlinks:** Nebraska v. Wyoming, 534 U.S. 40, November 13, 2001, enters the complete Modified North Platte Decree and dismisses all claims, counterclaims and cross-claims brought in the case, including settled claims for which leave to file was or could have been sought, with prejudice. That operative settlement concludes the earlier leave and remand directions; it preserves the enforcement/modification distinction, Inland Lakes entitlement and distinction between canal-priority limits and absolute diversion caps. The replacement instrument is set out under Property and Economic Rights — Modified North Platte allocation and decree administration.
+
+### A proposed limit on consumption in a federally operated river system
+
+#### Florida v. Georgia — proof and scope of an initial allocation
+
+**Docket or dockets:** No. 142, Original.
+**Decided:** June 27, 2018.
+
+##### What must Florida show when feasibility is tested separately on assumed injury?
+
+**Holding:** When excessive use and resulting injury are assumed, Florida need show only a reasonable likelihood that a practicable cap on Georgia alone would afford appreciable relief under existing operating rules. Neither a guarantee of delivery nor clear and convincing proof of how a particular decree would perform is required at that stage. A decree requires jurisdiction on actual facts, clear and convincing proof of real and substantial injury attributable to Georgia and a showing that benefits of a workable cap substantially outweigh harms.
+
+**Proposition-level authority:** Justice Roberts’s Part II, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** Additional water from the Flint River could reduce the need to draw on Chattahoochee River storage while the Army Corps of Engineers maintained roughly 5,000 cubic feet per second in the Apalachicola below Woodruff Dam, with less possible in extreme conditions. Conserved storage could delay or shorten drought operations. The 2011–2012 comparison and evidence of useful gains of 300 to 500 cubic feet per second at sensitive times sufficed on the assumed facts.
+
+**Operative remedy or transition:** The Court sustained exception 1, exception 2(a) and the threshold objection in 2(b), declined dismissal, recommitted the matter for a further report and retained jurisdiction, each 7–2. The Court reserved final apportionment and imposed no consumption limit.
+
+**Treatment of earlier authority:** *Nebraska v. Wyoming* distinguishes initial allocation from enforcement. *Colorado v. New Mexico* requires the ultimate comparison.
+
+##### Who bears the burden and what may the Court infer about the absent federal operator?
+
+**Holding:** Florida retains the burden of justifying restriction of existing uses. Neither the Corps’ discretion nor its absence alone defeats relief. Assess likely lawful operations, including when storage will affect low releases. Do not presume cooperation, a particular release or net benefit under every operating choice. A decree must work without binding the United States, which withheld consent.
+
+**Proposition-level authority:** Justice Roberts’s Part III, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** An initial allocation requires comparing protected uses, injury avoided and burdens imposed. Exclusive jurisdiction supplies neither evidence nor power over the absent operator. Earlier nonjoinder proceedings did not establish efficacy. Past above-minimum releases, the revised March 30, 2017 manual and willingness to consider changes warrant examination without assuring additional water.
+
+**Material judgment:** The six sustained 2(c) against a categorical federal bar, 2(d) on examining timing and storage, 2(e) on comparative equity and 2(f) to the extent incorporating sustained objections. Each vote was 6–2–1. Thomas and Kagan opposed and Stone-Zsela deferred. The Court overruled the rest of 2(b) on established injury and shifting the burden. It overruled 2(c) on assumed federal cooperation, 2(d) on benefit under every operating choice, 2(e) on dispensing with proof or controlling the United States and the residue of 2(f). Each carried 8–1. Thomas and Kagan joined those results alone and Stone-Zsela deferred.
+
+**Operative remedy or transition:** The Special Master must hear the parties and report on actual, reasonable and avoidable Georgia consumption, both States’ uses, conservation and alternative supplies, Florida’s river and oyster damage, Georgia’s contribution and competing causes. Compare each feasible cap with no cap under the revised manual, accounting for weather, inflow, savings, storage, offsets, drought timing and releases in and out of drought. Assess lawful operational changes and likely responses separately. Test the estimates, quantify when added flow avoids injury, compare ecological and practical gains with costs to existing uses and recommend terms and administration binding Georgia alone if Florida meets its burden.
+
+**Treatment of earlier authority:** *Colorado v. New Mexico* places justification on the State seeking change. *Idaho ex rel. Evans* allows reasonable forecasts while requiring proof of injury. *Nebraska v. Wyoming* permits consideration of downstream habitat. *Kansas v. Colorado* and *Kansas v. Nebraska and Colorado* illustrate timing and useful delivery under compacts. *Texas v. New Mexico and Colorado* involved an intervening federal operator and compact rights.
+
+For *Florida v. Georgia*, No. 142, Original, June 27, 2018, see Federal Courts for original jurisdiction and review of exceptions.
 
 ### Military-service redemption tolling
 

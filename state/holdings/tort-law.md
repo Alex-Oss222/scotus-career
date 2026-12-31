@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2016
-**Processed through:** June 26, 2017, after all 84 completed OT2016 Court events.
-**Edition:** December 30, 2026
+**Last completed October Term:** 2017
+**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
+**Edition:** December 31, 2026
 
 ## Tort Law
 
@@ -258,6 +258,104 @@ The New York personal-injury claim must be dismissed. The separate baggage award
 - **Air France v. Saks, 470 U.S. 392:** Applied to distinguish the external event from injury; its flexible accident rule is unchanged and the classification of this search is not decided.
 - **Eastern Airlines, Inc. v. Floyd, 499 U.S. 530:** Applied for Article 17's bodily-injury requirement. Its reserved local-law question is now answered within the treaty's covered personal-injury field.
 - **Zicherman v. Korean Air Lines Co., Ltd.:** Preserved as allowing domestic loss categories and beneficiaries subject to treaty conditions; its reserved general-exclusivity issue is resolved in the stated field. It supplies no domestic liability despite a failed treaty condition.
+
+### Geographic qualifications in federal outbreak warnings
+
+#### Seaside Farm, Inc. v. United States
+
+**Docket or dockets:** No. 16-1313, Fourth Circuit No. 15-2562.
+**Decided:** March 19, 2018.
+
+##### Did the discretionary-function exception protect FDA’s presentation of unaffected sources and its decisions about follow-up?
+
+**Holding:** Where no binding instruction prescribes how to convey geographic qualifications, 28 U.S.C. §2680(a) protects choices of emphasis, repetition, channels, retailer outreach and responses to incomplete reporting that call for public-health policy judgment. The judgment must lend itself to social, economic or political policy analysis even in routine operations. The exception covers both abuse and nonexercise of that discretion.
+
+**Proposition-level authority:** Justice Breyer’s Part I, unanimous.
+
+**Material application:** Under 21 U.S.C. §375(b) the Secretary may disseminate information upon judging that danger to health is imminent or consumers are grossly deceived. Identifying South Carolina in writing as then unassociated with the outbreak left FDA to weigh injury to unaffected growers against the risk that consumers might disregard the warning or mistake provisional information for assurance of safety.
+
+**Treatment of earlier authority:** *Berkovitz* excludes departures from a specific binding command. Under *Gaubert*, entrusted discretion presumptively rests on policy without proof of deliberation, subject to examination of the task’s nature. *Minns* Part I and *Wood* require that inquiry for each act or omission. The division in *Minns* on performance settled no general rule.
+
+##### Could the judge limit discovery on the adequacy and effect of the warning?
+
+**Holding:** Statutory coverage is reviewed independently, findings for clear error and discovery limits for abuse of discretion. The judge could refuse general merits discovery because evidence of confusion, effectiveness and crop losses could bear on negligence or damages without changing the character of FDA’s choices.
+
+**Proposition-level authority:** Justice Breyer’s Part II, unanimous.
+
+**Limits and questions not reached:** Seaside bore the waiver burden under circuit procedure. The Court did not decide a national allocation, the independent objection to treating the motion under Rule 12(b)(1) or the §2680(h) defense of interference with contract rights. The initial decision to warn was uncontested.
+
+##### Did the reporting and distribution assignments identify a separate lapse outside §2680(a)?
+
+**Holding:** The court must separately examine performance of any settled delivery task. Section 2680(a) covered these allegations because the asserted loss still depended on a different exercise of protected judgment about supplementing or correcting the warning.
+
+**Proposition-level authority:** Justice Breyer’s Part III, joined by Stone-Zsela, Kennedy, Thomas, Roberts, Kagan and Kruger.
+
+**Material application:** FDA issued the written list. Even a missed internal media report would have left the public response open. The industry fax provision directed distribution of information without fixing delivery of this list in the communication at issue. The absence of fax proof established neither a failed transmission nor an assigned message material to the loss.
+
+**Treatment of earlier authority:** *Indian Towing* recognizes that careless performance after undertaking a service may involve no policy judgment even without detailed instructions. *Olson* preserves comparison with private undertakings under local law. *Wood* distinguishes deficient performance from a demand for additional advice.
+
+##### Did the judge have to permit more discovery into the assigned tasks?
+
+**Holding:** The judge could end jurisdictional discovery because the protocols, warning and alleged omissions permitted examination of each assignment and the proposed inquiry identified no distinct settled transmission bearing on the loss. The volume already produced alone would not suffice.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, joined by Stone-Zsela, Kennedy, Thomas, Roberts, Kagan and Kruger.
+
+**Operative remedy or transition:** Affirm the Fourth Circuit. The jurisdictional dismissal of the remaining negligence count under Rule 12(b)(1) ends the action and leaves the disposition of the other counts intact. The vote was 9–0 on presentation, follow-up and general discovery, 7–2 on performance and further jurisdictional inquiry.
+
+**Treatment of earlier authority:** *Wood* requires materiality to jurisdiction. Under *Simmons v. Himmelreich*, dismissal solely under §2680(a) leaves a separate action against the responsible employee on the same subject free of the §2676 judgment bar. Ordinary issue preclusion may still apply to matters actually and necessarily decided.
+
+### Discretionary safety choices at a naval facility used for civilian training
+
+#### Wood v. United States
+
+**Docket or dockets:** Fourth Circuit No. 15-2106, reported below at 845 F.3d 123.
+**Decided:** January 10, 2018.
+
+##### How does the discretionary-function exception apply to separate omissions in civilian use of a military facility?
+
+**Holding:** Under 28 U.S.C. §§1346(b)(1) and 2680(a), examine each act or omission separately. A specific binding direction removes discretion to depart from it. Where choice remains, the United States retains immunity for the exercise or failure to exercise discretion susceptible by its nature to social, economic or political policy judgment, even if abused. Policy-conferred discretion carries a presumption of policy grounding without proof of actual deliberation.
+
+**Proposition-level authority:** Justice Breyer’s Part I, unanimous.
+
+**Material application:** No federal directive required the Navy to secure the top pad, add an inspection or give the warning. Under the 2012 provisions of 10 U.S.C. §§372, 373 and 376, civilian assistance had to accommodate military preparedness. Military location, the decision to permit access and the cost of care alone did not establish the required connection for particular omissions.
+
+**Treatment of earlier authority:** *Berkovitz* excludes specifically prescribed conduct from discretionary choice. *Gaubert* requires a policy connection even in operations. *Minns* Part I controls that inquiry, while its divided treatment of execution supplies no broader rule. *Indian Towing* distinguishes negligent performance of a settled safety undertaking.
+
+##### Did §2680(a) protect the decision whether to fasten the mats for a civilian jump?
+
+**Holding:** The Navy’s decision whether to provide a secured landing surface for civilian bailout drills alongside its different naval use involved protected judgments about training design and the facilities supplied to civilians.
+
+**Proposition-level authority:** Justice Breyer’s Part II.A, unanimous.
+
+**Material application:** The mats that separated beneath Wood provided unstable starting footing for boarding exercises and secondary protection for harnessed climbers. The claim identified no lapse in maintaining a secured landing surface the Navy had undertaken to provide.
+
+##### Did §2680(a) protect the choice whether to add a Navy inspection?
+
+**Holding:** Assigning inspection before civilian training to a qualified range safety officer made a further Navy suitability inspection a choice about the extent of direct federal oversight. The exception covered that choice.
+
+**Proposition-level authority:** Justice Breyer’s Part II.B, unanimous.
+
+**Treatment of earlier authority:** *Varig Airlines* recognizes the policy content of allocating safety checks. No careless performance of an assigned Navy inspection was at issue.
+
+##### Did §2680(a) also protect the omission of a warning that the mats could separate?
+
+**Holding:** The warning choice was protected because the risk turned on a departure from naval use and the qualified civilian officer both inspected the facility and supervised the exercise. Deciding which uses and hazards to anticipate and how far to supplement that assessment implicated the division of responsibility for civilian training.
+
+**Proposition-level authority:** Justice Breyer’s Part III, joined by Stone-Zsela, Kennedy, Thomas, Roberts, Kagan and Kruger.
+
+**Limits and questions not reached:** The officer’s supervisory role mattered independently of inspection. Greater Navy familiarity and low communication cost did not remove the policy choice. The record disclosed no failure to deliver a warning already undertaken.
+
+##### Did the judge have to reopen the judgment for discovery on permission to use the ship?
+
+**Holding:** Denying reopening under Civil Rule 59(e) was within the judge’s discretion because even assuming permission, it changed neither the equipment’s use nor the allocation of supervision material to statutory coverage. Permission might affect the Virginia duty of care without affecting jurisdiction.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, unanimous.
+
+**Material application:** Wood bore the burden under the circuit’s jurisdictional procedure. On independent review of coverage the Court assumed permission in her favor, distinguishing the intertwined jurisdictional and merits fact in the Fourth Circuit’s *Kerns* decision.
+
+**Operative remedy or transition:** Affirm dismissal under Rule 12(b)(1) on securing and inspection, 9–0, and warning, 7–2. Affirm denial of reopening, 9–0. The action against the United States ends without adjudication of negligence under Virginia law.
+
+**Treatment of earlier authority:** Under *Simmons v. Himmelreich*, dismissal solely under §2680(a) does not trigger §2676’s judgment bar against a separate action on the same subject against the responsible employee.
 
 ### Actual protected policy selection remains outside the FTCA waiver
 
