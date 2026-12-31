@@ -44565,7 +44565,7 @@ A consular officer or, where appropriate, the Customs and Border Protection Comm
 
 **Material application:** No additional imminent university transaction, affected member or operational loss supported wider relief. Administrative uniformity and changing relationships did not establish inseparable injury. There was no certified class.
 
-**Limits and questions not reached:** An order under Rule 65(d) must identify of the responsible State Department or Homeland Security officers, proceedings, provisions and necessary restraint. Preserve independent screening, other ineligibility grounds and final visa and admission decisions.
+**Limits and questions not reached:** An order under Rule 65(d) must identify the responsible State Department or Homeland Security officers, proceedings, provisions and necessary restraint. Preserve independent screening, other ineligibility grounds and final visa and admission decisions.
 
 **Treatment of earlier authority:** *Winter* and the June 2017 entry stays require a basis for each restraint. *Town of Chester* governs distinct demands for relief.
 

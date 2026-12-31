@@ -1,18 +1,18 @@
 # October Term 2017 close audit
 
-**One unresolved discrepancy prevents publication of the three trackers.** All 85 scheduled Court events are complete. No matter stopped. The discrepancy concerns the Court’s administrative setting at the opening of October Term 2018.
+**All 85 scheduled Court events are complete. No case stopped.** The coordinated close awaits two interim circuit allotments for the opening of October Term 2018.
 
-## Missing circuit allotments
+## Opening circuit allotments
 
-The October 1, 2018 roster correctly lists eight Justices and the vacancy on the Kennedy line. Eleven circuit assignments match the sitting Court. `STANDING_STATE.candidate.md`, lines 35, 47 and 49, identifies no interim Justice for the Eighth or Tenth Circuit.
+The October 1 roster has eight Justices and a vacancy on the Kennedy line. The September 21, 2015 order supplies eleven valid allotments. Justice Kennedy held the Eighth and Tenth Circuits until his retirement on July 31, 2018. Justice Gorsuch takes the oath on October 6. His allotment to both circuits takes effect October 19.
 
-The September 21, 2015 order allotted both circuits to Justice Kennedy. He retired July 31, 2018. Justice Gorsuch takes the judicial oath October 6, but the order allotting him both circuits takes effect October 19. Neither seat succession nor the oath transfers a circuit. The controlling dates and assignments appear in `foundation/COURT_COMPOSITION.md`, lines 195–215, 229–231, 314 and 337. None of the three admitted sources supplies an intervening allotment.
+The Composition register, operating rules 5 and 9–12, reserves circuit allotments to Chief Justice Stone-Zsela. Neither seat succession nor the oath transfers a circuit. The register and the three admitted sources identify no intervening allotment. Substitution on an individual application under Engine §10 does not confer an allotment.
 
-The candidate accurately describes the gap. Section 6 of `foundation/templates/STANDING_STATE_TEMPLATE.md`, line 101, requires a valid allotted Justice for every circuit at opening. Section 7 requires the trackers to publish together. Validation needs authority identifying the interim Justice for each circuit and the effective dates covering October 1 through October 18. The October 19 order cannot supply that authority for an earlier date. This issue affects no OT2017 adjudication.
+**Blocker.** Sections 6 and 7 of the Standing State template require a valid Justice for every circuit at opening before the three trackers can be published together. The missing authority is the Chief Justice’s designation of the Justice for each of the Eighth and Tenth Circuits covering October 1 through October 18, 2018. This affects no OT2017 adjudication.
 
 ## Inventory, chronology and public text
 
-The term checker completed without errors. Its seven warnings all concern statutory citations embedded in existing heading fragments. Each resolves to its intended heading, one in Holdings and six in Standards and Tests. None is a commit citation. The checker made an internal read-only history query. The audit relies on the text and targets of the references. Independent history verification remains with the operator.
+The term checker found no errors in the checks run with history lookup disabled. All seven strings flagged as possible commit references are statutory citations in heading links. The link in Holdings and the six in Standards and Tests resolve to the intended headings. History verification remains with the operator.
 
 The 85 inventory rows match the manifest, Decision Records, Render Inputs, published chronology tables and decision entries by caption, docket and effective date. The seven chunks contain 8, 14, 12, 14, 11, 12 and 14 events on 37 dates. The ledger and continuity note cover all 88 Records in effective-date order. The three additional dates are the March 23 enactment, March 30 replacement process and motion, and April 3 response in the Microsoft chronology. The response establishes no exact service date.
 
@@ -20,7 +20,13 @@ The March 5 and May 29 groups each share the law entering that day across chunk 
 
 ## Judicial review
 
-The vote and join review covered 149 compact judgments or grouped component rows in the seven renders. Eighty-two events had nine participants. Kagan did not participate in the decisions in *Rubin* and *Jennings*, and Kennedy did not participate in *Washington*. All had a quorum. The review distinguished opposition, deferral, conditional agreement and agreement in judgment alone. The opinion tables account for 73 signed leads, 12 unsigned dispositions, 106 separate writings and one dissent without opinion. The signed-lead recount agrees with the assignment statements.
+The vote and join review covered 149 compact judgments or grouped component rows in the seven renders. Eighty-two events had nine participants. Kagan did not participate in the decisions in *Rubin* and *Jennings*, and Kennedy did not participate in *Washington*. All had a quorum. The review distinguished opposition, deferral, conditional agreement and agreement in judgment alone. The opinion tables account for 73 signed leads, 12 unsigned dispositions, 106 separate writings and one dissent without opinion.
+
+### Accepted leftover barred from resolution
+
+The totals stated before each opinion assignment in the Decision Records and the balance they imply under Engine §8 remain outside the review. No recount or edit of those statements is permitted in the Records, Render Inputs or published entries. All assignments stand. This finding does not prevent the close commit.
+
+### Authority and departures
 
 The Records support the authority, limits, precedent treatment and mandates reflected in the candidates. In particular, the review traced the distinct coalitions in *Murphy v. NCAA*, *Wollschlaeger*, *Gill* and *Currier*. It checked the limits of common reasoning in *Masterpiece Cakeshop* and *Trump v. Hawaii* separately from support for the judgments. Neither unresolved question acquired a rule by combining incompatible positions. The renders and continuity note preserve the material distinctions and separate positions.
 
@@ -34,6 +40,6 @@ The 23 prospective Holdings volumes reproduce the continuous candidate. Internal
 
 The standing practice continues unchanged. The docket contains 12 unscheduled opening matters, two continuing original actions, the separate *Wilson* petition in No. 17-5562 and 32 OT2018 inventory grants. All 47 have distinct docket entries. The two *Hernandez v. Sessions* matters involve different circuits and dockets. Lower-court proceedings on remand add no pending Court matter.
 
-**Nonblocking copy issue.** In `HOLDINGS.candidate.md`, line 44568, an extra “of” follows “must identify” in the Rule 65(d) paragraph. The responsible officials and scope remain clear from the sentence and the *Hawaii* Record, No. 17-965, line 94.
+In *Trump v. Hawaii*, No. 17-965, the Rule 65(d) paragraph in Holdings identifies the officers, proceedings, provisions and restraint required by Part IV of Justice Kagan’s opinion. The paragraph preserves independent screening, other grounds of ineligibility and final decisions on visas and admission.
 
 READY FOR CLOSE COMMIT: NO
