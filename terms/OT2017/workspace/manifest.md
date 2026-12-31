@@ -175,3 +175,9 @@ The following checks accompany the completed events. Use only rules and procedur
 - **Rows 82–85 · checked.** *Florida* concerns practical benefit despite an absent federal operator. *Texas* involved the Compact and federal intervention. *Sause* used *Wesby* and *Kisela* for method only, with warning fixed at November 22, 2013. In *Sexton*, *Wilson* supplies no earlier reasons to attribute. *Abbott* decided direct review alone. Its order requirement is met in *Covington*. The June 26 submission leaves the prior burden and both mandates in force.
 
 Check any reported intervening order or change of law under Engine §§1–3 before relying on it. A scheduling reference alone admits no source and enters no separate Court action.
+
+## Circuit allotments at the October Term 2018 opening
+
+This order takes effect outside the 85-event Court calendar.
+
+- [2018-10-01 · Interim allotment of the Eighth and Tenth Circuits](../records/interim-circuit-allotments_admitted-institutional-event_2018-10-01.md) — Chief Justice Stone-Zsela assigned the Eighth and Tenth Circuits to himself for October 1 through October 18, 2018.
