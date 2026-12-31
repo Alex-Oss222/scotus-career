@@ -1,13 +1,13 @@
 # OT2017 Full-Term Event Manifest
 
-The [case index](../case-list.md) schedules **85 MERITS events (48 completed, 37 open)** on 37 dates from 2017-10-24 through 2018-06-28. The seven chunks contain 8, 14, 12, 14, 11, 12 and 14 events. The No. column preserves inventory order. Consolidated matters count once. Every matter is properly before the Court at its scheduled event regardless of the date below.
+The [case index](../case-list.md) schedules **85 MERITS events (59 completed, 26 open)** on 37 dates from 2017-10-24 through 2018-06-28. The seven chunks contain 8, 14, 12, 14, 11, 12 and 14 events. The No. column preserves inventory order. Consolidated matters count once. Every matter is properly before the Court at its scheduled event regardless of the date below.
 
 All twelve captions ending in “ +” are included as granted matters under [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up). Each retains the lower court’s docket and the assigned event date. Reporter citations identify the judgments below. The two original proceedings remain MERITS events. Event types are scheduling labels only. They prescribe no form, participation, vote or result. A per curiam label carries no historical division.
 
 Each event takes the law effective immediately before its event date. Apply earlier effective Records in date order. All rows with the same date share one entering baseline, even across chunks. Combine their effects only for later dates unless an express dependency establishes a sequence. Row order alone creates none.
 
 - **2018-03-05, chunks 2 and 3.** Applied the same pre-March 5 baseline for rows 22–23, *Texas* and *U.S. Bank*.
-- **2018-05-29, chunks 4 and 5.** Hold the same pre-May 29 baseline for rows 47–49, *Collins*, *Lagos* and *SEC v. Collyard*.
+- **2018-05-29, chunks 4 and 5.** Applied the same pre-May 29 baseline for rows 47–49, *Collins*, *Lagos* and *SEC v. Collyard*.
 
 ## Scheduled inventory
 
@@ -61,17 +61,17 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2018-05-21 | OT_2017CHUNK4 | Ramirez v. Brown + | 14-35633 | MERITS | Merits decision | Completed: ramirez-v-brown_merits_2018-05-21.md | 46 | Immigration, temporary protection and adjustment eligibility | Granted for merits review |
 | 2018-05-29 | OT_2017CHUNK4 | Collins v. Virginia | 16-1027 | MERITS | Merits decision | Completed: collins-v-virginia_merits_2018-05-29.md | 47 | Fourth Amendment, vehicle searches within residential curtilage | After argument |
 | 2018-05-29 | OT_2017CHUNK4 | Lagos v. United States | 16-1519 | MERITS | Merits decision | Completed: lagos-v-united-states_merits_2018-05-29.md | 48 | Restitution, private investigations and bankruptcy expenses | After argument |
-| 2018-05-29 | OT_2017CHUNK5 | SEC v. Collyard + | 16-1405 | MERITS | Merits decision | Open | 49 | Securities enforcement, preventive injunctions and limitations | Granted for merits review |
-| 2018-06-04 | OT_2017CHUNK5 | Lamar, Archer & Cofrin, LLP v. Appling | 16-1215 | MERITS | Merits decision | Open | 50 | Bankruptcy, oral statements about a debtor’s single asset | After argument |
-| 2018-06-04 | OT_2017CHUNK5 | Hughes v. United States | 17-155 | MERITS | Merits decision | Open | 51 | Sentencing, fixed plea terms and retroactive range reductions | After argument |
-| 2018-06-04 | OT_2017CHUNK5 | Koons v. United States | 17-5716 | MERITS | Merits decision | Open | 52 | Sentencing, substantial assistance below mandatory minimum terms | After argument |
-| 2018-06-04 | OT_2017CHUNK5 | Masterpiece Cakeshop, Ltd. v. Colorado Civil Rights Commission | 16-111 | MERITS | Merits decision | Open | 53 | First Amendment, wedding services and religious neutrality | After argument |
-| 2018-06-04 | OT_2017CHUNK5 | Azar v. Garza | 17-654 | MERITS | Per curiam decision on the papers | Open | 54 | Federal courts, mootness and vacatur of interim relief | On the papers |
-| 2018-06-07 | OT_2017CHUNK5 | Fratello v. Archdiocese of New York + | 16-1271 | MERITS | Merits decision | Open | 55 | Religion and employment, a lay principal’s ministerial responsibilities | Granted for merits review |
-| 2018-06-11 | OT_2017CHUNK5 | Sveen v. Melin | 16-1432 | MERITS | Merits decision | Open | 56 | Contracts Clause, divorce and preexisting insurance designations | After argument |
-| 2018-06-11 | OT_2017CHUNK5 | Husted v. A. Philip Randolph Institute | 16-980 | MERITS | Merits decision | Open | 57 | Election law, inactivity as a voter-address confirmation trigger | After argument |
-| 2018-06-11 | OT_2017CHUNK5 | China Agritech, Inc. v. Resh | 17-432 | MERITS | Merits decision | Open | 58 | Civil procedure, limitations and successive class complaints | After argument |
-| 2018-06-11 | OT_2017CHUNK5 | Washington v. United States | 17-269 | MERITS | Per curiam decision after merits submission | Open | 59 | Federal Indian law, treaty fisheries and state culvert remediation | After argument |
+| 2018-05-29 | OT_2017CHUNK5 | SEC v. Collyard + | 16-1405 | MERITS | Merits decision | Completed: sec-v-collyard_merits_2018-05-29.md | 49 | Securities enforcement, preventive injunctions and limitations | Granted for merits review |
+| 2018-06-04 | OT_2017CHUNK5 | Lamar, Archer & Cofrin, LLP v. Appling | 16-1215 | MERITS | Merits decision | Completed: lamar-archer-cofrin-llp-v-appling_merits_2018-06-04.md | 50 | Bankruptcy, oral statements about a debtor’s single asset | After argument |
+| 2018-06-04 | OT_2017CHUNK5 | Hughes v. United States | 17-155 | MERITS | Merits decision | Completed: hughes-v-united-states_merits_2018-06-04.md | 51 | Sentencing, fixed plea terms and retroactive range reductions | After argument |
+| 2018-06-04 | OT_2017CHUNK5 | Koons v. United States | 17-5716 | MERITS | Merits decision | Completed: koons-v-united-states_merits_2018-06-04.md | 52 | Sentencing, substantial assistance below mandatory minimum terms | After argument |
+| 2018-06-04 | OT_2017CHUNK5 | Masterpiece Cakeshop, Ltd. v. Colorado Civil Rights Commission | 16-111 | MERITS | Merits decision | Completed: masterpiece-cakeshop-ltd-v-colorado-civil-rights-commission_merits_2018-06-04.md | 53 | First Amendment, wedding services and religious neutrality | After argument |
+| 2018-06-04 | OT_2017CHUNK5 | Azar v. Garza | 17-654 | MERITS | Per curiam decision on the papers | Completed: azar-v-garza_summary-disposition_2018-06-04.md | 54 | Federal courts, mootness and vacatur of interim relief | On the papers |
+| 2018-06-07 | OT_2017CHUNK5 | Fratello v. Archdiocese of New York + | 16-1271 | MERITS | Merits decision | Completed: fratello-v-archdiocese-of-new-york_merits_2018-06-07.md | 55 | Religion and employment, a lay principal’s ministerial responsibilities | Granted for merits review |
+| 2018-06-11 | OT_2017CHUNK5 | Sveen v. Melin | 16-1432 | MERITS | Merits decision | Completed: sveen-v-melin_merits_2018-06-11.md | 56 | Contracts Clause, divorce and preexisting insurance designations | After argument |
+| 2018-06-11 | OT_2017CHUNK5 | Husted v. A. Philip Randolph Institute | 16-980 | MERITS | Merits decision | Completed: husted-v-a-philip-randolph-institute_merits_2018-06-11.md | 57 | Election law, inactivity as a voter-address confirmation trigger | After argument |
+| 2018-06-11 | OT_2017CHUNK5 | China Agritech, Inc. v. Resh | 17-432 | MERITS | Merits decision | Completed: china-agritech-inc-v-resh_merits_2018-06-11.md | 58 | Civil procedure, limitations and successive class complaints | After argument |
+| 2018-06-11 | OT_2017CHUNK5 | Washington v. United States | 17-269 | MERITS | Per curiam decision after merits submission | Completed: washington-v-united-states_merits_2018-06-11.md | 59 | Federal Indian law, treaty fisheries and state culvert remediation | After argument |
 | 2018-06-14 | OT_2017CHUNK6 | Animal Science Products, Inc. v. Hebei Welcome Pharmaceutical Co. | 16-1220 | MERITS | Merits decision | Open | 60 | Civil procedure, foreign sovereign submissions on domestic law | After argument |
 | 2018-06-14 | OT_2017CHUNK6 | Minnesota Voters Alliance v. Mansky | 16-1435 | MERITS | Merits decision | Open | 61 | Political speech, apparel inside polling places | After argument |
 | 2018-06-14 | OT_2017CHUNK6 | Graham v. R.J. Reynolds Tobacco Co. + | 13-14590 | MERITS | Merits decision | Open | 62 | Products liability, tobacco legislation and preemption of class findings | Granted for merits review |
@@ -145,10 +145,10 @@ These twelve matters remain open outside the 85 scheduled events. No OT2017 even
 Under Engine §6, establish participation at argument or submission and again at decision. Check quorum and the applicable threshold. All nine participated at both milestones in rows 1–8. The [participation table](../freeze/OT_2017CHUNK1_PREFLIGHT.md) records the checks. Where the neutral field identifies no issue, use the seated roster. A note about a person outside that roster has no effect.
 
 - **Rows 35–48 · checked.** All nine qualify at both milestones, including full submission in *Larios-Reyes* and *Ramirez*. The participation note in *Dahda* concerns a person outside this Court. No withdrawal or vacancy. See the [participation evidence](../freeze/OT_2017CHUNK4_PARTICIPATION.md).
-- **Remaining 37 matters.** Apply the Part II screen for Justice Kruger’s prior representative work in neutral preflight at Run.
+- **Remaining 26 matters.** Apply the Part II screen for Justice Kruger’s prior representative work in neutral preflight at Run.
 - **Rows 23–34 · checked.** All nine sat at each submission, argument, reargument and decision. During Justice Kruger’s California service *Cyan* was before the San Francisco Superior Court. The original writ and state high court petition followed her federal appointment. No prior participation is established. See the [participation record](../freeze/OT_2017CHUNK3_PARTICIPATION.md).
 - **Rows 9–22 · checked.** All nine participated at both stages except Justice Kagan. She took no part in *Rubin*. She participated at argument and reargument in *Jennings* and withdrew on November 10, 2017, before judgment. The [participation evidence](../freeze/OT_2017CHUNK2_PARTICIPATION.md) supplies the public basis and earlier-service checks. No change to the seated Court or circuit assignments.
-- **Row 59 · Justice Kennedy.** Check *Washington v. United States* (17-269). The neutral field identifies a historical withdrawal in the clerk’s March 23, 2018 letter.
+- **Rows 49–59 · checked.** All nine participated at submission or argument and decision in rows 49–58. In No. 17-269 Kennedy withdrew on March 23 because he had adjudicated an earlier phase on the Ninth Circuit. Eight participated on April 18 and June 11. Five votes were required throughout. See the [participation evidence](../freeze/OT_2017CHUNK5_PARTICIPATION.md).
 
 Future participation checks remain open. Infer no withdrawal or reason from a flag.
 
@@ -162,7 +162,8 @@ Reconcile these flags at Run in date order. Use only rules and procedural change
 - **Rows 33–34 · checked.** *Kernan*, *Dunn* and *Tharpe* preserve the attribution rules relevant in *Wilson*. Keep No. 17-5562 separate. *Microsoft* concerns process replaced following the March 23 enactment. Compare the outstanding production obligation in *In re United States*.
 - **Rows 35–36 · checked.** Both patent decisions used the April 23 baseline. The Office forum survived review. The content of a final decision presents an independent issue.
 - **Rows 38, 45–47 · checked.** *Dimaya* addresses a distinct residual clause. *Patchak* concerns a special jurisdictional statute. *Jennings* concerns custody. *Byrd* addresses personal privacy in a car, distinct from entry onto residential premises in *Collins*.
-- **Rows 51–52, 54–55.** *Hughes* and *Koons* share June 4. Keep agreed terms distinct from statutory minima and assistance departures. Check *Microsoft* and *Sanchez-Gomez* for mootness and vacatur in *Azar*. Distinguish public sales in *Masterpiece Cakeshop* from religious leadership in *Fratello*.
+- **Rows 49–59 · checked.** The five June 4 cases share the May 29 baseline. *Hughes* and *Koons* treat distinct sentencing records. *Azar* addresses access for an individual in light of *Microsoft* and *Sanchez-Gomez*. *Fratello* concerns religious leadership, distinct from enforcement of a public-sales law. The four June 11 matters enter together after *Fratello*.
+- **Rows 61 and 64.** For *Mansky* distinguish expression at the polls from the registration procedure in *Husted*. In *Chavez-Meza* check the scope of modification proceedings against *Hughes* and *Koons*.
 - **Rows 66–67 · June 18.** Check the district court’s stay in *Benisek* tied to *Gill*. Preserve the common baseline and distinguish the statewide decree from interim relief for one district. Verify the election timetable.
 - **Rows 74 and 76.** Check the May 7 Federal Circuit action on four claims against the undivided *WesternGeco* award. For *Abbott*, review *Gill* and *Benisek* within their respective claims and postures. Neither supplies an assumed classification of the Texas orders.
 - **Rows 78–80.** For *Hernandez*, check *Jennings* on reviewability, §1252(f)(1) and class relief. Distinguish detention duration from bond conditions. For *NIFLA*, check whether any *Wollschlaeger* rule on clinical inquiries reaches compelled notices. For No. 17-965, distinguish row 1 and the domestic adjudicator-neutrality issue in *Masterpiece Cakeshop*.
