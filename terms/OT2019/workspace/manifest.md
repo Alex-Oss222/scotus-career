@@ -91,21 +91,21 @@ All rows have category MERITS. The event types are scheduling labels only. They 
 | 2020-06-29 | OT_2019CHUNK6 | State v. Arlene’s Flowers, Inc. + | 91615-2 | MERITS | Merits decision | Completed: State-v-Arlenes-Flowers_merits_2020-06-29.md | 79 | First Amendment · Wedding flowers |
 | 2020-06-30 | OT_2019CHUNK6 | Espinoza v. Montana Department of Revenue | 18-1195 | MERITS | Merits decision | Completed: Espinoza-v-Montana-Department-of-Revenue_merits_2020-06-30.md | 80 | First Amendment · Free exercise |
 | 2020-06-30 | OT_2019CHUNK6 | Patent and Trademark Office v. Booking.com B.V. | 19-46 | MERITS | Merits decision | Completed: PTO-v-Booking-com_merits_2020-06-30.md | 81 | Trademarks · Generic terms |
-| 2020-06-30 | OT_2019CHUNK7 | Arizona Libertarian Party v. Hobbs + | 17-16491 | MERITS | Merits decision | Open | 82 | Election law · Primary ballot access |
-| 2020-07-06 | OT_2019CHUNK7 | Chiafalo v. Washington | 19-465 | MERITS | Merits decision | Open | 83 | Election law · Presidential electors |
-| 2020-07-06 | OT_2019CHUNK7 | Barr v. American Association of Political Consultants, Inc. | 19-631 | MERITS | Merits decision | Open | 84 | First Amendment · Automated calls |
-| 2020-07-06 | OT_2019CHUNK7 | Colorado Department of State v. Baca | 19-518 | MERITS | Per curiam decision after merits submission | Open | 85 | Election law · Presidential electors |
-| 2020-07-06 | OT_2019CHUNK7 | Northeastern Pennsylvania Freethought Society v. County of Lackawanna Transit System + | 18-2743 | MERITS | Merits decision | Open | 86 | First Amendment · Transit advertising |
-| 2020-07-06 | OT_2019CHUNK7 | Inclusive Communities Project, Inc. v. Lincoln Property Co. + | 17-10943 | MERITS | Merits decision | Open | 87 | Fair housing · Voucher exclusions |
-| 2020-07-08 | OT_2019CHUNK7 | Little Sisters of the Poor Saints Peter and Paul Home v. Pennsylvania / Trump v. Pennsylvania | 19-431; 19-454 | MERITS | Merits decision | Open | 88 | Administrative law · Religious exemptions |
-| 2020-07-08 | OT_2019CHUNK7 | Our Lady of Guadalupe School v. Morrissey-Berru / St. James School v. Biel | 19-267; 19-348 | MERITS | Merits decision | Open | 89 | First Amendment · Religious schools |
-| 2020-07-08 | OT_2019CHUNK7 | Davis v. Guam + | 17-15719 | MERITS | Merits decision | Open | 90 | Election law · Ancestry and voting |
-| 2020-07-09 | OT_2019CHUNK7 | Trump v. Vance | 19-635 | MERITS | Merits decision | Open | 91 | Presidential authority · Criminal subpoenas |
-| 2020-07-09 | OT_2019CHUNK7 | Trump v. Mazars USA, LLP / Trump v. Deutsche Bank AG | 19-715; 19-760 | MERITS | Merits decision | Open | 92 | Separation of powers · Congress |
-| 2020-07-09 | OT_2019CHUNK7 | McGirt v. Oklahoma | 18-9526 | MERITS | Merits decision | Open | 93 | Federal Indian law · Criminal jurisdiction |
-| 2020-07-09 | OT_2019CHUNK7 | Sharp v. Murphy | 17-1107 | MERITS | Per curiam decision after merits submission | Open | 94 | Federal Indian law · Federal habeas |
-| 2020-07-09 | OT_2019CHUNK7 | Ermold v. Davis + | 17-6119; 17-6233 | MERITS | Merits decision | Open | 95 | Civil rights · Qualified immunity |
-| 2020-07-14 | OT_2019CHUNK7 | Barr v. Lee | 20A8 | MERITS | Emergency application for stay or vacatur | Open | 96 | Capital punishment · Execution protocol |
+| 2020-06-30 | OT_2019CHUNK7 | Arizona Libertarian Party v. Hobbs + | 17-16491 | MERITS | Merits decision | Completed: Arizona-Libertarian-Party-v-Hobbs_merits_2020-06-30.md | 82 | Election law · Primary ballot access |
+| 2020-07-06 | OT_2019CHUNK7 | Chiafalo v. Washington | 19-465 | MERITS | Merits decision | Completed: Chiafalo-v-Washington_merits_2020-07-06.md | 83 | Election law · Presidential electors |
+| 2020-07-06 | OT_2019CHUNK7 | Barr v. American Association of Political Consultants, Inc. | 19-631 | MERITS | Merits decision | Completed: Barr-v-American-Association-of-Political-Consultants_merits_2020-07-06.md | 84 | First Amendment · Automated calls |
+| 2020-07-06 | OT_2019CHUNK7 | Colorado Department of State v. Baca | 19-518 | MERITS | Per curiam decision after merits submission | Completed: Colorado-Department-of-State-v-Baca_merits_2020-07-06.md | 85 | Election law · Presidential electors |
+| 2020-07-06 | OT_2019CHUNK7 | Northeastern Pennsylvania Freethought Society v. County of Lackawanna Transit System + | 18-2743 | MERITS | Merits decision | Completed: Freethought-Society-v-Lackawanna-Transit-System_merits_2020-07-06.md | 86 | First Amendment · Transit advertising |
+| 2020-07-06 | OT_2019CHUNK7 | Inclusive Communities Project, Inc. v. Lincoln Property Co. + | 17-10943 | MERITS | Merits decision | Completed: Inclusive-Communities-Project-v-Lincoln-Property_merits_2020-07-06.md | 87 | Fair housing · Voucher exclusions |
+| 2020-07-08 | OT_2019CHUNK7 | Little Sisters of the Poor Saints Peter and Paul Home v. Pennsylvania / Trump v. Pennsylvania | 19-431; 19-454 | MERITS | Merits decision | Completed: Little-Sisters-and-Trump-v-Pennsylvania_merits_2020-07-08.md | 88 | Administrative law · Religious exemptions |
+| 2020-07-08 | OT_2019CHUNK7 | Our Lady of Guadalupe School v. Morrissey-Berru / St. James School v. Biel | 19-267; 19-348 | MERITS | Merits decision | Completed: Our-Lady-of-Guadalupe-and-St-James_merits_2020-07-08.md | 89 | First Amendment · Religious schools |
+| 2020-07-08 | OT_2019CHUNK7 | Davis v. Guam + | 17-15719 | MERITS | Merits decision | Completed: Davis-v-Guam_merits_2020-07-08.md | 90 | Election law · Ancestry and voting |
+| 2020-07-09 | OT_2019CHUNK7 | Trump v. Vance | 19-635 | MERITS | Merits decision | Completed: Trump-v-Vance_merits_2020-07-09.md | 91 | Presidential authority · Criminal subpoenas |
+| 2020-07-09 | OT_2019CHUNK7 | Trump v. Mazars USA, LLP / Trump v. Deutsche Bank AG | 19-715; 19-760 | MERITS | Merits decision | Completed: Trump-v-Mazars-and-Deutsche-Bank_merits_2020-07-09.md | 92 | Separation of powers · Congress |
+| 2020-07-09 | OT_2019CHUNK7 | McGirt v. Oklahoma | 18-9526 | MERITS | Merits decision | Completed: McGirt-v-Oklahoma_merits_2020-07-09.md | 93 | Federal Indian law · Criminal jurisdiction |
+| 2020-07-09 | OT_2019CHUNK7 | Sharp v. Murphy | 17-1107 | MERITS | Per curiam decision after merits submission | Completed: Sharp-v-Murphy_merits_2020-07-09.md | 94 | Federal Indian law · Federal habeas |
+| 2020-07-09 | OT_2019CHUNK7 | Ermold v. Davis + | 17-6119; 17-6233 | MERITS | Merits decision | Completed: Ermold-v-Davis_merits_2020-07-09.md | 95 | Civil rights · Qualified immunity |
+| 2020-07-14 | OT_2019CHUNK7 | Barr v. Lee | 20A8 | MERITS | Emergency application for stay or vacatur | Completed: Barr-v-Lee_application_2020-07-14.md | 96 | Capital punishment · Execution protocol |
 
 ## Standing State carryovers
 

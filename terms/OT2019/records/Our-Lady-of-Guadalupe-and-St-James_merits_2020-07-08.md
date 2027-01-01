@@ -1,0 +1,189 @@
+**Case and dockets:** Our Lady of Guadalupe School v. Morrissey-Berru / St. James School v. Biel, 19-267; 19-348
+**Event and date:** Merits decision · October Term 2019 · 2020-07-08
+**Result:** Reverse and remand for restoration of summary judgment for Our Lady on both age claims, 9–0, and for St. James on the disability claim, 6–3.
+**Version / lineage:** Original decision.
+
+## Decision kernel
+
+### Event, participation and continuity
+
+The calendar supplies the decision date. The participation screen supplies the argument or submission milestone. At argument on May 11, 2020 and at decision on 2020-07-08, the participants were Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch. Nine on both. Original federal complaints in the Central District of California, December 19, 2016 and June 5, 2015 respectively (joint appendix 5, 211, complaint entries, and 911 F.3d 603). Only Biel overlaps Kruger’s January 5 to September 21, 2015 California Supreme Court service. Neither a state-court stage nor any judicial or representative involvement by Kruger is shown. The separate records require independent findings on entrustment and exercise under Rule 56, including the limited handbook proof and student-led prayer in Biel. Six for a quorum, five for decision. The participation findings and source details in OT_2019CHUNK7_PARTICIPATION.md and the preflight addendum are incorporated for this matter.
+
+The bounded public sections below are the operative record of the questions, prior judgment, public action, votes, writings, controlling law, current force, relief and next stage. Holdings supplies the controlling text in full. The separate positions read with the opinion table are the published noncontrolling positions as of this decision. The judgment and directions below define the procedural change. No institutional change or separate admission accompanies it.
+
+### Law entering the event
+
+Read the named case in OT_2019CHUNK7_NEUTRAL.md §B with the corrections and exact register provisions in OT_2019CHUNK7_PREFLIGHT.md and the source passages in entering-law/OT_2019CHUNK7.md. The earlier writings appendix to the addendum, freeze/OT_2019CHUNK7_PRIOR_SOURCES.md, supplies the named public positions at their actual scope. Limits paragraphs carry any operative requirements they state.
+
+- Hosanna-Tabor Evangelical Lutheran Church and School v. EEOC (first-amendment.md, “Ministerial office and dismissal of a religious-school teacher”) permits contextual evidence and reserves whether teaching duties alone suffice. Fratello v. Archdiocese of New York (same file, “Ministerial office and nonrenewal”; federal-courts.md, “Decision of the defense”) recognizes delegation and exercise of religious authority without formal credentials and requires proof beyond genuine dispute.
+
+Read Hosanna-Tabor and Fratello across both volumes. Acevedo on February 24 addresses removal and legal identity. Espinoza on June 30 addresses public support and instruction. Neither answers proof of the employee’s entrusted role. Compare the teaching, formation and leadership evidence in the two records under independent Rule 56 review.
+
+The July 6 decisions are now effective. Distinguish elector duties from access to a territorial plebiscite, advertising exclusions from control over a church’s personnel, and the remedy for a statutory speech preference from the statutory authority and injunction issues concerning the regulations. Each July 8 case draws on the same pre-release law.
+
+### Chief Justice and final compatibility
+
+Approved Section II, OT_2019CHUNK7_STONE.md, Our Lady of Guadalupe School v. Morrissey-Berru / St. James School v. Biel. Revalidated against the actual questions, record, law and available relief.
+
+**Compatibility.** The Chief’s approved split remains apt to the two records and the single question. *Fratello* established delegated and exercised responsibility in a principal’s combined role. It left the sufficiency of a teacher’s classroom duties open. Neither *Espinoza* nor any intervening jurisdictional decision settles that issue. Stone-Zsela joins Roberts on the defense, independent review and the two Our Lady claims. On St. James he joins Sotomayor’s partial dissent in full, including its limited remand and its rejection of both automatic deference and a fixed additional credential. His factual limits concerning student prayers and the handbook are preserved. No conditional change, additional ground or fallback.
+
+Thomas and Gorsuch can join Roberts throughout because proof of sustained personal teaching suffices at St. James and the Court neither values doctrine nor insists on conventional clerical forms. Their concurrence defers to a sincere religious judgment about an identified and demonstrated office. It does not dispense with evidence of assignment and performance or convert a litigation label into proof. That formulation carries Gorsuch’s supported assent, without ascribing to him a broader view. Breyer and Kagan join both applications because religious responsibility can be established despite substantial secular duties. Kruger accepts the distinction between authority to teach and authority to design the course. The finding for St. James rests on the first as both assigned and exercised, without relying on disputed additional duties. Ginsburg and Sotomayor join the contextual rule and Our Lady on actual responsibility for teaching and worship. Like Stone-Zsela, they find another reasonable inference open on the narrower record. The Court’s reliance on who actually teaches the prescribed faith answers that objection but does not secure their assent. The difference concerns sufficiency at summary judgment, not a categorical bar to the defense or a conclusion about discrimination. Each part of Roberts’s opinion commands at least six direct votes.
+
+### Sources and validation
+
+Research cutoff 2020-07-08, before disposition. Section I.A and the following sources supply the record facts, procedural posture and party positions. The neutral alternatives and the judgments about compatibility are inferences. The scheduled event supplies review. Governing law comes from the identified registers, earlier effective decisions and the law applicable on that date.
+
+Morrissey-Berru v. Our Lady of Guadalupe School, 769 F. App’x 460 (9th Cir. 2019), disposition and reserved limitations issue; Biel v. St. James School, 911 F.3d 603 (9th Cir. 2018), panel opinion, n. 1 on handbook uncertainty, and Fisher dissent. Employment agreements, faculty handbooks and testimony reproduced in the joint appendices. ADEA and ADA selection-related claims.
+
+Durable entry for 2020-07-08 in records/Our-Lady-of-Guadalupe-and-St-James_merits_2020-07-08.md. See freeze/OT_2019CHUNK7_VALIDATION.md for the status of the individual checks, including the final projections. The chronology and participation evidence is retained with the neutral packet.
+
+## Audit annex
+
+### Independent commitments
+
+**Significance:** Landmark potential. Whether regular teaching of the faith itself can establish ministerial office determines the reach of a constitutional defense to civil rights claims throughout religious education.
+
+May 11 argument and July 8 decision, nine participating on each petition, quorum six, five to decide. Both federal claims are substantial. Biel’s estate continues the action. All eight Associates reach the merits on review of the Ninth Circuit, separately and de novo on each school’s motion under Rule 56. The following common conclusions are part of each commitment. Under *Young*, *Hosanna-Tabor* and both holdings in *Fratello*, the school must show actual entrustment and exercise of responsibility for teaching or leading in its faith beyond genuine factual dispute, with reasonable inferences for the teacher. A school’s affiliation, attendance at devotions and ordinary secular duties will not do. Both Religion Clauses protect selection. When the defense succeeds, judgment goes to the school on the merits on all selection-dependent claims, including damages and reinstatement, without testing the religious explanation for pretext. General employment rules can still govern conduct independent of that choice.
+
+All eight reverse in 19-267 and remand for restoration of summary judgment. Morrissey-Berru’s integration of Catholic teaching, regular religion instruction, daily prayer leadership, planning of liturgy for monthly Mass and direction of the Easter performance together demonstrate personal responsibility for pupils’ faith and worship. A demand for commission, theological preparation, self-description or power to settle doctrine would elevate the evidence in *Hosanna-Tabor* over its point and contradict *Fratello*. Even a largely secular job can include this office. Both age-based challenges to her demotion and nonrenewal depend on selection. That independent ground makes the reserved demotion limitations issue immaterial.
+
+In 19-348, reversal means remand for restoration of summary judgment against the disability claim arising from nonrenewal after the request for cancer-treatment leave. Affirmance means return for proceedings on the defense and, if necessary, the claim, with no inference of discrimination. Neither route credits contested handbook practices, attributes prayer leadership to Biel, or treats maintaining order at Mass as religious leadership. The dispute is whether actual, assigned Catholic instruction of the pupils for about half an hour four days each week itself shows religious formation beyond reasonable dispute. *Hosanna-Tabor* expressly left the sufficiency of teaching duties open. *Fratello* supplies a sufficient combination, without prescribing one.
+
+- **Thomas.** Reverse both. His concurrences in *Hosanna-Tabor* and *Fratello* support an additional sufficient route, deference to a religious body’s sincere identification of its ministers, lest unfamiliar communities be forced to adopt recognizable clergy structures. Would state this separately while joining an opinion finding entrusted and exercised formation in each record. The actual charge to teach the faith shows more than a label even at St. James. A school may retain control over the lessons without surrendering control of its choice of instructor. Rejects an indispensable worship or discretionary leadership element.
+- **Ginsburg.** Reverse Our Lady, affirm in Biel. Her agreement in *Young*, *Hosanna-Tabor* and *Fratello* protects identifiable offices against civil choice even on secular proof. The evidence of personal charge of prayer and liturgy in 19-267 supplies that connection independently of credentials. At St. James the repeated lessons support an inference of office, but a factfinder could also see a classroom teacher delivering prescribed material under others’ authority. The thin proof of the handbook’s operation and pupil leadership leave that inference available. Would join a partial dissent insisting upon proof of a formative charge, without requiring ordination or a fixed set of duties.
+- **Breyer.** Reverse both. His joins in *Young*, *Hosanna-Tabor* and *Fratello* protect the actual choice of those through whom the community practices its religion. Treating instruction as incidental because it occupies only a fraction of the week misses the significance of entrusting elementary pupils’ recurring lessons in the school’s faith to this teacher. The prescribed course itself conveys the faith, even on Biel’s account. Joins an explanation confined to demonstrated formation, without a presumption covering every teacher who mentions religion or a requirement of independent control over doctrine.
+- **Roberts.** Reverse both. His opinions in *Hosanna-Tabor* and *Fratello* require examination of the particular office and evidence of its exercise, including the authority actually delegated despite ultimate control elsewhere. In Biel the regular assignment and delivery of the school’s religious course establish both facts without handbook proof. Refusing that inference because worship is led by others would turn corroborating evidence into a necessary qualification. Joins both applications and a sufficient rule for actual responsibility to teach the school’s faith. Rejects conclusive reliance on an employer’s characterization.
+- **Sotomayor.** Reverse Our Lady, affirm in Biel. Her *Fratello* and *Hosanna-Tabor* joins protect proved authority. Her *Espinoza* opinion likewise distinguishes demonstrated religious formation from institutional affiliation, though financing rules do not govern employment. A task may involve religious content while its performer assists another’s ministry. Scripted lessons, joining student prayer and discipline at Mass permit that inference here even though frequency strongly favors the school. Would explain in partial dissent why *Fratello* requires resolving the factual question of delegated responsibility before foreclosing the statutory claim. Joins the common rule and Our Lady’s application, rejects an automatic inference from assigned coursework.
+- **Kagan.** Reverse both. Her *Hosanna-Tabor* concurrence specifically identifies teaching the faith as a protected function in its own right. Her *Fratello* join requires evidence of its actual entrustment. Both schools supplied it. Even a teacher bound to a common text personally teaches the school’s faith to children in her charge. Neither direction of other instructors nor leadership of prayer is necessary. Joins a functional holding and both applications, without extending the defense to incidental participation or requiring separate discussion if this account is adopted.
+- **Kruger.** Reverse both. Her *Fratello* join separates adjudicatory power, the legal source of the defense and the school’s evidentiary showing. On the undisputed minimum in Biel, she repeatedly took responsibility for delivering the school’s own instruction in Catholic belief to its elementary pupils. The content was fixed, but the assignment to teach it and its performance do not depend on how the handbook worked. A reasonable contrary inference about authority to design instruction would be immaterial. Joins this specific sufficiency rule and Our Lady’s stronger proof. Rejects equating mere observance, supervision or religious surroundings with teaching the faith.
+- **Gorsuch.** Reverse both. His full *Espinoza* join recognizes the substantive difference between actual devotional instruction and affiliation. His *Bostock* join enforces ordinary statutory protections according to their terms, subject here to the independent constitutional rule in *Hosanna-Tabor* and *Fratello*. Neither the disability claim’s secular premise nor the absence of clerical markers allows civil control of who actually teaches the faith. A specified curriculum still requires choosing an instructor. Joins the demonstrated-function route in both, without making a school’s litigation description sufficient. No independent position on a broader deference rule is established by these joins.
+
+### Reconciliation
+
+**Significance:** Landmark potential. Whether regular teaching of the faith itself can establish ministerial office determines the reach of a constitutional defense to civil rights claims throughout religious education.
+
+**19-267.** Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch reverse and remand for restoration of Our Lady’s summary judgment on both age-based selection claims. **19-348.** Thomas, Breyer, Roberts, Kagan, Kruger and Gorsuch reverse and remand for restoration of St. James’s summary judgment on the disability nonrenewal claim continued by Biel’s estate. Ginsburg and Sotomayor affirm the reversal there and return the defense and, if needed, the statutory claim for further proceedings.
+
+**Common ground.** All eight accept jurisdiction and independent review of each motion. Under *Young*, *Hosanna-Tabor* and *Fratello*, both Religion Clauses protect a religious body’s choice of ministers. This substantive defense requires the school under Rule 56 to show actual entrustment and exercise of religious responsibility beyond genuine dispute, with reasonable inferences for the employee. Clerical status, training, self-presentation and relative time are evidence, never a required combination. Affiliation and participation in observances alone do not suffice. A protected selection cannot support reinstatement or damages even on secular proof of pretext. Independent secular conduct remains subject to ordinary law.
+
+All eight find personal responsibility for pupils’ religious formation and worship established by Morrissey-Berru’s combined religious teaching and integration of Catholic values into lessons, daily prayer leadership, planning liturgy for monthly Mass and directing the Easter performance. Demotion and nonrenewal both turn on who will hold that office. The limitations issue reserved below on demotion falls outside the grant and cannot affect that disposition.
+
+**Historical departure:** Ginsburg departs from the historical opposition to judgment for Our Lady. Her *Young* and *Hosanna-Tabor* joins protected identified offices. Her intervening *Fratello* join specifically treats a lay educator’s actual charge over instruction and common worship as sufficient without commission or theological preparation. Planning the class liturgy and leading daily prayer in addition to teaching supply that authority even taking the teacher’s account.
+
+**Historical departure:** Sotomayor likewise changes only 19-267. Her *Fratello* join makes actual delegation and exercise decisive despite ultimate authority elsewhere. Her *Espinoza* opinion distinguishes affiliation from the actual work of religious formation in another setting. Independent responsibility for pupil worship in addition to instruction establishes that work here, while participation alone would leave her proof objection intact.
+
+**Biel.** The six reversing agree that genuine assignment and actual performance of sustained instruction in the school’s own faith to elementary pupils can themselves establish the office. *Hosanna-Tabor* left duties alone open. *Fratello* supplied a sufficient combination without mandating it. Even crediting Biel’s account, she personally taught the prescribed Catholic course about half an hour four days each week. Prescribing what is taught reserves curricular control but leaves the choice of who conveys that faith to the children. That actual responsibility distinguishes teaching the faith from incidental religious content. The uncertain handbook, prayers led by students and keeping order at Mass add no necessary proof. The defense covers selection even where the asserted reason was a request for cancer-treatment leave.
+
+- Roberts’s opinions in both precedents support this precise sufficiency rule. Breyer’s joins protect actual responsibility despite the predominance of secular hours. Kagan’s *Hosanna-Tabor* concurrence identifies faith instruction as a distinct protected function. All three accept both applications on those terms.
+- Thomas and Gorsuch join both applications. Thomas’s *Hosanna-Tabor* and *Fratello* concurrences support an additional separate explanation favoring deference to sincere institutional identification of a particular minister lest unfamiliar traditions be pressed into conventional clerical forms. Gorsuch’s historical separate alignment strengthens the inference left open provisionally. His *Fratello* and *Espinoza* joins permit deference to the school’s religious judgment about the status of these demonstrated duties. Preserve proof of assignment and exercise and distinguish a bare litigation label. His support for dispensing with proof of the role itself is unestablished.
+- Kruger independently joins the six on both applications. Her *Fratello* join requires testing authority and exercise separately. The repeated assignment and delivery of this course establish both on the undisputed minimum. Even a genuine question concerning power to design the course would concern a different authority. That is why the uncertain handbook does not defeat judgment for St. James.
+
+**Partial disagreement.** Ginsburg and Sotomayor accept the common rule and Our Lady application but would explain together that even frequent prescribed instruction permits a reasonable inference of assisting another’s ministry here. Student leadership and the limits on handbook proof leave that inference open under *Fratello*. They require evidence settling formative responsibility, without making ordination or worship leadership indispensable. This position rejects summary judgment alone.
+
+### Assignment and workload
+
+**Landmark potential.** A single signed opinion applies the same defense to two distinct records. Stone-Zsela assigns on the unanimous Our Lady reversal. Thomas assigns as senior in the St. James reversal joined by Breyer, Roberts, Kagan, Kruger and Gorsuch. Both select the same eligible author. The Chief, Ginsburg and Sotomayor withhold the classroom application. Roberts’s Hosanna-Tabor and Fratello work best explains how the specific duties supply the missing proof in each case without making a title or a school’s characterization dispositive. That distinction protects the common principles to which the three can assent. For Thomas it preserves ecclesiastical authority to identify the religious importance of the duties actually shown. Gorsuch at the lower count shares the second concern but gives a separate emphasis to deference, while Kruger also carefully tests the fact of delegation. Roberts has the strongest basis to reconcile the evidentiary distinction with both precedents in a single lead.
+
+Eligible to carry the entire lead opinion: Thomas, Breyer, Roberts, Kagan, Kruger, Gorsuch. The lowest eligible count is 8. The ordinary pool comprises Breyer, Roberts, Kruger, Gorsuch. Thomas, Kagan are two above. No unique advantage over the ordinary pool warrants enlargement. The pool binds the Chief’s assignment and is informational for Thomas’s part. Stone-Zsela and Thomas each assign their component to Roberts.
+
+Counted signed plenary leads through *Little Sisters v. Pennsylvania*, 2020-07-08 · 82 opinions. Each entry shows the subject and rating (R Routine, S Significant, L Landmark potential) and the judgment (U unanimous, D divided, M unanimous on some components and divided on others).
+
+| Justice | Count before | Opinions by subject, significance and judgment |
+|---|---:|---|
+| Stone-Zsela | 9 | Bishop v. U.S. (Phone warrants, L, D) · Ackell v. U.S. (Online stalking, S, U) · Ramos v. Louisiana (Jury unanimity, L, D) · Maine Community Health Options v. U.S. (Risk corridors, S, U) · Opati v. Republic of Sudan (Damages, S, U) · Lomax v. Ortiz-Marquez (Filing restrictions, S, U) · U.S. v. California (Federalism, S, U) · Seila Law LLC v. CFPB (Removal, L, D) · Davis v. Guam (Ancestry and voting, L, U) |
+| Thomas | 10 | Rotkiske v. Klemm (Limitations, S, D) · Intel Corp. Investment Policy Committee v. Sulyma (Actual knowledge, S, U) · Kansas v. Glover (Traffic stops, S, D) · Thryv, Inc. v. Click-To-Call Technologies, LP (Judicial review, S, D) · Hoopa Valley Tribe v. FERC (State certification, S, U) · GE Energy Power Conversion France SAS, Corp. v. Outokumpu Stainless USA, LLC (Nonsignatories, S, U) · Wisconsin v. EPA (Interstate ozone, S, U) · Liu v. Securities and Exchange Commission (Equitable remedies, S, U) · Arizona Libertarian Party v. Hobbs (Primary ballot access, S, D) · Little Sisters v. Pennsylvania (Religious exemptions, S, D) |
+| Ginsburg | 9 | Ohio A. Philip Randolph Institute v. Householder (Partisan gerrymandering, S, M) · Holguin-Hernandez v. U.S. (Preservation, S, U) · Melendez Saravia v. Attorney General (Corroboration, S, D) · Allen v. Cooper (State immunity, R, D) · Barton v. Barr (Cancellation of removal, S, D) · Kanuszewski v. Michigan Department of Health and Human Services (Newborn blood storage, L, M) · Thole v. U.S. Bank N.A. (Pension standing, S, D) · June Medical Services L.L.C. v. Russo (Abortion access, L, D) · Colorado Department of State v. Baca (Presidential electors, L, U) |
+| Breyer | 9 | Ritzen Group, Inc. v. Jackson Masonry, LLC (Finality, S, U) · De Reyes v. Waples Mobile Home Park Limited Partnership (Disparate impact, S, D) · U.S. v. Hood (IP records, S, D) · Babb v. Wilkie (Federal age discrimination, S, D) · County of Maui v. Hawaii Wildlife Fund (Water pollution, S, D) · Michels v. Lyons (In re Visitation of A.A.L.) (Parental rights, L, U) · Bostock v. Clayton County (Title VII, L, M) · US Airways, Inc. v. Sabre Holdings Corp. (Booking platforms, S, U) · Inclusive Communities Project, Inc. v. Lincoln Property Co. (Voucher exclusions, S, D) |
+| Roberts | 9 | Taupier v. Connecticut (Emailed threats, L, M) · Comcast Corp. v. National Association of African American-Owned Media (Contract discrimination, S, U) · Guerrero-Lasprilla v. Barr (Judicial review, S, D) · Atlantic Richfield Co. v. Christian (Superfund cleanup, S, M) · American Federation of Government Employees v. Trump (Executive orders, S, M) · Banister v. Davis (Postjudgment motions, S, D) · U.S. Forest Service v. Cowpasture River Preservation Association (Federal lands, S, D) · Telescope Media Group v. Lucero (Wedding films, L, U) · Barr v. AAPC (Automated calls, S, D) |
+| Sotomayor | 9 | Peter v. NantKwest, Inc. (Litigation expenses, S, U) · Monasky v. Taglieri (Child abduction, S, U) · Kansas v. Garcia (Federal preemption, S, D) · Korte v. U.S. (GPS monitoring, S, D) · U.S. v. Sineneng-Smith (Party presentation, L, M) · Llacua v. Western Range Association (Wage fixing, R, M) · DHS v. Thuraissigiam (Habeas corpus, R, D) · AID v. Alliance (Funding conditions, L, M) · Espinoza v. Montana Department of Revenue (Free exercise, L, U) |
+| Kagan | 10 | Bistrian v. Levi (Federal detention, S, D) · McKinney v. Arizona (Appellate review, L, D) · Kahler v. Kansas (Insanity defense, L, M) · Yafai v. Pompeo (Consular process, S, M) · Georgia v. Public.Resource.Org, Inc. (Government edicts, S, D) · Kelly v. U.S. (Fraud, S, U) · Oversight Board v. Aurelius Investment, LLC (Appointments, L, U) · Gibson v. Collier (Medical care, S, D) · State v. Arlene’s Flowers, Inc. (Wedding flowers, L, M) · Chiafalo v. Washington (Presidential electors, L, U) |
+| Kruger | 9 | Davison v. Randall (Social media, S, D) · Hernández v. Mesa (Qualified immunity, S, D) · American Institute for International Steel, Inc. v. U.S. (Delegation, L, D) · Medical Center at Elizabeth Place, LLC v. Atrium Health System (Hospital networks, S, M) · Mann v. County of San Diego (Child welfare searches, L, U) · Nasrallah v. Barr (Protection from torture, S, D) · Brown v. D.C. (Community integration, S, D) · DHS v. Regents of the University of California (Administrative review, L, M) · Freethought Society v. COLTS (Transit advertising, S, U) |
+| Gorsuch | 8 | Rodriguez v. FDIC (Tax refunds, S, U) · Shular v. U.S. (Prior drug offenses, S, U) · CITGO Asphalt Refining Co. v. Frescati Shipping Co. (Safe berth, S, D) · Romag Fasteners, Inc. v. Fossil Group, Inc. (Profits, S, U) · Kanter v. Barr (Felony conviction, L, M) · Lucky Brand Dungarees, Inc. v. Marcel Fashions Group, Inc. (Preclusion, S, U) · Zuniga Romero v. Barr (Administrative closure, S, D) · PTO v. Booking.com B.V. (Generic terms, S, D) |
+
+## Public Projection
+
+## Event
+
+*Our Lady of Guadalupe School v. Morrissey-Berru*, No. 19-267, and *St. James School v. Biel*, No. 19-348. On writs of certiorari to the United States Court of Appeals for the Ninth Circuit. Argued May 11, 2020. Decided July 8, 2020.
+
+The Ninth Circuit reversed summary judgments for two Catholic elementary schools, emphasizing how the teachers’ status and training differed from those of a commissioned minister. Our Lady seeks judgment on claims of age discrimination in demotion and nonrenewal. St. James seeks judgment on the claim, continued by Biel’s estate, that the school declined to renew her contract because she needed leave for cancer treatment. The question is when the First Amendment protects a school’s choice of a teacher with religious duties but without a ministerial title or extensive religious training.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch participated at argument and decision in both cases.
+
+## Public Action
+
+Both judgments of the Ninth Circuit are reversed and both cases remanded.
+
+## Judgment & Remedy
+
+| Disposition | Vote | Supporting | Opposing |
+|---|---|---|---|
+| No. 19-267. Restore summary judgment for Our Lady on demotion | 9–0 | Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger, Gorsuch | — |
+| No. 19-267. Restore summary judgment for Our Lady on nonrenewal | 9–0 | Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger, Gorsuch | — |
+| No. 19-348. Restore summary judgment for St. James on nonrenewal | 6–3 | Thomas, Breyer, Roberts, Kagan, Kruger, Gorsuch | Stone-Zsela, Ginsburg, Sotomayor |
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Roberts | Thomas, Breyer, Kagan, Kruger and Gorsuch in full. Stone-Zsela, Ginsburg and Sotomayor join Parts I and II and the judgment in No. 19-267. |
+| Concurrence | Thomas | Gorsuch in full, as to both schools |
+| Concurrence in part and dissent in part | Sotomayor | Stone-Zsela and Ginsburg in full. They would affirm in No. 19-348 and remand for further proceedings. |
+
+## Holdings
+
+All nine Justices join Parts I and II of Justice Roberts’s opinion. Roberts, Thomas, Breyer, Kagan, Kruger and Gorsuch form the majority for Part III.
+
+### I. Proving and applying the ministerial defense
+
+The Free Exercise and Establishment Clauses protect a religious institution’s choice and retention of persons entrusted with and actually exercising responsibility for religious formation, leadership, worship or transmission of its faith. To obtain summary judgment on that defense, the institution must establish the responsibility assigned and exercised beyond genuine dispute on the evidence viewed favorably to the employee.
+
+*Young v. Northern Illinois Conference* places the defense on the merits. Federal courts have jurisdiction over these substantial federal claims. Under *Fratello v. Archdiocese of New York*, the Court reviews each motion independently under Rule 56 and draws reasonable inferences for the teacher. A court can determine what responsibility a school assigned and what the teacher did without judging the truth or worth of the school’s beliefs.
+
+*Hosanna-Tabor* considered a teacher’s office, preparation, own account and work together. Those features are evidence. A title, formal call, particular training or proportion of time spent in worship is unnecessary. *Fratello* recognized religious leadership in a lay principal even when a pastor retained ultimate authority. Affiliation, mission statements and participation in observances alone do not show responsibility for others.
+
+When the defense applies, a court may neither review the reasons for the selection nor impose reinstatement or damages for that choice, even if secular evidence could show that the employer’s explanation was a pretext. An independently actionable secular wrong remains subject to ordinary law if deciding it requires no judgment on doctrine, fitness for ministry or selection.
+
+### II. Morrissey-Berru’s responsibility for instruction and worship
+
+A school establishes the defense when it charges a teacher with teaching its faith and directing her pupils’ common religious life and the undisputed evidence shows she exercises both responsibilities. The protection reaches both demotion from that role and a decision against renewal.
+
+Even on Morrissey-Berru’s account, she taught religion and brought Catholic teachings and values into the rest of the curriculum. She led daily prayer, planned the liturgy for monthly Mass and directed the pupils’ annual Easter performance. These were occasions on which she directed the class in the practice of the faith. As in *Fratello*, the actual work establishes the responsibility despite the absence of the formal preparation and title present in *Hosanna-Tabor*.
+
+Each age claim asks a civil court to pass on who should hold that office. Both therefore fail on the defense. The limitations issue concerning demotion, reserved by the Ninth Circuit, lies outside the question granted.
+
+### III. Biel’s responsibility for teaching the faith
+
+A religious elementary school may establish the defense through its genuine assignment of sustained instruction in its own faith and the teacher’s actual performance of that work. Prescribing the curriculum does not deprive the teacher charged with communicating that faith to the children of religious responsibility.
+
+*Hosanna-Tabor* left the sufficiency of teaching duties alone open. *Fratello* found a combination of responsibilities sufficient. It gave no reason to require that a teacher who instructs children in the faith also direct other instructors or lead worship. The school may retain control over what it teaches while entrusting a particular person with teaching it.
+
+Credit Biel’s account. She joined prayers led by students and kept order at monthly Mass. Give the disputed handbook provisions no weight. She still personally taught the school’s Catholic religion course for about half an hour a day, four days a week. She was the person regularly charged with delivering that instruction to her pupils. This was a distinct teaching responsibility, beyond the incidental presence of religious material in an ordinary lesson. That others chose the course’s content permits an inference of limited authority over doctrine. It supplies no reasonable basis here to treat her as merely assisting someone else who bore the actual charge of teaching the course.
+
+Even accepting the asserted connection to a request for treatment leave, liability under the Americans with Disabilities Act would turn on the school’s decision whether to retain her in that role. The defense forecloses that claim.
+
+## Precedent Treatment
+
+- *Young v. Northern Illinois Conference of United Methodist Church* continues to treat protection of ministerial selection as a defense to liability decided within federal jurisdiction.
+- *Hosanna-Tabor Evangelical Lutheran Church and School v. EEOC* retains its contextual inquiry and protection against selection-based relief. Today’s decision supplies an answer for sustained, entrusted classroom instruction without the formal call present there.
+- *Fratello v. Archdiocese of New York* governs proof of delegation and performance under Rule 56. Its combination of supervision, teaching responsibility and worship leadership remains sufficient without becoming a minimum.
+
+## Law After Decision
+
+Courts must distinguish responsibility for transmitting the faith from incidental religious tasks. Either the combined direction of instruction and common worship shown at Our Lady or the sustained personal charge of teaching the faith shown at St. James establishes a protected role. Once that role is established, ordinary employment remedies cannot be used to review the decision who will fill it.
+
+## Separate Writings
+
+**Justice Thomas, joined by Justice Gorsuch, concurring.** Both schools have proved the religious work they assigned and the teachers performed. In deciding what that work signifies within the faith, the Justices would defer to the institution’s sincere identification of the person who holds a ministerial role. The commission considered in *Hosanna-Tabor* and the lay leadership recognized in *Fratello* illustrate how differently religious bodies organize the same responsibility. Measuring the status of these demonstrated duties against a civil conception of clerical office risks denying protection to traditions that entrust religious formation to lay teachers. Both schools are entitled to judgment.
+
+**Justice Sotomayor, joined by Chief Justice Stone-Zsela and Justice Ginsburg, concurring in part and dissenting in part.** Our Lady proved the kind of personal authority over teaching and worship recognized in *Fratello*. St. James bore the same burden under Rule 56. The regularity of Biel’s lessons shows she taught the assigned material. On her account, a factfinder could still regard her as carrying out prescribed classroom tasks in aid of another’s ministry. The uncertain force and accuracy of the handbook, student leadership of prayer and her duty to keep order at Mass leave that inference open. The distinction concerns proof of responsibility for formation. Neither ordination, freedom to rewrite doctrine nor leadership of worship is indispensable. *Hosanna-Tabor* calls for attention to the actual office in its setting. The three Justices would affirm the reversal of judgment for St. James and return the case for further proceedings on the defense and, if necessary, the disability claim.
+
+## Procedure After Action
+
+The Ninth Circuit must give effect to the District Court judgments for the schools. Those judgments end the federal claims challenging the schools’ choice of teachers.
+
+## Source Notes
+
+*Morrissey-Berru v. Our Lady of Guadalupe School*, 769 F. App’x 460 (9th Cir. 2019). *Biel v. St. James School*, 911 F.3d 603 & n.1 (9th Cir. 2018). Joint appendices, Nos. 19-267 and 19-348, employment agreements, faculty handbooks and testimony. U.S. Const. amend. I. Fed. R. Civ. P. 56(a). Age Discrimination in Employment Act. Americans with Disabilities Act.
