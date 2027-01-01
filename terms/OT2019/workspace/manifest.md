@@ -20,20 +20,20 @@ All rows have category MERITS. The event types are scheduling labels only. They 
 | 2020-01-14 | OT_2019CHUNK1 | Retirement Plans Committee of IBM v. Jander | 18-1165 | MERITS | Per curiam decision after merits submission | Completed: Retirement-Plans-Committee-of-IBM-v-Jander_merits_2020-01-14.md | 8 | ERISA · Employer stock |
 | 2020-01-14 | OT_2019CHUNK1 | Bistrian v. Levi + | 18-1967 | MERITS | Merits decision | Completed: Bistrian-v-Levi_merits_2020-01-14.md | 9 | Civil rights · Federal detention |
 | 2020-01-14 | OT_2019CHUNK1 | Taupier v. Connecticut + | SC 19950 | MERITS | Merits decision | Completed: Taupier-v-Connecticut_merits_2020-01-14.md | 10 | First Amendment · Emailed threats |
-| 2020-02-24 | OT_2019CHUNK2 | Roman Catholic Archdiocese of San Juan v. Acevedo Feliciano | 18-921 | MERITS | Summary per curiam decision | Open | 11 | Federal courts · Removal |
-| 2020-02-24 | OT_2019CHUNK2 | Ackell v. United States + | 17-1784 | MERITS | Merits decision | Open | 12 | First Amendment · Online stalking |
-| 2020-02-25 | OT_2019CHUNK2 | Monasky v. Taglieri | 18-935 | MERITS | Merits decision | Open | 13 | International family law · Child abduction |
-| 2020-02-25 | OT_2019CHUNK2 | Hernández v. Mesa | 17-1678 | MERITS | Merits decision | Open | 14 | Civil rights · Qualified immunity |
-| 2020-02-25 | OT_2019CHUNK2 | Rodriguez v. FDIC | 18-1269 | MERITS | Merits decision | Open | 15 | Federal common law · Tax refunds |
-| 2020-02-25 | OT_2019CHUNK2 | McKinney v. Arizona | 18-1109 | MERITS | Merits decision | Open | 16 | Capital sentencing · Appellate review |
-| 2020-02-25 | OT_2019CHUNK2 | De Reyes v. Waples Mobile Home Park Limited Partnership + | 17-1723 | MERITS | Merits decision | Open | 17 | Fair housing · Disparate impact |
-| 2020-02-26 | OT_2019CHUNK2 | Shular v. United States | 18-6662 | MERITS | Merits decision | Open | 18 | Criminal sentencing · Prior drug offenses |
-| 2020-02-26 | OT_2019CHUNK2 | Holguin-Hernandez v. United States | 18-7739 | MERITS | Merits decision | Open | 19 | Criminal procedure · Preservation |
-| 2020-02-26 | OT_2019CHUNK2 | Intel Corp. Investment Policy Committee v. Sulyma | 18-1116 | MERITS | Merits decision | Open | 20 | ERISA · Actual knowledge |
-| 2020-03-03 | OT_2019CHUNK2 | Kansas v. Garcia / Kansas v. Morales / Kansas v. Ochoa-Lara | 17-834 | MERITS | Merits decision | Open | 21 | Immigration · Federal preemption |
-| 2020-03-03 | OT_2019CHUNK2 | American Institute for International Steel, Inc. v. United States + | 19-1727 | MERITS | Merits decision | Open | 22 | Constitutional structure · Delegation |
-| 2020-03-03 | OT_2019CHUNK2 | Melendez Saravia v. Attorney General + | 17-2234 | MERITS | Merits decision | Open | 23 | Immigration · Corroboration |
-| 2020-03-23 | OT_2019CHUNK2 | Guerrero-Lasprilla v. Barr / Ovalles v. Barr | 18-776; 18-1015 | MERITS | Merits decision | Open | 24 | Immigration · Judicial review |
+| 2020-02-24 | OT_2019CHUNK2 | Roman Catholic Archdiocese of San Juan v. Acevedo Feliciano | 18-921 | MERITS | Summary per curiam decision | Completed: Roman-Catholic-Archdiocese-of-San-Juan-v-Acevedo-Feliciano_summary-merits_2020-02-24.md | 11 | Federal courts · Removal |
+| 2020-02-24 | OT_2019CHUNK2 | Ackell v. United States + | 17-1784 | MERITS | Merits decision | Completed: Ackell-v-United-States_merits_2020-02-24.md | 12 | First Amendment · Online stalking |
+| 2020-02-25 | OT_2019CHUNK2 | Monasky v. Taglieri | 18-935 | MERITS | Merits decision | Completed: Monasky-v-Taglieri_merits_2020-02-25.md | 13 | International family law · Child abduction |
+| 2020-02-25 | OT_2019CHUNK2 | Hernández v. Mesa | 17-1678 | MERITS | Merits decision | Completed: Hernandez-v-Mesa_merits_2020-02-25.md | 14 | Civil rights · Qualified immunity |
+| 2020-02-25 | OT_2019CHUNK2 | Rodriguez v. FDIC | 18-1269 | MERITS | Merits decision | Completed: Rodriguez-v-FDIC_merits_2020-02-25.md | 15 | Federal common law · Tax refunds |
+| 2020-02-25 | OT_2019CHUNK2 | McKinney v. Arizona | 18-1109 | MERITS | Merits decision | Completed: McKinney-v-Arizona_merits_2020-02-25.md | 16 | Capital sentencing · Appellate review |
+| 2020-02-25 | OT_2019CHUNK2 | De Reyes v. Waples Mobile Home Park Limited Partnership + | 17-1723 | MERITS | Merits decision | Completed: De-Reyes-v-Waples-Mobile-Home-Park-Limited-Partnership_merits_2020-02-25.md | 17 | Fair housing · Disparate impact |
+| 2020-02-26 | OT_2019CHUNK2 | Shular v. United States | 18-6662 | MERITS | Merits decision | Completed: Shular-v-United-States_merits_2020-02-26.md | 18 | Criminal sentencing · Prior drug offenses |
+| 2020-02-26 | OT_2019CHUNK2 | Holguin-Hernandez v. United States | 18-7739 | MERITS | Merits decision | Completed: Holguin-Hernandez-v-United-States_merits_2020-02-26.md | 19 | Criminal procedure · Preservation |
+| 2020-02-26 | OT_2019CHUNK2 | Intel Corp. Investment Policy Committee v. Sulyma | 18-1116 | MERITS | Merits decision | Completed: Intel-Corp-Investment-Policy-Committee-v-Sulyma_merits_2020-02-26.md | 20 | ERISA · Actual knowledge |
+| 2020-03-03 | OT_2019CHUNK2 | Kansas v. Garcia / Kansas v. Morales / Kansas v. Ochoa-Lara | 17-834 | MERITS | Merits decision | Completed: Kansas-v-Garcia-Morales-and-Ochoa-Lara_merits_2020-03-03.md | 21 | Immigration · Federal preemption |
+| 2020-03-03 | OT_2019CHUNK2 | American Institute for International Steel, Inc. v. United States + | 19-1727 | MERITS | Merits decision | Completed: American-Institute-for-International-Steel-Inc-v-United-States_merits_2020-03-03.md | 22 | Constitutional structure · Delegation |
+| 2020-03-03 | OT_2019CHUNK2 | Melendez Saravia v. Attorney General + | 17-2234 | MERITS | Merits decision | Completed: Melendez-Saravia-v-Attorney-General_merits_2020-03-03.md | 23 | Immigration · Corroboration |
+| 2020-03-23 | OT_2019CHUNK2 | Guerrero-Lasprilla v. Barr / Ovalles v. Barr | 18-776; 18-1015 | MERITS | Merits decision | Completed: Guerrero-Lasprilla-v-Barr-Ovalles-v-Barr_merits_2020-03-23.md | 24 | Immigration · Judicial review |
 | 2020-03-23 | OT_2019CHUNK3 | Allen v. Cooper | 18-877 | MERITS | Merits decision | Open | 25 | Copyright · State immunity |
 | 2020-03-23 | OT_2019CHUNK3 | Kahler v. Kansas | 18-6135 | MERITS | Merits decision | Open | 26 | Criminal law · Insanity defense |
 | 2020-03-23 | OT_2019CHUNK3 | Comcast Corp. v. National Association of African American-Owned Media | 18-1171 | MERITS | Merits decision | Open | 27 | Civil rights · Contract discrimination |
