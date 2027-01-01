@@ -10,21 +10,21 @@ A trailing **+** marks one of the 32 inventory grants in Standing State §4. Eac
 
 | Event date | Chunk | Case or matter | Citation or docket | Category | Event type | Status | No. | Area of law |
 |---|---|---|---|---|---|---|---|---|
-| 2018-11-06 | OT_2018CHUNK1 | Mount Lemmon Fire District v. Guido | 17-587 | MERITS | Merits decision | Open | 1 | Employment law · ADEA employee minimum for political subdivisions |
-| 2018-11-27 | OT_2018CHUNK1 | Weyerhaeuser Co. v. United States Fish and Wildlife Service | 17-71 | MERITS | Merits decision | Open | 2 | Environmental and administrative law · Unoccupied habitat and review of economic exclusions |
-| 2018-12-10 | OT_2018CHUNK1 | United States v. Stitt / United States v. Sims | 17-765; 17-766 | MERITS | Merits decision | Open | 3 | Criminal sentencing · ACCA burglary of mobile dwellings |
-| 2018-12-10 | OT_2018CHUNK1 | Authenticom, Inc. v. CDK Global, LLC + | 17-2540; 17-2541 | MERITS | Merits decision | Open | 4 | Antitrust law · Limits on preliminary orders for platform access |
-| 2019-01-07 | OT_2018CHUNK1 | City of Escondido v. Emmons | 17-1660 | MERITS | Per curiam decision after merits submission | Open | 5 | Civil rights · Personal responsibility and immunity for a police takedown |
-| 2019-01-07 | OT_2018CHUNK1 | Shoop v. Hill | 18-56 | MERITS | Per curiam decision after merits submission | Open | 6 | Federal habeas · Date of controlling law for a capital disability claim |
-| 2019-01-08 | OT_2018CHUNK1 | Culbertson v. Berryhill | 17-773 | MERITS | Merits decision | Open | 7 | Social Security · Whether administrative and judicial fees share one cap |
-| 2019-01-08 | OT_2018CHUNK1 | Henry Schein, Inc. v. Archer & White Sales, Inc. | 17-1272 | MERITS | Merits decision | Open | 8 | Arbitration · Judicial screening of delegated scope disputes |
-| 2019-01-15 | OT_2018CHUNK1 | Stokeling v. United States | 17-5554 | MERITS | Merits decision | Open | 9 | Criminal sentencing · Robbery by overcoming slight resistance under ACCA |
-| 2019-01-15 | OT_2018CHUNK1 | New Prime Inc. v. Oliveira | 17-340 | MERITS | Merits decision | Open | 10 | Arbitration and employment · Who decides FAA coverage and whether it includes contract drivers |
-| 2019-01-22 | OT_2018CHUNK1 | Helsinn Healthcare S.A. v. Teva Pharmaceuticals USA, Inc. | 17-1229 | MERITS | Merits decision | Open | 11 | Patent law · Confidential supply terms and the AIA on-sale bar |
-| 2019-02-19 | OT_2018CHUNK1 | Moore v. Texas | 18-443 | MERITS | Per curiam decision after merits submission | Open | 12 | Capital punishment · Adaptive functioning on renewed disability review |
-| 2019-02-20 | OT_2018CHUNK1 | Timbs v. Indiana | 17-1091 | MERITS | Merits decision | Open | 13 | Constitutional law · Application of the Excessive Fines Clause to a state forfeiture |
-| 2019-02-20 | OT_2018CHUNK1 | Dawson v. Steager | 17-419 | MERITS | Merits decision | Open | 14 | Taxation · Unequal pension treatment of federal officers |
-| 2019-02-20 | OT_2018CHUNK1 | United States v. Sanchez-Jara + | 17-2593 | MERITS | Merits decision | Open | 15 | Fourth Amendment · Geographic particularity of a mobile tracking warrant |
+| 2018-11-06 | OT_2018CHUNK1 | Mount Lemmon Fire District v. Guido | 17-587 | MERITS | Merits decision | Completed: mount-lemmon-fire-district-v-guido_merits_2018-11-06.md | 1 | Employment law · ADEA employee minimum for political subdivisions |
+| 2018-11-27 | OT_2018CHUNK1 | Weyerhaeuser Co. v. United States Fish and Wildlife Service | 17-71 | MERITS | Merits decision | Completed: weyerhaeuser-v-fish-and-wildlife-service_merits_2018-11-27.md | 2 | Environmental and administrative law · Unoccupied habitat and review of economic exclusions |
+| 2018-12-10 | OT_2018CHUNK1 | United States v. Stitt / United States v. Sims | 17-765; 17-766 | MERITS | Merits decision | Completed: united-states-v-stitt-and-sims_merits_2018-12-10.md | 3 | Criminal sentencing · ACCA burglary of mobile dwellings |
+| 2018-12-10 | OT_2018CHUNK1 | Authenticom, Inc. v. CDK Global, LLC + | 17-2540; 17-2541 | MERITS | Merits decision | Completed: authenticom-v-cdk-global_merits_2018-12-10.md | 4 | Antitrust law · Limits on preliminary orders for platform access |
+| 2019-01-07 | OT_2018CHUNK1 | City of Escondido v. Emmons | 17-1660 | MERITS | Per curiam decision after merits submission | Completed: city-of-escondido-v-emmons_merits_2019-01-07.md | 5 | Civil rights · Personal responsibility and immunity for a police takedown |
+| 2019-01-07 | OT_2018CHUNK1 | Shoop v. Hill | 18-56 | MERITS | Per curiam decision after merits submission | Completed: shoop-v-hill_merits_2019-01-07.md | 6 | Federal habeas · Date of controlling law for a capital disability claim |
+| 2019-01-08 | OT_2018CHUNK1 | Culbertson v. Berryhill | 17-773 | MERITS | Merits decision | Completed: culbertson-v-berryhill_merits_2019-01-08.md | 7 | Social Security · Whether administrative and judicial fees share one cap |
+| 2019-01-08 | OT_2018CHUNK1 | Henry Schein, Inc. v. Archer & White Sales, Inc. | 17-1272 | MERITS | Merits decision | Completed: henry-schein-v-archer-and-white_merits_2019-01-08.md | 8 | Arbitration · Judicial screening of delegated scope disputes |
+| 2019-01-15 | OT_2018CHUNK1 | Stokeling v. United States | 17-5554 | MERITS | Merits decision | Completed: stokeling-v-united-states_merits_2019-01-15.md | 9 | Criminal sentencing · Robbery by overcoming slight resistance under ACCA |
+| 2019-01-15 | OT_2018CHUNK1 | New Prime Inc. v. Oliveira | 17-340 | MERITS | Merits decision | Completed: new-prime-v-oliveira_merits_2019-01-15.md | 10 | Arbitration and employment · Who decides FAA coverage and whether it includes contract drivers |
+| 2019-01-22 | OT_2018CHUNK1 | Helsinn Healthcare S.A. v. Teva Pharmaceuticals USA, Inc. | 17-1229 | MERITS | Merits decision | Completed: helsinn-v-teva_merits_2019-01-22.md | 11 | Patent law · Confidential supply terms and the AIA on-sale bar |
+| 2019-02-19 | OT_2018CHUNK1 | Moore v. Texas | 18-443 | MERITS | Per curiam decision after merits submission | Completed: moore-v-texas_merits_2019-02-19.md | 12 | Capital punishment · Adaptive functioning on renewed disability review |
+| 2019-02-20 | OT_2018CHUNK1 | Timbs v. Indiana | 17-1091 | MERITS | Merits decision | Completed: timbs-v-indiana_merits_2019-02-20.md | 13 | Constitutional law · Application of the Excessive Fines Clause to a state forfeiture |
+| 2019-02-20 | OT_2018CHUNK1 | Dawson v. Steager | 17-419 | MERITS | Merits decision | Completed: dawson-v-steager_merits_2019-02-20.md | 14 | Taxation · Unequal pension treatment of federal officers |
+| 2019-02-20 | OT_2018CHUNK1 | United States v. Sanchez-Jara + | 17-2593 | MERITS | Merits decision | Completed: united-states-v-sanchez-jara_merits_2019-02-20.md | 15 | Fourth Amendment · Geographic particularity of a mobile tracking warrant |
 | 2019-02-25 | OT_2018CHUNK2 | Yovino v. Rizo | 18-272 | MERITS | Per curiam decision after merits submission | Open | 16 | Federal courts · Counting a judge’s vote after death |
 | 2019-02-26 | OT_2018CHUNK2 | Nutraceutical Corp. v. Lambert | 17-1094 | MERITS | Merits decision | Open | 17 | Civil procedure · Equitable tolling of the Rule 23(f) petition deadline |
 | 2019-02-26 | OT_2018CHUNK2 | Planned Parenthood of Gulf Coast, Inc. v. Gee + | 15-30987 | MERITS | Merits decision | Open | 18 | Civil rights and health care · Beneficiary enforcement of Medicaid provider choice |
@@ -212,7 +212,7 @@ These are checks for Run in event-date order. Consult only effective rulings tha
 |---|---|---|
 | 6 | Shoop | Keep the Ohio merits cutoff fixed. The later Texas proceeding in 12 and later refinements cannot supply the earlier substantive benchmark. |
 | 9 | Stokeling | Check 3, *Stitt / Sims*, for predicate proof. Keep the force and burglary elements separate. |
-| 10 | New Prime | Check 8, *Henry Schein*, for delegation within covered contracts. The two share January 15. Use the common baseline absent express sequencing. |
+| 10 | New Prime | Check 8, *Henry Schein*, for delegation within covered contracts. Henry Schein issues January 8 and New Prime follows on January 15. Apply the earlier ruling within its scope. |
 | 12 | Moore | Check 6, *Shoop*, for the limits of collateral review. Distinguish direct review of the state return. |
 | 15 | Sanchez-Jara | Check intervening tracking law. *Carpenter* is already effective from OT2017. Rows 48 and 88 are later. |
 | 18 | Gee | Check 4, *Authenticom*, for any rule on interim relief applicable to preserving enrollment. |
@@ -266,3 +266,8 @@ These are checks for Run in event-date order. Consult only effective rulings tha
 | 105 | Woodard | Check *Emmons* (5), *Keates* (40) and *San Jose* (93) for review and personal responsibility. *Huckaby* (103) can enter only if express coordination makes it effective earlier on June 27 and its rule reaches this search. Preserve the December 2014 notice cutoff. |
 
 Rows 22 and 24, 80 and 81, and 103–105 remain in their respective common date groups. The closing order of rows 103–105 alone establishes no legal priority. A later decision cannot provide earlier fair warning.
+
+## Institutional events outside the scheduled inventory
+
+- 2018-10-06 · Gorsuch takes the vacant seat as the most junior Associate Justice. [Record](../records/gorsuch-oath_admitted-institutional-event_2018-10-06.md)
+- 2018-10-19 · Gorsuch receives the Eighth and Tenth. The other eleven assignments continue under the complete order. [Record](../records/circuit-allotments_admitted-institutional-event_2018-10-19.md)

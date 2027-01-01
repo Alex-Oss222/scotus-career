@@ -1,0 +1,5 @@
+### Moore v. Texas · 18-443 · ancillary motion
+
+All eight retain denial of intervention under Rule 21 and consideration of the November 7 filing solely as amicus argument under Rule 37. This accords with *Moore*, 586 U.S. 133, 142. The historical order supplies no separate tally. Thomas and Gorsuch’s objection to summary federal factfinding establishes no contrary motion vote.
+
+The district attorney’s November 6 response satisfied Rule 15.1 despite supporting relief. The Attorney General presented the expert-choice defense, and Moore accepted consideration without consenting to intervention. *Hodory* supports hearing that defense without party rights. Unlike *Hunter*, review is already secured. Neither statewide interest nor potential later representation requires another respondent. Kruger independently distinguishes earlier invitation from present authority under §402.028 and *Saldano*. All reserve broader questions of state authority. All dismiss the conditional appointment request as moot because decision on the papers leaves no plenary briefing or argument. The comparator reports no separate ruling on that request.
