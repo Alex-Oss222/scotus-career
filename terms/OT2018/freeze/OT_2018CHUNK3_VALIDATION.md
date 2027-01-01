@@ -1,0 +1,52 @@
+# October Term 2018 · Chunk 3 · Validation
+
+Completed March 19 through April 24, 2019. All 15 scheduled events are decided. No stop, correction, new admission or pending revalidation. The next matter is Doe v. Holcomb, No. 17-1756, on April 24. It shares the law entering that date with Lamps Plus. Its standing inquiry includes the earlier decision in Frank.
+
+## Boundary and sources
+
+The packet comprises the [frozen neutral text](OT_2018CHUNK3_NEUTRAL.md), [preflight addendum](OT_2018CHUNK3_PREFLIGHT.md), [participation findings](OT_2018CHUNK3_PARTICIPATION.md), [incoming neutral projection](OT_2018CHUNK3_OPENING.md) and [entering law](../entering-law/OT_2018CHUNK3.md). The addendum indexes each matter against 361 case groups copied from the public outputs of OT1991 through OT2017, with 350 accompanying extracts from the material published positions in the final continuity notes. The render itself supplies grounds for the other entries. The OT2009 Humanitarian Law Project accounts differ over the extent of separate agreement. The contested attribution plays no role in Hernandez. See [preparation and source findings](OT_2018CHUNK3_PREPARATION.md).
+
+Independent modeling and comparison used separate fresh contexts. [Independent commitments](OT_2018CHUNK3_COMMITMENTS.md) froze before comparison. Each of the eight participating Associates has an individual position, support and limits in each of the 15 matters. The [reconciliation](OT_2018CHUNK3_RECONCILED.md) froze before assembly received the approved positions. Both working copies and neutral text match their durable counterparts. The case annexes retain the competing paths, any changes and their grounds. The cutoff for each is its event date. No new reconstruction premise, record default or collateral event was required.
+
+Kruger’s Part I extract informed independent work, Part II was used for the participation screen and Part III for control. Her prior votes and relevant date-eligible evidence support the inferences without a historical vote. The forum and date checks for Frank, Allen and Emulex show federal litigation in California. No prior personal involvement was established. All nine arguments followed the October 6 oath. The six lower-record merits submissions were treated as post-oath submissions on the assigned calendar. The six have no separate argument date in the record. The roster at both milestones is nine in every case, quorum six and majority five. Only the adjudicating roster is counted. No covered application.
+
+The 15 express approvals and each issue, remedy, conditional instruction and join were checked against the assembled reasoning. No standing fallback. In P.M. all nine supported the initial-status rule on a separate vote, so the conditional alternative did not activate. Keates has different majorities on the initial measures, their continuation and the two notice claims. In Bucklew the Chief joins the direct ground and withholds Part IV. Gorsuch takes a different position on the sufficiency of the comparison. The five full joins independently support IV. No judgment rests on combining incompatible rationales. The changed predicate for Gorsuch in Bucklew is Glossip. In Lamps Plus the mandatory hiring condition triggers the controlling employment exclusion. The Records state the individual effects, including the distinct question of finality for Breyer.
+
+## Effective law and assignment
+
+The entire March 19 group is excluded from Citizens United’s entering law. Only Air precedes it in that day’s assignment sequence. The other releases are grouped on March 20, March 26, March 27, April 1, April 23 and April 24. Each used only earlier effective law. Nutraceutical does not establish a named plaintiff’s injury. Jam leaves foreign-state service untouched. Sturgeon enforces the relief mandated in 2016. Allen concerns the consular review restriction. Allen supplies no restriction on review of the final removal order in Hernandez. P.M. identifies initial parentage. Keates concerns a family relationship already established. The Bucklew stay ends on transmission of judgment. Madison concerns competence. Emmons and Keates inform present attribution and immunity review, with notice assessed only at the challenged conduct. Lorenzo concerns intentional fraud in public enforcement. Emulex leaves its circuit mandate in force. New Prime and Henry Schein preserve the priority of coverage in Lamps Plus.
+
+The legal form was settled before counting. The counts below are prior signed plenary leads, recomputed for each event from the opinion tables, in date and alphabetical order. Each assignment gives individual counts, last counted matter, eligibility, pool, assignor and fit. Nonassignments carry the prior count for comparison.
+
+| Row | Date | Record | Earlier leads | Lead or form |
+|---|---|---|---:|---|
+| 31 | 2019-03-19 | [Citizens United v. Schneiderman](../records/citizens-united-v-schneiderman_merits_2019-03-19.md) | 23 | Breyer |
+| 34 | 2019-03-20 | [Allen v. Milas](../records/allen-v-milas_merits_2019-03-20.md) | 27 | Kagan |
+| 33 | 2019-03-20 | [Frank v. Gaos](../records/frank-v-gaos_merits_2019-03-20.md) | 28 | Per curiam |
+| 32 | 2019-03-20 | [Obduskey v. McCarthy & Holthus LLP](../records/obduskey-v-mccarthy-and-holthus-llp_merits_2019-03-20.md) | 28 | Gorsuch |
+| 38 | 2019-03-26 | [Hernandez v. Sessions](../records/hernandez-v-sessions_merits_2019-03-26.md) | 29 | Roberts |
+| 37 | 2019-03-26 | [P.M. v. T.B.](../records/p-m-v-t-b_merits_2019-03-26.md) | 30 | Stone-Zsela |
+| 35 | 2019-03-26 | [Republic of Sudan v. Harrison](../records/republic-of-sudan-v-harrison_merits_2019-03-26.md) | 31 | Ginsburg |
+| 36 | 2019-03-26 | [Sturgeon v. Frost](../records/sturgeon-v-frost_merits_2019-03-26.md) | 32 | Per curiam |
+| 40 | 2019-03-27 | [Keates v. Koile](../records/keates-v-koile_merits_2019-03-27.md) | 32 | Kruger |
+| 39 | 2019-03-27 | [Lorenzo v. Securities and Exchange Commission](../records/lorenzo-v-securities-and-exchange-commission_merits_2019-03-27.md) | 33 | Kagan |
+| 41 | 2019-04-01 | [Biestek v. Berryhill](../records/biestek-v-berryhill_merits_2019-04-01.md) | 34 | Thomas |
+| 42 | 2019-04-01 | [Bucklew v. Precythe](../records/bucklew-v-precythe_merits_2019-04-01.md) | 35 | Breyer |
+| 43 | 2019-04-01 | [Matthews v. Bergdorf](../records/matthews-v-bergdorf_merits_2019-04-01.md) | 36 | Sotomayor |
+| 44 | 2019-04-23 | [Emulex Corp. v. Varjabedian](../records/emulex-corp-v-varjabedian_merits_2019-04-23.md) | 37 | Unsigned order |
+| 45 | 2019-04-24 | [Lamps Plus, Inc. v. Varela](../records/lamps-plus-inc-v-varela_merits_2019-04-24.md) | 37 | Ginsburg |
+
+The twelve new signed opinions include one lead in Keates. Stone-Zsela assigned I–V and Thomas assigned VI to Kruger. Frank and Sturgeon were per curiam. Emulex was dismissed by unsigned order. Its internal 5–4 vote to dismiss the writ produced no public tally or merits rule. Every assigned author belongs to the applicable pool. The resulting totals through Lamps Plus are Ginsburg and Sotomayor five each, all others four each. These include the completed Lamps Plus opinion. For Doe count only the earlier date and name keys. Recount from the opinion tables.
+
+## Section 15 review
+
+**Section 8 negative-statement check passed.** Reviewed Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action and their underlying determinations for all 15 matters. No excluded negative statement remains. The grounds retained identify operative limits and actual objections, a legally unaddressed question with its reason, the status of existing relief or a judgment, or requested relief denied. A process challenge under Din falls outside the preserved count in Allen. Frank requires the unresolved jurisdictional facts to be addressed before settlement review. P.M. removes the predicate of waiver. Biestek distinguishes the categorical question from a separate challenge to the evidence. Bucklew states what must be proved for relief and the independent endpoint of the stay. The employment exclusion removes the federal premise for a class-consent ruling in Lamps Plus. Remand directions distinguish ordinary application, factfinding and remaining legal work.
+
+Checked the judgment, personal joins, scope and status of each writing against the governing text, precedent treatment, operative consequences and mandate. All 53 numbered holding sections are within the ordinary ceiling even counting rules with explanations. The complete topology and selected grounds pass to the public handoff. Breyer’s broader concern about delay in Bucklew remains in the Record and both continuity projections. The public handoff identifies his concurrence. No conference vote, private reasoning, short form of the Chief’s surname or process history enters the handoff.
+
+## Mechanical checks
+
+- All seven approved brief splits, the opening register dates and Holdings synchronization checked. 177 indexed authority selections cover the applicable text, including conditions and controlling material within Limits. All 283 relative references in the slice resolve to the linked file and heading, including repeated headings. Record names use case, event and date. Projected files and new Records have no unresolved relative targets.
+- Manifest has 105 unique scheduled events, 45 completed, with all 15 unscheduled matters retained. The ledger rebuilt without history has 47 Records including two institutional admissions. Dates, counts, names, components, opinion tables, individual lead counts, author pools, record links and projection coverage were compared. No cited revision identifiers to resolve. No close work in this pass.
+- The [generated Render Input](../render-inputs/OT_2018CHUNK3.md) contains 15 exact eleven-block Public Projections in date and case order, including unchanged holdings. The [continuity note](../workspace/continuity.md) and [neutral projection](../workspace/neutral-projection.md) preserve the authority, current rules, published individual grounds, relief and next stage. The neutral text excludes the nonpublic Emulex division.
+- The term checker examined Holdings, seven briefs, 105 inventory rows and corresponding manifest captions, three Render Inputs, 47 Records and two existing outputs. Passed with zero warnings. No rendering or version-control operation was part of this Run.
