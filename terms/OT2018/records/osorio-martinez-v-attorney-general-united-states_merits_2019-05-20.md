@@ -1,0 +1,224 @@
+**Case and dockets:** Osorio-Martinez v. Attorney General United States, Third Circuit No. 17-2159
+**Event and date:** OT2018 · Merits decision · 2019-05-20
+**Result:** Recognition of individual habeas review sustained, 7–2. Preliminary-relief determination vacated and case remanded for prompt individual proceedings, 9–0 on the Court’s resolution of access.
+**Version / lineage:** Original decision.
+
+## Event, authority and continuity
+
+Chief Justice Stone-Zsela and Justices Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch participated at submission and decision. Nine qualified at both stages, six for quorum, five required. Review under 28 U.S.C. §1254(1). The [participation findings](../freeze/OT_2018CHUNK4_PARTICIPATION.md) supply the calendar and service checks. The public blocks below are the decision kernel. They give the question, prior judgment, requested relief, controlling law, precise joins, present force and mandate. They operate from 2019-05-20. Separate positions are preserved for their authors and stated joiners as noncontrolling on that date. The scheduled review concludes. Standing practices, membership and allotments continue.
+
+Law entering [Osorio-Martinez v. Attorney General United States](../entering-law/OT_2018CHUNK4.md) — H 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161 · S 20623 2507 4521 4548 4576 819 1508 20425 4640. Apply the [opening projection](../freeze/OT_2018CHUNK4_OPENING.md) with all effective intervening decisions strictly before 2019-05-20. The interlocutory appeal is reviewable under 28 U.S.C. §1254(1). The February 26, 2018 mandate in *Castro*, Third Circuit No. 16-1339, governs the same eight petitioners’ earlier challenges to individual expedited orders. It vacated the common jurisdictional judgment, required fresh returns and preserved review of material screening errors in live cases. None of these families was dismissed. The disposition of each earlier petition, any cure or change of order and the present force of any stay need individual proof. The later-approved juvenile classifications supply distinct grounds unavailable in the original proceedings. *Castro* I–II governs continuing injury, statutory channels and interim protection. Parts III–IV and *Boumediene* supply the rule of effective review of operative legal authority. The former *St. Cyr* channel has been displaced. *Nielsen v. Preap* addresses detention under a different provision. The October 10 abeyance and May 10 negotiations leave the common question justiciable without establishing every present jurisdictional or equitable fact. No intervening decision changes the governing premise.
+
+## Chief Justice Stone-Zsela
+
+Stone’s core survives revalidation against the interlocutory grant, *Castro*, the appellate facts and the later docket. He accepts custody at filing and adjudication of the common issue now, with individual returns, mootness findings and identification of reachable authority before relief. His earlier preference for first obtaining returns in *Castro* does not displace its governing rule. He joins in full the statutory foreclosure and the distinct constitutional extension to material, genuinely later legal defenses to operative domestic compulsion, here the approved classification and its legal incidents during adjustment proceedings. Neither a substantial-connections inquiry nor a new substantive liberty test is necessary. A discretionary route to return may fail to supply independent effective review. Classification and pendency alone prove neither unlawful execution nor entitlement to adjustment. He sustains access, vacates the preliminary determination and requires prompt individual proceedings without reinstating a categorical jurisdictional denial, continuing an injunction by vacatur or deciding parental claims. Existing protections continue on their own terms. He requires timely preservation where the applicable stay or injunction requirements are met and independent district court adjudication under §§2241 and 2243, ending reliance on a proved operative defect with a reasonable fixed opportunity for lawful cure where appropriate. His factual conditions govern on remand. No alternative ground, narrowing, correction or fallback is used.
+
+## Audit annex
+
+### Independent positions and alternatives
+
+#### Osorio-Martinez v. Attorney General United States
+
+Third Circuit No. 17-2159 · May 20, 2019 · §1254(1). Review of an interlocutory reversal of dissolution of temporary relief and denial of an injunction. Decide law and jurisdiction independently, respect findings unless clearly erroneous and review equitable decisions for abuse of discretion. The appellate court remanded. It issued neither a final writ nor an adjustment.
+
+##### What remains for decision
+
+All eight Associates accept review of the common jurisdictional question under *Castro* I. Each child filed in custody at Berks and faced a completed expedited order authorizing compulsory removal on the appellate record. Release pending the bond dispute did not cancel those orders. No demonstrated intervening event ended every live controversy. The October 10 abeyance concerns rehearing time and mandate in this appeal. The May 10 joint report describes negotiations and requests time. It proves neither a settlement nor a further order. A Board stay about release, an earlier stay pending appeal and any stay of mandate have different objects and durations. None establishes indefinite protection. No current individual threat finding follows.
+
+Apply a separate return and determination to each pair below. In each, the mother appears for the child on the later claim. Her own order remains separately subject to the earlier mandate.
+
+| Earlier petitioners in No. 16-1339 | Present child and inquiry |
+|---|---|
+| Wendy Amparo Osorio Martinez and D.S.R.O. | D.S.R.-O. Check continuing authority on that child's order and effect of that child's classification. |
+| Carmen Aleyda Lobo Mejia and A.D.M.L.L. | A.D.M.-L. Reconcile the extra initial in the same family. Do not substitute the order of the Mejia Melgar family. |
+| Maria Delmi Martinez Nolasco and J.E.L.M. | J.E.L.-M. Check execution and continuing consequences of this child's order separately from the mother's. |
+| Jethzabel Maritza Aguilar Manica and V.G.R.A. | V.G.R.-A. The Aguilar Mancia spelling identifies the same family. Check this child's restraint and relief independently. |
+
+All were included in the February 26, 2018 return. None was in the dismissed family. *Castro* required inquiry in live cases into the actual significant-possibility standard and the required written analysis. It neither annulled any order automatically nor decided the later statutory claim. Coordinate overlapping records without assuming cure or redoing a resolved issue. Require prompt returns on order, execution, present location and restraint, authority, stays, intervening actions, reachable official and effective relief. Permit answers and decide disputed jurisdictional facts. Release or removal requires a continuing injury traceable to that order. The Government invoking voluntary cessation must make absolutely clear the restraint ended, relief is unavailable and renewed reliance cannot reasonably be expected. Dismiss moot claims. Determine when review ended and require the proponent of §2106 vacatur to justify it in equity by responsibility, remaining advantage and public interest.
+
+##### Rival grounds and relief
+
+All reject ordinary statutory jurisdiction. Execution is one of §1252(g)'s named acts. The particular expedited scheme in §§1252(a)(2)(A) and (e) supplies no individual inquiry here. Alienage and actual issuance against the right person are distinct from lawfulness. The child cannot establish the qualifying status by proving juvenile classification. The preponderance inquiry concerns continuing permanent residence, refugee admission or asylum. Only absence of the order or proof of protected status triggers the §1252(e)(4) hearing under §1229a. Section 1252(e)(5) excludes admissibility and relief. Individual subsequent facts cannot be tried in the District of Columbia challenge to written measures under (e)(3). Neither §1252(a)(2)(D) without a proper petition nor *St. Cyr* under the superseded channel cures that omission. Section 1252(f)(1)'s individual exception grants no jurisdiction.
+
+The strongest limitation on *Castro* is that a later opportunity for favorable discretion leaves a lawfully issued order intact. The strongest answer is that a judge can test whether present American compulsion remains legally authorized without awarding the benefit. State findings and federal consent produced affirmative classifications. Section 1255(h) deems parole for adjustment and modifies specified admissibility rules with limited waiver authority. It does not itself establish admission, immediate visa availability, satisfaction of remaining conditions, a favorable exercise of discretion or automatic suspension of removal. The waiting list and possible loss of a domestic opportunity make the legal objection substantial without deciding it. No lawful suspension appears. Agency consideration, the earlier screening return and the limited statutory inquiries furnish no independent judge capable of remedying this alleged defect.
+
+Those sustaining constitutional review would affirm the appellate recognition of a forum, vacate its preliminary-relief determination and remand promptly. Under §§2241 and 2243 require identification of the material legal impediment, disclosure of authority and relevant records, notice, access to counsel, response and focused evidence as necessary. Decide legal authority independently with reasons. Deny the writ absent an operative material defect. If established, end unauthorized reliance to the extent required, allowing lawful cure within a definite reasonable period where appropriate and enforcing release from that restraint if uncured. Preserve independent authority. No admission, adjustment, new screening, §1229a hearing or parental protection by implication.
+
+The Third Circuit's equitable discussion cannot settle the character of relief or supply current findings. Identify independent authority ancillary to live review. Section 1252(b)(3)(B) concerns petitions for review. Apply *Nken* to a genuine preservation stay. Require a strong showing of likely success on the legal objection itself and likely irreparable injury before effective relief. Weigh substantial injury to others and the public interest, merging when the Government opposes. Assess danger, practical review abroad, loss of the opportunity, return prospects, prompt execution and preventing wrongful removal. Removal alone falls short. An injunction against execution requires clear and convincing evidence under §1252(f)(2) that entry or execution is legally forbidden, plus *Winter*'s likely success, likely irreparable injury, favorable equities and consistency with the public interest for the actual restraint. Expedite. No automatic reinstatement or extension of any order.
+
+##### Individual commitments
+
+**Thomas.** Reverse the Third Circuit and sustain denial and dissolution on this claim. In live cases direct dismissal without prejudice to genuine custody challenges or the *Castro* mandate. His *Castro* writing and *Jennings* and *Preap* positions distinguish an unavailable individual writ from a demand for further immigration procedure. Later ties matter more than at the original border encounter but do not convert deemed parole into admission. Even if jurisdiction exists, join return for individual examination without automatic relief. His *Nken* objection is strongest where relief directly bars execution. Apply binding *Castro* II to an actual stay.
+
+**Ginsburg.** Affirm access, vacate preliminary determination and remand on the terms above. Her *Jennings* concurrence separates continuing compulsion from admission, and her *Reno* III-B and IV joins distinguish a capable forum from continuing equitable protection. A subsequent approved classification may change legal authority despite original eligibility for screening. Her *Winter* dissent credits practical irreversibility, but an earlier record cannot establish present necessity for each child. Join both remedial standards. No independent substantial-connections requirement.
+
+**Breyer.** Same divided disposition. His *Boumediene* concurrence join and *Jennings* writing test whether delay would defeat meaningful review. An adjustment decision after execution might never restore the opportunity at stake. That supports urgent inquiry, without establishing entitlement. As in his *Winter* Part I, require examination of the incremental protection and burden of each restriction, considering existing protections on their actual terms. Join the individual writ and both interim rules. Reserve ultimate execution legality.
+
+**Roberts.** Reverse and restore denial and dissolution, dismissing this later theory in live cases. His *Castro* dissent reserves action outside the authorized class. The intervening grant presents that argument more squarely, but the statutory fiction addresses adjustment alone. In his view the claim seeks governmental protection pending a benefit rather than termination of unlawful custody. His *Ramirez* dissent join and *Hernandez* opinion distinguish a proper legal review channel from immunity for an application. If access is sustained, join vacatur and individual return under his *Nken* rule and §1252(f)(2). No renewal based on the prior findings alone.
+
+**Sotomayor.** Affirm access, vacate the preliminary ruling and remand. Her *Castro* agreement and *Jennings* concurrence reject treating executive authority over first entry as conclusive of continuing domestic restraint. The absence of a presently available visa undermines immediate entitlement but leaves the distinct challenge to execution. Require practical access and a remedy capable of ending unauthorized compulsion. Join the stated interim rules, without importing prolonged-detention proof burdens or presuming likely injury from removal.
+
+**Kagan.** Affirm access, vacate preliminary determination and remand. Her *Castro* and *Preap* dissent joins attend to the legal connection between statutory predicates and a special constraint at the time it operates. A later change can be tested without pretending it erases an earlier screening. As in *Hernandez*, legal consequences remain distinct from executive choice. Join the effective individual remedy and exact statutory distinction between preservation and injunction. No right to stay until a visa becomes available.
+
+**Kruger.** Affirm the forum, vacate the preliminary result and remand. Her *Castro* and *Preap* joins keep the source of current coercion separate from its administration. Here the individual legal issue cannot be heard through review of a written policy. Her partial dissent in Ninth Circuit *Hernandez* gives particular weight to the omitted inquiry into statutory power over the very command sought. Require fresh characterization and findings before any restraint. Join the limited remedy without deciding adjustment or execution on the return yet to be made.
+
+**Gorsuch.** Affirm access only for an identified legal challenge to present execution, vacate preliminary determination and remand. His *Preap* concurrence join enforces even broad channeling but expressly reserves competent individual claims. His Second Circuit *Hernandez* join separates law from a discretionary exemption. Here *Castro* supplies the constitutional premise absent from a collective attack on procedures. A judge can deny the claim if no independent legal bar exists. Join the individual inquiry, conditional relief only to end unlawful restraint, and both interim standards. Withhold a broader right to judicial supervision of discretionary timing.
+
+### Reconciliation
+
+#### Osorio-Martinez v. Attorney General United States
+
+Third Circuit No. 17-2159. Plenary submission after October 6 on the supplied record, May 20, 2019 decision. No Supreme Court merits comparator exists for any Justice. The June 18, 2018 interlocutory judgment at 893 F.3d 153 supplies the ruling reviewed, including the panel’s substantial-connections reasoning and preliminary assessment. It supplies no separate votes here. The October 10 abeyance and May 10 joint report establish neither settlement nor a new order. Exclude subsequent events. Apply the February 26, 2018 *Castro* mandate in No. 16-1339 to the overlapping litigation.
+
+**Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch** retain the common positions on reviewability of the jurisdictional question, individual continuing injury and absence of an ordinary statutory route. The families filed in custody at Berks. Release left outstanding orders on the appellate record. Nothing shown extinguishes the common controversy. Require prompt individual returns, responses and findings under *Castro* I on the order, execution, location, authority, intervening action and stays, current restraint, reachable officer and effective relief. Require a remediable continuing injury after release or removal. Enforce the Government’s voluntary-cessation burden and equitable §2106 inquiry on the frozen terms. Decide mootness individually before relief.
+
+The four children D.S.R.-O., A.D.M.-L., J.E.L.-M. and V.G.R.-A. each have the later classification claim. Apply the frozen family crosswalk separately, including the Lobo Mejia initial and Aguilar surname variants. Their mothers represent them. All eight earlier individual orders fall under the screening return. None is in the dismissed family. Coordinate the records under the earlier inquiry into the significant-possibility standard and written analysis. Neither cure nor cancellation follows automatically. No mother acquires protection under her own order through the child’s later claim. The Board release issue, earlier appeal stay and any mandate stay operate on their distinct terms.
+
+Execution falls within §1252(g). *Castro* II and §§1252(a)(2)(A), (e)(1)–(5) leave no ordinary statutory path to try individual later facts. Alienage, actual issuance and identity, and proof by a preponderance of continuing lawful permanent residence, refugee admission or asylum exhaust the pertinent statutory inquiries. Juvenile classification is outside the list. Only lack of the requisite order or proof of qualifying status triggers the statutory §1229a hearing. Preserve the limits on review of admissibility, entitlement, written implementation measures and ordinary petitions in the frozen analysis. The special adjustment rules under §1255(h) deem parole for adjustment, modify particular inadmissibility grounds and permit limited waivers. They do not themselves supply admission, a visa, ultimate eligibility, favorable discretion or an automatic stay.
+
+**Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch** join throughout. Affirm recognition of an individual judicial forum, vacate the preliminary-relief determination and remand promptly. Extend *Castro* III–IV to an identified legal objection to the present execution of the child’s order based on intervening approved juvenile classification and a pending adjustment application. The protected inquiry concerns ongoing domestic compulsion. The original screening and statutory inquiries cannot test this alleged subsequent impediment. Absent suspension or an adequate substitute, displace statutory restrictions only so far as necessary for independent review and effective relief. No additional substantial-connections test or supervision of discretionary immigration timing. *Boumediene* supplies functional review without importing its military proof burden.
+
+Under §§2241 and 2243 require the petitioner to identify the material legal defect and the Government to disclose its authority and pertinent records. Provide notice, meaningful access to counsel, response, focused proof as needed and a reasoned independent legal determination. Deny relief absent an operative material defect. Otherwise end unauthorized reliance to the extent necessary, allowing lawful cure where appropriate by a definite reasonable deadline and discharge from that restraint if uncured. Preserve independent authority. The present record cannot determine each child’s execution claim or need for protection. Decisions on adjustment belong to the agency.
+
+Ginsburg and Sotomayor carried the distinction between control of entry and current restraint into *Jennings*. Breyer’s *Boumediene* and *Jennings* positions give weight to loss of effective relief through delay. Kagan’s *Castro* and separate *Preap* positions connect a present constraint to its actual legal predicates. Kruger joined *Castro* and requires distinct statutory authority for the specific command as in her Ninth Circuit *Hernandez* writing. Gorsuch’s *Preap* position preserves competent individual claims despite his broader reading of channeling. His Second Circuit *Hernandez* join supports the limited legal inquiry, excluding review of the merits or timing of discretionary relief.
+
+**Thomas and Roberts** join a partial dissent. In live cases reverse on access, sustain dissolution and denial and direct dismissal of this later theory without prejudice to the earlier mandate or a genuine custody challenge. Their *Castro* dissent preserved an objection to action outside the authorized class. In their view adjustment-only parole leaves the children within the class subject to execution and the actual relief would protect a discretionary opportunity. Thomas’s *Jennings* and *Preap* positions reinforce the statutory restriction. Roberts’s distinction in *Hernandez* between a legal forum and substantive protection for an application supports the same disposition.
+
+**On the Court’s recognition of access**, Thomas and Roberts join the other six in vacating the appellate preliminary determination and requiring expedited individual reconsideration on current returns. All eight accept *Castro* II. Identify independent ancillary authority, characterize the actual restraint and observe §1252(f)(1)’s individual limit. Section 1252(b)(3)(B) concerns petitions for review. A genuine preservation stay requires a strong showing of likely success on the legal objection, likely irreparable harm before effective relief and weighing injury to others and the public interest, merged when the Government opposes. Apply *Nken* to actual danger, loss of opportunity, effective review abroad and return, prompt enforcement and prevention of unlawful removal. Removal alone does not suffice. An injunction against execution requires clear and convincing evidence under §1252(f)(2) that the law forbids entry or execution plus *Winter*’s likely success, likely irreparable injury, favorable equities and public interest for that particular measure. Thomas’s *Nken* objection to treating an injunction as a stay remains compatible with this distinction. No automatic extension, revival or grant of interim protection.
+
+### Form, shared ground and final compatibility
+
+Signed plenary opinion in four parts. Parts I and II address the live common question, returns, earlier mandate and statutory channels. Part III addresses constitutional access, independent adjudication and effective final relief. Part IV governs the separate interim decision. The Chief assigns both components. Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch form the tentative and final judgment majority on access and join all four parts. All seven are eligible for the whole opinion. Thomas and Roberts join I, II and IV, including vacatur and expedited reconsideration given access, making that disposition unanimous on the Court’s premise. They dissent from III and the judgment sustaining access. Only the seven are full joiners. Roberts writes for the two on the distinction between ending a restraint outside lawful authority and preserving an opportunity for a discretionary benefit. Their preferred disposition in live cases would sustain dissolution and denial and require dismissal of this theory.
+
+The same existing order can raise different legal objections at screening and execution. Limiting review to material legal authority preserves the distinction Ginsburg and Sotomayor draw between admission and restraint, Breyer’s concern for relief before delay defeats review, Kagan’s insistence on an operative legal predicate, Kruger’s attention to authority for the specific command and Gorsuch’s exclusion of control over discretionary timing. *Castro*’s separate stay and injunction standards answer Thomas’s concern about the substance of an injunction and preserve Roberts’s distinction between a forum and temporary protection. Neither joins the extension from a defect in the legal basis for screening to an asserted bar arising during adjustment. The formulation requires no changed commitments. No projected settlement, execution, automatic protection, replacement order or fresh screening supplies a premise for future review.
+
+### Assignment
+
+Before assignment — Stone-Zsela 5, Thomas 5, Ginsburg 5, Breyer 6, Roberts 6, Sotomayor 5, Kagan 5, Kruger 6, Gorsuch 6. Last counted — Mission Product Holdings, Inc. v. Tempnology, LLC, No. 17-1657 (2019-05-20). Eligible throughout — Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch. Balance pool — Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch. Stone-Zsela assigns to Sotomayor. Fit governs both components. Sotomayor’s positions in Castro and Jennings distinguish initial entry from continuing domestic restraint. Her treatment of the lack of an available visa makes especially clear how a legal objection to present execution can be heard without an order awarding a benefit. That distinction also gives the district court a precise issue on which to assess prospects of success. She preserves the joint interim ruling and the dissent on access.
+
+## Sources and status
+
+[Section I](../freeze/OT_2018CHUNK4_NEUTRAL.md), Osorio-Martinez v. Attorney General United States, A and E, supplies the source map for the facts, arguments and proceedings. The manifest governs the action date. B–D, [preflight](../freeze/OT_2018CHUNK4_PREFLIGHT.md) and the [preparation receipt](../freeze/OT_2018CHUNK4_PREPARATION.md) distinguish governing law from alternative readings, reconstructed arguments and unresolved facts. Research cutoff 2019-05-20, immediately before decision. No independent follow-on event is admitted.
+
+The [independent positions](../freeze/OT_2018CHUNK4_56_60_COMMITMENTS.md) and [reconciliation](../freeze/OT_2018CHUNK4_56_57_RECONCILED.md) are frozen separately. Assignment and compatibility are inferences. Section II checked against the grant, actual posture, remedies, earlier law and exact joins. [Chunk validation](../freeze/OT_2018CHUNK4_VALIDATION.md) records the chronology, arithmetic, limits, source and projection checks. Entered in current state 2026-12-31 as records/osorio-martinez-v-attorney-general-united-states_merits_2019-05-20.md.
+
+## Public Projection
+
+## Event
+
+*Osorio-Martinez v. Attorney General United States*, Third Circuit No. 17-2159. October Term 2018. Submitted on the record after October 6, 2018, on an unspecified day. Decided May 20, 2019.
+
+On certiorari under 28 U.S.C. §1254(1) to the Third Circuit. On June 18, 2018, that court reversed the District Court’s dissolution of a temporary restraining order and denial of injunctive relief and remanded. The question is whether the Suspension Clause requires a judicial forum for a child subject to expedited removal who later obtained Special Immigrant Juvenile classification and has an application for adjustment of status pending. The Government seeks reversal. The four children, represented by their mothers, seek review of present authority to remove them and protection of that review pending decision.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch participated at submission and decision.
+
+## Public Action
+
+The Court sustains the Third Circuit’s recognition of individual judicial review, vacates its determination on preliminary relief and remands.
+
+## Judgment & Remedy
+
+| Component | Vote | **Supporting** | **Opposing** |
+|---|---|---|---|
+| Affirm recognition of a judicial forum for a live challenge to present authority to execute the child’s order | 7–2 | Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger, Gorsuch | Thomas, Roberts |
+| Given that forum, vacate the preliminary-relief determination and remand for prompt individual proceedings | 9–0 | Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger, Gorsuch | None |
+
+The District Court’s categorical refusal of jurisdiction cannot stand. Vacatur neither revives the temporary restraining order nor grants a stay or an injunction. Existing judicial and administrative protections operate on their own terms.
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Court opinion | Sotomayor | Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch throughout. Thomas and Roberts join Parts I, II and IV, the last on the Court’s resolution of access. |
+| Concurrence in part and dissent in part | Roberts | Thomas joins in full. Both dissent from Part III and would deny access on this ground. |
+
+## Holdings
+
+Parts I, II and IV state the law for all nine Justices. Part III states the law for Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch.
+
+### I. Continuing injury and the earlier proceedings
+
+Custody when a person files for habeas review satisfies the custody requirement. Exposure to compulsory removal under an outstanding order supports review of a common bar to jurisdiction despite release, but each petitioner must show a continuing injury from that order that a court can still remedy before obtaining individual adjudication.
+
+The families entered without inspection in September and October 2015. Officers apprehended them almost immediately within four miles of the border. Negative credible-fear findings upheld by immigration judges led to expedited orders. The families filed in custody at Berks. They were released on conditional parole and remained free at argument below. As in *Castro*, a ruling ending reliance on the challenged order could relieve an actual constraint even if other authority could support a new proceeding. The order of October 10, 2018, held the rehearing deadline and mandate in abeyance. The May 10, 2019 report describes negotiations and requests more time. Neither a settlement nor a general end to exposure appears. The record permits decision of the common question.
+
+The earlier *Castro* mandate covers the separate orders of Wendy Amparo Osorio Martinez and D.S.R.-O., Carmen Aleyda Lobo Mejia and A.D.M.-L., Maria Delmi Martinez Nolasco and J.E.L.-M., and Jethzabel Maritza Aguilar Mancia and V.G.R.-A. The earlier caption’s A.D.M.L.L. and Aguilar Manica identify the same child and mother in their respective families. All eight earlier petitions returned for individual inquiry. The earlier judgment vacated a common dismissal, leaving the effect of each order to individual determination. The present claims belong to the four children. Relief on a child’s later claim does not protect the mother against her own order.
+
+### II. Limits of statutory review
+
+The immigration statutes close the ordinary route to individual judicial review of this objection to execution. The specific expedited-removal inquiries omit later juvenile classification and its legal consequences.
+
+Execution is one of the acts covered by §1252(g) under *Reno v. American-Arab Anti-Discrimination Committee*. The REAL ID Act’s exclusive petition procedure in §1252(a)(1), (a)(5) and (b)(9) preserves the expedited-removal restrictions of §1252(a)(2)(A) and (e). Section 1252(a)(2)(D) protects legal and constitutional questions on an otherwise authorized petition. It supplies none here. The earlier statutory basis of *INS v. St. Cyr* cannot overcome the express withdrawal.
+
+Under §1252(e)(2) and (5) the judge may determine alienage, whether a §1225(b)(1) order actually issued against this person and whether the petitioner proves by a preponderance of the evidence continuing lawful permanent residence, admission as a refugee under §1157 or a grant of asylum under §1158 still in force. Actual inadmissibility and entitlement to relief are outside that inquiry. Only lack of such an order against the person or proof of a listed protected status triggers the §1252(e)(4) remedy of a hearing under §1229a.
+
+Section 1252(e)(1) restricts equitable relief and bars class certification. Within 60 days of first implementation, §1252(e)(3) permits suit in the District Court for the District of Columbia over the constitutionality of the statute or an implementing regulation or the legality of an implementing regulation, written policy directive, written policy guideline or written procedure. These children challenge the effect of individual events after their orders issued.
+
+### III–A. The right to test present authority
+
+Absent lawful suspension or an adequate substitute, a person in custody here when filing and still subject to compulsory removal under an expedited order may obtain individual habeas review of a later legal defense materially affecting present authority to execute it. That protection reaches a child’s claim based on subsequent Special Immigrant Juvenile approval and its legal incidents while adjustment is pending. Neither approval nor pendency alone establishes unlawful execution.
+
+The Berks County court found reunification with one or both parents unworkable because of abuse, neglect or abandonment and return contrary to each child’s best interests. With the Secretary’s consent, federal authorities approved the children’s classification under §1101(a)(27)(J) in late 2016. They applied for adjustment and went on a waiting list because visas were unavailable.
+
+The Government correctly distinguishes classification from admission. Section 1255(h)(1) treats a classified child as paroled for adjustment under §1255(a). For admissibility §1255(h)(2)(A) removes the grounds in §1182(a)(4), (5)(A), (6)(A), (6)(C), (6)(D), (7)(A) and (9)(B), including presence without admission or parole. Subparagraph (B) permits individual humanitarian, family-unity or public-interest waivers, disregarding ties to natural or former adoptive parents. It excludes §1182(a)(2)(A)–(C) and (3)(A)–(C) and (E), with an exception in (2)(C) for a single offense of simple possession of at most 30 grams of marijuana. Adjustment still requires an application, eligibility for an immigrant visa, admissibility under those rules, an immediately available visa and favorable agency discretion.
+
+That distinction bears on whether the children can prevail. It cannot answer who may test the Government’s power to act now. *Castro* recognized judicial authority to end domestic compulsion unsupported by law even for a person apprehended just inside the border. Treating a child as seeking initial admission does not answer a challenge to that compulsion. No further test of substantial connections is needed. A later restriction can defeat present legal authority as fully as an original defect. A judge can end unauthorized reliance on an order without granting adjustment or directing when the agency must act.
+
+The original screening could not have tested a later defense. The statutory inquiries cannot reach it now. Discretionary permission to return would leave the legal issue to the Executive. *Boumediene* requires effective independent review. No suspension or adequate substitute appears. The statutory restrictions must yield so far as necessary to permit that review and effective relief.
+
+### III–B. Individual adjudication and relief
+
+Under 28 U.S.C. §§2241 and 2243 the district judge must independently decide the material legal objection on the individual record and give reasons. If a proved defect still deprives the Government of authority, the judge must end reliance on the defective authority to the extent necessary to relieve the restraint.
+
+As in *Castro*, the petitioner must identify the material legal defect. The Government must promptly disclose the authority it invokes and supply the pertinent records. Give notice of material grounds, meaningful access to counsel and a chance to respond. Take focused evidence as needed. *Boumediene* supplies the requirement of an effective inquiry. Its burden of proof for prolonged military detention belongs to that setting.
+
+Deny relief absent an operative material defect. Otherwise set the order aside as necessary. Where lawful correction is possible and appropriate the judge may allow a definite reasonable period fixed for the individual case and must enforce discharge from that restraint if the defect remains at the deadline. Independent lawful authority remains available. The writ confers neither admission nor an automatic immigration hearing. Adjustment belongs to the agency. The individual effect of the asserted defense depends on current facts concerning each order, the child’s status and the authority now asserted.
+
+### IV. Preserving an effective decision
+
+A court must identify lawful authority ancillary to the live proceeding and decide each request promptly according to the actual restraint sought. A stay that preserves review and an injunction against execution of a final order have different requirements.
+
+Section 1252(f)(1) limits lower courts’ power to restrain operation of the covered provisions, except as applied to an individual against whom proceedings have begun. The exception creates no jurisdiction. Section 1252(b)(3)(B) concerns petitions for review. Here protection must serve the court’s power to make individual habeas review effective.
+
+Under *Castro* and *Nken*, a stay requires a strong showing of likely success on the legal objection and likely irreparable harm before effective relief. Weigh substantial injury to others and the public interest, which merge when the Government opposes the stay. Removal alone is insufficient. Assess danger abroad, loss of the opportunity for adjustment, practical access to review from abroad and the prospect of effective return. Prompt enforcement and prevention of unlawful removal both matter.
+
+For a preliminary injunction against removal under a final order, §1252(f)(2) requires clear and convincing evidence that the law forbids entry or execution of that order. Under *Winter* the applicant must also establish likely success, likely irreparable injury before judgment, equities favoring the particular restraint and consistency with the public interest. Consider the protection the measure would add to safeguards already in force.
+
+The Court reviews jurisdiction and legal standards independently, findings for clear error and preliminary relief for abuse of discretion. The juvenile findings and possible loss of an in-country opportunity supply serious grounds for concern. The Third Circuit’s preliminary assessment left the nature of the restraint and §1252(f)(2) unaddressed. Current individual evidence is needed to judge both the risk before decision and the protection required.
+
+## Precedent Treatment
+
+- *Castro v. U.S. Department of Homeland Security* now extends to material legal defenses arising after an expedited order. Its rules for individual returns, statutory review, screening, effective relief and interim protection remain in force.
+- *Reno v. American-Arab Anti-Discrimination Committee* identifies execution among the acts covered by §1252(g) and distinguishes an exception to a remedial restriction from a grant of jurisdiction.
+- *INS v. St. Cyr* remains an interpretation of the former statutory route to judicial review of legal eligibility.
+- *Boumediene v. Bush and Al Odah v. United States* requires judicial power to test present authority independently and end unlawful restraint.
+- *Nken v. Holder* continues to govern genuine stays preserving review, including the need to show concrete danger of irreparable injury.
+- *Winter v. Natural Resources Defense Council* requires a separate equitable justification for the precise preliminary injunction requested.
+
+## Law After Decision
+
+A court considering domestic compulsory removal must be able to test a material legal impediment that arose after the expedited order, including a defense grounded in later federal approval of juvenile classification. Where custody attached at filing and a remediable injury continues, the constitutional writ supplies that review in the absence of lawful suspension or an adequate substitute. Success turns on the legal effect of the change on present authority. Preservation of review requires its own timely showing.
+
+## Separate Writings
+
+Justice Roberts, joined by Justice Thomas, concurs in part and dissents in part. Both would reverse on access in live cases, sustain dissolution and denial of preliminary relief and direct dismissal of this later theory without prejudice to the earlier *Castro* mandate or a genuine custody challenge.
+
+Their distinction in *Castro* was between action against a person outside the class Congress made subject to removal and a request to preserve further consideration by immigration officials. These children were apprehended almost immediately after entering without inspection and received the prescribed examinations. Section 1255(h) treats them as paroled for adjustment alone. Its benefits leave them within the class subject to execution. The practical relief would protect the chance of a favorable discretionary decision. In their view the constitutional writ does not require the courts to preserve that opportunity. They accept the limits Congress placed on ordinary judicial review. Given the Court’s contrary holding on constitutional access, they agree that relief must be reconsidered promptly on individual returns and that an order actually enjoining removal must meet §1252(f)(2).
+
+## Procedure After Action
+
+On remand obtain prompt returns for each child identifying the original order, any execution, withdrawal, replacement or cure, current location, restraint and authority, classification and adjustment status, applicable protections or substitute review, the responsible official reachable for relief and the relief still possible. Allow responses and resolve disputed jurisdictional facts. After release or removal require a continuing remediable injury from that order. If the Government invokes voluntary cessation it must make absolutely clear that the restraint has ended, no effective relief remains and recurrence under that authority cannot reasonably be expected.
+
+Dismiss moot claims and determine when review became unavailable. Set aside a merits judgment entered after the controversy ended. For a judgment entered while the dispute was live, the party seeking vacatur under §2106 must justify it in equity in light of responsibility for lost review, any continuing advantage from the judgment and the public interest.
+
+Coordinate the earlier returns under *Castro*. Each earlier order remains subject in a live case to inquiry into the actual use of the significant-possibility standard for asylum eligibility at both levels and the officer’s required written analysis. The earlier appellate removal stay ran pending that appeal. Any separate mandate stay has its own duration. The Board’s stay concerned release. The later abeyance concerned rehearing and the mandate in this appeal. The May 10 request establishes no further extension.
+
+In each live proceeding decide interim protection promptly enough for effective review and adjudicate the later legal objection in the District Court.
+
+## Source Notes
+
+*Osorio-Martinez v. Attorney General United States*, 893 F.3d 153 (3d Cir. 2018), Parts I–III and notes 1–6. Third Circuit No. 17-2159, judgment of June 18, 2018, order of October 10, 2018, and joint status report of May 10, 2019, pp. 1–3. *Castro*, Third Circuit No. 16-1339, 835 F.3d 422, caption and procedural history, and this Court’s decision of February 26, 2018, Parts I–IV.
+
+U.S. Const., Art. I, §9, cl. 2. 28 U.S.C. §§1254(1), 2106, 2241, 2243. 8 U.S.C. §§1101(a)(27)(J), 1225(b)(1), 1229a, 1252(a), (b), (e)–(g), 1255(a), (h).
