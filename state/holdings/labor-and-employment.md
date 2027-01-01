@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Labor and Employment
 
@@ -899,6 +899,27 @@ See also [certification of the Iowa class and allocation of the verdict](../HOLD
 **Proposition-level authority:** Part III of Justice Ginsburg’s opinion of the Court, joined by all except Thomas.
 
 **Treatment of earlier authority:** *Genesis HealthCare* governs consent to party status.
+
+### Minimum wages, standby time and premiums on offshore drilling platforms
+
+#### Parker Drilling Management Services, Ltd. v. Newton — pay and other employment duties
+
+**Docket or dockets:** No. 18-389.
+**Decided:** June 10, 2019.
+
+For adoption of adjacent state law on the Outer Continental Shelf in *Parker Drilling Management Services, Ltd. v. Newton*, No. 18-389, June 10, 2019, see Maritime Law.
+
+##### May California supply its own measure of minimum pay, standby hours or overtime on these platforms?
+
+**Holding:** The Fair Labor Standards Act and federal waiting-time rules answer those questions. Section 1333(a) of Title 43 therefore excludes California’s higher minimum, automatic pay for time under employer control, daily overtime and double pay. Section 218(a) of Title 29 protects independently applicable higher floors and shorter maximum workweeks without extending California’s territory or adopting its law offshore.
+
+**Proposition-level authority:** Part II of Justice Thomas’s unanimous opinion, applying Part I.
+
+**Material application:** Sections 206 and 207 set the minimum and ordinarily require at least time and a half beyond forty hours in a workweek. Remaining on call at the workplace can count as work. An employee relieved long enough to use the time effectively for personal pursuits may be off duty. Federal rules also cover sleep during extended duty and private time during extended residence. On independent review of judgment on the pleadings, accept that Newton had to stay aboard for twelve unpaid hours between shifts. That constraint matters to the federal inquiry, but presence alone during extended residence does not establish continuous work.
+
+**Limits and questions not reached:** The pleadings establish neither the compensable hours nor a shortfall. Newton pleaded no federal wage claim.
+
+**Operative remedy or transition:** The Court vacated the Ninth Circuit’s judgment and remanded. Compare the duty to provide meal breaks with compensation for work during meals, wage statements to employees with employer recordkeeping, and final-pay deadlines with ordinary paydays. For Private Attorneys General Act penalties and unfair competition, exclude failed grounds and examine the surviving duties, the source and consistency of enforcement rules and the proposed relief. Allow clarification under ordinary pleading rules of the Goleta allegation and any work on California land or in its territorial waters. Apply the law governing each location.
 
 ### Required clinical education and separable staffing work
 
@@ -2661,6 +2682,25 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 
 **Treatment of earlier authority:** *Walters* supplies the rule for counting actual employment relationships and reserved the jurisdictional question resolved here. *Zipes* distinguished a Title VII filing requirement from jurisdiction. *Young* likewise treated a substantive defense as compatible with jurisdiction over a substantial federal claim.
 
+### Public employers and the employee minimum under the Age Discrimination in Employment Act
+
+#### Mount Lemmon Fire District v. Guido
+
+**Docket or dockets:** No. 17-587.
+**Decided:** November 6, 2018.
+
+##### Must a political subdivision meet the employee threshold in 29 U.S.C. §630(b)?
+
+**Holding:** A State, its political subdivisions, agencies or instrumentalities of either, and interstate agencies qualify as employers under §630(b)(2) regardless of size. The requirement of at least twenty employees each working day in each of at least twenty calendar weeks in the current or preceding calendar year applies to the first sentence’s category of persons engaged in an industry affecting commerce. Coverage is an element of the claim. The plaintiff must prove it when the defendant raises a timely objection.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for all eight participants. Gorsuch took no part.
+
+**Material application:** The Court independently decided the legal effect of the fire district’s undisputed status as a political subdivision. Unlike the agent provision, the 1974 addition of governmental employers contains no reference back to a qualifying person. Title VII includes governments within its counted category and supplies no threshold here.
+
+**Operative remedy or transition:** Affirm the Ninth Circuit. Its reversal of summary judgment stands. Guido and Rankin must still establish discrimination under §623.
+
+**Treatment of earlier authority:** *Arbaugh* requires clear direction to make coverage jurisdictional. Section 630(b) contains none. *Kimel*’s rules on enforcement against States remain intact.
+
 ### Title VII retaliation after employment
 
 #### Robinson v. Shell Oil Co.
@@ -3952,6 +3992,62 @@ See Federal Courts: Justiciability on [the relief still available after producti
 
 **Operative remedy or transition:** The Second Circuit’s judgment is vacated. The district court must deny the FAA motion and proceed with the ADEA claims unless a distinct legal basis to enforce the agreement was properly presented and preserved. Only if that basis and effective access are established must the court enforce the submission and stay the judicial claims under that authority.
 
+### A separately signed hiring condition and federal authority to compel class arbitration
+
+#### Lamps Plus, Inc. v. Varela — employment exclusion and enforcement
+
+**Docket or dockets:** No. 17-988. Judgment below, 701 F. App’x 670 (9th Cir. 2017).
+**Decided:** April 24, 2019.
+
+For appealability and the included coverage question in *Lamps Plus, Inc. v. Varela*, No. 17-988, April 24, 2019, see Federal Courts.
+
+##### Can the Federal Arbitration Act enforce either form of arbitration under this hiring condition?
+
+**Holding:** No. Section 1 excludes employment contracts throughout the Act’s commerce reach. A predispute arbitration promise required to obtain or retain a job belongs to that exchange even when signed separately. Sections 2 through 4 authorize neither compulsion nor a required stay here. Courts must determine coverage before enforcing even a delegation. Broad language and state rules of construction cannot supply federal authority.
+
+**Proposition-level authority:** Part III of Justice Ginsburg’s unanimous opinion.
+
+**Material application:** The undisputed finding made signature a hiring condition. The agreement covered employment disputes. A separate signature and three days to revoke showed no meaningful independent transaction. Varela’s particular warehouse tasks made no difference.
+
+**Limits and questions not reached:** Exclusion prevented decision of the federal question about inferring class consent from general terms. The grant excluded interpretation, delegation and application of California Civil Code §1654 under any independent enforcement authority.
+
+**Operative remedy or transition:** Vacate and remand through the Ninth Circuit. Set aside the class order and resulting dismissal, deny federal compulsion and restore the civil action. If Lamps Plus establishes another source of enforcement timely invoked, preserved and still available, decide coverage, assent, defenses, decisionmaker, permitted form and enforceability under that law. Invoking California interpretation alone does not invoke independent enforcement. Otherwise proceed in court.
+
+**Treatment of earlier authority:** *Circuit City* includes nontransportation work. *Rent-A-Center* and *Epic Systems* govern mandatory job terms, distinct from the independent registration in *Gilmer*. *New Prime* gives the court the coverage inquiry. *Henry Schein* enforces effective delegation within covered transactions.
+
+### Arbitration of an independent contractor’s personal undertaking to work
+
+#### New Prime Inc. v. Oliveira — statutory coverage and delegation
+
+**Docket or dockets:** No. 17-340.
+**Decided:** January 15, 2019.
+
+For appellate jurisdiction and the mandate to the First Circuit in *New Prime Inc. v. Oliveira*, No. 17-340, January 15, 2019, see Federal Courts.
+
+##### Who determines statutory coverage when the parties expressly delegate questions of arbitrability?
+
+**Holding:** The party invoking §§3 or 4 of the Federal Arbitration Act must establish coverage. Before enforcing even an express delegation under the Act, the court must independently decide whether §1 excludes the underlying work agreement. A separate document cannot by itself take the promise outside that exchange.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for all eight participating Justices. Gorsuch took no part.
+
+**Material application:** The delegation arose from Oliveira’s exchange of work for compensation. New Prime showed no independent commercial bargain. Oliveira could raise the exclusion without separately contesting the delegation’s validity.
+
+**Treatment of earlier authority:** *Rent-A-Center*, *Nitro-Lift* and Part II of *Epic Systems* require examining the work exchange first, including promises required to obtain or keep employment. Within the Act, *Buckeye* allocates challenges to the whole contract’s validity, *First Options* requires clear and unmistakable agreement to delegate the particular question and *Henry Schein* bars judicial screening of delegated questions for futility.
+
+##### Does the employment exclusion reach a genuine independent contractor?
+
+**Holding:** A contract of employment under §1 includes an individual worker’s agreement to perform services personally within the commerce reach asserted for the Act, including outside transportation. An independent-contractor designation or actual independent-contractor status leaves that exclusion intact. A purchase of carriage alone does not establish personal service.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the same eight Justices.
+
+**Material application:** Both parties treated the agreement in Hallmark’s name as Oliveira’s own undertaking to drive interstate freight. His choice of loads and routes and responsibility for expenses concerned performance of that undertaking. Sections 2–4 supply no authority to enforce the arbitration promise or delegation.
+
+**Limits and questions not reached:** The Court left open contracts by enterprises providing services through a workforce, Oliveira’s wage-law status, enforcement under state law or inherent judicial power and forfeiture of those grounds.
+
+**Operative remedy or transition:** Discovery into employee status is unnecessary on this motion. The wage suit may proceed subject to any independent ground for enforcement New Prime establishes was available, timely invoked and preserved.
+
+**Treatment of earlier authority:** *Circuit City* continues to exclude employment agreements throughout the Act’s asserted commerce reach. The Court answers its reserved contractor question for a worker’s personal undertaking. *Eckert’s Case* illustrates the use of employment to describe work before a court classified the worker.
+
 ### Mandatory separate arbitration and joint pursuit of employment claims
 
 #### Epic Systems Corp. v. Lewis — employment exclusion and concerted activity
@@ -4662,6 +4758,29 @@ United States v. Mead Corp. and Christensen v. Harris County retain their distin
 Leatherman v. Tarrant County Narcotics Intelligence and Coordination Unit retains its source-based rejection of invented pleading requirements in its own field. Swierkiewicz v. Sorema N.A. governs the later federal complaint, not what constitutes a timely administrative charge.
 
 EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement authority and the actual prerequisites for relief; it supplies no independent verification-timing rule.
+
+### Forfeiture of a Title VII charge objection after litigation on the merits
+
+#### Fort Bend County v. Davis — enforcement and loss of the defense
+
+**Docket or dockets:** No. 18-525.
+**Decided:** June 3, 2019.
+
+For jurisdiction despite omission from the charge in *Fort Bend County v. Davis*, No. 18-525, June 3, 2019, see Federal Courts.
+
+##### When must a court enforce an objection that the charge omitted the claim, and did the County preserve it?
+
+**Holding:** In a private Title VII action the court must enforce the charge requirement on proper, timely objection. An employer forfeits an available objection by responding only generally about jurisdiction and litigating through summary judgment, appeal and remand before identifying the omission. Forfeiture requires no intent to surrender the defense.
+
+**Proposition-level authority:** Justice Ginsburg’s unanimous opinion.
+
+**Material application:** Davis added religion to the questionnaire while the formal charge remained unchanged. Even assuming omission, the County’s general disclaimer of information about jurisdiction gave no notice of the known defense. It waited about five years, until after defending its merits judgment on appeal and losing on the religion claim.
+
+**Limits and questions not reached:** The grant excluded the questionnaire’s effect and futility. The decision sets no universal pleading deadline or equitable exception to a timely defense.
+
+**Operative remedy or transition:** The Court affirmed the Fifth Circuit’s reversal of dismissal and remand. Davis must prove religious discrimination without facing the forfeited defense. Belief and hardship remain disputed. Summary judgment for the County on retaliation stands.
+
+**Treatment of earlier authority:** *Hamer* distinguishes mandatory enforcement from loss of an objection. *Kontrick* and *Eberhart* recognize forfeiture after merits litigation. *Nutraceutical* enforced the class-certification appeal limit and *Fourth Estate* the copyright registration prerequisite on timely objections. *Edelman* concerns verification of a sufficient charge and *Holowecki* concerns the age-discrimination statute.
 
 ### Administrative charges and conciliation under the Age Discrimination in Employment Act
 

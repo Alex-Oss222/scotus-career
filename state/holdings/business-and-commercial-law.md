@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Business and Commercial Law
 
@@ -370,6 +370,33 @@ For the other question-level holdings in United States National Bank of Oregon v
 - Hensley v. Eckerhart, 461 U.S. 424: its distinction between prevailing status and reasonable compensation informs discretion, without importing every civil-rights fee rule.
 - City of Burlington v. Dague, decided June 24, 1992: the contingency-enhancement prohibition under its two environmental statutes remains bounded to those provisions; this decision adds no §505 enhancement holding.
 - Farrar v. Hobby, decided December 14, 1992: the distinction between §1988 eligibility and an explained amount determination remains intact; its nominal-relief rule does not decide copyright parity or command a fee here.
+
+### Taxable costs and additional litigation expenses in copyright suits
+
+#### Rimini Street, Inc. v. Oracle USA, Inc.
+
+**Docket or dockets:** No. 17-1625.
+**Decided:** March 4, 2019.
+
+##### Does the authority to award full costs permit recovery outside the general cost statutes?
+
+**Holding:** In a Copyright Act civil action 17 U.S.C. §505 permits an award by or against any party other than the United States or its officers of all, part or none of the costs taxable under 28 U.S.C. §§1920 and 1821. The scope of authority is reviewed independently. Discretion over amount adds no expense category, however necessary the expense.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela for a unanimous Court.
+
+**Treatment of earlier authority:** *Crawford Fitting* supplies the statutory limits absent additional authority. Under *Marx*, Civil Rule 54(d)(1) presupposes eligibility. *Fogerty* and *Kirtsaeng* preserve evenhanded, case-specific discretion over §505’s separate award of reasonable attorney’s fees to a prevailing party, subject to the title’s other provisions. The Court rejects the Ninth Circuit’s *Twentieth Century Fox* construction allowing extra categories under §505.
+
+##### What must a party establish before the court taxes an expense?
+
+**Holding:** The claimant must substantiate the service actually furnished, its statutory category and amount, and necessity where required. Statutory limits govern each item. Labels such as electronic discovery or expert services cannot establish eligibility. An allowed bill of costs enters the judgment.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela for a unanimous Court.
+
+**Limits and questions not reached:** Section 1920 covers clerk and marshal fees, printed or electronically recorded transcripts necessarily obtained for use in the case, printing and witness fees, exemplification and necessary copies of materials, §1923 docket fees, court-appointed experts and interpreters, and special interpretation services under §1828. Section 1821 generally allows an eligible witness $40 per day of attendance and necessary travel time, qualifying travel expenses and subsistence within statutory ceilings when distance requires overnight lodging.
+
+**Operative remedy or transition:** Reverse in part and remand to remove the entire $12,774,550.26 awarded outside the schedule and enter judgment without duplication. The $3,435,281.25 taxable award stands. The Ninth Circuit’s reversals on the state computer-law claims and the chief executive’s fee liability stand. Its other merits and damages dispositions and separate remand to reconsider attorney’s fees against Rimini remain in effect.
+
+**Treatment of earlier authority:** *Taniguchi* confines interpreter compensation to oral interpretation and excludes written translation. *Arlington Central* precludes shifting a retained expert’s professional charge as ordinary witness costs. Court-appointed experts have separate authority.
 
 ### Objective reasonableness and discretion in copyright fee awards
 
@@ -795,6 +822,45 @@ See also [the burden of defeating a demand against the estate](../HOLDINGS.md#in
 
 **Treatment of earlier authority:** Under *Jerman*, a deliberate act may produce an unintended violation but a misreading of the collection statute itself cannot support the defense.
 
+### Debt verification and nonjudicial foreclosure
+
+#### Obduskey v. McCarthy & Holthus LLP
+
+**Docket or dockets:** No. 17-1307.
+**Decided:** March 20, 2019.
+
+##### Does enforcing a security interest through a trustee’s sale alone establish general debt collector status?
+
+**Holding:** Nonjudicial foreclosure and its legally required preliminary steps alone satisfy neither general definition in 15 U.S.C. §1692a(6). Independent payment efforts accompanying foreclosure remain subject to the Fair Debt Collection Practices Act if the business uses interstate commerce or the mails principally to collect debts or regularly collects or tries to collect, directly or indirectly, debts actually or allegedly due another.
+
+**Proposition-level authority:** Justice Gorsuch’s Part I, unanimous.
+
+**Material application:** A covered debt is an actual or alleged consumer obligation to pay money from a transaction primarily for personal, family or household purposes, even after judgment. The sale reduces the debt and the threatened loss pressures the borrower to pay. Those effects alone do not turn realization of collateral into ordinary collection.
+
+**Treatment of earlier authority:** *Henson* requires affirmative coverage. Identifying another as the person owed payment or showing that an exclusion fails does not establish collection. *Midland Funding* involved an actual demand for payment from a bankruptcy estate.
+
+##### What protection applies on the basis of security enforcement alone?
+
+**Holding:** A business using interstate commerce or the mails principally to enforce security interests qualifies on that ground only for §1692f(6). It may neither take nor threaten nonjudicial action to dispossess someone of property or disable it if it lacks a present right to possession under an enforceable security interest, lacks a present intention to take possession or the property is legally exempt from such action.
+
+**Proposition-level authority:** Justice Gorsuch’s Part II, unanimous.
+
+**Limits and questions not reached:** Section 1692i(a)(1) directs an already covered collector bringing a legal action on a debt to enforce a real property interest to sue where the property lies. That venue rule independently establishes no coverage.
+
+##### Did the written dispute require the firm to halt the foreclosure?
+
+**Holding:** Under §1692g(b), a consumer’s written dispute of all or part of the debt within thirty days after receiving statutory notice requires a covered collector to stop collecting the disputed amount until it obtains and mails the consumer verification or a copy of a judgment. A firm subject only to the security-interest provision owes no such duty for required foreclosure steps even if the notice gives the balance and refers to the Act.
+
+**Proposition-level authority:** Justice Gorsuch’s Part III, unanimous.
+
+**Material application:** Accepting the timely dispute and continued proceedings without verification, the complaint still identifies no independent basis for general coverage. The Court assumes Colorado required both the letter identifying the loan, creditor, amount, protections and impending foreclosure and the filing invoking the trustee’s power to sell.
+
+**Limits and questions not reached:** The necessity of those steps under state law remains unadjudicated. Judicial foreclosure, personal deficiency recovery and any wrongful dispossession claim under §1692f(6) lie outside the grant.
+
+**Operative remedy or transition:** Affirm the Tenth Circuit’s judgment sustaining dismissal of the verification claim against McCarthy & Holthus LLP.
+
+**Treatment of earlier authority:** *Heintz* continues to reach lawyers who regularly collect covered debts for others, including in litigation. An independent payment demand needs no particular words and can occur in a foreclosure communication.
+
 ### Collection of purchased debts after default
 
 #### Henson v. Santander Consumer USA Inc.
@@ -1069,6 +1135,29 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 
 - AT&T Technologies, 475 U.S. 643: preserves decisionmaker/merits distinctions.
 - Volt, 489 U.S. 468: actual agreement explains arbitral deference; it insulates no district-court legal conclusion.
+
+### Delegated questions of arbitration and the wholly groundless exception
+
+#### Henry Schein, Inc. v. Archer & White Sales, Inc. — enforcement and scope of delegation
+
+**Docket or dockets:** No. 17-1272.
+**Decided:** January 8, 2019.
+
+##### May a court decide a delegated scope question because arbitration appears wholly groundless?
+
+**Holding:** No. The court independently determines coverage under the Federal Arbitration Act, assent and each applicant’s right to enforce the written agreement. The party seeking referral must show that the agreement clearly and unmistakably assigns this particular question to the arbitrator. Once those requirements are met the court must refer the question without screening the demand’s plausibility. Limited review after an award supplies no power to decide the issue in advance.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion.
+
+**Material application:** Read the Dealer Agreement’s incorporation of American Arbitration Association rules together with its exceptions for actions seeking injunctions and disputes over Pelton & Crane’s trademarks, trade secrets or other intellectual property. The rules cannot extend incorporation beyond its contractual limits. If the parties delegated the effect of the mixed request for damages and an injunction, the arbitrator must decide it.
+
+**Limits and questions not reached:** The Court did not decide whether incorporation alone generally proves delegation. The District Court set aside the magistrate judge’s findings, leaving enforcement and delegation unresolved here.
+
+**Operative remedy or transition:** Vacate the Fifth Circuit judgment and remand for review of legal conclusions independently and findings for clear error. Address the North Carolina law clause and each claimed right by succession or estoppel as needed. Refer what was delegated. Otherwise decide scope independently, including the separability of damages claims. Compel only as agreed. On application under §3, stay trial of referable issues until arbitration proceeds as agreed unless the applicant defaults in proceeding with arbitration.
+
+**Treatment of earlier authority:** *Rent-A-Center* and *Epic Systems* require coverage before enforcement. Section 2 preserves generally applicable contract defenses. *First Options* governs consent, proof of delegation and review. *Arthur Andersen* requires a nonsignatory to satisfy state law against the particular party. Overlapping facts and related claims alone are insufficient.
+
+For appealability in *Henry Schein, Inc. v. Archer & White Sales, Inc.*, No. 17-1272, January 8, 2019, see Federal Courts.
 
 ### Failure of an essential arbitral forum
 
@@ -1677,6 +1766,29 @@ Independent procedural challenges and section 43's distinct notice, comment, pub
 ### Constitutional authority to cancel patent claims in inter partes review
 
 For whether Article III and the Seventh Amendment allow the Patent Office to cancel patent claims on the basis of prior publications, see *Oil States Energy Services, LLC v. Greene’s Energy Group, LLC*, No. 16-712, April 24, 2018, under Constitutional Structure. For review of the Board’s power on appeal from cancellation, see Administrative Law.
+
+### Federal petitioners in adversarial patent review
+
+#### Return Mail, Inc. v. United States Postal Service — agency eligibility and cancellation
+
+**Docket or dockets:** No. 17-1594.
+**Decided:** June 10, 2019.
+
+For review of the Board’s final authority in *Return Mail, Inc. v. United States Postal Service*, No. 17-1594, June 10, 2019, see Administrative Law. For consideration of the granted objection see Federal Courts.
+
+##### May the United States or a federal agency petition as a person under the America Invents Act?
+
+**Holding:** Only a person other than the patent owner may petition. The United States and its agencies fall outside the persons entitled to initiate inter partes or post-grant review under 35 U.S.C. §§311(a) and 321(a) or covered business method review under §18 of the Act. Section 18’s additional requirement of a suit or charge of infringement against the petitioner, real party in interest or privy cannot confer that capacity.
+
+**Proposition-level authority:** Part III and the remedy in Justice Sotomayor’s opinion, joined by Chief Justice Stone-Zsela, Thomas, Roberts, Kruger and Gorsuch.
+
+**Material application:** Federal authority to obtain patents and protect inventions under §207 does not confer power to prosecute a contested challenge to another owner’s grant. After final decision, §§315(e)(2) and 325(e)(2) bind the petitioner, real party in interest and privy on grounds raised or reasonably available. Section 18(a)(1)(D) binds the petitioner and real party in interest only on grounds actually raised. Both restrictions name §1338 suits and §337 International Trade Commission proceedings. Separate rules apply in the Patent Office. Omission of the compensation forum supports the distinction but the exclusion stands independently of any disparity.
+
+**Limits and questions not reached:** The Court left open federal access to ex parte reexamination, patent validity and common-law preclusion in the Court of Federal Claims.
+
+**Operative remedy or transition:** The Court reversed the Federal Circuit and remanded for the Board to set aside the decision on claims 39–44 and terminate the proceeding. Every cancellation depended solely on the Postal Service’s petition. No independent decision survived as in *SAS Institute*. Other lawful patent proceedings, the owner’s §1498(a) claim and available defenses remain possible.
+
+**Treatment of earlier authority:** *Rowland* gives effect to the Dictionary Act’s express inclusion of associations where context permits. *Cooper Corp.* presumes the sovereign excluded even from a statutory benefit. *Vermont Agency* requires contrary evidence for the particular statutory role. Under *Flamingo Industries* the Service retains federal identity despite commercial activity and consent to suit.
 
 ### Completeness of the final decision in inter partes review
 
@@ -2685,6 +2797,27 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 - **Ernst & Ernst v. Hochfelder, 425 U.S. 185:** Followed. Negligence is insufficient; the Court does not treat Hochfelder as resolving every primary-liability recklessness question.
 - **Basic Inc. v. Levinson:** The requirement of legally sufficient reliance is preserved. A worse execution price supplies no automatic reliance presumption in this case.
 
+### Announced commercial sales on confidential terms under the America Invents Act
+
+#### Helsinn Healthcare S.A. v. Teva Pharmaceuticals USA, Inc.
+
+**Docket or dockets:** No. 17-1229.
+**Decided:** January 22, 2019.
+
+##### Can a sale bar patenting when the buyer must keep the invention’s technical details confidential?
+
+**Holding:** Under 35 U.S.C. §102(a)(1) an announced sale bars patenting if the actual claimed invention was commercially offered for sale and ready for patenting before its effective filing date and no §102(b)(1) exception applies. Neither public disclosure of technical details nor availability to ultimate customers is required. Each exception requires a disclosure no more than one year before the effective filing date.
+
+**Proposition-level authority:** Justice Gorsuch’s unanimous opinion.
+
+**Material application:** The April 6, 2001 exclusive requirements agreement bound the parties to the claimed 0.25 mg dose despite public redaction of price and dosage. Performance depended on the FDA permitting sale. Commercial commitment and reduction to practice were established before January 30, 2002, more than one year before the January 30, 2003 effective filing date.
+
+**Limits and questions not reached:** Only an announced transaction was at issue. Negotiations, a promise of future development and genuine controlled experiments differ from commercial offers. Readiness independently requires reduction to practice or drawings or descriptions enabling a skilled person to practice the invention by the cutoff. Later development cannot fill a gap.
+
+**Operative remedy or transition:** The Federal Circuit’s judgment of invalidity stands as to the asserted claims of the ’219 patent, ending their enforcement against Teva.
+
+**Treatment of earlier authority:** *Pfaff* supplies both conditions under the amended filing provisions and without the former domestic restriction. Under *Microsoft v. i4i* the challenger must prove disputed invalidity facts by clear and convincing evidence. Appellate courts review bench findings for clear error and statutory meaning independently.
+
 ### Commercial offer and readiness for patenting
 
 #### Pfaff v. Wells Electronics, Inc.
@@ -2698,6 +2831,8 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 
 **Proposition-level authority:** Scalia's unanimous opinion of the Court.
 
+**Current-force modification:** The former domestic and one-year rules govern the text applied here. Under the America Invents Act, *Helsinn* carries both conditions into §102(a)(1) without the domestic limit. Measure the offer and readiness against the effective filing date. The §102(b)(1) exceptions require disclosure no more than a year before that date.
+
 **Limits and questions not reached:** Both precritical-date conditions must be proved for the actual claimed invention; commercial commitment cannot supply an incomplete conception, and later development cannot retroactively establish readiness. Mere preliminary negotiations and future inventive research do not suffice. Genuine controlled experimentation remains distinct, and no experimental-use dispute is decided. The reviewed invalidity judgment is affirmed without invalidating unidentified claims.
 
 **Treatment of earlier authority:**
@@ -2707,6 +2842,8 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 - **Elizabeth v. Pavement Co., 97 U.S. 126:** Preserved. Genuine controlled experimentation remains distinct from ordinary commercial exploitation; no experimental-use question is separately adjudicated here.
 - **Markman v. Westview Instruments:** Its allocation of claim-construction and infringement functions remains intact. It does not itself decide when an invention is on sale.
 - **Warner-Jenkinson Co. v. Hilton Davis Chemical Co.:** Its claim-element and prosecution-history rules remain intact. The present inquiry concerns readiness of the actual claimed invention, without changing those rules.
+
+**Later-authority backlinks:** *Helsinn Healthcare S.A. v. Teva Pharmaceuticals USA, Inc.*, No. 17-1229, January 22, 2019, on an announced sale with confidential technical terms under the amended statute.
 
 ### Proof of patent invalidity and prior art the examiner did not consider
 
@@ -3392,11 +3529,15 @@ For the unanimous finality holding, see this case, No. 99-1235, December 11, 200
 
 **Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, Souter, Ginsburg and Breyer: five Justices.
 
+**Current-force modification:** *New Prime* extends the exclusion to an individual’s own agreement to perform work within the Act’s asserted commerce reach even when that person is an independent contractor. A purchase of carriage alone does not establish that undertaking.
+
 **Limits and questions not reached:** Section 2 continues to govern otherwise covered commercial agreements. The Court does not decide independent state-law enforceability, independent-contractor classification, ordinary contract defenses, jury waiver or discrimination liability. Exclusion does not depend on first proving prohibitive arbitration costs.
 
 **Operative remedy or transition:** Affirm the Ninth Circuit; the federal compulsion and injunction order remains reversed. Independently applicable law and preserved defenses govern the state proceeding.
 
 **Treatment of earlier authority:** Allied-Bruce's actual-commerce and state-court rules survive for covered agreements; the employment exclusion it reserved is resolved here. Gilmer's securities-registration agreement does not decide the employment-contract category. First Options and Casarotto retain assent, delegation and general-defense rules without enlarging statutory coverage. Green Tree's finality, access and cost-development holdings and Eastern Associated Coal's section 301 award review retain their separate settings.
+
+**Later-authority backlinks:** *New Prime Inc. v. Oliveira*, No. 17-340, January 15, 2019, on independent contractors’ personal work agreements.
 
 #### Rent-A-Center, West, Inc. v. Jackson, 561 U.S. 63 (2010) — FAA coverage of hiring forms
 
@@ -4967,6 +5108,41 @@ See [the scope of review and the exception for the statutory defense](../HOLDING
 
 **Limits and questions not reached:** The construction establishes the scope of the clause that the Court held facially invalid. It supplies no surviving ground to refuse registration.
 
+### Registration, refusal and the time to bring a copyright infringement action
+
+#### Fourth Estate Public Benefit Corp. v. Wall-Street.com, LLC
+
+**Docket or dockets:** No. 17-571.
+**Decided:** March 4, 2019.
+
+##### When does ordinary registration permit suit for infringement of a United States work?
+
+**Holding:** Under 17 U.S.C. §411(a) the claimant may sue on the ordinary registration route once the Register examines and registers the claim under §410(a). Copyright can exist earlier. Submitting the application, deposit and fee under §408(a) does not suffice. The claimant need not await the certificate. Section 410(d) dates registration from receipt of the last required item later found acceptable by the Register or a competent court. That effective date depends on favorable action.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Limits and questions not reached:** Under §411(b) an issued certificate satisfies §§411 and 412 despite an inaccuracy unless the applicant knowingly supplied inaccurate information that would have caused refusal. When such an inaccuracy is alleged the court must seek the Register’s advice on whether it would have led to refusal.
+
+##### When may a claimant proceed without ordinary registration?
+
+**Holding:** After proper submission and refusal the applicant may sue by serving notice and a copy of the complaint on the Register. Under §§410(b) and 411(a) the Register must give written reasons for refusal and may appear within sixty days after service as a party on registrability. The court may decide that issue without the Register’s appearance. Administrative delay creates no additional route to early suit.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Limits and questions not reached:** Section 411(a) excepts §106A(a) attribution and integrity suits and recognizes preregistration. Section 408(f) permits preregistration of an unpublished work in preparation for commercial distribution in a designated class with a history of infringement before authorized distribution. A full application, deposit and fee must follow within three months after first publication. If infringement began no later than two months after first publication, dismissal is mandatory unless those items are submitted in proper form by the earlier of three months after first publication or one month after the owner learns of infringement.
+
+For sounds or images first fixed during transmission, §411(c) allows suit before or after fixation. The owner must notify the infringer under the Register’s regulations at least 48 hours before fixation, identifying the work, exact time and source of first transmission and intent to secure copyright. Where §411(a) requires registration the owner must register within three months after first transmission.
+
+##### What follows when a timely defense precedes dismissal and the Register acts only afterward?
+
+**Holding:** On timely defense the court must dismiss without prejudice if the filing condition remains unmet. Refusal after dismissal permits a new compliant action and cannot revive the premature suit.
+
+**Proposition-level authority:** Justice Thomas for a unanimous Court.
+
+**Operative remedy or transition:** Affirm dismissal without prejudice. The applications for the articles remained pending through dismissal and no early route applied. Fourth Estate may sue anew on service following refusal, subject to limitations. Amendment of a complaint still pending when the Office acts remains open.
+
+**Treatment of earlier authority:** Under *Reed Elsevier* the defense leaves jurisdiction under 28 U.S.C. §§1331 and 1338(a) intact. Timely claims may cover acts before and after registration subject to applicable remedial limits. Under §507(b) and *Petrella* each distinct infringement has three years from accrual. Continuing injury from a completed act starts no new period.
+
 ### Copyright accrual and laches
 
 #### Petrella v. Metro-Goldwyn-Mayer, Inc., 572 U.S. 663 (2014) — separate accrual and laches
@@ -5411,6 +5587,43 @@ For finality and the limits of tolling for a new class suit in *China Agritech, 
 
 **Operative remedy or transition:** The Court affirmed dismissal of the challenged individual §11 claims. The rest of the litigation and the consequences of exclusion from the settlement remain undisturbed.
 
+### Primary securities fraud by a sender who did not make the statements
+
+#### Lorenzo v. Securities and Exchange Commission
+
+**Docket or dockets:** No. 17-1077, D.C. Circuit No. 15-1202.
+**Decided:** March 27, 2019.
+
+##### Can intentional delivery of another’s false statements to prospective investors itself constitute a fraudulent scheme?
+
+**Holding:** A person who knowingly sends materially false or misleading statements directly to prospective investors to defraud them may thereby employ a fraudulent device, scheme or artifice under Rule 10b-5(a). Exchange Act §10(b) and the Rule require use of interstate means, the mails or a national securities exchange facility in connection with a securities purchase or sale. The Commission bears the burden of proof by a preponderance. Statutory coverage receives independent review.
+
+**Proposition-level authority:** Part I of Justice Kagan’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kruger.
+
+**Material application:** Lorenzo used two interstate emails to induce investments. He knew a write-off had reduced assets to less than $400,000 when he sent his superior’s account of $10 million in assets, a difference material to a reasonable investor. The findings also covered assurances about orders or letters of intent and financing for repayment. Review accepted fraudulent intent and another person’s control of the statements.
+
+**Treatment of earlier authority:** *First Jersey* requires the respondent’s own deception. *O’Hagan* connects the deception to a securities transaction, here through direct solicitation. *Medtronic* extends from procuring publication of specific distortions to deliberately delivering known falsehoods to investors despite another person’s editorial control.
+
+##### Does the solicitation also operate as a fraud under Rule 10b-5(c) without proof of another deceptive act?
+
+**Holding:** Direct solicitation of prospective investors using known material misrepresentations with intent to defraud through interstate means, the mails or a national securities exchange facility in connection with a securities purchase or sale is an act or practice that operates or can operate as a fraud under subsection (c) and §10(b). The Commission need show no additional trick, further misstatement or completed loss. Subsections (a) and (c) can overlap with (b), and each can reach a sender who did not make the statement.
+
+**Proposition-level authority:** Part II of Justice Kagan’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kruger.
+
+**Limits and questions not reached:** Drafting alone, professional status, routine processing and innocent or negligent forwarding do not establish this violation. The grant excluded adoption here, lesser culpability, alternative assistance charges under §20(e) and application of private pleading, reliance and loss rules.
+
+**Treatment of earlier authority:** Under *Wright* and *Janus*, making a statement under (b) requires issuance on one’s own authority or public adoption as one’s own, even after initially unidentified participation. Distribution alone does not suffice. *Central Bank* and *Stoneridge* preserve distinct private liability for affirmative substantial assistance with knowledge or severe recklessness about the fraud and the assisting role. Severe recklessness requires an extreme departure from ordinary care in the face of a specific danger of deception known or too obvious to miss. The plaintiff must establish reliance on the underlying fraud, causation and recoverable loss. Affirmative assistance requires no independent disclosure duty or investor awareness of the help.
+
+##### Does the conduct separately violate Securities Act §17(a)(1)?
+
+**Holding:** Knowingly using material falsehoods to solicit prospective investors directly with intent to defraud them constitutes use of a fraudulent device, scheme or artifice under §17(a)(1) in an offer or sale by interstate means or the mails. The sender need not make the statements under Rule 10b-5(b).
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kruger.
+
+**Material application:** Lorenzo executed the fraud himself under *First Jersey* by using the emails in the offering itself. Other subsections of §17(a) were outside the grant.
+
+**Operative remedy or transition:** Affirm all four surviving findings, 7–2 each. The Commission must reconsider sanctions and explain its decision on the record on those grounds. All nine leave intact the reversal under Rule 10b-5(b), vacatur of the permanent industry bar and $15,000 penalty, and unchallenged cease-and-desist order.
+
 ### An issuer’s purchase of misleading clinical reports
 
 #### West Virginia Pipe Trades Health & Welfare Fund v. Medtronic, Inc. — primary securities fraud
@@ -5426,9 +5639,13 @@ For review of the preserved objection to the complaint, see *West Virginia Pipe 
 
 **Proposition-level authority:** Justice Kagan’s opinion for eight Justices, all except Thomas.
 
+**Current-force modification:** *Lorenzo* extends primary liability under Rule 10b-5(a) and (c) to a sender who knowingly delivers another’s material falsehoods directly to prospective investors to defraud them. The sender need not have procured publication or controlled the words. Private reliance and loss requirements remain intact.
+
 **Material application:** The funds alleged that Medtronic paid physicians to suppress adverse INFUSE results and exaggerate the drawbacks of competing bone graft procedures, intervened in editing and obtained the very comparisons it bought. That allegation defeats the categorical objection to liability. Sponsorship, editorial help, an undisclosed conflict, scientific error or foreseeable misuse of support alone would be insufficient. An independent editorial decision unconnected to the payment defeats this theory.
 
 **Treatment of earlier authority:** *Kravitz* directs attention to what the defendant undertook and intended at the outset. Like the sham option in *Wharf*, the performed bargain can be the defendant’s own deception. *Wright* and *Janus* continue to require issuance under one’s own authority or public adoption for responsibility for another’s words under (b). *Central Bank* and *Stoneridge* preserve a separate private claim despite §20(e) for affirmative substantial assistance with knowledge or severe recklessness as to the fraud and the assisting role, with reliance on the underlying fraud. The Court answers the primary-liability question left open in *Stoneridge* only for the executed bargain here.
+
+**Later-authority backlinks:** *Lorenzo v. Securities and Exchange Commission*, No. 17-1077, March 27, 2019, Parts I and II on direct solicitation.
 
 ##### Must the purchaser know about the payment to establish reliance?
 

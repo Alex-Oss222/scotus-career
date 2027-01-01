@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -1054,6 +1054,43 @@ No prior decision is overruled. The Court applies the inherited automobile excep
 
 **Treatment of earlier authority:** *Illinois v. Krull* governs the separate remedial inquiry into statutory reliance.
 
+#### Mitchell v. Wisconsin
+
+**Docket or dockets:** No. 18-6210.
+**Decided:** June 27, 2019.
+
+##### Does driving under an implied-consent law authorize taking blood from an unconscious driver?
+
+**Holding:** To justify a blood draw by consent under the Fourth and Fourteenth Amendments, the State must prove by a preponderance of the evidence that the driver voluntarily permitted it, considering the whole encounter. Driving and statutory nonwithdrawal during incapacity cannot supply that permission.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion for eight Justices on all three questions and the remand instructions. Thomas joined only the judgment vacating and remanding.
+
+**Material application:** Wisconsin Statutes §343.305(2) treated driving as consent and subsection (3)(b) treated that consent as unwithdrawn. Neither Mitchell’s preliminary breath sample nor his inability to answer the subsection (4) warning while unconscious showed that he agreed to have blood drawn.
+
+**Treatment of earlier authority:** *Bumper* distinguishes voluntary choice from submission to authority. *Robinette* requires consideration of the whole encounter. Under *Birchfield*, blood requires independent authority even after arrest when an evidentiary breath sample is impracticable. Under *Ferguson*, neither the hospital setting nor the public safety benefits establish a special need for police collection of evidence for ordinary prosecution.
+
+##### Do incapacity, hospital transport and loss of the opportunity for breath testing presumptively establish an emergency?
+
+**Holding:** No. The State must show probable cause of intoxicated driving, medically reasonable collection and facts known at the time supporting a reasonable conclusion that the added delay from obtaining a warrant would significantly impair collection of reliable evidence.
+
+**Proposition-level authority:** Justice Sotomayor for the same eight.
+
+**Material application:** The preliminary .24 reading supported probable cause. Treatment may absorb the available officers or allow a concurrent application. Estimates of time since arrest did not measure added delay, and the eventual .222 reading could not justify the draw. Wisconsin expressly abandoned individual exigency at suppression and maintained that position on appeal. The broader question framed by the state court did not revive it. The search was unlawful.
+
+**Treatment of earlier authority:** *Schmerber* turns on the demands confronting the officer. *McNeely* requires comparison of collection times with and without a warrant, considering personnel, competing medical and investigative duties, access to a judge and processing time. No fixed interval, precise estimate of alcohol loss or futile request is required.
+
+##### May Wisconsin use the result, and when may each conviction stand despite erroneous admission?
+
+**Holding:** Exclude the result unless Wisconsin establishes an independent ground for admission available under state procedure on the existing record. For constitutional error in admitting it, Wisconsin must prove beyond a reasonable doubt that admission contributed nothing to each conviction it seeks to sustain.
+
+**Proposition-level authority:** Justice Sotomayor for the same eight.
+
+**Material application:** A statutory reliance defense requires legislation actually authorizing the conduct and objectively reasonable reliance on it at the time. A warning requirement alone is insufficient. A defect apparent to a reasonable officer or wholesale legislative abandonment of constitutional responsibility defeats reliance. On May 30, 2013, *McNeely* governed and *Birchfield* had yet to issue. Defending the search as constitutional did not by itself raise the exclusion defense.
+
+**Operative remedy or transition:** Vacate the Wisconsin judgment on both convictions and remand, 9–0. The instructions, 8–1, foreclose reopening the emergency issue. The parties stipulated to the .222 result, which may bear differently on each offense. If exclusion is required, review harmlessness separately for driving while intoxicated and driving with a prohibited alcohol concentration. Where the State fails to prove harmlessness, set aside that conviction for a new trial on admissible evidence or other relief required by law.
+
+**Treatment of earlier authority:** *Krull* and *Birchfield* distinguish statutory reliance against exclusion from authority to search. *Carpenter* Part III puts the reliance burden on the government. Under *Chapman*, sufficient other evidence alone cannot establish harmlessness.
+
 ### Traffic stops and objective justification
 
 #### Whren v. United States, 517 U.S. 806
@@ -1505,6 +1542,68 @@ For Hurtado's distinct sentence and guideline holding, see Criminal Procedure �
 **Material application:** The display led directly to the warrant application and the officer relied on it. The Government preserved no independent-source justification. Suppression stands on this record. The prosecution may use independently admissible evidence, including Holmes’s original observations subject to ordinary evidentiary rules.
 
 **Treatment of earlier authority:** *Murray* requires independence in seeking and obtaining the warrant. *Ganias* and *Camou* require a genuine lawful source. Nothing severed the connection under *Wong Sun*, and the possibility of an earlier application failed *Nix*’s requirement of proof by a preponderance that lawful discovery was inevitable.
+
+### Abandonment of privacy in contacts stored on a lost phone
+
+#### Lamar Sequan Brown v. South Carolina (State v. Brown below)
+
+**Docket or dockets:** No. 18-350, South Carolina No. 2015-002360.
+**Decided:** May 13, 2019.
+
+##### Did Brown give up privacy in his stored contacts by leaving a passcode-protected phone unclaimed?
+
+**Holding:** Losing or relinquishing a phone alone does not surrender privacy in its concealed contents. Once a person establishes a protected interest of his own and a warrantless search, the State must justify the intrusion. Abandonment requires objective words or conduct showing in context a voluntary surrender of privacy in the information searched by the time of access. A passcode strongly supports continued privacy however easily guessed. Disposal of the whole device may show surrender despite the lock without a separate disclaimer or proof that anyone read the contents.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** Brown owned, used and protected the phone. Its discovery after a burglary and incoming communications did not show voluntary disclosure. Even deliberate nonrecovery for six days and prompt cancellation could reflect a wish to avoid identification and prevent account misuse while keeping the contacts private.
+
+**Treatment of earlier authority:** *Byrd* governs personal protection and justification. Under *Ornelas*, courts review facts and credibility for clear error, give weight to grounded practical inferences and decide constitutional sufficiency independently. *Carpenter* illustrates the importance of voluntary disclosure while retaining its distinct rule for compelled movement histories.
+
+##### May police unlock the phone to retrieve a single contact for identification?
+
+**Holding:** Investigators seeking concealed contacts on a lost phone in which privacy persists must obtain a warrant unless an established exception covers the actual access. A neutral judge must issue it on probable cause supported by oath or affirmation, particularly describing the device and evidence sought. Emergency access extends only as far as necessary to address a specific imminent threat of serious harm or evidence loss before a warrant could reasonably issue.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** Police had secured the phone and had time to apply. The background photograph disclosed no contact. Unlocking and operating the phone on December 28, 2011 to retrieve the grandmother’s entry without a warrant, emergency or other justification violated the Fourth Amendment.
+
+**Treatment of earlier authority:** *Riley* and *Wurie* distinguish custody and lawful observation of exposed material from retrieval. The limited arrest permissions for contemporaneous retrieval of numerical messages on a carried numerical pager or display at the scene of a carried handset’s own number do not apply. *Camou* requires separate authority in vehicles and limits emergency access. *Vergara* confirms that custody alone is insufficient while retaining distinct customs rules.
+
+##### How must the State trace the evidence and establish whether the conviction can stand?
+
+**Holding:** Current law governs direct review. Exclude the contact and every item Brown connects to the invasion of his rights unless the State establishes a procedurally available basis for admission. Reliance requires objectively reasonable action under then-binding precedent specifically permitting the act that produced the evidence. An independent source requires actual lawful acquisition. A later warrant must be independent both in the decision to apply and in the information material to issuance. Attenuation requires a sufficiently remote or broken causal connection. Inevitable discovery requires proof by a preponderance that a lawful course would have produced the item.
+
+**Proposition-level authority:** Part III of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** No specific binding permission appears for December 28, 2011. Belief, silence, analogy and the later date of *Riley* cannot supply it. Possible warrant authority proves neither independent acquisition nor inevitable discovery.
+
+**Operative remedy or transition:** Reverse and remand. Determine available grounds on the existing record. Trace the screen observation, database searches, photograph, identification, questioning and statements, and any challenged provider returns or later extraction. Identify what reached trial. Sustain the first-degree burglary conviction if unaffected or if the State proves beyond a reasonable doubt that admission error contributed nothing to the verdict. Otherwise set aside the conviction and dependent eighteen-year sentence, permitting retrial on admissible evidence.
+
+**Treatment of earlier authority:** *Pineda-Moreno* and *Vergara* require tracing to the act specifically permitted when undertaken. *Tolentino* distinguishes identity from evidence obtained by following an unlawful lead to an existing record. *Murray* and *Lichtenberger* require independence in obtaining a later warrant. *Wong Sun* and *Strieff* weigh elapsed time, intervening events and the purpose and flagrancy of misconduct together. Voluntariness alone cannot establish a break. *Nix* assigns the inevitable-discovery burden to the State. Under *Chapman*, remaining sufficiency alone cannot establish harmlessness.
+
+### Observation of an alert triggered by the officer’s own message
+
+#### United States v. Brixen — delivery of a message to a seized phone
+
+**Docket or dockets:** Seventh Circuit No. 18-1636.
+**Decided:** June 21, 2019.
+
+##### Does deliberately triggering the sender alert to connect a known account to a phone constitute a search?
+
+**Holding:** An officer lawfully holding a phone incident to arrest conducts no additional search by sending an ordinary message to an account the arrestee voluntarily furnished to that officer in earlier exchanges and observing the automatic outward notice identifying the officer’s own message. This holds even if the officer intends to discover the connection, provided the officer neither manipulates the seized phone nor directs retrieval of concealed information.
+
+**Proposition-level authority:** Part II of Justice Gorsuch’s opinion, joined on both physical intrusion and privacy by Chief Justice Stone-Zsela, Thomas, Breyer, Roberts and Kruger. All nine joined the standard of review in Part I.
+
+**Material application:** The detective acted as a correspondent from his own handset without further physical intrusion on the seized phone. Brixen had not disclosed the link. The detective inferred it from a new, transient delivery notice without querying a stored association or exposing an earlier communication.
+
+**Limits and questions not reached:** A visible response alone cannot justify its production. Neither arrest nor allowing alerts surrenders privacy in phone records. Directed retrieval requires separate scrutiny even without physical contact.
+
+**Operative remedy or transition:** Affirm the denial of suppression and judgment on the plea. The connection and ensuing statements remain available subject to independent evidentiary rules.
+
+**Treatment of earlier authority:** *Ornelas* requires clear-error review of facts, weight for grounded practical inferences and independent constitutional review. *Jones* separates physical intrusion and privacy. *Riley* and *Wurie* distinguish observation from retrieval, here applied to deliberate ordinary delivery. *Camou*, *Brown* and *Vergara* retain protections for concealed entries and forensic access despite custody. *Lichtenberger* reaches directed retrieval by another. *Carpenter* protects compelled movement histories and *Sanchez-Jara* concerns the scope of a warrant for particular signals.
+
+For the live suppression dispute despite the later warrant in *United States v. Brixen*, Seventh Circuit No. 18-1636, June 21, 2019, see Federal Courts: Justiciability.
 
 ### Digital files on a phone taken from a vehicle
 
@@ -3109,6 +3208,27 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Limits and questions not reached:** The Court did not decide whether monitoring Grady was reasonable or direct that collection cease at the mandate.
 
+### Geographic particularity of a warrant for signals from identified phones
+
+#### United States v. Sanchez-Jara
+
+**Docket or dockets:** Seventh Circuit No. 17-2593.
+**Decided:** February 20, 2019.
+
+##### Must the warrant draw a geographic boundary for this acquisition of location and calling data?
+
+**Holding:** An otherwise valid warrant on probable cause may authorize officers to elicit and analyze signals from specified moving phones without a geographic perimeter when the warrant itself identifies the devices and defines the location and calling data sought. All actual restrictions on time, territory, information and execution remain binding, including applicable limits of Criminal Rule 41.
+
+**Proposition-level authority:** Justice Sotomayor’s unanimous opinion.
+
+**Material application:** The issuing judge found probable cause and specified two phones and the categories of information. Their whereabouts were what the officers were authorized to discover. Movement gave the officers no discretion to choose new targets. The warrant authorized no search of premises, investigation of other responding phones or acquisition of communications content.
+
+**Limits and questions not reached:** Assuming a search of Sanchez-Jara, the Court independently resolved only the geographic objection preserved by the conditional plea and decided on appeal. Duration, territorial jurisdiction, independent statutory or wiretap authority, bystander rights and any excess in execution, including retention of unrelated data, remained outside the issue.
+
+**Operative remedy or transition:** The Seventh Circuit’s judgment stands. This objection supports suppression of neither the tracking evidence nor physical evidence obtained after later consents. The conditional plea and conviction remain in force.
+
+**Treatment of earlier authority:** *Groh* requires judicial identification of the objects of the search. *Grubbs* distinguishes an execution condition. *Jones* protects linked movement histories and enforces express tracking limits. *Skinner* governs a carrier’s successive live tracking of an unseen traveler over three days. *Carpenter* requires a showing of personal use and material reconstruction of a private movement history from compelled carrier returns. Absent a recognized exception, both searches require advance, particular authorization from a neutral judge on sworn probable cause. A statutory order can supply it. Relevance and materiality alone under §2703(d) fall short.
+
 ### Live cellular location tracking and reliance on judicial orders
 
 #### United States v. Skinner
@@ -3252,7 +3372,7 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 **Proposition-level authority:** Kennedy for a unanimous Court.
 
-**Current-force modification:** *Hilliard v. United States* permits a limited routine manual inspection of locally carried files at actual entry without individualized suspicion for the customs purpose of identifying prohibited imports. Scope, duration and manner must remain reasonable; manual methods alone do not confer routine status on comprehensive examinations. Comprehensive, forensic, remote and prolonged examinations require their own authority and are not resolved.
+**Current-force modification:** *Hilliard v. United States* permits a limited routine manual inspection of locally carried files at actual entry without individualized suspicion for the customs purpose of identifying prohibited imports. Scope, duration and manner must remain reasonable; manual methods alone do not confer routine status on comprehensive examinations. *United States v. Vergara* requires a particular probable-cause warrant or an independent exception for forensic extraction and examination of a secured personal phone at entry. Other examinations outside the routine inspection rule require their own justification.
 
 **Material application:** The videotape and photographic albums discovered before digital access connected the suspected import to the media in the van. The files recovered and Ickes’s subsequent statements could not retrospectively justify opening them.
 
@@ -3262,7 +3382,54 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 **Treatment of earlier authority:** *United States v. Flores-Montano* requires reasonable execution of border inspections. Its ruling on a removable fuel tank does not determine the grounds required to read private files. *Kyllo v. United States* requires a warrant or a recognized exception for protected informational access.
 
-**Later-authority backlinks:** [Hilliard v. United States, June 15, 2009 — suspicion in a routine manual border inspection](../HOLDINGS.md#whether-reasonable-suspicion-is-required-to-open-local-files-during-a-routine-manual-border-inspection).
+**Later-authority backlinks:** [Hilliard v. United States, June 15, 2009 — suspicion in a routine manual border inspection](../HOLDINGS.md#whether-reasonable-suspicion-is-required-to-open-local-files-during-a-routine-manual-border-inspection). *United States v. Vergara*, No. 17-8639, April 29, 2019, Part II on forensic phone searches.
+
+### Routine customs inspection and forensic access to phones at international entry
+
+#### United States v. Vergara
+
+**Docket or dockets:** No. 17-8639, Eleventh Circuit No. 16-15059.
+**Decided:** April 29, 2019.
+
+##### What may customs officers inspect without individualized suspicion at actual entry?
+
+**Holding:** Under 19 U.S.C. §1581(a), a file carried into the country can itself be a prohibited import. Officers may conduct a limited routine manual inspection of local files for that purpose without a warrant or individualized suspicion. The Government must establish the customs purpose and the reasonableness of the examination’s duration, method and informational scope. Manual operation alone cannot make a comprehensive search routine.
+
+**Proposition-level authority:** Part I of Justice Kagan’s opinion, unanimous.
+
+**Limits and questions not reached:** Vergara challenged only the forensic searches. The initial brief manual inspection supplied no evidence admitted at trial.
+
+**Treatment of earlier authority:** *Ickes* sustains a focused inspection supported by particular facts known beforehand. *Hilliard* permits limited routine manual inspection without such facts. Under *Ornelas*, reviewing courts examine historical findings for clear error, give due weight to grounded practical inferences and decide constitutional sufficiency independently.
+
+##### Does reasonable suspicion of contraband authorize forensic extraction and examination of a secured personal phone at the border?
+
+**Holding:** Border authority and reasonable suspicion alone are insufficient. Unless the Government establishes an independent exception covering the intrusion and its scope, the Fourth Amendment requires a prior warrant from a neutral judge on probable cause supported by oath or affirmation, particularly identifying the devices to search and things to seize. Officers may secure the phones and, when practicable, isolate them from networks while applying. A specific imminent danger of serious harm or loss of evidence before a warrant could reasonably issue permits only the access necessary to meet it.
+
+**Proposition-level authority:** Part II of Justice Kagan’s opinion, joined by Stone-Zsela, Ginsburg, Sotomayor, Kruger and Gorsuch.
+
+**Material application:** Investigators extracted data from three phones. Two yielded the challenged material. The access to concealed personal information mattered even if investigators read little unrelated material. Even accepting reasonable suspicion, the forensic searches violated the Fourth Amendment for want of a warrant or separate justification. The suspected offense’s gravity established no emergency and the discoveries could supply no earlier probable cause.
+
+**Treatment of earlier authority:** The Court resolves *Hilliard*’s reservation for this forensic access. *Flores-Montano* permits technically demanding mechanical inspection. *Riley* and *Wurie* distinguish custody from access on arrest, *Camou* applies that distinction in a vehicle and limits emergency access, and *Collins* requires authority for each intrusion. *Carpenter* recognizes the privacy of digital information viewed together. *Groh* requires particularity in the warrant itself, as *Sanchez-Jara* illustrates for identified phones and specified noncontent data.
+
+##### When may reliance on law in force at the time of the search support admission?
+
+**Holding:** Current constitutional law governs direct review. For reliance on precedent the Government must identify then-binding authority specifically permitting the act that produced the evidence, establish objectively reasonable reliance and trace the evidence to that act. Statutory reliance requires actual authorization of that conduct and objectively reasonable reliance. Obvious invalidity or wholesale legislative abandonment of constitutional responsibility defeats it.
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, unanimous.
+
+**Material application:** None of the cited decisions specifically permitted these searches in April 2015. General inspection authority, an officer’s belief, silence, analogy and later decisions cannot supply the missing permission.
+
+**Treatment of earlier authority:** *Davis* bars reliance on already displaced precedent. *Pineda-Moreno* permits reliance on specific binding permission displaced later. *Carpenter* separately governs reliance on a statute.
+
+##### Which evidence and convictions may stand, and what must the Eleventh Circuit decide first?
+
+**Holding:** Vergara must connect each item to an invasion of his own rights. Exclude that evidence and its derivatives unless the Government proves a lawful basis for admission. Independent source requires actual untainted acquisition. Attenuation requires an intervening causal break beyond mere voluntariness. Inevitable discovery requires proof by a preponderance that a lawful course would have produced the item. A possible warrant establishes none of these grounds. For each count the prosecution must prove beyond a reasonable doubt that any constitutional error in admission contributed nothing to the actual finding of guilt.
+
+**Proposition-level authority:** All nine joined Part IV of Justice Kagan’s opinion on tracing and prejudice. Kagan, Stone-Zsela, Ginsburg, Sotomayor, Kruger and Gorsuch joined Part V on the first issue on remand.
+
+**Operative remedy or transition:** Vacate the affirmance of both convictions and remand, 9–0 on each. First determine whether the Government may invoke good faith, including any required presentation below, and decide it if available. Resolve other properly available grounds and obtain necessary findings on the existing record without reopening proof of justification. Assess transportation and possession separately. Reinstate affirmance where unaffected or error was harmless. Set aside each remaining conviction, permit retrial on admissible proof and make any necessary sentencing adjustment.
+
+**Treatment of earlier authority:** *Collins* and *Carpenter* require tracing and consideration of available grounds for admission. *Chapman* requires proof of harmlessness as to each finding at the bench trial. Sufficiency of other proof and concurrent sentences cannot settle that question.
 
 ### Manual customs inspections of locally stored computer files
 
@@ -3277,9 +3444,13 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 **Proposition-level authority:** Justice Kennedy’s opinion for the Court, joined by Justices Scalia, Thomas, Breyer and Roberts.
 
+**Current-force modification:** *United States v. Vergara* resolves the forensic question for a secured personal phone at actual international entry. Even with reasonable suspicion of contraband, extraction and examination require a particular probable-cause warrant or a separate exception covering the intrusion. The limited routine inspection rule and the remaining reservations stand.
+
 **Limits and questions not reached:** The rule reaches files carried across the border. It does not decide access to remote accounts, forensic imaging or analysis, wholesale copying, prolonged detention or investigation beyond the import purpose. The ordinary inspection here sustained the suppression ruling and both convictions without a finding of antecedent suspicion.
 
 **Treatment of earlier authority:** *United States v. Ramsey* supplies the authority to identify incoming articles. *United States v. Flores-Montano* and *United States v. Montoya de Hernandez* distinguish routine inspection of property from especially intrusive examinations or detentions of people. *United States v. Ickes* permits inspection of locally carried digital imports, including expressive material, and left the suspicion question open. The vacated appellate judgment in *United States v. Arnold* supplied no ground for this affirmance.
+
+**Later-authority backlinks:** *United States v. Vergara*, No. 17-8639, April 29, 2019, Parts I and II on routine inspection and forensic access.
 
 ### Immunized document production and derivative evidence
 
@@ -4189,6 +4360,27 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 
 **Treatment of earlier authority:** *United States v. Monsanto* permits a probable-cause restraint. Its reserved hearing question is settled for the offense component established by a valid indictment. *Caplin & Drysdale v. United States* denies counsel fees priority over forfeitable assets. *Costello v. United States* protects a valid charge from routine sufficiency challenges. *United States v. Williams* continues to require disclosure of personally known substantial evidence directly negating the offense when withholding it would materially distort the grand-jury presentation. *United States v. Farmer* concerned a supported claim to legitimate assets under a continuing civil seizure. *United States v. Bollin* still bars a freeze of untainted property based solely on possible future substitution under §853(p).
 
+### Compelled transportation from school for a child protection interview
+
+#### Huckaby v. Halley — compulsory transportation for an investigative interview
+
+**Docket or dockets:** No. 18-986, Tenth Circuit Nos. 16-7079, 16-7080 and 16-7081.
+**Decided:** June 27, 2019.
+
+##### Could officials compel a six-year-old to leave school by police car for questioning at a designated interview center?
+
+**Holding:** On the facts assumed, compelling the trip over J.H.’s objection without consent, judicial authority or even reasonable suspicion of imminent abuse violated the Fourth Amendment. Authority to choose an interview site does not confer authority to compel transportation.
+
+**Proposition-level authority:** Part II of Justice Breyer’s opinion, unanimous as to the trip allegedly procured by Huckaby. In Part IV, Breyer, Chief Justice Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger apply that conclusion to Calloway.
+
+**Material application:** At the outset officials could consider a danger awaiting J.H. at home. The anonymous report of paternal drug use and a past drug and firearm arrest justified investigation but identified no concrete impending harm. The supplemental report of domestic conflict remains disputed. The Priority Two classification and the two days before pickup supported an inference that officials had time to seek an oral order. Neither the advantages of a trained interviewer and safer setting nor the limited purpose and duration of the forty-minute interview justified compelling the thirteen-mile trip.
+
+**Limits and questions not reached:** The parties agreed on a seizure requiring at least reasonable suspicion of imminent abuse. The Court need not choose a higher threshold or decide the rule for an interview confined to school. Oklahoma title 10A, §1-2-105(A)–(B), permits access and site selection using lawful transport. Section 1-4-201(A)(1)–(2) supplies routes based on danger or judicial action, including an oral order.
+
+**Treatment of earlier authority:** *Wallis* still requires specific, articulable information supporting an objectively reasonable belief that imminent serious bodily harm requires protective removal before judicial authorization can reasonably be obtained. *Keates* requires the degree and duration of restraint to fit that threat.
+
+For *Huckaby v. Halley*, No. 18-986, June 27, 2019, see Federal Courts: Immunities and Remedies for immediate review, individual responsibility and fair warning.
+
 ### Scope of interview consent and intimate child-protection searches
 
 #### Roe v. Texas Department of Protective and Regulatory Services, 299 F.3d 395
@@ -4212,11 +4404,40 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 
 **Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer; seven Justices. Part II controls; Scalia and Thomas do not reach the merits.
 
+**Current-force modification:** *Woodard* extends the authorization requirement to a planned child abuse investigation combining complete undressing, inspection of private areas and intimate photography. Authorization must cover both inspection and images. The separate question of a proportionate check of a reported injury alone remains open.
+
 **Material application:** The accepted account concerns intimate exposure, manipulation and photography by a worker without relevant photography training, without claimed urgency or probable cause and with a medical-examination route available. Directed cooperation in undressing and positioning, together with questions about necessity and counsel, distress and lack of advance scope explanation, permits a finding of submission rather than voluntary consent.
 
 **Limits and questions not reached:** The rule addresses this operation, not every protective inquiry. Reporting duties or possible police contact do not categorically defeat special needs, and no coordinated prosecution program, child-removal threat or mandatory consent-warning formula is found. Actual consent remains for ordinary proceedings.
 
 **Treatment of earlier authority:** Ferguson requires assessment of actual operation and Chandler requires demonstrated need. Griffin and Vernonia retain their justified protective settings. Good applies the Fourth Amendment to child investigation; Darryl H. retains scope and necessity limits despite a different approach. Schneckloth and Robinette require actual voluntary consent. Conduct-date immunity appears under Federal Courts: Immunities and Remedies, Roe v. Texas Department of Protective and Regulatory Services, Fifth Circuit No. 01-50711, June 2, 2003.
+
+**Later-authority backlinks:** *I.B. and Jane Doe v. Woodard*, No. 18-1173, June 27, 2019, Part II, complete exposure with private inspection and photography.
+
+### Complete exposure and intimate photographs in a child abuse investigation
+
+#### I.B. and Jane Doe v. Woodard — authority and scope of a child-protection search
+
+**Docket or dockets:** No. 18-1173, Tenth Circuit No. 18-1066.
+**Decided:** June 27, 2019.
+
+##### Did the alleged examination and photography violate the Fourth Amendment for lack of authorization or excessive scope?
+
+**Holding:** A planned child-abuse investigation combining complete undressing, inspection of private areas and intimate photography requires prior judicial authorization based on probable cause and tailored to both examination and images unless voluntary consent encompasses the operation or a genuine emergency justifies proceeding without it. The child must establish a governmental search. The official must substantiate any exception invoked.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Independent alternative holding:** Even assuming an exception permitting a warrantless protective inquiry, officials need reasonable grounds to begin and particular grounds for each further intrusion. Exposure and photography must each fit the suspected injury and protective need in light of age, privacy and available means. The complaint plausibly alleges excess in both respects.
+
+**Proposition-level authority for alternative holding:** Part III of Justice Kruger’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The complaint alleges complete undressing of four-year-old I.B. and inspection and private photographs over her objection without parental permission, judicial authority or apparent urgency. The report of injuries to the face, neck, lower back, abdomen and knees justified investigation and could support a focused check beneath clothing. Even allowing for age and an earlier report concerning the buttocks and lower back, the allegations support an inference that complete exposure and lasting private images went beyond the need. A nurse’s office and school employee’s presence did not supply missing grounds.
+
+**Limits and questions not reached:** Focused alternatives bear on proportionality without any prescribed sequence or duty to exhaust them. Whether a proportionate inspection of a single reported injury requires a warrant remains open. Colorado Revised Statutes §19-3-306(1) permits covered professionals reasonably believing a child suffered abuse or neglect to photograph visible trauma. It grants no independent power to expose the body or photograph private areas beyond the protective need.
+
+**Treatment of earlier authority:** *Roe v. Texas Department of Protective and Regulatory Services* Part II retains its protection for nonurgent genital and anal examination and photography and extends to this comparably intrusive combination. Under *Ferguson*, actual operation matters even with a genuine protective purpose. The school site conferred no disciplinary authority, and the Tenth Circuit’s *Dubbs* concerned routine examinations. *New Jersey v. T.L.O.* separates inception from scope. *Safford* requires separate grounds for escalation to intimate exposure.
+
+For *I.B. and Jane Doe v. Woodard*, No. 18-1173, June 27, 2019, see Federal Courts: Immunities and Remedies for finality, the two pleadings and each official’s defense.
 
 ### Home inspections as a condition of subsistence assistance
 

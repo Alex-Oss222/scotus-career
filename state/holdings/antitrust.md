@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Antitrust
 
@@ -456,6 +456,73 @@ Equipment competition remains relevant evidence.
 
 **Later-authority backlinks:** F. Hoffmann-La Roche Ltd. v. Empagran S.A., No. 03-724, decided June 14, 2004, resolves the reserved section 6a question for foreign injury independent of the qualifying domestic effect: another person's domestic claim does not establish the required connection to the plaintiff's claim. Hartford Fire's American-market disposition and retained territorial interpretive principle remain unchanged; Empagran leaves its alternatively asserted dependent injury for the separate preservation and statutory-sufficiency inquiry.
 
+### Concerted refusal to cover outpatient cardiac telemetry
+
+#### LifeWatch Services, Inc. v. Highmark Inc.
+
+**Docket or dockets:** Third Circuit No. 17-1990.
+**Decided:** June 20, 2019.
+
+##### When do parallel purchasing decisions plausibly show agreement under §1 of the Sherman Act?
+
+**Holding:** A supplier must allege facts reasonably connecting parallel decisions to an agreement displacing independent competitive choices. A common purchasing rule backed by audits and sanctions, linked to a change in payment practice under collective pressure, suffices here.
+
+**Proposition-level authority:** Part I of Justice Roberts’s opinion, unanimous.
+
+**Material application:** The alleged Uniformity Rule required the Blue Plans to conform substantially to their Association’s model policy or risk losing the right to use the brand. Highmark allegedly stopped paying telemetry claims for other Plans’ subscribers under pressure from the Plans and Association. Its settlement left that conduct relevant. Shared clinical research could explain similar independent choices but did not defeat the inference of coordinated noncoverage.
+
+**Treatment of earlier authority:** *Twombly*, *Iqbal* and *Keates* require facts beyond parallelism or conclusions. Consider competing accounts together on independent review, drawing reasonable inferences for the plaintiff without requiring a specific communication or greater probability. *American Needle* and *O’Bannon* ask whose independent choices the common agent displaced.
+
+##### How is the purchasing market identified when patients rarely pay directly?
+
+**Holding:** Identify buyers to whom suppliers can realistically turn and products reasonably competing for those purchases. Other payers count to the extent their demand can constrain the challenged buyers. Neither one supplier’s preferences nor the defendants’ purchases alone define the market.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, unanimous.
+
+**Material application:** On the allegations, prescriptions seldom produce sales without coverage. Other insurers’ coverage suggests independent demand but may also show adequate outlets. Overlapping uses and alleged shifts among telemetry, Holter, event and insertable monitors support a national outpatient monitor market despite different prices and clinical capabilities. Actual substitution and geographic reach require proof.
+
+**Limits and questions not reached:** LifeWatch expressly waived its separate health insurance market theories.
+
+##### Can direct nonprice effects suffice without separate allegations of buyer power or a price increase?
+
+**Holding:** Under the rule of reason, facts supporting a reasonable inference of actual, substantial suppression of rivalry in the relevant market suffice without separate allegations of buyer power or higher prices. Lost competition may reduce output, quality, choice or innovation. An indirect inference from power requires a basis for finding capacity to impair competition and an account of how it works.
+
+**Proposition-level authority:** Part III of Justice Roberts’s opinion, unanimous.
+
+**Material application:** Excluding every telemetry brand could steer patients to equally useful, cheaper devices. But alleged loss of clinically superior options for particular patients, effects on prescribing even where coverage exists, lower telemetry output and diminished incentives to improve devices plausibly describe harm across technologies even if total sales volume holds steady.
+
+**Treatment of earlier authority:** *American Express* requires consideration of the relevant competitive interactions, here among insurers, physicians, patients and technologies. Its integrated card transaction was assumed in that setting. Under *NYNEX*, lost orders alone fail to establish competitive harm.
+
+##### Who must prove the restraint’s effects, benefits and alternatives?
+
+**Holding:** LifeWatch must establish agreement and substantial competitive harm and retains the ultimate burden of proving unreasonableness by a preponderance of the evidence. Defendants must substantiate competitive benefits attributable to compulsory conformity itself. A plaintiff relying on an alternative must show a practical, substantially less restrictive means of restoring appreciable rivalry while preserving each proved benefit about as effectively without significantly greater expense.
+
+**Proposition-level authority:** Part IV of Justice Roberts’s opinion, unanimous.
+
+**Material application:** The value of shared research alone cannot justify required compliance. Test clinical and cost gains, substitution, policy reach, other buyers and any supported alternative such as voluntary guidance. Defendants need not disprove every possible alternative. Weigh the material effects remaining after the supported explanations and responses.
+
+**Treatment of earlier authority:** *California Dental* requires inquiry adequate to test serious competing explanations. *O’Bannon* and *American Express* govern benefits, alternatives and ultimate persuasion.
+
+##### What injury supports the supplier’s own damages or prospective claim?
+
+**Holding:** To recover damages under Clayton Act §4 the supplier must show that the restraint’s anticompetitive feature caused sufficiently direct harm to its business. A significant threat to its own real opportunity to make independent competing offers may support prospective relief under §16 upon proof of the violation and the need for effective, appropriately limited relief.
+
+**Proposition-level authority:** Part V of Justice Roberts’s opinion, unanimous.
+
+**Material application:** LifeWatch alleges its own lost business and a continuing threat to bargaining. Independent prescribing and payment choices may affect causation and amount. Ending coordination can restore competition without guaranteeing sales or reimbursement.
+
+**Treatment of earlier authority:** Unlike *Trinko*, recovery does not depend on another firm’s injury. *Apple* addresses direct customer overcharges. *Associated General Contractors* requires attention to intervening causes, closer claimants, measurable loss, workable allocation and duplicate recovery. *O’Bannon* protects real bargaining opportunities. Under *Authenticom*, even temporary compulsory access requires evidence of what competition would have supplied and why ending coordination would be inadequate.
+
+##### What remains to establish the McCarran-Ferguson exemption?
+
+**Holding:** Given agreement that the no-boycott condition is met, defendants must show both that the challenged activity itself constitutes the business of insurance and that state law regulates it. Proving both defeats the surviving claim.
+
+**Proposition-level authority:** Part VI of Justice Roberts’s opinion, unanimous.
+
+**Operative remedy or transition:** The Court affirmed the Third Circuit’s reversal of dismissal and remanded as to the nonsettling Plans and the Association. The District Court may take up the disputed exemption requirements first. If the defense fails, adjudicate the §1 claim, causation, injury and relief against the remaining Plans and Association. Highmark’s settlement and dismissal stand.
+
+**Treatment of earlier authority:** Under *Hartford Fire*, insurer status establishes neither the requisite activity nor its regulation.
+
 ### Nonstatutory labor exemption
 
 #### Brown v. Pro Football, Inc., 518 U.S. 231 (1996)
@@ -533,6 +600,25 @@ Equipment competition remains relevant evidence.
 **Operative remedy or transition:** The trial judge excluded Leegin’s evidence about competitive effects and instructed the jury that a price-floor agreement was automatically unlawful. Its finding of agreement therefore did not resolve competitive harm. The Court reversed the Fifth Circuit and set aside the verdict and resulting treble-damages award. On remand both sides may offer effects evidence. Any damages award requires proof of liability under the rule of reason and injury caused by the anticompetitive restraint.
 
 **Treatment of earlier authority:** *Business Electronics Corp. v. Sharp Electronics Corp.* distinguishes termination of a dealer from an agreement fixing what dealers will charge.
+
+### Direct retail purchases through a distributor paid by commission
+
+#### Apple Inc. v. Pepper
+
+**Docket or dockets:** No. 17-204.
+**Decided:** May 13, 2019.
+
+##### May buyers seek overcharge damages from the retailer when developers set prices and pay a commission?
+
+**Holding:** Section 4 of the Clayton Act permits recovery for injury to business or property caused by an antitrust violation. A customer who plausibly alleges a direct purchase from a retailer at an inflated price attributable to its challenged restraint may pursue damages even if a supplier sets the price and pays the retailer by commission. Payment collection alone cannot establish a direct purchase. The buyer must prove antitrust injury proximately caused by the anticompetitive conduct and measure the buyer’s own loss against the competitive alternative. The commission supplies no presumed measure.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan on monopolization and attempted monopolization.
+
+**Material application:** The buyers allege a personal overpayment traceable to Apple and redressable by damages. Apple allegedly controls the sole authorized outlet, restricts competing distribution, sells applications or licenses directly, collects the price and pays developers 70 percent. No purchaser resells the applications to these customers. Developer pricing might defeat proof of an overcharge. At dismissal it does not establish that the buyers seek only a developer’s loss passed down to them.
+
+**Operative remedy or transition:** Affirm the Ninth Circuit’s reversal of dismissal, 6–3 on each theory. Address remaining pleading issues and defenses, then require proof as appropriate of the market and monopoly power unlawfully acquired or maintained, or of the elements of attempted monopolization. Determine injury, competitive price and loss, resolving any actual overlap or allocation problem without duplicate recovery.
+
+**Treatment of earlier authority:** *Twombly* governs plausibility on independent review. *Hanover Shoe* generally bars the seller’s defense that a purchaser shifted the charge. *Illinois Brick* bars a later purchaser’s claim for that shifted loss. *Associated General Contractors* and *Trinko* retain separate requirements of direct injury and workable allocation, considering intervening loss, closer claimants and duplication. *Trinko* involved injury through another carrier and retains the §2 requirement of exclusionary conduct. *Ohio v. American Express* addresses interaction between market sides under §1 without determining purchaser identity under §4.
 
 ### Direct proof of impaired fee competition for credit-card purchases
 
@@ -1128,6 +1214,34 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 **Operative remedy or transition:** The Ninth Circuit judgment is reversed and remanded for dismissal of the federal antitrust counts against the Service, with independent claims receiving separate treatment.
 
 **Treatment of earlier authority:** United States v. Cooper Corp. retains the United States/antitrust-person distinction. FDIC v. Meyer requires separate substantive coverage after waiver. Trinko's conduct and remedial rules for covered private defendants do not answer this antecedent entity-status question.
+
+### Preliminary access to dealer data after alleged concerted exclusion
+
+#### Authenticom, Inc. v. CDK Global, LLC
+
+**Docket or dockets:** Seventh Circuit Nos. 17-2540 and 17-2541.
+**Decided:** December 10, 2018.
+**Companion or consolidated matters:** Both preliminary access orders, against CDK and Reynolds, were reviewed in one opinion.
+
+##### May a court require new means of access pending trial on a concerted restraint?
+
+**Holding:** Section 16 of the Clayton Act permits an interim order requiring access on new technical terms to preserve or restore the competitive opportunity threatened by concerted exclusion. The applicant must show likely success on an independent claim under §1 of the Sherman Act and a significant threat of injury to the applicant from what makes the impending, continuing or likely recurring conduct anticompetitive. An agreement may violate §1 even if each operator could have refused access independently. For each operator and each command, show the access independent competition probably would have afforded, why ending coordination alone would leave the threatened injury and why the proposed means are necessary, effective and workable.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion in both appeals.
+
+**Material application:** Relief requires immediate danger of likely irreparable injury before judgment, inadequate damages, favorable equities and consistency with the public interest. Assess each condition’s added protection over alternatives, costs, security risks and consequences for others. Different technology may be required even without past voluntary dealing. Dependence and dealer consent create no right to assistance. A restriction the operator could and probably would maintain independently requires a separate legal and evidentiary basis for restraint.
+
+**Treatment of earlier authority:** *Trinko*, Part III, governs threatened injury and workable relief. Its Part I limits on unilateral liability under §2 leave unlawful agreements subject to §1. *American Needle* identifies displaced independent choices. Under *NYNEX*, a boycott label and a supplier’s lost business cannot establish competitive harm. *California Dental* requires enough inquiry to test supported competing explanations. *Winter* requires a present equitable basis for each condition, including any appellate substitute.
+
+##### Did the findings justify preserving existing access or requiring dedicated credentials?
+
+**Holding:** The District Court abused its discretion by both prohibiting interference with existing credentials and compelling dedicated credentials without the necessary findings for either operator. The intervening decision on motions to dismiss left claims pending and interim relief possible. Review equitable authority independently, historical findings for clear error and the orders for abuse of discretion.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion.
+
+**Material application:** CDK’s lack of restrictions on data collection before 2015 did not establish probable continued access for dealers using Authenticom on May 1, 2017, or the need for dedicated credentials for every authorizing dealer. Reynolds had long restricted automated collection and began blocking in 2013. Actual use could not establish independent enforcement. The danger of business failure could support irreparable injury. That danger, limits on functions, temporary suspension for security breaches and the bond could not supply the missing connection for either operator.
+
+**Operative remedy or transition:** Affirm both Seventh Circuit judgments. Both injunctions remain vacated. The District Court may promptly consider renewed relief on current evidence, including restraints on implementing the agreements and justified restorative terms. Rule 65 requires reasons, specific commands and appropriate security. Ultimate liability and competitive effects remain for adjudication.
 
 ### Foreign injury and the domestic-effects exception
 

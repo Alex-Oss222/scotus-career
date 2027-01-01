@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Criminal Procedure
 
@@ -485,6 +485,37 @@ See also [the distinction between territorial and retained tribal authority](../
 **Operative remedy or transition:** Both judgments affirmed. The matching Commonwealth firearms-sale charges against Sánchez Valle and Gómez Vázquez stand dismissed with prejudice. Both federal convictions remain in force.
 
 **Treatment of earlier authority:** *United States v. Dixon* supplies the elements comparison and the protection against successive prosecution of an included offense.
+
+### Double jeopardy and independently enacted state and federal offenses
+
+#### Gamble v. United States
+
+**Docket or dockets:** No. 17-646.
+**Decided:** June 17, 2019.
+
+##### Can a State and the United States prosecute the same act in succession?
+
+**Holding:** Either may prosecute first when each prohibition derives from independent lawmaking power. For the Fifth Amendment those laws create distinct offenses even if the elements coincide or one offense would otherwise be included in the other. Where authority derives from one source, compare the necessary elements, including whether one offense is necessarily included in the other.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, joined by Thomas, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Jeopardy attached on acceptance of Gamble’s Alabama plea. The same handgun possession and prior robbery supported both charges. Alabama acted under its retained police power and Congress under its independent authority over commerce in 18 U.S.C. §922(g)(1).
+
+**Limits and questions not reached:** The Court assumed the elements comparison most favorable to Gamble without deciding the different predicate and commerce requirements. A claim that either prosecution served merely as a cover for the other lacked preservation and record support.
+
+**Operative remedy or transition:** The Court affirmed the Eleventh Circuit 7–2 and denied dismissal of the federal indictment. Both convictions stand.
+
+**Treatment of earlier authority:** *Wheeler* and *Heath* direct attention to ultimate lawmaking authority. Separate prosecutors and autonomy do not suffice. *Waller* retains a common source for a city and its State and *Sánchez Valle* for the Puerto Rican and federal offenses there. *Blockburger* and *Dixon* require comparison of elements within a common source and reject identity of conduct as an additional bar.
+
+##### Should the Court abandon the independent-source rule?
+
+**Holding:** The Court reaffirms the rule. An offense includes the legal authority creating the duty breached. Applying one constitutional guarantee to both governments does not merge those duties.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s opinion for the same seven Justices.
+
+**Material application:** The distinction between retained and delegated power remains workable. Neither the history of foreign acquittals nor the burdens of overlapping criminal laws establish a constitutional requirement to let one government’s charging or plea choices foreclose enforcement of the other’s law.
+
+**Treatment of earlier authority:** *Lanza* remains controlling on separate sovereign offenses. *Abbate* permits the federal prosecution second and *Bartkus* the reverse sequence. *Green* identifies the burdens of successive jeopardy and *Benton* binds the States to the same protection. *Houston v. Moore* concerned overlapping enforcement of militia duties and *Furlong* piracy subject to universal jurisdiction.
 
 ### Issue preclusion after a jury acquits on some counts and deadlocks on others
 
@@ -2541,6 +2572,27 @@ The contrary separate-clause reasoning of Geyler and Edwards is rejected on sove
 - Ratzlaf v. United States, January 11, 1994: distinguishes its express-willfulness and knowledge-of-illegality rule; no universal legal-knowledge requirement follows.
 - United States v. Thompson/Center Arms Co., June 8, 1992: leaves its making rule and limited parts-package disposition unchanged; neither decides this possession element.
 
+### Knowledge of prohibited status in firearm and ammunition possession
+
+#### Rehaif v. United States — the elements of possession
+
+**Docket or dockets:** No. 17-9560.
+**Decided:** June 21, 2019.
+
+##### What must a person possessing a firearm or ammunition know about his status?
+
+**Holding:** Under 18 U.S.C. §§922(g) and 924(a)(2) as applicable in December 2015, the Government must prove beyond a reasonable doubt knowing possession of the firearm or ammunition, membership in the applicable prohibited category, knowledge of that status when possessing the item and the statutory connection to commerce. Knowledge of the commerce connection or federal prohibition is unnecessary. Under §922(g)(5)(A) the defendant must know that he is an alien without lawful authority to remain in the United States.
+
+**Proposition-level authority:** Part I of Justice Breyer’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Roberts, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** Knowledge attaches to the whole violation. Ordinary possession gives no warning of personal disability. Dismissal from school, warnings and admissions may support an inference of knowledge, but an actual belief that permission continued defeats it. The defendant need not know the precise date of an administrative entry or the technical vocabulary.
+
+**Limits and questions not reached:** The particular proof of knowledge for other categories and the constitutionality of any classification lay outside the question presented.
+
+**Treatment of earlier authority:** *Flores-Figueroa* reads the object of knowledge in context. *Staples*, *X-Citement Video*, *Elonis* and *McFadden* identify the circumstance distinguishing ordinary conduct from crime. *Bryan* concerns willful dealing and *Emerson* fair warning. Notice alone does not establish knowledge.
+
+For review of the omitted element on each count in *Rehaif v. United States*, No. 17-9560, June 21, 2019, see Federal Courts: Immunities and Remedies.
+
 ### Habeas nonretroactivity and double jeopardy
 
 #### Schiro v. Farley, 510 U.S. 222
@@ -3663,6 +3715,39 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Treatment of earlier authority:** Harris's independent-conduct and intentional-assistance rules remain operative during the permitted carrying review; no new carrying or automatic remedy rule is announced.
 
+### Ordinary risk and the residual definition of a crime of violence
+
+#### United States v. Davis — predicate offenses for firearm convictions
+
+**Docket or dockets:** No. 18-431.
+**Decided:** June 24, 2019.
+
+##### How does a court assess the risk of force under 18 U.S.C. §924(c)(3)(B)?
+
+**Holding:** Subparagraph (B) asks whether a felony as ordinarily committed presents a substantial risk that the offender will use physical force against another’s person or property during commission. Neither the least dangerous example nor the defendant’s acts control. Proof of firearm conduct cannot establish the independent qualification of the predicate felony.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger on both questions.
+
+**Material application:** Unlike the elements inquiry in subparagraph (A), the residual inquiry can reach an offense whose elements require no force. Congress gave the jury no additional question about the risk of this episode. Constitutional avoidance cannot add that element and extend punishment beyond the statutory category.
+
+**Treatment of earlier authority:** *Leocal* distinguishes active force during commission from injury. *Rodriguez-Castellon* and *Dimaya* supply the ordinary-offense reading of the parallel language in §16(b) and exclude speculative escalation. *Nijhawan* concerned separately specified loss. *Alleyne* protects the adjudication of facts raising a minimum without creating new elements.
+
+##### Can any firearm conviction rest solely on the residual definition?
+
+**Holding:** The Fifth Amendment invalidates §924(c)(3)(B) in every application. The statute supplies adequate standards neither for selecting a representative episode nor for deciding how likely force must be in that imagined episode. On direct review courts must identify the predicate for each count, set aside a conviction and sentence dependent solely on (B) and give effect to any independent lawful ground.
+
+**Proposition-level authority:** The same seven Justices in Justice Gorsuch’s opinion.
+
+**Material application:** Hobbs Act conspiracy may be complete upon agreement without a confrontation. The statute does not say whether to assume preparations or an effort to carry out the agreement. Neither limits on the kind and timing of force nor the actual finding of brandishing resolve the two uncertainties. The Government conceded that the conspiracy alone supporting each Count Two failed the elements clause.
+
+**Limits and questions not reached:** The elements clause, drug-trafficking ground and firearm conduct requirements survive. The grant excluded the treatment of completed robbery under (A). Risk assessed on proved facts presents a different issue.
+
+**Operative remedy or transition:** The Court affirmed vacatur of Count Two and its consecutive sentence for both Davis and Glover. Each Count Seven based on completed robbery and the underlying Hobbs Act convictions, including conspiracy, stand.
+
+**Treatment of earlier authority:** *Johnson v. United States* (2015) governs the combined uncertainties even without a list of comparison crimes. The Court extends *Sessions v. Dimaya*’s analysis of §16(b) in removal and cancellation to this separate criminal prohibition.
+
+For *United States v. Davis*, No. 18-431, June 24, 2019, see Criminal Procedure: Sentencing and Capital Punishment for the remaining terms and the scope of resentencing.
+
 ### Accomplice liability and instructions for an armed drug offense
 
 #### Rosemond v. United States, 572 U.S. 65 (2014)
@@ -3728,6 +3813,25 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 **Material application:** The writing addressed trial rights, specified sentencing appeals, collateral review subject to exceptions and forfeiture. Additions required a signed writing. The judge purported to explain the existing bargain under Rule 11(b)(1)(N) and never asked Class to abandon these claims separately. Having obtained decisions on both, Class could seek review without establishing a separate hearing error.
 
 **Operative remedy or transition:** Reversed on both claims and remanded to the D.C. Circuit for direct review on the existing record. The constitutional merits were outside the grant. The plea, conviction and sentence remain in effect pending review.
+
+### Review of a reserved constitutional challenge after a conditional plea
+
+#### United States v. Jimenez — scope of the reservation
+
+**Docket or dockets:** Second Circuit No. 17-287-cr.
+**Decided:** June 3, 2019.
+
+For the constitutional justification for the ammunition restriction in *United States v. Jimenez*, Second Circuit No. 17-287-cr, June 3, 2019, see Civil Rights.
+
+##### Could Jimenez contest punishment on the facts he admitted without separately developing a rehabilitation claim?
+
+**Holding:** The reserved categorical challenge permits independent review of the Government’s constitutional power to punish the admitted possession on the existing record. A distinct theory requiring new evidence of rehabilitation and current risk requires separate presentation.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion.
+
+**Material application:** Criminal Rule 11(a)(2) permits a written reservation of a specified adverse pretrial decision with government and court consent and allows withdrawal of the plea upon success. Jimenez reserved the denial of dismissal. Both sides addressed the existing evidence of military misconduct. He presented no distinct rehabilitation claim.
+
+**Treatment of earlier authority:** *Class* permits review consistent with the admissions. *Schrader* requires separate preservation where a new factual claim would deny the Government an opportunity to test the evidence.
 
 ### Pleas, cumulative punishment, identifications and booking evidence
 
@@ -5569,6 +5673,27 @@ For the constitutional application to the admitted conduct, see *Yancey*, Sevent
 
 **Treatment of earlier authority:** *Carr v. United States* supplies the sequence of duty, travel and knowing default. The separate conviction-based ground in §2250(a)(2)(A) remains outside that sequence.
 
+### Timing of federal registration for pre-enactment convictions
+
+#### Gundy v. United States — coverage and the duty at travel
+
+**Docket or dockets:** No. 17-6086.
+**Decided:** June 20, 2019.
+
+##### When must the Attorney General extend federal registration to those convicted before July 27, 2006?
+
+**Holding:** Under 34 U.S.C. §20913(d), formerly 42 U.S.C. §16913(d), the Attorney General must extend the Sex Offender Registration and Notification Act to all otherwise covered earlier offenders as soon as feasible. Actual obstacles alone justify delaying a class while they persist. An individual’s federal duty begins only upon a valid specification covering the class.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan. Gorsuch took no part.
+
+**Material application:** Under §20913(a) and (b) offenders must register promptly and keep the registration current. The ordinary deadline falls before completion of imprisonment or within three business days of sentencing when imprisonment is not imposed. The power to provide registration procedures for those unable to meet ordinary requirements is distinct from specifying coverage. An officer’s failure to specify cannot trigger punishment. Disagreement with Congress over a class’s danger or deserts cannot justify delaying feasible coverage.
+
+**Limits and questions not reached:** The grant excluded convictions after enactment but before local implementation, procedural attacks on particular rules and separate questions of custody, the timing of Gundy’s duty and travel, and voluntariness.
+
+**Treatment of earlier authority:** *Reynolds* requires class specification regardless of individual ability to meet an initial deadline. Under *Carr* and *Reynolds*, 18 U.S.C. §2250(a)(2)(B) requires a duty in force at interstate travel followed by knowing failure to register or update. No purpose to evade registration is necessary.
+
+For the Article I limit on specifying coverage and the effect on the conviction in *Gundy v. United States*, No. 17-6086, June 20, 2019, see Constitutional Structure.
+
 ### Sufficiency, counsel, confession and distinct Brady elements
 
 #### Lucas v. Johnson
@@ -6490,6 +6615,33 @@ No broader effects-only venue rule, different charge, number-of-violations quest
 
 **Treatment of earlier authority:** *Swain v. Alabama* supplies no federal requirement of automatic reversal for this good-faith state-law error. *United States v. Gonzalez-Lopez* requires reversal for deprivation of the constitutional right to chosen retained counsel. The choice Rivera lost arose under Illinois law.
 
+### Counsel’s failure to file a requested first appeal after an appeal waiver
+
+#### Garza v. Idaho
+
+**Docket or dockets:** No. 17-1026.
+**Decided:** February 27, 2019.
+
+##### May counsel disregard an express direction to appeal because the defendant signed a waiver?
+
+**Holding:** Under the Sixth and Fourteenth Amendments counsel performs deficiently by disregarding an express instruction to file a timely notice of an available first appeal, even after an appeal waiver. On direct review the Court independently applies the objective standard of reasonable representation. Counsel may advise about risks to the plea bargain, including possible consequences of filing itself, and decline frivolous arguments. The client decides whether to initiate review. Filing preserves the court’s ability to determine the waiver’s reach, validity and effect without committing counsel to a particular argument.
+
+**Proposition-level authority:** Justice Breyer’s opinion, joined by Stone-Zsela, Ginsburg, Roberts, Sotomayor, Kagan and Kruger for both judgments.
+
+**Treatment of earlier authority:** *Roe v. Flores-Ortega* controls express instructions and retains its separate consultation rule in their absence. *Jones v. Barnes* leaves issue selection to counsel. *McCoy* illustrates the client’s control of objectives without transferring its trial remedy. *Class* distinguishes the plea itself from additional rights surrendered by agreement.
+
+##### What must the defendant prove to establish prejudice?
+
+**Holding:** The defendant must establish the instruction if disputed and show a reasonable probability that, with competent assistance, the defendant would have taken a timely first appeal. If deficient nonfiling caused loss of the entire appeal, prejudice is presumed. The defendant need not identify an issue surviving the waiver, show a nonfrivolous claim or establish probable success. Possible collateral avenues cannot replace the lost proceeding.
+
+**Proposition-level authority:** The same seven Justices joined Justice Breyer on causation, prejudice and both applications.
+
+**Material application:** Despite the agreed sentences, Garza repeatedly requested both appeals. Counsel acknowledged his wishes and let both periods expire because of the bargains and waivers. There was no competing denial or evidence of withdrawal. Judicial advice could not substitute for filing. The undisputed record establishes instruction and loss separately for each judgment.
+
+**Operative remedy or transition:** Reverse denial of relief on the remaining ineffective-assistance claim for each judgment, 7–2 on each, and remand. Those findings bind Idaho, which must provide an effective means of timely filing in both cases with the assistance due. The pleas, convictions, sentences, waivers and other postconviction dismissals stand. Ordinary preservation, lawful waiver enforcement, adequate screening and appellate review govern. The Court left particular waiver applications, breach and its consequences, and the appeals’ merits undecided.
+
+**Treatment of earlier authority:** *Strickland* requires deficient performance and prejudice. The Court extends *Flores-Ortega*’s causal-loss rule to a requested appeal after waiver. *Peguero* requires actual loss. *Smith v. Robbins* protects assisted screening for frivolousness on a first appeal as of right. Errors in selecting issues within an appeal ordinarily require proof of resulting prejudice.
+
 ### Counsel and the decision whether to appeal
 
 #### Roe v. Flores-Ortega, 528 U.S. 470
@@ -6527,7 +6679,11 @@ No broader effects-only venue rule, different charge, number-of-violations quest
 
 **Proposition-level authority:** Part III of O'Connor's opinion is joined by all eight other Justices; nine directly adopt the entire causal-loss rule and its proof qualifications.
 
+**Current-force modification:** *Garza* extends the causal inquiry to counsel’s disregard of an express direction to appeal despite an appeal waiver. A defendant who loses the entire proceeding through that failure must show a reasonable probability that competent assistance would have led to a timely appeal. No showing that a claim survives the waiver is required. The consultation rule still governs in the absence of clear instructions.
+
 **Limits and questions not reached:** Nonfrivolous grounds and prompt interest may support causal loss, but neither is indispensable. An uninformed defendant need not identify arguments missing assistance would have revealed; other substantial reasons may show the probable choice. Interest triggering consultation does not necessarily prove an eventual appeal, and deficiency alone does not invariably show loss. The late notice has evidentiary weight without being conclusive.
+
+**Later-authority backlinks:** *Garza v. Idaho*, No. 17-1026, February 27, 2019, on prejudice from losing the requested first appeal.
 
 ##### IV. The unexamined individual claim requires remand
 
@@ -8624,6 +8780,25 @@ For the two burdens on federal collateral review and the conditional writ, see [
 **Treatment of earlier authority:** *Batson v. Kentucky* places the ultimate burden of proving purpose on the challenger. *Hernandez v. New York* gives weight to the trial judge’s actual assessments. *United States v. Franklyn / United States v. Gonzalez* rested on a supported credibility determination absent here. *Miller-El v. Dretke* supplies the cumulative comparative method. *Rice v. Collins* requires consideration of all material evidence of the prosecutor’s actual reasons, subject there to federal habeas deference.
 
 For the new-trial remedy in *Snyder*, No. 06-10119, March 19, 2008, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#new-trial-after-a-proved-discriminatory-jury-strike).
+
+### Prior trials and selective questioning in a challenge to a jury strike
+
+#### Flowers v. Mississippi — purpose in striking Carolyn Wright
+
+**Docket or dockets:** No. 17-9572.
+**Decided:** June 21, 2019.
+
+##### Was it clear error to find that race did not substantially motivate Wright’s exclusion?
+
+**Holding:** Yes. Once the prosecutor has explained the strike in facially neutral terms and the judge has ruled on intent, the defendant retains the burden of proving purposeful discrimination. On direct review test the finding for clear error against the entire record, weighing the actual reasons together and respecting supported credibility and demeanor findings, including implicit findings. Compare the candidates the prosecutor accepted even if the defense later struck them, accounting for material differences and whether selective questioning itself produced them.
+
+**Proposition-level authority:** Justice Roberts’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Findings against the same prosecutor in the second and third trials bore on credibility without settling his purpose at the sixth. He accepted the first Black candidate but struck the other five after asking them 145 individual questions against 12 for the eleven white jurors seated. Wright’s paid debt to the store involved was distinctive, but the suit had ended thirteen years earlier. The prosecutor scarcely explored her workplace tie to Flowers’s father, overstated her connection to his sister and accepted white candidates with substantial ties after much less inquiry. The history, pattern, uneven testing and exaggeration together established discriminatory purpose even allowing for the debt and combined ties.
+
+**Treatment of earlier authority:** *Batson* keeps persuasion with the challenger. *Miller-El* requires cumulative comparison on the actual reasons. Under *Snyder* and *Foster*, opportunity to observe demeanor alone cannot establish an independent finding crediting it.
+
+For the consequences of a single purposeful strike in *Flowers v. Mississippi*, No. 17-9572, June 21, 2019, see Federal Courts: Immunities and Remedies.
 
 ### Informed guilty pleas and later evidence of the shooter’s identity
 

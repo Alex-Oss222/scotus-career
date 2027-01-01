@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Environmental Law
 
@@ -373,6 +373,27 @@ For review of EPA’s contemporaneous reasons, see [Administrative Law](../HOLDI
 **Operative remedy or transition:** Reverse the vacatur in both cases and remand with instructions to deny the challenges to EPA’s approval. Arizona’s program remains effective.
 
 **Treatment of earlier authority:** *Department of Transportation v. Public Citizen* connects environmental responsibility to the agency’s preventive authority. The court must first determine from the governing statutes whether the agency has that authority.
+
+### Existing ecological function and restoration of unoccupied habitat
+
+#### Weyerhaeuser Co. v. United States Fish and Wildlife Service — habitat and essentiality
+
+**Docket or dockets:** No. 17-71.
+**Decided:** November 27, 2018.
+
+##### When can unoccupied land that needs restoration qualify as critical habitat?
+
+**Holding:** Under §§3(5)(A)(ii) and 4(a)(3)(A)(i) of the Endangered Species Act, an area outside the range occupied at listing must itself be habitat. Where conditions are missing, existing features must serve a material ecological function for the species and the evidence must show that reasonable efforts can restore the missing conditions. The Secretary must separately find the particular area essential to conservation on the best scientific and commercial data available.
+
+**Proposition-level authority:** Justice Kagan’s opinion for all eight participants. Gorsuch took no part.
+
+**Material application:** The finding under former 50 C.F.R. §424.12(e) that the occupied range was inadequate left the choice of land open. The Service must relate the five seasonal breeding ponds to the 1,544 acres selected, support the feasibility of restoring the closed-canopy uplands and explain the conservation value of a site apart from hazards to the Mississippi populations. Designation compels neither restoration nor transfer of frogs. The Service must address the cooperation needed without assuming consent or treating opposition as a permanent veto.
+
+**Limits and questions not reached:** Present capacity to sustain every life stage is unnecessary. The prospect of future conversion alone is insufficient. Whether Unit 1 qualifies remains for review.
+
+**Treatment of earlier authority:** *City of Arlington*, Part I, requires independent determination of statutory authority while preserving reasonable scientific judgment within it. The actual injury required by *Sweet Home* for a taking through habitat modification under §9 supplies no test of eligibility under §4.
+
+For standing in *Weyerhaeuser Co. v. United States Fish and Wildlife Service*, No. 17-71, November 27, 2018, see Federal Courts: Justiciability. For the owners’ route to review, the exclusion decision and the mandate, see Administrative Law.
 
 ### Renewed consultation on binding forest plans and restraint of projects
 

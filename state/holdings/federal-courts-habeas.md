@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Federal Courts: Habeas and Collateral Review
 
@@ -800,6 +800,35 @@ For the duty to represent the prisoner in state clemency proceedings, see *Harbi
 **Operative remedy or transition:** The Third Circuit’s judgment denying habeas relief was affirmed.
 
 **Treatment of earlier authority:** *Williams v. Taylor* ties the legal benchmark to the merits adjudication, as *Bobby v. Dixon* applied it to a later ruling on warnings. *Cullen v. Pinholster* separately limits the evidence on review to the state-court record. *Griffith v. Kentucky* continues to govern the application of new constitutional rules on direct review.
+
+### Later clinical guidance and habeas review of a capital disability decision
+
+#### Shoop v. Hill
+
+**Docket or dockets:** No. 18-56.
+**Decided:** January 7, 2019.
+
+##### Could later restrictions on evaluating adaptive functioning establish error in Ohio’s 2008 decision?
+
+**Holding:** Under 28 U.S.C. §2254(d)(1), the prisoner must show conflict with a holding of this Court at the last state merits decision, an opposite result on materially indistinguishable facts, or an objectively unreasonable application beyond fair-minded disagreement. A later opinion may illustrate a requirement already entailed by those holdings. It cannot add a requirement.
+
+**Proposition-level authority:** Unanimous unsigned opinion of the Court.
+
+**Material application:** July 11, 2008 controls. Discretionary review ended in 2009 without another merits decision. Ohio accepted significant intellectual impairment but found Hill had not proved by a preponderance either substantial limitations in at least two adaptive skills or onset before eighteen under *State v. Lott*. On independent review the Court found that the Sixth Circuit relied on later limits on using unrelated strengths and performance in structured settings without showing why the 2008 reliability requirement itself defeated Ohio’s assessment, including the testing and competing expert evidence.
+
+**Treatment of earlier authority:** *Greene* fixes the date. *Williams* permits a general rule to compel a result, subject to *Richter*’s demanding standard. *Atkins* barred execution of persons with intellectual disability and required reliable assessment of significant impairment, substantial everyday limitations and developmental onset while leaving procedural, numerical and burden choices to the States. *Hall*’s 2014 measurement rule and *Moore*’s 2017 clinical requirements retain their force without supplying missing law for 2008.
+
+##### What must the Sixth Circuit resolve before ordering sentencing relief?
+
+**Holding:** Examine each independently sufficient state reason on the whole state record. To overcome a ground under §2254(d)(2), the prisoner must show that the state decision rested on an unreasonable determination of fact on that evidence. Even after overcoming every sufficient ground under §2254(d), the prisoner must prove under §2254(a) that a federal violation makes custody unlawful.
+
+**Proposition-level authority:** Unanimous unsigned opinion of the Court.
+
+**Limits and questions not reached:** Section 2254(e)(1) presumes state findings correct and requires clear and convincing rebuttal by the prisoner. Its application to a §2254(d)(2) challenge confined to the state record remains open. The Court does not determine Hill’s disability.
+
+**Operative remedy or transition:** Vacate the Sixth Circuit’s reversal and direction to grant sentencing relief on disability alone and remand. Its onset determination cannot displace the separate adaptive finding. Consider contrary developmental evidence, any necessary and available 2008-law ground and the distinct factual challenge to adaptive functioning, subject to procedural limits. If the related ineffective-assistance claim remains live, decide it, explain a sufficient basis to deny relief or return it for decision. The denial of three other claims stands.
+
+**Treatment of earlier authority:** *Pinholster* and *Wilson* require the actual reasons and state record, including undiscussed evidence, without substitute findings. *Wood* distinguishes competing inferences from unreasonable factfinding. *Corcoran* requires disposition of remaining live grounds.
 
 ### Notice of accomplice liability on federal habeas review
 
@@ -3382,6 +3411,59 @@ For the psychiatric statutory ground, contradictory mitigation mechanism and Bre
 
 **Treatment of earlier authority:** Calcano-Martinez preserves independent §2241 review of substantial legal-authority objections with actual predicates and effective relief. St. Cyr applies that channel to independently filed habeas proceedings; its plea-specific temporal rule is not extended to every earlier custody episode.
 
+### Later legal impediments to compulsory removal under an expedited order
+
+#### Osorio-Martinez v. Attorney General United States — forum and individual relief
+
+**Docket or dockets:** Third Circuit No. 17-2159.
+**Decided:** May 20, 2019.
+
+For continuing injury and the related petitions in *Osorio-Martinez v. Attorney General United States*, Third Circuit No. 17-2159, May 20, 2019, see Federal Courts: Justiciability. For the incidents of juvenile classification see Immigration.
+
+##### Do the statutory avenues of review reach the effect of later juvenile classification?
+
+**Holding:** The ordinary statutory review routes do not reach this individual objection to execution. Section 1252(g) of Title 8 covers execution. The exclusive petition procedure under §1252(a)(1), (a)(5) and (b)(9) preserves §1252(a)(2)(A) and (e). Section 1252(a)(2)(D) protects legal and constitutional questions only on an otherwise authorized petition.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** Sections 1252(e)(2) and (5) permit inquiry into alienage, actual issuance of a §1225(b)(1) order against the petitioner and proof by a preponderance of continuing lawful permanent residence, refugee admission under §1157 or asylum under §1158. They exclude actual inadmissibility and entitlement to relief. Only absence of such an order against the person or proof of a listed status warrants a §1229a hearing under §1252(e)(4).
+
+**Limits and questions not reached:** Section 1252(e)(1) limits equitable relief and bars class certification. Within 60 days of first implementation §1252(e)(3) permits suit in the District of Columbia District Court concerning constitutionality of the statute or an implementing regulation, or legality of such a regulation, written policy directive, written policy guideline or written procedure. Individual events after issuance fall outside that route.
+
+**Treatment of earlier authority:** *Reno v. American-Arab Anti-Discrimination Committee* identifies execution as a covered act. The former statutory route in *St. Cyr* cannot overcome express withdrawal.
+
+##### Must a court hear a material legal defense arising after the expedited order?
+
+**Holding:** Absent lawful suspension or an adequate substitute, the Suspension Clause secures individual habeas review for a person in domestic custody at filing and still subject to compulsory removal who raises a later legal defense materially affecting present authority to execute the order. Statutory limits yield as necessary for independent review and effective relief, including for a child relying on subsequent Special Immigrant Juvenile classification while adjustment is pending.
+
+**Proposition-level authority:** Part III–A of Justice Sotomayor’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch. Affirm recognition of the forum, 7–2.
+
+**Material application:** Apprehension just inside the border and treatment as an applicant for initial admission leave the domestic restraint subject to review without a further showing of substantial connections. The original screening could not reach the subsequent defense. Neither the limited statutory inquiries nor discretionary permission to return supplies an adequate substitute.
+
+**Treatment of earlier authority:** *Castro* extends to later legal impediments to execution. *Boumediene* requires effective independent review. Its burden of proof for prolonged military detention remains confined to that setting.
+
+##### What inquiry and final relief does the writ require?
+
+**Holding:** Under 28 U.S.C. §§2241 and 2243 the petitioner must identify a material legal defect and the Government must promptly disclose its authority and pertinent records. Give notice of material grounds, meaningful access to counsel and time to respond. Take focused evidence as needed and decide the legal objection independently with reasons.
+
+**Proposition-level authority:** Part III–B of Justice Sotomayor’s opinion for the same seven Justices.
+
+**Operative remedy or transition:** Deny relief absent an operative material defect. Otherwise end reliance on the defective authority to the extent necessary, setting the order aside as needed. If lawful cure is possible and appropriate, the judge may allow a definite reasonable period tailored to the case and must enforce discharge from that restraint if the defect persists at the deadline. Independent authority remains available. The writ grants neither admission nor an automatic immigration hearing and leaves adjustment and its timing to the agency.
+
+##### What showing permits interim protection against execution?
+
+**Holding:** Resolve each request promptly under lawful authority ancillary to the live case. A stay preserving effective review requires a strong showing of likely success and likely irreparable injury before effective relief. Weigh substantial injury to others and the public interest, which merge when the Government opposes the stay. For a preliminary injunction against removal under a final order, §1252(f)(2) requires clear and convincing evidence that law forbids entry or execution of the order, in addition to likely success, likely irreparable harm before judgment, favorable equities and consistency with the public interest.
+
+**Proposition-level authority:** Part IV of Justice Sotomayor’s opinion, unanimous given the Court’s resolution of access.
+
+**Material application:** Removal alone does not establish irreparable harm. Assess danger abroad, loss of an adjustment opportunity, practical access to review, effective return, prompt enforcement, prevention of unlawful removal and added protection beyond existing safeguards. Review jurisdiction and legal standards independently, findings for clear error and preliminary relief for abuse of discretion.
+
+**Limits and questions not reached:** Section 1252(f)(1) restricts lower courts’ restraint of the covered provisions. Its exception for application to an individual already in proceedings confers no jurisdiction. Section 1252(b)(3)(B) concerns petitions for review.
+
+**Operative remedy or transition:** Vacate the preliminary-relief determination and remand, 9–0. The Third Circuit left the kind of restraint and §1252(f)(2) unresolved. Decide interim relief promptly on current individual evidence and adjudicate each live objection in the District Court. Vacatur neither revives the temporary restraining order nor supplies an injunction or stay. Existing protections operate on their own terms.
+
+**Treatment of earlier authority:** *Castro* and *Nken* govern a genuine stay. *Winter* requires equitable justification for the particular injunction.
+
 ### Judicial review of authority to compel expedited removal
 
 #### Castro v. U.S. Department of Homeland Security — review and relief
@@ -3419,6 +3501,8 @@ For the live controversy and individual returns in *Castro*, Third Circuit No. 1
 
 **Proposition-level authority:** Parts III and IV of Justice Kennedy’s opinion, joined by Ginsburg, Breyer, Sotomayor, Kagan and Kruger. The same six supported vacatur on both objections, 6–2–1. Thomas and Roberts opposed vacatur in live cases. Stone-Zsela would defer decision pending individual returns.
 
+**Current-force modification:** *Osorio-Martinez* extends individual review to a material legal impediment arising after the expedited order, including a child’s reliance on subsequent Special Immigrant Juvenile classification while adjustment is pending. Custody at filing and a continuing remediable restraint remain necessary. The change alone does not establish entitlement to relief.
+
 **Material application:** Domestic custody was within judicial reach without foreign or combat obstacles. A fresh executive examination can repeat the first officer’s legal error. Neither that examination nor review of issuance, status or written policies permits an independent judge to remedy these individual defects. No suspension was invoked. Ending reliance on an invalid order affords relief even if it leads to fresh screening or lawful custody under another source.
 
 **Operative remedy or transition:** Vacate the Third Circuit judgment and return the 28 remaining families’ petitions for individual jurisdictional inquiries. Set aside dismissals as needed in live cases. Under 28 U.S.C. §§2241 and 2243 require prompt disclosure of the asserted authority and administrative record at both levels. The petitioner must identify a legal defect affecting that authority. Give notice of material grounds, meaningful access to counsel and an opportunity to respond. Take focused evidence as necessary and decide legal authority independently with reasons.
@@ -3426,6 +3510,8 @@ For the live controversy and individual returns in *Castro*, Third Circuit No. 1
 Deny relief absent a material defect still operative. Otherwise end reliance on the defective order for restraint and removal, setting it aside as necessary. A conditional writ may allow lawful cure within a definite reasonable time fixed individually. Enforce discharge from that restraint at the deadline absent cure. Independent custody or proceedings remain possible. The writ entails neither admission nor an automatic §1229a hearing. Juvenile status, detention duration and other individual claims were outside the grant.
 
 **Treatment of earlier authority:** *Boumediene* extends to independent examination and effective relief here, with its military burden confined to that setting. *Felker* preserved independent judicial review. *Munaf* concerned delivery to another sovereign without an independent legal restriction. Here American law limits American compulsion. *Nishimura Ekiu* and *Gegiow* permit review of actual authority while preserving executive factfinding. *Knauff* preserves political control of initial admission, *Mezei* its security exclusion and *Landon* the distinction for returning residents. *Yamataya* had reserved very recent clandestine entry.
+
+**Later-authority backlinks:** *Osorio-Martinez v. Attorney General United States*, Third Circuit No. 17-2159, May 20, 2019, Part III on later defenses to execution.
 
 ### Independent immigration habeas and legal eligibility
 
@@ -4798,6 +4884,40 @@ For the same decision's rejection of automatic structural classification, see Cr
 **Limits and questions not reached:** The supervisory rule applies in this announcing case, including later reliance on its pre-AEDPA conversion; it does not exempt every pre-AEDPA filing. First-motion treatment determines no entitlement to collateral relief, and independent timeliness and procedural defenses retain their force.
 
 **Operative remedy or transition:** Vacate and remand, with all nine supporting that disposition. Restore the express 1997 motion for ordinary first-motion adjudication without demanding authorization on account of the unwarned 1994 conversion. Identify independent valid bars and adjudicate claims that survive; preserve the earlier Rule 33 merits denial.
+
+### Class review of mandatory custody after delayed immigration arrests
+
+#### Nielsen v. Preap — continuing controversy and jurisdiction
+
+**Docket or dockets:** No. 16-1363.
+**Decided:** March 19, 2019.
+**Companion or consolidated matters:** One petition under Rule 12.4 covers *Preap*, Ninth Circuit Nos. 14-16326 and 14-16779, and *Khoury*, Ninth Circuit No. 14-35482.
+
+For the effect of delay on custody and individual review in *Nielsen v. Preap*, No. 16-1363, March 19, 2019, see Immigration. For the injunction, declaration and remands see Federal Courts: Immunities and Remedies.
+
+##### Did the named plaintiffs’ changes of circumstances end either class controversy?
+
+**Holding:** If a representative has standing at filing and promptly seeks and diligently pursues certification, the court may relate certification back when the injury can end unpredictably before decision and a continuing class satisfies Rule 23. A later hearing, release or cancellation then leaves the class dispute live. Denial of consideration is redressable even if actual release remains discretionary.
+
+**Proposition-level authority:** All nine joined Part I-A of Justice Roberts’s opinion. The separate statutory question in Part I-B drew seven votes.
+
+**Material application:** Both motions preceded changes in the representatives’ situations. In California later cancellation and hearings did not end the dispute. In Washington Khoury and Rodriguez Moya sustained it even after officials reclassified another plaintiff. In both numerous, changing classes the same denied procedure supported typical claims, adequate representation and a common answer suitable for a declaration under Rule 23(b)(2). The merits defense created no conflict. Individual defenses remain available.
+
+**Operative remedy or transition:** Retain both certifications to decide the timing question.
+
+**Treatment of earlier authority:** *Gerstein* and *Hernandez* focus on the transience of the particular injury. The classes satisfy *Alvarez*’s standing, diligence and continuity requirements. Under *Jennings* the ongoing practice and effective decrees maintain adversity without a prediction of rearrest.
+
+##### Can the courts decide whether the mandatory custody statute applies before final removal review?
+
+**Holding:** Classification for custody is separate from commencement, adjudication and execution of removal under 8 U.S.C. §1252(g). A challenge to the legal authority for mandatory detention can proceed independently when success would leave every removal step intact. Section 1252(b)(9) channels removal questions, including habeas within its scope, to final review. Sections 1226(e) and 1252(a)(2)(B)(ii) protect lawful discretionary choices but permit review of the authority to apply the regime without reconsidering individual decisions on detention, release, bond or parole.
+
+**Proposition-level authority:** All nine join Justice Roberts’s Part I-A on §1252(g). Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger join Part I-B sustaining statutory jurisdiction in both cases.
+
+**Material application:** Traditional prospective relief against responsible officers rests on 28 U.S.C. §1331 subject to statutory restrictions. Neither the immunity waiver for nonmonetary relief in 5 U.S.C. §702 nor the declaratory remedy in 28 U.S.C. §2201 supplies jurisdiction. Review legal limits independently, findings for clear error and certification and preliminary relief for abuse of discretion.
+
+**Limits and questions not reached:** A writ under 28 U.S.C. §§2241 and 2243 requires custody at filing, proper respondent and forum, applicable exhaustion, continuing injury and effective relief. An individual writ supplies no general command for future members.
+
+**Treatment of earlier authority:** *Jennings* and *Hernandez* preserve independent review where final review might come too late or never occur. *Demore* separates the source of detention authority from discretion exercised under it.
 
 ### Independent review of prolonged custody during removal proceedings
 

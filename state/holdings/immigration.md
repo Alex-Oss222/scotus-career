@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Immigration
 
@@ -46,6 +46,41 @@
 - *NLRB v. Columbian Enameling & Stamping Co.*, 306 U.S. 292 — applied for the distinction between evidence permitting a finding and evidence requiring displacement of the agency's finding.
 - *INS v. Abudu*, 485 U.S. 94 — preserved; the Court does not expand this case's nexus review into a universal rule for all reopening determinations.
 - *INS v. Doherty*, simulated January 15, 1992 — its dispositions created no new controlling reopening rationale and supply no contrary rule or merits finding here.
+
+### Coerced assistance and the asylum bar for material support
+
+#### Hernandez v. Sessions — eligibility and process
+
+**Docket or dockets:** Second Circuit No. 16-2323.
+**Decided:** March 26, 2019.
+
+For judicial review of eligibility and process in *Hernandez v. Sessions*, Second Circuit No. 16-2323, March 26, 2019, see Federal Courts. For the Board’s interpretive authority and grounds see Administrative Law.
+
+##### Does compulsion defeat the asylum bar for material support?
+
+**Holding:** Under 8 U.S.C. §§1158(b)(2)(A)(v) and 1182(a)(3)(B)(i)(I), (iv)(VI), threats supply no independent defense when the applicant knew or reasonably should have known the act furnished material support to a covered recipient and satisfies any additional knowledge condition concerning the recipient. Coercion can bear on whether a predicate is proved. Once evidence indicates a mandatory bar, 8 C.F.R. §1240.8(d) requires the applicant to show by a preponderance that it does not apply.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion.
+
+**Material application:** The established deliveries of food worth about $100 quarterly to FARC for over two years remained knowing even though compelled. The statute requires no political allegiance, intent to promote violence or separate finding of danger. Congress expressly excepted involuntary membership in §1182(a)(3)(D)(ii) for totalitarian parties. Section 1182(d)(3)(B)(i) and the 2007 legislation entrust relief for compelled assistance to executive discretion.
+
+**Limits and questions not reached:** The Court does not address physical conduct that cannot be attributed to the applicant.
+
+**Treatment of earlier authority:** *Dixon* distinguishes negation of an element from excuse. Its rules for criminal proof do not govern asylum. *Humanitarian Law Project* protected particular expressive teaching under another statute and leaves delivery of these goods outside that protection.
+
+##### Must an applicant receive a second adjudication of accepted duress?
+
+**Holding:** After a meaningful opportunity to contest disqualification, the Fifth Amendment requires no separate proceeding to prove accepted duress solely for a wholly discretionary exemption where that fact cannot defeat statutory coverage. Disputes over conduct, recipient and knowledge remain open to adjudication.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion.
+
+**Material application:** Even assuming a protected interest in lawful adjudication, Hernandez could contest the predicates before the immigration judge and Board, obtained appellate reconsideration and secured acceptance of coercion. The reported concern about incomplete disclosure of delivery details establishes neither danger nor rejection of duress.
+
+**Limits and questions not reached:** The grant excludes other challenges to exemption denial, compliance with independent treaty obligations, statutory withholding and deferral under the Convention Against Torture. Independent orders and mandatory removal limits retain their force.
+
+**Operative remedy or transition:** Affirm the Second Circuit’s denial of review on both questions. Asylum remains denied without renewed eligibility or independent exemption proceedings.
+
+**Treatment of earlier authority:** Under *Mathews*, the grave private stakes, risk of error, value of additional safeguards and public burden must be considered together. Proving accepted coercion again could resolve no eligibility error.
 
 ### Coerced assistance under the INA’s persecutor bar
 
@@ -810,6 +845,25 @@ See [review of the general verdict and relief on the affected counts](../HOLDING
 
 **Treatment of earlier authority:** *Kungys* governs the form and purpose of disqualifying testimony.
 
+### Special Immigrant Juvenile classification after expedited removal orders
+
+#### Osorio-Martinez v. Attorney General United States — effect of classification
+
+**Docket or dockets:** Third Circuit No. 17-2159.
+**Decided:** May 20, 2019.
+
+For review of present authority and relief in *Osorio-Martinez v. Attorney General United States*, Third Circuit No. 17-2159, May 20, 2019, see Federal Courts: Habeas and Collateral Review. For continuing injury see Federal Courts: Justiciability.
+
+##### Does classification or a pending adjustment application itself establish unlawful execution?
+
+**Holding:** Neither classification under 8 U.S.C. §1101(a)(27)(J) nor pendency alone establishes unlawful execution. Section 1255(h)(1) treats the child as paroled for adjustment under §1255(a) without granting admission. Adjustment requires an application, immigrant visa eligibility, admissibility under the special rules, an immediately available visa and favorable agency discretion.
+
+**Proposition-level authority:** Part III–A of Justice Sotomayor’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch.
+
+**Material application:** Section 1255(h)(2)(A) removes §1182(a)(4), (5)(A), (6)(A), (6)(C), (6)(D), (7)(A) and (9)(B) as grounds of inadmissibility. Subparagraph (B) allows individual waivers for humanitarian purposes, family unity or the public interest, disregarding ties to natural or former adoptive parents. It excludes §1182(a)(2)(A)–(C) and (3)(A)–(C) and (E), except under (2)(C) for one offense of simple possession of at most 30 grams of marijuana.
+
+**Limits and questions not reached:** The children received classification after their orders and awaited visas. Each defense turns on the current order, status and claimed authority. The Court decides access to review and leaves the individual merits for adjudication.
+
 ### Legal defects in a negative credible-fear determination
 
 #### Castro v. U.S. Department of Homeland Security — individual screening
@@ -982,6 +1036,72 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 **Treatment of earlier authority:** The purpose-bound construction rejects both permanent-impossibility and agreement-only proxies. Calcano-Martinez and St. Cyr retain an effective independent review channel; their removal-merits and discretionary limits remain intact.
 
+### Delayed arrest after criminal release and individual review of mandatory detention
+
+#### Nielsen v. Preap — custody authority and hearings
+
+**Docket or dockets:** No. 16-1363.
+**Decided:** March 19, 2019.
+**Companion or consolidated matters:** One petition covers *Preap*, Ninth Circuit Nos. 14-16326 and 14-16779, and *Khoury*, Ninth Circuit No. 14-35482.
+
+For class certification and independent review in *Nielsen v. Preap*, No. 16-1363, March 19, 2019, see Federal Courts: Habeas and Collateral Review. For the injunction, declaration and remands see Federal Courts: Immunities and Remedies.
+
+##### Whom must the Attorney General take into custody on criminal release?
+
+**Holding:** For a qualifying release under the permanent law, 8 U.S.C. §1226(c)(1) requires custody on release despite parole, supervision, probation or possible further arrest or imprisonment for the same offense. The agency must first identify the relevant release and each ground asserted.
+
+**Proposition-level authority:** Justice Roberts’s Part II-A, unanimous on the Court’s jurisdictional premise.
+
+**Material application:** The four grounds are inadmissibility for an offense under §1182(a)(2), deportability for an offense under §1227(a)(2)(A)(ii) or (iii), (B), (C) or (D), deportability under §1227(a)(2)(A)(i) for an offense with an actual prison sentence of at least a year, and inadmissibility under §1182(a)(3)(B) or deportability under §1227(a)(4)(B). The actual sentence controls the one-year inquiry regardless of time served. Some grounds require no imprisonment.
+
+**Limits and questions not reached:** Section 303(b) of the 1996 immigration reform Act makes the permanent rule applicable to releases after the transition. The Attorney General’s October 9, 1996 written notice to both Judiciary Committees within ten days of enactment reported inadequate space and personnel. Temporary rules therefore applied for one year from notice. Another year required like notice at least ten days before expiration. A later immigration arrest alone cannot establish a qualifying release. The Court assumes actual qualifying release and substantive coverage, leaving the never confined and the general effect of unrelated releases outside the grant.
+
+##### Does delay alone restore ordinary release options?
+
+**Holding:** Section 1226(c)(2) continues to restrict release of an otherwise covered person even after years at liberty. Officers must act on release and promptly perform a missed duty. Belated arrest does not cure the breach. The restriction does not depend on uninterrupted transfer or arrest within a reasonable time measured by diligence, notice or access.
+
+**Proposition-level authority:** Justice Roberts’s Part II-B, joined by Stone-Zsela, Thomas, Kruger and Gorsuch. Thomas and Gorsuch join on the Court’s jurisdictional premise.
+
+**Material application:** Subsection (a) supplies arrest power. Paragraph (c)(1) identifies the covered persons before directing when to act. Paragraph (2) reaches all four groups. The temporary law allowed possible release only for the criminal inadmissibility and deportability groups in §303(b)(3)(A)(ii) and (iii), upon a showing to the Attorney General of safety to people and property and likely appearance at every scheduled proceeding, plus lawful admission or, absent admission, a designated country that would refuse return. That systemwide accommodation supplies no personal arrest deadline.
+
+**Limits and questions not reached:** Independent constitutional objections to renewed seizure and injury claims for delay remain open.
+
+**Material judgment:** Reverse the timing judgments and remand in both cases, 5–4 in each, with the same five supporting reversal.
+
+**Treatment of earlier authority:** *Brock*, *Montalvo-Murillo* and *Barnhart* require a statutory basis for loss of power after a missed deadline. Under *Zadvydas*, after six months in the removal process, good reason to doubt a significant likelihood of reasonably foreseeable removal requires sufficient government rebuttal. Loss of authority under §1231(a)(6) requires effective supervised release absent another lawful basis. *Clark* applies the same rule across covered categories, including those never admitted. Neither case supplies a measure of time at liberty before arrest.
+
+##### Which release procedures follow actual classification?
+
+**Holding:** Under *Jennings*, mandatory custody under §1226(c) continues while removal is pending. It displaces §1226(a)’s ordinary release choices for covered persons, subject to the separate rights to individual review. Paragraph (c)(2) permits release only if the Attorney General determines under 18 U.S.C. §3521 that protection requires it for a witness, potential witness, cooperator in a major criminal investigation or an immediate family member or close associate of any of them. The person must satisfy the Attorney General of safety to others and property and likely appearance at each scheduled proceeding. Offense severity must be considered.
+
+**Proposition-level authority:** Justice Roberts’s Part III-A, unanimous on the Court’s jurisdictional premise.
+
+**Material application:** Without mandatory coverage, custody requires separate authority. Pending a removal decision, §1226(a) permits arrest and detention on a warrant, continued detention, conditional parole or bond of at least $1,500 with approved security and prescribed terms. Work permission requires permanent residence or independent eligibility apart from removal proceedings. Subsection (b) allows revocation at any time, rearrest on the original warrant and renewed custody. At ordinary immigration-judge review on request the detainee initially shows absence of danger and likely appearance. Further review requires material change.
+
+**Treatment of earlier authority:** *Hernandez* retains its preliminary assessment favoring consideration of access to financial security and reasonably available alternatives when risks are manageable on conditions and security is imposed or maintained. The bond minimum and individual choice remain. Neither affordability nor supervision is guaranteed.
+
+##### When must a lawful permanent resident receive an individual risk decision?
+
+**Holding:** A lawful permanent resident may initially be held for a reasonably brief period based on statutory classification. A legal or factual challenge to every independently sufficient asserted ground entitles the resident to immediate access to statutory risk review if the challenge is neither insubstantial nor raised solely for delay. Independently, the Fifth Amendment requires prompt review on request after six continuous months of §1226(c) confinement without more, or earlier upon proof of unreasonable prolongation.
+
+**Proposition-level authority:** Justice Roberts’s Part III-B, unanimous on the Court’s jurisdictional premise.
+
+**Material application:** One established unchallenged ground can sustain coverage. Seeking discretionary relief while accepting coverage does not contest it. Preparation, litigation and mixed motives alone do not establish sole delay. Delay of arrest alone ceases to present a substantial classification objection prospectively, preserving accrued rights. Count actual continuous custody, resolving disputed periods through the agency with attention to finality and stays. Neither class definition nor litigation stage alone combines or restarts periods. Liberty before arrest bears on risk but earns no credit.
+
+**Limits and questions not reached:** Assess progress, diligence, foreseeable extensions and material obstruction. Good-faith defenses are proper. Deliberate delay bears on justification without requiring release. Six months neither ends detention nor converts it to subsection (a). Further constitutional rights of other detainees remain open.
+
+**Treatment of earlier authority:** *Demore* and *Jennings* preserve both routes. Classification under *Matter of Joseph* cannot make substantial unlikelihood of government success the sole route to risk review.
+
+##### What must the Government show at either hearing?
+
+**Holding:** Before a neutral adjudicator empowered to release, the Government must prove present danger by clear and convincing evidence or substantial flight risk by a preponderance and in either case show that reasonably available lawful conditions cannot adequately control the risk. Otherwise release on lawful terms is required absent independent authority. A conviction or category alone is insufficient. Continued custody must remain reasonably related to its regulatory purpose.
+
+**Proposition-level authority:** Justice Roberts’s Part III-C, unanimous on the Court’s jurisdictional premise.
+
+**Operative remedy or transition:** Give understandable notice and practical access to request and participate despite language, literacy or assistance barriers. Silence cannot defeat inaccessible review. Prioritize overdue determinations. Credit only prior decisions meeting these standards. Material change or further prolongation warrants meaningful review on request without automatic six-month renewals or fixed weight for elapsed time. An individual conditional writ may set a definite, reasonably prompt deadline and must secure release absent timely justification or independent authority. Failure of proof requires effective relief without indefinite retries.
+
+**Treatment of earlier authority:** *Demore* governs present need and the burdens of proof. *Jennings* governs effective access and enforcement.
+
 ### Detention during admission and removal proceedings and access to individual review
 
 #### Jennings v. Rodriguez — custody authority and hearings
@@ -1019,9 +1139,13 @@ For review of custody apart from removal in *Jennings v. Rodriguez*, No. 15-1204
 
 **Proposition-level authority:** Justice Kruger’s Part III for all eight on the Court’s jurisdictional premise.
 
+**Current-force modification:** *Preap* applies the continuing restriction to a person otherwise covered after a qualifying criminal release even when officers miss the time for apprehension by years. The duty to act on release and the resident’s separate grounds for individual review remain. Time at liberty may inform risk but earns no credit toward the duration of confinement.
+
 **Material application:** Section 1226(c)(1) covers inadmissibility under §1182(a)(2), deportability under §1227(a)(2)(A)(ii) or (iii), (B), (C) or (D), deportability under §1227(a)(2)(A)(i) for an offense with an actual sentence of at least a year, and terrorism grounds under §§1182(a)(3)(B) and 1227(a)(4)(B). National-security detention falls outside this class.
 
 **Limits and questions not reached:** Subsection (c)(2) permits release if the Attorney General determines under 18 U.S.C. §3521 that protection requires it for a witness, potential witness, cooperator in a major criminal investigation or an immediate family member or close associate of any of them. The person must satisfy the Attorney General of safety to people and property and likely appearance at each scheduled proceeding. The procedure must consider offense severity. Residents retain the separate rights to contest coverage and prolonged detention under *Demore*.
+
+**Later-authority backlinks:** *Nielsen v. Preap*, No. 16-1363, March 19, 2019, Part II-B on delayed arrest and Part III on individual review.
 
 ##### What authority and ordinary review does §1226(a) provide?
 
@@ -1233,13 +1357,19 @@ For independent judicial review of the final order in *Sessions v. Dimaya*, No. 
 
 **Proposition-level authority:** Justice Kruger’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
 
+**Current-force modification:** *Davis* extends the ordinary-offense construction to the parallel residual language of §924(c)(3)(B), even where the jury can hear evidence of the underlying conduct in the same prosecution.
+
 **Treatment of earlier authority:** *Leocal* distinguishes force during commission from resulting injury. *Rodriguez-Castellon* retains its ordinary-offense construction and exclusion of speculative escalation. *Nijhawan* permitted proof of a separately specified loss. No comparable circumstance here authorizes trying the acts underlying the conviction, even to avoid the constitutional question.
+
+**Later-authority backlinks:** *United States v. Davis*, No. 18-431, June 24, 2019, on classification of the predicate felony.
 
 ##### May §16(b) establish deportability or the corresponding bar to cancellation through §1101(a)(43)(F)?
 
 **Holding:** The Fifth Amendment requires the same fair notice and protection against arbitrary enforcement as a penal law when an aggravated-felony classification exposes a lawful permanent resident to removal and bars cancellation. Every use of §16(b) through §1101(a)(43)(F) for these consequences is void for vagueness because the law leaves both the ordinary episode and the necessary degree of risk inadequately defined.
 
 **Proposition-level authority:** Justice Kruger’s Parts III and IV, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Current-force modification:** *Davis* extends this analysis to §924(c)(3)(B) as a basis for a separate firearm conviction. The extension concerns that criminal provision and leaves the treatment of other uses of §16(b) open.
 
 **Material application:** An intruder might encounter resistance, while an invited entrant might intend fraud. Confining risk to the offender’s active force during commission and omitting comparisons with other crimes identify what to predict and when. They supply no standard for selecting a representative entry or judging how likely force must be. The defect reaches Dimaya even if his conviction is certain.
 
@@ -1248,6 +1378,8 @@ For independent judicial review of the final order in *Sessions v. Dimaya*, No. 
 **Operative remedy or transition:** Affirmed, 6–3. Apply the prohibition to properly open matters. Final orders remain subject to independent reopening requirements. The convictions and rejection of generic burglary stand. The Board must omit §16(b) from both determinations and allow Dimaya to contest any independent preserved charge, including two qualifying convictions for crimes involving moral turpitude outside one scheme under §1227(a)(2)(A)(ii). End proceedings if none survives. Otherwise consider any available application under §§1229a(c)(4) and 1229b(a). Dimaya must establish eligibility, including five years as a lawful permanent resident, seven years of continuous residence after admission in any status and no disqualifying aggravated felony, and merit favorable discretion.
 
 **Treatment of earlier authority:** *Jordan* supports full vagueness review while preserving its settled fraud rule. *Johnson v. United States* (2015) extends to these combined uncertainties and *Beckles* shows why specifying a dwelling cannot cure them. *Rodriguez-Castellon* loses force as affirmative authority for removal on ordinary risk here. Its exclusion, review and burden holdings and *Leocal*’s exclusions remain. *Moncrieffe* distinguishes eligibility from discretion, where admissible conduct evidence and equities may matter.
+
+**Later-authority backlinks:** *United States v. Davis*, No. 18-431, June 24, 2019, on the combined uncertainties in the criminal residual definition.
 
 ### Aggravated-felony removal for a lewd act involving a child
 
@@ -1729,6 +1861,68 @@ For reviewability in *Pereira v. Sessions*, No. 17-459, June 21, 2018, see Feder
 **Operative remedy or transition:** Reversed and remanded. Apply Matter of Wang to the named and class claims. Class members whose original petitions qualify for conversion retain their filing dates.
 
 **Treatment of earlier authority:** Mead and City of Arlington require a judicial determination that a binding choice on this question was delegated. Brand X gives effect to the Board’s reasonable choice. Holder v. Martinez Gutierrez applied bounded administrative choice to a different immigration condition.
+
+### Review of the Secretary’s assessment of risk to a sponsored relative
+
+#### Bakran v. Secretary, United States Department of Homeland Security — individual assessment and general instructions
+
+**Docket or dockets:** Third Circuit No. 16-3440.
+**Decided:** May 28, 2019.
+
+For standing, final agency action and the limits on reconsideration in *Bakran v. Secretary, United States Department of Homeland Security*, Third Circuit No. 16-3440, May 28, 2019, see Administrative Law.
+
+##### May a court review the Secretary’s individual assessment even when the beneficiary is an adult?
+
+**Holding:** Under 8 U.S.C. §1154(a)(1)(A)(viii)(I) a citizen convicted of a specified offense against a minor may petition for a relative only if the Secretary finds no risk to that beneficiary, including an adult. Congress committed that determination to the Secretary’s sole and unreviewable discretion, including the weighing of evidence and the degree of assurance lawfully required.
+
+**Proposition-level authority:** Part I of Justice Kagan’s opinion, unanimous.
+
+**Limits and questions not reached:** Section 1252(a)(2)(B)(ii) reaches decisions committed to discretion by the subchapter inside or outside removal proceedings, except grants of asylum. Subparagraph (D) preserves constitutional and legal questions on a proper appellate petition for review. It supplies no basis for Bakran’s district court suit.
+
+**Treatment of earlier authority:** *Kucana* directs courts to identify statutory discretion. Congress itself committed this determination to the Secretary.
+
+##### Does the same bar protect the adoption of agency-wide proof and rarity instructions?
+
+**Holding:** The statutory bar does not itself foreclose a distinct challenge to the agency’s authority to bind adjudicators generally or its compliance with mandatory adoption procedures if the court can decide the objection without judging individual risk, weighing proof or choosing among lawful levels of confidence. Describing an objection to an individual assessment as a challenge to policy cannot avoid the bar.
+
+**Proposition-level authority:** Part II of Justice Kagan’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kruger.
+
+**Material application:** The Aytes memorandum required denial unless the sponsor showed beyond any reasonable doubt that he posed no risk. Neufeld retained that requirement and advised that favorable recommendations should be rare. The first instruction appears mandatory while the second may express only an expectation. Each calls for separate examination.
+
+**Operative remedy or transition:** The Court vacated the Third Circuit’s dismissal direction as to both statutory power and required procedure for each instruction, 7–2. The substantive due process and retroactivity judgments stand. The agency denial remains effective pending any relief.
+
+**Treatment of earlier authority:** *Jennings* separates legally required process from discretionary custody choices. *Hernandez v. Sessions* (2018) applies that distinction to procedures common to individual risk assessments.
+
+### Consular classification of foreign criminal dispositions
+
+#### Allen v. Milas — review of individual visa refusals
+
+**Docket or dockets:** Ninth Circuit No. 16-15728.
+**Decided:** March 20, 2019.
+
+For standing and federal-question jurisdiction in *Allen v. Milas*, Ninth Circuit No. 16-15728, March 20, 2019, see Federal Courts: Justiciability.
+
+##### Do legal standards for criminal disqualification alone resolve the availability of review?
+
+**Holding:** The criminal grounds furnish law to apply, defeating the objection under 5 U.S.C. §701(a)(2) that the choice lies entirely with the agency. Even assuming final action and no other adequate judicial remedy under §704, the Administrative Procedure Act’s right of review for a qualifying wrong and waiver of immunity for relief other than money damages under §702 preserve other limits on review. Section 706(2)(A) supplies relief against arbitrary, capricious, abusive or otherwise unlawful action only where review is available.
+
+**Proposition-level authority:** Justice Kagan’s Part II, unanimous.
+
+**Treatment of earlier authority:** *Din* preserves a citizen’s independent Fifth Amendment right to fair procedure when individual refusal directly and substantially impairs life with a lawful spouse at home. A family petition leaves separate admission requirements intact. The applicant’s statutory notice may be withheld for criminal and security grounds under §1182(b)(3) independently of the discretionary waiver under (b)(2). The citizen ordinarily remains entitled to the actual ground and enough information to address material error without first alleging dishonesty. A later explanation or a sufficiently specific statutory clause may suffice. Under *Mandel* the court may check the lawfulness of the actual ground and the legal fit of the attributed conduct. A facially legitimate reason given in good faith ends ordinary inquiry. The limited declaration, explanation or lawful reconsideration available in *Din* serves that distinct right. The officer weighs evidence and decides eligibility.
+
+##### May a citizen obtain review under the Act alone for alleged legal errors in an individual refusal?
+
+**Holding:** A stand-alone challenge to a completed individual consular visa refusal for alleged misclassification of foreign criminal dispositions fails under Rule 12(b)(6), even if the asserted errors are purely legal. Section 702 preserves the restriction on ordinary merits review of an adjudication entrusted to the officer under 8 U.S.C. §1201(g), which requires refusal for ineligibility.
+
+**Proposition-level authority:** Justice Kagan’s Part III, joined by Stone-Zsela, Thomas, Breyer, Roberts, Kruger and Gorsuch.
+
+**Material application:** Comparing the German theft offense to 8 U.S.C. §1182(a)(2)(A)(i)(I) on moral turpitude and asking whether the juvenile narcotics proceedings produced a conviction for clause (II) would reopen this individual refusal even by declaration alone. Neither objection challenges the officer’s authority to adjudicate.
+
+**Limits and questions not reached:** Allen preserved no constitutional claim. The Court leaves the adequacy of the consular letter and the legal validity of both classifications undecided.
+
+**Operative remedy or transition:** Affirm the Ninth Circuit’s dismissal of the sole claim, 7–2. The refusal stands. Ordinary pleading, preservation and preclusion rules govern later claims.
+
+**Treatment of earlier authority:** *Sackett* and *Weyerhaeuser* permit review against legal standards where the statutory route remains open. *Hawaii* and *United States v. Texas* concerned directives or programs operating independently of individual decisions.
 
 ### A citizen’s right to an explanation of a spouse’s exclusion
 

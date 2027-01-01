@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Federal Taxation
 
@@ -130,6 +130,33 @@ For review of the proof, instruction and dependent sentence in *Marinello v. Uni
 - McKennon v. Nashville Banner Publishing Co. — preserved as distinguishing liability and employment remedy; it supplies no tax-exclusion holding.
 
 **Later-authority backlinks:** O’Gilvie v. United States, December 10, 1996, Nos. 95-966 and 95-977: extends receipt-specific causation to the noncompensatory punitive award under the former exclusion; both statutory conditions and the prior-§213-deduction exception remain intact.
+
+### State pension preferences for selected officers and comparable federal service
+
+#### Dawson v. Steager
+
+**Docket or dockets:** No. 17-419.
+**Decided:** February 20, 2019.
+
+##### Whose pensions supply the comparison when a State fully exempts a small class of its own retirees?
+
+**Holding:** Under 4 U.S.C. §111(a) courts compare the federal retiree with the state retirees receiving the tax advantage. If comparable federal retirement compensation receives less favorable treatment because of its source, the State must show a significant difference directly justifying the disparity. Neither discriminatory intent nor a minimum scale of interference is required. Excluding some comparable state retirees leaves the preference for the favored group intact.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion.
+
+**Material application:** West Virginia Code §11-21-12(c)(6) fully exempted benefits under four police and firefighter plans reaching only two percent of state retirees. On independent review the Court accepted the undisturbed finding that Dawson’s duties with the United States Marshals Service matched those of favored officers in all material respects. Subsection (c)(5) allowed him at most $2,000. The age allowance in (c)(8) applied across sources and left the difference intact. Membership in a listed plan bore no demonstrated relation to pension amount or need. The resulting disparity violated §111.
+
+**Treatment of earlier authority:** *Davis* protects federal pensions against discrimination by source. *Phillips Chemical*, applied through *Davis*, requires a difference directly justifying the tax burden. *Barker* applies that rule to deferred compensation for completed service. *Acker* permits distinctions grounded in independent burdens such as separate licensing charges. *Brown v. Mierke* cannot impose an intent requirement under §111.
+
+##### How must West Virginia secure equal treatment for 2010 and 2011?
+
+**Holding:** If payment was required before an adequate opportunity to contest the tax, due process requires meaningful relief by lawful refund, retroactive nondiscriminatory assessments or both. Adequate review before payment ordinarily removes this requirement. Even then, a State that held out a clear postpayment remedy cannot withdraw it after payment and fault the taxpayer for failing to seek earlier review. That protection extends to covered voluntary payments.
+
+**Proposition-level authority:** Justice Kruger’s unanimous opinion and mandate.
+
+**Operative remedy or transition:** Reversed and remanded for the state courts to establish the available payment and review procedures and calculate relief for both years. Where a clear postpayment remedy was held out, the State must provide a clear and certain opportunity for a refund or a constitutionally adequate equivalent, subject to proof of payment and amount.
+
+**Treatment of earlier authority:** *Harper* separates application of federal law to the past tax years from the available means of relief. *Reich* prevents withdrawal of a promised remedy after payment.
 
 ### Intergovernmental tax immunity
 
@@ -1859,6 +1886,47 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 **Operative remedy or transition:** The full-time rule applies to services performed on or after April 1, 2005. The assessments for the residents’ full-time patient care in the second quarter of 2005 stand.
 
 For the general standard of review for Treasury regulations in *Mayo*, No. 09-837, January 11, 2011, see [Administrative Law](../HOLDINGS.md#whether-binding-treasury-regulations-receive-a-distinct-tax-specific-standard-of-review).
+
+### Railroad retirement tax on wages replaced by an injury judgment
+
+#### BNSF Railway Co. v. Loos
+
+**Docket or dockets:** No. 17-1042.
+**Decided:** March 4, 2019.
+
+##### When does a railroad’s payment for time lost to injury compensate the employee for service?
+
+**Holding:** Money the railroad pays to replace identified wages its employee lost through injury preventing work is remuneration for service under 26 U.S.C. §3231(e)(1), subject to statutory exclusions. A judgment under the Federal Employers’ Liability Act can require that payment. The service relationship under §3231(d) must be accompanied by a connection between the particular payment and the employee’s services.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion, joined by Stone-Zsela, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The jury isolated $30,000 that Loos would have earned from BNSF. This sum replaced those wages directly. Earnings can also serve merely to measure personal loss. The Court did not allocate an undivided recovery.
+
+**Treatment of earlier authority:** *Wisconsin Central* governs what the railroad furnished and prevents Treasury’s cross-reference from enlarging the statutory base. *Nierotko* on backpay and *Quality Stores* on severance support compensation for service during involuntary absence. *Quality Stores* also distinguishes coverage from income-tax withholding. Under *Cleveland Indians*, established administration may persuade after independent interpretation. Its payment-year holding concerned separate employer taxes.
+
+##### Do sickness or disability provisions remove the wage award from either contribution tier?
+
+**Holding:** The wage award remains taxable in both tiers. The individual judgment falls outside the employer plan and statutory benefit provisions. Section 3231(e)(1)(i) generally excludes sickness or accident disability payments to or for employees or dependents under an employer plan or system covering employees generally or one or more classes. That plan rule governs Tier 2 throughout.
+
+**Proposition-level authority:** The same seven Justices joined Justice Ginsburg on both tiers.
+
+**Limits and questions not reached:** In Tier 1, §3231(e)(4)(A) confines that exclusion to payments under workers’ compensation law and Railroad Retirement Act benefits. Subparagraph (B) includes Railroad Unemployment Insurance Act benefits for sickness days except to the extent the sickness results from on-the-job injury under Railroad Retirement Board standards. Under subparagraph (C) both changes cease for payments after the regulatory period comparable to the six calendar months following the last calendar month of work for that employer under §3121(a)(4).
+
+##### Does the gross-income exclusion for physical injury control railroad compensation?
+
+**Holding:** Section 104(a)(2) does not itself exclude the wage component from railroad compensation even assuming it excludes that sum from gross income. Section 3231(e) incorporates particular income exclusions without incorporating this one. Loos could urge the ground in defense of the same judgment. His personal income tax liability remained outside the question.
+
+**Proposition-level authority:** The same seven Justices joined Justice Ginsburg on the income defense.
+
+**Treatment of earlier authority:** *Schleier* on backpay and liquidated damages and *O’Gilvie* on punitive damages retain their inquiries into the connection between the receipts and injury under earlier income provisions.
+
+##### How must BNSF collect the employee share?
+
+**Holding:** Under §§3201 and 3202 BNSF must deduct and remit the employee tax when paying the wage component and is liable for that tax. Its separate employer obligation under §3221 remains its own. Collection reduces net payment to the employee without reducing tort liability.
+
+**Proposition-level authority:** The same seven Justices joined Justice Ginsburg on collection and remand.
+
+**Operative remedy or transition:** Reverse the Eighth Circuit on withholding alone and remand. BNSF must substantiate the requested $3,765 under payment-year rates. Under §3231(e)(2) apply the remaining annual base for Loos with BNSF separately for each tier, counting only otherwise covered compensation. Hospital insurance has no annual ceiling. The $126,212.78 verdict and allocations stand. Pay Loos the wage balance, $85,000 for pain, disability and emotional distress, and $11,212.78 for medical expenses.
 
 ### Railroad retirement tax on shares acquired through nonqualified options
 

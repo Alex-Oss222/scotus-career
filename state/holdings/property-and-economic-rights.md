@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Property and Economic Rights
 
@@ -3324,6 +3324,25 @@ Neither explanatory rationale controls other mineral reservations.
 **Limits and questions not reached:** The limited grant left the ultimate burden of proof on title open. The decision concerns statehood title, without determining competing nonstate ownership, regulatory authority, public-trust rights or independent objections to rent.
 
 **Operative remedy or transition:** Reverse and set aside the rent award. Exclude the Great Falls cataracts, determine the historical capacity of the other disputed Missouri, Madison and Clark Fork reaches, and recompute rent only for beds that passed to Montana.
+
+### Reserved water for fish habitat and hovercraft passage
+
+#### Sturgeon v. Frost — protection of the reserved supply
+
+**Docket or dockets:** No. 17-949, Ninth Circuit No. 13-36165.
+**Decided:** March 26, 2019.
+
+For enforcement of the mandate in *Sturgeon v. Frost*, No. 17-949, March 26, 2019, see Federal Courts. For the reach of park and boating rules see Administrative Law.
+
+##### Can a reserved supply needed to protect fish justify this ban on travel?
+
+**Holding:** A federal reservation may carry a right to protect the water necessary for its primary purposes. That interest alone neither brings the whole navigable river into the park nor permits the Service to ban this passage without an identified withdrawal, reduction of flow or interference with a reserved use.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Material application:** Even assuming diminished flow could harm fish and that a right protects the necessary supply, nothing connects the hovercraft’s transit to such impairment. Quantifying the required flow cannot supply that connection.
+
+**Treatment of earlier authority:** *Sturgeon v. Frost*, No. 14-1209, March 22, 2016, governs this interest. *PPL Montana* separates Alaska’s bed title from regulatory authority. *Winters* recognizes implied reservation, *Cappaert* limits the quantity to need and *United States v. New Mexico* confines that need to primary purposes. *FERC v. Electric Power Supply Association* directs attention to the activity regulated. *Katie John III* affords no basis for general park control here. Its subsistence setting remains outside the decision.
 
 ### Reserved water and navigation on the Nation River
 

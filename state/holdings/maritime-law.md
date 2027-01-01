@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Maritime Law
 
@@ -97,6 +97,25 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 **Operative remedy or transition:** The agency must determine where the scrap came from, why Valladolid was consolidating it on land and what function the assignment served in shelf operations. Compensation depends on finding the required causal link and satisfying the other statutory conditions.
 
 **Treatment of earlier authority:** Holmes v. Securities Investor Protection Corp. distinguishes factual dependence from a legally sufficient causal relationship. Its civil RICO proximate-cause rule does not govern the compensation claim.
+
+### Borrowing adjacent state law for fixed platforms on the Outer Continental Shelf
+
+#### Parker Drilling Management Services, Ltd. v. Newton — governing law offshore
+
+**Docket or dockets:** No. 18-389.
+**Decided:** June 10, 2019.
+
+For minimum wages, standby pay, overtime and the remaining claims in *Parker Drilling Management Services, Ltd. v. Newton*, No. 18-389, June 10, 2019, see Labor and Employment.
+
+##### When does the law of the adjacent State govern on the Shelf?
+
+**Holding:** Under the Outer Continental Shelf Lands Act, 43 U.S.C. §1333(a), a court must ask whether federal law answers the particular question. Only a gap permits adoption of an applicable adjacent state civil or criminal rule as federal law, and only to the extent consistent with the Act, other federal laws and federal regulations, including a federal choice to leave the matter unregulated.
+
+**Proposition-level authority:** Part I of Justice Thomas’s unanimous opinion.
+
+**Material application:** Fixed resource platforms lie under exclusive federal authority. Adoption confers no jurisdiction on the State. Later state enactments must satisfy both conditions. Ability to comply with both measures cannot displace the federal answer.
+
+**Treatment of earlier authority:** *Rodrigue* treats state rules as supplements to federal law. *Chevron Oil v. Huson* illustrates borrowing a missing limitations period. *Gulf Offshore* distinguishes governing law from the competence of a state court to hear a federal claim. *Valladolid* continues to require a significant causal connection to covered operations for injury compensation under §1333(b).
 
 ### Seaman status and compensation
 
@@ -320,6 +339,45 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 **Operative remedy or transition:** The Eleventh Circuit’s interlocutory judgment is affirmed. The district court must determine entitlement, breach, aggravated fault and attribution. If the evidence supports relief, the factfinder must be instructed separately on unpaid maintenance and cure, compensatory loss from the default and punitive damages. The court must prevent double compensation and review any punitive award under the applicable maritime limits.
 
 **Treatment of earlier authority:** *The Amiable Nancy* distinguishes punishment of a responsible wrongdoer from compensation for an agent’s acts. *The City of Carlisle* and *The Troop* illustrate remedies for cruel denial of care, while *Vaughan* allows the expense of obtaining payment after an obstinate refusal. *Miles* governs the statutory measure for death and survival claims, and *Garris* confines displacement to the field Congress governed. *Cortes* allows a negligence claim for further injury from withholding care. *Exxon Shipping* retains its attribution rule and its rebuttable compensation-based benchmark for reckless conduct causing substantial, measurable loss without intent to injure or profit motive. That benchmark does not determine the amount for an intentional refusal here; any award remains subject to the governing maritime excessiveness inquiry.
+
+### Punitive damages for a living seaman’s injury from unseaworthiness
+
+#### Dutra Group v. Batterton — fault, attribution and amount
+
+**Docket or dockets:** No. 18-266.
+**Decided:** June 24, 2019.
+
+##### Does the Jones Act foreclose punishment for creating or maintaining an unseaworthy condition?
+
+**Holding:** An unfit vessel condition legally causing injury supports compensation without proof of owner negligence. A living seaman may also recover punitive damages under general maritime law if malicious or recklessly indifferent misconduct attributable to the defendant caused the injuring condition or deliberately kept it in place. The overlapping Jones Act negligence action against the employer under 46 U.S.C. §30104 leaves this separate remedy intact.
+
+**Proposition-level authority:** All nine joined Part I of Chief Justice Stone-Zsela’s opinion on compensation. Ginsburg, Breyer, Sotomayor and Kruger joined the Chief Justice in Part II on punitive recovery.
+
+**Material application:** A compartment without a pressure outlet could be unfit and cause the hatch injury without establishing who made the decision, what that person knew or why Dutra bore responsibility for the misconduct.
+
+**Limits and questions not reached:** Punishment on death and survival claims is outside this personal-injury holding.
+
+**Treatment of earlier authority:** *The Amiable Nancy* distinguishes responsibility for punishment from liability to compensate. *Townsend*’s protection of an independent maritime remedy extends here while its maintenance-and-cure rule continues. *Cortes* illustrates overlapping negligence liability for worsened injury. *Miles* retains its limits in the statutory field of death and survival.
+
+##### What connects the aggravated wrong to the owner?
+
+**Holding:** The claimant must show that the owner authorized or ratified the wrong, recklessly entrusted command or delegated authority to make company policy on the matter to someone who exercised it recklessly. Command or supervisory rank alone cannot support punishment. Aggravated fault and attribution require findings distinct from those supporting compensation. A general verdict possibly resting on rank alone fails even if the evidence also supports a proper ground.
+
+**Proposition-level authority:** Part III of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Treatment of earlier authority:** *Exxon Shipping* requires identification of the culpable decision and the decisionmaker’s actual authority.
+
+##### How must the courts measure and review a punitive award?
+
+**Holding:** When recklessness causes substantial, measurable loss and the evidence establishes no intent to injure or profit from the wrong, the relevant compensation supplies the presumptive upper benchmark for punitive damages. The jury may award less. To justify more the claimant must show how grave and conscious the attributable misconduct was, the risk and scale of actual or demonstrable potential injury to that claimant, and what further deterrence is needed after compensation and relevant sanctions. The benchmark supplies neither a fixed ceiling nor a safe harbor.
+
+**Proposition-level authority:** Part III of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Operative remedy or transition:** Affirm the Ninth Circuit and remand with the demand intact. Assess pleading and proof separately for unfitness, causation, compensation, aggravated fault and attribution. Prevent overlapping claims from producing duplicate compensation. The trial court must give adequate limiting instructions and a reviewable assessment of any award. Appellate review independently enforces the maritime limit while respecting supported historical findings.
+
+**Treatment of earlier authority:** *Exxon Shipping* supplies the rebuttable benchmark and rules for excessiveness review.
+
+For the scope of certified review in *Dutra Group v. Batterton*, No. 18-266, June 24, 2019, see Federal Courts.
 
 ### State maritime forums
 
@@ -610,6 +668,35 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 **Operative remedy or transition:** Affirm the Rule 54(b) stranding judgment on both tort and warranty components, each 9–0. No apportionment, contract-construction remand, hearing, damages amount, contribution order, or individual corporate-liability determination is directed. Untried breakout oil-spill claims are not disposed of.
 
 **Treatment of earlier authority:** Rules 14.1(a) and 24.1(a) confine the submitted questions. *Yamaha*'s certified-order scope and *Quackenbush*'s appealability and abstention rules neither enlarge this certiorari review nor guarantee contractual recovery; Exxon’s evidence-sufficiency objection to the submitted issues remains considered.
+
+### Warnings for hazardous parts required by shipboard machinery
+
+#### Air & Liquid Systems Corp. v. DeVries
+
+**Docket or dockets:** No. 17-1104, Third Circuit Nos. 16-2602 and 16-2669.
+**Decided:** March 19, 2019.
+
+##### When must an equipment manufacturer warn of danger from a part supplied by another?
+
+**Holding:** Maritime negligence law requires reasonable care to warn when the manufacturer’s equipment requires incorporation of the particular hazardous kind of part, the manufacturer knows or has reason to know when warning is due that the combination is likely dangerous in intended use, and it has no reason to believe intended users will recognize the danger. The connection to required use exists if the manufacturer directs incorporation, supplies the machine with the part knowing ordinary use will require replacement in kind, or designs the machine so that it cannot operate as intended without the part.
+
+**Proposition-level authority:** Justice Sotomayor wrote for herself, Ginsburg, Breyer, Roberts, Kagan and Kruger throughout. Chief Justice Stone-Zsela joins Part I and the portions of Part II concerning directions, design necessity, ordinary maintenance, user awareness and reasonable reliance on an intermediary. The six supply the controlling knowledge requirements for replacement and danger.
+
+**Material application:** Foreseeable purchaser preference and a need for some compatible component are insufficient. Intended use includes ordinary maintenance. The Navy’s sophistication alone cannot establish what exposed sailors would know. Reliance on an intermediary can suffice when the evidence supports a reasonable expectation that adequate warnings will reach users.
+
+**Treatment of earlier authority:** *Garris* preserves recovery for death from negligent breach of an independently established maritime duty subject to governing statutes. *Saratoga Fishing* concerns economic loss involving independently added property that did not cause the casualty.
+
+##### What evidence must support the claims against each manufacturer?
+
+**Holding:** On a supported Rule 56 motion the evidence must allow a reasonable jury to find the facts creating the duty, unreasonable failure to communicate an adequate warning, actual exposure and injury caused by that omission. Ordinary supplier principles govern components furnished by the defendant, but original supply alone does not identify what the injured person encountered.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Material changes, use beyond reasonable anticipation or an intervening act may break the connection. The categorical exclusion of others’ parts bypassed the equipment histories. The court of appeals’ general foreseeability standard reached too far.
+
+**Operative remedy or transition:** Affirm both judgments, 7–2 each. On remand the District Court must reconsider summary judgment on negligence separately by manufacturer and product under the controlling duty, distinguishing exposure to original and replacement materials. Resolve preserved evidentiary objections, causation and the government-contractor defense. Only genuine disputes of material fact proceed to trial. The abandoned strict-liability claims remain outside review and the judgments on them stand.
+
+**Treatment of earlier authority:** *Anderson* supplies the reasonable-jury inquiry. *Tolan* requires crediting competent opposing evidence and reasonable inferences favorable to the families.
 
 ### Products liability and user-added property
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Federal Indian Law
 
@@ -741,6 +741,37 @@ The original federal coal reservations, and the Tribe's succession to them, do n
 
 For the other questions and complete operative scope in El Paso Natural Gas Co. v. Neztsosie, 1999-05-03, No. 98-6; judgment below, 136 F.3d 610, see Federal Courts.
 
+### Yakama highway trade and a fuel tax triggered by carriage
+
+#### Washington State Department of Licensing v. Cougar Den, Inc.
+
+**Docket or dockets:** No. 16-1498.
+**Decided:** March 19, 2019.
+
+##### Does shared highway travel under Article III of the 1855 Yakama Treaty protect commercial carriage?
+
+**Holding:** Yakama traders retained the right to carry goods to and from market on public highways, including possession necessary to the journey. Sharing those roads with others does not permit Washington to charge for exercising that right even at a uniform rate.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Established trading journeys and repeated assurances in negotiations gave the travel promise its commercial scope.
+
+**Treatment of earlier authority:** *Mille Lacs* supplies the tribal understanding in historical context and resolves genuine ambiguity in the Tribe’s favor. *Winans* protects the retained use, *Tulee* distinguishes regulation from a charge for exercise and *Washington v. United States* recognizes practical interference despite shared burdens.
+
+##### May Washington collect this import tax and require a collection license?
+
+**Holding:** Article VI of the Constitution gives the treaty priority when protected highway carriage itself creates the trader’s import-tax liability, even off the reservation and even if the amount depends on the quantity carried. A license serving to collect that charge fails with it. The trader need not prove a cost passed to a purchaser, an interrupted trip or a lost livelihood.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion for the same seven Justices.
+
+**Material application:** The Court independently determined the treaty’s effect. Under the state court’s construction of former Washington law, Cougar Den incurred liability as importer upon trucking fuel across the state line, before any independent possession, storage or sale. Entry by pipeline or vessel would not have imposed that liability at entry. Withdrawal at a terminal was a distinct taxable event.
+
+**Limits and questions not reached:** An independent purchase, sale, use, storage or possession remains subject to its own legal and territorial limits. The Court accepts Cougar Den’s eligibility as presented and decides neither general corporate eligibility nor independent health or road-safety measures.
+
+**Operative remedy or transition:** Affirm the Washington Supreme Court. The State cannot enforce the 2013 assessment, dependent fees and penalties or associated collection license against Cougar Den for these trips.
+
+**Treatment of earlier authority:** *Chickasaw Nation* requires locating the taxable act and identifying legal liability separately from economic cost. Its territorial protection remains intact. *Wagnon* governs independent completed receipt off the reservation by a non-Indian absent contrary federal law.
+
 ### Treaty fishing rights and state barriers to migrating salmon
 
 #### Washington v. United States — the Stevens Treaties
@@ -781,6 +812,43 @@ For the other questions and complete operative scope in El Paso Natural Gas Co. 
 **Treatment of earlier authority:** *Mille Lacs* requires clear displacement. *Sherrill* supplies the analogy separating survival of the right from the weight of actual reliance prejudice, expense and third-party interests in shaping relief. Its tax holding stands.
 
 For standing and continuing review in *Washington v. United States*, No. 17-269, June 11, 2018, see Federal Courts: Justiciability. For the scope and timing of the passage order, see Federal Courts: Immunities and Remedies.
+
+### Crow treaty hunting rights in Bighorn National Forest
+
+#### Herrera v. Wyoming — duration, occupation and conservation
+
+**Docket or dockets:** No. 17-532, Wyoming District Court No. 2016-242.
+**Decided:** May 20, 2019.
+
+For the distinct effects of the *Repsis* judgment on statehood and occupation in *Herrera v. Wyoming*, No. 17-532, May 20, 2019, see Federal Courts.
+
+##### Did admission of Wyoming end the conditional treaty right to hunt?
+
+**Holding:** Statehood alone does not end a conditional treaty use right. The treaty may specify admission as a terminating event and Congress may clearly abrogate the right. Article IV of the 1868 Crow Treaty reserves hunting on unoccupied federal land while game is found there and peace continues between Indians and non-Indians along the hunting districts’ borders. Neither that promise nor Wyoming’s 1890 admission act makes statehood an additional condition.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger on both counts.
+
+**Treatment of earlier authority:** *Mille Lacs* rejects extinction based on equal statehood and, with *Cougar Den*, requires reading the promise in historical context as the tribal parties reasonably understood it, resolving genuine ambiguity in their favor. The Court overrules *Ward v. Race Horse* insofar as it inferred expiration at statehood from conditional duration. *Dion* requires clear evidence that Congress considered the conflict and chose displacement, without prescribing particular words.
+
+##### What occupies the hunting site under Article IV?
+
+**Holding:** Occupation requires actual non-Indian residence, settlement or comparable physical use of the place of hunting as understood by the Crow. The 1897 reservation of the forest, its withdrawal from entry and federal management authority did not by themselves occupy the entire forest.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion for the same seven Justices on both counts.
+
+**Material application:** Federal ownership is a condition of the promise. Actual logging or grazing may bear on particular sites. Authority to regulate such operations throughout the forest cannot establish occupation of each tract.
+
+**Treatment of earlier authority:** The Court rejects the forest-wide construction in *Crow Tribe of Indians v. Repsis* on the merits. The binding effect of that alternative ground remains open.
+
+##### When may Wyoming enforce its season restriction against a treaty hunter?
+
+**Holding:** The State must show that the restriction is reasonable, necessary for conservation and nondiscriminatory and that conservation requires applying it to treaty hunters in the circumstances presented. A season violation alone establishes neither lack of game nor an end to peace.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion for the same seven Justices on both counts.
+
+**Operative remedy or transition:** Vacate the Wyoming District Court’s affirmance of the out-of-season taking and accessory convictions, 7–2 each. On remand first address any available occupation preclusion defense. Absent a bar, permit Herrera’s treaty defense, determine actual occupation and other material treaty facts under the applicable burdens, address conservation as needed and determine the need for a new trial subject to the ordinary limits on retrial.
+
+**Treatment of earlier authority:** *Antoine* supplies both conservation requirements and *Mille Lacs* preserves that state power. The conditional discussion in *Repsis* about another period cannot alone justify application to the 2014 hunt.
 
 ### The combined removal order did not terminate the reserved use rights
 
@@ -826,6 +894,8 @@ For standing and continuing review in *Washington v. United States*, No. 17-269,
 - Hagen and Yankton retain their instrument-specific inquiry into actual federal displacement; land or ownership change alone does not decide every retained right.
 - Race Horse is limited: its broader equal-footing incompatibility premise cannot terminate otherwise surviving rights merely at statehood; its distinct treaty-condition construction is not decided here.
 - Winans and Tulee are applied with Fishing Vessel: treaty uses and lawful conservation regulation can coexist.
+
+**Later-authority backlinks:** *Herrera v. Wyoming*, No. 17-532, May 20, 2019, overrules *Ward v. Race Horse* on the separate question left open here concerning expiration at statehood inferred from conditional duration. The equal-statehood and conservation holdings remain in force.
 
 ### Reserved water and compensation judgments
 

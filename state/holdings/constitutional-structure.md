@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Constitutional Structure
 
@@ -810,6 +810,27 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 - National Life Insurance Co. v. United States: applied for the rule that a deduction adjustment cannot accomplish forbidden taxation indirectly.
 - Denman v. Slayton: distinguished to preserve reasonable allocation of expenses associated with excluded income; it does not sustain this receipts-based mechanism.
 - First National Bank of Atlanta v. Bartow County Board of Tax Assessors: distinguished to preserve reasonable allocation of expenses associated with excluded income; it does not sustain this receipts-based mechanism.
+
+### State taxation of accumulated trust income based on beneficiary residence
+
+#### North Carolina Department of Revenue v. Kimberley Rice Kaestner 1992 Family Trust
+
+**Docket or dockets:** No. 18-457.
+**Decided:** June 21, 2019.
+
+##### When does beneficiary residence alone fail to connect undistributed income to the taxing State?
+
+**Holding:** Due process requires a definite connection between the State and the person, property or transaction taxed and a rational relation between the income attributed and values connected with the State. A State cannot tax a trust’s retained income solely because a beneficiary resides there when the beneficiary received none of the income during the tax years, could neither demand nor control it and had no assurance of ever receiving it. Examine the actual rights under the instrument and governing law together.
+
+**Proposition-level authority:** Justice Thomas’s unanimous opinion.
+
+**Material application:** The Connecticut trustee chose whom to pay, how much and when. North Carolina residents could enforce faithful administration but could neither direct investments nor compel distributions. Services to them and communications with the trustee showed no local administration, investment or comparable use of trust funds. A later loan fell outside 2005–08.
+
+**Limits and questions not reached:** Neither separate legal identity nor nondistribution alone resolves the question. Different rights, a resident’s own benefits and independent trust contacts remain outside the holding. Failure of the minimum connection made allocation unnecessary. The grant excluded the Commerce Clause and state grounds.
+
+**Operative remedy or transition:** Affirm the judgment requiring repayment with interest of the taxes collected under N.C. Gen. Stat. §105-160.2 for 2005–08. Dismissal of injunctive relief stands. Waiver of unpaid penalties for 2005–06 mooted the request for their refund.
+
+**Treatment of earlier authority:** *Safe Deposit*’s distinction between beneficiaries’ interests and principal beyond their control extends to accumulated income. *Quill* allows purposeful ties without physical presence. *Allied-Signal* and *MeadWestvaco* illustrate why formal ownership or eventual use is insufficient. Their corporate rules and *Wayfair*’s sales-tax collection rule govern distinct inquiries.
 
 ### Unitary-business limits on a State's apportionment of capital gain
 
@@ -2485,6 +2506,23 @@ For the separate questions in General Motors Corp. v. Tracy, No. 95-1232 decided
 
 For the individual-standing and APA presentation questions in Wisconsin, March 20, 1996, Nos. 94-1614, 94-1631 and 94-1985, see Federal Courts — Census standing and review.
 
+#### Department of Commerce v. New York — citizenship and enumeration
+
+**Docket or dockets:** No. 18-966.
+**Decided:** June 27, 2019.
+
+##### Does asking about citizenship defeat the constitutional duty to enumerate the population?
+
+**Holding:** Article I, §2 and the Fourteenth Amendment require a genuine effort to count all residents, including noncitizens, where they live for purposes of representation. The Secretary may use the authority in 13 U.S.C. §141(a) to include a citizenship question reasonably related to a lawful census function.
+
+**Proposition-level authority:** Justice Kagan’s Part III, unanimous.
+
+**Material application:** Gathering information for voting-rights enforcement is lawful. The design included every resident and provided follow-up regardless of citizenship. Neither the predicted differential loss nor the deficient explanation for adding the question showed abandonment of enumeration. The Court unanimously rejects the Enumeration Clause as an alternative ground for relief.
+
+**Treatment of earlier authority:** *Wisconsin v. City of New York* requires a reasonable relationship to enumeration for representation without demanding the most accurate available method.
+
+For *Department of Commerce v. New York*, No. 18-966, June 27, 2019, see Federal Courts: Justiciability for the States’ injury and Administrative Law for review of the questionnaire, discovery, agency reasons and relief.
+
 ### Medical-device preemption
 
 #### Medtronic, Inc. v. Lohr; Lohr v. Medtronic, Inc., 518 U.S. 470 (1996)
@@ -4033,6 +4071,61 @@ For this decision of February 27, 2001, Nos. 99-1257 and 99-1426, Environmental 
 - J. W. Hampton, Jr., & Co., Mistretta and Touby: apply the intelligible-principle requirement to the enacted primary-standard limits; the doctrine is not reconsidered.
 - Loving v. United States: applies attention to actual congressional authorization and bounds while preserving its military/criminal qualifications and Thomas's distinct prior ground.
 
+### Delegation of authority to waive legal requirements for border construction
+
+#### In re Border Infrastructure Environmental Litigation — scope and constitutionality of the waiver power
+
+**Docket or dockets:** No. 18-247.
+**Decided:** June 10, 2019.
+**Companion or consolidated matters:** Direct review of the constitutional judgment in Southern District of California Nos. 17-cv-1215, 17-cv-1873 and 17-cv-1911.
+
+For timing and direct review in *In re Border Infrastructure Environmental Litigation*, No. 18-247, June 10, 2019, see Federal Courts. For standing and the limited remand concerning other demands see Federal Courts: Justiciability.
+
+##### What limits did Congress impose on the Secretary’s waiver power?
+
+**Holding:** Under §102(c)(1) of the Illegal Immigration Reform and Immigrant Responsibility Act, the Secretary of Homeland Security may waive any legal requirements whose waiver the Secretary in sole discretion finds necessary to ensure expeditious construction of the barriers and roads authorized by §102. The waiver takes effect on publication in the Federal Register. The Constitution continues to govern.
+
+**Proposition-level authority:** Part IV of Justice Kruger’s opinion, unanimous.
+
+**Material application:** Section 102(a) directs installation of barriers and roads near the border, including removal of obstacles to detection, to deter unlawful crossings in areas of high illegal entry. Subsection (b)(1)(A) calls for at least 700 miles of reinforced fencing along the southwest border where most practical and effective and additional barriers, roads, lighting, cameras and sensors for operational control. Under (D) no particular placement is required if the Secretary finds it is not the most appropriate means to achieve and maintain operational control there. December 31, 2008 was the deadline to choose a different distance for the 370-mile priority segment and to complete the priority work.
+
+**Limits and questions not reached:** To minimize local effects on the environment, culture, commerce and quality of life, subparagraph (C) directs the Secretary to consult Interior and Agriculture, States and local governments, Indian tribes and United States property owners. The District Court’s view that timing lacked an unmistakable prescription leaves consultation mandatory. No concurrence is required. The provision neither creates nor negates a right of action and leaves federal and state eminent-domain law intact.
+
+##### Does that authority transfer legislative power in violation of Article I?
+
+**Holding:** Congress itself must prescribe a principle sufficient for the assignment. Congress met that requirement by giving prompt construction of specified works priority when the Secretary finds waiver necessary for that purpose. The power reaches impediments to those projects. It does not authorize revising environmental policy generally or advancing unrelated works.
+
+**Proposition-level authority:** Part V of Justice Kruger’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Sequencing, contracts and local conditions can alter the need for a waiver from site to site. Congress need not specify a schedule, formula for delay or list of laws. Restricted judicial review of individual decisions does not erase the limits, and consultation, publication, constitutional review or executive restraint could not supply a missing principle.
+
+**Limits and questions not reached:** The grant excluded statutory questions about the actual finding of necessity and coverage of particular work such as upkeep.
+
+**Operative remedy or transition:** The Court affirmed judgment for the federal defendants 7–2 on the live delegation challenge to the August 2, 2017 San Diego waiver and denied invalidation.
+
+**Treatment of earlier authority:** *J. W. Hampton*, *Whitman* and *Michigan v. EPA* require legislative guidance adequate to the power conferred. *Loving* permits execution within those limits. Congress expressly supplied the authority required by *San Francisco*. The waiver differs from the cancellation in *Clinton v. City of New York* because Congress fixed the conditions for displacement in advance and the laws continue to govern other activities.
+
+### Congressional limits on extending registration to earlier offenders
+
+#### Gundy v. United States — delegation and criminal liability
+
+**Docket or dockets:** No. 17-6086.
+**Decided:** June 20, 2019.
+
+##### Does Article I permit the Attorney General to specify coverage of offenders convicted before enactment?
+
+**Holding:** Congress may assign implementation to an officer under an intelligible principle. Section 20913(d) of Title 34 supplies that direction for pre-enactment convictions. Congress confined implementation to determining when extension of the enacted system becomes feasible. The Attorney General cannot select a different registration policy even though coverage affects criminal liability.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan. Gorsuch took no part.
+
+**Material application:** Congress selected the population, duty, federal connection, mental state and punishment. The court independently determines the delegated choice. The 2007 and 2010 specifications implemented Congress’s policy. Their breadth supplies no part of the legislative standard.
+
+**Operative remedy or transition:** The Court affirmed the Second Circuit 5–3. The delegation challenge failed and the trial court found the elements beyond a reasonable doubt. The conviction and sentence of time served and five years of supervised release stand.
+
+**Treatment of earlier authority:** *Hampton* requires a legislative standard. *Whitman* tests its adequacy against the assigned task independently of agency restraint. *Michigan v. EPA* and *Border Infrastructure* illustrate statutory limits tied to interstate effects and expedition of particular works. As in *Loving*, Congress left implementation to an officer. *Clinton* continues to bar discretionary cancellation of enacted policy.
+
+For the class coverage deadline and the duty before interstate travel in *Gundy v. United States*, No. 17-6086, June 20, 2019, see Criminal Procedure.
+
 ### Federal preemption of agency-fraud claims
 
 #### Buckman Co. v. Plaintiffs' Legal Committee, 531 U.S. 341
@@ -4257,6 +4350,38 @@ Section 654(26) continues to require safeguards against unauthorized use or disc
 - New York v. United States: applies its monetary-incentive holding and distinguishes its unavoidable take-title command; no constitutional entitlement to retain grants on superseded terms follows.
 - Steward Machine Co. v. Davis: applies its distinction between financial pressure and compulsion without treating every expensive choice as voluntary by definition.
 - Printz v. United States: distinguishes its categorical rule against commanding unwilling state executive officers to administer federal regulation from conditional funded cooperation, which that rule leaves available; its structural holding and absence of any compensation entitlement remain intact.
+
+### Presidential directives and congressional control over eligibility for grants
+
+#### City and County of San Francisco v. Trump — authority for a fiscal sanction
+
+**Docket or dockets:** Ninth Circuit Nos. 17-17478 and 17-17480.
+**Decided:** June 3, 2019.
+**Companion or consolidated matters:** Both San Francisco and Santa Clara County obtained relief. Each holding applies to both consolidated appeals.
+
+For standing, ripeness and the continued threat in *City and County of San Francisco v. Trump*, Ninth Circuit Nos. 17-17478 and 17-17480, June 3, 2019, see Federal Courts: Justiciability. For equitable review and the scope of the injunction see Federal Courts: Immunities and Remedies.
+
+##### Who may make federal funding depend on compliance with 8 U.S.C. §1373?
+
+**Holding:** Executive officials may deny funds under a condition enacted by Congress or adopted under congressional delegation. An executive directive alone cannot add a ground for ineligibility. Section 1373 regulates exchange of immigration information without attaching a general funding sanction.
+
+**Proposition-level authority:** Part III of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** Article I, §§1, 8 and 9 assign spending and appropriation choices to Congress. Article II, §3 requires execution of those choices. Discretion within authorized grant programs continues.
+
+**Limits and questions not reached:** The grant excluded §1373’s validity, county compliance, the independent terms of particular awards and the coercive effect of any condition Congress enacted.
+
+**Treatment of earlier authority:** *Clinton v. City of New York* distinguishes execution from displacement of enacted fiscal law. *Reich* requires authority for the actual sanction. *Trump v. Hawaii* involved express delegation. *Lincoln v. Vigil* preserves allocation of unrestricted funds among authorized purposes. *NFIB v. Sebelius* addresses coercion by enacted conditions.
+
+##### Did §9(a) threaten disqualification on the authority of Executive Order 13768 alone?
+
+**Holding:** Section 9(a) is invalid insofar as it directs officials to treat the order itself as authority to disqualify either county for willful noncompliance with §1373. Officials may still enforce independent lawful conditions.
+
+**Proposition-level authority:** Part IV of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Section 9(a) directs the Attorney General and Homeland Security Secretary to ensure ineligibility for grants generally, except those deemed necessary for law enforcement. Its direction to exercise discretion consistently with law and §18(b)’s requirements of lawful administration and available appropriations preserve lawful choices without supplying delegated power. The breadth of the command, its own exception and enforcement warnings threatened an added sanction. The Attorney General’s memorandum neither amended the order nor constrained all implementing officials.
+
+**Material judgment:** The Court affirmed the structural judgment for both counties, 6–3.
 
 ### Spending Clause notice of liability for replacement tuition
 
@@ -5255,6 +5380,43 @@ See also [federal control of compensation for the wholesale sale](../HOLDINGS.md
 **Operative remedy or transition:** Affirmed the Ninth Circuit’s reversal of summary judgment for the sellers, 7–2, and remanded. Individual and properly certified class claims may proceed, subject to preserved objections to the particular duty or recovery.
 
 **Treatment of earlier authority:** *Schneidewind v. ANR Pipeline Co.* and *Northern Natural Gas Co. v. State Corporation Commission* concerned state requirements directed at federally governed activities. *Northwest Central Pipeline Corp. v. State Corporation Commission* preserves regulation in a retained state field despite incidental wholesale effects. *Entergy Louisiana, Inc. v. Louisiana Public Service Commission* protects an identified federal allocation from incompatible state relief.
+
+### Federal radiation-safety authority and a state moratorium on uranium mining
+
+#### Virginia Uranium, Inc. v. Warren
+
+**Docket or dockets:** No. 16-1275.
+**Decided:** June 17, 2019.
+
+##### Which activities does the Atomic Energy Act place under federal safety control?
+
+**Holding:** States retain authority over conventional uranium mining on private land. Federal law governs radiological safety in milling and handling covered tailings. Under 42 U.S.C. §2021(b) a State may assume only agreed responsibilities open to transfer under subsection (c).
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** Source-material licensing under §2092 begins on removal from the natural deposit. Section 2095 excludes material still in that deposit from authorized reporting. Sections 2097 and 2098 separately address federal lands. Sections 2014(e)(2), 2111(a) and 2114(a) reach tailings and waste from extracting or concentrating uranium from ore processed primarily for its source-material content.
+
+##### Does the alleged purpose of preventing downstream radiation hazards bring Virginia’s mining moratorium within the federal field?
+
+**Holding:** The federal safety field leaves intact Virginia’s unconditional refusal to permit conventional mining on private land. The alleged principal purpose and loss of ore for a proposed operation do not suffice when the law imposes no requirement on milling or tailings management.
+
+**Proposition-level authority:** Part II and the judgment in Justice Sotomayor’s opinion, joined by Chief Justice Stone-Zsela, Thomas, Ginsburg, Kagan, Kruger and Gorsuch.
+
+**Material application:** On independent review under Civil Rule 12(b)(6) the Court assumed the alleged purpose. Virginia Code §45.1-283 bars accepting applications until the legislature establishes a permit program, regardless of technology, licensing or safety precautions. Even if the Coles Hill project ends, the moratorium imposes no safety condition on processors and does not bar use of ore from elsewhere. Section 2021(k) saves authority for purposes other than radiation protection without enlarging the federal field by converse inference.
+
+**Treatment of earlier authority:** *Oneok* examines duty, transaction and remedy. *Hughes* reaches indirect displacement of a federally regulated term, absent here. *Pacific Gas & Electric* examined purpose for federally regulated plant construction. *English* requires a sufficiently direct and substantial connection to safety decisions. *Silkwood* likewise respects the actual allocation of control.
+
+##### Does the bar independently conflict with a federal duty or protected regulatory choice?
+
+**Holding:** No federal obligation requires extraction at Coles Hill or acceptance of an application. Federal encouragement of safe nuclear development and possible supply effects establish no protected right or regulatory method requiring access to this deposit.
+
+**Proposition-level authority:** Part III of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** No incompatible federal license term appeared. Regulating processing when undertaken does not guarantee a source of supply. The Government’s litigation position cannot create that guarantee.
+
+**Operative remedy or transition:** The Court affirmed the Fourth Circuit 7–2. Dismissal stands and the companies obtain no injunction.
+
+**Treatment of earlier authority:** *Merck v. Albrecht* compares actual obligations without treating market withdrawal as compliance with conflicting duties. *Geier* protects an affirmative federal method. *Williamson* distinguishes permission from a choice whose preservation advances a significant regulatory objective.
 
 ### Milk regulation, congressional permission and citizen discrimination
 
@@ -6262,6 +6424,39 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 
 **Treatment of earlier authority:** Geier is applied to the demonstrated regulatory method, Myrick to the operative federal determination, and Medtronic to the distinction between approval and an actual incompatible obligation.
 
+### Federal authority to strengthen drug warnings during sale
+
+#### Merck Sharp & Dohme Corp. v. Albrecht — federal conflict and the Fosamax label
+
+**Docket or dockets:** No. 17-290.
+**Decided:** May 20, 2019.
+
+For the judge’s role in deciding impossibility and resolving disputed facts in *Merck Sharp & Dohme Corp. v. Albrecht*, No. 17-290, May 20, 2019, see Federal Courts.
+
+##### When is compliance with a state warning duty impossible under federal labeling law?
+
+**Holding:** The manufacturer must show that when performance was due federal law foreclosed every way to give a warning sufficient under state law for the particular patient during sale. For each adequate alternative the manufacturer must establish either lack of independent authority to act or an authoritative prohibition by the Food and Drug Administration after full disclosure of the material safety basis.
+
+**Proposition-level authority:** Part I of Justice Breyer’s opinion, joined by Stone-Zsela, Thomas, Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** A change subject to 21 C.F.R. §314.70(b) requires advance permission. Under §314.70(c)(6)(iii) a manufacturer may add or strengthen a warning upon filing a supplement if newly acquired information supplies reasonable evidence of a causal association. A new analysis of old data qualifies if it reveals a different risk or materially greater frequency or severity. An existing label accepted by the FDA and a voluntary choice to seek advance permission do not defeat that authority. A change federal law itself requires poses no conflict.
+
+**Treatment of earlier authority:** *Wyeth v. Levine* supplies both ways to prove impossibility. Under *PLIVA v. Mensing* the opportunity to request permission gives no independent power to act and the manufacturer need not establish that a required request would fail. *Mutual Pharmaceutical v. Bartlett* excludes withdrawal from the market and payment of damages as ways to comply during sale.
+
+##### How far does an FDA refusal foreclose other formulations or later warnings?
+
+**Holding:** When an independent change was available, the manufacturer must show that on full disclosure the FDA exercised delegated power with legal force to forbid the required message. A binding rule, definitive refusal or equivalent action can reach materially equivalent language on comparable evidence. Objections confined to terminology or an unsupported qualification can leave an adequate alternative open.
+
+**Proposition-level authority:** Parts II and V of Justice Breyer’s opinion for the same eight Justices.
+
+**Material application:** Under 21 U.S.C. §355(o)(4) the FDA must initiate a change when it learns of new safety information and determines it belongs in the label. Even informed inaction, acceptance of an existing label, a forecast or a litigation position alone establishes no prohibition. In May 2009 the FDA accepted a low-energy fracture reference in Adverse Reactions but questioned the proposed stress-fracture terminology and risk factors in the precaution. Permission to resubmit under §314.110 did not authorize immediate use. Merck’s ability to change Adverse Reactions did not determine its authority to add a precaution.
+
+**Limits and questions not reached:** The refusal alone does not establish the fate of every adequate precaution. The earlier class review, the 2010 agency action and the January 2011 label each bear on the period in which they operated.
+
+**Operative remedy or transition:** Vacate the Third Circuit judgment and remand unanimously without reinstating summary judgment. Compare each duty and exposure period against the information available, conveyed and considered, the lawful means of changing the label and any binding restriction. Review Adverse Reactions separately, identify nonwarning claims that actually depend on the same duty and reach any preserved objection to the show-cause procedure as necessary. Claims survive this defense wherever Merck fails to prove conflict.
+
+**Treatment of earlier authority:** *City of Arlington* requires independent judicial identification of delegated power and lawful means of exercising it. *Dowhal* gives a definitive refusal effect across equivalent messages on comparable evidence.
+
 ### Federal drug labeling and state duties to warn
 
 #### Wyeth v. Levine, 555 U.S. 555 (2009)
@@ -6416,9 +6611,13 @@ For this decision’s other questions, see [Whether extension or withdrawal may 
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stone-Zsela, Scalia, Kennedy, Souter and Breyer; six Justices adopt all four parts and each docket disposition.
 
+**Current-force modification:** *Tennessee Wine* extends the nondiscrimination rule to entry by comparable private retailers, including restrictions on the officers and directors of corporate applicants. A preference based on prior residence requires proof that reasonable evenhanded measures cannot adequately serve the legitimate local objective. The State may retain evenhanded controls over the distribution tiers.
+
 **Limits and questions not reached:** The Wilson Act subjects imported liquor to state control on the same terms as domestic liquor. Webb-Kenyon removes the interstate-shipment obstacle to otherwise lawful state controls; a state-law reference does not authorize the State to create its own exemption from nondiscrimination. Substantial evenhanded distribution and importation authority survives.
 
 **Treatment of earlier authority:** Bacchus’s alcohol-specific nondiscrimination rule and Healy’s nondiscrimination ground apply. Young’s Market’s broad immunity language does not govern contrary local-producer favoritism. North Dakota’s federal-procurement, intergovernmental-immunity and evenhanded-distribution issues are distinct.
+
+**Later-authority backlinks:** *Tennessee Wine and Spirits Retailers Association v. Thomas*, No. 18-96, June 26, 2019, Parts II–III, residence as a condition of retail entry.
 
 ##### Whether unequal distribution channels and local-establishment conditions discriminate
 
@@ -6441,6 +6640,39 @@ For this decision’s other questions, see [Whether extension or withdrawal may 
 **Limits and questions not reached:** Actual cross-border enforcement difficulty matters, but assertion alone does not establish that concrete neutral controls are inadequate. The discrimination merits are resolved; implementation does not reopen them merely to give the States another opportunity to justify their laws.
 
 **Treatment of earlier authority:** Oregon Waste’s reasonable-alternatives burden is reaffirmed and applied.
+
+### Prior residence as a condition of entry into liquor retailing
+
+#### Tennessee Wine and Spirits Retailers Association v. Thomas — the two-year retail qualification
+
+**Docket or dockets:** No. 18-96, formerly *Tennessee Wine and Spirits Retailers Association v. Blair*.
+**Decided:** June 26, 2019.
+
+##### Does §2 of the Twenty-first Amendment permit a geographic preference among comparable private liquor retailers?
+
+**Holding:** The Commerce Clause bars discriminatory barriers to interstate competition even without a separate congressional prohibition. Section 2 preserves substantial state power over importation and distribution for local use or delivery but supplies no general exemption for preferences among private operators seeking entry to the same retail market.
+
+**Proposition-level authority:** Parts II through IV of Justice Roberts’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger on both questions.
+
+**Material application:** The Wilson Act subjects imported liquor to equivalent controls. Webb-Kenyon enables enforcement of otherwise lawful controls despite interstate shipment. Writing the preference into state law does not authorize it. States may maintain separate producer, wholesale and retail tiers and require accountable operations and inspectable stores.
+
+**Treatment of earlier authority:** *Bacchus* and *Granholm* foreclose reliance on the broad language of *Young’s Market* for local favoritism. *Granholm* extends from producer access to entry by comparable retailers. *North Dakota* preserves evenhanded distribution controls.
+
+##### Can Tennessee require two years of residence for an initial retail license, and how must it remove the preference?
+
+**Holding:** When established residents receive an advantage over otherwise comparable entrants, the defender must establish by ordinary proof a legitimate local alcohol-control objective that reasonable nondiscriminatory measures cannot adequately serve. The two-year condition in Tennessee Code §57-3-204 fails for individual applicants and for corporate officers and directors. Relief must eliminate the preference under state severability and remedial law.
+
+**Proposition-level authority:** Parts III and IV of Justice Roberts’s opinion for the same seven Justices.
+
+**Material application:** Each operator would offer the same sales under the same supervision. Equal treatment of liquor and the ability to relocate and wait do not cure discrimination against sellers. Health, safety, temperance, fitness and compliance are legitimate ends. Protecting incumbents is not. Even drawing supported inferences for the defender, the evidence did not show why checks, inspection, records access, reliable communications, service of process, bonds and sanctions would be inadequate or what remaining problem two years of residence would materially solve.
+
+**Limits and questions not reached:** No one must disprove fanciful alternatives. Failure of proof establishes neither the success of every proposed control nor a right to trial to supplement the evidence. No wholesaler applied.
+
+**Operative remedy or transition:** The Court affirmed the Sixth Circuit’s declaration and severance. Both licenses stand. Future applicants remain subject to other lawful conditions. The unchallenged invalidations of the ten-year renewal and all-shareholder requirements stand.
+
+**Treatment of earlier authority:** *Carbone* protects access to private service markets and *Camps Newfound* compares actual offerings despite local performance. *Oregon Waste* and *Granholm* require proof of necessity in place of incidental-burden balancing. *Granholm*’s requirement of effective equality under state remedial law continues to govern.
+
+For *Tennessee Wine and Spirits Retailers Association v. Thomas*, No. 18-96, June 26, 2019, see Federal Courts: Justiciability for the Association’s appeal and the effect of issuing the licenses.
 
 ### Local medical supply within an interstate drug-control regime
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Bankruptcy
 
@@ -1750,6 +1750,47 @@ See Federal Courts on [the effect of a final confirmation order on a creditor wi
 
 **Treatment of earlier authority:** *Educational Credit Management Corp. v. Polleys* governs contested hardship, including a minimal standard of living, the probable persistence of the inability to pay and good-faith efforts to repay.
 
+### Civil contempt for collection after a Chapter 7 discharge
+
+#### Taggart v. Lorenzen
+
+**Docket or dockets:** No. 18-489.
+**Decided:** June 3, 2019.
+
+##### What must a debtor prove about the command and the collection act?
+
+**Holding:** A bankruptcy court may enforce the discharge injunction by civil contempt under 11 U.S.C. §§105(a) and 524(a)(2) only if the movant proves by clear and convincing evidence that a bound creditor violated a sufficiently definite command covering the act. The injunction reaches commencing or continuing suit, using process and any other step to collect, recover or offset a discharged debt as personal liability, even if discharge of that debt is waived.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion.
+
+**Material application:** Section 727(b) covers debts arising before the order for relief subject to §523’s exceptions. Seeking payment through a court can itself be collection. The Court assumed coverage of the post-discharge fees sought in litigation begun before bankruptcy.
+
+**Treatment of earlier authority:** *Travelers* distinguishes construing scope from reopening authority after a fair chance for direct review. *Espinosa* preserves finality despite correctable error where power, notice and opportunity to object existed. Adequate notice or representation can determine who is bound. *Law v. Siegel* confines §105(a) to the Code’s limits. *Ammex* requires a definite command reaching the act.
+
+##### Does a sincere belief that collection was lawful defeat civil contempt?
+
+**Holding:** A creditor with notice who deliberately takes a forbidden collection step may face contempt only if no objectively reasonable ground in law or fact then supported believing the step permissible. A sincere but unreasonable mistake affords no immunity. Intent to disobey is unnecessary.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion.
+
+**Material application:** Examine each creditor and step as of its date. The state fee award to SPBC alone and the initial bankruptcy decision may support reasonable doubt within their grounds. Later decisions can illuminate earlier uncertainty without retroactively authorizing conduct or proving clarity. Continued collection after clarification may differ. A creditor may seek clarification without having to obtain it before acting on objectively reasonable grounds.
+
+**Limits and questions not reached:** Objective doubt defeats contempt even if the injunction applies. Motive cannot resolve that doubt or shift the burden. Automatic-stay damages under §362(k)(1) fall outside the grant.
+
+**Treatment of earlier authority:** *Molitor* supplies the objective inquiry into fair ground for doubt. *McComb* permits civil enforcement without willful defiance.
+
+##### What sanctions may the court impose if contempt is established?
+
+**Holding:** Civil relief may compensate actual loss caused by the violation or compel compliance the creditor has a real opportunity and ability to undertake, with compliance averting or ending the pressure. An unconditional fine punishing completed conduct beyond compensation requires separate authority and criminal safeguards.
+
+**Proposition-level authority:** Justice Breyer’s unanimous opinion.
+
+**Material application:** Good faith may mitigate relief and persistent evasion may support coercion. Knowing violation alone establishes neither loss nor ability to comply.
+
+**Operative remedy or transition:** The Court vacated and remanded without restoring sanctions. The Ninth Circuit may assume coverage and deny contempt if objectively reasonable doubt existed. Otherwise it must resolve the remaining creditors’ coverage cross-appeal as necessary before sanctions, distinguishing voluntary renewed participation under *Ybarra* from defense against others’ steps. Lorenzen’s withdrawal stands. Obtain needed findings and review legal questions independently, facts for clear error and contempt administration and lawful remedial choices for abuse of discretion.
+
+**Treatment of earlier authority:** *Bagwell* classifies a sanction by how it operates. The payee’s identity alone cannot make a punitive fine compensatory. Under *Goodyear*’s causal measure, compensation includes only reasonable added expense, limited to the increase for work serving several purposes. Its bad-faith condition for inherent authority does not carry over.
+
 ### Bankruptcy removal and Securities Act nonremoval
 
 #### California Public Employees’ Retirement System v. WorldCom, Inc. — securities nonremoval
@@ -2078,6 +2119,37 @@ That exception applies only when all three conditions hold: the plan was establi
 **Operative remedy or transition:** The trustee’s duration objection stands. On remand the bankruptcy court applies the five-year period unless the plan provides for full payment of all allowed unsecured claims in a shorter period, with Social Security benefits excluded and qualifying continuing mortgage payments averaged over sixty months under the Sixth Circuit’s directions.
 
 **Treatment of earlier authority:** Hamilton v. Lanning permits the projection to reflect income or expense changes known or virtually certain at confirmation. Ransom v. FIA Card Services confines a scheduled expense allowance to an expense of the kind the debtor will incur. They govern the amount committed and leave the duration question to §1325(b)(4).
+
+### Rejection of a trademark license in bankruptcy
+
+#### Mission Product Holdings, Inc. v. Tempnology, LLC — rights after breach
+
+**Docket or dockets:** No. 17-1657.
+**Decided:** May 20, 2019.
+
+For the continuing controversy after expiration in *Mission Product Holdings, Inc. v. Tempnology, LLC*, No. 17-1657, May 20, 2019, see Federal Courts: Justiciability.
+
+##### Does rejection by the licensor revoke an existing right to use a mark?
+
+**Holding:** Under 11 U.S.C. §365(a) and (g), court-authorized rejection of an executory contract constitutes breach and permits the estate to cease future performance. The licensee retains granted rights that survive breach under the agreement and applicable nonbankruptcy law except where a specific Code provision displaces them. Rejection alone supplies no power to rescind a transfer.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** The cost of supervising quality to preserve a mark creates no power to revoke the license. The licensee cannot compel rejected future services. For a never-assumed contract §§365(g)(1) and 502(g)(1) generally date the breach and treat the resulting claim as arising immediately before filing. Independent postfiling interference requires its own basis for liability.
+
+**Treatment of earlier authority:** *Travelers* preserves ordinary enforceability subject to the Code. *Law v. Siegel* bars displacement by general equity. The Court adopts *Sunbeam Products* on surviving rights and rejects *Lubrizol* to the extent it reduces such rights to damages on rejection alone.
+
+##### Does exclusion from the special intellectual-property election change that result?
+
+**Holding:** Section 101(35A) excludes trademarks from §365(n). That omission leaves §365(g)’s ordinary breach rule in place. Special statutory elections confer additional protections on their own terms without implying revocation of every unlisted grant.
+
+**Proposition-level authority:** Part III of Justice Roberts’s opinion for the same eight Justices.
+
+**Material application:** For covered property §365(n) permits termination if breach warrants it under the contract, applicable nonbankruptcy law or another agreement. The licensee may instead retain prepetition rights including enforceable exclusivity for the term and extensions available as of right, forgoing other specific performance. It pays royalties and waives contractual setoff and §503(b) expense claims arising from performance. The trustee must permit use and on written request provide covered property or embodiments held as the agreements require and respect rights to obtain them elsewhere.
+
+**Limits and questions not reached:** Section 365(g) preserves §365(h)(2) and (i). A timeshare purchaser may terminate for breach justifying termination under the plan, applicable law or the purchaser’s agreement. Once the term begins the purchaser may keep enforceable rights through enforceable renewals or extensions, with offset against payments as sole recovery for later nonperformance. A buyer in possession of real property or a timeshare may terminate or stay and continue payments, with offset as sole recourse against the estate for later rejection damages. For a buyer who stays the trustee must deliver title but owes no other performance.
+
+**Operative remedy or transition:** Reverse the First Circuit on trademark use and remand, 8–1. Determine the surviving rights during the license term, independent grounds for termination, any actionable interference and defenses, loss, allowance and classification. Exclusive distribution remains outside the grant and the general breach argument for it was not properly presented below.
 
 ### Contractual fees for litigating federal bankruptcy issues
 

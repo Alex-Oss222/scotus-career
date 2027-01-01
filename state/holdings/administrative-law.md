@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Administrative Law
 
@@ -89,6 +89,77 @@ For the separate standing and constitutional-counting holdings in Franklin v. Ma
 
 - Motor Vehicle Manufacturers Assn. v. State Farm Mutual Automobile Insurance Co., 463 U.S. 29 (1983): applied for consideration of relevant factors, reasoned explanation and review on the agency's actual rationale; no exemption from review accompanies census discretion.
 - Bowman Transportation, Inc. v. Arkansas-Best Freight System, Inc., 419 U.S. 281 (1974): applied for a reasonably discernible decisional path despite imperfect exposition; a court may not substitute a new rationale.
+
+#### Department of Commerce v. New York — review of census content
+
+**Docket or dockets:** No. 18-966.
+**Decided:** June 27, 2019.
+
+##### May the States seek judicial review of the Secretary’s choice of questions?
+
+**Holding:** Under 28 U.S.C. §1331 and §§702 and 704 of the Administrative Procedure Act, the States may seek nonmonetary relief against the completed content decision. It determines preparations and household obligations without further authorization. The census laws protect the States’ interest in an accurate count, supply standards for review and provide neither a bar nor an adequate judicial substitute.
+
+**Proposition-level authority:** Justice Kagan’s Part II, unanimous.
+
+**Treatment of earlier authority:** *Bennett v. Spear* requires final action with legal consequences. Under *Franklin v. Massachusetts*, later presidential transmission does not postpone finality. *Weyerhaeuser* distinguishes discretion over weight from exemption under §701(a)(2). The enumeration duty and 13 U.S.C. §§6(c) and 141 constrain the choice.
+
+##### Did the Census Act require exclusive use of existing records?
+
+**Holding:** Section 6(c) requires the Secretary to obtain and use available covered information instead of direct inquiry to the greatest extent possible consistent with the kind, timeliness, quality and scope of the required statistics. Assess coverage and reliability for the information sought. Block-level gaps may support combining sources but alone cannot justify questioning everyone. Available estimates do not themselves require exclusive reliance on records.
+
+**Proposition-level authority:** Justice Kagan’s Part IV, joined by all except Stone-Zsela.
+
+**Operative remedy or transition:** The Court declined to require exclusive use of existing records or set aside the decision on this statutory ground alone.
+
+##### When does a proposed question require a change report, and did the reporting objection justify relief?
+
+**Holding:** Under 13 U.S.C. §141(f)(1) and (2) the Secretary must report proposed subjects and information types at least three years before the census and proposed questions at least two years before it. Under paragraph (3), if after either report and before the census the Secretary finds that new circumstances require changing a reported subject, information type or question, the proposed change must be reported. Addition of a question alone does not establish that finding.
+
+**Proposition-level authority:** Justice Kagan’s Part IV, joined by all except Stone-Zsela.
+
+**Material application:** The December request bore on necessity, but the Secretary had shown earlier interest. The March 29, 2018 questions report did not automatically discharge a separate duty. Even assuming a required report was omitted, Congress received the proposal in time to review it. No lost opportunity affecting the choice appeared. Section 706’s prejudicial-error rule forecloses vacatur or an order for a further report on that ground.
+
+##### When may a court complete the record, investigate deliberations or require senior testimony?
+
+**Holding:** A court may compel production of the full record actually considered, subject to privilege. Probing deliberations beyond it requires a strong showing of bad faith or improper behavior. Testimony from a senior official additionally requires demonstrated need for material information unavailable by less intrusive means and protection of privilege and official responsibilities.
+
+**Proposition-level authority:** Justice Kagan’s Part V-A, unanimous.
+
+**Material application:** The June 21 supplement disclosed earlier consideration and justified completion. Prior interest and consultation alone did not justify simultaneous inquiry into mental processes. Later production cannot validate that order when made. Documents and ordinary sources obviated Secretary Ross’s testimony. Evidence bearing on standing serves a separate purpose.
+
+**Treatment of earlier authority:** *In re United States* separates record completion from outside inquiry. *Overton Park* restricts inquiry into deliberations. *Cheney* requires attention to institutional burdens and less intrusive sources.
+
+##### Why must the March 26, 2018 decision adding the question to the 2020 census be set aside?
+
+**Holding:** Section 706 requires disclosure of the agency’s actual basis for action. A substituted rationale preventing meaningful review independently requires vacatur even if the stated objective is lawful. The demonstrated contradiction here also permits inquiry confined to that discrepancy.
+
+**Proposition-level authority:** Justice Kagan’s Part V-B, joined by Ginsburg, Breyer, Roberts, Sotomayor and Kruger. Stone-Zsela joins the finding of a defect and the permission for limited inquiry, giving each seven votes. Six find the defect independently sufficient.
+
+**Material application:** The Justice Department genuinely requested citizenship data by census block on December 12, 2017. The Secretary had persistently sought to generate the request he presented as the sole occasion and purpose of his choice. The completed agency record itself established the unexplained mismatch. The finding supported a confined inquiry without compelling senior testimony. The premature discovery order therefore does not defeat relief. Prior preferences, consultation and multiple objectives are permissible. The holding requires no finding of a hidden motive and establishes no discriminatory intent.
+
+**Independent alternative holding:** Under §706(2)(A), an agency changing course must acknowledge the change, address evidence directly undermining its premise and confront material contrary factual premises and serious reliance interests where applicable. The Secretary’s prejudicial failure to answer the Bureau’s comparison independently requires vacatur even assuming a genuine enforcement objective.
+
+**Proposition-level authority for alternative holding:** Justice Kagan’s Part VI, joined by Ginsburg, Breyer, Sotomayor and Kruger. Stone-Zsela joins the finding of deficiency, giving it six votes, and supports vacatur on the two defects together.
+
+**Material application:** The Bureau predicted that adding direct inquiry to records would raise costs, depress response, impair the count and worsen citizenship estimates compared with records alone. The Secretary could favor individual information over aggregate precision. Identifying gaps and prior testing did not explain how asking households would close those gaps despite missing or inaccurate answers. A comparison bearing on both enumeration and feasible substitution under §6(c) could have changed the choice.
+
+**Treatment of earlier authority:** *Chenery* bars counsel or courts from supplying the agency’s missing reason. *State Farm* requires an answer to substantial contrary evidence. *FCC v. Fox Television Stations* permits explained changes of priority without proof of superiority.
+
+##### What relief follows from vacatur, and must judgment await further proceedings?
+
+**Holding:** Setting aside the single national decision under §706 prevents its implementation. A separate permanent injunction needs a showing of injury left unremedied. No remaining threat justified restraints on future use of similar reasoning or separate conditions on records, reporting and explanation.
+
+**Proposition-level authority:** Justice Kagan’s Part VII, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kruger. Thomas and Gorsuch agree with vacating the injunction and denying both motion requests in judgment only.
+
+**Material application:** Even assuming the conditional motion was triggered, disputed allegations and proceedings elsewhere supplied no necessary new findings. Provision for a sanctions motion did not restore merits jurisdiction during review. Delay beyond the practical end-of-June artwork deadline risked disrupting enumeration. A later schedule depended on disputed exceptional resources.
+
+**Limits and questions not reached:** The grant excludes the separate equal protection judgment. The disposition does not resolve the separate discovery case, No. 18-557.
+
+**Operative remedy or transition:** Sustain the set-aside and remand, 7–2. Vacate the injunction and deny both the June 12 request for a limited remand and the alternative request to delay judgment, each 9–0. Return promptly through the Second Circuit to Commerce. The Department may study or test the question but cannot print or implement it under the March decision. A new choice requires a genuine explanation, compliance with applicable statutory procedures and a feasible timetable. On return of jurisdiction the District Court may consider properly presented sanctions matters and Civil Rule 60(b)(2) or (3) requests within the mandate.
+
+**Treatment of earlier authority:** *Monsanto* requires separate equitable necessity after vacatur. *City and County of San Francisco v. Trump* confines relief to the injury requiring protection.
+
+For *Department of Commerce v. New York*, No. 18-966, June 27, 2019, see Federal Courts: Justiciability for the States’ injury and Constitutional Structure for the power to ask about citizenship.
 
 ### Coastal permits and Administrative Procedure Act review
 
@@ -359,6 +430,37 @@ For the permitting authority and new-source standard, see [Environmental Law](..
 **Operative remedy or transition:** The Court reversed withholding under Exemption 2 and remanded for determination of the preserved § 552(b)(7)(F) claim. The mandate leaves the extent of disclosure for the lower court after that determination.
 
 **Treatment of earlier authority:** *Center for National Security Studies v. Department of Justice* permits evidence supporting a defined category and protection of sensitive submissions. *Department of Justice v. Landano* places the burden of justification and segregation on the agency.
+
+#### Food Marketing Institute v. Argus Leader Media — confidential store receipts
+
+**Docket or dockets:** No. 18-481.
+**Decided:** June 24, 2019.
+
+##### Must the agency prove likely substantial competitive harm to withhold confidential commercial information?
+
+**Holding:** Exemption 4 of the Freedom of Information Act protects commercial or financial information obtained from a person that is privileged or confidential. It imposes no requirement of probable substantial competitive harm. The agency must justify withholding on independent judicial review under 5 U.S.C. §552(a)(4)(B) and disclose reasonably segregable nonexempt material.
+
+**Proposition-level authority:** Part II of Justice Kagan’s opinion, unanimous.
+
+**Material application:** The Court accepted under clear-error review the finding that competitors would improve their estimates only marginally and substantial harm was unproved. Section 6 of the FOIA Improvement Act of 2016 leaves the February 1, 2011 request outside the later foreseeable-harm provision.
+
+**Treatment of earlier authority:** The competitive-harm requirement of *National Parks & Conservation Association v. Morton* cannot govern §552(b)(4).
+
+##### When does the treatment of the store totals establish confidentiality without further proof of business injury?
+
+**Holding:** Commercial or financial information obtained from a person is confidential when its owner customarily and actually keeps it private and provides it under a government assurance of confidentiality. The agency must prove the character, source and handling of the information. No separate business injury is required. Exemption 4 permits withholding without itself forbidding voluntary disclosure.
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, joined by Chief Justice Stone-Zsela, Thomas, Roberts, Kruger and Gorsuch.
+
+**Material application:** The stores restricted access to annual nutrition benefit redemptions for 2005 through 2010 and the Department consistently promised confidentiality. The figures reflected individual retailers’ transactions despite the public source of the benefits. Releasing names and addresses did not disclose the amounts.
+
+**Limits and questions not reached:** An agency promise alone cannot protect public information. Whether private handling suffices without an assurance remains open.
+
+**Operative remedy or transition:** The Court reversed the Eighth Circuit and remanded to lift the order compelling release of the totals and provide for disclosure of any remaining reasonably segregable nonexempt material. The August 29, 2018 stay expires when the Court sends down its judgment.
+
+**Treatment of earlier authority:** *Milner* gives each exemption its statutory scope. *FCC v. AT&T* distinguishes commercial confidentiality from personal privacy.
+
+For *Food Marketing Institute v. Argus Leader Media*, No. 18-481, June 24, 2019, see Federal Courts: Justiciability for the Institute’s right to appeal alone.
 
 #### United States Department of State v. Ray, 502 U.S. 164 (1991)
 
@@ -1301,6 +1403,37 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 - SEC v. Chenery Corp., 332 U.S. 194 — lawful adjudication and the agency’s actual stated ground matter; a court cannot supply a different administrative decision.
 - Good Samaritan Hospital v. Shalala — reasoned implementation remains subject to governing methods and legal limits.
 
+### Medicare rulemaking for a missing payment criterion
+
+#### Azar v. Allina Health Services — promulgation and public comment
+
+**Docket or dockets:** No. 17-1484.
+**Decided:** June 3, 2019.
+
+For expedited judicial review through the Provider Reimbursement Review Board in *Azar v. Allina Health Services*, No. 17-1484, June 3, 2019, see Federal Courts.
+
+##### When does Medicare require a regulation even for a policy described as interpretive?
+
+**Holding:** Under 42 U.S.C. §1395hh(a)(1)–(2), except for a national coverage determination, any rule, requirement or policy statement establishing or changing a substantive legal standard governing benefit scope, payment for services or eligibility to furnish or receive covered services or benefits must be promulgated by regulation before taking effect. A general criterion filling a gap in initial payment standards qualifies even if characterized as interpretation.
+
+**Proposition-level authority:** Part II of Justice Gorsuch’s opinion, joined by Stone-Zsela, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Express inclusion of policy statements reaches beyond disguised legislative rules. Section 1395hh(e)(1) recognizes substantive changes to interpretations and policies in addressing retroactivity. Contractors may still perform calculations under an existing standard.
+
+**Treatment of earlier authority:** *Perez* protects genuine interpretations and revisions under the Administrative Procedure Act. *Guernsey Memorial Hospital* involved an accounting explanation under existing reasonable-cost regulations. Neither overrides Medicare’s independent command.
+
+##### Could the Secretary put the fiscal 2012 treatment of Part C days into effect by posting payment fractions?
+
+**Holding:** Section 1395hh(b) ordinarily requires publication of a proposed regulation in the Federal Register and at least 60 days for public comment. Posting a table without those steps could not supply the missing general choice to count Part C days in the fiscal 2012 Medicare fraction.
+
+**Proposition-level authority:** Part III of Justice Gorsuch’s opinion, joined by Stone-Zsela, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The 2004 inclusion provision had been vacated because it did not follow logically from the proposal. The 2013 rule began with fiscal 2014. The June 2014 posting bound contractors to fractions that generally reduced these hospitals’ disproportionate-share adjustments. Later review of individual amounts left that general choice intact.
+
+**Limits and questions not reached:** The exceptions in §1395hh(b)(2) apply if a statute specifically allows an interim final rule or shorter comment period, if a statute requires implementation in fewer than 150 days after enactment, or if the Secretary finds good cause under 5 U.S.C. §553(b)(B) and briefly explains in the rule why public procedure would be impracticable, unnecessary or contrary to the public interest. None applied. Neither §553(b)(A)’s interpretive exemption nor §553(a)(2)’s benefits provision displaces Medicare procedure. No majority decided whether the posting itself implemented the defective 2004 provision under §1395hh(a)(4), which treats a provision outside the logical outgrowth of a proposal or interim final rule as proposed pending further opportunity for comment and republication as final. Paragraph (a)(2) sufficed. The proper substantive treatment of Part C days and the separate arbitrary-and-capricious claim lay outside the grant.
+
+**Operative remedy or transition:** The Court affirmed the D.C. Circuit’s reversal of summary judgment for the Secretary, 8–1. Resolve the remaining preserved issues and redetermine the hospitals’ fiscal 2012 payments through provider review without treating the posting as controlling.
+
 ### Revision of interpretive rules and the duty to explain a change
 
 #### Perez v. Mortgage Bankers Association, 575 U.S. 92 (2015) — agency procedure
@@ -1560,6 +1693,41 @@ For geographic coverage, civil enforcement and review of the permit denial, see 
 **Treatment of earlier authority:** Auer requires a court to establish each condition before giving an interpretation controlling weight. Under Skidmore, an interpretation’s reasoning, thoroughness and consistency determine its persuasive force. Christopher requires attention to regulatory text, established practice and fair warning.
 
 For the other questions in this decision, see [citizen-suit jurisdiction](../HOLDINGS.md#may-a-district-court-decide-a-citizen-suit-that-turns-on-the-meaning-of-an-existing-discharge-requirement), [continuing controversy](../HOLDINGS.md#does-a-prospective-amendment-moot-a-citizen-suit-seeking-repair-of-injuries-from-past-discharges), and [former industrial-stormwater rule](../HOLDINGS.md#did-runoff-channeled-from-two-ordinary-forest-haul-roads-require-industrial-stormwater-permits-under-the-former-rule).
+
+#### Kisor v. Wilkie
+
+**Docket or dockets:** No. 18-15.
+**Decided:** June 26, 2019.
+
+##### When must a court accept an agency’s reading of its own regulation even if the court would choose differently?
+
+**Holding:** Under Article III and 5 U.S.C. §706 a court must give a reasonable agency choice controlling effect if, and only if, the court independently establishes five conditions. Genuine uncertainty must remain after examining text, context, history, purpose and applicable rules of construction. Congress must actually entrust that choice to the agency. The position must be the responsible agency’s authoritative view. It must accord with the regulation, statute and binding judicial constructions. It must reflect fair, considered and adequately explained judgment without unfair surprise. An agency changing course must acknowledge and explain a material change and address serious reliance and contrary factual premises when relevant.
+
+**Proposition-level authority:** Justice Breyer’s opinion, joined throughout by Ginsburg, Roberts, Sotomayor, Kagan and Kruger. These six control all three questions. Chief Justice Stone-Zsela, Thomas and Gorsuch concurred in the judgment only.
+
+**Limits and questions not reached:** Two plausible readings do not exhaust construction. Neither ambiguity nor authorship proves delegation. Expertise bears on delegation and the adequacy of the explanation without replacing any condition or adding another.
+
+**Treatment of earlier authority:** The Court retains *Auer*, Part III, and *Seminole Rock* as limited by *Auer*. *Decker* requires independent construction first. *Wisconsin Central* requires an actual grant and exercise of discretion. *Christopher* protects fair notice while allowing explained changes.
+
+##### How must the agency exercise the entrusted choice, and what weight remains when a condition fails?
+
+**Holding:** The agency must exercise the delegated choice by lawful means, which can include authorized adjudication. A brief may communicate an authoritatively adopted position. Advocacy or a justification supplied after the event cannot create one. If control fails, the view earns only the persuasive weight of its care, reasoning, consistency and experience.
+
+**Proposition-level authority:** Part II of Justice Breyer’s opinion for the same six Justices.
+
+**Treatment of earlier authority:** Under *Perez*, the ordinary exemption for interpretive rules from §553 notice and comment permits revised explanations without authorizing new law or evasion of required procedure. *PDR Network* requires attention to the instrument’s legal effect. *Skidmore* measures persuasion.
+
+##### Did the Federal Circuit establish the authority of the Board’s reading of 38 C.F.R. §3.156(c)(1)?
+
+**Holding:** The Federal Circuit could not accept a plausible reading of relevance merely because the parties disagreed. It had to exhaust construction and establish the other conditions, including why a Board disposition ordinarily lacking precedential effect under §20.1303 expressed the Department’s authoritative position. The Secretary’s defense in court could not supply that showing.
+
+**Proposition-level authority:** Part III of Justice Breyer’s opinion for the same six Justices. All nine voted to vacate and remand.
+
+**Material application:** Later service records corroborated combat. The Board regarded the event as undisputed and the records as immaterial to the missing diagnosis. The grant excluded whether corroboration of an element other than the ground of denial makes the records relevant.
+
+**Operative remedy or transition:** The Federal Circuit must reconsider the competing readings within 38 U.S.C. §7292, examining regulatory history and applicable veterans’ benefits principles. It must separate the §3.156(c)(1) reconsideration trigger from whether the award rested at least partly on the records and the effective date permitted by §3.156(c)(3). Factual or medical determinations return through the veterans’ review process. The award effective June 5, 2006 stands.
+
+**Treatment of earlier authority:** *Brown v. Gardner* supplies the veteran-protective principle to the extent applicable to remaining doubt.
 
 ### Labor Department interpretations of the dealership exemption
 
@@ -1835,6 +2003,35 @@ See also [division of capacity, dates and assurances](../HOLDINGS.md#allocation-
 **Treatment of earlier authority:** Franklin permits review of a completed subordinate-agency determination despite a later governmental step; its reserved presidential-status question is not decided.
 
 For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Federal Courts, “Standing to challenge a biological consultation constraint,” and Environmental Law, “Endangered Species Act citizen-suit channels,” for the separate constitutional and citizen-suit holdings.
+
+### Review of a refusal to exclude land from a critical habitat designation
+
+#### Weyerhaeuser Co. v. United States Fish and Wildlife Service — administrative review and relief
+
+**Docket or dockets:** No. 17-71.
+**Decided:** November 27, 2018.
+
+##### May the owners obtain review of the decision to retain Unit 1 after consideration of impacts?
+
+**Holding:** The final rule fixed the boundaries and imposed legal consequences under §7, satisfying 5 U.S.C. §704 independently of any estimate of future loss. Section 702 allows the owners to seek relief other than money damages for economic interests within the designation provision’s protection. The citizen suit under 16 U.S.C. §1540(g)(1)(C) reaches failure to consider impacts as required but affords no adequate remedy for unlawful exercise of discretion after consideration.
+
+**Proposition-level authority:** Justice Kagan’s opinion for all eight participants. Gorsuch took no part.
+
+**Treatment of earlier authority:** *Bennett v. Spear* governs finality, the distinct citizen-suit channels and the difference between mandatory consideration and discretionary exclusion.
+
+##### What can a reviewing court require of the Secretary under §4(b)(2)?
+
+**Holding:** The refusal to exclude land is reviewable under 5 U.S.C. §706(2)(A). The Secretary must consider economic, national security and other relevant impacts of designating the particular area. If exclusion’s benefits outweigh inclusion’s, the Secretary may exclude the area unless the Secretary determines from the best scientific and commercial data available that omission will cause extinction. That finding forbids exclusion.
+
+**Proposition-level authority:** Justice Kagan’s opinion for all eight participants. Gorsuch took no part.
+
+**Limits and questions not reached:** Courts examine authority, required and forbidden considerations and the rationality of the contemporaneous explanation. The Secretary weighs the lawful factors. A court may set aside arbitrary or unlawful retention without assigning its own value to conservation. The upper estimate of $33.9 million over twenty years was contingent. The preserved challenge concerned the treatment of potential costs and conservation benefits, leaving the report’s methodology outside review.
+
+**Operative remedy or transition:** Vacate the Fifth Circuit judgment on both issues and remand with the designation in place. The owners must show error on the whole existing record. Review habitat, essentiality and other preserved designation objections first. If the designation survives, review the preserved objections to retention. Respect reasonable scientific and policy judgments within statutory bounds. If review discloses unlawful action, give appropriate relief as to Unit 1, accounting for severability and justified remedial discretion, and return the matter to the Service.
+
+**Treatment of earlier authority:** *Lincoln v. Vigil* protects allocation of an unrestricted lump sum where Congress supplied no meaningful standard. Section 4(b)(2) supplies standards here, so §701(a)(2) does not bar review.
+
+For standing in *Weyerhaeuser Co. v. United States Fish and Wildlife Service*, No. 17-71, November 27, 2018, see Federal Courts: Justiciability. For habitat and essentiality, see Environmental Law.
 
 ### Timing of agency record completion in the DACA rescission litigation
 
@@ -2160,6 +2357,33 @@ The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distin
 
 **Treatment of earlier authority:** *Irwin*’s rebuttable tolling presumption for civil suits against the Government supplies no additional extension in these administrative provider appeals.
 
+### Park and boating authority over the Nation River
+
+#### Sturgeon v. Frost — geographic reach of ordinary park authority
+
+**Docket or dockets:** No. 17-949, Ninth Circuit No. 13-36165.
+**Decided:** March 26, 2019.
+
+For enforcement of the mandate in *Sturgeon v. Frost*, No. 17-949, March 26, 2019, see Federal Courts. For protection of the reserved supply see Property and Economic Rights.
+
+##### What property inside an Alaska park boundary is subject to rules resting on park status?
+
+**Holding:** Under §§102(1)–(3) and 103(c) of the Alaska National Interest Lands Conservation Act only public lands within the boundary belong to the unit. Even a national regulation expressly reaching other property applies by virtue of park status only to the included land, water or interest to which the United States holds title after December 2, 1980.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Limits and questions not reached:** Exclusions cover lands tentatively approved or validly selected under the Statehood Act, other lands federally confirmed or granted to or validly selected for Alaska as Territory or State, lands under §19(b) of the Alaska Native Claims Settlement Act and unconveyed Native Corporation selections under that Act unless relinquished or invalidated. Property conveyed at any time to Alaska, a Native Corporation or a private person remains protected from regulations resting solely on that public-land status. On a willing owner’s offer the Secretary may acquire property as authorized by law and administer it within the unit.
+
+**Treatment of earlier authority:** *Sturgeon v. Frost*, No. 14-1209, March 22, 2016, requires identification of the particular federal interest. The exterior line of Yukon-Charley Rivers National Preserve gives no title to the entire reach.
+
+##### Does federal navigation jurisdiction authorize the Service to prohibit passage?
+
+**Holding:** Even on waters subject to federal navigation jurisdiction, 54 U.S.C. §100751(b) requires a connection to waters within the National Park System as defined for Alaska by §103(c). Boating rules must complement and remain consistent with Coast Guard authority. This grant cannot support the hovercraft prohibition here. Independently applicable navigation laws remain effective.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Treatment of earlier authority:** *City of Arlington* requires independent determination of the power Congress entrusted to the Service. The 2016 *Sturgeon* mandate forecloses reliance on the extent of Congress’s own commerce power to dispense with the statutory condition.
+
 ### Reach of national park regulations within mapped Alaska units
 
 #### Sturgeon v. Frost — inclusion in the park system and the boating regulation
@@ -2386,6 +2610,27 @@ For Article III, the jury right and cancellation of both claims in *Oil States E
 **Treatment of earlier authority:** *Cuozzo* bars an ordinary challenge to the initial showing even on final appeal. The work needed to cure a distinct final defect does not turn its review into reconsideration of that showing.
 
 For the claims requiring decision and the scope of remand in *SAS Institute Inc. v. Iancu*, No. 16-969, April 24, 2018, see Business and Commercial Law.
+
+### Review of the Patent Trial and Appeal Board’s authority to cancel claims
+
+#### Return Mail, Inc. v. United States Postal Service — review of final cancellation
+
+**Docket or dockets:** No. 17-1594.
+**Decided:** June 10, 2019.
+
+For consideration of the granted ground in *Return Mail, Inc. v. United States Postal Service*, No. 17-1594, June 10, 2019, see Federal Courts. For federal eligibility to petition and the remedy see Business and Commercial Law.
+
+##### May the owner challenge the sole petitioner’s statutory capacity on appeal from final cancellation?
+
+**Holding:** On appeal under 35 U.S.C. §§328–329 from covered business method review, §324(e) does not prevent a court from deciding independently whether Congress excluded the sole petitioner’s entire class if that exclusion would defeat the Board’s authority to cancel claims even accepting the preliminary patent showing in full.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** Setting aside cancellation of six claims would redress Return Mail’s concrete injury. No showing of unpatentability could supply statutory authority to adjudicate at the instance of an excluded class.
+
+**Limits and questions not reached:** Relabeling an objection to timeliness, the initial showing or the merits as one of capacity does not open this route.
+
+**Treatment of earlier authority:** *Cuozzo* still bars ordinary challenges to the showing for institution, even on final appeal. *SAS Institute* permits review of an independent final duty. *Oil States* preserved a constitutional objection to final authority. This statutory question calls for independent review under *City of Arlington*.
 
 ### Judicial review of institution and cancellation in inter partes review
 
@@ -2850,6 +3095,29 @@ For this decision of February 27, 2001, Nos. 99-1257 and 99-1426, Environmental 
 
 - Bennett v. Spear: applies completed decisionmaking and legal consequences to the binding implementation-framework choice; no universal sanction prerequisite is added.
 - Ohio Forestry Association v. Sierra Club: distinguishes the deferred, fact-dependent logging-plan challenge; its limited ripeness holding does not bar this completed legal determination.
+
+### Review and relief for agency instructions on proof of risk in family sponsorship
+
+#### Bakran v. Secretary, United States Department of Homeland Security — conditions of review and relief
+
+**Docket or dockets:** Third Circuit No. 16-3440.
+**Decided:** May 28, 2019.
+
+For the statutory bar on review of individual risk and its limits for binding instructions in *Bakran v. Secretary, United States Department of Homeland Security*, Third Circuit No. 16-3440, May 28, 2019, see Immigration.
+
+##### When can a sponsor obtain review of a general instruction and a new decision?
+
+**Holding:** The sponsor must establish injury, causation and redressability for each instruction and remedy, and satisfy the Administrative Procedure Act’s conditions for review. Lawful reconsideration may be ordered only for a reviewable defect that affected the disposition, leaving risk and the petition’s ultimate merits to the Secretary.
+
+**Proposition-level authority:** Part III of Justice Kagan’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kruger. Thomas and Gorsuch joined on the premise that the claims may proceed.
+
+**Material application:** At summary judgment Bakran must offer specific evidence, with reasonable inferences in his favor, that each constraint impaired his opportunity and that lifting it alone or with the other would likely restore a real opportunity despite independent obstacles. Federal jurisdiction arises under 28 U.S.C. §1331. Under 5 U.S.C. §§701–704 examine the interest asserted, statutory restrictions, law governing the action and any adequate alternative judicial remedy. Determine whether the agency completed its decision and imposed legal consequences in practice, including the shift from headquarters concurrence to the concurrence of two supervisors. Influence, expected results and finality of the individual denial alone do not suffice.
+
+**Limits and questions not reached:** Enforce exhaustion required by statute or by an agency rule that requires further appeal and suspends operation pending appeal. For any reviewable claim, examine rulemaking authority and mandatory procedure, distinguishing genuine interpretation, general policy and internal procedure exempt under §553(b)(A) from a substantive requirement. Respect independent statutory duties and apply §706’s prejudicial-error rule.
+
+**Operative remedy or transition:** On remand the Third Circuit must examine each instruction, obtaining the administrative record and further findings in the District Court as needed. If standing fails for any claim, dismiss that claim without prejudice. Confine review to the preserved authority and procedure objections and direct any relief to the responsible officers. Bakran abandoned the arbitrary-and-capricious, procedural due process and ex post facto theories on appeal.
+
+**Treatment of earlier authority:** *Lujan* sets the stage-specific proof requirement. *Allen v. Milas* supports redress through reconsideration despite ultimate discretion, while its consular restriction concerns overseas refusals. *Patchak* preserves statutory limits on §702’s immunity waiver for qualifying nonmonetary relief. *Bennett* and *Hawkes* require completion and legal consequences. *United States v. Texas* distinguishes final adoption from binding effect. *Perez* preserves the interpretive exemption subject to independent procedure statutes.
 
 ### Interpretation of payroll-tax regulations
 
@@ -3440,6 +3708,45 @@ See Civil Rights on [equal protection in survivor-benefit eligibility](../HOLDIN
 - Brown v. Gardner (December 12, 1994), Christensen v. Harris County (May 1, 2000), and United States v. Mead Corp. (June 18, 2001): preserved at their actual limits on administrative interpretation; no general conclusive-deference rule is created.
 - United States v. Chemical Foundation, 272 U.S. 1 (1926): regularity does not establish that a particular predicate or collateral-review formula is valid.
 
+### Vocational job estimates and refusal to produce data in disability proceedings
+
+#### Biestek v. Berryhill
+
+**Docket or dockets:** No. 17-1184, Sixth Circuit No. 17-1459.
+**Decided:** April 1, 2019.
+
+##### What finding must the Commissioner support at step five?
+
+**Holding:** The Commissioner must establish that other work the claimant can perform with the relevant limitations exists in significant numbers in the national economy. Under 42 U.S.C. §405(g) the court interprets the law independently and sustains the finding if the whole record, including contrary evidence, contains relevant proof a reasonable mind could accept as adequate. The absence of a competing count leaves the Commissioner’s burden intact.
+
+**Proposition-level authority:** Part I of Justice Thomas’s opinion, joined by Stone-Zsela, Breyer, Roberts, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Barnhart v. Thomas* permits decision at step four on capacity for qualifying past work without national availability. *Allentown Mack* and *Schering-Plough* require whole-record review while respecting supported factual choices without retrying credibility.
+
+##### Can vocational testimony alone suffice after the expert refuses to provide the underlying data?
+
+**Holding:** Yes, unless the refusal in context leaves the material estimate without a basis a reasonable mind could accept. Weigh what the expert explains, the reason for withholding data, the actual opportunity to test the account and the remaining evidence. No universal requirement of documents or corroboration applies.
+
+**Proposition-level authority:** Part II of Justice Thomas’s opinion, joined by Stone-Zsela, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Explanation of sources, sampling and extrapolation may permit meaningful testing without the files. Access may instead prove essential to detecting errors. Credentials alone cannot sustain a disputed figure lacking adequate explanation and independent support. Confidentiality may explain withholding without establishing accuracy.
+
+**Treatment of earlier authority:** *Consolidated Edison* requires rational probative force despite the flexible reception of evidence under §405(b)(1). *Richardson v. Perales* makes the available means of testing proof material. There the claimant left a subpoena procedure unused.
+
+##### Did rejecting automatic insufficiency dispose of the challenge presented?
+
+**Holding:** Yes. Biestek sought a new benefits determination solely because the expert withheld data. The Court could reject his categorical argument without deciding whether this testimony supported the job estimates on this record.
+
+**Proposition-level authority:** Part III of Justice Thomas’s opinion, joined by Stone-Zsela, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** The expert cited government data and private surveys in estimating 240,000 bench-assembler and 120,000 sorter jobs nationally. She invoked client confidentiality. The judge declined to order production even after counsel proposed redaction. Counsel’s failure to pursue the figures further established neither waiver nor meaningful access.
+
+**Limits and questions not reached:** The grant excluded the actual sufficiency of these estimates apart from the proposed rule and any independent procedural or constitutional right to production or subpoena.
+
+**Operative remedy or transition:** Affirm the Sixth Circuit, 6–3. No new determination is required for October 28, 2009 through May 3, 2013. The award beginning May 4, 2013 stands.
+
+**Treatment of earlier authority:** *Sims* concerns omission from an Appeals Council request, while Biestek objected at the hearing. *Allentown Mack* reached the standard actually applied because the question presented there included it.
+
 ### Disability duration and initial entitlement
 
 #### Barnhart v. Walton, 535 U.S. 212
@@ -3652,6 +3959,25 @@ For [the family-specific group and motive inquiries](../HOLDINGS.md#what-the-boa
 **Treatment of earlier authority:** *Aguirre-Aguirre* and *Eurodif* recognize the agency’s choice within a statutory delegation, while *Carcieri* requires courts to enforce meaning Congress has fixed. *Chenery* forecloses affirmance on a ground first offered in litigation. *Ventura* and *Gonzales v. Thomas* require ordinary remand for unresolved agency work affecting refugee status.
 
 For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, see [Immigration](../HOLDINGS.md#does-fedorenko-require-the-board-to-disregard-coercion-when-applying-the-inas-persecutor-bar).
+
+### Board authority over coercion under the material-support bar
+
+#### Hernandez v. Sessions — interpretation and agency grounds
+
+**Docket or dockets:** Second Circuit No. 16-2323.
+**Decided:** March 26, 2019.
+
+For the scope of judicial review in *Hernandez v. Sessions*, Second Circuit No. 16-2323, March 26, 2019, see Federal Courts. For asylum eligibility, process and disposition see Immigration.
+
+##### Could the Board create a mandatory exception or did further agency work remain?
+
+**Holding:** Courts independently determine the scope of delegated choice, whether the agency used an authorized means, followed required procedures and gave adequate reasons. A reasonable choice lawfully made within that authority governs. Neither silence about coercion nor a precedential Board opinion empowers the Board to create a mandatory exception where Congress provided discretionary exemption.
+
+**Proposition-level authority:** Justice Roberts’s unanimous opinion.
+
+**Material application:** In *Matter of M-H-Z-* the Board itself addressed compelled support, the separate involuntary membership exception and the statutory exemption. Those grounds persuade on independent examination and complete the mandated inquiry. Ambiguity alone supplies no authority.
+
+**Treatment of earlier authority:** *Mead* requires authority to act with legal force and actual exercise of it. *Brand X* and *City of Arlington* require independent examination of the delegation and its boundaries. *Fedorenko* construed the Displaced Persons Act. *Negusie* required the Board to address coercion under the distinct persecutor provision and supplied no material-support defense. The Board’s own reasoning meets *Chenery* and leaves no material work requiring ordinary remand under *Ventura*.
 
 ### Agency scheduling practice and statutory service of hearing notice
 
@@ -3978,6 +4304,35 @@ Paragraph (6) separately permits therapeutic-class quantity or refill limits nec
 **Limits and questions not reached:** The separate direct-majority statutory holdings above remain controlling at their stated scopes. No operational savings, successful safeguards or dispositive agency approval of Maine Rx is established. The underlying action receives ordinary further proceedings with the existing injunction dissolved.
 
 For the prospective judicial route, see Federal Courts: Immunities and Remedies; for the two Commerce Clause questions, see Constitutional Structure, Walsh, May 19, 2003, No. 01-188.
+
+### Emergency department screening and improper motive
+
+#### Elmhirst v. McLaren Northern Michigan — the screening duty
+
+**Docket or dockets:** Sixth Circuit No. 17-1949, petition No. 18-132.
+**Decided:** March 4, 2019.
+
+For the pleading, proof and relief required in the hospital action in *Elmhirst v. McLaren Northern Michigan*, Sixth Circuit No. 17-1949, petition No. 18-132, March 4, 2019, see Federal Courts: Immunities and Remedies.
+
+##### Must the patient show why the hospital denied appropriate screening?
+
+**Holding:** When a person comes to a participating hospital’s emergency department and examination or treatment of a medical condition is requested for that person, 42 U.S.C. §1395dd(a) requires an appropriate examination for an emergency medical condition within the department’s capability, including routinely available ancillary services, regardless of Medicare eligibility. Improper motive need be neither pleaded nor proved. It can help show that the hospital withheld screening but cannot itself establish breach.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion for a unanimous Court.
+
+**Material application:** Section 1395dd(h) separately forbids delaying required screening or further examination and treatment to inquire about payment or insurance. Subsection (a) governs the examination even when the reason for an omission is unknown.
+
+**Treatment of earlier authority:** The Court extends the reasoning of *Roberts v. Galen of Virginia* from stabilization to the screening question it reserved and rejects *Cleland*’s improper-motive requirement.
+
+##### What distinguishes inadequate screening from a missed diagnosis?
+
+**Holding:** The examination must genuinely seek to identify an emergency. The hospital can violate §1395dd(a) by withholding its usual screening for materially similar histories and symptoms or departing materially from that practice without a clinical or capability difference explaining the departure. Uniformly nominal examinations are insufficient. An internal deviation, a negligent clinical choice or a missed diagnosis alone does not establish a violation.
+
+**Proposition-level authority:** Justice Gorsuch’s unanimous opinion.
+
+**Material application:** Compare presentations at the time of examination. For the condition at issue, under §1395dd(e)(1)(A) acute symptoms, including severe pain, must be severe enough that lack of immediate care could reasonably be expected to place health in serious jeopardy, seriously impair bodily functions or cause serious dysfunction of an organ or body part. A genuine examination need not exhaust every available test.
+
+**Treatment of earlier authority:** *In re Baby K* distinguishes screening from stabilization and preserves state and local requirements except to the extent of direct conflict under §1395dd(f). *Harry* and *Bryant* require actual detection for stabilization. Screening must precede that determination.
 
 ### Detected emergency conditions and the inpatient stabilization endpoint
 
@@ -4681,6 +5036,27 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** The federal timing rule leaves the siting decision with local authorities. The grant did not place the lengths of the periods independently in issue or encompass any particular permit. The judicial remedy for delay and the specific FCC remedy for radio-frequency-emissions disputes allocate enforcement without withdrawing the FCC’s authority over the federal timing standard.
 
 **Treatment of earlier authority:** *AT&T v. Iowa Utilities Board* recognizes the reach of §201(b) over federal statutory duties while preserving decisions assigned elsewhere. *City of Rancho Palos Verdes v. Abrams* identifies the expedited judicial remedy for an aggrieved applicant.
+
+### Legal force of an interpretation in a final Commission order
+
+#### PDR Network, LLC v. Carlton & Harris Chiropractic, Inc. — force of the free-offer interpretation
+
+**Docket or dockets:** No. 17-1705.
+**Decided:** June 20, 2019.
+
+##### Does exclusive appellate review make the Federal Communications Commission’s statutory interpretation binding in a private fax suit?
+
+**Holding:** The Hobbs Act reserves review of a covered final order’s validity to the courts of appeals. That reservation cannot give a statutory explanation the force of law. The court must identify the choice Congress delegated, its limits, the means authorized to make the choice binding and whether the Commission used that power. A lawful, reasonable exercise of delegated authority governs. An explanation of existing law receives the weight its reasoning, thoroughness, experience and consistency warrant in the court’s independent construction.
+
+**Proposition-level authority:** Justice Kagan’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kruger. Thomas and Gorsuch joined only the judgment.
+
+**Material application:** The Fourth Circuit required acceptance of paragraph 52 of the 2006 order without comparing its terms, function, asserted authority and procedure with the Telephone Consumer Protection Act’s definition of unsolicited advertisement, fax prohibition and implementing power in 47 U.S.C. §§227(a)(5), (b)(1)(C) and (b)(2). Formal procedure alone cannot establish binding force. Neither uniformity nor forfeiture of an objection to review of the order can supply delegated power.
+
+**Limits and questions not reached:** The Court assumed coverage of the order. It left classification of paragraph 52 to the Fourth Circuit. The reach of its free-offer language fell outside the grant.
+
+**Treatment of earlier authority:** *City of Arlington* governs independent identification of delegated power and means. *Mead* requires its exercise. *Brand X* requires the court competent to review legality to test statutory bounds, procedure and reasoned decisionmaking. *Perez* distinguishes prescription from explanation. *Christensen* and *Mead* govern persuasive weight.
+
+For the availability of a defense challenging validity in *PDR Network v. Carlton & Harris Chiropractic*, No. 17-1705, June 20, 2019, see Federal Courts.
 
 ### Delegated authority and review of federal voter registration instructions
 

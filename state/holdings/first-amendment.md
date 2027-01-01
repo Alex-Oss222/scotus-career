@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## First Amendment
 
@@ -2583,6 +2583,35 @@ The commerce and federalism holding is under Constitutional Structure, American 
 
 No earlier decision is overruled. The separate opinions' broader grounds do not independently alter controlling law.
 
+### Attribution of exclusions from public-access cable channels
+
+#### Manhattan Community Access Corp. v. Halleck
+
+**Docket or dockets:** No. 17-1702.
+**Decided:** June 17, 2019.
+
+##### When is a private channel operator’s restriction on speech governmental action?
+
+**Holding:** Operating a public-access channel alone does not make the operator a state actor. When government secures and retains enforceable control of capacity dedicated to public expression and entrusts access decisions to a private administrator, restrictions exercising that power constitute governmental action under the First and Fourteenth Amendments and 42 U.S.C. §1983, even without an official direction to exclude anyone.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion, joined by Chief Justice Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Public availability, designation, regulation or permission alone does not establish attribution. An abuse of the entrusted authority still exercises it. Exclusion from a facility falls within this rule only insofar as it exercises power over channel access.
+
+**Treatment of earlier authority:** *Doe v. Rosenberg* and *American Manufacturers* preserve private choice despite regulation or permission. *Brentwood* retains actual official governance as a separate ground. *Venetian Casino* shows that enforceable public use can survive private title. Its traditional-forum conclusion remains specific to the public route. *First Unitarian Church* looks to retained authority. *Denver Area* supplies no general classification of public-access channels.
+
+##### Did the producers plausibly connect their suspensions to power entrusted by New York City?
+
+**Holding:** On independent review under Civil Rule 12(b)(6), the complaint plausibly showed a retained public right and exercise of the delegated power by Manhattan Neighborhood Network and the three employees alleged to have enforced the exclusions. Municipal control of the board or daily operations was unnecessary on that ground.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for the same six Justices.
+
+**Material application:** Dedicated franchise capacity, selection by the borough president, a nondiscriminatory access agreement and first-come use supported an inference that the City could insist on continued public access and replace the administrator. The alleged suspensions exercised the delegated admission power.
+
+**Operative remedy or transition:** The Court affirmed reinstatement against the operator and three employees 6–3 and remanded. The City’s dismissal stands. Determine enforceable rights and each defendant’s exercise of authority. If attribution is proved, decide forum character and scope, reasons and constitutionality, individual and organizational responsibility, defenses and relief. Independent state claims fell outside review.
+
+**Treatment of earlier authority:** *Twombly* requires facts and reasonable inferences supporting a plausible claim.
+
 ### Commercial speech and alcohol-price advertising
 
 #### 44 Liquormart, Inc. v. Rhode Island, 517 U.S. 484
@@ -3959,6 +3988,57 @@ Related questions in Ino Ino, Inc. v. City of Bellevue, 1998-09-28, dockets 97-8
 - **Crawford-El v. Britton:** Ordinary direct and circumstantial motive proof governs without a special quantum; its separate conduct-date immunity defense is not adjudicated here.
 - **Mt. Healthy City School District Board of Education v. Doyle:** Its motivating-factor inquiry and defendant’s preponderance same-decision defense apply; possible lawful reasons are not proof of that defense.
 
+### Retaliatory arrest by individual officers with probable cause
+
+#### Nieves v. Bartlett
+
+**Docket or dockets:** No. 17-1174.
+**Decided:** May 28, 2019.
+
+##### Does objective authority to arrest settle a claim of punishment for speech?
+
+**Holding:** Probable cause is evidence of why the officer acted and supplies no absolute bar to a First Amendment retaliation claim under 42 U.S.C. §1983. The plaintiff must connect the reprisal to each officer personally.
+
+**Proposition-level authority:** Part I of Justice Ginsburg’s opinion, joined by Stone-Zsela, Breyer, Sotomayor, Kruger and Gorsuch.
+
+**Material application:** The Court accepts probable cause for harassment for purposes of the question presented. A reasonable belief in probable cause addressed immunity on the separate false-arrest claim.
+
+**Treatment of earlier authority:** *Devenpeck* permits reliance on an alternative offense supported by facts known at arrest. That objective inquiry leaves actual purpose open. *Reichle* establishes immunity on its facts without a common general merits rule.
+
+##### What must each side prove when an officer decides to arrest?
+
+**Holding:** The plaintiff need neither plead nor prove absence of probable cause. The plaintiff must prove by a preponderance protected activity, the officer’s personal responsibility, conduct that would deter a person of ordinary firmness in the circumstances and a substantial or motivating role for the protected activity. The officer prevails by proving by a preponderance that lawful reasons would have produced the same action without the protected activity.
+
+**Proposition-level authority:** Part II of Justice Ginsburg’s opinion, joined by Stone-Zsela, Breyer, Sotomayor and Kruger.
+
+**Material application:** Actual silence is unnecessary. Direct or circumstantial proof suffices. More favorable treatment of similarly situated people can support the claim but is optional. An officer may act on danger or obstruction disclosed by speech. Probable cause may weigh heavily against retaliatory purpose and for the same-decision defense.
+
+**Treatment of earlier authority:** *Bennett* extends to a discretionary arrest supported by probable cause. *Mt. Healthy* places the same-decision burden on the officer. *Hartman* requires actual inducement when an independent prosecutor intervenes and imposes no separate requirement of lack of probable cause. *Lozman* governs municipal reprisal and left the individual decision open. Neither *Whren* on traffic stops nor *Armstrong* on selective-prosecution discovery requires comparators. *Crawford-El* permits management of pleading and discovery without heightened proof of motive.
+
+##### Could probable cause alone sustain judgment for Nieves?
+
+**Holding:** Refusing a voluntary conversation and asking to be left alone can be protected. Probable cause alone could not defeat the claim that Nieves arrested Bartlett for that refusal. Resistance after the decision cannot explain its making.
+
+**Proposition-level authority:** Part III of Justice Ginsburg’s opinion for the same five Justices. Gorsuch joined the judgment on this claim, 6–3.
+
+**Material application:** The alleged remark after handcuffing could connect Nieves’s decision to the earlier refusal. The intervening encounter with Weight could independently explain the arrest. The recording showed movements without conclusively settling their significance or the remark. Bartlett’s injury could explain slow compliance.
+
+**Operative remedy or transition:** Affirm reinstatement and remand for ordinary causation and proof. Other sufficiency grounds lie outside the grant. Respect preservation, including the dispute over whether the officers asserted immunity for retaliation. Assess any available immunity under 2014 law.
+
+**Treatment of earlier authority:** *Tolan* requires crediting competent favorable proof and reasonable inferences on independent summary-judgment review. *Scott* allows a reliable recording to displace only an account it conclusively contradicts.
+
+##### Could a jury find Weight personally responsible for retaliation?
+
+**Holding:** No reasonable jury could infer Weight’s retaliatory purpose from Nieves’s remark or from the sequence of Bartlett’s criticism, Weight’s push and his assistance in the arrest. Participation without evidence of personal reprisal is insufficient even under ordinary causation.
+
+**Proposition-level authority:** Part IV of Justice Ginsburg’s opinion, joined by Thomas, Breyer, Roberts and Kagan, 5–4. Only Ginsburg and Breyer joined both Parts II and IV.
+
+**Material application:** Nothing connected Weight to the earlier exchange or knowledge of it. Even assuming protection for the criticism of Weight’s questioning of a teenager and crediting Bartlett’s description of the noise and movement, the dispute over the need to intervene did not show punishment for criticism. The challenge to the inference restoring both claims and the distinct encounters presented at argument permitted separate review.
+
+**Operative remedy or transition:** Reverse as to Weight and direct restoration of summary judgment for him. The judgments for both officers on false arrest, excessive force and malicious prosecution stand.
+
+**Treatment of earlier authority:** *Bennett* requires personal retaliation. *Emmons* requires participation and *Keates* ties responsibility to the particular violation.
+
 ### Municipal procurement of arrest for earlier speech and petitioning
 
 #### Lozman v. City of Riviera Beach — First Amendment retaliation
@@ -3979,6 +4059,8 @@ For attribution and actual causation in *Lozman v. City of Riviera Beach*, No. 1
 **Limits and questions not reached:** This municipal claim for reprisal against earlier activity does not present the liability of an officer acting independently in response to speech during an encounter.
 
 **Treatment of earlier authority:** *Bennett v. Hendrix* supplies objective deterrence and the motivating-factor inquiry. *Reichle* settled the agents’ immunity. Neither ground includes the other under *Marks*. A lack of fair warning can protect an agent even without a rational assessment of danger. A rational protective choice can occur after clear notice. No general retaliation rule follows. *Wesby* addresses objective authority to arrest for unlawful entry and the officers’ immunity.
+
+**Later-authority backlinks:** *Nieves v. Bartlett*, No. 17-1174, May 28, 2019, resolves the separate question of an individual officer’s own arrest decision. The municipal attribution requirement remains in force.
 
 ##### How does probable cause bear on the City’s defense?
 
@@ -4026,9 +4108,13 @@ For the officers’ defense, see [conduct-date fair warning](../HOLDINGS.md#whet
 
 **Proposition-level authority:** Stevens’s opinion, unanimous.
 
+**Current-force modification:** *Nieves* extends ordinary proof of direct retaliation to an officer’s discretionary arrest supported by probable cause. Probable cause bears on motive and the same-decision defense. The claimant need neither establish its absence nor identify another person who escaped arrest.
+
 **Material application:** Targeted surveillance, baseless stops and citations, misuse of official information and intimidation could cumulatively deter an ordinarily firm referendum supporter even if that particular voter continued to contribute and vote. Each officer’s responsibility remains to be proved.
 
 **Treatment of earlier authority:** *Laird v. Tatum* distinguishes subjective apprehension from concrete and targeted burdens. *Perry v. Sindermann* and *Mt. Healthy* prohibit penalties for protected speech, subject to the latter’s same-decision defense. *Crawford-El v. Britton* permits ordinary proof of retaliatory motive. *Hartman v. Moore* addresses the distinct causal role of an independent prosecutor.
+
+**Later-authority backlinks:** *Nieves v. Bartlett*, No. 17-1174, May 28, 2019, Parts I and II on discretionary arrest.
 
 ### Selective arts grants and facial constitutional review
 
@@ -5140,6 +5226,44 @@ See Federal Courts: Justiciability on [standing to challenge the patrol memorial
 
 See Federal Courts: Immunities and Remedies on [selection of effective relief](../HOLDINGS.md#how-must-the-district-court-choose-relief-for-the-federal-presentation-at-mount-soledad).
 
+### Official adoption and maintenance of a cross as a war memorial
+
+#### American Legion v. American Humanist Association / Maryland-National Capital Park and Planning Commission v. American Humanist Association — the Bladensburg Peace Cross
+
+**Docket or dockets:** Nos. 17-1717 and 18-18.
+**Decided:** June 20, 2019.
+**Companion or consolidated matters:** The Legion and the Commission sought the same relief from one judgment. The Court decided both cases in one opinion.
+
+##### How does the Establishment Clause distinguish historical preservation from collective religious identification?
+
+**Holding:** Government may preserve and explain a historic religious object but may not present one faith’s dominant emblem as the common symbol of everyone’s service. Challengers must establish official presentation and religious identification from design, setting, purpose, history and actual use. Age informs present function without creating a presumption or shifting the burden. Neither shape nor a civic purpose alone resolves the question.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** The Commission acquired the site for traffic safety and chose to keep the memorial’s arrangement intact. Private origins did not make its monument a forum for independent speakers. The public body can adopt a symbol for the group without displaying an agency badge or compelling any religious participation.
+
+**Treatment of earlier authority:** Under *Agostini*, precedents governing the particular act control. *Lemon* bears on relevant purpose, effects and entanglement without imposing a sequence or fallback test. *Town of Greece* concerns legislative openings. *Summum* attributes the selected and controlled monument to government, unlike the private speech in *Pinette*. *Robinson* independently bars a permanent religious badge of civil authority. *Van Orden* and *McCreary County* use history to distinguish explanation from current adoption.
+
+##### Does routine public maintenance independently establish excessive entanglement in No. 17-1717?
+
+**Holding:** Physical upkeep unconnected with administration of religion supplies no independent entanglement ground. Expenditures and control may identify and sustain the public presentation.
+
+**Proposition-level authority:** Part III of Justice Sotomayor’s opinion, unanimous.
+
+**Material application:** Repairs required no supervision of worship, choice of doctrine or sharing of governmental power with a religious body.
+
+##### Does the Commission present the Bladensburg cross as the emblem of all 49 local war dead?
+
+**Holding:** The Commission violates the Establishment Clause by using this single Christian cross to represent the service of all 49 people honored at Bladensburg. The challengers need not prove any soldier’s religion or any purpose to exclude.
+
+**Proposition-level authority:** Part IV of Justice Sotomayor’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Kagan and Kruger.
+
+**Material application:** The cross itself forms the 32-foot monument. The plaque and Legion emblem are difficult to see at the intersection, and smaller, distant memorials do little to alter its appearance. Even read in full, the names identify the group represented by one cross. The shared origin of names and design, 1925 dedication and civic ceremonies give the memorial historical meaning without ending that identification.
+
+**Treatment of earlier authority:** *Utah Highway Patrol* directs attention to actual visibility and distinguishes private individual choices from official use for all. *Mount Soledad* governs the whole memorial even where the tribute and cross originated together.
+
+For *American Legion* and *Maryland-National Capital Park and Planning Commission v. American Humanist Association*, Nos. 17-1717 and 18-18, June 20, 2019, see Federal Courts: Justiciability for standing to challenge the display and seek review and Federal Courts: Immunities and Remedies for effective relief.
+
 ### University scholarship and approval of public equipment use
 
 #### Urofsky v. Gilmore
@@ -5498,6 +5622,8 @@ See [injury from exclusion and the effect of the Governor’s directive](../HOLD
 
 **Proposition-level authority:** Part II of Justice Roberts’s opinion, unanimous.
 
+**Current-force modification:** *Morris County* extends equal consideration to independently secular preservation work in buildings still used for worship. Payment may be denied for actual financing of worship, including inseparable costs, or for failure to substantiate eligibility, secular use, attributable costs or effective controls.
+
 **Material application:** The proposed recycled-tire surface served safety and recycling purposes. Improving church property and saving the Church money did not establish a devotional purchase. Even assuming a compelling interest in preventing such financing, the exclusion swept too broadly. Missouri could verify eligible costs, inspect installation and enforce lawful use restrictions. Its no-aid provision did not show those measures inadequate. Neither separate incorporation nor a universal audit was essential.
 
 **Limits and questions not reached:** Equal eligibility gave the Church no right to a 2012 award. Free exercise supplied the relief sought without an independent equal protection decision. Allegations of selective awards in the proposed amendment lay outside the operative complaint.
@@ -5505,6 +5631,42 @@ See [injury from exclusion and the effect of the Governor’s directive](../HOLD
 **Operative remedy or transition:** The Court reversed the affirmance of dismissal of the Free Exercise claim and remanded. The denial of leave to amend falls insofar as it depended on dismissal. Determine whether a declaration suffices or the Church establishes the need for a prospective injunction against the Director, considering present practice, likely irreparable injury, adequacy of legal remedies, relative hardships and the public interest. Confine relief to removing the affiliation barrier to this applicant’s equal consideration.
 
 **Treatment of earlier authority:** *Lukumi* requires strict scrutiny of an express religious disability. *Columbia Union College* requires a fair opportunity to establish eligibility for controlled payment for separable secular work. *American Atheists* permits such reimbursement for a secular fixture on religious property. *Locke* permits withholding public financing for devotional ministry training on grounds that do not reach this improvement.
+
+**Later-authority backlinks:** *Freedom From Religion Foundation v. Morris County Board of Chosen Freeholders*, Nos. 18-364 and 18-365, June 24, 2019, Parts II–III, eligibility for preservation grants.
+
+### Preservation grants for buildings in continuing religious use
+
+#### Freedom From Religion Foundation v. Morris County Board of Chosen Freeholders — secular preservation work
+
+**Docket or dockets:** Nos. 18-364 and 18-365, reviewing New Jersey No. A-71-16 (079277).
+**Decided:** June 24, 2019.
+**Companion or consolidated matters:** The County defendants and the applicant churches challenge the same restriction on future grants.
+
+##### May a State exclude every repair to a building still used for worship?
+
+**Holding:** Where comparable secular work qualifies for preservation grants, continued worship in the building cannot by itself exclude an otherwise qualified applicant. The Free Exercise Clause protects the opportunity to establish a distinct secular function and effective limits on payment. That express religious disability must be narrowly tailored to a compelling interest. The State may exclude costs that finance worship or cannot be separated from it.
+
+**Proposition-level authority:** Part II of Justice Thomas’s opinion, unanimous in both cases.
+
+**Material application:** Even assuming a compelling interest in avoiding public financing of worship, a complete exclusion reaches secular tasks fully protected by inspection and enforceable controls. Exterior glazing may preserve a historic window without paying to restore its devotional image. A saving to the owner does not erase that distinction.
+
+**Treatment of earlier authority:** *Lukumi* supplies strict scrutiny. *Trinity Lutheran* extends to equal consideration for secular preservation work. *American Atheists* distinguishes independent protection from devotional expenditure. *Locke* preserves the specific latitude to exclude training for devotional ministry. *American Legion* addressed official display of a public monument.
+
+##### What must an applicant prove before public payment, and what relief follows?
+
+**Holding:** The applicant must establish ordinary eligibility, an independently secular task, the costs attributable to that task and compliance with enforceable restrictions that confine public funds to it in practice. The County may deny an unsubstantiated request. While the program continues, the applicant is entitled to equal consideration and any benefit due under lawful criteria.
+
+**Proposition-level authority:** Part III of Justice Thomas’s opinion, unanimous in both cases.
+
+**Material application:** Neither the stipulated worship use nor the preservation label resolves each project. Some applications sought to sustain services. Separate invoices cannot divide inseparable costs. Matching, condition, education and tourism requirements bear on actual access. Public access, easements, inspection and accounting can verify secular use but cannot make a devotional purchase secular.
+
+**Limits and questions not reached:** The State may change or end the program evenhandedly. Equal consideration guarantees no award. The grant did not reach an independent Establishment Clause claim.
+
+**Operative remedy or transition:** The Court vacated the prospective judgment on both petitions only insofar as it foreclosed consideration of verifiable secular work. The Supreme Court of New Jersey must recast the relief and may take evidence or direct findings on access, controls and funded tasks. Missing findings preclude reinstating summary judgment for the County and churches. Completed awards and the stipulations stand.
+
+**Treatment of earlier authority:** Under *Trinity Lutheran*, ordinary controls can suffice without separate incorporation or a universal audit.
+
+For *Freedom From Religion Foundation v. Morris County Board of Chosen Freeholders*, Nos. 18-364 and 18-365, June 24, 2019, see Federal Courts for review of the federal defense and each group’s stake.
 
 ### Official religious assurances in science instruction
 
@@ -7030,6 +7192,51 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 
 FERPA coverage and disclosure permissions are under Civil Rights, this case, decided April 29, 2003, judgment below 294 F.3d 797.
 
+### Confidential reporting of major charitable contributions
+
+#### Citizens United v. Schneiderman
+
+**Docket or dockets:** Second Circuit No. 16-3310.
+**Decided:** March 19, 2019.
+
+##### What must a State show to require confidential identification of a charity’s major donors?
+
+**Holding:** The continuing filing obligation presents a live controversy. Even confidential identification to officials can deter association through a charity. A confidential filing duty imposed on soliciting charities regardless of their message receives exacting scrutiny under the First and Fourteenth Amendments. The State must show a substantial relation between the particular information it seeks and a sufficiently important interest. Its justification must match the actual burden even if the charity shows no exceptional risk.
+
+**Proposition-level authority:** Justice Breyer’s Part I, joined by all nine on the common inquiry.
+
+**Treatment of earlier authority:** *NAACP v. Alabama* recognizes the danger to association in compelled identification. *Doe v. Reed* extends to confidential charity reports. *Citizens United v. Federal Election Commission* distinguishes reporting from restraints on financing speech. The electoral interest in informing voters cannot justify this demand. *McIntyre* concerned a content-based requirement to identify the author on political leaflets.
+
+##### When does a charity qualify for particular protection?
+
+**Holding:** A reasonable probability of threats, harassment or reprisals from identification, or another concrete associational burden disproportionate to the public benefit, can warrant protection. Weigh the remaining enforcement interest and tailor relief to the people and information affected. Experience with similarly situated people or facts supporting an inference of official misuse or insecure handling can suffice before any leak or retaliation occurs. Ordinary criticism alone falls short.
+
+**Proposition-level authority:** Justice Breyer’s Part II, unanimous.
+
+**Material application:** On independent review of dismissal, the alleged controversy and official hostility supplied no factual connection to retaliation through these lists. The bare assertion of earlier publication gave no basis to infer exposure. Even allowing for deterrence, the allegations showed no exceptional loss of support or comparable burden.
+
+**Treatment of earlier authority:** *Doe* supplies both grounds for relief. *Twombly* and *Iqbal* require fair notice and facts supporting a reasonable inference of entitlement, without proof, probable success or exclusion of competing lawful explanations. Courts must consider the allegations together and cannot resolve genuine factual disputes over safeguards or justification against the claimant at dismissal.
+
+##### Is the filing requirement substantially overbroad?
+
+**Holding:** Facial relief requires unconstitutional applications to protected association substantial in relation to the rule’s legitimate reach. Risks peculiar to some donors call for individual consideration. The allegations fail to show substantial excess measured against the legitimate use of major gift information to check charities’ dealings.
+
+**Proposition-level authority:** Justice Breyer’s Part III, unanimous.
+
+##### May New York require these organizations to file Schedule B annually?
+
+**Holding:** New York’s interest in detecting fraud and self-dealing justifies obtaining major donors’ names, addresses and gift amounts each year for confidential regulatory use on the facts pleaded. The State need show neither prior suspicion nor selection of the least restrictive investigative method.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, joined by Stone-Zsela, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Comparing annual gifts with payments to insiders or compensation based on inflated gifts in kind can reveal the first reason to investigate. Totals omit those connections and targeted demands may come too late. Existing federal filing and legal restrictions on circulation reduce the added burden.
+
+**Limits and questions not reached:** Public distribution, actual insecure handling and selective retaliation remain outside this decision. The grant excludes notice, prior restraint, preemption and due process.
+
+**Operative remedy or transition:** Affirm the Second Circuit within the grant, 9–0 each on overbreadth and special protection and 7–2 on ordinary application. The donor claims remain dismissed. The mandate also leaves the separate due process count dismissed with prejudice on the merits. New York may enforce the filing duty against Citizens United and Citizens United Foundation.
+
+**Treatment of earlier authority:** *Madigan v. Telemarketing Associates* still requires proof of intentional, materially false representations in context and the other elements of the claim and remedy. Investigative authority leaves that burden intact. High costs or silence about fee percentages alone do not establish fraud.
+
 ### Charitable solicitation and deception
 
 #### Illinois ex rel. Madigan v. Telemarketing Associates, Inc., 538 U.S. 600 — charitable solicitation and deception
@@ -7548,6 +7755,49 @@ See [the scope of review and the exception for the statutory defense](../HOLDING
 **Limits and questions not reached:** *Central Hudson* supplies the commercial standard. *Fox* requires reasonable fit without demanding the least restrictive means. *Sorrell* requires attention to the uses left open. The Court did not classify trademarks generally as commercial speech.
 
 **Operative remedy or transition:** The Court unanimously affirmed the Federal Circuit’s vacatur and remand. Sever only disparagement. The Trademark Trial and Appeal Board must reconsider the application under neutral source-identification requirements and any other surviving criteria. Registration is not automatic.
+
+### Viewpoint conditions on registration of immoral or scandalous trademarks
+
+#### Iancu v. Brunetti — refusal and severance under the Lanham Act
+
+**Docket or dockets:** No. 18-302.
+**Decided:** June 24, 2019.
+
+##### Does the availability of private use allow the Government to deny registration because of viewpoint?
+
+**Holding:** The First Amendment protects the applicant’s own expression against a viewpoint-based denial of trademark registration even in commercial use. The applicant need not first establish every other qualification to challenge the exclusion. Registration itself still depends on satisfying the remaining lawful criteria.
+
+**Proposition-level authority:** Part II of Justice Ginsburg’s opinion, unanimous.
+
+**Material application:** At Door 0 of the Constitutional Foundation and Justification Test, identify the protection invoked, the exact condition and its required justification. Applicants choose, pay for and use their marks. The Office confers legal status on competing messages. Continued private use leaves a real loss of statutory protections that setting aside the condition can redress. Offense at a view cannot justify that burden.
+
+**Treatment of earlier authority:** *Walker* looks to choice, control and public attribution. *Tam* governs private marks without a new cause of action, burden, level of scrutiny or classification of all marks as commercial speech. *Finley* involved nonconclusive considerations in competitive arts funding and *Ysursa* a neutral limit on payroll assistance.
+
+##### May §2(a) exclude matter judged immoral?
+
+**Holding:** The exclusion of immoral matter in 15 U.S.C. §1052(a) facially discriminates by viewpoint and must be severed. The Office likewise may not apply the combined terms to reject ideas offensive to prevailing moral views.
+
+**Proposition-level authority:** Part III of Justice Ginsburg’s opinion, unanimous.
+
+**Material application:** Conformity to accepted values favors one side of a dispute even if the standard covers every subject. The criterion itself established the defect without proof of an accepted counterpart to Brunetti’s mark.
+
+**Treatment of earlier authority:** *Walker* and *Tam* dispense with an opposing example. *Tam*’s severance of disparagement and its independent commercial-speech ground remain effective.
+
+##### Can the exclusion of scandalous matter survive as a restriction on expressive manner alone?
+
+**Holding:** Scandalous matter independently reaches offensive ideas as well as offensive forms and likewise discriminates by viewpoint on its face. Neither statutory term can fairly be confined to manner alone. Sever both terms together and leave independent lawful requirements in force.
+
+**Proposition-level authority:** Part IV of Justice Ginsburg’s opinion, joined by Chief Justice Stone-Zsela, Thomas, Kagan, Kruger and Gorsuch.
+
+**Material application:** Congress used “or” to make each term an independent ground. It gave no direction to confine the second to form. The text supplies no selection or threshold of vulgarity, lewdness or profanity and no limit to legal obscenity. The finding of vulgarity neither establishes obscenity nor supplies an independent ground for refusal.
+
+**Limits and questions not reached:** A separately enacted restriction confined to manner or unprotected obscenity would require its own examination.
+
+**Operative remedy or transition:** Affirm the Federal Circuit’s reversal of the refusal. Return the application for FUCT to the Office for neutral source-identification review and application of the other surviving criteria without either exclusion, 6–2–1.
+
+**Treatment of earlier authority:** *Tam* requires removal of the viewpoint condition even though some refusals might concern vocabulary alone.
+
+For the scope of facial review in *Iancu v. Brunetti*, No. 18-302, June 24, 2019, see Federal Courts.
 
 ### Subject restrictions on questions and entries in clinical care
 
@@ -8600,6 +8850,53 @@ See also [personal standing after a challenged legislative district assignment (
 **Material application:** The voters with a continuing stake showed no material penalty on recruitment, canvassing, endorsement, voting or association across district lines. The Court affirmed rejection of this claim even though the equal-protection claim required further factfinding.
 
 **Treatment of earlier authority:** *Bennett v. Hendrix* supplies the ordinary-firmness measure. *Mt. Healthy City School District Board of Education v. Doyle* permits the government to prove an independent lawful reason sufficient to produce the same action.
+
+### Retaliation through congressional district assignments
+
+#### Rucho v. Common Cause and Lamone v. Benisek — retaliation by district assignment
+
+**Docket or dockets:** Nos. 18-422 and 18-726.
+**Decided:** June 27, 2019.
+
+##### When does assigning voters to a district penalize protected political work?
+
+**Holding:** A voter must prove by a preponderance protected political activity or affiliation, an assignment materially interfering with that exercise or that would deter a person of ordinary firmness, and the activity or affiliation as a substantial or motivating factor in imposing that burden. The State defeats liability by proving by a preponderance that independent lawful reasons would have produced the same assignment.
+
+**Proposition-level authority:** Justice Ginsburg’s Part IV A, unanimous in both appeals.
+
+**Limits and questions not reached:** Knowledge alone cannot show reprisal. Changing the audience or electoral prospects alone is insufficient. Actual cessation, electoral defeat, loss of a particular representative and a second official act are unnecessary. One assignment can establish both constitutional injuries on distinct proof.
+
+**Treatment of earlier authority:** *Kidd* recognizes the assignment itself as a possible penalty. *Bennett v. Hendrix* supplies objective deterrence. *Mt. Healthy* supplies the defense, unaffected here by *Nieves*.
+
+##### Which North Carolina speech claims survive?
+
+**Holding:** Even proved electoral impairment alone cannot support a statewide declaration of interference with expression or association. For broader relief an organization must show a concrete obstruction to its own work caused by the lines and likely to be relieved, or identify an injured member for each challenge, show germaneness and establish that neither claim nor relief requires individual participation.
+
+**Proposition-level authority:** All nine vacate the statewide declaration. All eight Associate Justices join Justice Ginsburg’s Part IV B directing judgment for officials on changed audience or prospects alone wherever standing exists. Ginsburg, Breyer, Sotomayor, Kagan and Kruger join Part IV C directing the independent organizing inquiry, 5–3–1.
+
+**Operative remedy or transition:** Examine timely evidence on preserved claims, affected operations and effective relief. Neither statewide membership nor the need to replace a plan supplies standing. Dismiss unsupported claims without prejudice. Apply the retaliation rule and defense where standing exists and match any remedy to proved injury.
+
+**Treatment of earlier authority:** *Alabama Legislative Black Caucus* requires member injury at the level of the actual claim. *Gill* permits findings on timely evidence without supplying a missing member after trial.
+
+##### Did either side establish entitlement to judgment without trial in Maryland?
+
+**Holding:** Rule 56 requires independent consideration of each motion with supported facts and reasonable inferences favoring its opponent, even if the judges would try the dispute. The transfers and firsthand organizing burdens permit a finding of retaliation. Geographic priorities, registration and participation evidence and continued activity permit contrary inferences on burden and cause.
+
+**Proposition-level authority:** Justice Ginsburg’s Part VI B, unanimous.
+
+**Material application:** Equalization required a net departure of about 10,186 residents. Roughly 360,000 moved out and 350,000 in. The district lost about 66,000 registered Republicans and gained about 24,000 registered Democrats on net. The Chesapeake Bay boundary, adjoining adjustments and the I-270 corridor offered competing explanations. The scale supports purpose without resolving actual interference. Changed representation, audience or prospects alone fail.
+
+**Operative remedy or transition:** Vacate the voters’ summary judgment, preserve denial of Maryland’s cross-motion on independent retaliation and expedite trial of surviving disputed facts, 9–0.
+
+##### How must the panel handle the challenged evidence?
+
+**Holding:** Before relying on disputed proof under Rule 56 the court must resolve material preserved objections and identify an admissible use or an available admissible form. A report’s effect on an organizer cannot establish its truth. Assess timeliness, permissible use and fair opportunity to answer the late finance evidence.
+
+**Proposition-level authority:** Justice Ginsburg’s Part VI C, unanimous.
+
+**Material application:** Primary participation and committee receipts in three retained counties cannot alone isolate boundary effects or represent the changed electorate. Even crediting the disputed evidence, the voters cannot prevail without trial. Even excluding it, Maryland faces triable firsthand evidence.
+
+For *Rucho v. Common Cause*, No. 18-422, and *Lamone v. Benisek*, No. 18-726, June 27, 2019, see Federal Courts: Justiciability for direct review and each voter’s standing, Election Law for North Carolina’s equal protection and Article I claims, and Federal Courts: Immunities and Remedies for replacement lines and election timing.
 
 ### Legislative conflict-of-interest rules governing votes and participation
 

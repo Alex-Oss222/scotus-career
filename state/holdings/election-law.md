@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2017
-**Processed through:** June 28, 2018, after all 85 completed OT2017 Court events.
-**Edition:** December 31, 2026
+**Last completed October Term:** 2018
+**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Edition:** January 1, 2027
 
 ## Election Law
 
@@ -2696,6 +2696,67 @@ For the effect of compelled registration on mootness, see [Federal Courts: Justi
 
 **Treatment of earlier authority:** Buckley v. Valeo supplies the disclosure standard and protection for donors facing reprisals. Citizens United v. FEC permits justified source disclosure for voluntarily financed advocacy, including the records and recurring reports needed here. North Carolina Right to Life v. Bartlett protects groups whose issue advocacy has only incidental electoral effects. Doe v. Reed preserves tailored relief for concrete associational injury.
 
+### Statewide allocation of direct school-board elections
+
+#### Quinn v. State of Illinois
+
+**Docket or dockets:** Seventh Circuit No. 17-1565.
+**Decided:** March 19, 2019.
+
+##### May the voters enforce §2 against Illinois on the direct-ballot claim?
+
+**Holding:** Congress’s Fifteenth Amendment enforcement power permits enforcement of §2 of the Voting Rights Act against Illinois. On independent review of dismissal under Rules 8 and 12(b)(6), well-pleaded facts and reasonable favorable inferences must give fair notice and support a reasonable inference of liability. Conclusions cannot fill a gap, but evidence, probable success and exclusion of every innocent explanation are unnecessary.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I-A, unanimous.
+
+**Limits and questions not reached:** Review reaches only Count III’s direct school-board ballot claim. The separate claim of lost nominating and confirmation influence and its preservation, constitutional and intentional-discrimination claims and the mayoral election lie outside review.
+
+**Treatment of earlier authority:** *Mixon* separates §2 enforcement from immunity on other claims. *Twombly* and *Iqbal* require facts connecting each defendant to the asserted wrong.
+
+##### Which defendant can redress denial of a direct vote?
+
+**Holding:** Standing for prospective relief requires personal injury fairly traceable to each defendant and redressable by effective relief against that defendant. The registered voters’ lack of a direct vote for their own board is traceable to Illinois’s choice under 105 ILCS 5/34-3 and redressable against Illinois. The complaint identifies no power of the Chicago Board to determine its selection, conduct elections or provide the ballot. The voters therefore lack standing against the Board.
+
+**Proposition-level authority:** Justice Sotomayor’s Parts I-B and I-C, joined by Thomas, Ginsburg, Breyer, Roberts, Kagan, Kruger and Gorsuch.
+
+**Material application:** School closures concern how the Board exercises its powers after selection. They cannot make the Board responsible for the State’s selection rule.
+
+**Operative remedy or transition:** Vacate the dismissal with prejudice against the Board on this claim, 8–1, and require dismissal without prejudice for want of standing. Independent dispositions, including dismissal of the separate §1983 claim against the Board, stand.
+
+##### May voters compare their appointed board with elected boards elsewhere in the State?
+
+**Holding:** A State’s geographic distribution of direct ballots for comparable public school boards can itself be a voting practice under 52 U.S.C. §10301 even without a former local election. The alternative must have independent legal and practical roots, fit the governmental task and be justified apart from anticipated racial results.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, joined by Ginsburg, Breyer, Kagan and Kruger.
+
+**Material application:** Alleged direct elections in the other 858 Illinois districts for the same basic function supply a workable comparison at pleading. Actual differences in powers, educational needs, institutions and local conditions may defeat it. The elected mayor’s appointment remains genuine appointment. Uniform local exclusion and indirect electoral influence do not resolve the statewide comparison.
+
+**Limits and questions not reached:** Section 2 confers no general entitlement to elect every public body.
+
+**Treatment of earlier authority:** *Holder* supplies the independent comparison requirement. *Mixon*’s former lawful local election remains an available comparison without being exclusive. *Presley*’s distinction under §5 between voting and redistribution of official duties leaves this ballot question within independent §2 analysis.
+
+##### What must each group show, and do the existing allegations suffice?
+
+**Holding:** For each protected group plaintiffs must prove by a preponderance under the totality of circumstances that eligible voters have less practical opportunity than other members of the electorate to participate and elect representatives of their choice and that the challenged practice materially interacts with conditions produced by discrimination to cause that inequality on account of race. The complaint supports that inference for both Black and Latino voters.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Ginsburg, Breyer, Kagan and Kruger.
+
+**Material application:** The allegations concern both groups. They describe residential concentration, school segregation, polarized politics and an effort to shield the wealth of largely white property owners from a board accountable to a majority-minority electorate. The turnout allegations concern Black voters. Removing council representatives’ nomination role and City Council confirmation after increased minority participation could help explain maintenance of the exception even though neither arrangement offered a direct election. School closures or alleged motive alone would not suffice.
+
+**Limits and questions not reached:** Resident figures offered on appeal are neither pleaded facts nor eligible-voter findings. Population shares and past discrimination alone cannot carry the burden. Consider competing explanations, institutional needs, other majority-minority districts with elections and actual mayoral and council voting opportunities. Intent and district-dilution prerequisites are unnecessary. Electoral success is one circumstance. Proportional representation is not guaranteed.
+
+**Treatment of earlier authority:** *Johnson v. Governor of Florida*, *Simmons* and *Husted* require material causation at the level of the challenged voting barrier. Unlike *Simmons*, this complaint supplies that connection without amendment.
+
+##### What relief may follow?
+
+**Holding:** Final relief requires proof of a violation and must fit the resulting inequality. Illinois must have a timely opportunity to select lawful, effective measures. Direct election or broader relief may be ordered only as necessary to cure the established injury.
+
+**Proposition-level authority:** Justice Sotomayor’s Part IV, joined by Ginsburg, Breyer, Kagan and Kruger.
+
+**Operative remedy or transition:** Vacate dismissal with prejudice against Illinois and remand through the Seventh Circuit, 5–4. Proceed on the existing complaint to determine actual comparability, each group’s opportunities and material causation. Identify implementing officials if liability is established. Appointments continue. Denial of preliminary relief as moot loses its basis only to the extent it depended on dismissal of this claim. Any renewed request requires its own showing.
+
+**Treatment of earlier authority:** *Holder* and *Husted* separate the comparison used to assess liability from the choice of remedy.
+
 ### Appointed school boards and withdrawal of existing elections
 
 #### Mixon v. Ohio
@@ -4712,7 +4773,11 @@ The comparator establishes factual capacity, impairment and causation within the
 
 **Proposition-level authority:** Part IV of Stone-Zsela's opinion, unanimous.
 
+**Current-force modification:** *Rucho* reaches the deliberate pursuit of a fixed seat allocation through assignments that violate equal protection. Where voters retain the legally effective choice, that conduct supplies no independent Article I violation. The personal equal protection claim remains available.
+
 **Treatment of earlier authority:** Cook v. Gralike's ballot-penalty holding, Reynolds and Gaffney do not create a proportional party-seat guarantee.
+
+**Later-authority backlinks:** *Rucho v. Common Cause*, No. 18-422, June 27, 2019, Part IV D, a fixed delegation objective implemented through discriminatory assignments.
 
 Vieth's justiciability and personal-standing holding, April 28, 2004, No. 02-1580, appears under Federal Courts: Justiciability; its operative remedial doctrine appears under Federal Courts: Immunities and Remedies.
 
@@ -4729,9 +4794,13 @@ Vieth's justiciability and personal-standing holding, April 28, 2004, No. 02-158
 
 **Proposition-level authority:** Kennedy’s Part I, joined by Stone-Zsela, Stevens, Ginsburg, Breyer, Roberts and Sotomayor. Scalia supplied the eighth vote for the judgment alone.
 
+**Current-force modification:** *Citizens United v. Schneiderman* extends this inquiry to confidential identification of major donors by soliciting charities regardless of message. The State must justify the information it requires for regulatory use in light of the actual associational burden.
+
 **Limits and questions not reached:** Risks peculiar to Referendum 71 could not sustain an injunction against public inspection of referendum petitions generally. The Court did not decide whether public interest in the identities of a measure’s supporters would independently justify disclosure.
 
 **Treatment of earlier authority:** *Buckley v. Valeo* supplies exacting scrutiny. *McIntyre v. Ohio Elections Commission* protected an anonymous leaflet whose author performed no official electoral act. *Buckley v. American Constitutional Law Foundation* addressed identifying a circulator while soliciting signatures. Neither decides public inspection of signatures after their submission for counting.
+
+**Later-authority backlinks:** *Citizens United v. Schneiderman*, Second Circuit No. 16-3310, March 19, 2019, Parts I and IV on confidential regulatory collection.
 
 ##### What showing can protect particular referendum signers from disclosure?
 
@@ -4739,11 +4808,15 @@ Vieth's justiciability and personal-standing holding, April 28, 2004, No. 02-158
 
 **Proposition-level authority:** Kennedy, Stevens, Ginsburg, Breyer, Roberts and Sotomayor adopted both grounds in Part II. Stone-Zsela joined the threats, harassment or reprisals ground.
 
+**Current-force modification:** *Citizens United v. Schneiderman* applies both grounds for protection to confidential charity reports. The burden can arise from official possession alone, without prior public exposure.
+
 **Limits and questions not reached:** The Court prescribed no particular interim safeguard or hearing procedure while the District Court considers a request for protection.
 
 **Operative remedy or transition:** The reversal of the general preliminary injunction on Count I was affirmed. Count II returned to the District Court for consideration of the evidence concerning Referendum 71. The judgment neither ordered release of those names nor granted protection to those signers.
 
 **Treatment of earlier authority:** *Buckley v. Valeo* permits relief for a demonstrated risk of reprisals. *Citizens United v. Federal Election Commission* recognizes both that protection and relief for a different concrete, disproportionate burden from public reporting.
+
+**Later-authority backlinks:** *Citizens United v. Schneiderman*, Second Circuit No. 16-3310, March 19, 2019, Part II on particular protection for donors.
 
 ### Mid-decade congressional redistricting and district-specific electoral opportunity
 
@@ -5626,11 +5699,15 @@ For construction, severability and the operative injunction in Anderson, Novembe
 
 **Proposition-level authority:** Part II of Souter's opinion, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Ginsburg and Breyer; seven direct votes.
 
+**Current-force modification:** In staggered at-large elections, *Ferguson-Florissant* makes clear that the opposing bloc need not come from a racial group exceeding half the voting-age population. The third condition turns on ordinary defeat under the actual voting rules. Alternative capacity, cohesion and unequal opportunity remain separate requirements.
+
 **Material application:** Proportionality is relevant but supplies neither a safe harbor nor a burden-shifting defense. Demonstrated crossover opportunity counts, and a district may afford opportunity to more than one group. Candidate race does not establish voter preference. Incumbency and unopposed elections may matter as supported special circumstances, but success cannot be discarded merely because the winning preferred candidate is white or an incumbent. The lower court erred in using a majority-only proportionality numerator and a presumption from the preliminary conditions.
 
 **Limits and questions not reached:** The functional-capacity route still requires lawful geography, population and dependable ability to elect; speculation, isolated success and influence alone are insufficient. The case satisfies the retained majority-district route. Distinct-minority-group coalition entitlement and the separate constitutional claims are not decided; no universal population denominator or classification method is prescribed.
 
 **Treatment of earlier authority:** Gingles supplies the causal conditions, subject to Valdespino's existing modification. De Grandy preserves independent totality and rejects maximization and geographic offsets. Valdespino's crossover route is preserved without extension. Martinez requires actual local nomination and election performance, distinct proof quantities and a supported improving alternative. Shaw's separate constitutional injury does not add a purpose requirement to this statutory results claim.
+
+**Later-authority backlinks:** *Missouri State Conference of the NAACP v. Ferguson-Florissant School District*, No. 18-592, June 26, 2019, Part III, electoral power of the opposing bloc.
 
 ##### Supported packing establishes the violation independently of the rejected numerical analysis
 
@@ -5643,6 +5720,57 @@ For construction, severability and the operative injunction in Anderson, Novembe
 **Treatment of earlier authority:** De Grandy bars aggregate opportunity from excusing proved local packing. Voinovich distinguishes unequal opportunity from a district's racial composition alone. Martinez supplies the comparison of actual local operation with the supported lawful alternative. Section 2 districting coverage remains governed by this line of authority.
 
 For the continuing-controversy and seventeen-district-remedy holdings in this case, March 22, 2005, lower-court No. 02-11190, see Federal Courts: Justiciability — A continuing districting injunction after legislative replacement, and Federal Courts: Immunities and Remedies — Relief for the seventeen-district packing violation.
+
+### Voting power in staggered at-large school board elections
+
+#### Missouri State Conference of the NAACP v. Ferguson-Florissant School District
+
+**Docket or dockets:** No. 18-592, Eighth Circuit No. 16-4511.
+**Decided:** June 26, 2019.
+
+##### Did the election dates end review, and did the population evidence establish an absolute majority?
+
+**Holding:** The District’s continuing obligation to conduct elections under an injunction keeps its challenge to the underlying liability live. The Court reviews the legal requirements independently and the trial findings for clear error.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous.
+
+**Material application:** The judge could credit the 2010 enumeration over a later sample estimating that Black residents made up 50.3 percent of the voting-age population. The finding that white residents of voting age outnumbered Black residents of voting age established neither a Black majority nor an absolute non-Hispanic white majority.
+
+**Limits and questions not reached:** The case leaves open the rights of a protected group shown to constitute an actual numerical majority.
+
+**Treatment of earlier authority:** *Black Political Task Force v. Galvin* permits review while the decree operates. Unlike the board in *Quinn v. State of Illinois*, this District can change the method of selection.
+
+##### How must voters prove an effective alternative to staggered at-large elections?
+
+**Holding:** Section 2 of the Voting Rights Act reaches restrictions on the use of votes across vacancies even when officials count every ballot accurately. Plaintiffs must prove by a preponderance that their group is politically cohesive and could elect its choices in a feasible, lawful, geographically compact district justified independently of the expected racial result. A numerical majority there suffices for capacity, as does rigorous local proof of dependable support from other voters enabling the single group to elect.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Kagan, Kruger and Gorsuch. These eight also join Parts III and IV.
+
+**Material application:** The judge could find cohesion and effective compact alternatives for electing the same school board. Mere influence, an isolated win or the incumbent’s race cannot establish electoral capacity.
+
+**Treatment of earlier authority:** *Holder v. Hall* and *Quinn* require a workable institutional comparison apart from statutory coverage. *Valdespino* and *Bartlett* preserve both ways of establishing capacity under *Thornburg v. Gingles*.
+
+##### Must the opposing bloc’s racial group exceed half the voting-age population?
+
+**Holding:** The third *Gingles* condition requires proof by a preponderance that the opposing racial bloc ordinarily votes together strongly enough to defeat the protected voters’ preferred candidates under the actual rules. The opposing population may fall below half. The court must identify preferences independently of candidate race and weigh victories, close losses and any demonstrated special circumstances.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III for the same eight Justices.
+
+**Material application:** Two or three of seven seats opened each April. Voters could use as many votes as vacancies but could give only one to a candidate. The highest vote totals won. A bloc could support an entire slate while others could not concentrate votes on one choice. All twelve contested elections from 2000 through 2015 together supported ordinary defeat despite successes and close contests.
+
+**Treatment of earlier authority:** *Gingles* and *Black Political Task Force* distinguish actual opposing voting power from capacity under alternative lines.
+
+##### Did those rules combine with local discrimination to impair equal opportunity?
+
+**Holding:** Plaintiffs must separately prove by a preponderance under all the circumstances that the practice materially interacts with local effects of discrimination to curtail eligible voters’ opportunity on account of race to participate and elect their choices. The preliminary conditions create no presumption. Discriminatory intent is unnecessary and low turnout alone is insufficient.
+
+**Proposition-level authority:** Justice Sotomayor’s Part IV for the same eight Justices.
+
+**Material application:** Local disparities in home ownership, evidence connecting statewide felony disenfranchisement rates to local convictions and actual returns supported the finding that unequal participation conditions and the election rules together impaired Black voters’ opportunity. State rates cannot establish local counts. Missing district registration and disqualification figures limited precision, but §2 does not require those particular statistics.
+
+**Operative remedy or transition:** Affirm the Eighth Circuit’s liability judgment, 8–1. The November 21, 2016 decree continues under District Court supervision, requiring voter education and a common cumulative ballot allowing all voters to concentrate votes. The District did not separately contest those remedial choices on appeal below, so their merits fell outside review.
+
+**Treatment of earlier authority:** *Quinn* requires a material causal connection. *Black Political Task Force* preserves independent proof of unequal opportunity. Under *Johnson v. De Grandy*, proportionality matters without guaranteeing compliance or entitling voters to proportional seats.
 
 ### Organizational electoral-payer identification and statutory reach
 
@@ -5974,6 +6102,73 @@ See also [statutory tribunal and direct review (Federal Courts)](../HOLDINGS.md#
 **Limits and questions not reached:** No liability or entitlement to a replacement plan was established. The judgments on the racial claims and dismissal of the separate First Amendment claim in amended Count V stand.
 
 **Treatment of earlier authority:** Martinez, League of United Latin American Citizens v. Perry and Kidd require an independently justified, feasible comparison. Perry allows an earlier configuration when population, geography and electoral performance support it. Tennant supplies the congressional population-equality constraint.
+
+### Personal electoral impairment and the North Carolina congressional plan
+
+#### Rucho v. Common Cause and Lamone v. Benisek — North Carolina’s congressional assignments
+
+**Docket or dockets:** Nos. 18-422 and 18-726. The equal protection and Article I questions concern No. 18-422.
+**Decided:** June 27, 2019.
+
+##### Can courts decide personal claims of partisan discrimination, and what must each side prove?
+
+**Holding:** A voter of either party may seek judicial relief under equal protection. The voter must prove by a preponderance an existing or demonstrably attainable practical ability under ordinary electoral conditions to organize, participate, nominate or elect alone or in lawful coalition, concrete material impairment, a substantial purpose to disadvantage the voter because of political affiliation or activity and a material contribution by the lines to that impairment. The State prevails if the voter fails on any element or the State proves by a preponderance that its actual independent lawful objectives would have produced materially the same assignments absent the prohibited purpose.
+
+**Proposition-level authority:** Justice Ginsburg’s Parts I C and II A, all except Thomas, 8–1.
+
+**Limits and questions not reached:** Neither predominant purpose, probable victory, defeat, exclusion, a fixed vote shift nor durable statewide control is required. A competitive district may still impair capacity. Awareness, incidental gain and an unrealized objective alone cannot establish liability. Genuine continuity may matter. Conceivable reasons, agreement between parties or incumbent protection through targeted impairment cannot excuse a violation.
+
+**Treatment of earlier authority:** *Baker* requires claim-specific review. *Bandemer*, *Vieth* and *Gill* sustain judicial enforcement of personal rights under the four elements and defense without prescribing a delegation. *Gaffney* protects genuine representative accommodations.
+
+##### How must proposed placements show the effect of a line?
+
+**Holding:** When the claim depends on other boundaries, follow the voter into a feasible lawful comparison justified independently of partisan gain. Include necessary neighboring changes and compare actual capacity on like terms. A local alternative suffices unless feasibility requires more. Review findings of purpose and conduct for clear error and constitutional sufficiency independently.
+
+**Proposition-level authority:** Justice Ginsburg’s Part II B, all except Thomas.
+
+**Material application:** Test population equality, geography, voting protections, genuine state priorities, pretext and uncertainty about candidates, preferences, turnout and election rules. No statistical method or number of maps is mandatory. North Carolina’s ten-to-three objective, precinct transfers and computer models of alternative maps supported targeting but could not alone establish personal loss. Plan 2-297 could illustrate feasible community preservation independently of its projected seven-to-six result.
+
+**Treatment of earlier authority:** *Kidd*, the Illinois *Committee for a Fair and Balanced Map* decision and *Gill* require practical voter-specific comparison. *Cooper v. Harris* supplies the review standard and left the 2016 assignments for independent examination.
+
+##### Which divisions established purposeful material impairment?
+
+**Holding:** The deliberate Greensboro split deprived Morgan and Walker of effective joint strength in Districts 6 and 13. Deliberate retention of the Asheville split similarly impaired Quinn and Byrd in 10 and 11. The State failed to prove independent reasons for materially the same lines.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III A, all except Thomas. Affirm liability in each district, 8–1.
+
+**Material application:** Directed movements, the defense expert’s confirmation and feasible alternatives tied both divisions to lost practical strength. The earlier intact electorate’s success in Asheville bore on present capacity in light of the evidence of feasible reunion.
+
+##### Did the Wake and Fayetteville divisions also establish liability?
+
+**Holding:** Selective division of Raleigh, Wake and Wilson impaired Berger’s practical capacity in District 2. Dividing Fayetteville and surrounding communities deprived Brewer in 8 and McNeill in 9 of the ability to contest one seat together. The partisan target substantially motivated each impairment, the lines materially contributed and the State failed to prove its defense.
+
+**Proposition-level authority:** Justice Ginsburg’s Parts III C–D, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger. Affirm liability in each district, 6–3.
+
+**Material application:** Same-election precinct comparisons, testimony, history and feasible alternatives connected selective cuts to Berger’s district-wide loss. The expert’s concession about one safe seat mattered because placements and alternatives showed how both voters could use shared support. *Vieth* protects both without requiring the cure to create two opportunities to win separate seats.
+
+##### Why must the panel reconsider liability in Districts 3 and 7?
+
+**Holding:** Returns and modeled estimates drawn from different electoral conditions cannot establish how much impairment the lines caused without comparable findings. Evidence of purposeful division warrants further examination.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III F, all except Thomas.
+
+**Operative remedy or transition:** Vacate liability and remand, 8–1. Under *Gill*, locate each voter under the alternatives, reconcile projections and compare coalition capacity and loss under like conditions. Decide purpose and causation separately and reach the defense if the voters establish all four elements.
+
+##### Why does District 5 fail on the merits?
+
+**Holding:** Freeman’s testimony and a feasible individual placement in Plan 2-297 establish injury and likely relief. The intact local communities and geographic explanation leave the statewide objective and preferable alternative insufficient to prove a substantial discriminatory purpose in this assignment.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III H, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger. Sustain standing and leave the rejection of liability in force, 6–3.
+
+##### Does implementing a fixed partisan allocation through discriminatory assignments independently violate Article I?
+
+**Holding:** Article I, §§2 and 4 supply no additional ground for invalidating these assignments even where pursuit of a fixed delegation caused proved equal protection violations. The objective directed the mapmakers, but drawing constituencies still regulated the manner of election. Voters retained the legally effective choice.
+
+**Proposition-level authority:** Justice Ginsburg’s Part IV D, joined by Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch. Thomas joins the judgment alone. Reverse the separate Article I declaration as to voters with standing, 8–1.
+
+**Treatment of earlier authority:** *Vieth* rejects an entitlement to proportional seats and *Martinez* rejects partisan predominance alone. These lines neither added a qualification through exclusion as in *Thornton* nor imposed an official ballot penalty as in *Cook v. Gralike*.
+
+For *Rucho v. Common Cause*, No. 18-422, and *Lamone v. Benisek*, No. 18-726, June 27, 2019, see Federal Courts: Justiciability for direct review and each voter’s standing, First Amendment for retaliation in both States and the Maryland evidence, and Federal Courts: Immunities and Remedies for replacement lines and election timing.
 
 ### A previous-year qualification deadline and a compulsory presidential-year party primary
 
