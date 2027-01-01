@@ -34,21 +34,21 @@ All rows have category MERITS. The event types are scheduling labels only. They 
 | 2020-03-03 | OT_2019CHUNK2 | American Institute for International Steel, Inc. v. United States + | 19-1727 | MERITS | Merits decision | Completed: American-Institute-for-International-Steel-Inc-v-United-States_merits_2020-03-03.md | 22 | Constitutional structure · Delegation |
 | 2020-03-03 | OT_2019CHUNK2 | Melendez Saravia v. Attorney General + | 17-2234 | MERITS | Merits decision | Completed: Melendez-Saravia-v-Attorney-General_merits_2020-03-03.md | 23 | Immigration · Corroboration |
 | 2020-03-23 | OT_2019CHUNK2 | Guerrero-Lasprilla v. Barr / Ovalles v. Barr | 18-776; 18-1015 | MERITS | Merits decision | Completed: Guerrero-Lasprilla-v-Barr-Ovalles-v-Barr_merits_2020-03-23.md | 24 | Immigration · Judicial review |
-| 2020-03-23 | OT_2019CHUNK3 | Allen v. Cooper | 18-877 | MERITS | Merits decision | Open | 25 | Copyright · State immunity |
-| 2020-03-23 | OT_2019CHUNK3 | Kahler v. Kansas | 18-6135 | MERITS | Merits decision | Open | 26 | Criminal law · Insanity defense |
-| 2020-03-23 | OT_2019CHUNK3 | Comcast Corp. v. National Association of African American-Owned Media | 18-1171 | MERITS | Merits decision | Open | 27 | Civil rights · Contract discrimination |
-| 2020-03-23 | OT_2019CHUNK3 | Davis v. United States | 19-5421 | MERITS | Summary per curiam decision | Open | 28 | Criminal procedure · Plain error |
-| 2020-03-23 | OT_2019CHUNK3 | United States v. Hood + | 1st Cir. 18-1407 | MERITS | Merits decision | Open | 29 | Fourth Amendment · IP records |
-| 2020-03-30 | OT_2019CHUNK3 | CITGO Asphalt Refining Co. v. Frescati Shipping Co. | 18-565 | MERITS | Merits decision | Open | 30 | Maritime law · Safe berth |
-| 2020-03-30 | OT_2019CHUNK3 | Korte v. United States + | 9th Cir. 18-50051 | MERITS | Merits decision | Open | 31 | Criminal investigations · GPS monitoring |
-| 2020-04-06 | OT_2019CHUNK3 | Kansas v. Glover | 18-556 | MERITS | Merits decision | Open | 32 | Fourth Amendment · Traffic stops |
-| 2020-04-06 | OT_2019CHUNK3 | Babb v. Wilkie | 18-882 | MERITS | Merits decision | Open | 33 | Employment · Federal age discrimination |
-| 2020-04-06 | OT_2019CHUNK3 | Republican National Committee v. Democratic National Committee | 19A1016 | MERITS | Emergency application for partial stay | Open | 34 | Election law · Absentee ballots |
-| 2020-04-06 | OT_2019CHUNK3 | Yafai v. Pompeo + | 7th Cir. 18-1205 | MERITS | Merits decision | Open | 35 | Immigration · Consular process |
-| 2020-04-20 | OT_2019CHUNK3 | Atlantic Richfield Co. v. Christian | 17-1498 | MERITS | Merits decision | Open | 36 | Environmental law · Superfund cleanup |
-| 2020-04-20 | OT_2019CHUNK3 | Thryv, Inc. v. Click-To-Call Technologies, LP | 18-916 | MERITS | Merits decision | Open | 37 | Patents · Judicial review |
-| 2020-04-20 | OT_2019CHUNK3 | Ramos v. Louisiana | 18-5924 | MERITS | Merits decision | Open | 38 | Sixth Amendment · Jury unanimity |
-| 2020-04-20 | OT_2019CHUNK3 | Medical Center at Elizabeth Place, LLC v. Atrium Health System + | 6th Cir. 17-3863 | MERITS | Merits decision | Open | 39 | Antitrust · Hospital networks |
+| 2020-03-23 | OT_2019CHUNK3 | Allen v. Cooper | 18-877 | MERITS | Merits decision | Completed: Allen-v-Cooper_merits_2020-03-23.md | 25 | Copyright · State immunity |
+| 2020-03-23 | OT_2019CHUNK3 | Kahler v. Kansas | 18-6135 | MERITS | Merits decision | Completed: Kahler-v-Kansas_merits_2020-03-23.md | 26 | Criminal law · Insanity defense |
+| 2020-03-23 | OT_2019CHUNK3 | Comcast Corp. v. National Association of African American-Owned Media | 18-1171 | MERITS | Merits decision | Completed: Comcast-Corp-v-National-Association-of-African-American-Owned-Media_merits_2020-03-23.md | 27 | Civil rights · Contract discrimination |
+| 2020-03-23 | OT_2019CHUNK3 | Davis v. United States | 19-5421 | MERITS | Summary per curiam decision | Completed: Davis-v-United-States_summary-merits_2020-03-23.md | 28 | Criminal procedure · Plain error |
+| 2020-03-23 | OT_2019CHUNK3 | United States v. Hood + | 1st Cir. 18-1407 | MERITS | Merits decision | Completed: United-States-v-Hood_merits_2020-03-23.md | 29 | Fourth Amendment · IP records |
+| 2020-03-30 | OT_2019CHUNK3 | CITGO Asphalt Refining Co. v. Frescati Shipping Co. | 18-565 | MERITS | Merits decision | Completed: CITGO-Asphalt-Refining-Co-v-Frescati-Shipping-Co_merits_2020-03-30.md | 30 | Maritime law · Safe berth |
+| 2020-03-30 | OT_2019CHUNK3 | Korte v. United States + | 9th Cir. 18-50051 | MERITS | Merits decision | Completed: Korte-v-United-States_merits_2020-03-30.md | 31 | Criminal investigations · GPS monitoring |
+| 2020-04-06 | OT_2019CHUNK3 | Kansas v. Glover | 18-556 | MERITS | Merits decision | Completed: Kansas-v-Glover_merits_2020-04-06.md | 32 | Fourth Amendment · Traffic stops |
+| 2020-04-06 | OT_2019CHUNK3 | Babb v. Wilkie | 18-882 | MERITS | Merits decision | Completed: Babb-v-Wilkie_merits_2020-04-06.md | 33 | Employment · Federal age discrimination |
+| 2020-04-06 | OT_2019CHUNK3 | Republican National Committee v. Democratic National Committee | 19A1016 | MERITS | Emergency application for partial stay | Completed: Republican-National-Committee-v-Democratic-National-Committee_application_2020-04-06.md | 34 | Election law · Absentee ballots |
+| 2020-04-06 | OT_2019CHUNK3 | Yafai v. Pompeo + | 7th Cir. 18-1205 | MERITS | Merits decision | Completed: Yafai-v-Pompeo_merits_2020-04-06.md | 35 | Immigration · Consular process |
+| 2020-04-20 | OT_2019CHUNK3 | Atlantic Richfield Co. v. Christian | 17-1498 | MERITS | Merits decision | Completed: Atlantic-Richfield-Co-v-Christian_merits_2020-04-20.md | 36 | Environmental law · Superfund cleanup |
+| 2020-04-20 | OT_2019CHUNK3 | Thryv, Inc. v. Click-To-Call Technologies, LP | 18-916 | MERITS | Merits decision | Completed: Thryv-Inc-v-Click-To-Call-Technologies-LP_merits_2020-04-20.md | 37 | Patents · Judicial review |
+| 2020-04-20 | OT_2019CHUNK3 | Ramos v. Louisiana | 18-5924 | MERITS | Merits decision | Completed: Ramos-v-Louisiana_merits_2020-04-20.md | 38 | Sixth Amendment · Jury unanimity |
+| 2020-04-20 | OT_2019CHUNK3 | Medical Center at Elizabeth Place, LLC v. Atrium Health System + | 6th Cir. 17-3863 | MERITS | Merits decision | Completed: Medical-Center-at-Elizabeth-Place-LLC-v-Atrium-Health-System_merits_2020-04-20.md | 39 | Antitrust · Hospital networks |
 | 2020-04-23 | OT_2019CHUNK4 | County of Maui v. Hawaii Wildlife Fund | 18-260 | MERITS | Merits decision | Open | 40 | Environmental law · Water pollution |
 | 2020-04-23 | OT_2019CHUNK4 | Romag Fasteners, Inc. v. Fossil Group, Inc. | 18-1233 | MERITS | Merits decision | Open | 41 | Trademarks · Profits |
 | 2020-04-23 | OT_2019CHUNK4 | Barton v. Barr | 18-725 | MERITS | Merits decision | Open | 42 | Immigration · Cancellation of removal |

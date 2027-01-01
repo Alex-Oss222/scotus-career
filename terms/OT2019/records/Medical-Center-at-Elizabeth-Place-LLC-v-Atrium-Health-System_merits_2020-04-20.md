@@ -1,0 +1,203 @@
+**Case and dockets:** Medical Center at Elizabeth Place, LLC v. Atrium Health System, below 6th Cir. 17-3863
+**Event and date:** OT2019 · Plenary merits decision on certiorari · 2020-04-20
+**Result:** Affirm in part 9–0. Vacate in part 7–2 and remand for renewed summary-judgment review of the pleaded agreement among the hospitals.
+**Version / lineage:** Original decision.
+
+Plenary submission during OT2019 on the inventory grant. Scheduled decision 2020-04-20 under 28 U.S.C. §1254(1). Chief Justice Stone-Zsela and Justices Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch sat at both milestones. No disqualification established. Six constitute a quorum and five decide the action. See the [calendar and participation evidence](../freeze/OT_2019CHUNK3_PARTICIPATION.md).
+
+## Entering law and posture
+
+Section I.A and E identify the judgment of the Sixth Circuit, No. 17-3863, reviewable on certiorari under 28 U.S.C. §1254(1). The full grant covers reasonable necessity for an ancillary restraint and the proof required of a defendant at summary judgment. The earlier appeal, 817 F.3d 934, 936–939, allowed an inference of agreement. The return decision, 922 F.3d 713, including 726–727, supplies the plausible-contribution standard, the account of the panel and discount provisions, the physician measures, summary judgment and dismissal with prejudice. Its separate pleading and amendment rulings kept alleged payer-to-payer and physician-to-physician agreements out of the case for delay and prejudice. Judge White disputed the treatment of the separate payer claim. That dispute is outside this grant.
+
+Section I.C–D sets MCEP’s coordination evidence, exclusionary statements and account of the Aetna discounts against the defendants’ proposed exchange of volume for rates and protection of investment in facilities, training and reputation. Neither necessity nor net competitive effects have been adjudicated. MCEP seeks confined vacatur. The hospitals defend the judgment both on the character of individual measures and on a plausible productive contribution to a real venture. The per se theory is the only one litigated, making a supported classification outside that category independently dispositive. Review legal classification and Rule 56 independently, preserving reasonable inferences for MCEP.
+
+Under I.B and the entering law on antitrust, both *Dagher* grounds concern pricing pooled output. *American Needle* and *Apple* distinguish independent choices from integration and separate coordination from its implementation. *Northwest Wholesale*, *NYNEX* and *Eichorn* restrict the boycott category. *California Dental*, *American Express*, *LifeWatch* and *O’Bannon* address the operation of effects review, leaving open how to establish ancillarity at this stage. *Anderson* and the inference principle in *Reeves* constrain resolution of facts on the motion. The contribution alternative puts this record outside categorical treatment even accepting the evidence of hostility. Reasonable necessity instead demands evidentiary support for the particular additional restraint while preserving independent grounds of affirmance.
+
+## Chief Justice
+
+Stone-Zsela’s approved per se-only position applies on this record. He accepts both the first appeal’s limited effect and the independent exclusions from categorical treatment. He requires an agreement displacing independent competition within an established category before the question of ancillarity arises. The claimed benefit must arise from real cooperation and the additional restriction must reasonably serve a need for that benefit when adopted. He accepts proof that the benefit would be materially harder to obtain without the restraint as a statement of that practical need, without a requirement of indispensability, optimal design, net gain or proof eliminating alternatives. He joins the defense showing for summary judgment, ordinary fact resolution, the plaintiff’s ultimate burdens, and the limited use of the Aetna and physician evidence without declaring an agreement, classification, injury or causal link proved.
+
+He supports every part of the Court’s opinion. He would leave the independent grounds and the amendment ruling intact, vacate only to the extent plausible benefits alone disposed of the pleaded hospital agreement, and return for classification and any necessary factfinding. Judgment for defendants follows if only review of effects is available. The remand affords no automatic trial, new theory, discovery to revive forfeited claims or substantive recovery. Discretion concerns wording and organization only. No fallback applies.
+
+## Continuity and final compatibility
+
+A signed plenary opinion answers both granted questions and separates independent grounds of affirmance in Part I. All nine join that Part. Thomas and Roberts would affirm throughout, treating an objective productive explanation as sufficient to defeat confident classification here. They withhold assent to Parts II and III. Their ground does not accept a generic assertion of efficiency. The seven joining those Parts require substantiation of reasonable need and find the additional term’s function genuinely contestable. Ginsburg’s and Breyer’s concern about the incremental restriction is answered by testing the panel condition independently of the discount schedule. Sotomayor, Kruger and Gorsuch retain separate treatment of actual coordination, core functions and outside restraints. Kagan’s distinction between evidentiary support and ultimate proof is preserved. The standard leaves the legal classification with the judge even when disputed facts require a verdict.
+
+The remaining function and scope of each restriction, control of the choices, practical exclusion, agreement, injury and causation are factual or remedial work under the rule. The separate pleading and amendment matters and a general allocation of every defense burden at trial fall outside the questions granted under §8(a). The public holdings and separate grounds below supply continuity. *Llacua* may require distinguishing coordinated wage setting from terms necessary to a lawful integration. *US Airways* may require keeping threshold classification distinct from platform effects and market definition. Neither supplies a premise here.
+
+## Sources and status
+
+The [neutral case packet](../freeze/OT_2019CHUNK3_NEUTRAL.md), matter 39, §§A–E, supplies the record, judgment below and source map. The [preflight addendum](../freeze/OT_2019CHUNK3_PREFLIGHT.md) identifies earlier published positions. The [entering-law selection](../entering-law/OT_2019CHUNK3.md) for this matter incorporates the full operative entries, dates, wording sources and limits, supplemented by earlier effective decisions through April 6. See [intervening releases](../freeze/OT_2019CHUNK3_REFRESH.md). The calendar supplies the event date. The judgments, opinion alignments and assignment analysis are determinations of this Court. The public section below states the controlling holdings, authority, precedent treatment, material separate positions and operative instructions in full.
+
+Research cutoff and effective entry 2020-04-20. Durable location records/Medical-Center-at-Elizabeth-Place-LLC-v-Atrium-Health-System_merits_2020-04-20.md. [Validation results](../freeze/OT_2019CHUNK3_VALIDATION.md).
+
+## Audit annex
+
+### Independent commitments
+
+**Significant.** The line between an integrated venture's own decisions and restraints on independent competition is established. The showing required to take a separate restraint out of an otherwise applicable per se category at summary judgment remains open. Plenary submission, OT2019, Sixth Circuit 17-3863. Both classification and the Rule 56 judgment receive independent review.
+
+**Shared starting point.** The pleaded case concerns coordination among four hospitals using Premier. Under *American Needle*, identify the decisions each hospital retained and the choices the alleged agreement displaced. The earlier appeal allows an inference of agreement only. Under both grounds in *Dagher*, genuine control of pooled operations, risk and return can make a venture's own sales terms a core decision. The venture need not establish that its exact price or uniformity was indispensable. That does not protect a separate agreement restricting outside rivalry. *Apple* reaches horizontal coordination implemented through individual contracts. *NYNEX* forecloses inferring a per se boycott from a vertical change of supplier and an intent to harm. Under *Northwest Wholesale*, examine whether competing hospitals collectively cut a rival off from customers, suppliers or access important to effective competition in the manner of an established exclusionary boycott. The practical significance of access, available alternatives and the participants' capacity to deny it matter. Neither concert alone nor every cooperative exclusion qualifies. *Eichorn* affirmed because proof of a recognized restraint and alternative competitive injury was missing. It reserved the full sale justification and general burden allocation.
+
+**Limited vacatur.** Vacate the affirmance of summary judgment and dismissal with prejudice insofar as the pleaded horizontal agreement, particularly the payer-panel restrictions and associated financial pressure, was cleared by a plausible theory of benefit alone. Remand for renewed Rule 56 classification. Affirm independently supported rejection of the physician letter and genuinely vertical physician contracts as freestanding per se violations. The letter was not shown false or difficult to answer and the individual noncompetes by themselves do not establish horizontal exclusion. Their possible evidentiary bearing on the hospital agreement remains. Leave intact the denial of amendment and disposition of the unpleaded payer and physician rim theories, outside the grant.
+
+For a separate restraint otherwise within an established per se category, require objective reasonable necessity to productive integration. At adoption the particular restriction in its actual scope must reasonably serve an identifiable benefit of the lawful joint operation that would be materially harder to achieve without it. Evidence may show this through the structure and operation of the arrangement itself. Neither indispensability nor proof of realized savings, least restrictive design or net consumer benefit is required. *California Dental* requires serious attention to competitive explanations. *Amex* and *LifeWatch* illustrate why the benefit must attach to the disputed restriction. Their full effects inquiries and *O'Bannon*'s proof of alternatives do not become preliminary hurdles here.
+
+MCEP must support an actual horizontal commitment of the recognized kind. Defendants can win by showing that proof deficient. When relying instead on ancillarity, they must substantiate the integration, the benefit claimed and the connection with record evidence that leaves no genuine material dispute to win judgment on that ground. *Anderson* and the inference principle in *Reeves* forbid resolving conflicts against MCEP. Once the predicate facts are settled the judge classifies the restraint. A factual dispute preventing judgment requires resolution by the factfinder, without turning classification into a jury question. MCEP retains ultimate proof of its §1 claim by a preponderance and of its own compensable injury and causation. The grant concerns the summary judgment showing, not a universal trial allocation for all affirmative defenses.
+
+Dependable volume may secure favorable rates. Yet Aetna's separate volume-based discount together with evidence of coordinated opposition permits an inference that the added panel restriction punished access to the entrant independently of that bargain. The opposite inference, that the panel term assured the very volume rewarded by the schedule, cannot be chosen merely because plausible. Likewise tie any asserted protection of training, facilities or reputation against free riding to the physician conduct actually attributed to the hospitals collectively. The supplied account gives no conclusive finding on control of each function, practical foreclosure or the fit of each restriction. On return resolve those questions only as needed. If the challenged agreement falls outside the recognized category or qualifies as ancillary, enter judgment for defendants on the sole theory pleaded. If a naked established restraint remains triable, proceed on that theory and the remaining liability and recovery requirements. Lack of ancillarity alone cannot establish a violation. No effects claim enters the case.
+
+**Affirmance alternative.** Affirm the Sixth Circuit's judgment including dismissal with prejudice of the pleaded claim and leave the separate amendment ruling untouched. Per se treatment requires sufficient experience with the particular type of conduct to dispense with competitive inquiry. A plausible productive contribution grounded in the actual arrangement suffices at classification where it deprives that inference of reliability. A conjecture detached from the record would fail. On this view the separate discounts reward achieved volume while the panel can influence prospective volume. Patient commitments, rates and physician investments provide concrete reasons for examining effects even crediting the evidence of hostility. The absence of proof of reasonable necessity would not turn such network bargaining into a classic refusal to deal. Resolving whether the benefits actually justified the added restriction would belong to a theory MCEP declined to pursue. The strongest objection is that the defense could insulate a cartel by connecting it to a legitimate venture in name only. The answer under this alternative is to demand an objective operational explanation rooted in the arrangements and preserve *Apple* for a genuinely distinct horizontal restraint. The disagreement is whether this record permits an inference of just such a separate restraint.
+
+**Individual commitments**
+
+- **Thomas.** Affirm throughout on the contribution ground. His *Eichorn* and *Leegin* joins and *Amex* dissent place identification of the actual competitive restraint before any burden to prove offsetting effects. Here a separate rate schedule does not remove a network's reason to channel patients. Reject a necessity showing merely because MCEP established an issue of concert. Preserve per se treatment of a demonstrated separate naked restraint.
+- **Ginsburg.** Adopt limited vacatur on both questions. Her *California Dental* and *Leegin* dissents resisted reliance on possible benefits in the face of evidence of actual restrictions. Unlike *Eichorn*, a rival identifies collective pressure on its trading partners. Require support for the incremental panel condition under Rule 56, without reviving unpleaded agreements or inferring liability from motive.
+- **Breyer.** Adopt limited vacatur. His *Amex* opinion and *California Dental* separate writing support an economic explanation of what this additional restriction contributes. An automatic discount can answer the volume claim sufficiently to require factual examination, even though no price calculation settles the matter. Join reasonable necessity as a practical connection, without requiring the hospitals to establish net effects at this stage.
+- **Roberts.** Affirm on the contribution ground. His *LifeWatch* opinion requires justification for the actual restriction in effects review. His *Amex* dissent and *Leegin* join caution against presuming a familiar competitive injury from a single feature of a joint offering. Crediting MCEP's factual account still leaves prospective volume assurance as a concrete function of network design. Would dissent against requiring proof of reasonable necessity to escape per se treatment on this record, without blessing the agreement under reasonableness review.
+- **Sotomayor.** Adopt limited vacatur. Her *American Needle* and *Apple* opinions require identifying which independent choices were combined and whether a claimed advantage arose from the challenged term. A common agent cannot settle either question. Preserve the independent vertical rulings while allowing the contracts as evidence of the hospitals' own concert. Join the evidentiary standard without requiring actual realized benefits.
+- **Kagan.** Adopt limited vacatur. Her *O'Bannon* and *Amex* joins separate a defendant's proof tying benefits to a restriction from a plaintiff's ultimate burden. The panel and discount provisions can operate together but do not compel that inference. Join a contemporaneous fit inquiry that neither presumes an established boycott nor imports proof of a substantially less restrictive alternative.
+- **Kruger.** Adopt limited vacatur. Her *Authenticom* opinion required operator-specific support for intervention, and her *LifeWatch* join distinguishes common rules from their competitive justification. Neither earlier procedural setting governs this motion. Apply the same attention to each restraint, especially where Aetna's terms support more than one inference. Join legal classification by the court with factual conflicts preserved, withholding any direction to try new claims.
+- **Gorsuch.** Adopt limited vacatur. His *Authenticom* and *LifeWatch* joins support distinguishing what each firm could independently do from the asserted agreement and requiring a connection to the particular collective restriction. The prior writings establish no personal rule for this stage. *Dagher*'s distinction and *Apple* support the inference that an independently coercive panel agreement cannot be sheltered by conjecture. Join reasonable necessity confined to outside restraints otherwise within an established category, with no transfer of the plaintiff's ultimate liability burden.
+
+**Chronology check for 36–39.** The opening decisions supply no superseding ruling on these four questions. Recheck intervening March 23, March 30 and April 6 releases before final action, especially any general holding on the force of constitutional precedent or historical criminal safeguards for Ramos, statutory review limits for Thryv or independent proof of a causal link for the hospital claim. No result from those intervening releases is assumed here. The hospital decision could bear on the later *Llacua* classification question and the distinction from effects review in *US Airways*. Neither later record supplies facts or law here.
+
+### Historical reconciliation
+
+**Significant.** No historical Supreme Court merits comparator for any Associate. The Sixth Circuit judgment is the ruling under review. Judge White's disagreement concerns the separate payer claim and cannot establish a ground for overturning the pleaded disposition.
+
+**Common ground.** All eight join the frozen starting analysis, affirm rejection of the letter and independently vertical physician restrictions as freestanding per se violations, and leave the separate amendment and unpleaded rim rulings intact. Concert among hospitals is possible under *American Needle* even through Premier. Neither concert nor hostility establishes a recognized boycott. *Dagher*'s two grounds protect pricing genuinely pooled output without requiring proof the precise price was necessary. Neither insulates an agreement about independent competition. *Apple* permits proof through individual contracts. *NYNEX*, *Northwest Wholesale* and *Eichorn* require attention to the actual exclusion, practical access and alternatives. The record establishes neither falsity or difficulty answering the letter nor horizontal exclusion from the individual contracts alone. Their possible use as evidence of concert remains distinct.
+
+**Limited vacatur.** Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch join both frozen answers and the confined remand. Vacate summary judgment and dismissal with prejudice to the extent affirmance of the pleaded hospital agreement rested on plausible benefits alone. Reasonable necessity for an outside restraint otherwise within an established category requires objective support at adoption that the particular scope serves a lawful integration benefit materially harder to obtain without it. Neither indispensable design, least restraint, realized savings nor net benefits must be proved. The defendants may identify a deficiency in MCEP's proof of concert or recognized exclusion. To win on ancillarity they must establish the operative integration, benefit and connection without a genuine material dispute. The judge classifies after any disputed material predicates are resolved by the factfinder. MCEP retains ultimate persuasion by a preponderance and its own injury and causation burdens.
+
+Ginsburg's and Breyer's *California Dental* positions favor testing the incremental explanation. Breyer's *Amex* rationale reinforces the connection to the particular restraint. Sotomayor's *Apple* distinguishes an agreement from distribution efficiencies. Kagan's *O'Bannon* and *Amex* joins separate substantiation from ultimate persuasion. Gorsuch's *Authenticom* and *LifeWatch* joins support distinguishing independent conduct from a coordinated restriction without importing either preliminary relief or effects analysis. Even if the panel could assure future volume, the separate Aetna discounts and coordinated opposition allow an inference of independent punishment for dealing with MCEP. As in *Kodak*, an economic prediction cannot resolve competing permissible inferences at summary judgment. Examine any collectively imposed physician restraint against specific claimed free riding. Enter defense judgment if the claim lacks a recognized category or qualifies as ancillary. Otherwise proceed only on a triable naked restraint and remaining recovery requirements. No rule-of-reason claim enters.
+
+**Kruger.** Join both answers and that mandate. A plausible patient-volume explanation might distinguish a genuine network arrangement from a classic boycott. Her *Authenticom* opinion nevertheless looks for what the challenged coordination itself changes. Her *LifeWatch* join likewise distinguishes productive common activity from asserted benefits of compulsory terms. The competing inference here concerns the function of the additional restriction itself. Preserve that dispute without demanding proof of ultimate effects.
+
+**Affirmance throughout.** Thomas and Roberts join the frozen contribution alternative and dissent only from the adverse classification standard, its application and vacatur. Their *Leegin* joins and *Amex* dissent support restraint identification before demanding efficiencies proof. Thomas applies *Eichorn*'s caution against inferring a classic restraint. Roberts distinguishes his *LifeWatch* substantiation requirement once effects are at issue. A record-grounded prospective channeling function can coexist with a retrospective discount and with hostility toward a rival. Together with identifiable physician investments this defeats reliable categorical condemnation even crediting the evidence favorable to MCEP. Mere conjecture or a demonstrated separate cartel would receive no such protection. They would sustain dismissal with prejudice on the sole theory litigated.
+
+## Assignment and workload
+
+**Significant.** One signed opinion separates classification of the pleaded agreement from the distinct grounds supporting judgment on other restrictions. Kruger’s Authenticom work and LifeWatch join make her particularly well placed to test what this additional restriction contributes at the procedural stage actually reached. Gorsuch accepts the distinction, but Kruger has expressed the reason for insisting on operator-specific proof. The Chief’s treatment of the two evidence burdens is compatible and supplies no advantage over that application.
+
+Last counted lead — 2020-04-20 · Atlantic Richfield Co. v. Christian.
+
+| Justice | Count before | Counted leads, significance, subject and judgment |
+|---|---:|---|
+| Stone-Zsela | 2 | Bishop · Landmark potential · Criminal investigations · Phone warrants · divided 6–3 • Ackell · Significant · First Amendment · Online stalking · unanimous 9–0 |
+| Thomas | 3 | Rotkiske · Significant · Consumer protection · Limitations · divided 8–1 • Sulyma · Significant · ERISA · Actual knowledge · unanimous 9–0 • Glover · Significant · Fourth Amendment · Traffic stops · divided 7–2 |
+| Ginsburg | 4 | Householder · Significant · Election law · Partisan gerrymandering · divided 9–0, 8–1, 6–3 • Holguin-Hernandez · Significant · Criminal procedure · Preservation · unanimous 9–0 • Melendez Saravia · Significant · Immigration · Corroboration · divided 6–3 • Allen · Routine · Copyright · State immunity · divided 8–1 |
+| Breyer | 4 | Ritzen · Significant · Bankruptcy · Finality · unanimous 9–0 • De Reyes · Significant · Fair housing · Disparate impact · divided 6–3 • Hood · Significant · Fourth Amendment · IP records · divided 7–2 • Babb · Significant · Employment · Federal age discrimination · divided 8–1 |
+| Roberts | 4 | Taupier · Landmark potential · First Amendment · Emailed threats · divided 5–4, 9–0 • Guerrero-Lasprilla and Ovalles · Significant · Immigration · Judicial review · divided 8–1 • Comcast · Significant · Civil rights · Contract discrimination · unanimous 9–0 • Atlantic Richfield · Significant · Environmental law · Superfund cleanup · divided 9–0, 7–2 |
+| Sotomayor | 4 | NantKwest · Significant · Patents · Litigation expenses · unanimous 9–0 • Monasky · Significant · International family law · Child abduction · unanimous 9–0 • Garcia · Significant · Immigration · Federal preemption · divided 7–2 • Korte · Significant · Criminal investigations · GPS monitoring · divided 7–2 |
+| Kagan | 4 | Bistrian · Significant · Civil rights · Federal detention · divided 8–1 • McKinney · Landmark potential · Capital sentencing · Appellate review · divided 8–1 • Kahler · Landmark potential · Criminal law · Insanity defense · divided 6–3, 9–0 • Yafai · Significant · Immigration · Consular process · divided 9–0, 6–3, 5–4 |
+| Kruger | 3 | Davison · Significant · First Amendment · Social media · divided 8–1 • Hernández · Significant · Civil rights · Qualified immunity · divided 5–4 • American Institute · Landmark potential · Constitutional structure · Delegation · divided 7–2 |
+| Gorsuch | 3 | Rodriguez · Significant · Federal common law · Tax refunds · unanimous 9–0 • Shular · Significant · Criminal sentencing · Prior drug offenses · unanimous 9–0 • CITGO · Significant · Maritime law · Safe berth · divided 8–1 |
+
+Eligible for the full opinion — Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger, Gorsuch. Lowest count 2. Balance pool — Stone-Zsela, Kruger, Gorsuch.
+
+No two-above exception invoked. Chief Justice Stone-Zsela assigns to Kruger.
+
+## Public Projection
+
+## Event
+
+*Medical Center at Elizabeth Place, LLC v. Atrium Health System*. Sixth Circuit No. 17-3863. Submitted on the papers. Decided April 20, 2020. On certiorari to the United States Court of Appeals for the Sixth Circuit.
+
+Four Dayton hospitals combined some of their operations through Premier while retaining others. The Medical Center at Elizabeth Place (MCEP) alleges that the hospitals acted together to impede its entry by restricting insurers’ hospital networks, applying financial pressure and limiting dealings with physicians. The first appeal held that the evidence permitted a finding of concerted action. On return the Sixth Circuit affirmed summary judgment and dismissal with prejudice. It relied in part on plausible explanations of how the restrictions could help the venture.
+
+MCEP pursued only a claim that the hospitals’ agreement was unlawful by its nature under §1 of the Sherman Act, the rule known as *per se* illegality. The Court granted review to decide whether an otherwise prohibited restraint must be reasonably necessary to the venture’s productive cooperation to qualify as ancillary to it, and what proof of that connection the hospitals must supply to obtain summary judgment.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch participated at submission and decision.
+
+## Public Action
+
+The Court requires evidence of reasonable necessity to the productive cooperation when defendants seek summary judgment on the ground that an otherwise prohibited restraint is ancillary.
+
+## Judgment & Remedy
+
+| Disposition | Vote | Supporting | Opposing |
+| --- | --- | --- | --- |
+| Affirm the rejection of the physician letter and independently vertical physician agreements as freestanding per se violations. | 9–0 | Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan, Kruger, Gorsuch | — |
+| Vacate the affirmance of summary judgment and dismissal with prejudice insofar as a plausible benefit alone took the alleged hospital agreement outside the per se rule. Remand to the Sixth Circuit. | 7–2 | Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger, Gorsuch | Thomas, Roberts |
+
+The separate rulings excluding unpleaded agreements among payers and among physicians and denying leave to add them remain in force. They fall outside the grant.
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+| --- | --- | --- |
+| Opinion of the Court | Kruger | Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Gorsuch join in full. Thomas and Roberts join Part I only. |
+| Concurrence in part and dissent in part | Roberts | Thomas joins in full. Both would affirm throughout. |
+
+## Holdings
+
+All nine Justices join Part I. The seven Justices who vote to vacate in part join Parts II and III. Each Part states the opinion of the Court.
+
+#### I. Identify the agreement and the kind of restraint
+
+A plaintiff invoking the per se rule must show concerted action of a kind the law recognizes as unlawful without weighing its competitive effects. Evidence that competitors acted together or wanted to hurt a rival does not alone establish a group boycott of that kind.
+
+Under *American Needle*, the court must identify the economic choices the participants could still make separately and which choices they combined. A common agent can displace independent decisions even when its principals cooperate productively on other matters. *Dagher* protects the core pricing decision of a lawful venture that controls production and sales and pools risk and return. Even if examined as ancillary, pricing that output is integral to selling it without proof that the precise price or its uniformity was indispensable. Neither ground shelters a separate restraint on the owners’ independent activities.
+
+Under *Northwest Wholesale*, examine whether competitors collectively cut the rival off from customers, suppliers or access important to effective competition in the manner of an established exclusionary boycott. The practical importance of the access, available alternatives and ability of the participants to deny access matter. *Eichorn* illustrates the need to identify the actual exclusion even when an injurious purpose can be assumed.
+
+*NYNEX* distinguishes an agreement between a buyer and an individual supplier from horizontal exclusion among competitors. The physician noncompetes, considered as individual vertical contracts, do not themselves establish the latter. The letter to physicians was not shown to be false or difficult to answer. Neither the letter nor the individual arrangements independently support the claimed categorical violation. As *Apple* illustrates, individual contracts can still help show a common plan among competitors. That evidentiary use belongs to the pleaded hospital claim.
+
+#### II. When is a separate restraint ancillary?
+
+An outside restraint otherwise within an established per se category qualifies as ancillary only if reasonably necessary to secure an identifiable productive benefit of actual lawful cooperation. At the time of adoption, the restriction in its actual scope must reasonably serve a benefit that would be materially harder to achieve without it. An ancillary restraint receives review under the rule of reason, which examines competitive effects.
+
+The test is practical. The structure and operation of the arrangement can show why a restriction was reasonably needed. The venture need not establish that it chose the only possible design, the least restrictive one or the most profitable one. Neither realized savings nor proof that benefits outweigh costs is required.
+
+The hospitals argue that a plausible contribution to joint production makes categorical condemnation unreliable and that demanding more tries the effects case at the threshold. *California Dental* does require attention to plausible explanations when assessing the need for fuller examination. But a plausible account of how a business could operate cannot by itself explain why an otherwise prohibited agreement forms part of its productive work. *Apple* refused to credit the benefits of another activity against a separate price agreement. An exclusion serving a separate end likewise cannot borrow the virtues of a venture to which its participants belong.
+
+*American Express* and *LifeWatch* illustrate the difference between benefits of cooperation and benefits of a compulsory term. Here the court examines that connection at adoption. It need not weigh the ultimate effects or require the plaintiff to prove a substantially less restrictive alternative of the kind examined in *O’Bannon*. The inquiry applies to an external restraint otherwise within an established category. Failure to show ancillarity alone cannot put an agreement in that category.
+
+#### III. What must the summary-judgment record show?
+
+The hospitals may obtain summary judgment by showing that MCEP lacks evidence sufficient to support a finding of agreement or an established form of exclusion. To prevail instead on ancillarity, they must substantiate the integration, benefit and reasonably necessary connection with evidence leaving no genuine dispute of material fact.
+
+Under Rule 56 and *Anderson*, a court must consider the record and draw reasonable inferences for MCEP without weighing evidence or resolving credibility. *Reeves* applies the same principle in reviewing a verdict. The judge classifies the restraint as a matter of law once the factfinder resolves any material factual disputes. MCEP retains the ultimate burden of proving its §1 claim, including the basis for per se treatment, by a preponderance of the evidence. It must also prove its own antitrust injury and causation.
+
+An insurer may secure favorable rates by promising a network enough patients. As the hospitals argue, a limit on adding hospitals could help assure future volume even if a separate discount rewards volume already achieved. But Aetna’s independent volume schedule, viewed with evidence of coordinated opposition and exclusionary statements, permits a competing inference. The added restriction and financial pressure could have punished dealing with MCEP independently of the volume bargain. As in *Kodak*, an economic prediction cannot resolve competing permissible inferences at summary judgment. The court must test what the additional term actually served.
+
+The same distinction governs any physician restriction attributed to the hospitals collectively. Protecting common investment in training, facilities or reputation against free riding can serve joint production. The evidence must connect that benefit to the particular collective restriction if the hospitals rely on ancillarity. Plausibility alone could not sustain the judgment on that ground.
+
+## Precedent Treatment
+
+- *American Needle v. National Football League* supplies the inquiry into independent choices displaced through a common agent.
+- *Texaco v. Dagher* preserves both grounds protecting pricing of pooled output. The Court now defines the showing for a distinct outside restraint.
+- *Northwest Wholesale Stationers v. Pacific Stationery & Printing* confines automatic boycott treatment to established kinds of exclusion.
+- *Eichorn v. AT&T* illustrates insufficient proof of a recognized restraint. Its disposition left the full sale justification and general allocation of burdens open.
+- *NYNEX v. Discon* preserves the distinction between vertical dealing and horizontal exclusion despite a purpose to injure a rival.
+- *Apple v. United States* permits proof of coordination through individual contracts and separates a horizontal restraint from unrelated productive gains.
+- *California Dental Association v. FTC* requires examination suited to the restraint and material competing explanations.
+- *Ohio v. American Express* requires support for benefits of the particular restriction in effects review. That distinction informs the threshold inquiry here.
+- *LifeWatch Services v. Highmark* likewise distinguishes collective benefits from the benefits of compulsory conformity.
+- *O’Bannon v. NCAA* retains its rule for proving alternatives when assessing effects and leaves ultimate persuasion with the plaintiff.
+- *Anderson v. Liberty Lobby* governs whether the record would permit a reasonable factfinder to rule for the party opposing summary judgment.
+- *Reeves v. Sanderson Plumbing Products* illustrates the duty to preserve reasonable inferences without weighing credibility under the corresponding rule for judgment as a matter of law.
+- *Eastman Kodak v. Image Technical Services* requires testing economic explanations against the actual evidence at summary judgment.
+
+## Law After Decision
+
+Earlier decisions distinguished the venture’s own operating choices from restrictions on outside rivalry. They left open what would establish the ancillary character of an outside restraint otherwise subject to the per se rule. From April 20, 2020, reasonable necessity at adoption governs. Defendants seeking judgment on that ground must support the connection to productive cooperation with evidence sufficient under Rule 56. The existing burdens in review of competitive effects remain in force.
+
+## Separate Writings
+
+**Justice Roberts, joined by Justice Thomas, concurring in part and dissenting in part.** They join Part I and would affirm dismissal with prejudice. Under *Leegin* and *Eichorn*, experience must justify dispensing with examination of effects. An objective, plausible productive function grounded in the arrangement itself can defeat that confidence. A conjecture detached from the evidence would fail, as would an effort to shelter a distinct horizontal agreement of the kind proved in *Apple*.
+
+Even crediting MCEP’s evidence, the dissenters see a concrete reason to channel patients prospectively through the network in exchange for rates. A discount for volume actually achieved does different work. Both devices can operate together despite hostility toward an entrant. Investments in training, facilities and reputation likewise supply an operational reason for physician restrictions.
+
+In their view, the need to substantiate the particular restriction’s benefits under *LifeWatch* arises in examining effects. Requiring proof of reasonable necessity here brings too much of that inquiry into classification. The record warrants review under the rule of reason, a theory MCEP declined to pursue. They would sustain judgment for the hospitals on the only theory before the Court.
+
+## Procedure After Action
+
+The Sixth Circuit must reconsider the pleaded agreement among the hospitals, including the network terms, associated financial pressure and any physician restrictions shown to be collective. It must identify the functions still independently controlled, the practical exclusion supported by the evidence and, where necessary, the productive connection of each disputed term. If the evidence fails to support a recognized per se restraint or establishes ancillarity or another sufficient basis for effects review, judgment must go to the defendants on the sole theory litigated. Otherwise, genuinely disputed material facts must be resolved under ordinary trial procedures, with any surviving claim subject to the remaining requirements for recovery.
+
+## Source Notes
+
+15 U.S.C. §1. 28 U.S.C. §§1254(1), 2106. Fed. Rule Civ. Proc. 56. *Medical Center at Elizabeth Place, LLC v. Atrium Health System*, 817 F.3d 934, 936–939 (CA6 2016), and 922 F.3d 713, 726–727 (CA6 2019).
