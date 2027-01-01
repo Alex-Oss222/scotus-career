@@ -1,0 +1,28 @@
+# Fort Bend County v. Davis · No. 18-525 · June 3, 2019
+
+Reconciliation of the frozen commitments. The April 22 argument and decision have nine participants, six required for a quorum and five to decide. All eight Associates reach the live classification question under §1254(1). The June 3 group supplies no entering authority for itself.
+
+## Comparison and scope
+
+The comparator and the June 3 opinion, 587 U.S. 541, Parts III–IV and notes 4–8, establish unanimous historical affirmance through Ginsburg. Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Gorsuch share the historical ground. Kruger has no individual comparator. The operative distinction, the County's litigation history and the scope of review remain intact. Retain every provisional vote and the common ground. No historical departure or separate function. Use the actual common classification in *Reed Elsevier*, without attributing its four-member further explanation of *Bowles* to the Court or importing a broader rule about all statutory deadlines.
+
+## Final common commitment
+
+All eight affirm the Fifth Circuit, 893 F.3d 300, 303–08. Subject-matter jurisdiction exists over Davis's substantial federal claim under 28 U.S.C. §1331 and 42 U.S.C. §2000e-5(f)(3). A private plaintiff must satisfy Title VII's charge prerequisite. Even omission of the particular claim falls under a mandatory processing rule enforceable on proper, timely invocation and subject to forfeiture. *Arbaugh* requires a clear indication of a limit on judicial power. Congress could supply it elsewhere than in the grant. The reference to actions under the subchapter identifies the class of cases. Sections 2000e-5(b), (e)(1) and (f)(1) separately prescribe submission, notice, investigation, an effort toward voluntary resolution after reasonable cause, and the sequence before suit. They do not make the Commission the initial adjudicator whose determination the district court reviews. Passing jurisdictional terminology cannot supply a settled construction.
+
+Omission can deprive the agency of its entire opportunity, a stronger objection than the late filing in *Zipes*. But *Reed Elsevier* separates even a statutory condition to instituting suit from jurisdiction, and *Henderson* directs attention to function and history. Neither the appellate setting of *Bowles* nor the settled construction in *John R. Sand* is present. *Mach Mining* protects actual conciliation duties in agency litigation. Enforcement on timely objection protects the administrative process here.
+
+The County's general disclaimer in its answer gave no specific notice. It litigated through summary judgment, appellate reversal on religion and completion of the first review proceedings before raising this defense about five years into the case. The initial victory and remaining merits issues do not rescue it. *Kontrick*, *Eberhart* and *Hamer* support leaving the circuit's forfeiture ruling in force without intentional surrender, an equitable extension or a universal pleading deadline. *Nutraceutical* and *Fourth Estate* enforced timely defenses. The jurisdictional alternative would require examination of the papers despite the delay, not immediate dismissal. Here even assuming deficiency, the defense is lost. The questionnaire amendment's sufficiency and futility lie outside the grant. *Edelman* concerns verification of an otherwise sufficient charge and *Holowecki* concerns the age statute. The jurisdictional dismissal remains reversed. Religious discrimination returns for merits proceedings on belief and hardship. Retaliation remains resolved.
+
+## Individual compatibility
+
+Each joins the full common disposition, classification, enforcement, application and scope above.
+
+- **Thomas.** His *Reed Elsevier* and *Henderson* classification and *Bowles* concurrence turn on enacted effect and actual invocation. His *Holowecki* employer-notice objection survives on sufficiency. It supplies no jurisdictional bar or reason to deem the questionnaire sufficient.
+- **Ginsburg.** Her *Reed Elsevier* concurrence protects settled constructions. Her *Hamer* and *Nutraceutical* opinions support mandatory force when invoked. No comparable timely assertion or need to decide cure under her *Edelman* opinion.
+- **Breyer.** His *Reed Elsevier* join and *Fry* treatment of statutory function preserve administrative opportunity. His *Ross* qualification about specific exceptions does not justify deciding futility here.
+- **Roberts.** His *Wong* dissent join rests on distinctive statutory history. His *Reed Elsevier* and *Bowles* joins would enforce a preserved filing defense. A boilerplate response preserved none.
+- **Sotomayor.** Her *Auburn Regional* and *Manrique* writings distinguish legal consequence from actual communication. The answer identified no defect. Equitable relief and an assumed adequate charge supply no ground.
+- **Kagan.** Her *Wong*, *Fry*, *Hamer* and *Fourth Estate* joins support prompt enforcement. Agency interests justify timely invocation without making enforcement discretionary or requiring the court to intervene throughout.
+- **Kruger.** Her OT2016 *Fry* separate opinion and OT2015 *Ross* join call for enforcing the specific administrative condition Congress chose. Her *Hamer* and *Nutraceutical* joins explain why that force does not revive an abandoned defense. With no live objection a factual remand on charging serves no purpose. This is an inference from her own positions on different statutes and rules.
+- **Gorsuch.** His current-term *Fourth Estate* and *Nutraceutical* joins protect obligatory procedure over timely objection. *Arbaugh* and *Reed Elsevier* supply classification. Forfeiture here entails no power to forgive a preserved defect.
