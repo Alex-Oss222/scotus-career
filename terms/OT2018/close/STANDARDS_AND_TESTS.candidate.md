@@ -8672,15 +8672,22 @@ For an unpreserved miscalculation of the binding federal Guidelines range, the d
 
 ### Additional firearm convictions and consecutive enhancement
 
-**Governing question:** What instructions govern additional firearm convictions and consecutive enhancement?
+**Governing question:** When does an additional firearm conviction carry the higher consecutive penalty under 18 U.S.C. §924(c)?
 
-**Current rule:** Under the applicable §924(c)(1), conviction means the finding of guilt. A second or subsequent conviction on a distinct firearm count in the same prosecution can trigger the enhanced tier; the later offense need not have followed a previous conviction. Enhanced terms remain subject to the statutory consecutive-service command. No general appellate-finality or proportionality rule follows.
+**Current rule:** Under amended §924(c)(1)(C), the higher penalty applies only if the defendant committed the later §924(c) violation after a prior §924(c) conviction became final. Two findings of guilt in one prosecution cannot by themselves satisfy that condition.
+
+**Effective transition:** Section 403 took effect on December 21, 2018. It extends to an offense committed before that date only if no sentence for that offense had been imposed as of that date.
+
+Where the former text governs, *Deal* treats a conviction as a finding of guilt. A second or subsequent finding of guilt on a distinct firearm count in the same prosecution can trigger the higher penalty even if the later offense preceded the first conviction. Under either text, the firearm terms must run consecutively.
 
 **Authority by component:**
 
-- Additional convictions in the same prosecution trigger the enhanced tier: Deal v. United States — Additional convictions in the same prosecution trigger the enhanced tier, 1993-05-17. Scalia’s Opinion of the Court; White, Scalia, Kennedy, Souter, Thomas (5 Justices). Direct majority support for this exact proposition; no Marks synthesis.
+- First Step Act of 2018, Pub. L. 115-391, §403(a)–(b), 132 Stat. 5221–5222, effective December 21, 2018. Subsection (a) supplies the finality requirement and subsection (b) governs offenses committed before enactment.
+- *Deal v. United States*, May 17, 1993. Justice Scalia’s opinion for White, Scalia, Kennedy, Souter and Thomas controls the same-prosecution question and consecutive service under the former language. Section 403 leaves the consecutive-service command in force.
 
-**Present operation effective:** 1993-05-17; Deal v. United States, for the components identified above.
+**Present operation effective:** First Step Act of 2018, §403, December 21, 2018.
+
+**Exceptions and limits:** *Deal* decided no general question of appellate finality or proportionality. *United States v. Davis*, June 24, 2019, left the application of §403 to both defendants outside the grant. The remand alone selects no sentencing regime.
 
 **Holdings navigation:** [Deal v. United States, 508 U.S. 129 (1993)](holdings/criminal-procedure-sentencing-and-capital.md#deal-v-united-states-508-us-129-1993).
 
@@ -10287,7 +10294,7 @@ On preserved objection to categorical exclusion of the argument, identify the la
 
 **Exceptions and limits:** Under §3584, simultaneously imposed terms ordinarily run concurrently unless ordered or required otherwise, and a term imposed while an earlier term remains undischarged ordinarily runs consecutively unless concurrency is ordered. The separate ban on consecutive terms for an attempt and the offense that was its sole objective remains. Lawful discretionary choices require §3553(a) consideration. Later state sentencing authority, credit calculations, administrative service order and duplicate-enhancement objections remain unresolved. A judicial finding of brandishing alone cannot make the seven-year floor compulsory without the element protections set out in “Facts changing binding punishment ranges.” A judge may select a higher term only on independent lawful authority.
 
-**Related current rules:** Additional firearm convictions and consecutive enhancement governs the distinct enhanced tier; Conditional coordination of undischarged sentences remains subject to mandatory statutory consecutiveness.
+**Related current rules:** “Additional firearm convictions and consecutive enhancement” identifies when the former text permits enhancement in a single prosecution and when §403 requires a prior final conviction. “Conditional coordination of undischarged sentences” remains subject to mandatory statutory consecutiveness.
 
 **Holdings navigation:** [United States v. Gonzales (1997-03-03) — Criminal Procedure / Firearm sentences and existing state imprisonment](holdings/criminal-procedure-sentencing-and-capital.md#united-states-v-gonzales); [United States v. Gonzales (1997-03-03) — Which other sentencing choices and service-order questions remain separate](holdings/criminal-procedure-sentencing-and-capital.md#which-other-sentencing-choices-and-service-order-questions-remain-separate). [Which greater statutory minimum displaces the ordinary consecutive firearm minimum under 18 U.S.C. §924(c)(1)(A)](holdings/criminal-procedure-sentencing-and-capital.md#which-greater-statutory-minimum-displaces-the-ordinary-consecutive-firearm-minimum-under-18-usc-924c1a). [Can a sentencing judge make the seven-year brandishing minimum mandatory on a verdict finding only use or carriage?](holdings/criminal-procedure-sentencing-and-capital.md#can-a-sentencing-judge-make-the-seven-year-brandishing-minimum-mandatory-on-a-verdict-finding-only-use-or-carriage). [Dean v. United States](holdings/criminal-procedure-sentencing-and-capital.md#dean-v-united-states).
 
@@ -14540,7 +14547,7 @@ On direct review identify the predicate of each count. Set aside a conviction an
 
 **Present operation effective:** *United States v. Davis*, June 24, 2019.
 
-**Related current rules:** “Additional firearm convictions and consecutive enhancement” governs the former repeat-offense provision. “Mandatory nonconcurrency of §924(c) imprisonment” governs the effect of surviving consecutive terms on lawful sentencing choices.
+**Related current rules:** “Additional firearm convictions and consecutive enhancement” explains when the former repeat-offense provision construed in *Deal* still applies. “Mandatory nonconcurrency of §924(c) imprisonment” governs the effect of surviving consecutive terms on lawful sentencing choices.
 
 **Holdings navigation:** [United States v. Davis — How does a court assess the risk of force under 18 U.S.C. §924(c)(3)(B)?](holdings/criminal-procedure.md#how-does-a-court-assess-the-risk-of-force-under-18-usc-924c3b). [Can any firearm conviction rest solely on the residual definition?](holdings/criminal-procedure.md#can-any-firearm-conviction-rest-solely-on-the-residual-definition). [May the mandate limit relief to entry of revised judgments after vacatur of Count Two?](holdings/criminal-procedure-sentencing-and-capital.md#may-the-mandate-limit-relief-to-entry-of-revised-judgments-after-vacatur-of-count-two).
 
@@ -18403,9 +18410,9 @@ Courts decide the legal standard independently, give due weight to administrativ
 
 **Current rule:** Identify a protected interest and a loss attributable to the university. A degree candidate enrolled under existing disciplinary commitments can plead a protected deprivation by alleging a serious official misconduct finding that forced loss of student status. Reputation alone is insufficient. A separate property entitlement depends on substantive enrollment terms. Negotiating departure alone establishes neither voluntary withdrawal nor knowing waiver.
 
-Weigh the private interest, risk of error and likely value of further process against institutional interests and burdens. When a finding exposing the student to expulsion and loss of a protected interest depends on resolving materially conflicting accounts and decisive testimony has had no meaningful test, provide live, responsive questioning of material adverse witnesses before the impartial factfinder resolves the conflict. A written response alone is insufficient.
+Weigh the private interest, risk of error and likely value of further process against institutional interests and burdens. When a finding exposing the student to expulsion and loss of a protected interest depends on resolving materially conflicting accounts and decisive testimony has had no meaningful test, give the student an opportunity for live, responsive questioning of material adverse witnesses in the presence of the impartial factfinder before that factfinder resolves the conflict. A written response alone is insufficient.
 
-A neutral examiner may conduct the exchange. Disclose the substance of adverse evidence, let the student identify material questions, convey the challenge to the witness and let the student learn the answers in time to pursue necessary follow-up before the factfinder. Rephrasing, separation, remote participation and exclusion of irrelevant, repetitive or harassing questions are permissible if material challenges remain possible. Neither personal examination by the student or a representative nor repetition on appeal after an adequate opportunity is required.
+A neutral examiner may conduct the exchange. Disclose the substance of adverse evidence, let the student identify material questions, convey the challenge to the witness and let the student learn the answers in time to pursue necessary follow-up before the factfinder. Rephrasing, physical separation, remote participation and exclusion of irrelevant, repetitive or harassing questions are permissible if material challenges remain possible. Neither personal examination by the student or a representative nor repetition on appeal after an adequate opportunity is required.
 
 Determine responsibility and relief separately for each defendant. Continuing consequences may require a fair new adjudication. Denial of process alone does not entitle the student to exoneration or reenrollment.
 
@@ -31806,7 +31813,7 @@ For reappointment without interruption to the same Executive department office, 
 
 A recipient may sue before funds are lost when objective evidence at filing shows a credible threat to its funding already affecting concrete fiscal and policy decisions, the authority issue is fit for resolution and delay requires consequential choices now. Uncertainty about the amount or distribution through an intermediary need not defeat that showing. Require continuing exposure and effective relief against each implementing officer. A later enforcement limitation ends the dispute by voluntary cessation only if the Government makes it absolutely clear the challenged conduct cannot reasonably recur.
 
-Absent displacement, §1331 and traditional equity permit prospective restraint of implementing officers exceeding their authority, subject to §702’s limits on the immunity waiver. Independently require irreparable injury, inadequate legal remedies, favorable equities and consistency with the public interest for a permanent injunction. Protect the plaintiff’s direct and pass-through funding wherever the threatening decision occurs. Reach beyond the plaintiff’s dealings only as necessary on the evidence for complete protection. The geographic reach of the policy alone cannot justify that extension.
+Absent displacement, §1331 and traditional equity permit prospective restraint of implementing officers exceeding their authority, subject to §702’s limits on the immunity waiver. Independently require irreparable injury, inadequate legal remedies, favorable equities and consistency with the public interest for a permanent injunction. A court may protect the plaintiff’s direct funding, pass-through funding or both wherever the threatening decision occurs. The evidence must support each restraint. Reach beyond the plaintiff’s dealings only as necessary on the evidence for complete protection. The geographic reach of the policy alone cannot justify that extension.
 
 **Authority by component:**
 

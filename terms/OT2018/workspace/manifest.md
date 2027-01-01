@@ -251,7 +251,7 @@ These are checks for Run in event-date order. Consult only effective rulings tha
 | 85 | Rehaif | Distinguish 67, *Jimenez*, on a different prohibited class from the knowledge question. Keep 74, *Gamble*, separate. |
 | 88 | Brixen | Check *Sanchez-Jara* (15), *Vergara* (48) and *State v. Brown* (53) for any rule applicable to triggering a notification. |
 | 89 | Dutra | Check whether 29, *DeVries*, reaches maritime remedies beyond warning duties. |
-| 92 | Davis | Keep the elements and burglary questions in 3, 9 and 71 distinct from the residual clause. |
+| 92 | Davis | Keep the elements and burglary questions in 3, 9 and 71 distinct from the residual clause. First Step Act §403 concerns the separate repeat penalty. Application to either defendant lies outside the grant. |
 | 93 | San Jose | Check *Emmons* (5), *Keates* (40) and *Matthews* (43) for current review. Preserve the June 2016 notice cutoff. |
 | 94 | Morris County | Compare 78, *American Legion*, on public display with funding of private repairs. |
 | 96 | Kisor | Check the scope of 66 and 77 on rulemaking and statutory review channels. |
@@ -271,3 +271,7 @@ Rows 22 and 24, 80 and 81, and 103–105 remain in their respective common date 
 
 - 2018-10-06 · Gorsuch takes the vacant seat as the most junior Associate Justice. [Record](../records/gorsuch-oath_admitted-institutional-event_2018-10-06.md)
 - 2018-10-19 · Gorsuch receives the Eighth and Tenth. The other eleven assignments continue under the complete order. [Record](../records/circuit-allotments_admitted-institutional-event_2018-10-19.md)
+
+## Statutory changes outside the scheduled inventory
+
+- 2018-12-21 · First Step Act of 2018, §403 · Congress changed the trigger for the repeat penalty under 18 U.S.C. §924(c)(1)(C) and specified which earlier offenses the amendment covers. [Record](../records/first-step-act-section-403_source_2018-12-21.md)

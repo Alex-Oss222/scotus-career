@@ -20,6 +20,8 @@ The October 6 oath and October 19 reallotment took effect on schedule. The Octob
 
 Prior effective sources continue within their own scope and transition rules. The OT2017 admission of CLOUD Act §103 on 2018-03-23 concerns covered provider duties regardless of data location and separate comity provisions. The March 30 replacement process and April 3 response in *United States v. Microsoft* concern that docket alone. The October 1 interim allotment is administrative.
 
+**First Step Act of 2018, §403, effective December 21, 2018.** Under amended §924(c)(1)(C), the repeat penalty requires a violation of §924(c) committed after a prior conviction under that subsection became final. For an offense committed before December 21, 2018, §403 applies only if no sentence for that offense had been imposed as of that date. The same-prosecution rule of *Deal v. United States* continues only under the former text. The amendment leaves mandatory consecutive service and §924(c)(3) unchanged.
+
 Apply pre-divergence law to the extent still in force. Check any relevant later noncase change against its effective date and the predicate rule in Engine §2 before use. Historical Court actions do not enter the law merely because a brief mentions them.
 
 For each row use the law effective immediately before its event date. Start with the opening trackers and apply all intervening effective Records, observing each source’s own effective time. Reconcile earlier dependencies in date order and refresh the affected material before proceeding. Treat a newly discovered earlier event under Engine §2 before advancing the cursor.
@@ -160,7 +162,7 @@ These are checks for Run in event-date order. Consult only effective rulings tha
 | 85 | Rehaif | Distinguish 67, *Jimenez*, on a different prohibited class from the knowledge question. Keep 74, *Gamble*, separate. |
 | 88 | Brixen | Check *Sanchez-Jara* (15), *Vergara* (48) and *State v. Brown* (53) for any rule applicable to triggering a notification. |
 | 89 | Dutra | Check whether 29, *DeVries*, reaches maritime remedies beyond warning duties. |
-| 92 | Davis | Keep the elements and burglary questions in 3, 9 and 71 distinct from the residual clause. |
+| 92 | Davis | Keep the elements and burglary questions in 3, 9 and 71 distinct from the residual clause. First Step Act §403 concerns the separate repeat penalty. Application to either defendant lies outside the grant. |
 | 93 | San Jose | Check *Emmons* (5), *Keates* (40) and *Matthews* (43) for current review. Preserve the June 2016 notice cutoff. |
 | 94 | Morris County | Compare 78, *American Legion*, on public display with funding of private repairs. |
 | 96 | Kisor | Check the scope of 66 and 77 on rulemaking and statutory review channels. |

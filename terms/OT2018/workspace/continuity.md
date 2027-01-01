@@ -16,7 +16,7 @@ Through 2019-06-27, Rucho v. Common Cause / Lamone v. Benisek. All 105 scheduled
 
 The October 6 oath and October 19 reallotment took effect on schedule. The October 1 interim allotment terminated at the end of October 18. The last OT2017 group comprised North Carolina v. Covington, Sause v. Bauer and Sexton v. Beaudreaux.
 
-The manifest in terms/OT2018/workspace/manifest.md retains all 105 events and 15 unscheduled matters. 105 inventory decisions are complete. The two institutional admissions are outside the case inventory.
+The manifest in terms/OT2018/workspace/manifest.md retains all 105 events and 15 unscheduled matters. 105 inventory decisions are complete. The oath, circuit reallotment and December 21 statutory amendment are outside the case inventory.
 
 ## Completed Events and Admitted Sources
 
@@ -26,6 +26,7 @@ The manifest in terms/OT2018/workspace/manifest.md retains all 105 events and 15
 - 2018-11-27 · Weyerhaeuser Co. v. United States Fish and Wildlife Service, No. 17-71 — Fifth Circuit vacated and remanded on both questions, 8–0. [Record](../records/weyerhaeuser-v-fish-and-wildlife-service_merits_2018-11-27.md)
 - 2018-12-10 · Authenticom, Inc. v. CDK Global, LLC, Seventh Circuit Nos. 17-2540 and 17-2541 — Both Seventh Circuit vacaturs affirmed, 9–0. [Record](../records/authenticom-v-cdk-global_merits_2018-12-10.md)
 - 2018-12-10 · United States v. Stitt / United States v. Sims, Nos. 17-765 and 17-766 — Stitt reversed and remanded, Sims vacated and remanded, each 9–0. [Record](../records/united-states-v-stitt-and-sims_merits_2018-12-10.md)
+- 2018-12-21 · First Step Act of 2018, §403 · Congress changed the trigger for the repeat penalty under 18 U.S.C. §924(c)(1)(C) and specified which earlier offenses the amendment covers. [Record](../records/first-step-act-section-403_source_2018-12-21.md)
 - 2019-01-07 · City of Escondido v. Emmons, No. 17-1660 — Reverse as to Toth, 9–0, and Craig, 6–3. Restore both individual force judgments. [Record](../records/city-of-escondido-v-emmons_merits_2019-01-07.md)
 - 2019-01-07 · Shoop v. Hill, No. 18-56 — Sixth Circuit vacated in part and remanded, 9–0. [Record](../records/shoop-v-hill_merits_2019-01-07.md)
 - 2019-01-08 · Culbertson v. Berryhill, No. 17-773 — Eleventh Circuit reversed on aggregation and remanded, 9–0. [Record](../records/culbertson-v-berryhill_merits_2019-01-08.md)
@@ -133,6 +134,8 @@ The manifest in terms/OT2018/workspace/manifest.md retains all 105 events and 15
 The dates below are the effective dates. Each treatment states what remains in force. The new rulings operate alongside the opening register except as stated. No new unresolved fractured-decision question.
 
 Prior effective sources continue within their own scope and transition rules. The OT2017 admission of CLOUD Act §103 on 2018-03-23 concerns covered provider duties regardless of data location and separate comity provisions. The March 30 replacement process and April 3 response in *United States v. Microsoft* concern that docket alone. The October 1 interim allotment is administrative.
+
+**First Step Act of 2018, §403, effective December 21, 2018.** Under amended §924(c)(1)(C), the repeat penalty requires a violation of §924(c) committed after a prior conviction under that subsection became final. For an offense committed before December 21, 2018, §403 applies only if no sentence for that offense had been imposed as of that date. The same-prosecution rule of *Deal v. United States* continues only under the former text. The amendment leaves mandatory consecutive service and §924(c)(3) unchanged.
 
 Apply pre-divergence law to the extent still in force. Check any relevant later noncase change against its effective date and the predicate rule in Engine §2 before use. Historical Court actions do not enter the law merely because a brief mentions them.
 
@@ -6584,7 +6587,7 @@ These are checks for Run in event-date order. Consult only effective rulings tha
 | 85 | Rehaif | Distinguish 67, *Jimenez*, on a different prohibited class from the knowledge question. Keep 74, *Gamble*, separate. |
 | 88 | Brixen | Check *Sanchez-Jara* (15), *Vergara* (48) and *State v. Brown* (53) for any rule applicable to triggering a notification. |
 | 89 | Dutra | Check whether 29, *DeVries*, reaches maritime remedies beyond warning duties. |
-| 92 | Davis | Keep the elements and burglary questions in 3, 9 and 71 distinct from the residual clause. |
+| 92 | Davis | Keep the elements and burglary questions in 3, 9 and 71 distinct from the residual clause. First Step Act §403 concerns the separate repeat penalty. Application to either defendant lies outside the grant. |
 | 93 | San Jose | Check *Emmons* (5), *Keates* (40) and *Matthews* (43) for current review. Preserve the June 2016 notice cutoff. |
 | 94 | Morris County | Compare 78, *American Legion*, on public display with funding of private repairs. |
 | 96 | Kisor | Check the scope of 66 and 77 on rulemaking and statutory review channels. |
@@ -8029,4 +8032,4 @@ No stopped matter. Carry the fifteen unscheduled matters at their recorded stage
 
 ## Source and Research Cutoff
 
-Through 2019-06-27 for completed matters. The three opening registers, Composition orders, two institutional admissions and 105 decision files identified above supply the baseline and intervening law. Each event uses the law and record effective on its own date. No follow-on action is inferred from a remand.
+Through 2019-06-27 for completed matters. The three opening registers, Composition orders, two institutional admissions, First Step Act §403 and 105 decision files identified above supply the baseline and intervening law. Each event uses the law and record effective on its own date. No follow-on action is inferred from a remand.
