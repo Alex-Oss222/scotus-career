@@ -1,6 +1,16 @@
 # OT2019 Term Working Ledger
 
-At opening on 2019-10-07 there are no OT2019 Decision Records, Admitted Source Records or corrections. The latest completed Court events belong to OT2018, effective 2019-06-27. Scheduled events and undated carryovers appear in `manifest.md` and have no ledger entry at opening.
+Generated from canonical Records in effective-date and case-name order; repository commitment order was not read. Records control if this index conflicts with them.
 
-| Effective date | Case or instrument | Action | Record | Correction |
-|---|---|---|---|---|
+| Effective-date order | Effective date | Case and dockets | Event | Result | Version / lineage | Record |
+|---:|---|---|---|---|---|---|
+| 1 | 2019-11-25 | Ohio A. Philip Randolph Institute v. Householder, Nos. 19-70 and 19-110, below 1:18-cv-00357 | OT2019 · Merits decision on direct appeals · 2019-11-25 | Both appeals affirmed in part, reversed in part, vacated in part and remanded. Districts 1 and 2 liability and prompt cure 8–1. Other liability and injunction vacated 9–0. Standing directions vary from 6–3 to 9–0. | Original decision. | [record](../records/Ohio-A-Philip-Randolph-Institute-v-Householder_direct-appeals_2019-11-25.md) |
+| 2 | 2019-11-25 | Thompson v. Hebdon, 19-122 | OT2019 · Certiorari and summary merits decision · 2019-11-25 | Certiorari granted. Both contribution rulings vacated and remanded, 9–0 on each. | Original decision. | [record](../records/Thompson-v-Hebdon_summary-merits_2019-11-25.md) |
+| 3 | 2019-12-10 | Davison v. Randall, 17-2002; 17-2003 | OT2019 · Merits decision on certiorari · 2019-12-10 | Individual declaration affirmed 8–1. | Original decision. | [record](../records/Davison-v-Randall_merits_2019-12-10.md) |
+| 4 | 2019-12-10 | Rotkiske v. Klemm, 18-328 | OT2019 · Merits decision on certiorari · 2019-12-10 | Dismissal affirmed 8–1. Ordinary occurrence rule 9–0. | Original decision. | [record](../records/Rotkiske-v-Klemm_merits_2019-12-10.md) |
+| 5 | 2019-12-11 | Bishop v. United States, 18-2019 | OT2019 · Merits decision on certiorari · 2019-12-11 | Judgment affirming conviction and sentence vacated 6–3. Remand for admissibility and harmlessness review. | Original decision. | [record](../records/Bishop-v-United-States_merits_2019-12-11.md) |
+| 6 | 2019-12-11 | Peter v. NantKwest, Inc., 18-801 | OT2019 · Merits decision on certiorari · 2019-12-11 | Denial of legal personnel expenses affirmed 9–0. | Original decision. | [record](../records/Peter-v-NantKwest_merits_2019-12-11.md) |
+| 7 | 2020-01-14 | Bistrian v. Levi, 18-1967, 18-1991, 18-1992, 18-2011 and 18-2017 | OT2019 · Merits decision on certiorari · 2020-01-14 | Denial of summary judgment on Count I affirmed 8–1 in all five appeals. New context 7–2. Returned for individual proceedings. | Original decision. | [record](../records/Bistrian-v-Levi_merits_2020-01-14.md) |
+| 8 | 2020-01-14 | Retirement Plans Committee of IBM v. Jander, 18-1165 | OT2019 · Merits decision on certiorari · 2020-01-14 | Reversal of dismissal vacated 9–0. Remanded for consideration of the proper objections to the proposed disclosure. | Original decision. | [record](../records/Retirement-Plans-Committee-of-IBM-v-Jander_merits_2020-01-14.md) |
+| 9 | 2020-01-14 | Ritzen Group, Inc. v. Jackson Masonry, LLC, 18-938 | OT2019 · Merits decision on certiorari · 2020-01-14 | Dismissal of the late stay appeal affirmed 9–0. | Original decision. | [record](../records/Ritzen-Group-v-Jackson-Masonry_merits_2020-01-14.md) |
+| 10 | 2020-01-14 | Taupier v. Connecticut, SC 19950 | OT2019 · Merits decision on certiorari · 2020-01-14 | Four convictions affirmed 5–4 each. Serious meaning and use of the reply sustained 9–0. | Original decision. | [record](../records/Taupier-v-Connecticut_merits_2020-01-14.md) |

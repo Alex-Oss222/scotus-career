@@ -2,7 +2,7 @@
 
 The 96 scheduled events form 29 date groups in seven chunks of 10, 14, 15, 15, 14, 13 and 15. The calendar runs from 2019-11-25 through 2020-07-14. Every matter is properly before the Court at its scheduled event regardless of the date of the decision below. Consolidated matters occupy one row each.
 
-A trailing **+** identifies one of the 33 Standing State §4 inventory grants awaiting merits review. The caption retains the mark. The docket cell belongs to the court below, and the event date is assigned. Use the index and neutral case identification for the lower court and Standing State for the grant’s scope. These 33 grants are counted once within the 96.
+A trailing **+** identifies one of the 33 Standing State §4 inventory grants at the opening of the term. The mark is part of the inventory only. The Status column shows which grants still await decision. The docket cell belongs to the court below, and the event date is assigned. Use the index and neutral case identification for the lower court and Standing State for the grant’s scope. These 33 grants are counted once within the 96.
 
 All rows have category MERITS. The event types are scheduling labels only. They settle no public form, participation, vote or result. A per curiam label carries no historical division of the Court. Rows 1, 11, 28 and 67 come on petitions with a possible summary disposition. Rows 8, 45, 85 and 94 come after merits submission. Rows 34 and 96 seek interim relief.
 
@@ -10,16 +10,16 @@ All rows have category MERITS. The event types are scheduling labels only. They 
 
 | Event date | Chunk | Case or matter | Citation or docket | Category | Event type | Status | No. | Area of law |
 |---|---|---|---|---|---|---|---|---|
-| 2019-11-25 | OT_2019CHUNK1 | Thompson v. Hebdon | 19-122 | MERITS | Summary per curiam decision | Open | 1 | First Amendment · Campaign contributions |
-| 2019-11-25 | OT_2019CHUNK1 | Ohio A. Philip Randolph Institute v. Householder + | 1:18-cv-00357 | MERITS | Merits decision | Open | 2 | Election law · Partisan gerrymandering |
-| 2019-12-10 | OT_2019CHUNK1 | Rotkiske v. Klemm | 18-328 | MERITS | Merits decision | Open | 3 | Consumer protection · Limitations |
-| 2019-12-10 | OT_2019CHUNK1 | Davison v. Randall + | 17-2002; 17-2003 | MERITS | Merits decision | Open | 4 | First Amendment · Social media |
-| 2019-12-11 | OT_2019CHUNK1 | Peter v. NantKwest, Inc. | 18-801 | MERITS | Merits decision | Open | 5 | Patents · Litigation expenses |
-| 2019-12-11 | OT_2019CHUNK1 | Bishop v. United States + | 18-2019 | MERITS | Merits decision | Open | 6 | Criminal investigations · Phone warrants |
-| 2020-01-14 | OT_2019CHUNK1 | Ritzen Group, Inc. v. Jackson Masonry, LLC | 18-938 | MERITS | Merits decision | Open | 7 | Bankruptcy · Finality |
-| 2020-01-14 | OT_2019CHUNK1 | Retirement Plans Committee of IBM v. Jander | 18-1165 | MERITS | Per curiam decision after merits submission | Open | 8 | ERISA · Employer stock |
-| 2020-01-14 | OT_2019CHUNK1 | Bistrian v. Levi + | 18-1967 | MERITS | Merits decision | Open | 9 | Civil rights · Federal detention |
-| 2020-01-14 | OT_2019CHUNK1 | Taupier v. Connecticut + | SC 19950 | MERITS | Merits decision | Open | 10 | First Amendment · Emailed threats |
+| 2019-11-25 | OT_2019CHUNK1 | Thompson v. Hebdon | 19-122 | MERITS | Summary per curiam decision | Completed: Thompson-v-Hebdon_summary-merits_2019-11-25.md | 1 | First Amendment · Campaign contributions |
+| 2019-11-25 | OT_2019CHUNK1 | Ohio A. Philip Randolph Institute v. Householder + | 1:18-cv-00357 | MERITS | Merits decision | Completed: Ohio-A-Philip-Randolph-Institute-v-Householder_direct-appeals_2019-11-25.md | 2 | Election law · Partisan gerrymandering |
+| 2019-12-10 | OT_2019CHUNK1 | Rotkiske v. Klemm | 18-328 | MERITS | Merits decision | Completed: Rotkiske-v-Klemm_merits_2019-12-10.md | 3 | Consumer protection · Limitations |
+| 2019-12-10 | OT_2019CHUNK1 | Davison v. Randall + | 17-2002; 17-2003 | MERITS | Merits decision | Completed: Davison-v-Randall_merits_2019-12-10.md | 4 | First Amendment · Social media |
+| 2019-12-11 | OT_2019CHUNK1 | Peter v. NantKwest, Inc. | 18-801 | MERITS | Merits decision | Completed: Peter-v-NantKwest_merits_2019-12-11.md | 5 | Patents · Litigation expenses |
+| 2019-12-11 | OT_2019CHUNK1 | Bishop v. United States + | 18-2019 | MERITS | Merits decision | Completed: Bishop-v-United-States_merits_2019-12-11.md | 6 | Criminal investigations · Phone warrants |
+| 2020-01-14 | OT_2019CHUNK1 | Ritzen Group, Inc. v. Jackson Masonry, LLC | 18-938 | MERITS | Merits decision | Completed: Ritzen-Group-v-Jackson-Masonry_merits_2020-01-14.md | 7 | Bankruptcy · Finality |
+| 2020-01-14 | OT_2019CHUNK1 | Retirement Plans Committee of IBM v. Jander | 18-1165 | MERITS | Per curiam decision after merits submission | Completed: Retirement-Plans-Committee-of-IBM-v-Jander_merits_2020-01-14.md | 8 | ERISA · Employer stock |
+| 2020-01-14 | OT_2019CHUNK1 | Bistrian v. Levi + | 18-1967 | MERITS | Merits decision | Completed: Bistrian-v-Levi_merits_2020-01-14.md | 9 | Civil rights · Federal detention |
+| 2020-01-14 | OT_2019CHUNK1 | Taupier v. Connecticut + | SC 19950 | MERITS | Merits decision | Completed: Taupier-v-Connecticut_merits_2020-01-14.md | 10 | First Amendment · Emailed threats |
 | 2020-02-24 | OT_2019CHUNK2 | Roman Catholic Archdiocese of San Juan v. Acevedo Feliciano | 18-921 | MERITS | Summary per curiam decision | Open | 11 | Federal courts · Removal |
 | 2020-02-24 | OT_2019CHUNK2 | Ackell v. United States + | 17-1784 | MERITS | Merits decision | Open | 12 | First Amendment · Online stalking |
 | 2020-02-25 | OT_2019CHUNK2 | Monasky v. Taglieri | 18-935 | MERITS | Merits decision | Open | 13 | International family law · Child abduction |
