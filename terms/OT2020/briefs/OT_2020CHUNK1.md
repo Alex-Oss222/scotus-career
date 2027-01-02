@@ -114,7 +114,7 @@ If state law forecloses the action, dispose of it on that basis. If the Louisian
 * **Record Status and Support:** As specified in Material Record and the source locators in E; allegations and posture assumptions are not findings.
 * **Threshold, Preservation, and Vehicle Matters:** Summary judgment reviewed de novo. The six respondents’ own knowledge, involvement and reasonable responses remain distinct; the notice question does not establish final liability. The historical petition separately sought narrowed/abolished immunity; respondents defended its common-law basis and statutory stare decisis and asked that §1983’s color-of-law scope be reexamined if immunity is reconsidered. A categorical doctrinal change would require express plenary treatment and full briefing on that statutory issue rather than automatic expansion of this summary-review question.
 * **Relevant Dates:** Conditions occurred in September 2013; Fifth Circuit December 2019.
-* **Companion or Related Matters:** Jessop v. City of Fresno, scheduled for November 9, concerns fair warning in a property seizure. Its disposition cannot enter the law governing this November 2 review.
+* **Companion or Related Matters:** Jessop v. City of Fresno, scheduled for October 29, concerns fair warning in a property seizure. Any effective disposition precedes this November 2 review.
 * **Participation Matter:** No simulation-specific participation record supplied.
 
 ## B. LAW ENTERING THE CASE
@@ -201,7 +201,7 @@ Apply Hope and reject immunity on the assumed, knowingly imposed egregious condi
 * **Citation or Docket:** Supreme Court petition No. 19-1021; Ninth Circuit No. 17-16756, 936 F.3d 937 (2019).
 * **October Term:** 2020
 * **Entry Stage and Event:** Sim-granted merits review of final summary judgment.
-* **Simulated Event Date:** November 9, 2020 (organizationally assigned for simulated merits review).
+* **Simulated Event Date:** October 29, 2020 (supplied calendar date).
 * **Question Presented:** Whether it was clearly established that the Fourth Amendment prohibited officers from stealing property identified in a search warrant. Petition, p. i; no categorical challenge to §1983 qualified immunity was presented.
 * **Question Granted:** The stated case-specific question controls the simulated grant. It necessarily permits deciding the Fourth Amendment character of an alleged appropriation; the historical petition did not separately seek abolition of qualified immunity.
 * **Court and Judgment Under Review:** Ninth Circuit affirmed summary judgment for officers on immunity, assuming the alleged theft without deciding whether the Fourth Amendment was violated.
@@ -217,7 +217,7 @@ Apply Hope and reject immunity on the assumed, knowingly imposed egregious condi
 
 * **Current Through:** Completed OT2019 Holdings through July 14, 2020 (96 events), subject to effective intervening decisions. No adopted earlier OT2020 decision or separately supplied Standards and Tests register was available for independent review; reusable doctrine is sourced to the adopted Holdings propositions.
 * **Earlier Same-Term Decisions:** No adopted decision text supplied for earlier OT2020 events; do not use historical opinions or any proposed position as entering law.
-* **Unresolved Same-Term Dependencies:** Check any effective November 2 holding in Taylor v. Riojas on how courts assess fair warning in obvious cases. No adopted text was supplied. The officers’ notice remains measured against the law in force in 2013.
+* **Unresolved Same-Term Dependencies:** None identified. The officers’ notice remains measured against the law in force in 2013.
 * **Institutional or Procedural Law:** Review remains confined to the actual granted matter, its record, and lawful judgment channels.
 
 ### Issue 1: Fourth Amendment and immunity

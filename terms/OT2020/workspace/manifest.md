@@ -2,7 +2,7 @@
 
 ## Scheduled inventory
 
-The 84 scheduled events span eight chunks and 52 dates from 2020-11-02 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, each awaiting merits review on its assigned date. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
+The 84 scheduled events span eight chunks and 52 dates from 2020-10-29 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, each awaiting merits review on its assigned date. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
 
 The two ORIGINAL proceedings are Texas v. New Mexico (row 10) and Florida v. Georgia (row 32). The other 82 events use MERITS, including the three applications. Event types are scheduling labels only. They prescribe no form of decision, participation, vote, division or result. This includes both kinds of per curiam label.
 
@@ -12,9 +12,9 @@ The [case index](../case-list.md) supplies the row numbers, order, captions, doc
 
 | Event date | Chunk | Case or matter | Citation or docket | Category | Event type | Status | No. | Area of law |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2020-11-02 | OT_2020CHUNK1 | Mckesson v. Doe | 19-1108 | MERITS | Summary per curiam decision | Open | 1 | Torts and free speech · Liability of a protest organizer |
-| 2020-11-02 | OT_2020CHUNK1 | Taylor v. Riojas | 19-1261 | MERITS | Summary per curiam decision | Open | 2 | Eighth Amendment · Conditions of confinement and qualified immunity |
-| 2020-11-09 | OT_2020CHUNK1 | Jessop v. City of Fresno + | 17-16756 | MERITS | Merits decision | Open | 3 | Fourth Amendment · Taking seized property and qualified immunity |
+| 2020-10-29 | OT_2020CHUNK1 | Jessop v. City of Fresno + | 17-16756 | MERITS | Merits decision | Open | 1 | Fourth Amendment · Taking seized property and qualified immunity |
+| 2020-11-02 | OT_2020CHUNK1 | Mckesson v. Doe | 19-1108 | MERITS | Summary per curiam decision | Open | 2 | Torts and free speech · Liability of a protest organizer |
+| 2020-11-02 | OT_2020CHUNK1 | Taylor v. Riojas | 19-1261 | MERITS | Summary per curiam decision | Open | 3 | Eighth Amendment · Conditions of confinement and qualified immunity |
 | 2020-11-19 | OT_2020CHUNK1 | Center for Biological Diversity v. McAleenan + | 1:18-cv-00655 | MERITS | Merits decision | Open | 4 | Separation of powers · Border-construction waivers |
 | 2020-11-25 | OT_2020CHUNK1 | Roman Catholic Diocese of Brooklyn v. Cuomo | 20A87 | MERITS | Emergency application for injunctive relief | Open | 5 | Free exercise · Occupancy limits on worship |
 | 2020-12-10 | OT_2020CHUNK1 | Tanzin v. Tanvir | 19-71 | MERITS | Merits decision | Open | 6 | Religious liberty · Damages under RFRA |
@@ -132,7 +132,7 @@ Use the law effective immediately before each event date. Apply earlier effectiv
 
 | Event date | Rows sharing the baseline | Chunks |
 | --- | --- | --- |
-| 2020-11-02 | 1–2 | 1 |
+| 2020-11-02 | 2–3 | 1 |
 | 2020-12-10 | 6–9 | 1 |
 | 2020-12-14 | 10–11 | 1 |
 | 2021-02-03 | 17–19 | 2 |
@@ -176,7 +176,7 @@ The October 19, 2018 allotments continue as modified by the September 18, 2020 i
 | Eleventh | Thomas | Thomas |
 | Federal | Stone-Zsela | Stone-Zsela |
 
-The oath and reallotment are scheduled institutional changes outside the 84 events. Under Engine §2, record each through an Admitted Source Record at Run, before the first affected Court action. The oath precedes rows 1–2 on November 2. The November 20 order falls between rows 4 and 5. Neither transition has been processed as an OT2020 event at opening.
+The oath and reallotment are scheduled institutional changes outside the 84 events. Under Engine §2, record each through an Admitted Source Record at Run, before the first affected Court action. The oath precedes rows 1–3, on October 29 and November 2. The November 20 order falls between rows 4 and 5. Neither transition has been processed as an OT2020 event at opening.
 
 ## Participation checks for Run
 
@@ -199,7 +199,7 @@ Run must establish participation under Engine §6 at argument or submission and 
 
 The Participation Matter fields for rows 6, 7, 8, 9 and 10 note historical nonparticipation by Barrett. Each is a flag to establish the facts independently under §6. Row 44’s note concerns Alito alone and supplies no participation fact for this Court.
 
-For paper review, establish actual submission and any resubmission separately for rows 1 (Mckesson), 2 (Taylor), 11 (Shinn), 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 18, 19, 65–67, 71 and 75–78, on all sixteen grants (rows 3, 4, 12, 14, 20, 21, 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
+For paper review, establish actual submission and any resubmission separately for rows 2 (Mckesson), 3 (Taylor), 11 (Shinn), 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 18, 19, 65–67, 71 and 75–78, on all sixteen grants (rows 1, 4, 12, 14, 20, 21, 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
 
 **All matters · Justice Kruger.** At Run, neutral preflight must apply the Part II screen for prior representative work under Engine §6 in every OT2020 matter. Check separately for a proceeding pending in a California state court during her service from January 5 to September 21, 2015. The available scheduling fields establish no such overlap. In row 67, Lange v. California, the incident was in October 2016. For row 26, Kirkpatrick v. Chappell, verify the dates of the earlier state proceedings if material. Review is from the Ninth Circuit. The scheduling field leaves the date of the state waiver order unverified. A federal proceeding in California alone does not establish state-court pendency.
 
@@ -221,8 +221,8 @@ At Run, reconcile these flags in effective-date order. Verify the scope of each 
 
 | Inventory matter | Reconciliation at Run |
 | --- | --- |
-| 1 · Mckesson | Distinguish the earlier petition concerning a withdrawn appellate opinion from review of the operative judgment. |
-| 2 · Taylor → 3 · Jessop → 12 · Baxter | Check the November 2 fair-warning analysis for Jessop on November 9. Then check both decisions and intervening immunity law for Baxter on December 17. Preserve the distinct conduct dates and settings. No later ruling supplies earlier notice. |
+| 1 · Jessop → 3 · Taylor → 12 · Baxter | Check the October 29 fair-warning analysis in Jessop for Taylor on November 2. Then check both decisions and intervening immunity law for Baxter on December 17. Preserve the distinct conduct dates and settings. No later ruling supplies earlier notice. |
+| 2 · Mckesson | Distinguish the earlier petition concerning a withdrawn appellate opinion from review of the operative judgment. |
 | 4 · Center for Biological Diversity | Check the scope of In re Border Infrastructure Environmental Litigation (June 10, 2019). Different projects under the same waiver provision do not make this a return from that litigation. |
 | 5 · Roman Catholic Diocese | Keep the related Agudath Israel application outside this inventory. Preserve the scope, duration and effect of any relief for later checks. |
 | 8 · Briggs | Address both dockets together, including Collins and Daniels in the second. |

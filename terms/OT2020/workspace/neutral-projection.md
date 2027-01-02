@@ -4,13 +4,13 @@
 
 October Term 2020 opens October 5, 2020, before any current-term action. The divergence point is October 7, 1991, when Chief Justice Stone-Zsela replaced Rehnquist at the opening of OT1991. All three opening trackers carry the January 1, 2027 edition, last completed October Term 2019, processed through July 14, 2020 after all 96 completed OT2019 Court events. The edition date does not advance the law.
 
-The last Court event was Barr v. Lee, 20A8, on July 14, 2020. The latest institutional change in force is the September 18, 2020 vacancy and interim Third Circuit allotment. The next change is Barrett’s October 27 oath. The first Court events are Mckesson v. Doe (19-1108) and Taylor v. Riojas (19-1261), together on November 2, 2020 in chunk 1.
+The last Court event was Barr v. Lee, 20A8, on July 14, 2020. The latest institutional change in force is the September 18, 2020 vacancy and interim Third Circuit allotment. The next change is Barrett’s October 27 oath. The first Court event is Jessop v. City of Fresno (17-16756) on October 29, 2020, followed by Mckesson v. Doe (19-1108) and Taylor v. Riojas (19-1261), together on November 2, 2020, all in chunk 1.
 
-The 84 scheduled events span eight chunks and 52 dates from 2020-11-02 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, each awaiting merits review on its assigned date. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
+The 84 scheduled events span eight chunks and 52 dates from 2020-10-29 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, each awaiting merits review on its assigned date. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
 
 | Chunk | Inventory rows | Events | First date | Last date |
 | --- | --- | --- | --- | --- |
-| 1 | 1–11 | 11 | 2020-11-02 | 2020-12-14 |
+| 1 | 1–11 | 11 | 2020-10-29 | 2020-12-14 |
 | 2 | 12–21 | 10 | 2020-12-17 | 2021-02-22 |
 | 3 | 22–32 | 11 | 2021-02-25 | 2021-04-01 |
 | 4 | 33–42 | 10 | 2021-04-05 | 2021-05-17 |
@@ -59,7 +59,7 @@ The October 19, 2018 allotments continue as modified by the September 18, 2020 i
 | Eleventh | Thomas | Thomas |
 | Federal | Stone-Zsela | Stone-Zsela |
 
-The oath precedes the first two events. Apply the new circuit order from November 20, between rows 4 and 5. The scheduled changes have no earlier effect.
+The oath precedes the first three events. Apply the new circuit order from November 20, between rows 4 and 5. The scheduled changes have no earlier effect.
 
 ### Participation
 
@@ -80,7 +80,7 @@ Run must establish participation under Engine §6 at argument or submission and 
 | 28 | Ford Motor Co. v. Montana Eighth Judicial District Court | October 7, 2020 argument. Verify both dockets and any reargument. |
 | 33 | Google LLC v. Oracle America, Inc. | October 7, 2020 argument. Verify any reargument. |
 
-For paper review, establish actual submission and any resubmission separately for rows 1 (Mckesson), 2 (Taylor), 11 (Shinn), 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 18, 19, 65–67, 71 and 75–78, on all sixteen grants (rows 3, 4, 12, 14, 20, 21, 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
+For paper review, establish actual submission and any resubmission separately for rows 2 (Mckesson), 3 (Taylor), 11 (Shinn), 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 18, 19, 65–67, 71 and 75–78, on all sixteen grants (rows 1, 4, 12, 14, 20, 21, 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
 
 **All matters · Justice Kruger.** At Run, neutral preflight must apply the Part II screen for prior representative work under Engine §6 in every OT2020 matter. Check separately for a proceeding pending in a California state court during her service from January 5 to September 21, 2015. The available scheduling fields establish no such overlap. In row 67, Lange v. California, the incident was in October 2016. For row 26, Kirkpatrick v. Chappell, verify the dates of the earlier state proceedings if material. Review is from the Ninth Circuit. The scheduling field leaves the date of the state waiver order unverified. A federal proceeding in California alone does not establish state-court pendency.
 
@@ -129,8 +129,8 @@ At Run, reconcile these flags in effective-date order. Verify the scope of each 
 
 | Inventory matter | Reconciliation at Run |
 | --- | --- |
-| 1 · Mckesson | Distinguish the earlier petition concerning a withdrawn appellate opinion from review of the operative judgment. |
-| 2 · Taylor → 3 · Jessop → 12 · Baxter | Check the November 2 fair-warning analysis for Jessop on November 9. Then check both decisions and intervening immunity law for Baxter on December 17. Preserve the distinct conduct dates and settings. No later ruling supplies earlier notice. |
+| 1 · Jessop → 3 · Taylor → 12 · Baxter | Check the October 29 fair-warning analysis in Jessop for Taylor on November 2. Then check both decisions and intervening immunity law for Baxter on December 17. Preserve the distinct conduct dates and settings. No later ruling supplies earlier notice. |
+| 2 · Mckesson | Distinguish the earlier petition concerning a withdrawn appellate opinion from review of the operative judgment. |
 | 4 · Center for Biological Diversity | Check the scope of In re Border Infrastructure Environmental Litigation (June 10, 2019). Different projects under the same waiver provision do not make this a return from that litigation. |
 | 5 · Roman Catholic Diocese | Keep the related Agudath Israel application outside this inventory. Preserve the scope, duration and effect of any relief for later checks. |
 | 8 · Briggs | Address both dockets together, including Collins and Daniels in the second. |

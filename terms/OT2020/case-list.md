@@ -2,9 +2,9 @@
 
 | No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
 |---:|---|---|---|---|---|---|---|
-| 1 | OT_2020CHUNK1 | Mckesson v. Doe | 19-1108 | 2020-11-02 | Summary per curiam decision | MERITS | Torts and free speech · Liability of a protest organizer |
-| 2 | OT_2020CHUNK1 | Taylor v. Riojas | 19-1261 | 2020-11-02 | Summary per curiam decision | MERITS | Eighth Amendment · Conditions of confinement and qualified immunity |
-| 3 | OT_2020CHUNK1 | Jessop v. City of Fresno + | 17-16756 | 2020-11-09 | Merits decision | MERITS | Fourth Amendment · Taking seized property and qualified immunity |
+| 1 | OT_2020CHUNK1 | Jessop v. City of Fresno + | 17-16756 | 2020-10-29 | Merits decision | MERITS | Fourth Amendment · Taking seized property and qualified immunity |
+| 2 | OT_2020CHUNK1 | Mckesson v. Doe | 19-1108 | 2020-11-02 | Summary per curiam decision | MERITS | Torts and free speech · Liability of a protest organizer |
+| 3 | OT_2020CHUNK1 | Taylor v. Riojas | 19-1261 | 2020-11-02 | Summary per curiam decision | MERITS | Eighth Amendment · Conditions of confinement and qualified immunity |
 | 4 | OT_2020CHUNK1 | Center for Biological Diversity v. McAleenan + | 1:18-cv-00655 | 2020-11-19 | Merits decision | MERITS | Separation of powers · Border-construction waivers |
 | 5 | OT_2020CHUNK1 | Roman Catholic Diocese of Brooklyn v. Cuomo | 20A87 | 2020-11-25 | Emergency application for injunctive relief | MERITS | Free exercise · Occupancy limits on worship |
 | 6 | OT_2020CHUNK1 | Tanzin v. Tanvir | 19-71 | 2020-12-10 | Merits decision | MERITS | Religious liberty · Damages under RFRA |
