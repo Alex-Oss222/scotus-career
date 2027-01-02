@@ -2,7 +2,7 @@
 
 ## Scheduled inventory
 
-The 84 scheduled events span eight chunks and 52 dates from 2020-10-29 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, with rows 1 and 4 decided and fourteen awaiting review. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
+The 84 scheduled events span eight chunks and 52 dates from 2020-10-29 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, with rows 1, 4, 12, 14, 20 and 21 decided and ten awaiting review. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
 
 The two ORIGINAL proceedings are Texas v. New Mexico (row 10) and Florida v. Georgia (row 32). The other 82 events use MERITS, including the three applications. Event types are scheduling labels only. They prescribe no form of decision, participation, vote, division or result. This includes both kinds of per curiam label.
 
@@ -23,16 +23,16 @@ The [case index](../case-list.md) supplies the row numbers, order, captions, doc
 | 2020-12-10 | OT_2020CHUNK1 | Rutledge v. Pharmaceutical Care Management Association | 18-540 | MERITS | Merits decision | Completed: Rutledge-v-Pharmaceutical-Care-Management-Association_Merits_2020-12-10.md | 9 | ERISA · Preemption of state pharmacy-benefit regulation |
 | 2020-12-14 | OT_2020CHUNK1 | Texas v. New Mexico | 65, Original | ORIGINAL | Original proceeding: review of River Master determination | Completed: Texas-v-New-Mexico_River-Master-Review_2020-12-14.md | 10 | Interstate water · Pecos River evaporation credit |
 | 2020-12-14 | OT_2020CHUNK1 | Shinn v. Kayer | 19-1302 | MERITS | Summary per curiam decision | Completed: Shinn-v-Kayer_Summary_2020-12-14.md | 11 | Habeas · Deference and capital mitigation |
-| 2020-12-17 | OT_2020CHUNK2 | Baxter v. Bracey + | 18-5102 | MERITS | Merits decision | Open | 12 | Civil rights · Police dogs and qualified immunity |
-| 2020-12-18 | OT_2020CHUNK2 | Trump v. New York | 20-366 | MERITS | Per curiam decision after merits submission | Open | 13 | Census · Apportionment exclusion and ripeness |
-| 2021-01-11 | OT_2020CHUNK2 | Nesbitt v. Candler County, Georgia + | 18-14484 | MERITS | Merits decision | Open | 14 | False Claims Act · Causation for retaliation |
-| 2021-01-14 | OT_2020CHUNK2 | Chicago v. Fulton | 19-357 | MERITS | Merits decision | Open | 15 | Bankruptcy · Automatic stay and retained property |
-| 2021-01-25 | OT_2020CHUNK2 | Henry Schein, Inc. v. Archer & White Sales, Inc. | 19-963 | MERITS | Per curiam decision after merits submission | Open | 16 | Arbitration · Delegation of arbitrability |
-| 2021-02-03 | OT_2020CHUNK2 | Federal Republic of Germany v. Philipp | 19-351 | MERITS | Merits decision | Open | 17 | Foreign sovereign immunity · Expropriation of a state's own nationals |
-| 2021-02-03 | OT_2020CHUNK2 | Salinas v. Railroad Retirement Board | 19-199 | MERITS | Merits decision | Open | 18 | Administrative law · Judicial review of reopening denials |
-| 2021-02-03 | OT_2020CHUNK2 | Republic of Hungary v. Simon | 18-1447 | MERITS | Per curiam decision after merits submission | Open | 19 | Foreign sovereign immunity · Comity and expropriation claims |
-| 2021-02-04 | OT_2020CHUNK2 | Commonwealth v. Davis + | 56 MAP 2018 | MERITS | Merits decision | Open | 20 | Fifth Amendment · Compelled password disclosure |
-| 2021-02-22 | OT_2020CHUNK2 | State v. Jennings + | S-18-1186 | MERITS | Merits decision | Open | 21 | Fourth Amendment · Good faith and historical cell-site records |
+| 2020-12-17 | OT_2020CHUNK2 | Baxter v. Bracey + | 18-5102 | MERITS | Merits decision | Completed: Baxter-v-Bracey_Merits_2020-12-17.md | 12 | Civil rights · Police dogs and qualified immunity |
+| 2020-12-18 | OT_2020CHUNK2 | Trump v. New York | 20-366 | MERITS | Per curiam decision after merits submission | Completed: Trump-v-New-York_Direct-Appeal_2020-12-18.md | 13 | Census · Apportionment exclusion and ripeness |
+| 2021-01-11 | OT_2020CHUNK2 | Nesbitt v. Candler County, Georgia + | 18-14484 | MERITS | Merits decision | Completed: Nesbitt-v-Candler-County-Georgia_Merits_2021-01-11.md | 14 | False Claims Act · Causation for retaliation |
+| 2021-01-14 | OT_2020CHUNK2 | Chicago v. Fulton | 19-357 | MERITS | Merits decision | Completed: Chicago-v-Fulton_Merits_2021-01-14.md | 15 | Bankruptcy · Automatic stay and retained property |
+| 2021-01-25 | OT_2020CHUNK2 | Henry Schein, Inc. v. Archer & White Sales, Inc. | 19-963 | MERITS | Per curiam decision after merits submission | Completed: Henry-Schein-Inc-v-Archer-and-White-Sales-Inc_Merits_2021-01-25.md | 16 | Arbitration · Delegation of arbitrability |
+| 2021-02-03 | OT_2020CHUNK2 | Federal Republic of Germany v. Philipp | 19-351 | MERITS | Merits decision | Completed: Federal-Republic-of-Germany-v-Philipp_Merits_2021-02-03.md | 17 | Foreign sovereign immunity · Expropriation of a state's own nationals |
+| 2021-02-03 | OT_2020CHUNK2 | Salinas v. Railroad Retirement Board | 19-199 | MERITS | Merits decision | Completed: Salinas-v-Railroad-Retirement-Board_Merits_2021-02-03.md | 18 | Administrative law · Judicial review of reopening denials |
+| 2021-02-03 | OT_2020CHUNK2 | Republic of Hungary v. Simon | 18-1447 | MERITS | Per curiam decision after merits submission | Completed: Republic-of-Hungary-v-Simon_Companion_2021-02-03.md | 19 | Foreign sovereign immunity · Comity and expropriation claims |
+| 2021-02-04 | OT_2020CHUNK2 | Commonwealth v. Davis + | 56 MAP 2018 | MERITS | Merits decision | Completed: Commonwealth-v-Davis_Merits_2021-02-04.md | 20 | Fifth Amendment · Compelled password disclosure |
+| 2021-02-22 | OT_2020CHUNK2 | State v. Jennings + | S-18-1186 | MERITS | Merits decision | Completed: State-v-Jennings_Merits_2021-02-22.md | 21 | Fourth Amendment · Good faith and historical cell-site records |
 | 2021-02-25 | OT_2020CHUNK3 | Brownback v. King | 19-546 | MERITS | Merits decision | Open | 22 | Federal Tort Claims Act · Judgment bar |
 | 2021-03-04 | OT_2020CHUNK3 | Pereida v. Wilkinson | 19-438 | MERITS | Merits decision | Open | 23 | Immigration · Burden of proof for cancellation of removal |
 | 2021-03-04 | OT_2020CHUNK3 | U.S. Fish and Wildlife Service v. Sierra Club, Inc. | 19-547 | MERITS | Merits decision | Open | 24 | Freedom of information · Deliberative process privilege |
@@ -121,7 +121,7 @@ Standing State §4 carries sixteen matters. Only Florida v. Georgia has a schedu
 
 ## Earlier Decision Records in the same controversy
 
-- **16 · Henry Schein, Inc. v. Archer & White Sales, Inc.** Reconcile No. 19-963 with the January 8, 2019 Decision Record in No. 17-1272 (OT2018). Trace the Fifth Circuit’s return from vacatur and remand through coverage, each applicant’s basis for enforcement and what the parties delegated for the mixed demand. Keep the separate cross-petition outside this row.
+- **16 · Henry Schein, Inc. v. Archer & White Sales, Inc.** The January 25 disposition in 19-963 addresses the return from the January 8, 2019 mandate in 17-1272. The separate cross-petition 19-1080 lies outside the event.
 - **32 · Florida v. Georgia, No. 142, Original.** The April 1, 2021 event in chunk 3 is the single scheduled return from the June 27, 2018 Decision Record on exceptions to the first report (OT2017). The Court retains jurisdiction over apportionment. The Special Master must hear the parties and report findings and recommendations on water use, harm, the practical benefit of a consumption limit under federal operations and the competing equities. Reconcile the later proceedings and exceptions with that recommittal before relying on any subsequent report.
 
 ## Entering law and shared dates
@@ -180,7 +180,9 @@ Two changes outside the 84 events are effective under the [October 27 judicial o
 
 ## Participation checks for Run
 
-**Through December 14.** Nine participated on rows 1–5 and 11. On rows 1 and 4 the submission dates are unknown and no earlier disqualifying milestone was established. On rows 2 and 3 the October 26 distribution set a fresh paper consideration for October 30. Row 11 had renewed settings through December 11. The renewed settings count as resubmission for participation. No separate formal resubmission order is established. Row 5 was referred after the oath. Eight sat on rows 6–10. Barrett took no part following arguments on October 5 (Carney and Texas), October 6 (Tanzin and Rutledge) and October 13 (Briggs and both respondents in No. 19-184). None was reargued. Kruger participated in all eleven matters. No personal disqualification appeared at either milestone.
+**Through December 14, 2020.** Nine participated on rows 1–5 and 11. On rows 1 and 4 the submission dates are unknown and no earlier disqualifying milestone was established. On rows 2 and 3 the October 26 distribution set a fresh paper consideration for October 30. Row 11 had renewed settings through December 11. The renewed settings count as resubmission for participation. No separate formal resubmission order is established. Row 5 was referred after the oath. Eight sat on rows 6–10. Barrett took no part following arguments on October 5 (Carney and Texas), October 6 (Tanzin and Rutledge) and October 13 (Briggs and both respondents in No. 19-184). None was reargued. Kruger participated in all eleven matters. No personal disqualification appeared at either milestone.
+
+**December 17 through February 22.** Nine participated in rows 12–14 and 16–21. Rows 12, 14, 20 and 21 have no established submission date or earlier disqualifying milestone. Salinas was argued November 2, Trump November 30, Philipp and Simon December 7 and Henry Schein December 8. Eight heard and decided Fulton after its sole October 13 argument. Barrett took no part there. Kruger participated throughout. No personal disqualification was established at either stage.
 
 For each remaining event establish participation under Engine §6 at argument or submission and again at decision, including any reargument, resubmission, vacancy, disqualification, quorum and applicable threshold. Six qualified Justices ordinarily make a quorum. A silent field leaves the register in force. No historical participation or reason for absence transfers.
 
@@ -188,7 +190,6 @@ For each remaining event establish participation under Engine §6 at argument or
 
 | Row | Matter | Milestone to verify |
 | --- | --- | --- |
-| 15 | Chicago v. Fulton | October 13, 2020 argument after postponement. Verify any reargument. |
 | 23 | Pereida v. Wilkinson | October 14, 2020 argument. Verify any reargument. |
 | 27 | Torres v. Madrid | October 14, 2020 argument. Verify any reargument. |
 | 28 | Ford Motor Co. v. Montana Eighth Judicial District Court | October 7, 2020 argument. Verify both dockets and any reargument. |
@@ -196,7 +197,7 @@ For each remaining event establish participation under Engine §6 at argument or
 
 Row 44’s note concerns Alito alone and supplies no participation fact for this Court.
 
-For paper review, establish actual submission and any resubmission separately for rows 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 18, 19, 65–67, 71 and 75–78, on the remaining grants (rows 12, 14, 20, 21, 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
+For paper review, establish actual submission and any resubmission separately for rows 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 65–67, 71 and 75–78, on the remaining grants (rows 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
 
 **All matters · Justice Kruger.** At Run, neutral preflight must apply the Part II screen for prior representative work under Engine §6 in every OT2020 matter. Check separately for a proceeding pending in a California state court during her service from January 5 to September 21, 2015. The available scheduling fields establish no such overlap. In row 67, Lange v. California, the incident was in October 2016. For row 26, Kirkpatrick v. Chappell, verify the dates of the earlier state proceedings if material. Review is from the Ninth Circuit. The scheduling field leaves the date of the state waiver order unverified. A federal proceeding in California alone does not establish state-court pendency.
 
@@ -218,14 +219,14 @@ At Run, reconcile these flags in effective-date order. Verify the scope of each 
 
 | Inventory matter | Reconciliation at Run |
 | --- | --- |
-| 1 · Jessop → 3 · Taylor → 12 · Baxter | Taylor applies the earlier Jessop distinction between conduct-date notice and subsequent authority. Check both decisions and intervening immunity law for Baxter on December 17. Preserve the distinct conduct dates and settings. No later ruling supplies earlier notice. |
+| 1 · Jessop → 3 · Taylor → 12 · Baxter | The December 17 decision applies the current immunity law to the 2014 encounter. Later decisions cannot supply earlier notice. |
 | 2 · Mckesson | The November 2 remand concerns the negligence ruling in No. 19-1108. The Fifth Circuit is to certify duty and scope to Louisiana. The earlier petition concerned the withdrawn opinion. |
 | 4 · Center for Biological Diversity | The November 19 remand applies the June 10, 2019 Border ruling to different projects. Track the three judgments and six waivers separately if they return. |
 | 5 · Roman Catholic Diocese | The Court denied No. 20A87 without prejudice on timing grounds. The expedited appeal continues. Parts I and II control. The four votes for Part III do not resolve comparability. The related Agudath Israel application remains outside this inventory. |
 | 8 · Briggs | The timely-prosecution holding governs both dockets, including Collins and Daniels in the second. The cases return to the military appellate court. |
 | 10 · Texas v. New Mexico | Review and both conditional accounting motions were denied. The Pecos decree continues with the 16,627 acre-foot credit. The separate Rio Grande action with Colorado, No. 141, Original, stays on the unscheduled docket. |
-| 13 · Trump v. New York | Distinguish the apportionment dispute from the earlier citizenship-question case and the still-pending discovery case. |
-| 17 · Philipp and 19 · Simon | Both are scheduled for 2021-02-03. Check for express coordination on the common foreign-sovereign-immunity question. Only an established sequence permits an effective Philipp construction to enter Simon. Otherwise share the pre-date baseline, including with row 18, and keep the two property records separate. |
+| 13 · Trump v. New York | The December 18 judgment concerns apportionment. The earlier questionnaire judgment and the separate discovery petition in No. 18-557 retain their own status. |
+| 17 · Philipp and 19 · Simon | On February 3 the Court coordinated Simon with the effective construction in Philipp. Keep each property record distinct. Salinas entered on the shared independent baseline. |
 | 22 · Brownback and 27 · Torres | Check Taylor, Jessop, Baxter and any intervening immunity decision for surviving individual claims or a later defense. Separate the judgment-bar and seizure issues from immunity and preserve the conduct-date notice inquiry. |
 | 29 · Mays | Check Shinn v. Kayer (row 11) for the governing federal habeas review of ineffective-assistance claims. |
 | 35 · Tandon | Check Roman Catholic Diocese (row 5) for the comparison of regulated activities, emergency standard and relief. Verify any relevant South Bay or Gateway City order before use. Do not assume an order was entered. |

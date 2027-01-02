@@ -1,0 +1,7 @@
+### Simon · No. 18-1447 · February 3, 2021 · Reconciliation after Philipp
+
+The December 7, 2020 argument is confirmed. Nine sit, five control. The Significant rating stands. The coordinated hold ends. The effective *Philipp* opinion expressly rejects the 2016 circuit premise underlying the 2018 direction to proceed. Even a taking constituting genocide must independently violate international expropriation law. *Philipp* leaves comity open.
+
+Thomas, Breyer, Roberts, Sotomayor, Kagan, Kruger, Gorsuch and Barrett each join the previously reconciled vacatur and remand for both Hungary and MÁV, limited to the direction to proceed on surviving property claims. Each joined *Philipp* in full. Their individual grounds in the refreshed model implement the frozen commitments. The alternative affirmance does not apply. Reconsider preserved theories under *Philipp* and *Helmerich* on this record, including ownership, nationality at each taking where material and each defendant’s distinct commercial connection. Preserve the nonproperty dismissals and denial of reassignment. Neither district dismissal revives. No independent review of convenience or ruling on exhaustion follows.
+
+This accords with the remand at 592 U.S. 207. The historical disposition supplies no individual vote or exhaustion rule. Kruger’s independent grounds remain sufficient. No substantive change or new historical departure.
