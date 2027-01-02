@@ -2,7 +2,7 @@
 
 ## Scheduled inventory
 
-The 84 scheduled events span eight chunks and 52 dates from 2020-10-29 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, each awaiting merits review on its assigned date. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
+The 84 scheduled events span eight chunks and 52 dates from 2020-10-29 through 2021-09-27. Every listed matter is properly before the Court at its scheduled event regardless of the date of the decision below. The 16 captions ending in ` +` are the grants in Standing State §4, with rows 1 and 4 decided and fourteen awaiting review. Each retains the lower court’s docket as given in the index. Consolidated dockets in one row form one event.
 
 The two ORIGINAL proceedings are Texas v. New Mexico (row 10) and Florida v. Georgia (row 32). The other 82 events use MERITS, including the three applications. Event types are scheduling labels only. They prescribe no form of decision, participation, vote, division or result. This includes both kinds of per curiam label.
 
@@ -12,17 +12,17 @@ The [case index](../case-list.md) supplies the row numbers, order, captions, doc
 
 | Event date | Chunk | Case or matter | Citation or docket | Category | Event type | Status | No. | Area of law |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2020-10-29 | OT_2020CHUNK1 | Jessop v. City of Fresno + | 17-16756 | MERITS | Merits decision | Open | 1 | Fourth Amendment · Taking seized property and qualified immunity |
-| 2020-11-02 | OT_2020CHUNK1 | Mckesson v. Doe | 19-1108 | MERITS | Summary per curiam decision | Open | 2 | Torts and free speech · Liability of a protest organizer |
-| 2020-11-02 | OT_2020CHUNK1 | Taylor v. Riojas | 19-1261 | MERITS | Summary per curiam decision | Open | 3 | Eighth Amendment · Conditions of confinement and qualified immunity |
-| 2020-11-19 | OT_2020CHUNK1 | Center for Biological Diversity v. McAleenan + | 1:18-cv-00655 | MERITS | Merits decision | Open | 4 | Separation of powers · Border-construction waivers |
-| 2020-11-25 | OT_2020CHUNK1 | Roman Catholic Diocese of Brooklyn v. Cuomo | 20A87 | MERITS | Emergency application for injunctive relief | Open | 5 | Free exercise · Occupancy limits on worship |
-| 2020-12-10 | OT_2020CHUNK1 | Tanzin v. Tanvir | 19-71 | MERITS | Merits decision | Open | 6 | Religious liberty · Damages under RFRA |
-| 2020-12-10 | OT_2020CHUNK1 | Carney v. Adams | 19-309 | MERITS | Merits decision | Open | 7 | Article III · Standing to challenge partisan balance in state courts |
-| 2020-12-10 | OT_2020CHUNK1 | United States v. Briggs | 19-108; 19-184 | MERITS | Merits decision | Open | 8 | Military justice · Limitations for rape |
-| 2020-12-10 | OT_2020CHUNK1 | Rutledge v. Pharmaceutical Care Management Association | 18-540 | MERITS | Merits decision | Open | 9 | ERISA · Preemption of state pharmacy-benefit regulation |
-| 2020-12-14 | OT_2020CHUNK1 | Texas v. New Mexico | 65, Original | ORIGINAL | Original proceeding: review of River Master determination | Open | 10 | Interstate water · Pecos River evaporation credit |
-| 2020-12-14 | OT_2020CHUNK1 | Shinn v. Kayer | 19-1302 | MERITS | Summary per curiam decision | Open | 11 | Habeas · Deference and capital mitigation |
+| 2020-10-29 | OT_2020CHUNK1 | Jessop v. City of Fresno + | 17-16756 | MERITS | Merits decision | Completed: Jessop-v-City-of-Fresno_Merits_2020-10-29.md | 1 | Fourth Amendment · Taking seized property and qualified immunity |
+| 2020-11-02 | OT_2020CHUNK1 | Mckesson v. Doe | 19-1108 | MERITS | Summary per curiam decision | Completed: Mckesson-v-Doe_Summary_2020-11-02.md | 2 | Torts and free speech · Liability of a protest organizer |
+| 2020-11-02 | OT_2020CHUNK1 | Taylor v. Riojas | 19-1261 | MERITS | Summary per curiam decision | Completed: Taylor-v-Riojas_Summary_2020-11-02.md | 3 | Eighth Amendment · Conditions of confinement and qualified immunity |
+| 2020-11-19 | OT_2020CHUNK1 | Center for Biological Diversity v. McAleenan + | 1:18-cv-00655 | MERITS | Merits decision | Completed: Center-for-Biological-Diversity-v-McAleenan_Merits_2020-11-19.md | 4 | Separation of powers · Border-construction waivers |
+| 2020-11-25 | OT_2020CHUNK1 | Roman Catholic Diocese of Brooklyn v. Cuomo | 20A87 | MERITS | Emergency application for injunctive relief | Completed: Roman-Catholic-Diocese-of-Brooklyn-v-Cuomo_Application_2020-11-25.md | 5 | Free exercise · Occupancy limits on worship |
+| 2020-12-10 | OT_2020CHUNK1 | Tanzin v. Tanvir | 19-71 | MERITS | Merits decision | Completed: Tanzin-v-Tanvir_Merits_2020-12-10.md | 6 | Religious liberty · Damages under RFRA |
+| 2020-12-10 | OT_2020CHUNK1 | Carney v. Adams | 19-309 | MERITS | Merits decision | Completed: Carney-v-Adams_Merits_2020-12-10.md | 7 | Article III · Standing to challenge partisan balance in state courts |
+| 2020-12-10 | OT_2020CHUNK1 | United States v. Briggs | 19-108; 19-184 | MERITS | Merits decision | Completed: United-States-v-Briggs_Merits_2020-12-10.md | 8 | Military justice · Limitations for rape |
+| 2020-12-10 | OT_2020CHUNK1 | Rutledge v. Pharmaceutical Care Management Association | 18-540 | MERITS | Merits decision | Completed: Rutledge-v-Pharmaceutical-Care-Management-Association_Merits_2020-12-10.md | 9 | ERISA · Preemption of state pharmacy-benefit regulation |
+| 2020-12-14 | OT_2020CHUNK1 | Texas v. New Mexico | 65, Original | ORIGINAL | Original proceeding: review of River Master determination | Completed: Texas-v-New-Mexico_River-Master-Review_2020-12-14.md | 10 | Interstate water · Pecos River evaporation credit |
+| 2020-12-14 | OT_2020CHUNK1 | Shinn v. Kayer | 19-1302 | MERITS | Summary per curiam decision | Completed: Shinn-v-Kayer_Summary_2020-12-14.md | 11 | Habeas · Deference and capital mitigation |
 | 2020-12-17 | OT_2020CHUNK2 | Baxter v. Bracey + | 18-5102 | MERITS | Merits decision | Open | 12 | Civil rights · Police dogs and qualified immunity |
 | 2020-12-18 | OT_2020CHUNK2 | Trump v. New York | 20-366 | MERITS | Per curiam decision after merits submission | Open | 13 | Census · Apportionment exclusion and ripeness |
 | 2021-01-11 | OT_2020CHUNK2 | Nesbitt v. Candler County, Georgia + | 18-14484 | MERITS | Merits decision | Open | 14 | False Claims Act · Causation for retaliation |
@@ -154,9 +154,9 @@ Use the law effective immediately before each event date. Apply earlier effectiv
 
 ## Institutional calendar
 
-**Opening on October 5, 2020.** The eight Justices in seniority order are Chief Justice Alex-Lamar Stone-Zsela, then Associate Justices Clarence Thomas, Stephen G. Breyer, John G. Roberts Jr., Sonia Sotomayor, Elena Kagan, Leondra R. Kruger and Neil M. Gorsuch. The Ginsburg seat (White line) has been vacant since September 18, 2020. Neither Alito nor Kavanaugh holds a seat.
+**Opening on October 5, 2020.** The eight Justices at opening in seniority order were Chief Justice Alex-Lamar Stone-Zsela, then Associate Justices Clarence Thomas, Stephen G. Breyer, John G. Roberts Jr., Sonia Sotomayor, Elena Kagan, Leondra R. Kruger and Neil M. Gorsuch. The White seat was vacant from September 18 through October 26, 2020. Neither Alito nor Kavanaugh holds a seat.
 
-**October 27, 2020 · Judicial oath.** Amy Coney Barrett becomes the ninth and most junior Justice before the first scheduled event. She may participate from her oath. Participation in a case argued before the oath requires reargument. For a matter submitted on the papers before the oath, participation requires resubmission. A referred application permits participation from the oath date. Establish the relevant milestones separately.
+**October 27, 2020 · Judicial oath.** Amy Coney Barrett took the White seat as the ninth and most junior Justice. The first eight retain their order. She may participate from her oath. Participation in a case argued before the oath requires reargument. For a matter submitted on the papers before the oath, participation requires resubmission. A referred application permits participation from the oath date. Establish the relevant milestones separately.
 
 The October 19, 2018 allotments continue as modified by the September 18, 2020 interim order giving Roberts the Third in addition to the Seventh through November 19. The October oath does not change that map. The November 20 order reallots all circuits before row 5. Roberts keeps the Third and Barrett takes the Seventh.
 
@@ -176,30 +176,27 @@ The October 19, 2018 allotments continue as modified by the September 18, 2020 i
 | Eleventh | Thomas | Thomas |
 | Federal | Stone-Zsela | Stone-Zsela |
 
-The oath and reallotment are scheduled institutional changes outside the 84 events. Under Engine §2, record each through an Admitted Source Record at Run, before the first affected Court action. The oath precedes rows 1–3, on October 29 and November 2. The November 20 order falls between rows 4 and 5. Neither transition has been processed as an OT2020 event at opening.
+Two changes outside the 84 events are effective under the [October 27 judicial oath](../records/Barrett_Judicial-Oath_2020-10-27.md) before row 1 and the [November 20 allotment order](../records/Circuit-Allotments_Order_2020-11-20.md) between rows 4 and 5.
 
 ## Participation checks for Run
 
-Run must establish participation under Engine §6 at argument or submission and again at decision, including any reargument, resubmission, vacancy, disqualification, quorum and applicable threshold. Six qualified Justices ordinarily make a quorum. No case-specific recusal or nonparticipation is established at opening. A silent field leaves the register in force. No historical participation or reason for absence transfers.
+**Through December 14.** Nine participated on rows 1–5 and 11. On rows 1 and 4 the submission dates are unknown and no earlier disqualifying milestone was established. On rows 2 and 3 the October 26 distribution set a fresh paper consideration for October 30. Row 11 had renewed settings through December 11. The renewed settings count as resubmission for participation. No separate formal resubmission order is established. Row 5 was referred after the oath. Eight sat on rows 6–10. Barrett took no part following arguments on October 5 (Carney and Texas), October 6 (Tanzin and Rutledge) and October 13 (Briggs and both respondents in No. 19-184). None was reargued. Kruger participated in all eleven matters. No personal disqualification appeared at either milestone.
+
+For each remaining event establish participation under Engine §6 at argument or submission and again at decision, including any reargument, resubmission, vacancy, disqualification, quorum and applicable threshold. Six qualified Justices ordinarily make a quorum. A silent field leaves the register in force. No historical participation or reason for absence transfers.
 
 **Justice Barrett · checks at Run.** A decision date after October 27 does not establish when a matter was argued or submitted. Verify each of the following under the oath condition. No later hearing or submission is presumed.
 
 | Row | Matter | Milestone to verify |
 | --- | --- | --- |
-| 6 | Tanzin v. Tanvir | Verify the original argument or submission date against the oath and check any later reargument or resubmission. |
-| 7 | Carney v. Adams | Verify the argument or submission date against the oath and check any reargument or resubmission. |
-| 8 | United States v. Briggs | Verify the pre-oath timing question and any reargument or resubmission for both dockets, including the consolidated matters in 19-184. |
-| 9 | Rutledge v. Pharmaceutical Care Management Association | Check the original argument or submission and any reargument or resubmission. |
-| 10 | Texas v. New Mexico | October 5, 2020 argument. Verify any reargument. |
 | 15 | Chicago v. Fulton | October 13, 2020 argument after postponement. Verify any reargument. |
 | 23 | Pereida v. Wilkinson | October 14, 2020 argument. Verify any reargument. |
 | 27 | Torres v. Madrid | October 14, 2020 argument. Verify any reargument. |
 | 28 | Ford Motor Co. v. Montana Eighth Judicial District Court | October 7, 2020 argument. Verify both dockets and any reargument. |
 | 33 | Google LLC v. Oracle America, Inc. | October 7, 2020 argument. Verify any reargument. |
 
-The Participation Matter fields for rows 6, 7, 8, 9 and 10 note historical nonparticipation by Barrett. Each is a flag to establish the facts independently under §6. Row 44’s note concerns Alito alone and supplies no participation fact for this Court.
+Row 44’s note concerns Alito alone and supplies no participation fact for this Court.
 
-For paper review, establish actual submission and any resubmission separately for rows 2 (Mckesson), 3 (Taylor), 11 (Shinn), 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 18, 19, 65–67, 71 and 75–78, on all sixteen grants (rows 1, 4, 12, 14, 20, 21, 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
+For paper review, establish actual submission and any resubmission separately for rows 29 (Mays), 39 (Alaska), 72 (Lombardo), 73 (Pakdel) and 79 (Dunn). A petition filing does not establish a submission date. Check undated milestones against the same cutoff in rows 18, 19, 65–67, 71 and 75–78, on the remaining grants (rows 12, 14, 20, 21, 26, 34, 40, 46, 54, 68, 80–82 and 84) and on any return of a previously argued or submitted carryover. Do not derive a milestone from a grant or an assigned decision date.
 
 **All matters · Justice Kruger.** At Run, neutral preflight must apply the Part II screen for prior representative work under Engine §6 in every OT2020 matter. Check separately for a proceeding pending in a California state court during her service from January 5 to September 21, 2015. The available scheduling fields establish no such overlap. In row 67, Lange v. California, the incident was in October 2016. For row 26, Kirkpatrick v. Chappell, verify the dates of the earlier state proceedings if material. Review is from the Ninth Circuit. The scheduling field leaves the date of the state waiver order unverified. A federal proceeding in California alone does not establish state-court pendency.
 
@@ -221,12 +218,12 @@ At Run, reconcile these flags in effective-date order. Verify the scope of each 
 
 | Inventory matter | Reconciliation at Run |
 | --- | --- |
-| 1 · Jessop → 3 · Taylor → 12 · Baxter | Check the October 29 fair-warning analysis in Jessop for Taylor on November 2. Then check both decisions and intervening immunity law for Baxter on December 17. Preserve the distinct conduct dates and settings. No later ruling supplies earlier notice. |
-| 2 · Mckesson | Distinguish the earlier petition concerning a withdrawn appellate opinion from review of the operative judgment. |
-| 4 · Center for Biological Diversity | Check the scope of In re Border Infrastructure Environmental Litigation (June 10, 2019). Different projects under the same waiver provision do not make this a return from that litigation. |
-| 5 · Roman Catholic Diocese | Keep the related Agudath Israel application outside this inventory. Preserve the scope, duration and effect of any relief for later checks. |
-| 8 · Briggs | Address both dockets together, including Collins and Daniels in the second. |
-| 10 · Texas v. New Mexico | Check the Pecos decree and the conditional accounting motions against the River Master determination. The separate Rio Grande action with Colorado, No. 141, Original, stays on the unscheduled docket. |
+| 1 · Jessop → 3 · Taylor → 12 · Baxter | Taylor applies the earlier Jessop distinction between conduct-date notice and subsequent authority. Check both decisions and intervening immunity law for Baxter on December 17. Preserve the distinct conduct dates and settings. No later ruling supplies earlier notice. |
+| 2 · Mckesson | The November 2 remand concerns the negligence ruling in No. 19-1108. The Fifth Circuit is to certify duty and scope to Louisiana. The earlier petition concerned the withdrawn opinion. |
+| 4 · Center for Biological Diversity | The November 19 remand applies the June 10, 2019 Border ruling to different projects. Track the three judgments and six waivers separately if they return. |
+| 5 · Roman Catholic Diocese | The Court denied No. 20A87 without prejudice on timing grounds. The expedited appeal continues. Parts I and II control. The four votes for Part III do not resolve comparability. The related Agudath Israel application remains outside this inventory. |
+| 8 · Briggs | The timely-prosecution holding governs both dockets, including Collins and Daniels in the second. The cases return to the military appellate court. |
+| 10 · Texas v. New Mexico | Review and both conditional accounting motions were denied. The Pecos decree continues with the 16,627 acre-foot credit. The separate Rio Grande action with Colorado, No. 141, Original, stays on the unscheduled docket. |
 | 13 · Trump v. New York | Distinguish the apportionment dispute from the earlier citizenship-question case and the still-pending discovery case. |
 | 17 · Philipp and 19 · Simon | Both are scheduled for 2021-02-03. Check for express coordination on the common foreign-sovereign-immunity question. Only an established sequence permits an effective Philipp construction to enter Simon. Otherwise share the pre-date baseline, including with row 18, and keep the two property records separate. |
 | 22 · Brownback and 27 · Torres | Check Taylor, Jessop, Baxter and any intervening immunity decision for surviving individual claims or a later defense. Separate the judgment-bar and seizure issues from immunity and preserve the conduct-date notice inquiry. |
