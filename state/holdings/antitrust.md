@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Antitrust
@@ -651,6 +651,45 @@ Equipment competition remains relevant evidence.
 
 **Treatment of earlier authority:** *American Needle* and *United States v. Microsoft* distinguish benefits of a joint product from those of a particular restriction. *Professional Engineers* excludes avoidance of price rivalry for its own sake. *O’Bannon* supplies the effectiveness and cost comparison.
 
+### Competition and overcharges on a booking platform
+
+#### US Airways, Inc. v. Sabre Holdings Corp. — distribution services and injury
+
+**Docket or dockets:** Second Circuit Nos. 17-960 and 17-983.
+**Decided:** June 18, 2020.
+
+For instruction objections, paired verdicts and relief on review of Count 1 in *US Airways, Inc. v. Sabre Holdings Corp.*, Second Circuit Nos. 17-960 and 17-983, June 18, 2020, see Federal Courts.
+
+##### Must booking services for airlines and travel agents form one market under Sherman Act §1?
+
+**Holding:** When proof of market power requires market definition, examine practical substitutes and actual constraints on the terms of sale. A single market is supported where the constraints operate on the joint service. Materially different demands, substitutes and constraints can support distinct markets. Either approach must account for material interaction between customer groups.
+
+**Proposition-level authority:** Justice Breyer’s Part I, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** Agencies often use one system while airlines may need several to reach them. Switching costs and agents’ responses to incentives can affect airline fees. Neither simultaneous booking nor separate payments settle market boundaries. The jury could consider an airline market. Allowing the jury to ignore material interactions would be error.
+
+**Treatment of earlier authority:** *American Express* assumed an integrated transaction for direct proof and left the indirect market question open. *Brown Shoe* and *LifeWatch* look to realistic substitutes. *Eastman Kodak* (1992) requires attention to switching constraints despite functional ties.
+
+##### What establishes competitive harm, and who must prove benefits and alternatives?
+
+**Holding:** Direct proof that restrictions substantially suppressed actual competition among distributors after accounting for material effects on both groups suffices initially without a separate market-power study, quantified combined price increase or decline in bookings. Indirect proof requires supported market boundaries, market power and likely competitive harm. Sabre must produce evidence and persuade the factfinder of benefits attributable to the challenged terms. US Airways retains the ultimate burden to prove unreasonable restraint by a preponderance.
+
+**Proposition-level authority:** Justice Breyer’s Parts II.A and II.B, unanimous.
+
+**Material application:** High airline fees alone do not establish harm. Examine whether the 2011 limits on competing offers, direct connections and surcharges suppressed switching, price competition, entry or improvements after considering how incentives affect demand. A useful platform alone establishes no benefit from the restrictions themselves.
+
+**Limits and questions not reached:** The airline need not initially disprove benefits. If Sabre proves them, consider the airline’s answers and weigh the remaining material effects. The airline must show any alternative it relies on is practical and substantially less restrictive, restores appreciable rivalry and preserves each proved benefit about as effectively without significantly greater expense. Diversion alone falls short. Sabre need not exclude every possibility.
+
+**Treatment of earlier authority:** *Leegin* governs vertical effects and *California Dental* requires testing competing explanations. *American Express* supplies the linked-demand inquiry and burdens. *O’Bannon* supplies the comparison of rivalry, efficacy and cost.
+
+##### How should the jury measure a direct purchaser’s overcharge?
+
+**Holding:** Clayton Act §4 requires sufficiently direct injury to the airline’s business or property from the feature impairing competition. Count its excess payment above the competitive fee once before trebling. Include material effects of agent incentives on participation, costs or demand in estimating that benchmark without automatically deducting the incentives dollar for dollar.
+
+**Proposition-level authority:** Justice Breyer’s Part II.C, unanimous.
+
+**Treatment of earlier authority:** *Leegin* and *LifeWatch* distinguish private losses from injury caused by harm to competition. *Apple v. Pepper* measures the actual buyer’s overpayment without duplication.
+
 ### Distributor participation in a horizontal agreement on retail prices
 
 #### Apple Inc. v. United States
@@ -720,6 +759,49 @@ Equipment competition remains relevant evidence.
 **Operative remedy or transition:** The Ninth Circuit’s judgments are reversed in both dockets. Summary judgment for Texaco and Shell stands on the per se and quick-look theories.
 
 **Treatment of earlier authority:** *California Dental* requires fuller competitive evidence when harm cannot reliably be inferred from the nature and circumstances of the restraint.
+
+### Exclusion of a competing hospital and necessity of restraints outside a venture
+
+#### Medical Center at Elizabeth Place, LLC v. Atrium Health System
+
+**Docket or dockets:** Sixth Circuit No. 17-3863.
+**Decided:** April 20, 2020.
+
+##### What establishes an agreement subject to automatic condemnation as a group boycott?
+
+**Holding:** A plaintiff invoking the per se rule under §1 of the Sherman Act must show concerted action within a category condemned without weighing competitive effects. Identify the choices competitors could make independently and those they combined. For a boycott, examine whether they collectively denied a rival practically important access to customers, suppliers or other means of competing in a recognized form of exclusion. Consider available alternatives and the participants’ power to deny access. Coordination or hostility alone is insufficient.
+
+**Proposition-level authority:** Justice Kruger’s Part I, unanimous.
+
+**Material application:** The physician letter was not shown to be false or difficult to answer. The individual physician noncompetes viewed as vertical contracts did not establish exclusion by agreement among competitors. Individual contracts could still help prove the pleaded common plan among hospitals.
+
+**Material judgment:** Affirmed 9–0 as to rejection of the letter and independently vertical arrangements as freestanding per se violations.
+
+**Treatment of earlier authority:** *American Needle* identifies independent choices displaced through a common agent. *Northwest Wholesale* confines automatic treatment to recognized boycotts and *Eichorn* requires proof of the restraint despite injurious purpose and left the full sale justification and general allocation of burdens open. *NYNEX* distinguishes vertical dealings from horizontal exclusion. *Apple* allows individual contracts to evidence coordination. *Dagher* protects a lawful venture’s pricing of its own pooled output both as an internal operating decision and as integral to selling that output without proof that the precise price or uniformity was indispensable. Neither ground protects separate restraints on independent activities.
+
+##### When is a distinct restraint ancillary to a lawful venture?
+
+**Holding:** An outside restriction otherwise subject to automatic condemnation qualifies as ancillary only if reasonably necessary when adopted to obtain an identifiable productive benefit of actual lawful cooperation. The particular restriction in its actual scope must reasonably serve a benefit that would be materially harder to obtain without it. An ancillary restriction receives review of competitive effects under the rule of reason.
+
+**Proposition-level authority:** Justice Kruger’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Gorsuch.
+
+**Limits and questions not reached:** A plausible contribution alone falls short. Structure and operation can show practical need without proof of realized savings, net gains, indispensability, the least restrictive design or maximum profit. Failure to show the connection cannot itself establish a per se category.
+
+**Treatment of earlier authority:** *California Dental* tailors review to the restraint and competing explanations. *Apple* refuses to credit unrelated productive gains. *American Express* and *LifeWatch* distinguish the benefits of cooperation from those of a compulsory term. *O’Bannon*’s requirement for proof of substantially less restrictive alternatives in effects review does not govern classification.
+
+##### What must the hospitals establish to obtain summary judgment?
+
+**Holding:** Defendants may show insufficient evidence of agreement or recognized exclusion. To prevail on ancillarity instead they must substantiate integration, the benefit and reasonable necessity with evidence leaving no genuine dispute of material fact. Preserve reasonable inferences for the opponent without weighing testimony or resolving credibility. Once the factfinder resolves material factual disputes the judge classifies the restraint. The plaintiff retains ultimate persuasion by a preponderance on the §1 claim and the basis for per se treatment and must prove its own antitrust injury and causation.
+
+**Proposition-level authority:** Justice Kruger’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Gorsuch.
+
+**Material application:** Network restrictions could secure future volume in exchange for rates. Aetna’s independent volume discounts, coordinated opposition and exclusionary statements also permitted an inference that restrictions and financial pressure separately punished dealing with the entrant. Any collective physician restriction said to deter free riding requires evidence tying that restriction to common investment in training, facilities or reputation.
+
+**Limits and questions not reached:** Exclusion of unpleaded agreements among payers and among physicians and denial of leave to add them remain in force outside the grant.
+
+**Operative remedy or transition:** Vacated 7–2 insofar as plausible benefit alone sustained summary judgment and dismissal with prejudice on the hospital agreement. On remand the Sixth Circuit must reconsider independent control, actual exclusion and any necessary connection to productive cooperation term by term. Judgment for defendants follows if the evidence fails to support per se treatment or establishes a basis for effects review, since the plaintiff pursued only the per se theory. Otherwise resolve genuine material disputes under ordinary trial procedures and apply the remaining requirements for recovery.
+
+**Treatment of earlier authority:** *Anderson* supplies Rule 56’s reasonable-factfinder inquiry. *Reeves* illustrates the corresponding restraint on weighing evidence after verdict. *Eastman Kodak* requires testing economic predictions against record evidence.
 
 ### Collective licensing of separately owned trademarks
 
@@ -1516,3 +1598,44 @@ For the generally applicable pleading rule in *Twombly*, see [Federal Courts](..
 **Operative remedy or transition:** The Second Circuit’s judgment reinstating the complaint is reversed. Both theories in the present complaint must be dismissed. The ordinary rules govern any request for leave to amend.
 
 **Treatment of earlier authority:** *Theatre Enterprises* permits circumstantial proof and distinguishes parallel choices from an agreement. *Monsanto* and *Matsushita* govern evidentiary records. *Verizon Communications Inc. v. Trinko* preserves an independently supported unilateral monopolization claim, while a single carrier’s breach of an access duty does not establish a §1 agreement.
+
+### Wage agreements through common recruiters
+
+#### Llacua v. Western Range Association
+
+**Docket or dockets:** Tenth Circuit No. 17-1113.
+**Decided:** May 18, 2020.
+
+##### What must workers plead to show a common wage decision under §1 of the Sherman Act?
+
+**Holding:** Wage offers and H-2A applications directly show agreement only if they establish without inference that competing employers agreed on pay. Otherwise Rule 8 requires fair notice and facts supporting a reasonable inference of agreement on each theory. Workers need not identify a particular exchange or enforcement mechanism, make agreement more likely than independent action or exclude a lawful explanation.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous.
+
+**Material application:** On independent review under Rule 12(b)(6), the well-pleaded facts, incorporated documents and reasonable inferences from the second amended complaint control. Neither the proposed amendment nor appellate argument adds facts. The offers disclosed the rate but left its source unclear. Western Range Association’s instruction to comply with Oregon’s new minimum said nothing about higher pay.
+
+**Treatment of earlier authority:** *Twombly* requires facts linking parallel choices to agreement. Under *Iqbal*, a lawful explanation bears on plausibility but cannot defeat a reasonable competing inference. *Monsanto* and *Matsushita* govern evidence at trial and summary judgment respectively.
+
+##### Do the individual MPAS offers or the two groups’ parallel use of the minimum support agreement?
+
+**Holding:** The other recruiting association, MPAS, processed separate requests identifying each ranch. Any ranch able to hire at the regulatory floor had an independent reason to offer it. Neither those requests nor the groups’ shared recruiting method, market shares and use of the same minimum connect the wage decisions within MPAS or between the associations, even assuming competitive pay would be higher.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, unanimous.
+
+**Material application:** The alleged shares of national open-range hiring, about 55 percent for Western Range Association and 36 percent for MPAS, suggest the possible reach of an agreement but supply no link between their decisions.
+
+**Material judgment:** Dismissal affirmed on both theories, 9–0.
+
+##### Could Western Range Association’s combined offer have displaced independent wage choices?
+
+**Holding:** A common recruiter’s offer of one wage across competing employers, coupled with control of access preventing applicants from choosing among them, can support a reasonable inference of collective wage setting. Neither prior competitive bidding nor a bar on later departures from the offer is essential.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch.
+
+**Material application:** The single $750 monthly offer covered eighteen positions without naming the ranches. Workers could neither compare terms nor pick a ranch. That restriction, the association’s reach and wage instructions and the alleged shortfall from competitive pay together support the inference. Permission for a qualifying joint employer to file a master application under 8 U.S.C. §1188(d) and 20 C.F.R. §655.131(b) establishes no pooling of purchases or risk.
+
+**Limits and questions not reached:** Review concerned agreement alone. Whether the restraint merits automatic condemnation, is ancillary to lawful cooperation or calls for competitive analysis remains open.
+
+**Operative remedy or transition:** The Court vacated the affirmance of dismissal on this theory, 7–2. Before merits discovery the Tenth Circuit must address preserved objections, including plausible injury to each shepherd and facts connecting each defendant. Membership alone falls short. Proof of placement at a particular ranch is unnecessary at pleading. The shepherds must ultimately prove violation, injury and entitlement to relief. The racketeering dispositions and denial of amendment stand.
+
+**Treatment of earlier authority:** *American Needle* applies to buying decisions through a common agent. *Medical Center at Elizabeth Place* separates agreement from justification. *Dagher* concerns internal pricing of genuinely pooled operations.

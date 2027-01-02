@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Constitutional Structure
@@ -2844,9 +2844,13 @@ For connected appellate review and the invalid categorical trial stay, see Feder
 
 **Proposition-level authority:** Scalia's Opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Thomas and Ginsburg; eight direct rationale votes. Breyer concurs in the judgment only.
 
+**Current-force modification:** *Trump v. Vance* extends the rejection of status-based delay to otherwise lawful state grand jury process directed to a private custodian for the sitting President’s private records. The extension concerns production by that custodian. The federal civil holding remains intact.
+
 **Limits and questions not reached:** The holding concerns a properly brought federal damages action for alleged unofficial pre-office conduct. It decides no liability, state-court proceedings, criminal proceedings or compulsory attendance at a particular place or time. Litigation's political motive or the claim's abstract importance supplies no constitutional immunity rule.
 
 **Treatment of earlier authority:** Fitzgerald preserves official presidential decisionmaking immunity; Forrester distinguishes function from identity and Antoine supplies a limited functional analogy. United States v. Nixon rejects absolute insulation from process but reserves civil-evidence disputes. Nixon v. United States, Plaut and Reich retain their confined structural/remedial holdings and establish no general civil exemption; Morgan Stanley's equal division supplies no precedent.
+
+**Later-authority backlinks:** *Trump v. Vance*, No. 19-635, July 9, 2020, Part II, state process for private papers.
 
 ##### Official-act immunity turns on function, not presidential status
 
@@ -2864,11 +2868,54 @@ For connected appellate review and the invalid categorical trial stay, see Feder
 
 **Proposition-level authority:** Scalia's Opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Thomas and Ginsburg; eight direct rationale votes. Breyer concurs in the judgment only.
 
+**Current-force modification:** *Trump v. Vance* carries the duty of concrete accommodation into state grand jury process for private papers held by another. Courts must prevent manipulation of presidential action and substantial, concrete impairment of an identifiable constitutional function, including cumulative interference. The civil stay standard remains in force for the civil action.
+
 **Limits and questions not reached:** Landis's clear-showing burden applies when even a fair possibility of harm from the requested stay exists. Relief must remain within justified need, duration and alternatives and be reconsidered as circumstances change; neither a term-long presumption nor a burden requiring the plaintiff to prove exceptional/irreparable prejudice is adopted. There is no absolute date/place/method entitlement, universal hearing, special proof quantum, fixed discovery limit or new interlocutory appeal. Concrete compulsion, privilege, sanctions, irreconcilable scheduling conflict and its precise constitutional remedy are reserved.
 
 **Operative remedy or transition:** Proceed under ordinary federal law, determine properly presented official-act and other defenses separately, and assess specifically supported accommodation requests. The denial of immunity and both categorical-stay removals are affirmed unanimously; no liability, damages or immediate fixed-date trial follows. The concurrences supply no additional controlling classification test, scheduling presumption, constitutional exception or attendance standard.
 
 **Treatment of earlier authority:** Landis governs a supported stay at its stated harm trigger. Fitzgerald explains the institutional importance of presidential duties without immunizing private conduct. United States v. Nixon's civil-process reservation and Reich's presidential-coercion reservation remain intact.
+
+**Later-authority backlinks:** *Trump v. Vance*, No. 19-635, July 9, 2020, Part III, protection against interference through a custodian.
+
+### State grand jury process for a sitting President’s private papers
+
+#### Trump v. Vance — presidential protection against state process and interim relief
+
+**Docket or dockets:** No. 19-635.
+**Decided:** July 9, 2020.
+
+For *Trump v. Vance*, No. 19-635, July 9, 2020, see Federal Courts for federal jurisdiction and abstention.
+
+##### Does presidential office postpone a state subpoena to a private custodian?
+
+**Holding:** Article II and the Supremacy Clause allow a state grand jury to obtain a sitting President’s private financial records from a private custodian by otherwise lawful subpoena. Office alone supplies no immunity or delay until the term ends.
+
+**Proposition-level authority:** Justice Ginsburg’s Part II, unanimous.
+
+**Material application:** Mazars could gather and deliver private tax, financial and related business records from 2011 onward without requiring the President to perform that work. Automatic delay would risk lost evidence even in inquiries into others.
+
+**Treatment of earlier authority:** *Nixon v. Fitzgerald* protects official acts from personal damages. *Clinton v. Jones* extends by analogy from unofficial conduct in federal civil litigation to this third-party state process. *United States v. Nixon* rejects absolute insulation even where official confidentiality is asserted.
+
+##### What justification and protection does the Constitution require before enforcement?
+
+**Holding:** A prosecutor owes no heightened showing of need solely because the private records concern the President. Courts must prevent manipulation of presidential action or substantial, concrete impairment of an identifiable constitutional function, narrowing, conditioning, temporarily deferring or quashing enforcement to the extent necessary.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III, all except Gorsuch, including Thomas.
+
+**Material application:** Consider indirect and cumulative pressure alongside ordinary objections to relevance, breadth, bad faith or abuse, judicial supervision and grand jury secrecy. A request for accommodation must identify the present duty and interference, explain why lesser arrangements fail and justify scope and duration. Give substantial respect to a reasoned account of duties and consider alternatives and timely access to evidence. General distraction, embarrassment or possible harassment falls short.
+
+**Treatment of earlier authority:** The need shown in *United States v. Nixon* answered official confidentiality. *Cheney* allows attention to structural burdens apart from privilege.
+
+##### Did this showing justify a preliminary injunction for the President’s entire term?
+
+**Holding:** Even assuming irreparable loss of confidentiality, the categorical claim lacked likely success and the President identified no obstructed duty. Risks to investigation and preservation of evidence and the public interest in enforcement weighed against wholesale delay.
+
+**Proposition-level authority:** Justice Ginsburg’s Part IV, joined by Stone-Zsela, Breyer, Roberts, Sotomayor, Kagan and Kruger. Gorsuch joined the judgment alone on this issue.
+
+**Operative remedy or transition:** Affirm denial 8–1 and remand. Before irreversible disclosure allow a fair opportunity to present objections that are timely, preserved or properly permitted, including overbreadth, bad faith, privilege and constitutional interference. Address requests for particular interim protection promptly. Particular findings remain for the lower courts on the sealed record. State supervisory remedies remain available.
+
+**Treatment of earlier authority:** *Winter* requires likely success, likely irreparable injury before judgment, favorable equities and consistency with the public interest for the actual restraint sought. Legal premises receive independent review and interim relief is reviewed for abuse of discretion.
 
 ### Congressional amendment of law governing prospective relief
 
@@ -2993,6 +3040,35 @@ The proposition decides no application in these cases; the judgment rests on Par
 **Operative remedy or transition:** In both dockets, reverse the Ninth Circuit's constitutional sustainment of the compulsory chief-law-enforcement-officer duties. Declaratory relief is entered that the federal government may not compel Printz and Mack to perform the interim checking obligations of §922(s)(2). On remand, the lower courts must enter conforming judgments protecting the officers against enforcement of those duties. No damages or reimbursement award follows; the officers do not need to prove an amount of fiscal loss to establish the structural violation, and there is no remand for a budgetary hearing.
 
 **Material judgment:** Reversed in both dockets, 5–4. Stone-Zsela, O'Connor, Scalia, Kennedy and Thomas support reversal; Stevens, Ginsburg and Breyer would affirm the judgments sustaining the interim duties, and Souter would vacate them and remand for consideration of the officers' budget and unauthorized-expenditure objections. All nine Justices join the jurisdictional section of Thomas's opinion. O'Connor concurs, reserving purely ministerial reporting or record-processing requirements. Stevens dissents, joined by Ginsburg and Breyer; Breyer also dissents separately. Souter dissents separately; his fair-value position is joined by no other Justice and is not law.
+
+### Withdrawal of voluntary aid and federal immunity
+
+#### United States v. California — intergovernmental immunity and interim relief
+
+**Docket or dockets:** No. 19-532. Ninth Circuit No. 18-16496.
+**Decided:** June 25, 2020.
+
+##### Does withdrawing assistance from immigration enforcement impose a prohibited burden on the Federal Government?
+
+**Holding:** A State may choose the programs its officers assist unless it directly regulates federal operations or imposes a discriminatory legal burden on the Government or those dealing with it. Denial of a generally provided service to a similarly situated recipient because it is federal can suffice. California’s restrictions select the task whoever performs it and govern state personnel. They place no warrant condition on independent federal arrests.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, unanimous.
+
+**Material application:** Criminal process authorizing arrest differs from a request for voluntary coordination. No comparable service was withheld on account of federal identity. The predicted expense and danger of arrests elsewhere follow from withdrawal of aid.
+
+**Treatment of earlier authority:** *North Dakota* requires separate inquiries into direct regulation and discrimination, consistent with the state choice protected by *Printz*.
+
+##### Did the United States establish grounds to suspend either restriction?
+
+**Holding:** The United States failed to show likely success on preemption or immunity as to either disclosure or transfer. Evidence of enforcement costs and public safety consequences cannot cure that failure.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part IV, unanimous.
+
+**Operative remedy or transition:** Affirm denial of the two requests under Rule 65 to suspend California Government Code §7284.6(a)(1)(C)–(D) and (a)(4). The provisions remain effective pending merits proceedings with the ordinary burden on the United States. AB 450 and AB 103 were outside review.
+
+**Treatment of earlier authority:** *Winter* requires likely success, likely irreparable harm before judgment without relief, favorable equities and consistency with the public interest for each restraint. Review is for abuse of discretion, with independent review of law and clear-error review of facts.
+
+For *United States v. California*, No. 19-532, June 25, 2020, see Immigration for status communications, notification and custody transfers.
 
 ### Interstate support-payment obligations
 
@@ -4126,6 +4202,41 @@ For timing and direct review in *In re Border Infrastructure Environmental Litig
 
 For the class coverage deadline and the duty before interstate travel in *Gundy v. United States*, No. 17-6086, June 20, 2019, see Criminal Procedure.
 
+### Presidential adjustment of imports threatening national security
+
+#### American Institute for International Steel, Inc. v. United States — delegation under §232
+
+**Docket or dockets:** Federal Circuit No. 2019-1727 (19-1727).
+**Decided:** March 3, 2020.
+
+##### Does §232 of the Trade Expansion Act transfer legislative power to the President by permitting direct adjustment of imports?
+
+**Holding:** *Federal Energy Administration v. Algonquin SNG, Inc.* forecloses this facial Article I challenge. Its constitutional determination was necessary to sustain authority to impose import license fees. Transferring the inquiry from Treasury to Commerce and adding procedures preserved the requirement that a security threat arise from particular imports and that the response adjust those imports to remove it. The reservation concerning measures affecting imports only remotely remains in force.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Independent alternative holding:** Section 232 independently satisfies Article I, §§1 and 8. Commerce’s required finding, presidential concurrence and the direction to adjust imports of the investigated article and its derivatives so they no longer threaten to impair national security supply an intelligible principle governing the means and duration of action. Under 19 U.S.C. §1862(d), defense needs, domestic production and capacity, resources, economic welfare and import competition affecting essential industries inform that determination. Economic harm must bear on the identified security threat. Incidental security benefits cannot justify unrelated economic measures.
+
+**Proposition-level authority for alternative holding:** Justice Kruger’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Commerce identified a threat to the supply capacity needed for defense and critical industries beyond direct military purchases. The President concurred and imposed a 25% tariff on most imported steel. Despite the absence of a rate ceiling, maximum duration or duty to adopt Commerce’s recommendation, the President remains bound by the capacity and resources needed to avert the identified impairment.
+
+##### How do procedural requirements and restrictions on judicial review affect the constitutional inquiry?
+
+**Holding:** Procedures reinforce the statutory limits but cannot supply missing legislative guidance. Restricted review of discretionary decisions leaves the congressional limits intact.
+
+**Proposition-level authority:** Justice Kruger’s opinion, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Under §1862(b), Commerce must investigate, immediately notify the Secretary of Defense at initiation, consult that Secretary, seek information and advice from appropriate officers and report findings and recommendations to the President within 270 days of initiation. When appropriate, Commerce must give reasonable notice and hold public hearings or otherwise allow interested parties to offer information and advice. Under subsection (c), a report finding that quantities or circumstances of imports threaten impairment of national security requires a presidential decision within 90 days of receipt on concurrence and, if concurring, the nature and duration of the response. The President must implement any selected action within 15 days of the determination and give Congress written reasons for acting or declining within 30 days of the determination.
+
+**Limits and questions not reached:** The Court decided neither statutory compliance nor the validity of a particular rate or proclamation. Review of implementation requires separate consideration of the source and standard of review.
+
+**Operative remedy or transition:** The Court affirmed judgment on the pleadings for the United States and denied an injunction. Denial of the importers’ summary judgment motion stands. This facial claim leaves the tariff enforceable against them.
+
+**Treatment of earlier authority:** *Hampton* permits implementation of congressional tariff policy. *Whitman* requires Congress to supply guidance adequate to the task independent of executive restraint. *Border Infrastructure* applies that requirement despite restricted review. *Gundy* preserves the distinction between policy and implementation in its feasibility construction for registration. *Loving* concerns military functions. *Franklin* permitted review of a completed census determination while reserving presidential status under the Administrative Procedure Act. *Dalton*’s preclusion rests on the particular base-closure statute.
+
+For the importers’ injury and redress in *American Institute for International Steel, Inc. v. United States*, Federal Circuit No. 2019-1727, March 3, 2020, see Federal Courts: Justiciability.
+
 ### Federal preemption of agency-fraud claims
 
 #### Buckman Co. v. Plaintiffs' Legal Committee, 531 U.S. 341
@@ -4239,6 +4350,37 @@ For United States v. Hilario, March 19, 2001, judgment below 218 F.3d 19, Consti
 **Treatment of earlier authority:** *Edmond v. United States* and *United States v. Hilario* require examining the powers of direction, review and removal together in the office at issue.
 
 For the firm’s right to bring the structural objection directly in district court, see [Administrative Law, judicial review of a structural challenge to the accounting oversight board](../HOLDINGS.md#judicial-review-of-a-structural-challenge-to-the-accounting-oversight-board).
+
+### Presidential supervision of a single protected consumer regulator
+
+#### Seila Law LLC v. Consumer Financial Protection Bureau — removal and faithful execution
+
+**Docket or dockets:** No. 19-7.
+**Decided:** June 29, 2020.
+
+For *Seila Law LLC v. Consumer Financial Protection Bureau*, No. 19-7, June 29, 2020, see Federal Courts: Justiciability for the firm’s right to challenge authority during enforcement.
+
+##### What grounds permit removal of the Director?
+
+**Holding:** Under 12 U.S.C. §5491(c)(3), inefficiency reaches genuinely deficient performance, neglect of duty reaches failure to carry out legal obligations and malfeasance reaches misconduct or abuse of authority. Refusal to obey an independently binding direction can justify removal. A direction beyond presidential authority cannot convert disagreement over lawful policy into neglect.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, joined by Justices Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Treatment of earlier authority:** *Medellín* limits the President’s independent authority to alter legally assigned duties.
+
+##### May Congress protect this single principal officer from dismissal over lawful policy?
+
+**Holding:** Article II permits this protection. Presidential selection with Senate consent, access to information and direct authority to demand lawful performance and remove for genuine failure suffice for faithful execution of the Bureau’s bounded duties. Final regulatory authority in one protected officer does not materially impair those responsibilities here, even when the five-year term carries lawful policy into a new administration.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, joined by Justices Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Sections 5511–5512 define the Bureau’s consumer-finance responsibilities. Sections 5512–5513 require consultation. The Financial Stability Oversight Council can set aside a regulation only for threats to financial stability within its authority. Reporting, funding limits and audits under §§5496–5497, required coordination with the Attorney General on criminal matters under §5564 and judicial review help expose failure. Neither limited regulatory oversight nor judicial review supplies general presidential direction.
+
+**Limits and questions not reached:** Validity removes the condition for considering severability. The Acting Director’s disputed action does not affect the result. Attorney activities and adequacy of notice lay outside the grant.
+
+**Operative remedy or transition:** Affirm enforcement, 6–3. The firm must comply with the investigative demand as modified by the District Court.
+
+**Treatment of earlier authority:** *Aurelius* distinguishes territorial functions from this exercise of national executive power. *Myers* recognizes removal as a means of supervision. *Humphrey’s Executor* protects commission independence and *Morrison* asks whether protection of an individual inferior officer impairs presidential duties. *Free Enterprise Fund* sustained effective supervision of subordinates despite successive protections, assuming the Commissioners’ own protection. Its inquiry into actual control extends here to a principal officer without requiring the same power to revise policy.
 
 ### Constitutional responsibility for joint passenger-rail standards
 
@@ -4556,6 +4698,36 @@ For preservation of the constitutional and statutory objections in *Lucia v. Sec
 **Treatment of earlier authority:**
 
 - Ryder v. United States: its timely direct-challenge protection is applied, and its reserved question about a different review structure is resolved against cure through Board reconsideration of this existing hearing record. Other cure settings remain outside this holding.
+
+### Territorial offices and the appointment of Puerto Rico’s fiscal oversight board
+
+#### Financial Oversight and Management Board for Puerto Rico v. Aurelius Investment, LLC and consolidated cases
+
+**Docket or dockets:** Nos. 18-1334, 18-1475, 18-1496, 18-1514 and 18-1521.
+**Decided:** June 1, 2020.
+**Companion or consolidated matters:** Financial Oversight and Management Board for Puerto Rico v. Aurelius Investment, LLC (No. 18-1334), Official Committee of Unsecured Creditors of All Title III Debtors Other Than COFINA v. Aurelius Investment, LLC (No. 18-1496) and United States v. Aurelius Investment, LLC (No. 18-1514) challenge the appointment decision. The cross-petitions in Aurelius Investment, LLC v. Commonwealth of Puerto Rico (No. 18-1475) and Unión de Trabajadores de la Industria Eléctrica y Riego, Inc. v. Financial Oversight and Management Board for Puerto Rico (No. 18-1521) depend on an appointment defect.
+
+##### When does the Appointments Clause govern an office in Puerto Rico?
+
+**Holding:** Article II, §2, cl. 2 reaches continuing offices carrying significant national authority wherever exercised. Under Article IV, §3, cl. 2 Congress may establish territorial offices with primarily local responsibilities and no separate significant national duty. Determine the powers conferred and the capacity in which the officer acts. Neither a territorial label nor the number or importance of local duties can offset significant national power.
+
+**Proposition-level authority:** Justice Kagan’s Part I, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Kruger and Gorsuch in all five cases.
+
+**Treatment of earlier authority:** *Lucia* supplies the continuing office and significant authority inquiry. *Sánchez Valle* traces the ultimate source of criminal authority for double jeopardy. That inquiry cannot distinguish Congress’s national and territorial capacities.
+
+##### Did the seven voting members of the Board require Article II appointments?
+
+**Holding:** PROMESA gives the voting members territorial responsibilities. Their appointment by the President without Senate confirmation therefore violates no requirement of the Appointments Clause.
+
+**Proposition-level authority:** Justice Kagan’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Kruger and Gorsuch. Thomas and Sotomayor concur in the judgments alone.
+
+**Material application:** Budget and fiscal plan certification, control of borrowing, designation of instrumentalities and power to block conflicting enactments govern Puerto Rico’s finances. Local jurisdiction limits the Board’s subpoenas, which territorial courts enforce. Under Title III the Board initiates restructuring for the territorial debtor and represents it in federal court. The court adjudicates creditors’ rights. The Board has no independent duty to administer the federal restructuring law for the Nation. Presidential selection and removal for cause and independence from elected territorial officials leave those functions territorial.
+
+**Limits and questions not reached:** No independent challenge to displacement of the self-government established in 1952 was preserved. Without an appointment defect the Court does not decide whether the de facto officer doctrine would protect prior acts against timely challenge or permit continued service.
+
+**Operative remedy or transition:** All five judgments were unanimous. Reverse the First Circuit’s appointment and severance decisions and remand in Nos. 18-1334, 18-1496 and 18-1514. The directions to declare the appointments invalid and sever the appointment provisions fall. Deny relief against prior acts in No. 18-1475 and continued service in No. 18-1521. The refusal to dismiss the Title III cases stands and the Board may continue acting.
+
+**Treatment of earlier authority:** *Edmond* and *Free Enterprise Fund* address supervision, rank and effective control of national officers. Independence alone cannot establish national office. The remedies in *Lucia* and *Ryder* for improperly appointed adjudicators require a constitutional violation.
 
 ### Federal tobacco regulation and common findings of negligence and product defect
 
@@ -6241,6 +6413,58 @@ For Cheney v. United States District Court for the District of Columbia, 542 U.S
 **Limits and questions not reached:** The holding concerns demonstrated burdens of the demands, including the search they require; it supplies no status-based immunity. Particular privilege claims retain their own requirements.
 
 **Treatment of earlier authority:** Clinton v. Jones's concrete-accommodation principle extends to official advisory discovery while its unofficial-conduct holding remains intact. United States v. Nixon's rejection of absolute insulation for identified criminal evidence does not compel broad civil discovery followed by a privilege contest. Nixon v. Fitzgerald preserves its different function-based official-act damages immunity.
+
+### House committee subpoenas for presidential financial records
+
+#### Trump v. Mazars USA, LLP and Trump v. Deutsche Bank AG — legislative purpose, fit and relief on four demands
+
+**Docket or dockets:** Nos. 19-715 and 19-760.
+**Decided:** July 9, 2020.
+**Companion or consolidated matters:** No. 19-715 concerns a final judgment on Oversight’s demand. No. 19-760, *Trump v. Deutsche Bank AG*, concerns preliminary protection against three bank demands.
+
+For *Trump v. Mazars USA, LLP and Trump v. Deutsche Bank AG*, Nos. 19-715 and 19-760, July 9, 2020, see Federal Courts: Justiciability for judicial review and protection of legislative acts.
+
+##### When may a House committee compel production of private presidential records?
+
+**Holding:** Under Article I and the Necessary and Proper Clause an authorized committee may compel information for an objectively identifiable legislative task within its assignment. Investigation may illuminate actual transactions and uncover wrongdoing. A committee cannot cure a demand aimed at punishment, prosecution or exposure for its own sake by shortening the period it covers.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, all except Thomas in both cases.
+
+**Material application:** House Rules X and XI and Resolutions 206 and 507 delegate inquiry into disclosure and ethics, financial regulation and foreign influence within the committees’ respective fields. No separate statute, pending bill or special vote naming the President is necessary. There is no general investigatory power over private affairs.
+
+**Treatment of earlier authority:** *McGrain* supports compulsory inquiry in aid of legislation. *Watkins* confines inquiry to its authorized legislative purpose.
+
+##### How closely must the records fit that task?
+
+**Holding:** Each committee must substantiate authority, material relevance and reasonable bounds for its demand even without proof of personal hardship. Particularly serious intrusions into privacy or another branch’s constitutional responsibilities require correspondingly substantial and specific justification for these records, people and periods. Demonstrated interference with presidential functions requires accommodation.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, all except Thomas.
+
+**Material application:** Consider the added value of presidential information, evidence of need, reasonable alternatives, narrower requests, confidentiality protections, practical burdens and cumulative pressure. Conceivable utility is insufficient. Neither indispensability nor exhaustion is required. A person claiming a specific conflict should explain it. Family and corporate ties alone establish neither relevance nor presidential protection.
+
+**Limits and questions not reached:** No privilege for official communications was claimed.
+
+**Treatment of earlier authority:** *Clinton v. Jones* protects actual duties without immunizing private affairs. *Cheney* recognizes structural burdens apart from privilege.
+
+##### What must Oversight establish for production by Mazars?
+
+**Holding:** Investigating the preparation and accuracy of financial disclosures to evaluate reform does not justify the entire accounting file without a supported connection for the contested categories and periods. Particular valuations, communications and engagement terms can illuminate the process without establishing the relevance of all such records.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part IV, all except Thomas.
+
+**Operative remedy or transition:** In No. 19-715 vacate the final judgment 8–1 and remand for determination of lawful reach on the merits and appropriate final relief against Mazars for unsupported production.
+
+##### Can the same justification support all three bank demands?
+
+**Holding:** Financial Services must establish regulatory relevance and scope separately for Deutsche Bank and Capital One. Intelligence must independently connect its Deutsche Bank demand to foreign influence even for overlapping records. Sensitivity or pertinence screening cannot supply missing authority.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part V, all except Thomas.
+
+**Material application:** Due diligence, accounts and transactions can illuminate each bank’s controls against money laundering. Financing and the identity and role of counterparties may show foreign exposure. Neither subject alone explains every affiliate or family transaction or unlimited time periods.
+
+**Operative remedy or transition:** In No. 19-760 vacate and remand 8–1 on each demand for separate preliminary review. In both cases make findings on fit, alternatives, confidentiality and institutional effects. Resolve objections promptly, preserve disputed records when interim protection is justified and limit relief against named custodians to full protection of plaintiffs. Independently lawful separable production may proceed after objections and stays are resolved.
+
+**Treatment of earlier authority:** *Winter* requires separate assessment for each bank restraint of likely success, likely irreparable disclosure before judgment given existing protections, competing injuries including delay and the public interests in effective investigation and preventing unauthorized disclosure.
 
 ### Authorized battlefield detention and its purpose
 

@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Maritime Law
@@ -668,6 +668,37 @@ For the scope of certified review in *Dutra Group v. Batterton*, No. 18-266, Jun
 **Operative remedy or transition:** Affirm the Rule 54(b) stranding judgment on both tort and warranty components, each 9–0. No apportionment, contract-construction remand, hearing, damages amount, contribution order, or individual corporate-liability determination is directed. Untried breakout oil-spill claims are not disposed of.
 
 **Treatment of earlier authority:** Rules 14.1(a) and 24.1(a) confine the submitted questions. *Yamaha*'s certified-order scope and *Quackenbush*'s appealability and abstention rules neither enlarge this certiorari review nor guarantee contractual recovery; Exxon’s evidence-sufficiency objection to the submitted issues remains considered.
+
+### A charterer’s promise to procure a safe berth and approach
+
+#### CITGO Asphalt Refining Co. v. Frescati Shipping Co.
+
+**Docket or dockets:** No. 18-565.
+**Decided:** March 30, 2020.
+
+##### Does the unqualified promise to designate and procure a safe berth require more than reasonable care?
+
+**Holding:** A voyage charterer undertaking without qualification to designate and procure a berth that the contemplated vessel can safely reach, occupy and leave afloat warrants that result for the covered use. The promise extends to the approach and places the risk of hidden hazards on the charterer even if reasonable diligence could not reveal them.
+
+**Proposition-level authority:** Justice Gorsuch’s Part I, joined by all except Thomas.
+
+**Material application:** Construing the charter independently, the Court held that the promise to procure required the charterer to provide the specified place. The master’s right to refuse a dangerous direction and the provision for costs of transferring cargo protect against recognized danger. Neither exhausts the promise. The vessel’s duty to discharge supplies no reciprocal warranty. Navigation remains with the master. No established commercial usage qualified these terms and a wharfinger’s duty of care in tort cannot add a diligence limitation.
+
+**Limits and questions not reached:** The construction governs materially identical language. Parties may qualify the duty by care or limit the covered vessels or uses.
+
+**Treatment of earlier authority:** *Norfolk Southern Railway v. Kirby* requires federal maritime law to enforce the particular bargain.
+
+##### Which losses fall within the safe-berth warranty?
+
+**Holding:** The claimant must prove a vessel and use within the promise, failure of the promised safety and loss legally caused by that breach. A loss caused solely by the vessel’s independent, superseding navigational error falls outside recovery.
+
+**Proposition-level authority:** Justice Gorsuch’s Part II, joined by all except Thomas.
+
+**Material application:** The findings disclose no clear error. The *Athos I* drew 36 feet 7 inches within the 37-foot limit. Despite good seamanship the vessel struck a submerged anchor on the promised approach, causing the spill. Frescati recovers its unreimbursed loss as the established beneficiary. Under 33 U.S.C. §2715 the United States succeeds to the claim to the extent of reimbursement.
+
+**Operative remedy or transition:** Third Circuit affirmed 8–1. Frescati’s contract recovery and prejudgment interest stand. The District Court must recalculate the federal award and prejudgment interest without the reduction for equitable recoupment. The separate negligence judgment remains vacated.
+
+**Treatment of earlier authority:** *Exxon v. Sofec* requires legal causation even for a warranty and leaves the extent of the duty to the charter.
 
 ### Warnings for hazardous parts required by shipboard machinery
 

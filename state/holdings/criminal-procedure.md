@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Criminal Procedure
@@ -1753,6 +1753,46 @@ No precedent is overruled.
 
 **Later-authority backlinks:** O’Neal v. McAninch, February 21, 1995: applies this general rule to the preserved personal-intent claim arising from the combined instructions and prosecutorial argument; the State bears the beyond-a-reasonable-doubt burden if a violation is found, and no category-specific extension is needed. See Criminal Procedure — Constitutional trial error on habeas. Calderon v. Coleman, No. 98-437, December 14, 1998: applies this general rule to the properly available capital-selection commutation-instruction claim; the rule, its exceptions for structural defects and rights carrying their own prejudice element, and its independent habeas gates remain unchanged.
 
+### Preserving a challenge to the length of a federal sentence
+
+#### Holguin-Hernandez v. United States
+
+**Docket or dockets:** No. 18-7739.
+**Decided:** February 26, 2020.
+
+##### Must a party who asked for less imprisonment renew the objection after sentencing?
+
+**Holding:** In ordinary federal sentencing and on revocation of supervised release, a timely request for less imprisonment preserves the general claim that a longer term is excessive. Criminal Rule 51(a) dispenses with exceptions. When a ruling is sought or made, Rule 51(b) permits a party either to tell the court what action it wants or to object and state the grounds. The first route requires neither an appellate formula nor repetition after pronouncement. Lack of opportunity to object cannot prejudice the party.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for a unanimous Court.
+
+**Material application:** Counsel sought no additional imprisonment or less than the recommended twelve to eighteen months because the new five-year prison term already supplied deterrence. Silence after the judge imposed twelve consecutive months did not surrender the dispute. A finding of no obvious error based on Chapter Seven’s range and consecutive-service policy cannot replace ordinary review of this preserved claim.
+
+**Limits and questions not reached:** The request alone does not preserve every new argument, a separate challenge to consecutive service or a procedural objection. The precise standard of substantive review and the merits remain open.
+
+**Operative remedy or transition:** The Court vacated the Fifth Circuit’s affirmance and remanded for ordinary review of length. The district court’s sentence remains in force.
+
+**Treatment of earlier authority:** *Olano* distinguishes intentional surrender, which extinguishes the claim, from forfeiture, which can permit Rule 52(b) review. *Henderson* measures plainness at appellate decision when that rule applies. *Haymond* preserves ordinary revocation discretion under 18 U.S.C. §3583(e)(3). *Gall* concerns departures from the binding original sentencing range and review under §3742. The Chapter Seven recommendation is a policy statement.
+
+### Forfeited factual error in a federal sentencing decision
+
+#### Davis v. United States — plain error
+
+**Docket or dockets:** No. 19-5421.
+**Decided:** March 23, 2020.
+
+##### May a court of appeals categorically exclude factual errors from plain-error review because an objection could have resolved the facts at sentencing?
+
+**Holding:** Federal Rule of Criminal Procedure 52(b) reaches forfeited factual errors on direct review. The defendant must establish error, plainness and an effect on substantial rights. Relief remains discretionary and requires a separate showing that leaving the error in place would seriously impair the fairness, integrity or public reputation of judicial proceedings.
+
+**Proposition-level authority:** The Court’s per curiam opinion, unanimous.
+
+**Material application:** Under Rule 51(b), requesting concurrent service with anticipated Texas terms for the July 2016 conduct conveyed an objection only on that point. Davis forfeited the separate challenge to consecutive service with anticipated Texas terms on the October 2015 charges. Silence may leave a record too thin to establish a clear or obvious mistake. The relationship between the two episodes and the effect of the direction bear on plain error.
+
+**Treatment of earlier authority:** *Holguin-Hernandez* measures preservation by what counsel communicated. *Olano* distinguishes untimeliness from intentional surrender of a known right, which extinguishes error. *Henderson* assesses plainness under the law at appellate decision. *Molina-Martinez* ordinarily requires a reasonable probability of a different lawful sentence on this record. *Puckett* and *Rosales-Mireles* separate prejudice from the final showing, which may turn in part on a real risk of excess imprisonment.
+
+For *Davis v. United States*, No. 19-5421, March 23, 2020, see Criminal Procedure: Sentencing and Capital Punishment for the limits on service directions and the remand.
+
 ### Forfeited error on criminal appeal
 
 #### United States v. Olano, 507 U.S. 725 (1993)
@@ -1958,7 +1998,7 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 
 **Proposition-level authority:** Scalia’s Opinion of the Court; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (9 Justices). Direct majority support for this exact proposition; no Marks synthesis.
 
-**Current-force modification:** Tyler v. Cain, June 28, 2001, resolves one reserved collateral gate: Sullivan's necessary no-valid-verdict holding and Teague's preserved procedural exception jointly establish Supreme-Court retroactivity for the confined verdict-wide Cage rule under section 2244(b)(2)(A). Sullivan did not itself decide that gate. Structural-error classification alone remains insufficient, and Tyler neither establishes a defect in a particular charge nor excuses the separate section 2254(d) merits inquiry or other applicable habeas conditions.
+**Current-force modification:** Tyler v. Cain, June 28, 2001, resolves one reserved collateral gate: Sullivan's necessary no-valid-verdict holding and Teague's preserved procedural exception jointly establish Supreme-Court retroactivity for the confined verdict-wide Cage rule under section 2244(b)(2)(A). Sullivan did not itself decide that gate. Structural-error classification alone remains insufficient, and Tyler neither establishes a defect in a particular charge nor excuses the separate section 2254(d) merits inquiry or other applicable habeas conditions. *Ramos* extends the rule against substituting a hypothetical verdict to a recorded division on guilt on preserved direct review. Its collateral effect remains open.
 
 **Limits and questions not reached:** The Cage defect is conceded. Different instructional errors, evidentiary sufficiency and collateral-review gates remain unresolved; the distinct penalty-phase relief is not reviewed.
 
@@ -1975,7 +2015,7 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 - Estelle v. McGuire, December 4, 1991: contested-charge framework preserved; no reopening of the conceded defect.
 - Brecht v. Abrahamson, April 21, 1993: habeas rule for preserved constitutional trial error unchanged; not a Kotteakos constitutional-habeas rule.
 
-**Later-authority backlinks:** Tyler v. Cain, June 28, 2001 — necessarily entailed retroactivity of the confined verdict-wide reasonable-doubt rule for the successive-application requirement.
+**Later-authority backlinks:** Tyler v. Cain, June 28, 2001 — necessarily entailed retroactivity of the confined verdict-wide reasonable-doubt rule for the successive-application requirement. *Ramos v. Louisiana*, No. 18-5924, April 20, 2020, Part V, missing jury assent.
 
 ### Firearm barter and the trafficking nexus
 
@@ -2397,9 +2437,13 @@ For the traditional-prior-restraint classification and independent First Amendme
 
 **Proposition-level authority:** Roberts’s opinion, Part I, joined by all except Thomas. Part II, joined by the seven Associates other than Thomas, rests on the statutory error and leaves the remaining fault questions open.
 
+**Current-force modification:** *Taupier v. Connecticut* answers part of the constitutional reservation. Personal awareness of at least a substantial risk that a communication would reasonably be understood as a serious threat is necessary. Conscious disregard of a substantial and unjustifiable risk of that understanding suffices for a serious threat knowingly sent with its ordinary meaning understood. The precise general minimum and the distinct sufficiency of recklessness under §875(c) remain open.
+
 **Limits and questions not reached:** The instruction required no finding of conscious disregard of a risk. The Court leaves open both the statutory sufficiency of recklessness and the First Amendment minimum. Audience reactions and the speaker’s claim of artistic performance are evidence in context. Neither determines meaning or fault by itself.
 
 **Treatment of earlier authority:** *Morissette*, *Staples* and *X-Citement Video* attach criminal fault to the feature distinguishing innocent conduct from the offense. *Hamling* distinguishes knowing a message’s character from knowing its legal classification. *Watts* requires contextual examination for hyperbole. *Virginia v. Black* addressed an offense expressly requiring intent. *American Coalition of Life Activists* reserved criminal statutes when it required purpose or knowledge in the civil public-expression case.
+
+**Later-authority backlinks:** *Taupier v. Connecticut*, SC 19950 below, January 14, 2020, Parts III and IV, the First Amendment limits on criminal punishment of threats.
 
 ##### How must a court review the omitted fault finding on each preserved count?
 
@@ -2441,6 +2485,33 @@ See also [the speech and sexual privacy issues](../HOLDINGS.md#invasive-electron
 **Operative remedy or transition:** Affirmed the conviction under §§2261A(2)(A) and 2261(b)(5), 46 months’ imprisonment and three years of supervised release.
 
 **Treatment of earlier authority:** *Morissette*, *Staples* and *X-Citement Video* attach fault to the feature separating crime from innocent activity. Here the wrongful aim performs that function. *Elonis* requires purpose or knowledge regarding threatening meaning under §875(c) and preserves its reservations on recklessness and constitutional fault and its review of the actual verdict on instructional error. *Black* retains its rule for intentional intimidation.
+
+### Federal stalking by communications and actual, attempted or reasonably expected distress
+
+#### Ackell v. United States — the amended stalking offense
+
+**Docket or dockets:** First Circuit No. 17-1784.
+**Decided:** February 24, 2020.
+
+For the independent wrong, scrutiny of speech and facial overbreadth in *Ackell v. United States*, First Circuit No. 17-1784, February 24, 2020, see First Amendment.
+
+##### What means, conduct and purpose does the 2013 version of 18 U.S.C. §2261A(2)(B) require?
+
+**Holding:** Under §§2261A(2)(B) and 2266(2), the Government must prove beyond a reasonable doubt at least two acts showing continuity of purpose, using the mail, an interstate interactive computer or electronic communication service or system, or another facility of interstate or foreign commerce. The defendant must intend to kill, injure, harass or intimidate another person, or intend to put that person under surveillance for one of those ends. Harassment requires deliberate pursuit or targeted interference. Intimidation requires purposeful coercion or interference with personal security through fear. The course must cause, attempt to cause or be reasonably expected to cause substantial emotional distress to a person protected by the statute.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Treatment of earlier authority:** *United States v. Osinger* supplies the construction of harassment in a sustained wrongful course. Unlike the 2006 provision, the amended text permits intimidation as a direct purpose and does not carry forward the separate geographic condition or a standalone intent to cause substantial distress.
+
+##### How may the Government establish the distress element?
+
+**Holding:** The Government must prove beyond a reasonable doubt that the course caused, attempted to cause or would reasonably be expected to cause substantial emotional distress to the target, an immediate family member of the target or the target’s spouse or intimate partner. Actual distress requires causation without additional foresight of its degree. Attempt requires a purpose to cause substantial distress and a substantial step beyond preparation. Reasonably expected distress requires neither that additional purpose nor completed harm. Both preventive alternatives dispense with success and retain the full course and wrongful-purpose requirements.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Limits and questions not reached:** The Court did not identify the route the jury took or review unanimity on particular acts, the attempt instructions or sufficiency of the evidence.
+
+**Treatment of earlier authority:** *Osinger* distinguishes wrongful purpose from anticipation of the degree of harm actually caused. The 2013 alternatives permit intervention before that harm occurs.
 
 ### Drug-paraphernalia classification and knowledge
 
@@ -4275,7 +4346,11 @@ No precedent is overruled. The separate writings' broader or contrary theories a
 
 **Proposition-level authority:** Souter’s Part I, unanimous.
 
+**Current-force modification:** *Kahler* resolves the converse question. A State may omit a separate moral-incapacity excuse when it requires proof of the mental elements beyond a reasonable doubt, allows genuine rebuttal with reliable admissible evidence and affords individual consideration of mental illness at punishment. Arizona’s choice remains permissible.
+
 **Treatment of earlier authority:** *Patterson v. New York* and *Leland v. Oregon* permit a genuine affirmative excuse and its burden to be assigned to the accused. *Medina v. California* and *Cooper v. Oklahoma* address competence to stand trial, a separate question.
+
+**Later-authority backlinks:** *Kahler v. Kansas*, No. 18-6135, March 23, 2020, Part II, moral wrongfulness as a separate excuse.
 
 ##### Whether Arizona may confine reliable clinical explanations of actual perception to the insanity defense
 
@@ -4294,6 +4369,37 @@ No precedent is overruled. The separate writings' broader or contrary theories a
 **Proposition-level authority:** Souter’s Part III, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
 
 **Operative remedy or transition:** Vacate the appellate judgment upholding the evidentiary restriction and remand. Under *Chapman*, assess the rulings, findings, excluded use and evidence on both sides. The sufficiency of the prosecution’s evidence, a prediction about another judge or rejection of the insanity defense cannot establish harmlessness. If Arizona carries its burden the conviction may stand. Otherwise set it aside, with retrial permitted under the valid insanity standard.
+
+### Mental illness, intent and inability to appreciate wrongfulness
+
+#### Kahler v. Kansas — guilt and excuse
+
+**Docket or dockets:** No. 18-6135.
+**Decided:** March 23, 2020.
+
+##### What use must an accused be allowed to make of evidence of mental disease in contesting guilt?
+
+**Holding:** A State that makes intent or knowledge an element must prove the actual mental state beyond a reasonable doubt. The factfinder must be able to consider reliable, otherwise admissible evidence of mental disease materially explaining the accused’s perceptions at the time of the offense. The State may require an ordinary foundation and impose restrictions to the extent justified by relevance, reliability, confusion or fair trial management. It cannot confine such rebuttal to a defense carrying a separate burden.
+
+**Proposition-level authority:** Justice Kagan’s Part I, joined by Chief Justice Stone-Zsela, Thomas, Roberts, Kruger and Gorsuch.
+
+**Material application:** Former Kan. Stat. Ann. §22-3220, now §21-5209, allows mental disease or defect to negate the required mental state. The jury heard conflicting testimony on intent and premeditation. Kahler sought an additional excuse.
+
+**Treatment of earlier authority:** *Winship* places proof of every element on the State. *Egelhoff* protects rebuttal of the mental elements state law retains. *Clark* Part II applies that protection to clinical evidence of actual perception.
+
+##### Must Kansas also acquit a person whose illness prevented appreciation of moral wrongfulness?
+
+**Holding:** Due process permits Kansas to withhold acquittal for that incapacity alone where the prosecution proves the mental elements beyond a reasonable doubt, the accused can genuinely contest them with reliable admissible evidence and the sentencer considers relevant mental illness individually in fixing punishment.
+
+**Proposition-level authority:** Justice Kagan’s Part II, joined by Chief Justice Stone-Zsela, Thomas, Roberts, Kruger and Gorsuch.
+
+**Material application:** The tradition of accounting for mental illness varies in its treatment of understanding the act, appreciating wrongfulness and controlling conduct. It establishes no fundamental principle requiring this particular excuse. Kansas may distinguish intent from blameworthiness. Intent leaves moral capacity unresolved. Capital mitigation permits individual consideration of impairment. Separately, §22-3430(a) permits treatment instead of imprisonment if the examination report shows a need for psychiatric care, a prospect of material help in rehabilitation and no likely danger to the defendant or society from treatment in that setting.
+
+**Material judgment:** The six Justices joining the opinion affirmed on due process, 6–3, without remand. The conviction and death sentence stand.
+
+**Treatment of earlier authority:** *Patterson* permits States to define genuine defenses within constitutional limits. *Dixon* distinguishes an excuse consistent with proof of every element from rebuttal of an element. *Clark* Part I permits wrongfulness as the sole insanity test and left the converse question open.
+
+For *Kahler v. Kansas*, No. 18-6135, March 23, 2020, see Federal Courts for the unpreserved Eighth Amendment ground for acquittal.
 
 ### Selective prosecution and discovery
 
@@ -6245,6 +6351,53 @@ The Seventh Circuit must consider in the first instance whether the preserved in
 - **Johnson v. United States:** Its forfeited-error disposition does not replace the governing rules for this preserved objection.
 - **Jones v. United States:** Its statutory identification of offense-defining facts remains consistent with the present construction; no universal constitutional maximum-fact rule is added here.
 
+### Unanimous jury verdicts in serious state prosecutions
+
+#### Ramos v. Louisiana
+
+**Docket or dockets:** No. 18-5924.
+**Decided:** April 20, 2020.
+
+##### Must every juror assent to guilt in a serious state prosecution?
+
+**Holding:** Whenever the Sixth Amendment criminal jury guarantee applies, every trial juror must agree to convict. The Fourteenth Amendment’s Due Process Clause applies that guarantee in full to the States in serious criminal prosecutions. Allowing each juror to deliberate cannot replace the assent needed for a verdict.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Parts I and II, joined by Thomas, Ginsburg, Breyer, Sotomayor, Kruger and Gorsuch. The same seven join Parts III and V.
+
+**Limits and questions not reached:** Unanimity on guilt does not require agreement on every evidentiary detail or proof of the identity or motives of dissenting jurors.
+
+**Treatment of earlier authority:** *Thompson v. Utah* and *Patton* identify concurrence as a traditional condition of a common verdict. *Williams* permits variation in jury size. *Richardson* distinguishes elements from evidence and leaves open the consequences of defective instructions on particular predicate violations. *Duncan* applies the jury right to serious state prosecutions. *McDonald* supplies the due process ground and *Timbs* requires full incorporation without a fresh inquiry for each application.
+
+##### What force remains in the state exception for divided verdicts?
+
+**Holding:** The Court overrules *Apodaca v. Oregon* insofar as it permits a divided state jury to convict. *Johnson v. Louisiana* loses force to the same extent. Its separate holding that disagreement alone does not show failure of proof beyond a reasonable doubt survives.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, joined by Thomas, Ginsburg, Breyer, Sotomayor, Kruger and Gorsuch.
+
+**Treatment of earlier authority:** Five in *Apodaca* supported the state result. Four read the Sixth Amendment to allow divided verdicts in either system. Justice Powell required federal unanimity and allowed a lesser state guarantee. Under *Marks* neither rationale is a logical subset of the other. Powell required a federal right the four denied, and their premise did not require a distinction between governments. Opponents of the judgment could not complete either rationale. *Nichols* distinguishes agreement on a result from common reasoning. *Bosse* requires adherence to the specific permission until this Court displaces it.
+
+##### Does reliance justify retaining that permission?
+
+**Holding:** Even giving the state result full precedential weight, reliance cannot sustain this exception. The inherited requirement of a collective verdict defeats the first theory and full incorporation defeats the second. Retention would leave defendants imprisoned in pending cases without the assent needed to convict.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part IV, joined by Ginsburg, Breyer, Sotomayor, Kruger and Gorsuch. Thomas joined the overruling but withheld Part IV’s weighing of reliance.
+
+**Material application:** The counting rule was workable and courts and prosecutors had relied on it for decades. Retrial can burden victims, and witnesses or evidence may no longer be available. Louisiana’s prospective reform for offenses from January 1, 2019, left those costs and Ramos’s conviction in place.
+
+**Treatment of earlier authority:** *Franchise Tax Board v. Hyatt* preserved a state-forum rule with continuing constitutional support and reliance in the same litigation. *Gamble* recognized distinct offenses under independent legislative powers while retaining one guarantee. *Timbs* precludes reducing the guarantee itself in state court.
+
+##### May a court sustain a recorded division on guilt as harmless on direct review?
+
+**Holding:** A court on direct review must set aside a conviction returned over a juror’s dissent when the defendant preserved the objection. Neither strong evidence nor an inference from other findings supplies the missing assent. The rule reaches cases still open on direct review subject to applicable procedural requirements.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part V, joined by Thomas, Ginsburg, Breyer, Sotomayor, Kruger and Gorsuch.
+
+**Limits and questions not reached:** The Court leaves collateral review of final convictions open.
+
+**Operative remedy or transition:** Reversed 7–2 and remanded to set aside the 10–2 second-degree murder conviction and life sentence without parole, probation or suspension of sentence. Louisiana may retry Ramos. A new jury may convict only by agreeing unanimously on guilt beyond a reasonable doubt.
+
+**Treatment of earlier authority:** *Sullivan*’s bar against substituting a hypothetical verdict for a valid jury determination extends to missing assent. *Neder* permits the prosecution to prove beyond a reasonable doubt that a discrete omission did not contribute to an actual verdict through necessary equivalent findings or other reliable inferences tied to that verdict. No common verdict exists here. *Griffith* governs criminal cases on direct review and *Harper* bars selective prospectivity.
+
 ### Suppression and reasonable disclosure reliance establish cause here
 
 #### Strickler v. Greene
@@ -7001,6 +7154,8 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 
 **Proposition-level authority:** Thomas's unanimous Opinion of the Court, including the renewal application.
 
+**Current-force modification:** *Kelly* extends the distinction between regulatory power and property to allocation of public access under §§1343 and 666(a)(1)(A). Paid work used solely to implement or disguise that choice is a cost, though appropriating services can itself be a property objective.
+
 **Material application:** The State transfers regulatory permission, rather than an owned commercial asset. Licensing revenue expectations and continuing power to exclude, limit transfers, or revoke do not change the object charged in the two 1994 and 1995 renewal counts into money or proprietary assets.
 
 **Limits and questions not reached:** The ruling does not deny a license's value to its holder or classify every governmental franchise. Schemes directed at actual public money, unpaid revenue, or commercial property require their own analysis. Materiality was outside the grant, and no independent honest-services theory was presented.
@@ -7009,7 +7164,7 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 
 **Treatment of earlier authority:** McNally v. United States preserves the money-or-property boundary. Carpenter v. United States protects genuine commercial intangible property without converting regulatory permission into ownership. Neder v. United States, June 10, 1999, retains materiality as a separate element and does not replace the missing property object.
 
-**Later-authority backlinks:** Pasquantino v. United States, No. 03-725, April 26, 2005, resolves the unpaid-revenue reservation for an accrued foreign sovereign entitlement targeted by domestic wire fraud. The sovereign-permission/property distinction and the need to establish each criminal element remain intact.
+**Later-authority backlinks:** Pasquantino v. United States, No. 03-725, April 26, 2005, resolves the unpaid-revenue reservation for an accrued foreign sovereign entitlement targeted by domestic wire fraud. The sovereign-permission/property distinction and the need to establish each criminal element remain intact. *Kelly v. United States*, No. 18-1059, May 7, 2020, Parts I and II, allocation of bridge lanes and employee services.
 
 ##### Whether the acquisition clause independently reaches value created in the recipient's hands
 
@@ -7020,6 +7175,69 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 **Limits and questions not reached:** The victim-property rule concerns the scheme's object; it does not require completed economic loss or actual reliance. It supplies no alternative ground to sustain either renewal conviction.
 
 **Treatment of earlier authority:** McNally governs the statute as a whole, including the acquisition clause. Neder's separate rejection of completed-loss and actual-reliance requirements remains unchanged.
+
+### Property fraud, regulatory allocation and diversion of public labor
+
+#### Kelly v. United States
+
+**Docket or dockets:** No. 18-1059.
+**Decided:** May 7, 2020.
+
+##### When does deception to secure a governmental allocation decision constitute property fraud?
+
+**Holding:** Obtaining or appropriating the victim’s money or property must be an object of the scheme, even if secondary. No personal gain or transfer to an outsider is required. Wire fraud under 18 U.S.C. §1343 requires proof beyond reasonable doubt of intentional, material deceit aimed at property and use or causation of the charged interstate wire communication to execute the scheme. Reliance, success and net loss are unnecessary. Completed obtaining by fraud under §666(a)(1)(A) requires actual acquisition of qualifying property by fraud.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Material application:** Reducing local access to the bridge from three lanes to one allocated traffic. The Port Authority retained possession and operated the bridge for public use. Even if Baroni needed a false account of a traffic study to obtain authority, neither directing the allocation nor depriving the Authority of informed choice secured a proprietary use of the lanes.
+
+**Treatment of earlier authority:** The Court extended *Cleveland*’s distinction between sovereign licensing power and property to regulatory allocation of access to a public facility. *Pasquantino* protects an accrued right to payment. Under *Neder* a statement is material if naturally tending or capable of influencing the targeted decision. Political retaliation supplies neither a bribe nor a kickback under *Skilling*.
+
+##### Did the officials seek to obtain employee services?
+
+**Holding:** Publicly paid services can be property sought by fraud. Deliberately requiring staff work solely to implement or disguise a regulatory decision does not make that work a property object, however predictable, expensive or wasteful.
+
+**Proposition-level authority:** Justice Kagan’s Part II, unanimous.
+
+**Material application:** The backup toll collector implemented the changed allocation. Engineers deliberately put to work gathering data made the pretext credible. No evidence supported use of the services or data for any separate undertaking. The labor estimate for fourteen employees exceeded $5,000 even excluding the pay of both defendants and the cooperating official. That evidence of expense could not support a rational finding of a property purpose beyond reasonable doubt.
+
+**Treatment of earlier authority:** *Jackson* requires consideration of all admitted proof with rational inferences favoring the prosecution. *Musacchio* measures sufficiency by the statutory elements.
+
+##### Can any wire count or the wire-fraud conspiracy stand even assuming forfeiture?
+
+**Holding:** The missing property objective defeats every charged wire route for Kelly and Baroni. Section 1349 requires at least two persons to agree on the statutory offense and each accused knowingly and intentionally to participate. Agreement on retaliation and the pretext lacked that object.
+
+**Proposition-level authority:** Justice Kagan’s Part III, unanimous.
+
+**Material application:** The Rule 29 motions about authority to change lanes may have omitted the distinct property point. Assuming forfeiture without intentional surrender, entering each conviction was error clear at decision on direct review. Each accused showed at least a reasonable probability of a different result because no lawful guilty verdict was possible. Leaving five convictions apiece on such proof would independently and seriously impair fairness and integrity despite possible other offenses. The Court exercised its Rule 52(b) discretion on each.
+
+**Operative remedy or transition:** The Court reversed the affirmance of count 3 under §1349 and counts 4–7 under §1343 for both defendants. The Third Circuit must direct acquittals on all five counts for each, with retrial barred.
+
+**Treatment of earlier authority:** *McDonnell* requires neither completion nor an overt act under §1349. *Holguin-Hernandez* makes preservation turn on the point communicated. *Olano* distinguishes forfeiture from waiver and requires an independent discretionary decision. *Henderson* measures plainness on review and *Davis* applies Rule 52(b) to factual as well as legal objections. *Rehaif* requires acquittal for insufficient proof warranting relief.
+
+##### What remains of the federal program charge and agreement?
+
+**Holding:** Failure of the fraudulent acquisition and agreement theories leaves knowing conversion and intentional misapplication for independent review. These submitted alternatives each require qualifying property and their own mental state without requiring procurement by fraud. An unauthorized allocation alone supplies no property.
+
+**Proposition-level authority:** Justice Kagan’s Part IV, unanimous.
+
+**Material application:** On count 2 prove the relevant agent’s §666 offense and each defendant’s charged responsibility, including purposeful assistance with the necessary knowledge for aiding. Agency was conceded as to Baroni and Wildstein. The Authority must own or have care, custody or control of property worth at least $5,000. Combine labor values only to the extent lawful for qualifying property. Federal program benefits above $10,000 in 2013 were stipulated. The continuous one-year period may begin up to twelve months before the offense or end up to twelve months after it, including a period spanning the offense.
+
+**Limits and questions not reached:** The Government preserved both alternatives below. The instructions described conversion as unauthorized appropriation or use for oneself or another with intent to deprive, and misapplication as deliberate use known to be unauthorized or wrongful. The grant concerns fraud. The Third Circuit must examine the lawful scope and proof of these other theories in the first instance, including actual diversion of work on the pretext. Section 666(c) protects bona fide salary, wages, fees and other compensation paid, and expenses paid or reimbursed, in the usual course. Count 1 under §371 requires at least two agreeing on each feature of a qualifying §666 offense, the accused’s knowing intentional participation and an overt act by a conspirator in furtherance. Agreement and action to disrupt traffic alone fall short.
+
+**Treatment of earlier authority:** Under *Fischer* ordinary compensation protections need not shelter a separate diversion. *Sabri* dispenses with tracing particular federal dollars. *Ocasio* permits division of the agreed work.
+
+##### How must the court review the general verdicts on counts 1 and 2?
+
+**Holding:** Assess preservation by defendant, count and objection. For preserved legal error the Government must show beyond reasonable doubt that an invalid alternative did not contribute to the verdict returned. Sufficient evidence on a valid alternative alone cannot establish that. For a forfeited objection the defendant must show error clear on direct review, a reasonable probability of an affected outcome and a serious effect on fairness, integrity or public reputation warranting discretionary relief.
+
+**Proposition-level authority:** Justice Kagan’s Part V, unanimous.
+
+**Material application:** Neither verdict identifies a selected ground. Examine instructions, arguments, evidence, actual findings and effects across counts. Another finding must necessarily resolve the point for that charge and transaction. A court cannot predict a substitute jury finding.
+
+**Operative remedy or transition:** The Court vacated the affirmance on counts 1 and 2 for both defendants and remanded. Before retrial resolve each available sufficiency objection under its own preservation rules, counting even erroneously admitted proof under Part II. Direct acquittal where insufficiency on every lawful route warrants relief. Retain a supported conviction only if it survives verdict review. A new trial requires reversible trial error, sufficient proof, a lawful surviving theory, independent authority and compliance with double jeopardy. Remove dependent sentences and assessments and conform judgments and resentencing to surviving counts. Directions to dismiss counts 8 and 9 stand.
+
+**Treatment of earlier authority:** *Griffin* permits an adequately proved lawful conspiracy object to sustain a verdict despite weak proof of another lawful object. It cannot cure a legally invalid route. *Black* preserves a Rule 30(d) objection identifying the instruction and grounds before deliberations despite requesting a general verdict. *Skilling*, *Siegelman*, *Scrushy* and *McDonnell* require assessment of the actual verdict and related findings. *Olano* requires separate prejudice and discretionary inquiries even where alternatives remain. *Rehaif* requires available sufficiency review before retrial.
 
 ### Computer access for a forbidden personal purpose
 
@@ -8058,6 +8276,35 @@ The single structuring unit and duplicate-punishment correction are under Crimin
 **Treatment of earlier authority:** *Skilling v. United States* requires scrutiny of what the jury was actually allowed to decide. *Chapman v. California* assigns the burden of proving harmlessness. *Burks v. United States* distinguishes trial error permitting retrial from insufficient evidence requiring acquittal.
 
 See also [the statutory and constitutional limits on punishing the recommendation](../HOLDINGS.md#may-the-government-punish-a-truthful-nonmisleading-recommendation-of-a-lawful-off-label-use-as-misbranding-in-itself) in First Amendment.
+
+### A forbidden verification theory among possible grounds for fraud convictions
+
+#### Kansas v. Garcia, Kansas v. Morales and Kansas v. Ochoa-Lara — grounds of guilt and count-specific relief
+
+**Docket or dockets:** No. 17-834. Kansas Nos. 112502, 111904 and 112322, respectively.
+**Decided:** March 3, 2020.
+
+##### Can a lawful identity-fraud theory sustain a conviction when federal verification deceit also supplied a possible ground?
+
+**Holding:** The lawful theory must belong to the case tried. On direct review of a preserved error permitting the forbidden ground, Kansas must prove beyond a reasonable doubt that it did not contribute to the actual conviction on each count. Another verdict can establish a disputed fact only if it necessarily resolved that fact for the same defendant and transaction.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Limits and questions not reached:** Sufficiency of proof cannot supply a missing finding. A general verdict neither selects a ground nor forfeits a timely objection.
+
+**Treatment of earlier authority:** *Griffin* concerns weak evidence for a lawful ground. *Skilling* and *Black* require attention to the returned verdict on each charge. *Siegelman* and *Scrushy* govern necessary findings in other verdicts.
+
+##### Which judgments rested on the forbidden ground?
+
+**Holding:** The judge relied on the employer’s mistaken belief in lawful citizenship and exposure to hiring sanctions to find fraud on all three Morales counts. Neither ownership of the number nor remarks about taxes and contributions supplied independent findings. The grounds of decision in Garcia and Ochoa-Lara require further appellate examination.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Kagan and Kruger, 7–2 on every count.
+
+**Material application:** Kansas entertained the federal objection on all Morales counts. Garcia’s jury heard arguments supporting identity deceit or federal eligibility deceit. In Ochoa-Lara the W-4 stipulation and misattributed earnings do not identify the fraud adjudicated in either period. The apartment lease cannot replace the employment ground of judgment.
+
+**Operative remedy or transition:** Affirm reversal of Morales’s identity theft and separate W-4 and K-4 false-writing convictions. Kansas may not reinstate those convictions or retry Morales on the preempted theory. Under 28 U.S.C. §2106 vacate and remand without reinstatement on Garcia’s identity theft count and Ochoa-Lara’s identity theft counts before and after recodification. Dismissed verification and document charges stay dismissed. Apply preservation rules, examine Garcia’s charges, instructions, proof and arguments and Ochoa-Lara’s stipulation, trial grounds and judgment for each period. Apply the governing error standard to any independent ground actually adjudicated. Set aside each conviction affected by harmful error without adding findings or theories. Resolve necessary preserved sufficiency and unanimity issues in Garcia and multiplicity in Ochoa-Lara.
+
+For *Kansas v. Garcia*, *Kansas v. Morales* and *Kansas v. Ochoa-Lara*, No. 17-834, March 3, 2020, see Immigration for the independent source of proof and the preempted ground of guilt.
 
 ### Public honest-services fraud and state ethics evidence before trial
 

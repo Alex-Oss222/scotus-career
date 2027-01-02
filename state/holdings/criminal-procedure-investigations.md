@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Criminal Procedure: Search, Seizure and Interrogation
@@ -19,6 +19,8 @@
 
 **Proposition-level authority:** White’s opinion, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas; nine Justices adopt the same rule.
 
+**Current-force modification:** *Kanuszewski* extends the seizure principle to continued custody of a physical blood specimen transferred on limited terms. The child must establish surviving possession or control of disposition and meaningful interference. The reasonableness of the restraint remains a separate issue.
+
 **Treatment of earlier authority:**
 
 - United States v. Jacobsen, 466 U.S. 109 — applied; possession and privacy remain independently protected interests.
@@ -27,6 +29,8 @@
 - Adickes v. S. H. Kress & Co., 398 U.S. 144 — applied to the summary-judgment joint-action inference, without a final conspiracy finding.
 - Monell v. Department of Social Services, 436 U.S. 658 — preserved; seizure coverage does not establish municipal liability.
 - Wyatt v. Cole, May 18, 1992 — preserved; attribution does not settle immunity or a private merits defense.
+
+**Later-authority backlinks:** *Kanuszewski v. Michigan Department of Health and Human Services*, Sixth Circuit No. 18-1896, May 14, 2020, Part IV, continued control over the specimen.
 
 ##### A due-process characterization does not displace the specific seizure claim
 
@@ -2012,6 +2016,45 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 - **County of Riverside v. McLaughlin:** Its timing rule for post-arrest probable-cause review does not itself authorize this custody.
 - **United States v. Lanier:** Conduct-time legal clarity remains separate from a present constitutional ruling; no newly stated rule retroactively defeats personal immunity.
 
+### Particularity of a warrant to examine all files on a phone
+
+#### Bishop v. United States
+
+**Docket or dockets:** Seventh Circuit No. 18-2019.
+**Decided:** December 11, 2019.
+
+##### Did naming the phone, offenses and investigative purposes sufficiently limit examination of the digital contents?
+
+**Holding:** The Fourth Amendment requires the issuing judge to identify the information sought and confine examination as precisely as the investigation reasonably permits. Uncertainty about storage may justify screening every file for defined evidence. It cannot justify examining everything for whatever might suggest a participant’s identity, motive, scheme or plan in a named crime.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** On independent review the warrant failed even as confined to participants in criminal recklessness with a deadly weapon or drug dealing. The warrant still left officers to choose which private communications and images might reveal identity or motive. Neither the separate reference to DNA nor a duty to stop once irrelevance appeared confined the search of the phone and removable media to objectively described evidence.
+
+**Limits and questions not reached:** The Court prescribed no universal date range, file category or search protocol. Probable cause and any separate challenge to execution lay outside the grant.
+
+**Treatment of earlier authority:** *Riley* distinguishes physical custody from access to concealed data. *Groh* requires a judicial description independent of officers’ knowledge. *Andresen* tied the records to an identified fraud. *Lacy* permits broad retrieval for objective categories on proof of storage uncertainty and *Ganias* permits necessary copying to separate specified files.
+
+##### What must the parties establish for each item obtained through the phone search?
+
+**Holding:** Bishop must connect each challenged item, including derivative evidence, to a violation of his own rights. The court must exclude each connected item unless the Government establishes a preserved basis for admission. If the Government invokes a severable valid provision, it must show that the provision authorized the actual acquisition.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** The decision below did not trace the exhibits. If the Government invokes reliance, it must prove reliance was objectively reasonable when officers acted. Courts must examine the actual warrant, operative incorporations, supporting submission, conduct of those providing information and compliance with the authority given. Knowing or reckless deception, abandonment of judicial neutrality, an affidavit so lacking in indications of probable cause that reliance is entirely unreasonable, or a facially evident defect defeats reliance. Invalidity alone does not establish an obvious defect. Decisions from other circuits upholding similar language cannot establish reliance on binding precedent.
+
+**Treatment of earlier authority:** *Riley*, *Carpenter* and *Katzin* require tracing each item to the actual intrusion and any authority for it. *Leon* and *Arizona v. Evans* govern objectively reasonable reliance on judicial authorization. *Pineda-Moreno* and *Katzin* require precedent binding in the jurisdiction when officers acted that specifically permitted the act producing the evidence. *Murray* and *Ganias* require actual acquisition through a lawful independent source and an independent decision to seek any warrant used. Under *Nix* the Government must show inevitable lawful discovery by a preponderance. The possibility of lawful process alone satisfies neither ground. *Wong Sun* allows proof that an intervening circumstance broke the causal connection.
+
+##### When may the court of appeals reinstate its affirmance?
+
+**Holding:** If the jury heard evidence in violation of the Constitution, the Government must show beyond a reasonable doubt that the error contributed nothing to each determination it seeks to sustain, including the finding that Bishop discharged a firearm in connection with a drug transaction. Sufficiency of the remaining evidence alone cannot establish harmlessness.
+
+**Proposition-level authority:** Part III and the mandate of Chief Justice Stone-Zsela’s opinion, joined by Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Operative remedy or transition:** The Court vacated the appellate affirmance of the 18 U.S.C. §924(c) conviction and 120-month sentence, 6–3. The Seventh Circuit must decide preservation and trace the evidence and its fruits on the existing record, obtaining necessary findings from the District Court only on preserved grounds. It may reinstate affirmance only if admission was lawful or the Government proves harmlessness. Otherwise it must vacate the conviction and sentence. Retrial may proceed on admissible proof.
+
+**Treatment of earlier authority:** *Chapman* governs the effect on the actual jury. *Riley* leaves that inquiry to direct review of the trial record.
+
 ### Digital retention, staleness and warrant particularity
 
 #### United States v. Lacy
@@ -3139,11 +3182,15 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 
 **Proposition-level authority:** Part I of Sotomayor’s opinion of the Court, unanimous.
 
+**Current-force modification:** *Korte* makes clear that acquiring successive otherwise unobserved locations through the attached device completes the physical search even without interception. The rule includes periodic checks and remains distinct from the protection of a revealing travel history.
+
 **Material application:** Two days after attaching the device, agents who had deliberately foregone visual surveillance located Harry Katzin’s van on a trip to and from a pharmacy. They had neither a warrant nor an established exception.
 
 **Limits and questions not reached:** Placement alone, an isolated signal and ordinary observation present different questions. The Court fixed no shorter duration threshold for the independent privacy protection for a linked history of travel.
 
 **Treatment of earlier authority:** United States v. Jones extends to the completed physical use that disclosed the vehicle’s location for interception. Jones’s independent holding on extensive linked movement histories remains in force. McIver governs comparable exterior placement alone.
+
+**Later-authority backlinks:** *Korte v. United States*, Ninth Circuit No. 18-50051, March 30, 2020, Part III, acquisition without interception.
 
 ##### What contemporaneous precedent can justify admission of evidence produced by tracker monitoring?
 
@@ -3174,6 +3221,61 @@ No earlier decision is overruled. Chapman and Neder inform Stevens's proposed re
 **Operative remedy or transition:** The Court vacated as to Harry, Mark and Michael, 8–1 on each motion, and remanded for individualized review and necessary findings in the district court. It did not direct admission or suppression for any defendant.
 
 **Treatment of earlier authority:** Pineda-Moreno rested on separately traced lawful trips and independent observations, findings missing here. Ornelas supplies the division between review of historical facts and review of reasonable suspicion or probable cause.
+
+### Parole inspections, placement of a tracker and acquisition of later locations
+
+#### Korte v. United States
+
+**Docket or dockets:** Ninth Circuit No. 18-50051.
+**Decided:** March 30, 2020.
+
+##### What does an ordinary parole inspection permit and when is bare placement of a tracker outside Fourth Amendment protection?
+
+**Holding:** A known lawful property-search condition and individualized reasonable suspicion can justify an ordinary police inspection for evidence of crime in property under the parolee’s control. An exposed attachment to a vehicle comparable to the placement in *McIver* requires no warrant in itself if it reveals no concealed information, enters no protected place and causes no meaningful interference with possession, control or use.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous.
+
+**Material application:** Lawful control of the rental car gave Korte a personal interest and brought it within his condition. Compulsory acknowledgment reduced privacy without supplying consent. Despite California Penal Code §3067’s allowance for searches with or without cause, an ordinary investigative inspection requires individualized grounds. Robbery footage, vehicle information tied to Korte’s address and his observed resemblance to the suspect sufficed. The parties’ agreement on the character of installation did not settle the constitutional issue.
+
+**Treatment of earlier authority:** *Byrd* governs lawful control, *Knights* authorizes covered investigative inspections and *Samson* requires individual suspicion despite compulsory notice. *McIver* separately tests access and possessory interference for exposed exterior placement. Under *Ornelas*, review historical findings for clear error, respect grounded local inferences and assess legal sufficiency independently.
+
+##### Does inspection authority extend to a protected installation for later monitoring?
+
+**Holding:** If placement invades a protected interest, the Government must show authority reaching that act. A general parole property condition with reasonable suspicion authorizes inspection for existing evidence but cannot alone justify a protected intrusion to equip the vehicle to gather information about future trips.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch.
+
+**Limits and questions not reached:** The method of attachment is unsettled. The court must examine placement and its justification separately only if a distinct, preserved evidentiary issue depends on them.
+
+##### Did six days of periodic location checks complete a search even if initial placement was lawful?
+
+**Holding:** Police search a lawfully possessed vehicle when they attach a tracker without consent and use it to learn successive locations they otherwise did not observe. The periodic checks here sufficed without continuous coverage, a comprehensive movement history or interception of the vehicle.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, unanimous.
+
+**Treatment of earlier authority:** *Jones* supplies the physical-use ground independently of its protection for a revealing linked travel history. *Katzin* applied the same principle on a shorter journey. Interception used the information already acquired.
+
+##### What authority must cover repeated acquisition of new locations?
+
+**Holding:** In an ordinary criminal investigation, repeated collection through the attached device requires prior particular authorization from a neutral judge on probable cause supported by oath or affirmation, or a recognized exception covering the acquisition throughout. The general condition and robbery suspicion did not authorize this monitoring. It violated the Fourth Amendment.
+
+**Proposition-level authority:** Justice Sotomayor’s Part IV, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch.
+
+**Material application:** Limited duration, intermittent checks and focus on a particular vehicle and crime could not expand the inspection condition to govern future data collection. The §2703(d) order for cellular records did not authorize GPS use. The Government established neither consent nor emergency. A specifically authorized supervisory program lies outside the decision.
+
+**Treatment of earlier authority:** *Grady* requires continuing justification. *Skinner* requires authority reaching the fresh locations sought. *Sanchez-Jara* permits particular description of a moving source and information without an invariable geographic boundary. Actual limits on time, territory, data and execution remain binding.
+
+##### What evidence and convictions may stand on remand?
+
+**Holding:** Korte must trace each contested item to a violation of his own rights. Exclude direct and derivative evidence so connected unless the Government establishes a preserved ground for admission. For each count the Government must prove beyond a reasonable doubt that all constitutional admission errors together contributed nothing to the jury’s verdict. Sufficient remaining evidence alone cannot carry that burden.
+
+**Proposition-level authority:** Justice Sotomayor’s Part V and mandate, joined by Chief Justice Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch.
+
+**Material application:** Trace the locations, officers’ observations, arrest warrant and discovery of it, trunk evidence and cell-site proof. An independent source requires actual lawful acquisition and an untainted decision to seek process. Assess whether time, intervening events and the purpose and flagrancy of misconduct broke the causal connection. Inevitable discovery requires proof by a preponderance that lawful steps would have produced the evidence. A possible warrant cannot suffice.
+
+**Operative remedy or transition:** Vacated 7–2 on installation and 7–2 on monitoring, including the affirmance to the extent affected. The independent decisions on trunk-search scope and admission of cellular records stand. The Ninth Circuit must obtain necessary findings within preserved issues and ordinary review, reinstate affirmance on unaffected counts or those with harmless error, set aside other convictions for possible retrial on admissible proof and adjust the sentence as needed.
+
+**Treatment of earlier authority:** *Katzin* requires personal injury and tracing. *Carpenter* and *Bishop* require proof of origins apart from authority to act. Under *Pineda-Moreno*, objectively reasonable reliance on precedent requires a decision binding at that time and place that specifically permitted the evidence-producing act. Placement authority cannot justify monitoring. *Skinner* requires actual judicial authority and objectively reasonable execution within it for reliance on process. Knowing or reckless deception, loss of judicial neutrality, plainly inadequate support or an evident facial defect defeats the defense. *Chapman* governs each verdict.
 
 ### Compulsory bodily attachment and continuing location monitoring
 
@@ -3590,6 +3692,27 @@ No general privilege for voluntary contents, transaction-wide immunity, new sour
 **Operative remedy or transition:** Reverse the special-needs affirmance and remand for the preserved challenge to the consent verdict, followed by any live responsibility, municipal attribution, immunity, causation, injury and remedy issues. No patient-specific lack of consent, final liability, damages, universal injunction, automatic new trial or new hearing is established.
 
 **Treatment of earlier authority:** Chandler requires an actual operational need; Edmond prevents additional legitimate functions from automatically validating ordinary narcotics-evidence gathering. Vernonia supplies the urine-search and no-waiver rules but not police-testing power over patients. Griffin retains its mixed supervision/enforcement rule, so police cooperation alone is not disqualifying. Skinner and Von Raab remain confined to their actual protective arrangements.
+
+### Continued seizure of a child’s blood after newborn screening
+
+#### Kanuszewski v. Michigan Department of Health and Human Services — control of a physical specimen
+
+**Docket or dockets:** Sixth Circuit No. 18-1896.
+**Decided:** May 14, 2020.
+
+##### When does continued physical custody amount to an unreasonable seizure of the child’s specimen?
+
+**Holding:** The child must establish a surviving individual right to possession or control of disposition, exercisable through an authorized representative, and meaningful official interference with it. That interference is a seizure. After the initial justification expires, officials must show voluntary authority covering continued custody or an independent lawful basis sufficient for the restraint’s scope and duration, substantiating any exception invoked.
+
+**Proposition-level authority:** Justice Ginsburg’s Part IV, joined by Stone-Zsela, Breyer, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** Biological origin and sensitivity alone cannot establish control. Limited compulsory transfer, prolonged custody for other uses and the disposal procedure plausibly support retained authority despite the possibility of mere accommodation. No prior demand is required. Outright lawful surrender or practical control inconsistent with meaningful restraint defeats the claim. A proved health need may support limited preservation. General research benefits cannot alone justify indefinite exclusion.
+
+**Operative remedy or transition:** Affirm reinstatement of the children’s claim, 7–2. On remand identify each specimen, custodian, transfer terms, voluntary informed permission and any loss of control. Assess purpose, access, safeguards, scope, duration and practical operation of both research exclusion and destruction requests. Determine Fourth Amendment reasonableness separately from displacement of parental choice.
+
+**Treatment of earlier authority:** *Jacobsen* separates possession from privacy and *Place* allows seizure review without a search. *Soldal* extends to meaningful restraint of a physical specimen held on limited terms. *Ganias* requires justification after the initial task and rejects silence alone as permission. *Hood* and *Korte* distinguish limited disclosure and compelled acknowledgment from unrestricted authority. *Rise*, *King* and *Ferguson* require justification of the distinct biological operation actually undertaken.
+
+For *Kanuszewski v. Michigan Department of Health and Human Services*, Sixth Circuit No. 18-1896, May 14, 2020, see Federal Courts: Justiciability for present injury and cessation, Federal Courts: Immunities and Remedies for limits on officer relief, and Civil Rights for parental choice and its displacement.
 
 ### Postcharge deliberate elicitation and impeachment of the accused
 
@@ -4427,6 +4550,8 @@ For *Huckaby v. Halley*, No. 18-986, June 27, 2019, see Federal Courts: Immuniti
 
 **Proposition-level authority:** Part II of Justice Kruger’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan.
 
+**Current-force modification:** *Mann* extends the authorization rule to the intimate investigative component of a compulsory comprehensive examination without photography, even when inquiry into abuse is incidental to clinical work. The independent scope requirement remains. A focused preliminary check alone remains outside that decision.
+
 **Independent alternative holding:** Even assuming an exception permitting a warrantless protective inquiry, officials need reasonable grounds to begin and particular grounds for each further intrusion. Exposure and photography must each fit the suspected injury and protective need in light of age, privacy and available means. The complaint plausibly alleges excess in both respects.
 
 **Proposition-level authority for alternative holding:** Part III of Justice Kruger’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
@@ -4437,7 +4562,38 @@ For *Huckaby v. Halley*, No. 18-986, June 27, 2019, see Federal Courts: Immuniti
 
 **Treatment of earlier authority:** *Roe v. Texas Department of Protective and Regulatory Services* Part II retains its protection for nonurgent genital and anal examination and photography and extends to this comparably intrusive combination. Under *Ferguson*, actual operation matters even with a genuine protective purpose. The school site conferred no disciplinary authority, and the Tenth Circuit’s *Dubbs* concerned routine examinations. *New Jersey v. T.L.O.* separates inception from scope. *Safford* requires separate grounds for escalation to intimate exposure.
 
+**Later-authority backlinks:** *Mann v. County of San Diego*, Ninth Circuit Nos. 16-56657 and 16-56740, May 18, 2020, Parts IV and V, intimate inspection without photography and separate limits on escalation.
+
 For *I.B. and Jane Doe v. Woodard*, No. 18-1173, June 27, 2019, see Federal Courts: Immunities and Remedies for finality, the two pleadings and each official’s defense.
+
+### Intimate investigations in protective custody and prevention of contagious disease
+
+#### Mann v. County of San Diego — the children’s searches
+
+**Docket or dockets:** Ninth Circuit Nos. 16-56657 and 16-56740.
+**Decided:** May 18, 2020.
+
+##### Was the additional intimate investigation of each child a reasonable search?
+
+**Holding:** The child must show a governmental search. The intimate investigative part of a compulsory comprehensive examination requires voluntary consent by a person with authority covering that intrusion or prior judicial authorization based on probable cause particular to the search, unless genuine urgency justifies action within its bounds. The County must establish consent or any exception invoked.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, joined by Ginsburg, Breyer, Sotomayor and Kagan. This ground independently supports the children’s judgment.
+
+**Independent alternative holding:** Even assuming a special need beyond ordinary law enforcement permits a warrantless search, officials need reasonable grounds at the outset and particular justification for each escalation. Assess fit to the actual protective need considering age, privacy, the condition sought and available focused means. Give full weight to early detection of contagion for other residents and staff as well as the child, even before symptoms.
+
+**Proposition-level authority for alternative holding:** Justice Kruger’s Part V, unanimous.
+
+**Material application:** The additional inspections and tests were searches. Neither clinical aims nor medical training authorized the intimate abuse investigation even if incidental. Compliance with directions and the routine-care order supplied no permission of sufficient scope. Participation differs from authority to consent. Neither judicial authority nor urgency supported the search.
+
+The searches also exceeded the protective need even accepting the County’s account of the clinical benefits. After the cursory check the County failed to connect the timing and added exposure of each child to infection control. Already documented marks and the absence of urgency likewise failed to justify the added investigative intrusion. Focused alternatives inform fit without a mandatory sequence or numerical effectiveness threshold.
+
+**Limits and questions not reached:** The grant excludes the initial check and removal. Whether the program qualifies for special-needs treatment depends on its disputed operation and investigative role. The question granted assumed that treatment.
+
+**Material judgment:** Affirm the Ninth Circuit’s reversal on the children’s searches, 9–0, in both appeals.
+
+**Treatment of earlier authority:** *Roe v. Texas* protects against unauthorized intimate investigation. Part IV extends *Woodard* to this investigation without photography and Part V applies its independent scope requirement. Under *Ferguson* clinical benefits cannot excuse coordinated criminal evidence gathering, which mixed purposes alone do not establish. *Vernonia* and *Chandler* require real need and contextual fit. *Safford* and *Florence* distinguish initial screening from intimate inspection.
+
+For *Mann v. County of San Diego*, Ninth Circuit Nos. 16-56657 and 16-56740, May 18, 2020, see Federal Courts: Justiciability for settlement, cessation and the cross-motions, and Civil Rights for parental authority, municipal responsibility and the remand.
 
 ### Home inspections as a condition of subsistence assistance
 
@@ -4570,6 +4726,29 @@ For the facial judgment and the scope of relief in *Patel*, No. 13-1175, June 22
 **Limits and questions not reached:** The Court did not decide a general rule for investigating completed misdemeanors.
 
 **Operative remedy or transition:** The California Court of Appeal’s judgment was reversed, 5–4. The state courts must suppress the fruits of the stop unless an independent, preserved basis for admission is established, and determine the consequences for the brothers’ pleas and convictions. The State may proceed on independently lawful evidence.
+
+### Reasonable suspicion that the owner with a revoked license is driving
+
+#### Kansas v. Glover — grounds for the stop
+
+**Docket or dockets:** No. 18-556.
+**Decided:** April 6, 2020.
+
+##### When does an owner’s revoked Kansas license justify a brief stop to identify the driver?
+
+**Holding:** The Fourth Amendment permits a brief investigative stop when the vehicle in operation matches its registration, the official return shows that the registered owner’s Kansas license is revoked and nothing known to the officer materially weakens the inference that the owner is driving. The State must justify the inference from all circumstances known before seizure. The driver need disprove nothing.
+
+**Proposition-level authority:** Justice Thomas’s opinion, joined by Ginsburg, Breyer, Roberts, Kagan, Kruger and Gorsuch.
+
+**Material application:** Owners commonly drive their own vehicles and retain access despite revocation. Lending the truck to a licensed driver was possible, but Kansas revocation grounds include serious or repeated driving violations, limiting the assurance of compliance. The Court attributed no particular ground to Glover. The deputy needed no advance identification, further violation, statistical study, special experience with revoked drivers or showing that the owner was more likely than not the driver. Neither later identification nor the judge’s family experience supported the stop at inception.
+
+**Limits and questions not reached:** Only the initial seizure on the stipulated facts was at issue.
+
+**Operative remedy or transition:** Kansas Supreme Court reversed 7–2 and case remanded. The habitual-violator prosecution may proceed without suppression on this ground.
+
+**Treatment of earlier authority:** *Ornelas* requires independent review of sufficiency. *Terry* requires individualized grounds and *Arvizu* weighs them together with innocent alternatives. Verified ownership and revocation supply more than the generalized association in *Wardlow* or the presumed licensing fact rejected in *Valentine*. *J. L.* and *Prado Navarette* distinguish identification from reliable evidence of wrongdoing without requiring a fixed corroborating step.
+
+For *Kansas v. Glover*, No. 18-556, April 6, 2020, see Federal Courts for finality of the state suppression decision.
 
 ### Anonymous allegations of impaired driving
 
@@ -4737,6 +4916,63 @@ See also [personal liability, the divided judgment on Ashcroft and fair warning]
 **Operative remedy or transition:** Any exclusion and effect on the conditional plea follow the actual constitutional and causal determinations through ordinary criminal procedure.
 
 **Treatment of earlier authority:** United States v. Bach concerns technically necessary provider execution of an actual warrant and does not validate this subpoena. Konop v. Hawaiian Airlines preserves conduct-specific statutory classification and distinct statutory and constitutional claims.
+
+### Dated Internet addresses linked to a restricted messaging account
+
+#### United States v. Hood
+
+**Docket or dockets:** First Circuit No. 18-1407.
+**Decided:** March 23, 2020.
+
+##### When does obtaining dated Internet Protocol addresses from a messaging service search a user’s restricted account?
+
+**Holding:** Government acquisition of the stored link between particular sessions and a restricted account is a search when the user proves a personal, actual and objectively reasonable expectation that the identifying relationship would remain confidential. The user must establish acquisition and that interest from the governing terms at disclosure, the account’s identifying and exclusion features and the practices of both user and provider. Secrecy or identification alone falls short. Public exposure defeats the claim.
+
+**Proposition-level authority:** Justice Breyer’s Part I, joined by Chief Justice Stone-Zsela, Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** Transmitting an address to route a connection does not resolve confidentiality. The agent’s request obtained a preexisting account history even though Kik responded voluntarily. Attribution through other providers shows the link’s identifying function. The First Circuit still must assess any preserved evidence of confidential use. Hood bears any failure of proof.
+
+**Treatment of earlier authority:** *Guest* and *Hambrick* govern limited entrustment of account identifiers. *Smith* concerned dialed numbers and *Miller* bank transactions. *Brixen* concerned observation of a new outward alert rather than directed retrieval.
+
+##### Did the connections and later provider information reconstruct private movements?
+
+**Holding:** The combined information failed to reconstruct Hood’s otherwise private movements. Three addresses over December 7–11, 2016 identified discrete connections. The links to a hotel and residence showed little about continued presence, travel between them or recurring movement.
+
+**Proposition-level authority:** Justice Breyer’s Part II. All nine joined this conclusion. Chief Justice Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch adopted the reasoning.
+
+**Material application:** Even under the test for compulsory returns, the user must prove personal use and material reconstruction, directly or circumstantially. Subscription in the claimant’s name is neither indispensable nor conclusive. Count overlap once and assess duration, frequency, precision, continuity, gaps and the places and patterns disclosed. Dense intermittent data can suffice without a continuous route or fixed period. A supported showing that an identified compulsory acquisition may reveal such a history requires government production of the process and returns or competent evidence of their contents, subject to ordinary protections. Persuasion stays with the claimant. The sparse connections here triggered no further production.
+
+**Treatment of earlier authority:** *United States v. Davis* recognizes the potential of intermittent observations. *Carpenter* governs combined returns and the respective burdens.
+
+##### Does a violation of the Stored Communications Act alone warrant suppression?
+
+**Holding:** For a purely statutory disclosure violation, 18 U.S.C. §§2707–2708 confine relief to the statutory remedies, which exclude suppression. Constitutional exclusion requires invasion of the claimant’s own Fourth Amendment rights and a connection to the challenged evidence.
+
+**Proposition-level authority:** Justice Breyer’s Part III, unanimous.
+
+**Treatment of earlier authority:** *Hambrick* separates the two sources of relief.
+
+##### What must justify an emergency request if the user establishes a search?
+
+**Holding:** The Government must show particular authorization by a neutral judge on probable cause supported by oath or affirmation, or establish a recognized exception. A preserved emergency ground requires facts known to the agent at the time demonstrating a need too urgent to await a warrant. The acquisition must stay within that need.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, joined by Chief Justice Stone-Zsela, Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** Under §2702(c)(4) the provider may voluntarily disclose related noncontent subscriber or customer information to government if it believes in good faith that an emergency threatening anyone with death or serious physical injury requires disclosure without delay. The request invoked that permission, distinct from compulsory process under §2703. The provider’s belief and the request’s label cannot establish constitutional urgency.
+
+**Treatment of earlier authority:** *Mitchell* requires a factual justification for immediate action within the grounds preserved.
+
+##### Which items may be admitted and what becomes of the conditional plea?
+
+**Holding:** A preserved, dispositive ground for admission may be decided first. Hood must trace each challenged item to a violation of his rights. Exclude each connected item unless the Government establishes a preserved basis for admission. Later process by itself settles neither lawfulness nor exclusion.
+
+**Proposition-level authority:** Justice Breyer’s Part V and mandate, joined by Chief Justice Stone-Zsela, Ginsburg, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** The Government must prove objectively reasonable reliance when officers acted. A statute must actually have authorized the conduct in December 2016, without evident invalidity or wholesale abandonment of legislative responsibility. Contemporaneous binding precedent must specifically have permitted the act producing each item. Silence and analogy fail. Kik received no judicial direction. An independent source requires actual untainted lawful acquisition, including an independent decision to seek any process. An intervening event may break the causal chain. Inevitable discovery requires proof by a preponderance that lawful steps would have produced the item. The availability of process alone establishes neither independence nor inevitability.
+
+**Operative remedy or transition:** Vacated 7–2 only as to the reserved denial of suppression. The First Circuit must review historical findings for clear error, respect supported inferences and decide constitutional coverage and justification independently. Use the existing record and preserved grounds. Obtain further necessary findings only if the categorical rule foreclosed a supported showing and ordinary procedure permits. Affirm denial if Hood failed to maintain or establish his account claim. Otherwise resolve outstanding justification and admission issues, tracing later provider information and its fruits despite waiver of independent objections to those disclosures. Success on the reserved motion permits withdrawal of the plea under Criminal Rule 11(a)(2). Otherwise reinstate the judgment. The independent disposition on supervised release stands.
+
+**Treatment of earlier authority:** *Ornelas* supplies the review standards. *Brixen* preserves a live challenge reserved by plea. *Carpenter* places the reliance burden on the Government. Under *Mitchell*, defending constitutionality alone does not preserve reliance. *Bishop* requires tracing and proof of a real independent source.
 
 ### Domestic interrogation, privilege precedent and independent executive abuse
 

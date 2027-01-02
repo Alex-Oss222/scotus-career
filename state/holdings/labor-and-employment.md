@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Labor and Employment
@@ -1838,6 +1838,35 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Treatment of earlier authority:** LaRue permits plan recovery of attributable losses to defined-contribution assets even if the losses affect particular individual accounts.
 
+### Actual knowledge of a fiduciary breach under ERISA
+
+#### Intel Corp. Investment Policy Committee v. Sulyma
+
+**Docket or dockets:** No. 18-1116.
+**Decided:** February 26, 2020.
+
+##### Does complete disclosure start the three-year period under 29 U.S.C. §1113(2)?
+
+**Holding:** The period begins on the earliest date the plaintiff actually knew the relevant facts about the particular breach or violation. Making those facts available on paper or electronically is insufficient by itself. Later forgetting cannot restart the period.
+
+**Proposition-level authority:** Justice Thomas’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The Court assumed adequate disclosure and left open which facts each breach requires the plaintiff to know and whether knowledge of illegality matters. The earlier applicable deadline governs. Under §1113(1), six years ordinarily run from the last act forming part of the breach or, for an omission, the latest opportunity to cure. Fraud or concealment carries a separate six years from discovery. Expiration of the six-year period was outside the appeal.
+
+**Treatment of earlier authority:** *Rotkiske* enforces the occurrence trigger Congress chose for debt collection. *Merck* applies reasonable diligence under securities discovery language. Congress removed the constructive trigger for reports filed with the Secretary from §1113 in 1987. *Tibble* continues to govern the six-year calculation and the distinct duty to monitor investments.
+
+##### What must fiduciaries prove to establish earlier awareness?
+
+**Holding:** The fiduciaries must prove actual awareness by a preponderance of the evidence for each claim. Direct evidence or circumstances such as access to specific pages, responsive conduct or informed transactions may suffice. Choosing not to read and failing to recall reading are each inconclusive. A lapse of memory alone cannot defeat conclusive contrary evidence.
+
+**Proposition-level authority:** Justice Thomas’s opinion for a unanimous Court.
+
+**Material application:** Notices, website visits and recollection of statements permitted an inference of knowledge. A factfinder could nevertheless credit Sulyma’s denial of awareness of the hedge-fund and private-equity allocations before October 29, 2012, three years before suit.
+
+**Operative remedy or transition:** The Court affirmed the Ninth Circuit’s reversal of summary judgment on investment, monitoring and failure to remedy. The fiduciaries may pursue the defense with admissible proof. Remaining material disputes require trial. Certification and the merits remain open. The unappealed disclosure judgment for the fiduciaries stands.
+
+**Treatment of earlier authority:** *Anderson* and *Tolan* require crediting the nonmovant’s supported account and reasonable inferences under Rule 56. Neither subjective belief in a high probability nor deliberate steps to avoid confirmation were established under *Global-Tech*. The Court left open whether an avoidance rule like that for patent inducement applies here.
+
 ### Selection, retention and disclosure of expenses in participant-directed retirement plans
 
 #### Hecker v. Deere & Co. — fiduciary duties and pleading
@@ -1884,6 +1913,27 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-can-recover-a-l
 **Operative remedy or transition:** Dismissal of the independent disclosure claim was affirmed. The prudence of paying the disclosed charges remained open on remand.
 
 **Treatment of earlier authority:** *Varity Corp. v. Howe* governs material deception by a fiduciary communicating as a plan administrator.
+
+### Recovery and prospective relief for pension fiduciary breaches
+
+#### Thole v. U.S. Bank N.A. — statutory relief for defined-benefit participants
+
+**Docket or dockets:** No. 17-1712.
+**Decided:** June 1, 2020.
+
+For personal injury, standing to seek each remedy and the effect of subsequent contributions in *Thole v. U.S. Bank N.A.*, No. 17-1712, June 1, 2020, see Federal Courts: Justiciability.
+
+##### How may fixed-benefit participants recover for the plan and seek prospective relief?
+
+**Holding:** Sections 409(a) and 502(a)(2) of the Employee Retirement Income Security Act permit participants and beneficiaries with the requisite injury to seek restoration for the plan without additional proof of personal financial loss or risk to payments. Compare the assets the plan would have held absent breach with its actual assets and credit actual repair. Recoverable fiduciary profits must derive from misuse of plan assets.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Decide jurisdiction before statutory entitlement. Consider removal separately under §409. For a live §502(a)(3) claim, participants and beneficiaries need no additional showing of missed or endangered payments. Require an ongoing or threatened violation, an injunction fitted to prevention and the traditional grounds and proof for the relief sought. Consider the adequacy of other relief. Exclude duplicate recovery and personal consequential damages.
+
+**Operative remedy or transition:** On remand provide safeguards for litigation on behalf of the plan and resolve outstanding pleading and limitations defenses to surviving Equities Strategy claims. Fees lay outside review.
+
+**Treatment of earlier authority:** *Russell* and *LaRue* locate §409 recovery in the plan even for individual-account loss. *Varity* addresses adequate alternative remedies and *Amara* requires proof specific to each equitable remedy. *Sulyma* requires actual knowledge of the relevant facts under §1113(2). *Tibble* separates a timely monitoring breach from continuing effects of an old choice under §1113(1). *Jander* concerns pleading a lawful alternative in employer-stock cases.
 
 ### Prudence in the selection and retention of employer stock for retirement plans
 
@@ -1950,6 +2000,27 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-can-recover-a-l
 **Operative remedy or transition:** Reversed and remanded for dismissal of this theory as pleaded. The district court may consider a properly tendered Rule 15 amendment. Independently based claims remain subject to the existing mandate.
 
 **Treatment of earlier authority:** *Fifth Third* requires ordinary investment prudence under §404(a)(1)(B) for participants’ financial interests and reasonable plan expenses, without an employer-stock presumption or impending-collapse requirement. For qualifying employer securities in eligible individual account plans §404(a)(2) excuses diversification and prudence only insofar as it requires diversification. *Twombly* and *Iqbal* require a plausible inference from the allegations together tied to each defendant under Rules 8 and 12(b)(6), without proof of market response or exclusion of every innocent explanation. *Hecker* requires a link between the discretionary choice and avoidable loss.
+
+### Fiduciary power to combine a market disclosure with a communication to plan participants
+
+#### Retirement Plans Committee of IBM v. Jander
+
+**Docket or dockets:** No. 18-1165.
+**Decided:** January 14, 2020.
+
+##### Could the court of appeals sustain the employer-stock claim without identifying each fiduciary’s power to bring about the proposed disclosure?
+
+**Holding:** The Second Circuit must first decide which objections to fiduciary authority and consistency with securities law it may properly hear. Before comparing the effects of earlier disclosure and delay, the court must identify a lawful course open to each defendant acting for the plan. The Second Circuit failed to explain how the power to inform participants enabled each fiduciary to secure a simultaneous change to IBM’s regular public reports. That omission warranted vacatur under 28 U.S.C. §2106.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court after argument.
+
+**Material application:** The allegations went beyond a general prediction that delay increases losses. A proposed sale and the buyer’s investigation could soon expose the overvaluation. Delay allegedly increased overpayments and impaired recovery on existing shares, while earlier disclosure could hurt holders and intervening sellers. Net sales for the year could not resolve those competing effects.
+
+**Limits and questions not reached:** The Court did not decide pleading sufficiency or adopt either a categorical bar on using information learned as a corporate officer or a requirement of extraordinary circumstances for disclosure beyond securities law, described at argument as applying to unscheduled market-wide disclosure. Both objections exceeded the grant.
+
+**Operative remedy or transition:** The Court vacated the Second Circuit’s reversal of dismissal and remanded without directing dismissal. Only the disclosure theory remained on appeal. After hearing the parties, the Second Circuit must apply ordinary preservation rules, resolve any objection it properly entertains and reassess the amended complaint. It may reinstate its judgment if the objections are unavailable or supply no ground for dismissal and the pleading suffices. Rule 15 governs further amendment.
+
+**Treatment of earlier authority:** Under *Fifth Third Bancorp v. Dudenhoeffer*, ERISA §404(a)(2) excuses only diversification and the corresponding aspect of prudence for qualifying employer stock. Section 514(d) preserves federal securities law. *Varity* and *Pegram* tie fiduciary authority to the particular function under §3(21)(A). Under Civil Rules 8 and 12(b)(6), *Amgen v. Harris* requires facts and reasonable inferences favoring participants that plausibly show a prudent fiduciary, in the circumstances then known, could not have considered the available action more harmful than helpful to the fund as a whole. General predictions alone cannot support that comparison. *Izumi* and Rule 14.1(a) confine review here. The objection in *Return Mail* fell within the grant and had been expressly decided below.
 
 ### Age discrimination
 
@@ -2819,6 +2890,61 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 **Limits and questions not reached:** Sections 633a and 631(b) govern federal personnel independently of the private-sector retaliation clause. Civil-service procedures are not exclusive. The Court left federal-sector Title VII retaliation outside the decision. For the civil action, waiver and alternative ground, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#does-the-federal-sector-adea-waive-immunity-for-a-retaliation-suit).
 
 **Treatment of earlier authority:** *Sullivan v. Little Hunting Park* and *Jackson v. Birmingham Board of Education* support treating deliberate punishment for reporting prohibited discrimination as discrimination under the equality guarantee. *Lehman v. Nakshian* recognizes the independent structure of the federal-sector ADEA.
+
+### Age discrimination in making a federal personnel decision
+
+#### Babb v. Wilkie
+
+**Docket or dockets:** No. 18-882.
+**Decided:** April 6, 2020.
+
+##### What must age cause under the federal personnel provision of the Age Discrimination in Employment Act?
+
+**Holding:** Under 29 U.S.C. §633a(a), a covered employee or applicant aged forty or older must prove by a preponderance that the person would have received different treatment at a step in making a covered federal personnel action had the person’s age been different. That unequal treatment can violate the Act even if the final choice would have been the same. Bias or a remark that changes no treatment is insufficient.
+
+**Proposition-level authority:** Justice Breyer’s Part I, joined by Stone-Zsela, Ginsburg, Roberts, Sotomayor, Kagan, Kruger and Gorsuch. The same eight join Parts III–V.
+
+**Treatment of earlier authority:** *Gómez-Pérez* recognizes the independent federal duty that §633a(f) separates from the private scheme. *Hazen Paper* distinguishes age or its proxy from a trait merely correlated with age. *Gross* retains the outcome requirement under §623(a)(1), as does *Nassar* for Title VII retaliation. The motivating-factor provision and same-decision limit on remedies applied in *Desert Palace* remain specific to Title VII.
+
+##### When must the disadvantage affect the process?
+
+**Holding:** The age-based difference in treatment must still operate when the agency actually determines the particular action. Using a score reduced because of age suffices even if restoring the points would leave the ranking unchanged. A recommendation the agency wholly discards before deciding independently cannot establish discrimination in that decision.
+
+**Proposition-level authority:** Justice Breyer’s Part II, joined by Roberts, Sotomayor, Kagan, Kruger and Gorsuch. Stone-Zsela and Ginsburg withheld this part, including its direction on remand.
+
+**Operative remedy or transition:** Identify the inputs actually used in each determination.
+
+##### Does failure to discredit the agency’s explanation for the result warrant summary judgment on age?
+
+**Holding:** That failure alone cannot dispose of the claim. On independent review under Rule 56, examine all admissible evidence for each action and draw reasonable inferences for Babb without weighing testimony or deciding credibility. Ask whether a reasonable factfinder could find unequal treatment because of age. The agency’s evidence can bear on both treatment and result. Babb retains the burden of persuasion.
+
+**Proposition-level authority:** Justice Breyer’s Part III, all except Thomas.
+
+**Material application:** Consider each speaker’s role, timing and connection to the alleged disadvantage. Examine team care and clinical privileges, experience and interviews for the anticoagulation positions, limits on training and the schedule affecting holiday pay.
+
+**Operative remedy or transition:** Reversed 8–1 on age discrimination and remanded to the Eleventh Circuit for separate review under Parts I–III and trial of any issues that require it. The affirmances on retaliation and hostile environment and the remand on Title VII sex discrimination stand.
+
+**Treatment of earlier authority:** *Reeves* permits direct or circumstantial proof. An initial showing coupled with evidence undermining a material explanation can support an inference of discrimination without compelling it.
+
+##### When does relief require proof that age changed the result?
+
+**Holding:** A claimant seeking to alter a result or recover for its loss must prove by a preponderance that the result would have differed without discrimination. Appointment, reinstatement and backpay for such a loss also require statutory authority. Assess injury caused directly by unequal treatment separately. A process violation may warrant prospective relief for a concrete continuing or imminent injury the court can redress if ordinary equitable requirements are met. A declaration requires a live dispute.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, all except Thomas.
+
+**Limits and questions not reached:** After proof of a violation the court must assess injury and authority for each remedy. The Court left particular measures of monetary recovery open.
+
+**Treatment of earlier authority:** *Gómez-Pérez* recognizes §633a(c)’s express authorization to sue in federal district court for appropriate legal or equitable relief.
+
+##### Do other possible avenues of relief narrow the federal age prohibition?
+
+**Holding:** Neither agency procedures under 29 C.F.R. Part 1614 nor the civil-service provisions supply an assured, separately enforceable substitute that narrows §633a(a). Counseling, investigation, settlement or agency action may change a practice. The merit principles in 5 U.S.C. §§2301–2302 guarantee no order, and the discrimination ban depends on the employment statute.
+
+**Proposition-level authority:** Justice Breyer’s Part V, all except Thomas.
+
+**Limits and questions not reached:** Statutory discrimination alone does not establish irrational treatment under the Fifth Amendment. The supplemental inquiry places no distinct claim before the Court. Such relief would require its own claim, forum and waiver.
+
+**Treatment of earlier authority:** *Elgin* requires the route through the Merit Systems Protection Board and judicial review for covered removals where effective review and relief are available. It confers no general Board jurisdiction. *Gómez-Pérez* preserves the age action alongside applicable civil-service procedures.
 
 ### ERISA interference with prospective welfare benefits
 
@@ -5492,6 +5618,56 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 **Treatment of earlier authority:** Harris preserves the objective-and-subjective environment test without an injury floor. Oncale, Faragher and Ellerth supply the actual-authority/material-aid requirement and preserve the distinct negligence route and existing complete-defense reservation.
 
 **Later-authority backlinks:** Pennsylvania State Police v. Suders, No. 03-95, June 14, 2004, Part II — complete-defense reservation and employer-proved avoidable loss.
+
+### Discharge for sexual orientation, transgender status or failure to meet a sex-based expectation
+
+#### Bostock v. Clayton County and consolidated cases — sex as a reason for discharge
+
+**Docket or dockets:** Nos. 17-1618, 17-1623 and 18-107.
+**Decided:** June 15, 2020.
+**Companion or consolidated matters:** *Altitude Express, Inc. v. Zarda*, No. 17-1623, and *R. G. & G. R. Harris Funeral Homes, Inc. v. Equal Employment Opportunity Commission*, No. 18-107.
+
+For *Bostock v. Clayton County and consolidated cases*, Nos. 17-1618, 17-1623 and 18-107, June 15, 2020, see Federal Courts: Immunities and Remedies for the limits on relief when the employer proves it would have made the same decision.
+
+##### What must an employee prove about sex as a cause of discharge?
+
+**Holding:** Under §703(a)(1) of Title VII of the Civil Rights Act of 1964, a covered employer discriminates by intentionally firing a person because of that individual’s sex. The employee may show by a preponderance that without the use of sex the discharge would not have occurred, even if it also required other causes. Membership in a group and employer knowledge alone do not establish the reason.
+
+**Proposition-level authority:** Justice Breyer’s Part I, unanimous.
+
+**Independent alternative holding:** Section 703(m), added in 1991, independently establishes a violation on proof by a preponderance that sex actually motivated the discharge, even alongside other motives. A motivating-factor instruction is warranted if a reasonable jury could so find from direct or circumstantial evidence or both.
+
+**Proposition-level authority for alternative holding:** Justice Breyer’s Part I, unanimous.
+
+**Treatment of earlier authority:** *Oncale* permits proof without identifying an actual coworker of the opposite sex. *Rene* requires consideration of the whole record despite overlapping explanations. *Desert Palace* governs the instruction. *Nassar* on retaliation, *Comcast* on contractual impairment under §1981 and *Babb* on federal personnel decisions retain their distinct causal rules.
+
+##### Does firing someone for same-sex attraction use that individual’s sex?
+
+**Holding:** Intentionally firing someone for being gay violates §703(a)(1), even when the employer applies the prohibition equally to men and women. Holding attraction fixed, the employer penalizes in one sex what it accepts in the other.
+
+**Proposition-level authority:** Justice Breyer’s Part II, joined by all except Thomas.
+
+**Material application:** Bostock’s account of dismissal after joining a gay softball league states an orientation claim. Zarda’s disclosure likewise supports a cognizable claim. Each employer disputes the motive. The state verdict against Zarda required stronger causal proof than §703(m).
+
+**Operative remedy or transition:** In No. 17-1618 reverse dismissal and remand on orientation, without reviving the abandoned stereotyping theory. In No. 17-1623 affirm the return of the federal claim for adjudication, leaving the state verdict and other dispositions intact. Both judgments are 8–1.
+
+**Treatment of earlier authority:** The decision resolves for intentional discharge the orientation question left open by *Oncale* and *Rene*.
+
+##### On what independent grounds did the funeral home discriminate in firing Stephens?
+
+**Holding:** Discharge for being transgender or transitioning uses sex under §703(a)(1). With identity or intended presentation held constant, the employer’s objection depends on sex assigned at birth. Proof that the employer used this criterion suffices without separate stereotype evidence, even if the employer objects to transitions in both directions.
+
+**Proposition-level authority:** Justice Breyer’s Part III, joined by all except Thomas.
+
+**Independent alternative holding:** An employer also violates Title VII by firing an employee for failing to present at work as the employer expects a person of that sex to present. The employee must show actual reliance on that expectation.
+
+**Proposition-level authority for alternative holding:** Justice Breyer’s Part IV, unanimous.
+
+**Material application:** The owner testified that he opposed Stephens working as a woman because he viewed her as male. Reviewing the cross-motions separately under Rule 56, even drawing inferences for the funeral home left no genuine dispute about that reason or triable independent explanation.
+
+**Operative remedy or transition:** In No. 18-107 affirm summary judgment for the Commission on termination, 9–0, and return for remaining proceedings. The Sixth Circuit’s rejection of the Religious Freedom Restoration Act defense and remand on the clothing allowance stand outside the grant.
+
+**Treatment of earlier authority:** *Price Waterhouse* preserves proof through enforcement of sex stereotypes. *Glenn* illustrates proof by the decisionmaker’s own statements without importing its constitutional justification standard.
 
 ### Working physician-shareholders and ADA workforce coverage
 

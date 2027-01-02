@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Election Law
@@ -2461,6 +2461,8 @@ For direct appellate jurisdiction in Rayphand / Torres, December 13, 1999, No. 9
 
 **Proposition-level authority:** Justice Thomas's opinion of the Court, joined in full by Chief Justice Stone-Zsela and Justices O'Connor, Scalia and Kennedy. Those five directly adopt this rule and its explanation. Souter and Breyer support reversal on a distinct ground stated separately; their judgment votes do not enlarge the Court opinion's coalition.
 
+**Current-force modification:** *Davis v. Guam* extends the prohibition on racial qualifications to a territorial status vote that fixes the political preference the government must officially communicate, even when the vote itself cannot change legal status. The public-office holding stands.
+
 **Material application:** The public OHA electorate uses the broader Hawaiian definition covering descendants of the pre-1778 aboriginal peoples, not the narrower one-half-ancestry native-Hawaiian benefit class. In this setting ancestry operates as race despite imperfect correspondence with present identity or absence of hostility. Public trustees' beneficiary responsibilities do not make their election an internal tribal election.
 
 **Limits and questions not reached:** The Fourteenth Amendment claim, tribal membership, genuine sovereign tribal elections, federal recognition power, benefit eligibility, OHA programs and trusts, candidate qualifications and the separate sovereignty ballot are not decided. The Court prescribes no blood quantum or replacement election design and invalidates no earlier trustee act.
@@ -2479,7 +2481,52 @@ For direct appellate jurisdiction in Rayphand / Torres, December 13, 1999, No. 9
 - Hopwood v. Texas: its application of the equal-protection standard remains distinct from eligibility to vote in a public election.
 - Rayphand v. Sablan / Torres v. Sablan: its confined territorial accommodation is distinguished; it supplies no exception for this State's ancestry restriction.
 
-**Later-authority backlinks:** Arakaki v. Hawaii, decided April 8, 2004 (judgment below: 314 F.3d 1091), resolves the ancestry qualification for elected OHA trustees under equal protection. Rice's public-election voting rule remains intact; Arakaki's distinct appointment challenge is dismissed for lack of standing.
+**Later-authority backlinks:** Arakaki v. Hawaii, decided April 8, 2004 (judgment below: 314 F.3d 1091), resolves the ancestry qualification for elected OHA trustees under equal protection. Rice's public-election voting rule remains intact; Arakaki's distinct appointment challenge is dismissed for lack of standing. *Davis v. Guam*, Ninth Circuit No. 17-15719, July 8, 2020, racial ancestry in an official advisory plebiscite.
+
+### Ancestry and registration for a territorial status plebiscite
+
+#### Davis v. Guam
+
+**Docket or dockets:** Ninth Circuit No. 17-15719.
+**Decided:** July 8, 2020.
+
+##### May an otherwise eligible voter challenge denial of registration before a plebiscite can be scheduled?
+
+**Holding:** Actual rejection under a binding qualification causes present injury redressable by opening registration. Neither sufficient registrations to schedule the vote nor a likely outcome is required.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion on registration.
+
+**Material application:** Guam rejected Davis under the challenged rule. The Court reviewed each motion independently with reasonable inferences for the opponent and decided the constitutional questions anew.
+
+##### Does the Fifteenth Amendment govern an advisory vote on territorial status?
+
+**Holding:** The Fifteenth Amendment, extended to Guam by 48 U.S.C. §1421b(u), protects participation when law commits the choice of the government’s official political communication to the voters, even though others decide whether legal status changes.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion on governmental voting.
+
+**Material application:** The electorate chooses independence, free association or statehood. The ballot speaks for Guam. The Organic Act did not entrust that choice to a separate sovereign community. The commission must transmit the result to the President, Congress and the United Nations Secretary-General.
+
+**Treatment of earlier authority:** *Rice v. Cayetano* left a separate sovereignty ballot open. Its protection of the public franchise extends to this governmental choice.
+
+##### Did citizenship under the 1950 Organic Act and descent serve as a racial qualification?
+
+**Holding:** The Fifteenth Amendment forbids ancestry as a substitute for race. Where origin, design and administration establish substitution, imperfect correspondence and an interest in learning a distinct people’s views cannot justify exclusion. Guam’s Native Inhabitants requirement violated that prohibition.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion on racial exclusion.
+
+**Material application:** A month after *Rice*, Guam replaced its express 1997 Chamorro qualification with acquisition of citizenship under the 1950 Act or descent from those citizens. Chamorros accounted for 98.6% of Guam’s noncitizens in 1950. That correspondence, the succession of definitions and automatic registration of certain Chamorro Land Trust applicants established the proxy beyond genuine dispute.
+
+**Limits and questions not reached:** Separate equal protection, Voting Rights Act and Organic Act claims lay outside review.
+
+**Treatment of earlier authority:** *Mancari* concerns the political relationship with a self-governing tribe. *Rayphand* rests on a congressional settlement of island representation in one chamber. *Arakaki* addresses candidacy under equal protection. None permits balancing racial exclusion against the interest in decolonization here.
+
+##### May the injunction protect the entire electorate?
+
+**Holding:** A court may bar the qualification throughout registration and voting for this single official choice. An individual exception would leave the electorate in which Davis participates racially defined.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s unanimous opinion on relief.
+
+**Operative remedy or transition:** Affirm judgment for Davis, denial of Guam’s motion and the permanent injunction, each 9–0. Guam may decline to hold the vote. If it proceeds, all otherwise eligible citizens must be allowed to participate free of this qualification.
 
 ### Equal nomination opportunity and confined relief
 
@@ -2843,6 +2890,39 @@ The distinct defendant-immunity question is stated in the primary Federal Courts
 - Reform Party of Allegheny County v. Allegheny County Department of Elections retains its equal-access holding concerning a timely consensual cross-nomination and its limits on the independent association issue. It does not itself decide the present public-primary question.
 - Hurley v. Irish-American Gay, Lesbian and Bisexual Group of Boston supplies protection for the composition of private expression, with its actual limits; this decision neither exempts ordinary services from neutral regulation nor classifies every regulated association as private expression.
 - The white-primary decisions, including Smith v. Allwright and Terry v. Adams, retain their prohibitions on unconstitutional exclusion from electoral processes. Associational protection supplies no exemption from those constitutional commands.
+
+### Petition signatures from voters outside a closed primary
+
+#### Arizona Libertarian Party v. Hobbs, 925 F.3d 1085 (judgment below) — association and access to the nomination ballot
+
+**Docket or dockets:** Ninth Circuit No. 17-16491.
+**Decided:** June 30, 2020.
+
+For *Arizona Libertarian Party v. Hobbs*, Ninth Circuit No. 17-16491, June 30, 2020, see Federal Courts: Justiciability for review of the continuing signature rule.
+
+##### Does pressure to solicit nonmembers compel a party to share the choice of its nominee?
+
+**Holding:** Arizona may count outsiders’ signatures toward access to a closed primary when signing neither alters membership nor gives the signer a right to enter the primary or choose the nominee. Practical pressure to seek such signatures bears on ballot access even when it gives outsiders no part in selection.
+
+**Proposition-level authority:** Justice Thomas’s Part I, all eight Associate Justices. The Court affirmed summary judgment for the Secretary on association 8–1.
+
+**Material application:** The party may exclude unaffiliated voters and members of new parties even though state law would let them vote. Members remain free to reject any candidate the signers put before them.
+
+**Treatment of earlier authority:** *California Democratic Party v. Jones* treats compulsory outsider selection as severe without proof of organized interference. *Clingman* protects the party’s choice of invitees and *Timmons* its legally effective nomination. Both choices remain intact.
+
+##### How must a court measure a signature requirement drawn from a larger pool than the primary electorate?
+
+**Holding:** Assess the combined effort to obtain valid signatures from people candidates can reasonably reach while keeping the primary closed. Neither impossibility nor a percentage controls. On this evidence Arizona’s reasonable, nondiscriminatory requirement imposes an ordinary burden justified by its important interest in testing local support for each candidate.
+
+**Proposition-level authority:** Justice Thomas’s Part II, joined by Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** The change from 0.5–2% of party registrants to 0.25–1% of the wider group required the equivalent of 11–30% of registered Libertarians. That comparison measures member-only solicitation. Unaffiliated voters and new-party members may also sign. All usable signatures count equally. Voters already committed to another candidate’s petition are unavailable. Fewer candidacies and failed write-ins showed little about reaching those signers. Even disregarding write-ins and online verification available from 2017, the evidence could not support a finding of substantial interference. Party recognition alone did not show candidate support. Screening to avoid confusion and crowding required no proof of past disorder or of an optimal threshold.
+
+**Limits and questions not reached:** The separate equal protection judgment fell outside review.
+
+**Operative remedy or transition:** The Court affirmed summary judgment on access 7–2. The requirements remain enforceable.
+
+**Treatment of earlier authority:** *Anderson* and *Burdick* weigh practical burdens against the precise interests and need for the restriction. *Cartwright* requires narrow tailoring to a compelling interest for severe burdens and a demonstrated substantial relationship to an important objective for substantial lesser burdens. Its pleading decision does not supply proof under *Reagan*. *Rednour* permits testing relevant support without fixing a safe percentage. *Ohio Democratic Party v. Husted* permits group evidence and counts only usable alternatives.
 
 ### Access to a party convention for choosing judicial nominees
 
@@ -3437,6 +3517,74 @@ The constitutional entitlement is rejected on its merits, not through a categori
 - U.S. Term Limits, Inc. v. Thornton / Bryant v. Hill, May 22, 1995: fixed congressional qualifications remain distinct from creating an office or appointing unit.
 - Saenz v. Roe, May 17, 1999: equal citizenship on establishing bona fide residence in a State does not allocate presidential electors to a territory.
 - Bush v. Palm Beach County Canvassing Board, December 4, 2000, and Bush v. Gore, December 12, 2000: their rules for existing presidential appointment and counting retain their scope.
+
+### Civil fines for breach of a presidential elector’s pledge
+
+#### Chiafalo v. Washington — personal balloting and enforcement by fine
+
+**Docket or dockets:** No. 19-465.
+**Decided:** July 6, 2020.
+
+For *Chiafalo v. Washington*, No. 19-465, July 6, 2020, see First Amendment for speech protection for an elector.
+
+##### Must an elector be free to disregard the State’s direction when voting?
+
+**Holding:** Article II and the Twelfth Amendment require electors personally to meet, cast separate ballots for President and Vice President, record the votes and transmit the returns. They confer no right to disregard a lawful advance direction to support the eligible and available nominees chosen by the State’s voters.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Material application:** The early use of pledged slates shows how personal performance of these duties can carry out a choice made in advance.
+
+##### May a State enforce a pledge by civil fine even though it counted the contrary ballot?
+
+**Holding:** Under Article II, §1 a legislature that provides for voters to choose a pledged slate statewide may bind the appointees to that result and enforce performance by a civil penalty fixed before the election. The direction must preserve the choice underlying appointment and the nominees must remain eligible and available. Counting a contrary ballot leaves the breach intact.
+
+**Proposition-level authority:** Justice Kagan’s Part II, all except Thomas.
+
+**Material application:** Former Wash. Rev. Code §§29A.56.320 and 29A.56.340 fixed the obligation and sanction before the 2016 election. Clinton and Kaine won and remained eligible and available. Guerra, John and Chiafalo each voted for Powell and someone other than Kaine.
+
+**Operative remedy or transition:** The Court affirmed all three $1,000 assessments 9–0. The fines survive the later statutory change and all three ballots remain counted.
+
+**Treatment of earlier authority:** *McPherson* recognizes legislative choice of appointment method. *Bush v. Gore* protects that enacted choice against material substitution. The fine implements it. *Ray v. Blair* sustained screening by pledge and left enforcement open. The Court resolves that question for this civil penalty.
+
+### Rejection of a contrary electoral ballot and substitution during voting
+
+#### Colorado Department of State v. Baca — the voting duty, replacement and nominal damages
+
+**Docket or dockets:** No. 19-518.
+**Decided:** July 6, 2020.
+
+For *Colorado Department of State v. Baca*, No. 19-518, July 6, 2020, see Federal Courts: Justiciability for jurisdiction over the removed elector’s claim.
+
+##### Can a replacement elector perform the constitutional voting duty?
+
+**Holding:** The Twelfth Amendment permits a seated replacement to perform the elector’s duties of meeting, voting separately for President and Vice President and completing the returns in person. The elector has no federal entitlement to substitute a personal preference for the eligible, available winner specified by lawful advance direction.
+
+**Proposition-level authority:** Justice Ginsburg’s Part II, all eight participants. Sotomayor took no part.
+
+##### When may a State reject a contrary ballot and remove the elector?
+
+**Holding:** Article II, §1 permits rejection, removal and lawful replacement under preexisting terms while electoral voting remains open. The replacement elector must personally carry out the same direction fixed before the election to support the statewide winner.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III, joined by Stone-Zsela, Breyer, Roberts, Kagan, Kruger and Gorsuch.
+
+**Material application:** Colorado rejected Micheal Baca’s attempted vote for Kasich. A replacement elector voted for Clinton before completion. The enforcing official neither cast the vote nor selected a different beneficiary.
+
+**Limits and questions not reached:** Former Colo. Rev. Stat. §1-4-304(5) directed the vote. Whether the distinct vacancy provision in subsection (1) authorized removal lay outside the federal questions and lacked adequate briefing.
+
+**Treatment of earlier authority:** *McPherson* permits legislative selection of the appointment method. *Bush v. Gore* protects that scheme from material replacement. Substitution here preserves it. *Ray v. Blair* left enforcement beyond candidate screening open. Lawful substitution during voting is permissible on these terms.
+
+##### Do rejection and removal support an award of one dollar?
+
+**Holding:** Even assuming enforceability through §1983, the acts alleged violated no federal voting right and cannot support nominal damages.
+
+**Proposition-level authority:** Justice Ginsburg’s Part IV, all eight participants.
+
+**Limits and questions not reached:** Independent enforceability of these constitutional provisions through §1983 was inadequately presented and undecided below.
+
+**Operative remedy or transition:** On independent review the Court reversed the revival of Micheal Baca’s claim 8–0 and remanded to reinstate dismissal under Rule 12(b)(6). The standing dismissals of Polly Baca and Robert Nemanich remain undisturbed.
+
+**Treatment of earlier authority:** *Phelps-Roper* requires an actual completed deprivation attributable to the defendant even when standing is secure.
 
 ### Equal access to a retained former-state presidential franchise
 
@@ -5511,6 +5659,37 @@ See also [pre-enforcement review and recurrence](../HOLDINGS.md#recurring-disclo
 
 **Treatment of earlier authority:** *Buckley v. Valeo* and *Day v. Holahan* require a closely fitted justification for limiting contributions for collective advocacy. *Colorado Republican* distinguishes independent expression from candidate-directed activity. *Citizens United* and *American Tradition Partnership* preserve justified separation of commercial funds when voluntary political channels remain available. *Preston v. Leake* concerns direct candidate contributions. For the plaintiff-specific permanent injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whom-must-the-injunction-protect-when-wisconsins-aggregate-contribution-ceiling-injures-the-recipient-pac).
 
+### Annual limits on individual contributions to candidates and groups
+
+#### Thompson v. Hebdon — candidate and group contributions
+
+**Docket or dockets:** No. 19-122.
+**Decided:** November 25, 2019.
+
+For each donor’s standing in *Thompson v. Hebdon*, No. 19-122, November 25, 2019, see Federal Courts: Justiciability.
+
+##### What inquiry does the First Amendment require before a court can sustain Alaska’s $500 annual limit per candidate?
+
+**Holding:** Alaska must show that the ceiling closely fits a sufficiently important, objectively supported interest in preventing corruption or its appearance and preserves real capacity for collective support and effective advocacy. The court must assess the restrictions together as they operate in the elections covered.
+
+**Proposition-level authority:** Per curiam opinion of eight Justices. Ginsburg joins only the judgment.
+
+**Material application:** Evidence of corruption and dependence on resource industries supported Alaska’s interest. The trial court properly credited evidence that some nonincumbents raised more than $100,000 in competitive races and rejected an incomplete shortfall study. But the finding that the cap affected 12.6 percent of gifts did not measure the dollars lost or the cost of reaching voters. The Ninth Circuit gave insufficient weight to the combined inquiry. It must consider campaign costs across offices and distances, organized support and how inflation has reduced the campaign value of the unindexed amount restored in 2006 to its 1996 level. A race spanning two calendar years can allow two gifts while late entrants may have time for only one.
+
+**Treatment of earlier authority:** *Buckley* distinguishes contributions from independent advocacy. *Shrink Missouri* requires attention to actual competitive conditions. Part II of *Randall v. Sorrell* binds courts to examine the combined burdens without fixing a dollar floor or requiring every restriction Vermont imposed.
+
+##### Can a group’s authority to give a candidate $1,000 annually by itself justify a $500 annual limit on each individual donor’s gifts to the group?
+
+**Holding:** To prevent evasion, Alaska must show how the group can actually use receipts to circumvent a valid candidate limit. The receipts ceiling must independently fit that danger closely and preserve meaningful pooling through the chosen group. The State need not prove a completed corrupt exchange or use the least restrictive conceivable measure.
+
+**Proposition-level authority:** Per curiam opinion of eight Justices. Ginsburg joins only the judgment.
+
+**Material application:** The $1,000 group-to-candidate limit in Alaska Stat. §15.13.070(c) was twice the individual limit under §15.13.070(b)(1). That difference showed only a possibility of evasion. The court must examine whether the committee can direct receipts to candidates or free other funds for them despite safeguards for independent activity. The availability of other committees cannot alone establish adequate room to associate through this one. If the candidate ceiling fails, preventing its evasion cannot sustain the group ceiling.
+
+**Operative remedy or transition:** The Court unanimously vacated both affirmances and remanded without deciding either ceiling’s validity or granting immediate protection against enforcement. The party and nonresident rulings stand. The Ninth Circuit must independently assess constitutional sufficiency on the trial record, respect supported historical and credibility findings and obtain essential subsidiary findings without automatically reopening proof. For any violation it must determine severability and tailor prospective relief against the responsible officials to the live injury. Alaska chooses any replacement amount.
+
+**Treatment of earlier authority:** *California Medical Association* permits protection against indirect candidate gifts. *Vermont Right to Life* allows proof through demonstrated power to shift shared expenses before an actual transfer. *McCutcheon* requires separate justification for each additional restraint.
+
 ### Contribution limits on commonly managed political funds
 
 #### Vermont Right to Life Committee, Inc. v. Sorrell — evasion through shared expenses and the receipts limit
@@ -6169,6 +6348,49 @@ See also [statutory tribunal and direct review (Federal Courts)](../HOLDINGS.md#
 **Treatment of earlier authority:** *Vieth* rejects an entitlement to proportional seats and *Martinez* rejects partisan predominance alone. These lines neither added a qualification through exclusion as in *Thornton* nor imposed an official ballot penalty as in *Cook v. Gralike*.
 
 For *Rucho v. Common Cause*, No. 18-422, and *Lamone v. Benisek*, No. 18-726, June 27, 2019, see Federal Courts: Justiciability for direct review and each voter’s standing, First Amendment for retaliation in both States and the Maryland evidence, and Federal Courts: Immunities and Remedies for replacement lines and election timing.
+
+### Partisan division of Cincinnati and the remaining Ohio assignments
+
+#### Ohio A. Philip Randolph Institute v. Householder — equal protection and Article I
+
+**Docket or dockets:** Nos. 19-70 and 19-110, from No. 1:18-cv-00357 below.
+**Decided:** November 25, 2019.
+
+##### What must each side prove on a claim of partisan electoral impairment?
+
+**Holding:** Courts must decide whether the voter proves by a preponderance an existing or demonstrably attainable practical ability under ordinary conditions to organize, participate, nominate or elect, alone or in lawful coalition, a concrete and significant loss of that ability, a substantial purpose to disadvantage voters for political activity or affiliation and a material contribution by the assignments to the loss. Once the voter proves all four elements, the State prevails only by showing by a preponderance that actual independent lawful reasons would have produced materially the same decision absent that purpose.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III, all except Thomas in both appeals.
+
+**Limits and questions not reached:** Knowledge or incidental gain alone falls short. The purpose need not predominate. A competitive race may conceal impairment. No probable win, loss, exclusion, fixed vote shift or enduring statewide control is required. Genuine representational continuity can count. Hypothetical reasons, incumbent security, bipartisan assent or partisan benefit alone cannot excuse discrimination.
+
+**Operative remedy or transition:** Apply this rule to each surviving claim. Enter judgment for officials where proof of any element fails or the defense succeeds.
+
+**Treatment of earlier authority:** *Vieth*, *Gill* and *Rucho* preserve individual adjudication and separate the voter’s burden on effect from the State’s burden on its reasons.
+
+##### What comparison established liability for the division of Cincinnati?
+
+**Holding:** When different lines matter, follow each voter into a feasible lawful arrangement justified independently of partisan results. A local comparison suffices unless feasibility requires more. A substantial purpose of dividing Cincinnati was to weaken Democratic voters. The division materially impaired Goldenhar’s and Burks’s shared opportunity to combine support in one race. Ohio failed to establish its defense.
+
+**Proposition-level authority:** Justice Ginsburg’s Parts III and IV, all except Thomas.
+
+**Material application:** Assess population, geography, voting safeguards, genuine state priorities, pretext and necessary adjacent changes. Compare like elections allowing for uncertainty in turnout, preferences, candidates and rules. The reciprocal transfers into more Republican electorates and the same 2018 votes under a lawful reunion isolate the loss. Selective cuts, repeated attainment of the twelve-to-four target from 2012 through 2018 and lack of geographic necessity support purpose. Cho’s simulations omitted incumbent protection, limiting their weight to the extent actual lawful continuity mattered. Cooper’s alternatives preserved the number and party composition of incumbent pairings.
+
+**Material judgment:** Equal protection liability affirmed in Districts 1 and 2, 8–1. The other fourteen determinations were vacated unanimously for individual inquiry.
+
+**Treatment of earlier authority:** *Committee for a Fair and Balanced Map* requires practical consequences regardless of the number of comparisons. As in *Rucho*, neighborhood transfers connect the design to particular voters in a way aggregate returns cannot.
+
+##### Does successful implementation of a fixed partisan target supply a distinct Article I violation?
+
+**Holding:** Article I, §§2 and 4 supply no independent ground of invalidity here. Even the discriminatory lines regulate the manner of election while leaving voters the legally effective choice.
+
+**Proposition-level authority:** Justice Ginsburg’s Part X, joined by Breyer, Roberts, Sotomayor, Kagan, Kruger and Gorsuch. Stone-Zsela and Thomas join the judgment only on this issue.
+
+**Operative remedy or transition:** Reverse Article I liability and enter judgment for the officials wherever standing exists. Vacate elsewhere, decide standing first and apply the same rule if jurisdiction exists.
+
+**Treatment of earlier authority:** *Rucho*, Part IV D, controls despite repeated success. The lines impose neither an added qualification enforced by exclusion under *Thornton* nor a ballot penalty under *Cook v. Gralike*.
+
+For *Ohio A. Philip Randolph Institute v. Householder*, Nos. 19-70 and 19-110, November 25, 2019, see Federal Courts: Justiciability for direct appeal and standing, First Amendment for retaliation and Federal Courts: Immunities and Remedies for the timing and scope of relief.
 
 ### A previous-year qualification deadline and a compulsory presidential-year party primary
 

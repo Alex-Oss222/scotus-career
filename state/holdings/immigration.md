@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Immigration
@@ -81,6 +81,45 @@ For judicial review of eligibility and process in *Hernandez v. Sessions*, Secon
 **Operative remedy or transition:** Affirm the Second Circuit’s denial of review on both questions. Asylum remains denied without renewed eligibility or independent exemption proceedings.
 
 **Treatment of earlier authority:** Under *Mathews*, the grave private stakes, risk of error, value of additional safeguards and public burden must be considered together. Proving accepted coercion again could resolve no eligibility error.
+
+### Corroboration of credible testimony and the opportunity to present a waiting witness
+
+#### Melendez Saravia v. Attorney General
+
+**Docket or dockets:** Third Circuit No. 17-2234.
+**Decided:** March 3, 2020.
+
+##### What opportunity must precede denial of withholding for missing corroboration?
+
+**Holding:** Under 8 U.S.C. §§1158(b)(1)(B)(ii), 1231(b)(3)(C) and 1229a(b)(4)(B), credible, persuasive and sufficiently specific testimony may alone sustain the claim. Before denying withholding for lack of material corroboration of otherwise credible testimony, the judge must identify the facts and support required while the applicant has a reasonable opportunity to produce that evidence or show both that he lacks it and that he cannot reasonably obtain it.
+
+**Proposition-level authority:** Justice Ginsburg’s Part I, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Notice and opportunity may precede or occur at the hearing. Generic notice alone cannot identify the demand. No written checklist, development of the case for the applicant or repeated genuine offer is required. Production once required is obligatory subject to the exception. The applicant ordinarily bears the gap after declining a real opportunity or failing to justify more time. A continuance requires good cause under 8 C.F.R. §1003.29.
+
+**Treatment of earlier authority:** *Mead*, *Brand X* and *Hernandez v. Sessions* preserve independent judicial determination of statutory limits and give effect to reasonable, reasoned choices within authority actually exercised through authorized means. *Matter of L-A-C-* retains its production, recorded explanation and good-cause requirements but cannot substitute general notice for a usable opportunity.
+
+##### Did the exchange about Saravia’s mother afford that opportunity, and how is compliance reviewed?
+
+**Holding:** Asking why the mother had not testified after identifying the need for her account of a recent threat did not afford a practical opportunity to present the waiting witness. Compliance with the hearing guarantee is independently reviewable. Under §1252(b)(4) an actual finding of availability may be overturned on the evidence only if a reasonable factfinder would be compelled to find unavailability.
+
+**Proposition-level authority:** Justice Ginsburg’s Part II, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger. Roberts joins only the conclusion that the exchange afforded no practical opportunity to present the waiting witness.
+
+**Material application:** Counsel explained prior preparation. Neither representation nor the answer showed an offer and refusal. No express exclusion was required. An attempted submission to the Board of Immigration Appeals could not supply initial factfinding.
+
+**Treatment of earlier authority:** *Kim* illustrates practical opportunity to respond. *Elias-Zacarias* protects agency factfinding.
+
+##### Why must both withholding and protection under the Convention Against Torture return to the agency?
+
+**Holding:** Section 1229a(b)(4)(B) independently protects presentation of material threat evidence on the Convention claim, which is outside the withholding corroboration provision. For each claim an unaffected, preserved, legally sufficient ground actually given by the agency can render error harmless. Assess the concrete lost opportunity without presuming prejudice or demanding proof that relief would have followed.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** The missing testimony could affect assessment of threats and future danger. Lack of particularity and social distinction of the proposed group of young Salvadoran men targeted for MS-13 recruitment could independently defeat withholding, and lack of official involvement could defeat Convention protection. The Board’s repeated references to Honduras for this Salvadoran applicant made it unsafe to assume the correct society, risk and official response had been assessed or that the evidence could not matter.
+
+**Operative remedy or transition:** Affirm the Third Circuit’s vacatur of the Board’s order and remand to the agency on both claims, 6–3 each. The one-year asylum determination stands. Identify required proof, permit the mother’s testimony and other evidence, consider inability to obtain any required corroboration including from the half-brother in Boston, apply the good-cause standard to requests for more time, record explanations and make supported findings for El Salvador. Saravia must establish a clear probability of a threat to life or freedom on a protected ground for withholding. For Convention protection he must show torture more likely than not by, at the instigation of or with the consent or acquiescence of an official or another person acting in an official capacity. Eligibility remains for the agency.
+
+**Treatment of earlier authority:** *Shinseki v. Sanders* illustrates assessment on the whole record. Under *Ventura* and *Gonzales v. Thomas* each unresolved factual issue ordinarily returns to the agency unless law and established facts leave it no lawful work.
 
 ### Coerced assistance under the INA’s persecutor bar
 
@@ -240,6 +279,111 @@ For the showing required for a stay and the disposition of Nken’s application,
 
 **Treatment of earlier authority:** *Rosillo-Puga* allowed decision on uncontested dates where no exception was claimed. Here the claimed exception was central to the petition.
 
+### Administrative closure of pending removal proceedings
+
+#### Zuniga Romero v. Barr — authority to suspend active proceedings
+
+**Docket or dockets:** Fourth Circuit No. 18-1850.
+**Decided:** June 8, 2020.
+
+##### May a court of appeals review the Board’s conclusion that closure was legally unavailable?
+
+**Holding:** On a timely petition under 8 U.S.C. §1252 challenging a final removal order, the court independently reviews the Board’s legal premise that it lacked a procedural power. This review concerns the availability of the choice, leaving its exercise to the agency.
+
+**Proposition-level authority:** Justice Gorsuch’s Part I, all except Thomas.
+
+**Treatment of earlier authority:** *Kucana* preserves review despite discretion conferred by regulation. *Guerrero-Lasprilla* identifies the decision under review and permits determination of legal questions on settled facts. *Barton* distinguishes eligibility from discretion.
+
+##### When may an immigration judge or the Board take a case off the active calendar?
+
+**Holding:** Under 8 C.F.R. §§1003.10(b) and 1003.1(d)(1)(ii), immigration judges and assigned Board members or panels may temporarily close a pending case subject to restoration without separate authorization. Each must independently find closure appropriate and necessary for disposing of that case and consistent with the Immigration and Nationality Act, governing regulations and binding deadlines.
+
+**Proposition-level authority:** Justice Gorsuch’s Part II, all except Thomas.
+
+**Material application:** A consequential outside decision of uncertain date can justify a pause without a fixed return date. A good-cause continuance remains available for predictable delay. Indefinite shelving unrelated to lawful disposition exceeds this authority. Specific rules may mandate, prohibit or condition closure. Here §212.7(e)(4)(iii) required closure for Romero to apply for a provisional unlawful-presence waiver. That filing condition supplies neither docket authority nor an entitlement to closure or a waiver.
+
+**Treatment of earlier authority:** *Avetisyan* and *W-Y-U-* illustrate the need to consider the reasons for delay, opposition and restoration. Neither party can veto closure. The Court adds no checklist to the governing regulations.
+
+##### What follows from the Board’s categorical refusal to exercise its authority?
+
+**Holding:** The Board’s reliance on a supposed loss of authority displaced its actual judgment on closure and requires renewed consideration under the governing regulations.
+
+**Proposition-level authority:** Justice Gorsuch’s Part III, all except Thomas.
+
+**Operative remedy or transition:** Affirm the Fourth Circuit’s vacatur of the June 2018 removal order and remand, 8–1. The Board must decide the Department’s reconsideration motion and remaining issues. It may weigh the family petition, proposed waiver process, grounds for opposition, expected delay and planned restoration. Its choice remains open.
+
+For *Zuniga Romero v. Barr*, Fourth Circuit No. 18-1850, June 8, 2020, see Administrative Law for the effect of the Attorney General’s contrary interpretation.
+
+### Review of diligence on established facts under the criminal-conviction bar
+
+#### Guerrero-Lasprilla v. Barr and Ovalles v. Barr
+
+**Docket or dockets:** Nos. 18-776 and 18-1015, respectively.
+**Decided:** March 23, 2020.
+
+**Companion or consolidated matters:** The petitions were consolidated. Review in *Ovalles* extends only to the second question, concerning diligence.
+
+##### What decision does each timely petition bring before the court of appeals?
+
+**Holding:** Subject to statutory restrictions, a timely petition for review reaches denial of a party’s statutory motion to reopen even if the motion was late. A separate refusal to reopen on the Board’s own initiative leaves that statutory character intact.
+
+**Proposition-level authority:** Justice Roberts’s Part I, all except Thomas.
+
+**Material application:** Section 1229a(c)(7) of Title 8 ordinarily permits one motion within ninety days of the final removal order, identifying new facts and supported by affidavits or other evidence. Both men sought statutory reopening. Under §1252(a)(1) and (b)(6), review of denial consolidates with review of the order when both are challenged.
+
+**Treatment of earlier authority:** *Kucana* preserves review despite regulatory discretion. *Reyes Mata* treats lateness as a ground for denial. Review of the separate discretionary refusal in *Ovalles* falls outside the grant.
+
+##### Does §1252(a)(2)(D) preserve a challenge to application of the tolling standard despite §1252(a)(2)(C)?
+
+**Holding:** A court of appeals must hear a preserved question about the legal effect of facts the agency found or the applicant accepts, including whether the Board misapplied reasonable diligence. Identify the fixed facts and disputed legal consequence. The exception preserves constitutional claims and questions of law on a proper petition without authorizing new findings, credibility review, reweighing or substitution of judicial discretion for unreviewable agency choice.
+
+**Proposition-level authority:** Justice Roberts’s Part II, all except Thomas.
+
+**Limits and questions not reached:** Decide jurisdiction independently. Ordinarily review denial of reopening for abuse of discretion and legal errors independently. The degree of deference due a particular application remains open.
+
+**Treatment of earlier authority:** Part I of *Gomis* and *Khan* governs the same statutory reservation under the criminal bar. *Hernandez v. Sessions* distinguishes conduct from legal effect. *St. Cyr* distinguishes eligibility from discretionary relief without restricting review to abstract law. *Village at Lakeridge* addresses the standard of review.
+
+##### What remains for review of the two diligence determinations?
+
+**Holding:** Both men challenge the legal sufficiency of their efforts on accepted histories. The Board’s separate one-motion ground against Ovalles cannot sustain a categorical jurisdictional dismissal where neither abandonment of an objection nor the ground’s inevitable effect is established.
+
+**Proposition-level authority:** Justice Roberts’s Part III, all except Thomas.
+
+**Material application:** Guerrero-Lasprilla challenges the significance of the interval between *Abdelghany* in 2014 and his September 2016 filing about a month after *Lugo-Resendez* recognized tolling. Ovalles disputes the effect of his 2007 attempt rejected because he had left the country, the later challenge to that restriction under *Garcia-Carias* and the roughly eight months from *Lugo-Resendez* to his March 2017 filing. Under the Fifth Circuit’s rule in *Lugo-Resendez* each must show reasonable diligence in context and an extraordinary circumstance beyond his control preventing timely filing. Reasonable diligence does not require every conceivable effort. A legal development may affect diligence without automatically restarting time.
+
+**Operative remedy or transition:** Vacate both dismissals, 8–1 each. Removal orders stand. The Fifth Circuit must identify fixed premises and resolve necessary preserved legal objections. In *Ovalles* first examine the numerical ground, preservation and any properly raised objection. If independently sufficient it may dispose of that petition. Otherwise address timing as in *Guerrero-Lasprilla*. Petitioners bear the burden on tolling and eligibility for reopening. Return necessary factfinding to the agency.
+
+**Treatment of earlier authority:** *Rosillo-Puga* involved lateness without an applicable exception. *Khan*, Part III, preserves a genuinely sufficient independent ground.
+
+### Factual review of protection against torture after a criminal removal order
+
+#### Nasrallah v. Barr
+
+**Docket or dockets:** No. 18-1432.
+**Decided:** June 1, 2020.
+
+##### Does the criminal-removal bar prevent review of facts supporting denial of protection under the Convention Against Torture?
+
+**Holding:** On a petition for review of a final removal order, the court of appeals may review the facts underlying a separate Convention decision. For persons covered by 8 U.S.C. §1252(a)(2)(C), the bar reaches findings establishing removability or supporting the removal order itself, however the challenge is framed. Withholding or deferring removal to a particular country under the Convention leaves the order valid and executable elsewhere as law permits.
+
+**Proposition-level authority:** Justice Kruger’s Part I, all except Thomas.
+
+**Material application:** Section 1101(a)(47) identifies an order determining removability or directing removal. Sections 1252(a)(1), (a)(4) and (b)(9) and §2242(d) of the Foreign Affairs Reform and Restructuring Act channel Convention review into the same petition without making the protection decision part of that order. The Board’s reversal of deferral to Lebanon turned on expected danger there.
+
+**Limits and questions not reached:** The Court leaves open factual review of withholding under the separate domestic provision, §1231(b)(3).
+
+**Treatment of earlier authority:** *Kucana* requires identification of the particular decision Congress placed beyond review.
+
+##### How must the court review the Board’s prediction of future torture?
+
+**Holding:** Under §1252(b)(4)(B) the agency’s findings stand unless the administrative record would compel any reasonable adjudicator to reach a contrary finding. Disagreement between the immigration judge and the Board alone falls short.
+
+**Proposition-level authority:** Justice Kruger’s Part II, all except Thomas.
+
+**Operative remedy or transition:** Reverse dismissal of the factual challenge, 8–1. The Eleventh Circuit must review the Board’s prediction on the existing record. Its treatment of the conviction, the particularly serious crime determination and the legal challenge concerning past torture stands.
+
+**Treatment of earlier authority:** *Guerrero-Lasprilla* and *Barton* preserve review under §1252(a)(2)(D) of legal consequences on settled facts, including an undisputed conviction. That provision alone cannot reach a disputed factual prediction. *Elias-Zacarias* distinguishes evidence that permits a contrary finding from evidence that compels it.
+
 ### Review of the statutory exceptions to the one-year asylum filing deadline
 
 #### Gomis v. Holder and Khan v. Holder
@@ -255,9 +399,13 @@ For the showing required for a stay and the disposition of Nken’s application,
 
 **Proposition-level authority:** Part I of Justice Roberts’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor.
 
+**Current-force modification:** *Guerrero-Lasprilla* and *Ovalles* extend the same reservation of legal questions to the criminal-conviction bar in §1252(a)(2)(C). Courts must hear preserved objections to the legal effect of fixed facts under the diligence requirement for tolling a reopening deadline. The bar on reassessing facts and the reservation about deference remain.
+
 **Limits and questions not reached:** Jurisdiction over a legal application does not settle the degree of deference in every such case.
 
 **Treatment of earlier authority:** *INS v. St. Cyr* distinguishes judicial enforcement of legal eligibility rules from review of the agency’s ultimate exercise of discretion.
+
+**Later-authority backlinks:** *Guerrero-Lasprilla v. Barr* and *Ovalles v. Barr*, Nos. 18-776 and 18-1015, March 23, 2020, Part II, review of legal application under the criminal bar.
 
 ##### Can an event materially change eligibility when the applicant already knew of the underlying risk?
 
@@ -890,6 +1038,33 @@ For the domestic restraint, limits on individual habeas and conditional relief i
 **Material application:** Read the findings and notes together. Identifying a missing element may leave the reason unexplained. The combined record may explain it, but a later concurrence cannot create an absent officer record. Both objections require examination of each petitioner’s record.
 
 **Treatment of earlier authority:** *Ventura* leaves any renewed screening and evaluation of eligibility for protection to the agency.
+
+### Proof and explanation in an individual credible-fear screening
+
+#### Department of Homeland Security v. Thuraissigiam — standard and written analysis
+
+**Docket or dockets:** No. 19-161.
+**Decided:** June 25, 2020.
+
+##### What showing may the officer and reviewing immigration judge require?
+
+**Holding:** Under 8 U.S.C. §1225(b)(1)(B)(v), both officials must actually determine whether credibility and the facts known to the officer show a significant possibility that the applicant could establish eligibility for asylum. Demanding final proof of political motive or another materially higher showing is legal error. A positive determination requires further consideration.
+
+**Proposition-level authority:** Justice Sotomayor’s Parts III and IV, joined by Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch.
+
+**Material application:** Thuraissigiam reported violence but could not explain the attackers’ motive. Reciting the test is evidence of its use. Examine what each official required and whether lawful fresh review cured any error. Fuller allegations in the petition cannot establish what the officer heard.
+
+**Limits and questions not reached:** Under *Castro*, interpretation, elicitation of information and consideration of country conditions matter here only as they bear on the two legal defects claimed. The agency retains credibility, factual weight and sufficiency of the link to a protected ground under the lawful standard.
+
+##### What must the officer record and how does later review bear on an omission?
+
+**Holding:** Section 1225(b)(1)(B)(iii) requires a summary of material facts, a statement of other facts relied upon, reasons explaining the conclusion in light of the facts and attached interview notes. Read the reasons and notes together. A missing element may need explanation beyond naming it. Later agreement alone cannot supply an absent officer record.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Kagan, Kruger and Gorsuch.
+
+**Operative remedy or transition:** Under *Castro* determine whether an omission still materially undermines the order’s authority or deprived fresh review of its necessary foundation. Resolution requires both examination records and any necessary focused proof in the district court.
+
+For *Department of Homeland Security v. Thuraissigiam*, No. 19-161, June 25, 2020, see Federal Courts: Justiciability for the continuing injury and Federal Courts: Habeas and Collateral Review for the Suspension Clause and relief.
 
 ### Former-law eligibility after preenactment guilty pleas
 
@@ -1820,6 +1995,39 @@ For appealability, final agency action and district court jurisdiction in *Ramir
 
 For reviewability in *Pereira v. Sessions*, No. 17-459, June 21, 2018, see Federal Courts. For the Board’s authority over scheduling, see Administrative Law.
 
+### Offenses that stop accrual of residence for cancellation of removal
+
+#### Barton v. Barr — the offense cutoff
+
+**Docket or dockets:** No. 18-725.
+**Decided:** April 23, 2020.
+
+##### When can an offense stop a permanent resident’s accrual of residence?
+
+**Holding:** Under 8 U.S.C. §1229b(d)(1)(B), the offense must fall within §1182(a)(2) and actually render the person inadmissible under that provision or removable under §1227(a)(2) or (4). Apply the ground to the person’s own status and circumstances, including all conviction or admission requirements and exceptions. Once those conditions hold, commission fixes the cutoff whether or not the Government charges that ground.
+
+**Proposition-level authority:** Justice Ginsburg’s Part II, joined by Stone-Zsela, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Section 1229a(e)(2) looks to inadmissibility for those never admitted and deportability for those admitted. Section 1101(a)(13)(C) governs when returning residents are treated as seeking admission. A permanent resident facing no admission determination cannot lose time solely because a future application would fail. Treating every resident as an applicant would evade the conditions on deportability. Conversely, deportability for a firearm offense alone cannot satisfy the requirement that the offense appear in §1182(a)(2).
+
+**Limits and questions not reached:** Section 1182(a)(2)(A)(i)(I) covers a crime involving moral turpitude or an attempt or conspiracy to commit one, excluding purely political offenses. It requires conviction, admission of the crime or admission of acts constituting its essential elements. Both exceptions in clause (ii) require a single crime. The juvenile exception requires commission before age 18, with both commission and release from any resulting prison or correctional confinement more than five years before both the visa or other documentation application and the application for admission. The petty-offense exception requires a maximum possible prison term of one year or less and, upon conviction, a sentence of at most six months’ imprisonment regardless of time served. Barton’s multiple assaults foreclosed both exceptions.
+
+**Treatment of earlier authority:** *Pereira* enforces the conditions incorporated in the notice branch and informs the same inquiry for offenses. *In re Jurado-Delgado* persuasively separates eligibility from the choice of charges.
+
+##### Did Barton complete the required seven years?
+
+**Holding:** Under §§1229a(c)(4)(A) and 1229b(a) the applicant must establish five years as a lawful permanent resident, seven years of continuous residence after admission in any status and the absence of an aggravated-felony conviction. In ordinary cancellation proceedings accrual ends upon service of a qualifying notice to appear or commission of a qualifying offense, whichever occurs first. Barton completed seven years on May 27, 1996.
+
+**Proposition-level authority:** Justice Ginsburg’s Part III for the same six.
+
+**Material application:** Residence began with admission as a visitor on May 27, 1989. No notice intervened. The July 1996 convictions would have cut off residence on January 23, when Barton committed the assaults, had they disqualified him. He sought no new admission and the Government abandoned its alternative deportability theory for the assaults. The 2007 and 2008 drug offenses came too late. Permanent status for five years and the absence of an aggravated-felony conviction were conceded.
+
+**Operative remedy or transition:** The Court reversed the Eleventh Circuit, 6–3, and remanded for return to the Board without the assault cutoff. Conceded removability stands. The agency must resolve any remaining eligibility issue properly before it. If Barton qualifies, it retains discretion and must give proper procedural effect to the immigration judge’s conditional assessment favoring cancellation.
+
+**Treatment of earlier authority:** *Holder v. Martinez Gutierrez* permits calculation of personal status and residence periods subject to the separate offense rule. *Ventura* requires return of remaining agency matters.
+
+For *Barton v. Barr*, No. 18-725, April 23, 2020, see Federal Courts for review of the legal effect of an undisputed conviction.
+
 ### A child’s own admission, permanent residence and eligibility for cancellation
 
 #### Holder v. Martinez Gutierrez, 566 U.S. 583 (2012) — eligibility for cancellation
@@ -1971,6 +2179,59 @@ See also standing to seek an explanation of a spouse’s visa refusal in [Federa
 
 **Treatment of earlier authority:** *Mandel*’s limit on review once the Executive gives a legitimate good-faith reason extends to the citizen’s claim of marital liberty.
 
+### Notice and consideration of a response to a consular smuggling charge
+
+#### Yafai v. Pompeo — notice and consideration of evidence in visa refusals
+
+**Docket or dockets:** Seventh Circuit No. 18-1205.
+**Decided:** April 6, 2020.
+
+For the citizen’s standing and the district court’s jurisdiction in *Yafai v. Pompeo*, Seventh Circuit No. 18-1205, April 6, 2020, see Federal Courts: Justiciability.
+
+##### What may a court review when a citizen’s spouse is refused a visa?
+
+**Holding:** When an individual refusal directly and substantially burdens a citizen’s ability to live with a lawful spouse in the United States, the Fifth Amendment protects the citizen’s opportunity to address material factual mistakes. A successful family petition opens the visa process. Under 8 U.S.C. §1201(g) the consular officer independently determines eligibility and must refuse an ineligible applicant. The court cannot reconsider that assessment through ordinary statutory review or a request for a declaration.
+
+**Proposition-level authority:** Justice Kagan’s Part I, unanimous.
+
+**Treatment of earlier authority:** *Din* protects the existing marriage. *Allen v. Milas* preserves the constitutional inquiry while limiting ordinary review. Section 702 of the Administrative Procedure Act preserves those restrictions. Section 706 supplies standards when review is available.
+
+##### Did the initial smuggling charge identify the potential mistake adequately?
+
+**Holding:** The Government must convey the lawful ground it actually applied and ordinarily enough of the conduct or relationship alleged to let the citizen identify and answer a material mistake. A specific statutory clause may suffice, supplemented as necessary by a short account. The accusation of attempted smuggling using the identities of Yaqub and Khaled met that standard.
+
+**Proposition-level authority:** Justice Kagan’s Part II, unanimous.
+
+**Material application:** Knowing assistance with another person’s unlawful entry or attempted entry falls under §1182(a)(6)(E). The charge identified the conduct and both persons, allowing a response about identity, kinship and death without a list of inconsistencies or any assumption of identity substitution.
+
+**Limits and questions not reached:** For the applicant, §1182(b)(1) ordinarily requires timely written notice of the determination and specific provision. Paragraph (2) permits waiver by the Secretary. Paragraph (3) independently excepts criminal and security grounds under §1182(a)(2) and (3), which do not cover this charge.
+
+**Treatment of earlier authority:** *Din* requires the Government, before restricting ordinary notice to the citizen for security, to identify a particular protected interest, explain the danger, consider safe alternatives and convey what it safely can. No such danger was claimed.
+
+##### Did receipt of the requested material and later reaffirmance defeat the citizen’s procedural claim?
+
+**Holding:** A citizen must have a real opportunity to submit material evidence for genuine consideration by the deciding officer. Yafai plausibly alleged a failure of that procedure without particular allegations of dishonesty. Review dismissal independently under Rule 12(b)(6), taking well-pleaded facts, integral documents and reasonable favorable inferences into account.
+
+**Proposition-level authority:** Justice Kagan’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kruger.
+
+**Material application:** The consulate requested proof going directly to the identities. Its manager described contradictory testimony, unfinished work and intended referral. Repeating the statutory ground months after receipt left both actual consideration and the decisive factual concern unclear. A genuine investigation remained possible. Neither an adverse result alone nor failure to supply a second written decision or discuss every item establishes a defect.
+
+**Treatment of earlier authority:** *Twombly* requires supporting facts. Under *Iqbal* a plausible lawful account need not defeat a reasonable inference of denial. *Din* reaches evidence expressly sought before reaffirmance.
+
+##### What inquiry and relief are permissible on remand?
+
+**Holding:** Determine whether the actual reason was conveyed, the attributed conduct could fit the lawful ground and the responsible officer genuinely considered the response. A materially different decisive factual ground requires sufficient notice to answer, subject to the protections above. Later explanation can suffice. Once procedure and a facially legitimate reason given in good faith are established, ordinary inquiry ends.
+
+**Proposition-level authority:** Justice Kagan’s Part IV, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kruger. Ginsburg, Breyer, Sotomayor, Kagan and Kruger alone join Part V on vacatur.
+
+**Limits and questions not reached:** No general entitlement to unrelated investigative materials follows. Credibility, weight and admission remain for the officer.
+
+**Operative remedy or transition:** Enter judgment for the Government if it complied. Otherwise secure only the necessary explanation, opportunity to respond or lawful reconsideration. Decide whether a declaration remains necessary in light of the response. The refusal remains in place.
+
+**Material judgment:** Affirmed 9–0 on ordinary review and initial notice. The Court reinstated the procedural claim and remanded 6–3. It vacated the affirmance of dismissal on that claim alone, 5–4. Stone-Zsela would reverse that part and Thomas, Roberts and Gorsuch would affirm it.
+
+**Treatment of earlier authority:** *Din* applies *Mathews* to the family interest, risk of error and cost of a short response. *Mandel* and *Din* limit further inquiry once the process and good-faith requirements are satisfied.
+
 ### Judicial review and statutory limits of a class suspension of entry
 
 #### Trump v. Hawaii — officer review and limits of the entry power
@@ -2114,7 +2375,11 @@ For *Trump v. Hawaii*, No. 17-965, June 26, 2018, see Federal Courts: Justiciabi
 
 **Proposition-level authority:** Kennedy’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts and Sotomayor. Scalia and Thomas dissent from the injunction on this provision. Kagan took no part.
 
+**Current-force modification:** *Kansas v. Garcia* extends this allocation of authority to a conviction that uses deception about federal work authorization to obtain a job as the fraud supplying guilt. Independently established identity or tax fraud remains punishable even when committed to get work. The source of the State’s evidence is a separate question.
+
 **Treatment of earlier authority:** De Canas recognizes state authority over employment subject to governing federal law. Whiting sustains qualifying employer-license sanctions under an express saving clause and post-hire verification within federal procedures. Neither authorizes the state employee offense.
+
+**Later-authority backlinks:** *Kansas v. Garcia*, *Kansas v. Morales* and *Kansas v. Ochoa-Lara*, No. 17-834, March 3, 2020, Part II, state punishment of verification deceit.
 
 ##### May Arizona arrest without a warrant on an officer’s assessment that a public offense makes a person removable?
 
@@ -2137,6 +2402,84 @@ For *Trump v. Hawaii*, No. 17-965, June 26, 2018, see Federal Courts: Justiciabi
 **Operative remedy or transition:** The lower courts must lift the facial preliminary injunction against §2(B).
 
 **Treatment of earlier authority:** Muehler v. Mena and Arizona v. Johnson permit questioning within lawful custody while requiring independent authority to prolong a seizure.
+
+### State use of verification information and prosecution of fraud in hiring
+
+#### Kansas v. Garcia, Kansas v. Morales and Kansas v. Ochoa-Lara — employment verification and state fraud
+
+**Docket or dockets:** No. 17-834. Kansas Nos. 112502, 111904 and 112322, respectively.
+**Decided:** March 3, 2020.
+
+##### May Kansas use information on tax forms that also appears on the I-9?
+
+**Holding:** Under 8 U.S.C. §1324a(b)(5), the employment verification form I-9, appended documents and information taken from either may be used only to enforce the Immigration and Nationality Act and 18 U.S.C. §§1001, 1028, 1546 and 1621. Independently furnished and acquired information for a different legal purpose remains usable despite duplication.
+
+**Proposition-level authority:** Justice Sotomayor’s Part I, unanimous.
+
+**Material application:** Protection follows the contents into copies, extracts and oral accounts. Providing a number for tax withholding is a separate representation. Kansas used withholding forms or a stipulation about them. Matching numbers alone could not sustain reversal.
+
+**Limits and questions not reached:** Section 1324a(d)(2)(F) concerns changes to the verification system. Section 1324a(h)(2) bars state and local civil or criminal sanctions for employing unauthorized workers or recruiting or referring them for a fee, except through licensing and similar laws. These cases concern workers. The grant excluded congressional power to prohibit broader uses.
+
+**Treatment of earlier authority:** *Whiting* preserves genuine licensing and the employer rule. *Arizona*’s exclusive federal registration field does not encompass ordinary identity and tax fraud. Truthful disclosure permits compliance with both systems.
+
+##### When does a state conviction punish a federal verification wrong?
+
+**Holding:** Federal law preempts a ground of conviction that treats deception about federal work authorization to secure employment as the fraud necessary for guilt. States may punish independently established identity, tax or other deception even to obtain work and even when federal law punishes it too. Independent identity deceit requires no additional financial loss.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Kagan and Kruger.
+
+**Material application:** Congress prescribed verification duties, restricted use and directed hiring sanctions at employers. For verification, 18 U.S.C. §1546(b) punishes use of identification the user knows or has reason to know is false or was not lawfully issued for that use, or a false attestation. 8 U.S.C. §1324c separately regulates document fraud. A neutral statute, independent exhibit or dismissal of verification charges does not permit state enforcement of that federal duty on state terms.
+
+**Limits and questions not reached:** Neither a right to deceive nor a formal status decision is necessary for conflict. Federal nonprosecution, policy, overlap, employment or status alone does not suffice. Federal law does not occupy the whole field of verification fraud.
+
+**Treatment of earlier authority:** *Arizona*’s allocation of authority over employee misconduct extends beyond punishment of work itself to this use of verification deceit. *Hazleton* examines actual sanctions. *United States v. South Carolina* distinguished independent crimes at the preliminary stage. *Oneok* and *Virginia Uranium* focus on the duty actually enforced.
+
+For *Kansas v. Garcia*, *Kansas v. Morales* and *Kansas v. Ochoa-Lara*, No. 17-834, March 3, 2020, see Criminal Procedure for review of an unlawful alternative and the disposition of each count.
+
+### State limits on release information and transfers for immigration enforcement
+
+#### United States v. California — status information and assistance
+
+**Docket or dockets:** No. 19-532. Ninth Circuit No. 18-16496.
+**Decided:** June 25, 2020.
+
+For *United States v. California*, No. 19-532, June 25, 2020, see Constitutional Structure for federal immunity and the denial of both preliminary restraints.
+
+##### Does 8 U.S.C. §1373(a) cover release dates or addresses?
+
+**Holding:** Federal, state and local entities and officials may neither prohibit nor restrict any government entity’s or official’s exchange of citizenship or lawful or unlawful immigration status information with federal immigration authorities. A date or address useful to locate someone does not as such convey status.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, unanimous.
+
+**Limits and questions not reached:** California Government Code §7284.6(e) preserves sending, receiving, requesting, maintaining and exchanging status information under §§1373 and 1644. The constitutionality of §1373(a) against an actual restriction remains open.
+
+##### Must California supply notification, nonpublic information or custody transfers?
+
+**Holding:** Sections 1226 and 1231 of Title 8 place custody duties on federal officers, including when detention is mandatory. Section 1357(g) permits trained, federally supervised participation by agreement and communication and cooperation without one. None requires the help at issue, overrides state control of state personnel or occupies that field. California neither supplants federal decisions nor impairs lawful compulsory process.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, unanimous.
+
+**Material application:** California Government Code §§7284.4 and 7284.6 cover state and local law enforcement, including school police and security departments, except the Department of Corrections and Rehabilitation. They cover immigration enforcement by persons at any level of government. That work includes investigating, enforcing or assisting with federal civil immigration law and federal criminal laws penalizing presence, entry, reentry or employment in the United States.
+
+Section 7284.6(a)(1)(C) bars use of agency funds or personnel for that work to furnish release dates or answer notification requests with dates or other information. It permits public information or an answer to an immigration authority’s notification request allowed by §7282.5. Responses are discretionary and must comply with local law and policy.
+
+Subparagraph (D) separately bars using those resources to provide personal information under Civil Code §1798.3, including home and work addresses, unless public. Permission under (C) alone does not overcome (D).
+
+Section 7284.6(a)(4) allows a handoff under §7282.5 or under a judicial warrant or judicial determination of probable cause. For either judicial route a federal judge or magistrate judge must find probable cause of a federal criminal immigration violation and authorize arrest and custody. A civil warrant, detainer or administrative request alone is insufficient.
+
+Under §7282.5, cooperation must comply with federal, state and local law, local policy and the Values Act. Subdivision (a)(6) bars cooperation under this section for people arrested, detained or convicted for misdemeanors formerly classified as felonies or punishable either way before the 2014 Safe Neighborhoods and Schools Act. Subject to those limits, notification and transfer are permitted on any of the following grounds.
+
+A person qualifies by conviction of a serious or violent felony under Penal Code §§1192.7(c) or 667.5(c), or a felony punishable by state imprisonment.
+
+A person also qualifies by current registration on the California Sex and Arson Registry, conviction of a federal aggravated felony within Immigration and Nationality Act §101(a)(43)(A)–(P), or identification by Immigration and Customs Enforcement as subject to an outstanding federal felony arrest warrant.
+
+For the offenses in §7282.5(a)(3)(A)–(AE), a felony conviction within 15 years or a misdemeanor conviction within five years for a crime punishable either way suffices. These cover assault, battery, threats, sexual abuse or exploitation, child endangerment or abuse, burglary, robbery, theft, fraud, forgery, embezzlement, felony impaired driving, obstruction, bribery, escape, unlawful weapons possession or use, firearm possession or use during an offense, felony controlled-substance offenses, repeat vandalism and gang offenses. They also cover attempts or conspiracies under Penal Code §§664 or 182 to commit a listed offense, crimes causing death or involving personal infliction of great bodily injury, offenses requiring sex registration, false imprisonment, slavery, trafficking, criminal profiteering, money laundering, torture, mayhem, crimes threatening public safety, elder or dependent-adult abuse, hate crimes, stalking, solicitation of crime, offenses while on bail or recognizance, rape, sodomy, oral copulation, sexual penetration, kidnapping and Vehicle Code §20001(c).
+
+Section 7282.5(b) separately permits notification alone upon arrest and appearance before a magistrate on a charge of a serious or violent felony under Penal Code §§1192.7(c) or 667.5(c) or a felony punishable by state imprisonment. The magistrate must find probable cause on that charge under Penal Code §872.
+
+Subject to agency policy and local law and policy, §7284.6(b) also permits investigating or enforcing, detaining on reasonable suspicion of, or arresting for a violation of 8 U.S.C. §1326(a) detected in unrelated police work that may qualify for the aggravated-felony enhancement under §1326(b)(2). The transfer limits in (a)(4) still apply. An agency may answer immigration authorities’ requests for a particular person’s criminal history where state law otherwise allows it. The section permits joint federal and California task force work, including confidential exchanges with other agencies for task force investigations, when the primary purpose lies outside immigration enforcement, the duties primarily concern unrelated federal or state violations and participation complies with applicable local law and policy. The provision also permits inquiries needed for T or U visa certification of a potential crime or trafficking victim or compliance with 18 U.S.C. §922(d)(5), and immigration interviews in agency custody in compliance with the TRUTH Act. Subdivision (f) preserves the agencies’ own criminal jurisdiction. The Act itself supplies no additional immigration enforcement authority.
+
+**Treatment of earlier authority:** *Arizona* permits status inquiries during otherwise lawful custody without extension solely to await a response and distinguishes independent immigration arrests. Unlike the sanction examined in *Kansas v. Garcia*, California imposes no penalty based on deception about federal work authorization. *Printz* and *Murphy* protect state executive and legislative choice. Cost or danger cannot supply an omitted duty. *Reno v. Condon* involved direct regulation of state data handling absent here.
 
 ### Federal immigration charging decisions and state felonies for giving or receiving assistance
 

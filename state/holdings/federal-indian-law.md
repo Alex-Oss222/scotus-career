@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Federal Indian Law
@@ -244,6 +244,84 @@ For the concrete continuing declaration-and-permit controversy, see South Dakota
 **Operative remedy or transition:** Affirmed. The declaration including the disputed territory within the reservation stands.
 
 **Treatment of earlier authority:** *City of Sherrill* concerns equitable limits on relief, distinct from the existence of the territorial right.
+
+### Creek treaty boundaries and state prosecution of major crimes
+
+#### McGirt v. Oklahoma — the retained Creek territory and criminal authority
+
+**Docket or dockets:** No. 18-9526.
+**Decided:** July 9, 2020.
+
+For *McGirt v. Oklahoma*, No. 18-9526, July 9, 2020, see Federal Courts for review of the final collateral judgment.
+
+##### What reservation did the Creek treaties establish and preserve?
+
+**Holding:** The treaties secured a defined Creek homeland under federal protection regardless of the form of the Nation’s title. The 1866 cession diminished the reservation only by the territory surrendered.
+
+**Proposition-level authority:** Justice Gorsuch’s Part II, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Article IV of the 1856 treaty protected against incorporation into a State or Territory without consent. Article III of the 1866 treaty paired paid cession of the western half with express preservation of the eastern half as a permanent homeland subject to the treaty terms.
+
+##### Did allotment, changes in governance or statehood end the remaining reservation?
+
+**Holding:** Only a clear congressional choice changes the boundary. The Curtis Act, Creek Agreement, Five Tribes Act and measures admitting Oklahoma left the retained territory intact when read together. No particular formula is essential and unresolved doubt preserves the reservation.
+
+**Proposition-level authority:** Justice Gorsuch’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** Displacing tribal courts, allotting parcels, altering government and land administration and distributing judicial business can all operate within the continuing boundary. A century of state enforcement and reliance cannot supply congressional action. Disruption may bear on an available procedural or remedial defense.
+
+**Treatment of earlier authority:** *Solem* and *Parker* give enacted directions priority, informed by contemporary context and implementation, with lesser weight for later administration and population. Neither the public-domain restoration in *Hagen* nor the comprehensive surrender for guaranteed payment in *Yankton Sioux* has an equivalent here. *Mille Lacs* and *Herrera* reject statehood alone as extinguishing treaty use rights. *City of Sherrill* distinguishes reliance on local governance from the source of federal protection.
+
+##### Could Oklahoma prosecute a Seminole member for these offenses within the Creek Reservation?
+
+**Holding:** Under 18 U.S.C. §1151(a) land inside the retained boundary is Indian country despite patents. Section 1153 places covered major crimes committed there by an Indian within federal authority. Membership in the particular reservation tribe is unnecessary. Oklahoma lacks authority absent a separate congressional grant.
+
+**Proposition-level authority:** Justice Gorsuch’s Part IV, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** McGirt’s Seminole membership and the location of all three covered sexual offenses in the retained territory satisfy the relevant predicates. Territorial jurisdiction and the Enabling Act’s distribution of pending cases by governing law gave Oklahoma no continuing power over later crimes.
+
+**Limits and questions not reached:** Review of any other final judgment requires its own basis.
+
+**Operative remedy or transition:** Reverse the affirmance of denial of postconviction relief 7–2 on each count. For each count the state courts must apply the accepted status and location, decide on the record any remaining predicate genuinely in dispute and set aside each judgment the State lacked power to enter. Lawful federal prosecution remains available.
+
+**Treatment of earlier authority:** *Negonsott* applied the express Kansas grant of concurrent jurisdiction in §3243. No comparable Oklahoma grant governs these offenses.
+
+### The Creek Reservation, public rights-of-way and murder jurisdiction
+
+#### Sharp v. Murphy — reservation survival, the public road and Oklahoma’s authority
+
+**Docket or dockets:** No. 17-1107.
+**Decided:** July 9, 2020.
+
+For *Sharp v. Murphy*, No. 17-1107, July 9, 2020, see Federal Courts: Habeas and Collateral Review for the state merits decision, federal review and the writ.
+
+##### On independent review did the Creek Reservation survive after the 1866 cession?
+
+**Holding:** The defined Creek homeland under federal protection remained a reservation in the eastern territory preserved by the 1866 treaty. Changes to title, courts, government and land administration taken together disclosed no clear congressional decision to remove that territory.
+
+**Proposition-level authority:** Justice Breyer’s Part IV, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger. Gorsuch took no part.
+
+**Material application:** Article IV of the 1856 treaty protected against involuntary incorporation. Article III of the 1866 treaty ceded the west for payment and expressly preserved the east subject to treaty terms. The Curtis Act, Creek Agreement, Five Tribes legislation and statehood measures could operate fully within that boundary.
+
+**Treatment of earlier authority:** On the independent merits *Parker* applies *Solem*’s priority for enacted directions read in context without a required formula. Later practice cannot supply the missing choice and doubt preserves the boundary. *Hagen* involved restoration to the public domain and *Yankton Sioux* a surrender for guaranteed payment. Neither occurred here. *Herrera* rejects extinction by statehood alone. Neither *Parker* nor *Herrera* forms part of the 2005 benchmark.
+
+##### Is a public road within the reservation Indian country without federal control of the parcel?
+
+**Holding:** Section 1151(a) of Title 18 includes all land inside an Indian reservation under United States jurisdiction despite patents, expressly including rights-of-way. No separate federal ownership or direct supervision of the parcel is necessary.
+
+**Proposition-level authority:** Justice Breyer’s Part V, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** The state hearing placed the homicide on a public road in McIntosh County within the retained boundary. Conveyances and mineral ownership leave that location in Indian country.
+
+##### Did statehood confer authority to prosecute this murder?
+
+**Holding:** Section 1153 places murder by an Indian there within federal criminal jurisdiction. Territorial authority and the Enabling Act’s assignment of pending cases by governing law gave Oklahoma no continuing authority over this later crime.
+
+**Proposition-level authority:** Justice Breyer’s Part VI, joined by Stone-Zsela, Ginsburg, Sotomayor, Kagan and Kruger.
+
+**Material application:** Murphy and the victim were members of the Creek Nation and the murder occurred on its reservation.
+
+**Treatment of earlier authority:** *Negonsott* gives effect to §3243’s specific grant to Kansas. Congress made no comparable grant to Oklahoma here.
 
 ### Reservation cigarette-tax collection
 

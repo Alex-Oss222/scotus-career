@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## First Amendment
@@ -889,6 +889,115 @@ William Jack sought words and images opposing same-sex relationships. The three 
 
 **Limits and questions not reached:** The customers specified no image, inscription or design from which to decide a claim about particular content. *Hurley* continues to protect private composition and *FAIR* permits equal access where the provider’s own expression remains free.
 
+### Equal access and compelled authorship of wedding films
+
+#### Telescope Media Group v. Lucero — original expression and religious exercise
+
+**Docket or dockets:** Eighth Circuit No. 17-3352.
+**Decided:** June 18, 2020.
+
+For *Telescope Media Group v. Lucero*, Eighth Circuit No. 17-3352, June 18, 2020, see Federal Courts: Justiciability for review before enforcement and Federal Courts: Immunities and Remedies for interim protection.
+
+##### When does requiring a commissioned film interfere with the authors’ expression?
+
+**Holding:** Paid authors offering films to the public state a First and Fourteenth Amendment claim by alleging that the State requires them to compose an affirmative account that would materially alter their editorial choices. Examine who controls the work, what the authors contribute and what compliance would change. Neither the customer’s identity, the occasion nor creative skill alone proves compulsion.
+
+**Proposition-level authority:** Justice Roberts’s Parts II.A–B, unanimous.
+
+**Material application:** The filmmakers alleged they would script, frame, select, sequence, edit and publish the account. A demand for celebration could prescribe their narrative even before any customer specified content. Partial attribution to the couple and the right to disclaim agreement would leave the loss of editorial choice intact.
+
+**Limits and questions not reached:** On independent review under Rule 12(b)(6), the facts and reasonable inferences credited under *Iqbal* support review of the particular command. They do not justify every refusal of a same-sex wedding, including orders through third parties.
+
+**Treatment of earlier authority:** *Barnette* protects against forced affirmation, *Tornillo* protects editorial choice and *Hurley* protects composition without a single articulable message. *Dale* requires actual interference. *Masterpiece Cakeshop* requires a consistent comparison of the service offered and the content sought.
+
+##### What must Minnesota show if it prescribes celebration in the filmmakers’ narrative?
+
+**Holding:** Prescribing affirmative treatment in the authors’ original narrative requires narrow tailoring to a compelling interest. Even assuming compelling interests in access and dignity, Minnesota has not shown at dismissal why equal availability, consistent content restrictions and enforcement against status discrimination would require dictating celebration.
+
+**Proposition-level authority:** Justice Roberts’s Part II.D, joined by Chief Justice Stone-Zsela and Justices Thomas, Kagan, Kruger and Gorsuch.
+
+**Treatment of earlier authority:** *Reed* permits a finding of content selection without hostility. *National Institute of Family and Life Advocates* requires scrutiny of the fit between the prescribed message and the State’s objective.
+
+##### May the State insist on equal provision of the same service?
+
+**Holding:** Minnesota may require equal access to the offered service at equal quality when provision leaves the authors’ protected expression materially unchanged. This includes existing work and routine recording to that extent. Other commissions or another provider cannot supply equal access to this business.
+
+**Proposition-level authority:** Justice Roberts’s Part II.B, unanimous.
+
+**Independent alternative holding:** Even assuming the refusal conveys a view, requiring unchanged service within the State’s commercial authority imposes a permissible incidental burden. The substantial interest in access and preventing discriminatory rejection is independent of suppressing criticism. Equal provision burdens the refusal no more than essential to secure that opportunity.
+
+**Proposition-level authority for alternative holding:** Justice Roberts’s Part II.C, joined by all seven other Associate Justices.
+
+**Treatment of earlier authority:** *Rumsfeld v. FAIR* allows access consistent with the provider’s freedom to speak. Its independent ground under *O’Brien* covers the conduct of refusal and excludes a direct command to compose.
+
+##### Does combining the speech claim with religious exercise create an additional exemption?
+
+**Holding:** A religious motive does not enlarge speech protection or give a separate exemption from a genuinely neutral and generally applicable law. Religious targeting, hostile adjudication, discretionary exceptions producing unequal treatment or substantial exemptions for comparable secular harm independently require narrow tailoring to a compelling interest.
+
+**Proposition-level authority:** Justice Roberts’s Part III, unanimous.
+
+**Material application:** Minnesota Statutes §363A.11, subdivision 1(a)(1), requires equal public accommodations. Section 363A.17(3) separately excepts intentional contracting refusals or discriminatory contracting for a legitimate business purpose. Section 363A.26(3) covers nonprofit religious bodies and educational institutions they operate, supervise or control for goods or services directly related to solemnizing or celebrating a civil marriage contrary to their beliefs. Neither provision alone allows comparable secular denials under §363A.11.
+
+**Limits and questions not reached:** An independent challenge to administration or the operation of the exceptions was unpreserved. The individuals’ claims through their firm suffice.
+
+**Operative remedy or transition:** Restore dismissal of the combined religious-exercise count. The remaining dismissals outside the surviving speech claim stand.
+
+**Treatment of earlier authority:** *Smith* leaves accompanying rights to their own protection. *Lukumi* and *Masterpiece Cakeshop* require independent scrutiny of unequal treatment.
+
+### Wedding arrangements, equal provision and religious neutrality in civil enforcement
+
+#### Arlene’s Flowers, Inc. and Barronelle Stutzman v. Washington, et al. — the public and private judgments
+
+**Docket or dockets:** No. 19-333. Washington No. 91615-2.
+**Decided:** June 29, 2020.
+**Companion or consolidated matters:** *State v. Arlene’s Flowers, Inc.* covers the State’s enforcement action and Ingersoll and Freed’s private action.
+
+For *Arlene’s Flowers, Inc. and Barronelle Stutzman v. Washington, et al.*, No. 19-333, June 29, 2020, see Federal Courts for review of the continuing orders and abandonment of the selection claim.
+
+##### Does the categorical refusal of arranged flowers justify liability in both actions?
+
+**Holding:** Washington may require a florist to furnish the same ordinary arrangements, reproductions and delivery it offers others when provision would leave the florist’s expression materially unchanged. The admitted refusal reached those services, sustaining liability under the Law Against Discrimination and the resulting consumer-protection obligations.
+
+**Proposition-level authority:** Justice Kagan’s Part II.A, unanimous.
+
+**Independent alternative holding:** Even assuming the refusal communicates a view, equal provision of an unchanged service permissibly burdens that conduct. Washington acts within its commercial authority. Its important interest in access at this business and protection against discriminatory rejection is independent of suppressing criticism. Equal service burdens the refusal no more than necessary. A direct command to compose expression falls outside this ground.
+
+**Proposition-level authority for alternative holding:** Justice Kagan’s Part II.C, joined by all seven other Associate Justices.
+
+**Material application:** Even drawing reasonable inferences for the shop on summary judgment, the refusal before discussion of design extended to an employee reproducing a pictured arrangement by another designer. Prior sales, loose flowers and referral elsewhere left the lost opportunity intact.
+
+**Operative remedy or transition:** Affirm liability, monetary consequences and the duty of ordinary equal service against Stutzman and the corporation in both actions, unanimously.
+
+**Treatment of earlier authority:** *Hurley* protects even wordless composition. *Dale* requires material interference. *Rumsfeld v. FAIR* and *Telescope Media* separate access from compelled expression and apply *O’Brien* independently to the act of refusal. *Masterpiece Cakeshop* supplied no controlling answer on compelled creation.
+
+##### Must the service injunctions exclude every original design?
+
+**Holding:** Both orders stand in full as construed. The shop can choose content consistently across purchasers. Neither the occasion nor artistic judgment alone shows compelled authorship of a tribute. The orders prescribe no message or symbol and require neither attendance, participation nor personal affirmation.
+
+**Proposition-level authority:** Justice Kagan’s Part II.B, all except Justice Thomas, 8–1 in each action.
+
+**Limits and questions not reached:** An actual demand for a particular original expressive commission remains open.
+
+**Treatment of earlier authority:** *Telescope Media* recognizes that an undertaking may prescribe affirmative treatment before a customer specifies details. The orders here preserve editorial choice.
+
+##### Did the rule or its adjudication disfavor religious exercise?
+
+**Holding:** The neutral, generally applicable duty reaches this religiously motivated refusal. No individualized permission or comparable secular exception appears. Objective evidence that adjudicators counted an appeal to faith against the claimant would separately require narrow tailoring to a compelling interest. The courts applied the same measure of service and content and relied on the breadth of the refusal without disparaging faith.
+
+**Proposition-level authority:** Justice Kagan’s Part III, unanimous.
+
+**Treatment of earlier authority:** *Smith* governs the commercial duty. *Lukumi* and *Tenafly* require attention to targeting, comparable secular harm and actual permissions. *Masterpiece Cakeshop* requires impartial adjudication. Under *Telescope Media* an accompanying speech claim supplies no additional religious exemption.
+
+##### Does an executive advocate bear the same duty as the adjudicator?
+
+**Holding:** Executive targeting because of religion requires compelling justification and narrow tailoring even if the court acts neutrally. The attorney general as advocate could pursue the admitted refusal and criticize its effect without assuming the adjudicator’s duty of impartiality. The preserved objection shows no hostility warranting renewed proceedings.
+
+**Proposition-level authority:** Justice Kagan’s Part IV, unanimous.
+
+**Limits and questions not reached:** Proof, comparisons and remedy for selective civil enforcement remain open. A defect confined to the decision to sue would leave the independent private judgment intact.
+
+**Treatment of earlier authority:** *Lukumi* reaches executive targeting. *Armstrong* distinguishes criminal discovery from proof on federal charging decisions and does not revive the abandoned civil claim.
+
 ### Religiously selective animal-control laws
 
 #### Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, 508 U.S. 520 (1993)
@@ -1401,6 +1510,39 @@ Aguilar no longer supplies a categorical constitutional bar to the separately ad
 
 **Treatment of earlier authority:** *Discovery Network* supplies the comparison between the harms caused by favored and disfavored displays. The Court did not import its commercial-speech standard into this case.
 
+### Automated calls to collect federally backed debts
+
+#### Barr v. American Association of Political Consultants, Inc. — strict scrutiny and severance of the collection preference
+
+**Docket or dockets:** No. 19-631.
+**Decided:** July 6, 2020.
+
+For *Barr v. American Association of Political Consultants, Inc.*, No. 19-631, July 6, 2020, see Federal Courts: Justiciability for standing to challenge unequal calling restrictions.
+
+##### May private callers use otherwise prohibited means only for a federal debt collection message?
+
+**Holding:** Permission that changes when the same private caller changes the message from collecting a federally backed debt to political advocacy is content based. The First Amendment requires strict scrutiny. The Government failed to show that the 2015 exception to 47 U.S.C. §227(b)(1)(A)(iii) was narrowly tailored to a compelling interest.
+
+**Proposition-level authority:** Justice Roberts’s Part II, joined by Stone-Zsela, Thomas, Kruger and Gorsuch. Sotomayor supplied the sixth vote for invalidity without joining Part II.
+
+**Material application:** Absent an emergency purpose, the called party’s prior express consent or another lawful basis, §227 generally bars cellular calls made with an automatic telephone dialing system or an artificial or prerecorded voice. The amendment excepted calls made solely to collect debt owed to or guaranteed by the United States. Federal backing identifies the debt but the content of the call determines access. Even assuming compelling privacy and fiscal interests, collection can intrude equally. The sole-purpose limit did not explain why collectors needed preferential use of this medium or why consent or other methods would fall short.
+
+**Limits and questions not reached:** The separate challenge to regulatory exceptions was abandoned.
+
+**Treatment of earlier authority:** *Reed* applies when a message’s function controls permission even without hostility to a view. Under *Wollschlaeger* an existing relationship does not exempt direct limits on noncommercial speech from strict scrutiny.
+
+##### Does removing the exception cure the inequality without freeing the challengers to call?
+
+**Holding:** Section 608 of Title 47 preserves the independent 1991 cellular restriction, including its emergency and consent exceptions, and requires severance of the 2015 preference. Private collectors now need the same independently lawful basis as other callers. Ending the preference remedies unequal access.
+
+**Proposition-level authority:** Justice Roberts’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger. Ginsburg, Breyer and Kagan assumed invalidity for this purpose.
+
+**Material application:** Section 608 protects other provisions and applications even though §227 came later. The restriction operated independently for 24 years. The later collection objective left the underlying privacy rule in place. Exempting these challengers would create another preference.
+
+**Operative remedy or transition:** The Court affirmed vacatur of summary judgment for the Government 6–3 and severance and remand 7–2. The organizations receive no injunction authorizing otherwise prohibited calls.
+
+**Treatment of earlier authority:** *Murphy v. NCAA* preserves a workable remainder consistent with legislative design unless Congress evidently would reject it. Restoring coverage Congress enacted avoids creating new coverage by deleting a defining condition. *Brunetti* preserves independent requirements. Unlike *Espinoza*, federal law resolves separability here. *Morales-Santana* permits withdrawing an advantage to secure uniform treatment.
+
 ### Speech injunctions and remedial scope
 
 #### Madsen v. Women’s Health Center, Inc., 512 U.S. 753
@@ -1858,7 +2000,7 @@ For jurisdiction and the cross-motions in *Fratello v. Archdiocese of New York*,
 
 **Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
 
-**Current-force modification:** *Fratello* extends the ministerial defense to a lay principal whose documented delegation and exercise of religious leadership establish the office without commission or formal theological training. The sufficiency of the teacher’s duties here in isolation remains open.
+**Current-force modification:** *Fratello* extends the ministerial defense to a lay principal whose documented delegation and exercise of religious leadership establish the office without commission or formal theological training. *Our Lady of Guadalupe School* and *St. James School* establish that actual, sustained responsibility for teaching the faith can itself suffice even with a prescribed curriculum and without worship leadership. A court must still find genuine assignment and performance beyond incidental religious tasks.
 
 **Material application:** Perich studied for and received a commission, accepted the call, described her work as a ministry and claimed the minister’s housing allowance. She taught religion four days a week, led daily prayer and devotions and sometimes led chapel.
 
@@ -1866,7 +2008,7 @@ For jurisdiction and the cross-motions in *Fratello v. Archdiocese of New York*,
 
 **Treatment of earlier authority:** Kedroff v. St. Nicholas Cathedral protects the choice of ecclesiastical officials. Young v. Northern Illinois Conference recognized the ministerial-selection defense for an undisputed minister. The Court applies it here to a teacher whose ministerial role was contested.
 
-**Later-authority backlinks:** *Fratello v. Archdiocese of New York*, Second Circuit No. 16-1271, June 7, 2018, on responsibility for instruction in the faith and a school’s common religious life.
+**Later-authority backlinks:** *Fratello v. Archdiocese of New York*, Second Circuit No. 16-1271, June 7, 2018, on responsibility for instruction in the faith and a school’s common religious life. *Our Lady of Guadalupe School v. Morrissey-Berru* and *St. James School v. Biel*, Nos. 19-267 and 19-348, July 8, 2020, Parts I–III, combined religious responsibilities and entrusted teaching alone.
 
 ##### Whether a minister may recover for retaliation premised on the congregation’s removal of her from office
 
@@ -1879,6 +2021,48 @@ For jurisdiction and the cross-motions in *Fratello v. Archdiocese of New York*,
 **Operative remedy or transition:** Summary judgment for the congregation was restored on both dismissal-based retaliation claims. Backpay, front pay, compensatory and punitive damages, and attorney’s fees all depended on liability for the removal.
 
 **Treatment of earlier authority:** Young governs selection-dependent liability regardless of the relief requested. Employment Division v. Smith concerned neutral regulation of outward conduct and does not authorize civil review of the choice of a minister.
+
+### Entrusted classroom teaching and the ministerial defense
+
+#### Our Lady of Guadalupe School v. Morrissey-Berru and St. James School v. Biel
+
+**Docket or dockets:** Nos. 19-267 and 19-348.
+**Decided:** July 8, 2020.
+**Companion or consolidated matters:** No. 19-267 concerns two age claims at Our Lady. No. 19-348, *St. James School v. Biel*, concerns disability discrimination in nonrenewal. One opinion resolves both cases.
+
+##### What must a religious school establish to obtain summary judgment on the ministerial defense?
+
+**Holding:** The Free Exercise and Establishment Clauses protect the choice and retention of people whom a religious institution entrusts with responsibility for religious formation, leadership, worship or transmission of the faith and who actually exercise that responsibility. Under Rule 56 the school must establish assignment and performance beyond genuine dispute with reasonable inferences for the employee. A court may determine those facts without assessing beliefs. No title, call, particular preparation or share of time in worship is essential. Affiliation, mission statements and observance alone do not suffice.
+
+**Proposition-level authority:** Justice Roberts’s Part I, unanimous.
+
+**Limits and questions not reached:** The defense bars review of selection reasons and damages or reinstatement based on the choice even if secular evidence could establish pretext. An independently actionable secular wrong remains subject to ordinary law if adjudication requires no decision about doctrine, ministerial fitness or selection.
+
+**Treatment of earlier authority:** *Young* treats the protection as a merits defense within federal jurisdiction over substantial claims. *Hosanna-Tabor* treats office, preparation, self-description and work as contextual evidence. *Fratello* requires independent review of delegation and performance even where ultimate authority remains elsewhere.
+
+##### Did Our Lady establish the defense for demotion and nonrenewal?
+
+**Holding:** Undisputed performance of assigned teaching in the faith and direction of pupils’ common religious life protects the school’s choice on both demotion and renewal.
+
+**Proposition-level authority:** Justice Roberts’s Part II, unanimous.
+
+**Material application:** On her own account Morrissey-Berru taught religion, integrated Catholic teachings into other lessons, led daily prayer, planned the monthly liturgy and directed the Easter performance.
+
+**Limits and questions not reached:** The limitations issue on demotion lay outside the grant.
+
+**Operative remedy or transition:** In No. 19-267 reverse and remand 9–0 to restore summary judgment for Our Lady on both age claims.
+
+##### Can sustained responsibility for teaching a prescribed course in the faith suffice by itself?
+
+**Holding:** A genuine assignment to teach the school’s faith regularly, actually performed, can establish ministerial responsibility even when others prescribe the curriculum and the teacher neither directs other instructors nor leads worship.
+
+**Proposition-level authority:** Justice Roberts’s Part III, joined by Thomas, Breyer, Kagan, Kruger and Gorsuch.
+
+**Material application:** Giving the disputed handbook no weight, Biel personally taught Catholic religion for about half an hour four days a week. She joined student-led prayers and kept order at Mass. Her distinct responsibility for the course exceeded incidental religious content or assistance to another teacher. Liability for nonrenewal would review retention even accepting the alleged connection to a request for cancer treatment leave.
+
+**Operative remedy or transition:** In No. 19-348 reverse and remand 6–3 to restore summary judgment for St. James on the Americans with Disabilities Act claim.
+
+**Treatment of earlier authority:** *Hosanna-Tabor* left teaching alone open. The combination of responsibilities in *Fratello* remains sufficient without setting a minimum.
 
 ### Public-employee honoraria restrictions
 
@@ -2582,6 +2766,39 @@ The commerce and federalism holding is under Constitutional Structure, American 
 - **Alaska Airlines:** The Court applies independent operation and congressional intent in retaining (a) after invalidating (b).
 
 No earlier decision is overruled. The separate opinions' broader grounds do not independently alter controlling law.
+
+### Official control of replies on a privately hosted social media page
+
+#### Davison v. Randall — control of access and viewpoint discrimination
+
+**Docket or dockets:** Fourth Circuit Nos. 17-2002 and 17-2003.
+**Decided:** December 10, 2019.
+
+For standing after restoration of access in *Davison v. Randall*, Fourth Circuit Nos. 17-2002 and 17-2003, December 10, 2019, see Federal Courts: Justiciability.
+
+##### Did the county board chair act under color of state law when she blocked a constituent on Facebook?
+
+**Holding:** Under 42 U.S.C. §1983 an official acts under color of state law when she operates a channel for constituents in performing her duties and controls access in that capacity. A title alone is insufficient. Personal creation of the account, private ownership of the service and lack of authorization for the particular abuse do not defeat attribution.
+
+**Proposition-level authority:** Part II of Justice Kruger’s opinion, joined by all except Thomas.
+
+**Material application:** Randall kept separate personal and campaign accounts, shared control of the chair’s page with her chief of staff, posted County notices there and directed constituents there for communications subject to public disclosure. She exercised that official control when she used a blocking tool also available to private users.
+
+**Treatment of earlier authority:** *Lugar* requires fair attribution of the particular act and *West* looks to the function performed. *Brentwood* recognizes official operation despite private form. *Halleck* governs entrusted power over access. The chair exercised the power directly.
+
+##### Could the chair exclude Davison’s Virginia SGP Page because it alleged corruption by local officials?
+
+**Holding:** The replies the chair deliberately invited formed a public forum limited to County affairs. The First Amendment, applicable through the Fourteenth, barred excluding an eligible speaker for his viewpoint. The chair could select her own announcements, lawfully change the invitation and enforce reasonable, viewpoint-neutral limits consistent with the forum’s purpose.
+
+**Proposition-level authority:** Part III of Justice Kruger’s opinion, joined by all except Thomas.
+
+**Material application:** Constituents spoke under their own identities and the invitation expressly welcomed criticism. The trial court found that Randall excluded Davison for alleging conflicts of interest among School Board members. Uncertainty about truth and the loss of the precise wording established neither defamation nor breach of a neutral misconduct rule.
+
+**Limits and questions not reached:** The grant excluded the separate deletion of the discussion. The decision does not classify Facebook itself.
+
+**Operative remedy or transition:** The Court affirmed the First Amendment declaration against Randall individually, 8–1. The injunction denial, due process and state-law dispositions, official-capacity dismissal and refusal to add a County claim stand.
+
+**Treatment of earlier authority:** *Cornelius* identifies the forum by the opportunity sought, here the chance to reply. *Packingham* separates government restraints online from the status of the host. *Summum* protects government selection of adopted messages and *Walker* looks to authorship and attribution despite veto power. *Perry* and *Lamb’s Chapel* forbid viewpoint discrimination within an admitted subject even in a nonpublic forum.
 
 ### Attribution of exclusions from public-access cable channels
 
@@ -4453,6 +4670,47 @@ Affirmed, 6–3. Supporting: Stone-Zsela, O'Connor, Scalia, Kennedy, Thomas and 
 
 For the other questions in Marcus v. Iowa Public Television, decided 1999-01-13, at the dockets stated above, see Federal Courts.
 
+### An atheist group’s identifying notice in paid bus advertising
+
+#### Northeastern Pennsylvania Freethought Society v. County of Lackawanna Transit System, 938 F.3d 424 (judgment below)
+
+**Docket or dockets:** Third Circuit No. 18-2743.
+**Decided:** July 6, 2020.
+
+##### May a group seek prospective protection for a rejected advertisement after the operator accepts an edited version?
+
+**Holding:** A public transit operator acts under governmental authority in applying its own admission policy to paid private advertising. A group still seeking to run its original notice may seek prospective relief under 42 U.S.C. §1983 when the continuing policy bars that message despite acceptance of another.
+
+**Proposition-level authority:** Justice Kruger’s Part I, unanimous.
+
+**Material application:** The County of Lackawanna Transit System (COLTS) controls admission and continues to enforce its 2013 policy. The Society supplies the message and directs riders to its own website. The Court reviews historical findings for clear error and the constitutional application independently.
+
+**Treatment of earlier authority:** *Davison* requires a real risk of renewed exclusion and distinguishes access control from authorship. *Cornelius* identifies the opportunity as paid bus space. *Mech* involved the government’s own acknowledgment of its selected partner.
+
+##### Could COLTS exclude the Society’s identification of its members as atheists even in a nonpublic forum?
+
+**Holding:** The First Amendment, applied through the Fourteenth, bars an operator admitting private organizational identification and outreach from conditioning access on concealment of a religious or atheist outlook. Exclusion of both belief and unbelief still discriminates by viewpoint within the admitted use, regardless of motive.
+
+**Proposition-level authority:** Justice Kruger’s Part II, unanimous.
+
+**Independent alternative holding:** Even assuming viewpoint neutrality, the exclusion was unreasonable because the distinction between the two notices bore no reasonable relation on this evidence to safety, ridership or revenue. Preventive action requires a connection to the forum’s purposes even when the line is easy to administer. The operator need neither await disorder nor use the least restrictive means.
+
+**Proposition-level authority for alternative holding:** Justice Kruger’s Part III, unanimous.
+
+**Material application:** COLTS accepted the name and website upon deletion of “Atheists.” That word identified the group’s outlook without inviting theological discussion on the bus. The record documented no debates over COLTS advertising or comparable disorder from earlier religious ads. Incidents elsewhere and concern about controversy supplied no reason to expect this identification to disrupt service or deter riders.
+
+**Limits and questions not reached:** Both grounds apply even assuming a nonpublic forum. The Court leaves facial validity unresolved because other messages may raise subjects beyond organizational identification.
+
+**Treatment of earlier authority:** *Lamb’s Chapel* protects perspectives within an admitted subject and *Bronx Household* looks to actual uses. *Tam* and *Brunetti* foreclose reliance on alternative speech or outlets to excuse viewpoint discrimination. *Mansky* permits workable precautions tied to actual uses and requires comparison of realistic burdens with legitimate applications for facial relief.
+
+##### What protection does the Society receive against renewed exclusion?
+
+**Holding:** The continuing loss of access in the Society’s own words cannot be remedied with damages. The loss outweighs the demonstrated operational concerns and equal access serves the public interest. Relief extends to the Society’s proposal and materially equivalent identifying notices.
+
+**Proposition-level authority:** Justice Kruger’s Part IV, unanimous.
+
+**Operative remedy or transition:** The Court affirmed 9–0 the reversal of judgment for COLTS. The District Court must enter the declaration and specify under Rule 65(d) a permanent injunction against applying the religious advertising ban to these notices, preserving reasonable viewpoint-neutral conditions on space, payment, format and safe operation.
+
 ### Speech-selected access to government records
 
 #### Los Angeles Police Department v. United Reporting Publishing Corp., 528 U.S. 32 (1999)
@@ -5524,6 +5782,41 @@ See also [the prohibited course and fault as to its consequences](../HOLDINGS.md
 
 **Treatment of earlier authority:** *Stevens* precludes creating an exclusion by weighing harms. Explicitness alone satisfies neither *Miller* on obscenity nor *Ferber* on exploitation in production. *Bartnicki* protected a lawful recipient uninvolved in interception who disclosed a public matter and reserved intimate information. *Alvarez* supplies strict scrutiny for direct suppression by content.
 
+### Stalking by communications and facial overbreadth of the distress alternatives
+
+#### Ackell v. United States — communications, content and overbreadth
+
+**Docket or dockets:** First Circuit No. 17-1784.
+**Decided:** February 24, 2020.
+
+For the course, purpose and three distress alternatives under the 2013 version of 18 U.S.C. §2261A(2)(B) in *Ackell v. United States*, First Circuit No. 17-1784, February 24, 2020, see Criminal Procedure.
+
+##### When may communications constitute stalking, and when does a restriction turn on content?
+
+**Holding:** The Government must identify an actual or attempted invasion of security, privacy or freedom from targeted unwanted pursuit that the law may regulate independently of the stalking prohibition. Words alone can accomplish that wrong even if individual acts are lawful. Repetition and distress at a message alone cannot. Inspecting words to identify a demand or prove purpose need not regulate content. Liability based on a protected idea or communicative function requires a compelling interest, narrow tailoring and a showing that materially less restrictive means are inadequate.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** Repeated demands backed by threatened exposure of intimate material after resistance illustrate coercion. Consent to private exchange does not authorize dissemination. Publication itself requires separate constitutional scrutiny.
+
+**Limits and questions not reached:** Threatened exposure differs from threatened violence. A prosecution relying on a true threat must separately establish attribution, a contextually serious threat of unlawful violence against an identifiable target and personal fault about that meaning under *Taupier v. Connecticut*. Expected distress cannot substitute.
+
+**Treatment of earlier authority:** *Reed* distinguishes inspection from classification by message or function. *Snyder* separates intrusion from hurt at a message. *Marquan M.* requires strict scrutiny even for deliberately hurtful protected speech punished for its content. *Osinger* sustained particular disclosures during stalking because lesser measures could not prevent irretrievable loss of sexual privacy.
+
+##### Must an overbreadth challenger identify prior prosecutions, and do the preventive alternatives make the statute facially invalid?
+
+**Holding:** A challenger may invoke others’ rights and show realistic applications from the text and ordinary operation of the law without examples of prosecutions. On independent review, protected applications of §2261A(2)(B) as construed are insubstantial relative to its lawful reach, including attempts to cause substantial distress and courses reasonably expected to cause it.
+
+**Proposition-level authority:** Part III of Chief Justice Stone-Zsela’s unanimous opinion.
+
+**Material application:** Criticism, reporting and satire alone lack the independent intrusion even when malicious, repeated and likely to cause substantial distress. The provision reaches unsuccessful coercion, intrusive surveillance, impersonation invading privacy and persistent unwanted pursuit meeting all its conditions.
+
+**Limits and questions not reached:** Particular restrictions on protected expression remain open to challenge. Ackell asserted no such protection for his own actions.
+
+**Operative remedy or transition:** The Court affirmed rejection of the facial challenge without severance. The conviction and 33-month sentence stand.
+
+**Treatment of earlier authority:** *Virginia v. Hicks* excludes speculation from the comparison. *Stevens* bars reliance on promises of restraint. Here the terms describing purposeful stalking supply the limit that was missing in *Marquan M.* Unlike *Packingham*, the provision leaves ordinary access to online services lawful.
+
 ### Compelled advertising in an independent market
 
 #### United States v. United Foods, Inc.
@@ -5658,6 +5951,8 @@ See [injury from exclusion and the effect of the Governor’s directive](../HOLD
 
 **Proposition-level authority:** Part III of Justice Thomas’s opinion, unanimous in both cases.
 
+**Current-force modification:** *Espinoza* distinguishes evenhanded cessation from termination triggered by religious eligibility. Ending a program for everyone because an affiliated school might receive payment even for verifiably separate secular work requires narrow tailoring to a compelling interest. A State may still end assistance evenhandedly.
+
 **Material application:** Neither the stipulated worship use nor the preservation label resolves each project. Some applications sought to sustain services. Separate invoices cannot divide inseparable costs. Matching, condition, education and tourism requirements bear on actual access. Public access, easements, inspection and accounting can verify secular use but cannot make a devotional purchase secular.
 
 **Limits and questions not reached:** The State may change or end the program evenhandedly. Equal consideration guarantees no award. The grant did not reach an independent Establishment Clause claim.
@@ -5666,7 +5961,48 @@ See [injury from exclusion and the effect of the Governor’s directive](../HOLD
 
 **Treatment of earlier authority:** Under *Trinity Lutheran*, ordinary controls can suffice without separate incorporation or a universal audit.
 
+**Later-authority backlinks:** *Espinoza v. Montana Department of Revenue*, No. 18-1195, June 30, 2020, Parts II and IV, termination of a benefit and preservation of lawful uses.
+
 For *Freedom From Religion Foundation v. Morris County Board of Chosen Freeholders*, Nos. 18-364 and 18-365, June 24, 2019, see Federal Courts for review of the federal defense and each group’s stake.
+
+### Religious affiliation, restricted tuition payments and severability of a scholarship credit
+
+#### Espinoza v. Montana Department of Revenue — equal eligibility and limits on financing
+
+**Docket or dockets:** No. 18-1195.
+**Decided:** June 30, 2020.
+
+For *Espinoza v. Montana Department of Revenue*, No. 18-1195, June 30, 2020, see Federal Courts: Justiciability for the parents’ injury and review of the judgment eliminating the credit.
+
+##### May a State end a generally available benefit because religious schools are eligible?
+
+**Holding:** A State may end assistance evenhandedly. If it terminates a program because religious affiliation alone disqualifies even a verifiable secular expenditure, it must show narrow tailoring to a compelling interest. Montana’s application of Article X, §6 failed that requirement under the Free Exercise Clause despite the eventual loss to all families.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, unanimous.
+
+**Material application:** Even assuming a compelling interest in avoiding public support of devotion, the prevalence of religious providers and absence of a statutory distinction by affiliation did not establish what every award financed or preclude verification of lawful uses. An applicant must show ordinary eligibility and, for a claimed secular payment, a genuinely separate secular function, verifiable attributable costs and enforceable restrictions with which actual spending complies. The State may reject an unsupported request without proving unconstitutional financing.
+
+**Treatment of earlier authority:** *Lukumi* requires strict scrutiny. *Columbia Union College*, *Trinity Lutheran* and *Morris County* protect an opportunity to demonstrate restricted secular use. *Locke* permits withholding a scholarship for a devotional degree preparing a minister while eligibility continues for religious institutions, religious students, individual theology courses and secular studies.
+
+##### What tuition payments must a State exclude even when families select the school?
+
+**Holding:** The Establishment Clause bars a restricted public tuition purchase of instruction inseparable from religious formation despite parental choice, neutral eligibility and alternative schools. A party asserting that constitutional bar must prove actual or sufficiently demonstrated prospective public financing and the forbidden use for the providers and payments to be restricted.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by all except Thomas.
+
+**Material application:** The donation displaces tax due dollar for dollar up to $150. The donor cannot designate a student or school. The scholarship organization pays the school chosen by the family. Trace control over educational uses, payment restrictions and instruction actually bought. Affiliation, enrollment, possible diversion and incidental savings cannot establish a prohibited purchase. Accounts can document a genuine separation but cannot separate integrated teaching.
+
+**Treatment of earlier authority:** *Winn* requires proof beyond allegations. *Zelman* preserves independently controlled private benefits while limiting restricted tuition purchases. *Agostini* permits separate secular instruction on religious premises. *Mitchell* requires inquiry into actual use and preservation of lawful applications.
+
+##### Which applications of the credit can remain in effect?
+
+**Holding:** Montana must determine under state law and Senate Bill 410’s severability provision whether lawful uses can operate independently as enacted once prohibited purchases are excluded. A supported finding of legal or practical dependence can justify wider cessation. Severability authorizes neither a different reimbursement system nor a new appropriation.
+
+**Proposition-level authority:** Justice Sotomayor’s Part IV, unanimous.
+
+**Operative remedy or transition:** Vacate statewide invalidation and severance of Mont. Code Ann. §15-30-3111 and remand. The Department’s lack of authority to exclude schools controlled in whole or part by religious organizations under Rule 1 remains settled. Retain established facts and obtain findings only for material gaps in control, instruction, separable costs and lawful safeguards. Promptly prevent demonstrated prohibited financing at the proved scope and preserve equal consideration for independently workable lawful applications.
+
+**Treatment of earlier authority:** *Morris County* protects equal consideration while allowing genuine evenhanded cessation. *Zelman* confines relief to proved violations subject to lawful severability.
 
 ### Official religious assurances in science instruction
 
@@ -6651,6 +6987,57 @@ For Commack’s bounded decree, March 24, 2003, with no Supreme Court docket sup
 
 For the injunction's operative coverage and asset-restraint disposition in Planned Parenthood v. American Coalition of Life Activists, December 10, 2002, reviewing 290 F.3d 1058, see Federal Courts: Immunities and Remedies — Relief for adjudicated threats and limits of asset security.
 
+### Criminal threats conveyed by private email and proof of the sender’s awareness
+
+#### Taupier v. Connecticut
+
+**Docket or dockets:** SC 19950, Supreme Court of Connecticut.
+**Decided:** January 14, 2020.
+
+##### What must the State prove about the meaning of a criminal threat conveyed to third persons?
+
+**Holding:** The State must prove beyond a reasonable doubt that expression attributable to the defendant, reasonably understood in context, conveyed a serious threat of unlawful violence against an identifiable target. The First Amendment requires neither personal delivery to the target, a desire to cause terror, nor intent or ability to carry out the violence. Appellate courts independently examine the constitutional character of the expression and the material state of mind while respecting trial findings on credibility.
+
+**Proposition-level authority:** Part I of Justice Roberts’s opinion, unanimous.
+
+**Material application:** In a private email about his pending family case Taupier himself connected particular violence to Judge Bozzuto and represented that he possessed a firearm. The circumstances known to the recipients supported a serious threat despite his claim of venting. Neither judicial office nor later precautions determined the meaning.
+
+**Treatment of earlier authority:** *Wisconsin v. Mitchell* leaves state-law construction to the state court and federal constitutional effect to independent review. *Watts* distinguishes exaggeration from a threat. *Planned Parenthood v. American Coalition of Life Activists* requires attribution, contextual meaning and independent examination. *Virginia v. Black* requires proof of the particular communication’s threatening import.
+
+##### May a reply unknown to the target prove awareness when the first email was sent?
+
+**Holding:** The First Amendment permits use of a later communication when the exchange supports a reasonable inference about the sender’s earlier state of mind. What an audience did not know cannot establish what the original message conveyed to that audience. The State retains the burden of proof beyond a reasonable doubt.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, unanimous.
+
+**Material application:** Taupier’s escalation in direct response to a recipient’s objection could corroborate prior awareness. It could not establish awareness by itself because the objection might first have alerted or angered him. The judge did not know of the reply. Later discovery of actual firearm possession added nothing to the recipients’ original understanding.
+
+**Limits and questions not reached:** State admissibility questions were outside the grant. The state court’s separate finding of harmless error concerning the later possession evidence stands.
+
+**Treatment of earlier authority:** *Dawson v. Delaware* requires relevance to a material issue. *Mitchell* permits relevant expression to prove mental state.
+
+##### Can reasonable foreseeability alone establish fault as to threatening meaning?
+
+**Holding:** The First Amendment requires proof beyond a reasonable doubt that the speaker personally appreciated at least a substantial risk that the communication would reasonably be understood as a serious threat. Neither a reasonable speaker’s foresight, a listener’s fear nor the speaker’s hostility alone establishes that awareness.
+
+**Proposition-level authority:** Part III of Justice Roberts’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch. All eight agree on this necessary condition.
+
+**Treatment of earlier authority:** *American Coalition of Life Activists* and *Elonis v. United States* distinguish threatening meaning from personal fault. The former’s purpose-or-knowledge rule continues to govern its civil public-expression claim. *Elonis* retains its statutory construction of 18 U.S.C. §875(c) and leaves statutory recklessness unresolved.
+
+##### Did Connecticut prove sufficient fault without proving purpose to convey a threat or knowledge of how it would be received?
+
+**Holding:** For a serious threat knowingly sent with its ordinary meaning understood, conscious disregard of a substantial and unjustifiable risk that it would reasonably be understood as a serious threat suffices as to threatening meaning. The State need not additionally establish purpose to convey that threat or knowledge of its reception. Higher statutory requirements remain enforceable.
+
+**Proposition-level authority:** Part IV of Justice Roberts’s opinion, joined by Stone-Zsela, Thomas, Kagan and Kruger. These five directly agree on sufficiency beyond a reasonable doubt on the combined findings.
+
+**Material application:** Connecticut separately required conscious disregard of the risk of causing terror, including the risk that the email would reach the judge. Under Conn. Gen. Stat. §§53a-62(a)(3), 53a-61aa(a)(3) and 53a-3(13), the prosecution charged a threat of violent crime with a representation of firearm possession. Disregard of a substantial and unjustifiable risk had to depart grossly from reasonable conduct. The trial judge found actual disregard both as to meaning and as to relay and terror. The original exchange supported those findings independently of the reply.
+
+**Limits and questions not reached:** No general minimum beyond Part III commands a majority. For messages knowingly sent with ordinary meaning understood, Roberts, Stone-Zsela, Kagan and Kruger would require conscious disregard, permitting conviction in a subset of cases satisfying Thomas’s ground of knowing transmission with understanding of ordinary meaning. That overlap already has five direct votes. Outside it, awareness of a risk about reception and understanding ordinary meaning do not necessarily imply each other. *Marks* thus supplies no broader rule. The four votes for Part V and the objections of those opposing affirmance cannot establish a further ground for conviction.
+
+**Material judgment:** The five joining Part IV affirmed the convictions for first-degree threatening, two counts of disorderly conduct and second-degree breach of the peace, each 5–4 on fault. All nine upheld the finding of serious meaning wherever material to those counts and rejected the objection to the reply on each count.
+
+**Treatment of earlier authority:** Parts III and IV answer the constitutional questions reserved in *Black* and *Elonis* only to the extent of the necessary and sufficient showings above. Virginia’s express intent requirement in *Black* continues to govern that offense.
+
 ### Copyright duration burdens and continuing speech safeguards
 
 #### Eldred v. Ashcroft, 537 U.S. 186
@@ -6778,6 +7165,8 @@ For Center for Reproductive Law and Policy v. Bush, June 16, 2003, Second Circui
 
 **Proposition-level authority:** Kennedy's opinion, joined by Stevens, Souter, Ginsburg and Breyer: five direct joins to the merits rule and mandate. Stone-Zsela supports setting aside dismissal on a different rule and remedy, without joining this holding.
 
+**Current-force modification:** *Alliance* extends the protection of independent domestic collaboration to a pledge imposed on a separate foreign recipient. Permanent relief requires proof of coverage, actual expression through the component or with a willing partner, actual or credibly threatened compulsion, material distortion or effective suppression of that speech and a continuing equitable need. Corporate control alone is insufficient.
+
 **Material application:** These terms govern the condition whose application must be proved on remand:
 
 - The organizational rule governs foreign nongovernmental organizations receiving family-planning assistance and their covered activity in USAID-recipient countries during the award. It reaches independent resources and financial support to other foreign organizations conducting the prohibited activities. Foreign organizations are those not organized under the laws of a State, the District of Columbia or Puerto Rico. Domestic recipients bear pass-through certification, monitoring and assistance conditions, rather than the same direct ban on their own independent advocacy. Restoration applies to new awards and additions of new funding under existing awards.
@@ -6794,6 +7183,8 @@ For Center for Reproductive Law and Policy v. Bush, June 16, 2003, Second Circui
 **Operative remedy or transition:** Reverse the speech dismissal and remand for proof of relationships, actual clause coverage, causal injury and prospective need, followed by fitted declaratory or prospective relief against responsible implementing officials under ordinary remedial requirements. Helms’s fund-use limit and independently lawful conditions remain; no personal order against the President is required.
 
 **Treatment of earlier authority:** Rust and Regan retain lawful funded-program definition and subsidy choice. Velazquez is extended to the actual independent privately financed collaboration. Rosenberger and Southworth separate private expression from government speech. Finley's selective, nonconclusive arts criteria do not authorize this categorical viewpoint disability. Planned Parenthood Federation v. USAID is disapproved insofar as categorical subsidy reasoning forecloses this claim.
+
+**Later-authority backlinks:** *Agency for International Development v. Alliance for Open Society International, Inc.*, No. 19-177, June 29, 2020, Parts II and III, a compelled declaration through a foreign recipient.
 
 ### Organizational policy pledges in federal HIV-prevention grants
 
@@ -6813,6 +7204,35 @@ For Center for Reproductive Law and Policy v. Bush, June 16, 2003, Second Circui
 **Operative remedy or transition:** The threatened loss of independent speech during the pending claims and the injunction’s limited reach warranted interim protection. The Second Circuit’s preliminary injunction is affirmed for the domestic respondents and their covered member organizations while their claims proceed. Officials must assess eligibility under the remaining grant terms and may not withhold otherwise available funds for refusal to pledge.
 
 **Treatment of earlier authority:** Rust permits conditions defining federally funded work. Velazquez and Center for Reproductive Law and Policy v. Bush protect independent private speech and collaboration outside it. Unlike the closed underlying claim in Suehs, the respondents have pending claims that interim relief can protect.
+
+### Compelled declarations by foreign partners of domestic aid organizations
+
+#### Agency for International Development v. Alliance for Open Society International, Inc. — protection of independent speech
+
+**Docket or dockets:** No. 19-177.
+**Decided:** June 29, 2020.
+
+For *Agency for International Development v. Alliance for Open Society International, Inc.*, No. 19-177, June 29, 2020, see Federal Courts: Justiciability for the American organizations’ own injury from the threat to their communications.
+
+##### Can control alone extend a domestic injunction to a foreign affiliate?
+
+**Holding:** Corporate control alone cannot justify protecting a legally separate foreign recipient from 22 U.S.C. §7631(f) on the strength of an American organization’s rights. The same limit governs exemptions in solicitations and guidance. Shared aims or possible attribution alone cannot establish compelled domestic speech. A control definition may satisfy Rule 65(d) as notice yet exceed the injury proved.
+
+**Proposition-level authority:** Justice Sotomayor’s Part II, all eight participating Justices. Kagan took no part.
+
+**Limits and questions not reached:** Section 7631(f) requires the recipient to adopt an explicit policy opposing prostitution and sex trafficking. It exempts the Global Fund to Fight AIDS, Tuberculosis and Malaria, the World Health Organization, the International AIDS Vaccine Initiative and United Nations agencies. Foreign recipients’ own constitutional rights remain undecided. Section 7631(e) separately bars spending these funds to promote or advocate legalization or practice of prostitution or sex trafficking while preserving palliative care, treatment, pharmaceutical prophylaxis after exposure and necessary drugs and supplies, including test kits, condoms and proven effective microbicides. Other lawful grant, use and accounting terms remain operative.
+
+##### What must a domestic claimant show for permanent protection of its own speech through a foreign organization?
+
+**Holding:** The Government may not use a pledge imposed on a separate recipient to compel, materially distort or effectively disable a domestic organization’s own protected expression outside the funded program. The claimant must establish coverage by the condition, actual speech through the component or jointly with a willing partner, interference caused or credibly threatened by enforcement and continuing need for prospective protection under ordinary equitable principles.
+
+**Proposition-level authority:** Justice Sotomayor’s Part III, joined by Stone-Zsela, Ginsburg, Breyer and Kruger. Kagan took no part.
+
+**Material application:** Examine who shapes and delivers the message, public identity, operational dependence, local reasons for separate incorporation and practical alternatives. A disclaimer altering the message or severance destroying the collaboration cannot preserve the speech. The domestic organization need neither sign nor await a contradictory declaration. Common network evidence may suffice. Review historical findings for clear error, constitutional sufficiency independently and permanent relief for abuse of discretion.
+
+**Operative remedy or transition:** Remand through the Second Circuit, 5–3, to clarify the restraint and conform the exemption in solicitations and guidance. Resolve genuine disputes over additional relationships under Part III, using existing written evidence where sufficient. Preserve domestic protection, including domestic affiliates and notice. Existing protection and notice for closely identified foreign components remain in place by equal division, 4–4, without precedent on the sufficiency of proof for any network.
+
+**Treatment of earlier authority:** *Rust* permits definition of the funded work. *Alliance* (2013) protects domestic recipients from compulsory profession of the policy. The protection of independent collaboration in *Center for Reproductive Law and Policy v. Bush* extends to material interference through a foreign partner’s compelled declaration.
 
 ### Graduate thesis certification and actual unconstitutional causation
 
@@ -7421,6 +7841,38 @@ See also [notice, interim protection and further proceedings](../HOLDINGS.md#lit
 
 **Treatment of earlier authority:** *Holt* directs attention to the precise conduct required. *Hobby Lobby* preserves both the inquiry into the claimant’s own exercise and effective access for actual beneficiaries. Its preliminary justification ruling concerning other employers did not decide these nonprofits’ obligations. *Gonzales v. O Centro* requires individualized proof.
 
+### Religious burdens and plan-specific alternatives to contraceptive coverage
+
+#### Little Sisters of the Poor Saints Peter and Paul Home v. Pennsylvania and Trump v. Pennsylvania — religious burdens and proof of substitute coverage
+
+**Docket or dockets:** Nos. 19-431 and 19-454.
+**Decided:** July 8, 2020.
+**Companion or consolidated matters:** The Sisters in No. 19-431 challenged the restraint on the religious exemption. The federal defendants in *Trump v. Pennsylvania*, No. 19-454, challenged the same injunction as to both religious and moral exemptions.
+
+For *Little Sisters of the Poor Saints Peter and Paul Home v. Pennsylvania and Trump v. Pennsylvania*, Nos. 19-431 and 19-454, July 8, 2020, see Federal Courts: Justiciability for intervention and threatened state expense and Administrative Law for authority, procedure and dissolution of preliminary relief.
+
+##### Does the Religious Freedom Restoration Act itself require the exemptions?
+
+**Holding:** Agencies must consider substantial interference with the claimant’s own sincere religious exercise. Once established, the Government must justify applying that burden to that claimant as the least restrictive means of serving a compelling interest. Individual relief may follow from failed justification. The Act supplies no independent authority for nonreligious moral objections. This record does not show that it requires the full religious exemption.
+
+**Proposition-level authority:** Justice Thomas’s Part III.A, unanimous.
+
+**Material application:** Accept sincere beliefs about complicity but identify the actual obligation. Arranging coverage, giving notice, designating an administrator and a beneficiary’s independent use differ. A substitute must lawfully maintain equally effective, continuous, cost-free access for affected employees and dependents. Optional accommodation alone cannot assure it.
+
+**Limits and questions not reached:** The challenge to the rules did not decide individual claims or the eligibility of ordinary commercial corporations to assert religious exercise.
+
+**Treatment of earlier authority:** *Hobby Lobby* distinguished substantial pressure under serious penalties from justification, which the Government established there on preliminary evidence assuming eligibility and sincerity. *Zubik* requires scrutiny of the act required and its actual consequences.
+
+##### Who bears uncertainty over whether an alternative works for the particular plan?
+
+**Holding:** After proof of substantial burden, the Government bears production and persuasion on justification. Evenly balanced evidence defeats its showing even at the preliminary stage. Feasibility depends on actual legal and financial arrangements.
+
+**Proposition-level authority:** Justice Thomas’s Part III.B, all eight Associate Justices.
+
+**Material application:** Separate payments in insured plans depend on enrollment, delivery and financing. Self-funded plans lack that insurer. Notice can designate an administrator where federal law so provides. The Government lacks comparable authority over an unwilling administrator of an exempt church plan. Financing and power to compel payment each require support.
+
+**Treatment of earlier authority:** *O Centro* allocates the burden of justification. *Zubik* requires plan-specific proof of a lawful alternative.
+
 ### Intentional intimidating cross burning and contextual proof
 
 #### Virginia v. Black, 538 U.S. 343
@@ -7434,9 +7886,13 @@ See also [notice, interim protection and further proceedings](../HOLDINGS.md#lit
 
 **Proposition-level authority:** O'Connor's Court opinion, Parts I, II and IV, is directly joined by Stone-Zsela, Stevens, Scalia and Breyer; five direct votes. Thomas supports the confined permission on distinct conduct and alternative First Amendment grounds.
 
+**Current-force modification:** *Taupier v. Connecticut* partially resolves the reservation for criminal threats without Virginia’s express intent element. Objective foreseeability is insufficient. The speaker must personally appreciate at least a substantial risk that the communication would reasonably be understood as a serious threat. For a serious threat knowingly sent with its ordinary meaning understood, conscious disregard of a substantial and unjustifiable risk of that understanding suffices. Virginia’s statutory intent requirement stands.
+
 **Limits and questions not reached:** The symbol's history does not establish meaning or intent in each case. Political, religious or hostile ideological expression remains outside the offense unless the actual serious threat and intent are proved in context. The minimum culpability for criminal statutes lacking Virginia's express intent element is outside the grant.
 
 **Treatment of earlier authority:** R. A. V. retains substantial-overbreadth doctrine; Black resolves its reserved content-selection question only for this defined viewpoint-independent method of intentional intimidation, selected for a reason bearing directly on why true threats may be proscribed. American Life League distinguishes harmful conduct from advocacy. ACLA supplies contextual threatening meaning and attribution, while its civil purpose-or-knowledge rule remains distinct from Virginia's express criminal intent requirement.
+
+**Later-authority backlinks:** *Taupier v. Connecticut*, SC 19950 below, January 14, 2020, Parts III and IV, criminal fault concerning threatening meaning.
 
 ##### The constitutional ambiguity in Black’s by-itself instruction
 
@@ -8898,6 +9354,27 @@ See also [personal standing after a challenged legislative district assignment (
 
 For *Rucho v. Common Cause*, No. 18-422, and *Lamone v. Benisek*, No. 18-726, June 27, 2019, see Federal Courts: Justiciability for direct review and each voter’s standing, Election Law for North Carolina’s equal protection and Article I claims, and Federal Courts: Immunities and Remedies for replacement lines and election timing.
 
+### Political organizing across the Cincinnati district line
+
+#### Ohio A. Philip Randolph Institute v. Householder — retaliation
+
+**Docket or dockets:** Nos. 19-70 and 19-110, from No. 1:18-cv-00357 below.
+**Decided:** November 25, 2019.
+
+##### Does the impairment of an electoral opportunity itself establish retaliation for political work?
+
+**Holding:** A claimant must prove by a preponderance protected political activity or affiliation, a district assignment materially interfering with its exercise or capable of deterring a person of ordinary firmness, and that activity or affiliation as a substantial or motivating factor in imposing the burden. Ohio defeats the claim by proving by a preponderance that independent lawful reasons would have produced the same assignment absent the protected activity or affiliation.
+
+**Proposition-level authority:** Justice Ginsburg’s Part IX, unanimous in both appeals.
+
+**Material application:** An assignment may itself penalize organizing even if the work continues. Knowledge of preferences or an effort to weaken electoral strength alone cannot establish retaliation. The work the local political organization HCYD undertook to overcome the Cincinnati division requires findings on the particular penalty, its cause and Ohio’s defense.
+
+**Operative remedy or transition:** Vacate the statewide declaration. Where standing exists, enter judgment for officials on changed audience, representation or prospects alone. Decide every preserved independent claim with standing separately, entering judgment for officials on failure of proof or success of the defense.
+
+**Treatment of earlier authority:** *Kidd*, *Rucho* and *Lamone* require proof of a penalty for protected activity distinct from electoral disadvantage.
+
+For *Ohio A. Philip Randolph Institute v. Householder*, Nos. 19-70 and 19-110, November 25, 2019, see Federal Courts: Justiciability for organizational and voter standing, Election Law for equal protection and Article I and Federal Courts: Immunities and Remedies for the scope and timing of relief.
+
 ### Legislative conflict-of-interest rules governing votes and participation
 
 #### Nevada Commission on Ethics v. Carrigan, 564 U.S. 117 (2011)
@@ -8911,9 +9388,13 @@ For *Rucho v. Common Cause*, No. 18-422, and *Lamone v. Benisek*, No. 18-726, Ju
 
 **Proposition-level authority:** Scalia’s opinion, Part I, unanimous.
 
+**Current-force modification:** *Chiafalo* extends the distinction between a binding public vote and personal expression to enforcement of a lawful advance electoral instruction by a civil fine. The elector’s separate advocacy remains protected.
+
 **Material application:** Nevada covered commitments to a household member, a relative within the third degree by blood, adoption or marriage, an employer of the officer or a household member, a person in a substantial continuing business relationship with the officer, and other commitments or relationships substantially similar to one of those four. Carrigan disclosed his campaign manager’s work for the developer. Disclosure did not authorize his vote if disqualification applied.
 
 **Treatment of earlier authority:** *Raines v. Byrd* distinguishes personal rights from institutional voting power. *Republican Party of Minnesota v. White* concerned a candidate’s own statements, and *Doe v. Reed* concerned a citizen’s petition signature. *United States v. Stevens* supplies the substantial-overbreadth requirement.
+
+**Later-authority backlinks:** *Chiafalo v. Washington*, No. 19-465, July 6, 2020, Part III, speech protection for an instructed electoral ballot.
 
 ##### May the same recusal also prevent advocacy of the measure within the decisional proceeding?
 
@@ -8924,6 +9405,23 @@ For *Rucho v. Common Cause*, No. 18-422, and *Lamone v. Benisek*, No. 18-726, Ju
 **Limits and questions not reached:** Nevada otherwise allowed the officer to participate in considering the matter. The constitutional validity of the advocacy restriction is not decided.
 
 **Operative remedy or transition:** The state supreme court’s facial overbreadth judgment was reversed. It must reconsider the censure without applying strict scrutiny to the vote and subject to its rules of preservation.
+
+### An elector’s binding vote and personal advocacy
+
+#### Chiafalo v. Washington — speech protection for an elector
+
+**Docket or dockets:** No. 19-465.
+**Decided:** July 6, 2020.
+
+For *Chiafalo v. Washington*, No. 19-465, July 6, 2020, see Election Law for personal balloting and enforcement by fine.
+
+##### Does a fine for breaching a lawful voting instruction restrict an elector’s personal speech?
+
+**Holding:** The First Amendment permits a civil fine tied to the binding electoral ballot cast in breach of a lawful pledge. Neither strict scrutiny of personal advocacy nor public-employee speech balancing governs the exercise of delegated voting authority. The elector need profess no personal belief and remains free to criticize the result, support someone else and urge a different choice.
+
+**Proposition-level authority:** Justice Kagan’s Part III, unanimous.
+
+**Treatment of earlier authority:** *Nevada Commission on Ethics v. Carrigan* extends from disqualification for a conflict to a vote governed by lawful instruction because both involve public power. *Burdick* distinguishes the ballot’s official function from a separate occasion for expression.
 
 ### Substantial burdens from individualized religious land-use decisions
 

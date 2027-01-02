@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Administrative Law
@@ -1729,6 +1729,25 @@ For the other questions in this decision, see [citizen-suit jurisdiction](../HOL
 
 **Treatment of earlier authority:** *Brown v. Gardner* supplies the veteran-protective principle to the extent applicable to remaining doubt.
 
+### Agency interpretation and the power to close immigration proceedings
+
+#### Zuniga Romero v. Barr — effect of the Attorney General’s changed interpretation
+
+**Docket or dockets:** Fourth Circuit No. 18-1850.
+**Decided:** June 8, 2020.
+
+##### Can the Attorney General foreclose administrative closure except where separately authorized?
+
+**Holding:** Independent examination of 8 C.F.R. §§1003.10(b) and 1003.1(d)(1)(ii) establishes unambiguous authority to close cases temporarily in aid of disposition. The Attorney General’s contrary interpretation in *Matter of Castro-Tum* cannot bind adjudicators. Supervisory and certification powers under 8 U.S.C. §1103(g)(2) and 8 C.F.R. §1003.1(h) permit neither amendment by interpretation nor withdrawal of regulatory power by ending an informal delegation.
+
+**Proposition-level authority:** Justice Gorsuch’s Part III, all except Thomas.
+
+**Limits and questions not reached:** Burden and delay bear on exercising discretion in a particular proceeding. The question of interpretive weight depended on genuine ambiguity. The Court therefore leaves the Fourth Circuit’s unfair-surprise ground undecided.
+
+**Treatment of earlier authority:** *City of Arlington* requires courts to identify delegated power and authorized means. *Perez* distinguishes interpretation from amendment. *Auer* and *Kisor* require independent examination and genuine uncertainty before an authoritative reading can control.
+
+For *Zuniga Romero v. Barr*, Fourth Circuit No. 18-1850, June 8, 2020, see Immigration for review of the final order, conditions on administrative closure and remand.
+
 ### Labor Department interpretations of the dealership exemption
 
 #### Encino Motorcars, LLC v. Navarro — authority and explanation
@@ -2096,6 +2115,52 @@ See also [standing for each change in coverage or duration](../HOLDINGS.md#state
 **Material application:** Deferred Action for Parents of Americans and Lawful Permanent Residents (DAPA) permits consideration of a parent who lacked lawful status and had a citizen or lawful permanent resident child on November 20, 2014. The parent must have resided continuously here since before January 1, 2010, have been present on November 20 and be present at application, fall outside enforcement priorities and present no other discretionary reason for denial. DAPA had no processing history. For arrivals before age sixteen, the expansion of Deferred Action for Childhood Arrivals (DACA) drops the current-age limit and moves the residence cutoff to January 1, 2010. From November 24, 2014 the ordinary term for initial grants, renewals and accompanying work authorization changed from two years to three. Central controls and high approval rates under earlier procedures did not establish compulsory grants. Intake rejections differed from denials, and the data did not distinguish ineligibility from discretionary refusal.
 
 **Limits and questions not reached:** Deferred action postpones enforcement, is revocable and confers no lawful immigration status. Work authorization requires separate application and economic necessity under 8 C.F.R. §274a.12(c)(14) and remains terminable under §274a.14. The finding on discretion does not settle finality or statutory validity.
+
+### Judicial review of the withdrawal of Deferred Action for Childhood Arrivals
+
+#### Department of Homeland Security v. Regents of the University of California and consolidated cases — review and grounds for rescission
+
+**Docket or dockets:** Nos. 18-587, 18-588 and 18-589.
+**Decided:** June 18, 2020.
+**Companion or consolidated matters:** *Trump v. National Association for the Advancement of Colored People* (District of Columbia, No. 18-588) and *Wolf v. Batalla Vidal* (New York, No. 18-589) accompany the California case (No. 18-587).
+
+##### May recipients challenge the closure of intake outside removal proceedings?
+
+**Holding:** Under 28 U.S.C. §1331 and 5 U.S.C. §§701–704, the Department of Homeland Security’s conclusive withdrawal of access to Deferred Action for Childhood Arrivals is final agency action subject to nonmonetary review. The Department bound its officers even if the President directed the choice. The recipients’ interests in deferral and related applications fall within the governing provisions. Neither 8 U.S.C. §1252(g) nor §1252(b)(9) bars this independent suit. Individual removal proceedings afford no adequate alternative.
+
+**Proposition-level authority:** Justice Kruger’s Part I.B, unanimous. Judicial review stands in all three suits, including the Ninth Circuit’s jurisdictional determination and the November 9, 2017 order in New York.
+
+**Material application:** Officers had to reject new requests and, beyond the transition, renewals. Revocable deferral confers no lawful status, but a grant opens a separate route to work authorization on economic necessity under 8 C.F.R. §274a.12(c)(14), subject to termination under §274a.14. Closure foreclosed that route. The asserted legal constraint and the duty to explain the change supply standards for review.
+
+**Treatment of earlier authority:** *Bennett* and *Hawkes* require a completed decision with legal consequences. *United States v. Texas* divided on opening a discretionary route. Here officers lost all discretion to consider the excluded requests. *Texas*, *Chaney* and *Weyerhaeuser* distinguish binding eligibility criteria and legal boundaries from choices about whom to pursue. *Reno v. American-Arab Anti-Discrimination Committee* confines §1252(g) to commencing proceedings, adjudicating cases and executing orders. *Jennings* leaves independent challenges outside §1252(b)(9).
+
+##### Which explanations can sustain the September 5, 2017 decision?
+
+**Holding:** An agency may clarify a ground it adopted when it acted. It must decide anew to rely on an independent ground. On review under §706(2)(A), Secretary Nielsen’s June 22, 2018 explanation of Acting Secretary Duke’s legal premise may be considered. Nielsen’s new concerns about legal uncertainty and her policy preferences cannot sustain Duke’s decision. Counsel likewise cannot add reasons in litigation.
+
+**Proposition-level authority:** Justice Kruger’s Part II.A, joined by Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *Chenery* and *Department of Commerce v. New York* confine review to the agency’s actual grounds.
+
+##### Why did the rescission require set-aside even accepting the Attorney General’s advice?
+
+**Holding:** An agency changing course must consider serious reliance in exercising the lawful discretion that remains, including over transition. Failure to address commitments made in reliance on renewable grants could have changed the pace or terms of withdrawal even if the program had to end. This prejudicial omission independently requires set-aside under §706.
+
+**Proposition-level authority:** Justice Kruger’s Part II.C, joined by Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Independent alternative holding:** When binding legal advice forecloses a program as constituted but leaves open a separable practice, the agency must explain why it also abandons that practice. Failure to address continued enforcement forbearance apart from documented grants and their consequences independently requires set-aside.
+
+**Proposition-level authority for alternative holding:** Justice Kruger’s Part II.B with Justices Ginsburg, Breyer, Roberts, Sotomayor and Kagan on independent sufficiency. Chief Justice Stone-Zsela also joins the duty to address forbearance and the finding of error.
+
+**Material application:** Revocability bears on the weight of reliance. Allowing grants to expire and briefly accepting renewals for grants expiring within six months did not explain the treatment of employment, education and family commitments. The Attorney General’s legal determinations control within the Department under 8 U.S.C. §1103(a)(1). His advice did not explain why giving removal lower priority must entail documented deferral. The Department could explain why separation would be unlawful, impracticable or undesirable. It need neither design a replacement nor continue an unlawful benefit.
+
+**Limits and questions not reached:** The legality of the original program and an independent challenge to the Attorney General’s statutory authority were inadequately presented. *Texas* dissolved the restraint on the 2014 measures, which never covered the 2012 program.
+
+**Operative remedy or transition:** By 7–2 on each disposition, affirm partial summary judgment setting aside the rescission in No. 18-588 and refusal to dismiss the administrative claim in No. 18-587. Return the matter to the Department through the District of Columbia court.
+
+**Treatment of earlier authority:** *Fox Television Stations* requires reasons addressing the change, contrary premises, practical objections and serious reliance without demanding proof of superiority. *Commerce* requires attention to omissions capable of changing the choice. *State Farm* requires consideration of an important alternative apparent within the existing policy.
+
+For *Department of Homeland Security v. Regents of the University of California* and consolidated cases, Nos. 18-587, 18-588 and 18-589, June 18, 2020, see Federal Courts: Justiciability for access to renewal, Federal Courts: Immunities and Remedies for coordination of the mandates, and Civil Rights for discriminatory purpose and further inquiry.
 
 ### An agency’s explanation for changing policy on isolated broadcast expletives
 
@@ -2655,13 +2720,34 @@ See also [the method for construing unexpired claims and the limits on amendment
 
 **Proposition-level authority:** Justice Kagan’s Part II, joined by all except Sotomayor.
 
-**Current-force modification:** The bar on reconsidering the preliminary showing stands. *Oil States* permits final review of a preserved constitutional objection to the Board’s power to cancel claims. *SAS Institute* permits review of omissions from the final decision when no reassessment of the preliminary showing is needed.
+**Current-force modification:** The bar on reconsidering the preliminary showing stands. *Oil States* permits final review of a preserved constitutional objection to the Board’s power to cancel claims. *SAS Institute* permits review of omissions from the final decision when no reassessment of the preliminary showing is needed. *Thryv* extends the bar to the decision applying the separate one-year service limit in §315(b). A final appeal cannot reopen institution on that ground. The Board remains bound by the limit.
 
 **Material application:** Garmin specified a combination of prior art against claim 17. Whether that showing sufficed to begin review of claims 10 and 14 could not be examined for compliance or prejudice.
 
 **Limits and questions not reached:** Independent constitutional injury, inadequate notice in the final adjudication and action beyond the power to conduct this kind of review present distinct questions left open.
 
-**Later-authority backlinks:** *Oil States Energy Services, LLC v. Greene’s Energy Group, LLC*, No. 16-712, and *SAS Institute Inc. v. Iancu*, No. 16-969, April 24, 2018, on independent objections to final adjudication.
+**Later-authority backlinks:** *Oil States Energy Services, LLC v. Greene’s Energy Group, LLC*, No. 16-712, and *SAS Institute Inc. v. Iancu*, No. 16-969, April 24, 2018, on independent objections to final adjudication. *Thryv, Inc. v. Click-To-Call Technologies, LP*, No. 18-916, April 20, 2020, review of timeliness at institution.
+
+### Review of the service deadline for instituting inter partes review
+
+#### Thryv, Inc. v. Click-To-Call Technologies, LP
+
+**Docket or dockets:** No. 18-916.
+**Decided:** April 20, 2020.
+
+##### May a patent owner appeal the application of the one-year service limit after final cancellation?
+
+**Holding:** The reviewing court independently identifies the decision Congress made final. Under 35 U.S.C. §314(d), a final appeal under §§141 and 319 cannot reopen the determination that §315(b) permitted the Patent Office to institute inter partes review on this petition. The bar protects the decision to begin review, including mandatory conditions governing that choice even when independent of the preliminary patent showing.
+
+**Proposition-level authority:** Justice Thomas’s opinion for the Court, joined by Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** Section 314(a) requires a reasonable likelihood of success on at least one challenged claim and leaves the Director discretion to decline review even then. Section 315(b) bars institution when the petition is filed more than one year after service of an infringement complaint on the petitioner, a real party in interest or the petitioner’s privy. It excepts a joinder request under §315(c). The Board remains bound by that restriction. The preserved objection concerned service on a participant in the joint petition who could have petitioned in time.
+
+**Limits and questions not reached:** The effect of dismissal without prejudice on the service clock lay outside the grant. Review remains available on the legal and evidentiary grounds of final cancellation.
+
+**Operative remedy or transition:** Vacated the Federal Circuit’s judgment 5–4, including its direction to dismiss the administrative proceeding. On remand that court must dismiss the owner’s appeal. Cancellation of thirteen claims stands.
+
+**Treatment of earlier authority:** *Cuozzo* bars ordinary challenges to the preliminary showing, including §312(a)(3) particularity. The bar extends here to the separate service limit. *SAS Institute* preserves review of §318(a)’s duty to decide all live challenged and added claims upon final written decision. *Oil States* permits review of a preserved constitutional challenge to final adjudicatory power. *Return Mail* allows review of a statutory exclusion of the sole petitioner’s entire class in covered business method proceedings, a question of capacity distinct from lateness.
 
 ### New evidence and judicial findings in patent application actions
 
@@ -2840,6 +2926,50 @@ The Court decides no advertising merits, constitutional objection, therapeutic-c
 - FDA and U.S. West retain distinct inquiries into statutory authority, permissible interpretation and independent legal constraints; neither eliminates this statute's implementing grant or makes it unlimited.
 
 For the compensatory-time use holding in Christensen, May 1, 2000, No. 98-1167, see Labor and Employment — Public compensatory time and compulsory paid use.
+
+### Contraceptive coverage guidelines and prospective rules after interim action
+
+#### Little Sisters of the Poor Saints Peter and Paul Home v. Pennsylvania and Trump v. Pennsylvania — authority, procedure and dissolution of preliminary relief
+
+**Docket or dockets:** Nos. 19-431 and 19-454.
+**Decided:** July 8, 2020.
+**Companion or consolidated matters:** The Sisters in No. 19-431 challenged the restraint on the religious exemption. The federal defendants in *Trump v. Pennsylvania*, No. 19-454, challenged the same injunction as to both religious and moral exemptions.
+
+For *Little Sisters of the Poor Saints Peter and Paul Home v. Pennsylvania and Trump v. Pennsylvania*, Nos. 19-431 and 19-454, July 8, 2020, see Federal Courts: Justiciability for intervention and threatened state expense and First Amendment for religious burdens and proof of substitute coverage.
+
+##### Do the preventive-care guidelines permit both the religious and moral exemptions?
+
+**Holding:** By incorporating the guidelines supported by the Health Resources and Services Administration, 42 U.S.C. §300gg-13(a)(4) authorizes the agencies to define when the contraceptive recommendation applies, including both 2018 exemptions. They need not establish each religious objector’s individual entitlement. Covered plans and issuers must provide applicable recommended care without cost sharing. The grant supplies no general waiver power.
+
+**Proposition-level authority:** Justice Thomas’s Part II, joined by Breyer, Roberts, Kagan and Gorsuch.
+
+**Material application:** Each exemption reaches only services subject to sincere objection. The religious rule includes publicly traded employers among covered nongovernmental sponsors and reaches plans maintained by religious and other private organizations that object. The moral exemption covers nongovernmental nonprofit sponsors and for-profit sponsors with no publicly traded ownership interests. Both rules reach private institutions arranging student coverage and issuers that object. An issuer’s objection leaves the plan bound unless independently exempt. An individual may arrange a separate option with a willing insurer and, where applicable, a willing sponsor. Exempt organizations may use the accommodation for separate payments but need not do so.
+
+**Treatment of earlier authority:** *Brand X* requires courts independently to identify the delegation, its means and limits. Unlike the general Treasury powers in *King v. Burwell*, the guidelines here help define the coverage duty itself.
+
+##### Did inviting comments when the interim rules issued suffice for the later final rules?
+
+**Holding:** A procedural defect at interim issuance does not invalidate a distinct prospective rule that meets 5 U.S.C. §553. For each of these binding final rules §553 required adequate notice, informed opportunity to comment, consideration of relevant submissions, a statement of basis and purpose and the required interval before effectiveness. Section 706 requires account of prejudicial error. Courts may not add an independent open-mindedness requirement.
+
+**Proposition-level authority:** Justice Thomas’s Part IV, unanimous.
+
+**Material application:** The 2017 publications identified the authority, subject and proposed terms, including the accommodation option, and invited comments. The agencies considered submissions, explained both decisions and stayed within the notice. Retaining central choices did not show foreclosed reconsideration. Publication on November 15, 2018 preceded effectiveness on January 14, 2019 by more than the ordinary 30 days under §553(d). Neither final action showed prejudicial procedural error.
+
+**Limits and questions not reached:** Good cause for immediate interim action and legality of enforcement during that period fell outside review of the new rules.
+
+**Treatment of earlier authority:** *Perez* requires legislative procedure for binding changes. *Allina* governs the distinct Medicare statute. *Vermont Yankee* bars added procedures. *Regents* distinguishes a new action from later reasons offered to defend an existing one.
+
+##### Can any part of the preliminary injunction survive on the authority or procedure grounds?
+
+**Holding:** Failure to show likely success for either exemption defeats preliminary restraint at every geographic scope on these grounds. Unrecoverable expense, interrupted care and multistate operation cannot cure that failure.
+
+**Proposition-level authority:** Justice Thomas’s Part V, joined by Breyer, Roberts, Kagan and Gorsuch.
+
+**Limits and questions not reached:** Preserved challenges including arbitrary or capricious action under §706(2)(A) remain open. Power and procedural compliance do not decide the substantive adequacy of the agencies’ reasons.
+
+**Operative remedy or transition:** Reverse and remand 5–4 for the religious rule in both cases and the moral rule in No. 19-454. The Third Circuit must return the cases for dissolution of the entire injunction without replacement and further proceedings. The Colorado decree and other independent judgments retain their own force.
+
+**Treatment of earlier authority:** *Winter* requires likely success, likely irreparable injury before judgment, favorable equities and consistency with the public interest. *United States v. Texas* applies those requirements to each increment of relief. Review is independent on law, for clear error on findings and for abuse of discretion on relief.
 
 ### Rulemaking under an express delegation
 
@@ -5036,6 +5166,25 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** The federal timing rule leaves the siting decision with local authorities. The grant did not place the lengths of the periods independently in issue or encompass any particular permit. The judicial remedy for delay and the specific FCC remedy for radio-frequency-emissions disputes allocate enforcement without withdrawing the FCC’s authority over the federal timing standard.
 
 **Treatment of earlier authority:** *AT&T v. Iowa Utilities Board* recognizes the reach of §201(b) over federal statutory duties while preserving decisions assigned elsewhere. *City of Rancho Palos Verdes v. Abrams* identifies the expedited judicial remedy for an aggrieved applicant.
+
+### Agency power to extend a statutory certification period
+
+#### Hoopa Valley Tribe v. Federal Energy Regulatory Commission — agency authority
+
+**Docket or dockets:** D.C. Circuit No. 14-1271.
+**Decided:** May 7, 2020.
+
+##### Who determines the outer limit of the Commission’s authority over the certification period?
+
+**Holding:** The court independently determines whether Congress empowered the Commission to extend the period. It accepts factual findings supported by substantial evidence under §313(b) and respects reasonable choices made through authorized means within a delegation. The agency’s view of that boundary carries the weight its reasons earn.
+
+**Proposition-level authority:** Justice Thomas’s Part III, unanimous.
+
+**Material application:** Congress fixed the maximum and the consequence of delay. Expertise, formality and uncertainty in application cannot enlarge that authority. Counsel’s forecast of denial and later proceedings cannot supply agency findings or reasons.
+
+**Treatment of earlier authority:** *Brand X* requires identification of the delegated choice and *PDR Network* an authorized exercise of it. *City of Arlington* calls for independent review of the boundary and involved rebuttable periods.
+
+For *Hoopa Valley Tribe v. Federal Energy Regulatory Commission*, D.C. Circuit No. 14-1271, May 7, 2020, see Federal Courts: Justiciability for rehearing and the Tribe’s stake, Federal Courts: Immunities and Remedies for joinder of the certifying States, and Environmental Law for the continuing request and licensing mandate.
 
 ### Legal force of an interpretation in a final Commission order
 

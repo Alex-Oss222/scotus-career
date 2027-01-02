@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Business and Commercial Law
@@ -431,6 +431,27 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Operative remedy or transition:** Fee judgment vacated because the judge required compensation to overcome a fixed advantage for Wiley’s position. On the existing record the District Court must assess that position over time, benefits to other importers, incentives, conduct, compensation and deterrence. Free work and the $26,285.14 still owed bear on the choice without disqualifying the applicant or capping an award. The judge may deny fees again with reasons or determine a reasonable amount after finding an award warranted. The first-sale judgment stands.
 
+### Expenses of a civil action challenging denial of a patent
+
+#### Peter v. NantKwest, Inc. — scope of the applicant’s expense obligation
+
+**Docket or dockets:** No. 18-801.
+**Decided:** December 11, 2019.
+
+For the American Rule and payment for salaried advocates regardless of success in *Peter v. NantKwest, Inc.*, No. 18-801, December 11, 2019, see Federal Courts: Immunities and Remedies.
+
+##### Does 35 U.S.C. §145 require the applicant to pay for Patent and Trademark Office lawyers and paralegals defending the civil action?
+
+**Holding:** Section 145 charges the applicant all covered expenses whoever wins. It supplies no authority to charge for the Office’s legal representation in defending the action.
+
+**Proposition-level authority:** Justice Sotomayor for a unanimous Court.
+
+**Material application:** On independent review the Court found no entitlement and never reached valuation. The change from costs to expenses supports coverage beyond taxable costs. Requiring payment of all expenses within a class does not add counsel fees. The practice of charging for travel and printing while the Office bore its own advocacy costs accords with the separate, express authority under §285 for reasonable attorney fees to a prevailing party in exceptional cases.
+
+**Operative remedy or transition:** The Court affirmed denial of the $78,592.50 personnel claim. The $33,103.89 expert award and the judgment against NantKwest on patentability remain intact.
+
+**Treatment of earlier authority:** *Key Tronic* distinguishes representation from an independently compensable task performed by a lawyer. *Rimini Street* distinguishes the extent of payment from the classes covered. Its taxable-cost schedule does not govern §145.
+
 ### Exceptional patent cases and the burden for fee eligibility
 
 #### Octane Fitness, LLC v. ICON Health & Fitness, Inc., 572 U.S. 545 (2014) — fee remedy
@@ -822,6 +843,27 @@ See also [the burden of defeating a demand against the estate](../HOLDINGS.md#in
 
 **Treatment of earlier authority:** Under *Jerman*, a deliberate act may produce an unintended violation but a misreading of the collection statute itself cannot support the defense.
 
+### Time to sue for unlawful debt collection
+
+#### Rotkiske v. Klemm — the date of violation
+
+**Docket or dockets:** No. 18-328.
+**Decided:** December 10, 2019.
+
+For the scope of review of fraud-based relief in *Rotkiske v. Klemm*, No. 18-328, December 10, 2019, see Federal Courts.
+
+##### When does the one-year period under the Fair Debt Collection Practices Act begin?
+
+**Holding:** Under 15 U.S.C. §1692k(d) each completed violation starts its own one-year period. The statute supplies no general postponement until a consumer discovers or reasonably should discover the violation.
+
+**Proposition-level authority:** Part I of Justice Thomas’s opinion, unanimous.
+
+**Material application:** Even counting from the default following attempted service at Rotkiske’s former address in 2009, the ordinary year had expired when he sued on June 29, 2015. Discovery during a mortgage application in September 2014 was no new act of collection.
+
+**Limits and questions not reached:** The Court left open whether and how fraud preventing diligent discovery can postpone the deadline under this Act.
+
+**Treatment of earlier authority:** *TRW Inc. v. Andrews* respects each statute’s chosen trigger and confines the former credit-reporting discovery exception to its own text. *Gabelli* distinguishes completion from concealment while retaining its rule for government penalties.
+
 ### Debt verification and nonjudicial foreclosure
 
 #### Obduskey v. McCarthy & Holthus LLP
@@ -915,6 +957,37 @@ Neither collection as the business’s principal purpose nor separate regular co
 - Inwood Laboratories, Inc. v. Ives Laboratories, Inc., 456 U.S. 844, 850: applies the essential-use-or-purpose and cost-or-quality functionality boundary to the asserted color feature; functionality remains independent of source significance.
 - Two Pesos, Inc. v. Taco Cabana, Inc., June 26, 1992: preserves the separate nonfunctionality requirement; neither its holding nor this decision confers rights in useful designs or generic subject matter.
 
+### Generic terms combined with a domain ending
+
+#### Patent and Trademark Office v. Booking.com B.V.
+
+**Docket or dockets:** No. 19-46.
+**Decided:** June 30, 2020.
+
+##### When is a generic term combined with “.com” itself generic?
+
+**Holding:** Under the Lanham Act the combination is generic when its primary meaning to the relevant public is the name of the particular class of goods or services. Section 1127’s source requirement and §1064(3)’s primary-significance inquiry for cancellation distinguish class names from marks. Association with a particular seller cannot protect a class name. Under §1052(e)–(f) a descriptive but nongeneric designation requires acquired source significance and the remaining statutory qualifications for principal registration.
+
+**Proposition-level authority:** Justice Gorsuch’s Part I, joined by Stone-Zsela, Thomas, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** The ending supplies no categorical bar. Exclusive control of the address creates no presumption. No verbal transformation apart from usage is required. Consumer and competitor usage, dictionaries and surveys directed to meaning may help. Familiarity alone can mislead. Surveys are neither necessary nor conclusive.
+
+**Treatment of earlier authority:** *Goodyear* governs an ending adding only company form without settling every domain’s meaning. *Qualitex* applies statutory source requirements and leaves functionality separate. *Wal-Mart* distinguishes recognition from acquired source significance and retains its product-design rule.
+
+##### Did the Office establish genericness for online hotel reservations?
+
+**Holding:** The independently sustained finding that buyers understand “Booking.com” as descriptive of online hotel reservations and do not primarily use it to name the class defeats the Office’s categorical objection. The Office bore the burden on genericness and the applicant on acquired distinctiveness in this proceeding.
+
+**Proposition-level authority:** Justice Gorsuch’s Part II for the same eight.
+
+**Material application:** The §1071(b) action allowed new evidence. The Fourth Circuit discarded the presumption favoring the applicant and sustained the finding independently. The Court reviewed the legal criterion independently. The factual determination was uncontested here. The Office conceded acquired significance for Class 43 if the term was descriptive.
+
+**Limits and questions not reached:** Registration gives no exclusive right to either the generic word or suffix separately. Reweighing the survey, functionality, infringement and the expenses judgment fell outside review.
+
+**Operative remedy or transition:** The Court affirmed on genericness, 8–1. The Class 43 finding and the insufficient showing for broader Class 39 services stand. The Office must register two marks and conduct further proceedings on the other two applications.
+
+**Treatment of earlier authority:** *KP Permanent* requires the infringement claimant to prove likely confusion. Under §1115(b)(4) the party claiming descriptive fair use must prove by a preponderance fair, good-faith use other than as a mark solely to describe its own goods, services or their geographic origin. Some confusion is compatible with that defense. Use as a mark falls outside it.
+
 ### Trademark priority and continuing commercial impression
 
 #### Hana Financial, Inc. v. Hana Bank, 574 U.S. 418 (2015)
@@ -940,6 +1013,35 @@ Neither collection as the business’s principal purpose nor separate regular co
 **Decided:** March 24, 2015.
 
 For the effect of a Board decision in a later infringement suit, see [the preclusion requirements](../HOLDINGS.md#when-does-a-board-determination-of-likely-confusion-bind-the-parties-in-a-later-infringement-suit) and [comparison of the trademark uses](../HOLDINGS.md#how-must-a-court-compare-trademark-uses-before-giving-a-board-finding-preclusive-effect) under Federal Courts.
+
+### Equitable recovery of profits for trademark infringement
+
+#### Romag Fasteners, Inc. v. Fossil Group, Inc.
+
+**Docket or dockets:** No. 18-1233.
+**Decided:** April 23, 2020.
+
+##### Must a trademark owner prove willfulness to seek the infringer’s profits?
+
+**Holding:** A trademark owner who proves infringement under 15 U.S.C. §1125(a) may seek an equitable accounting under §1117(a) without proving willfulness. The infringer’s state of mind weighs heavily in deciding whether to award profits. Willfulness alone neither assures recovery nor defines eligibility.
+
+**Proposition-level authority:** Justice Gorsuch’s Part I, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Kagan and Kruger. Sotomayor concurred only in the judgment.
+
+**Material application:** Section 1117(a) expressly requires willfulness for dilution under §1125(c). Sections 1117(b) and (c) prescribe separate mental states for enhanced recovery and statutory damages in counterfeiting cases. Equity often protected innocent sellers, but the practice varied and established no categorical bar whenever a jury rejected willfulness.
+
+**Treatment of earlier authority:** *SCA Hygiene* distinguishes timely legal damages from equitable accounting and directs attention to the history of the particular remedy.
+
+##### What governs the judge’s decision on entitlement and amount?
+
+**Holding:** The judge must honor the jury’s findings and assess actual fault, gains attributable to infringement, other relief and applicable defenses. The plaintiff must prove relevant sales and the defendant must prove each claimed cost or deduction. If profits yield excessive or inadequate recovery, §1117(a) permits substitution of a just compensatory amount. The award must avoid punishment and double recovery.
+
+**Proposition-level authority:** Justice Gorsuch’s Part II for the same eight.
+
+**Material application:** The jury’s rejection of willfulness binds the judge. Its advisory finding of callous disregard bears on fault but cannot overturn that answer, nor can the suppliers’ counterfeiting. Neither the advisory enrichment figure nor the proposed deterrent amount fixes attributable gains. Deterrence alone cannot set the award.
+
+**Operative remedy or transition:** The Court unanimously vacated the Federal Circuit’s judgment only as to the denial of profits and remanded. That court must address preserved profits issues, including Fossil’s conditional challenge to the instructions if properly presented, and allow the District Court to decide entitlement and amount. Review eligibility independently and the equitable decision for abuse of discretion. The infringement verdict and patent judgment stand.
+
+**Treatment of earlier authority:** *Rimini Street* separates authorized categories of recovery from discretion within them. *Kirtsaeng* illustrates why a consideration carrying great weight need not determine entitlement.
 
 ### National bank annuity brokerage
 
@@ -1193,6 +1295,35 @@ For appealability in *Henry Schein, Inc. v. Archer & White Sales, Inc.*, No. 17-
 
 **Limits and questions not reached:** The First Circuit must consider properly preserved fair-use defenses and remaining statutory issues as necessary. No majority determines copyrightability, fair use, infringement or ultimate relief; no injunction or liability judgment is automatically restored. The decree prescribes no universal fair-use-first sequence or advisory ruling and requires factual development only if lawfully necessary. Independently written source/object code, screen displays and long prompts remain outside this appeal. Baker, Feist and Campbell retain their existing force; no general interoperability license or automatic infringement rule follows.
 
+### Legislative authorship of official code annotations
+
+#### Georgia v. Public.Resource.Org, Inc.
+
+**Docket or dockets:** No. 18-1150.
+**Decided:** April 27, 2020.
+
+##### Does the government edicts rule cover official explanations without binding force?
+
+**Holding:** Judges and legislators cannot obtain copyright under 17 U.S.C. §102 in writings they produce in the exercise of judicial or legislative duties. This includes nonbinding explanations and the legislature’s own work of official codification. Identify the author and the duty performed at creation.
+
+**Proposition-level authority:** Justice Kagan’s Part I, joined by Stone-Zsela, Roberts, Sotomayor, Kruger and Gorsuch.
+
+**Limits and questions not reached:** Government employment, funding, sponsorship or usefulness in reading the law alone cannot establish both elements. Original annotations may qualify as derivative works under §§101 and 103 subject to §102. Section 105’s broader exclusion of federal works leaves the authorship inquiry for state works intact.
+
+**Treatment of earlier authority:** The Court extended *Banks v. Manchester*, which opened judges’ own explanations and headnotes to public use, to official legislative codification. *Callaghan* preserves protection for a salaried reporter’s independently authored additions. *Howell* likewise concerns independent compilation.
+
+##### Who authored the official Georgia annotations and in what capacity?
+
+**Holding:** Under §§101 and 201(b), a commissioned annotation qualifying as a work made for hire has the commissioning body as its author from inception. Georgia’s Code Revision Commission authored these annotations as an arm of the legislature performing a continuing codification duty. No copyright arose to enforce under §§501 and 502.
+
+**Proposition-level authority:** Justice Kagan’s Part II for the same six.
+
+**Material application:** On independent review of the cross-motions, the Court found that the Assembly created and supported the Commission and ten of its fifteen members were legislative officials. Lexis followed detailed instructions under Commission supervision and final editorial control in an undisputed work-for-hire arrangement. The Assembly authorized merger with the enactments and annually reaffirmed the Code. Neither preparation after enactment nor the disclaimer of legal force in Georgia Code §1-1-1 removed that work from the legislative function. Contractual allocation of title cannot create a missing right. Section 201(d) permits later acquisition of rights in independently created works.
+
+**Operative remedy or transition:** The Court affirmed the Eleventh Circuit, 6–3. On remand the District Court must enter judgment for Public.Resource.Org on infringement and declare the asserted copyright invalid on the counterclaim. The permanent injunction remains vacated. Validity disposes of the case without reaching fair use. Georgia may sell copies and Public.Resource.Org may reproduce and distribute the annotations.
+
+**Treatment of earlier authority:** *Eldred* concerns extension of eligible copyrights and *Golan* concerns their restoration. *Allen v. Cooper* concerns claims against a State for infringement. Each leaves initial eligibility to the authorship rules.
+
 ### Expedited funds availability
 
 #### Bank One Chicago, N.A. v. Midwest Bank & Trust Co., 516 U.S. 264
@@ -1285,6 +1416,45 @@ See also [competitive injury and recurrence after performance](../HOLDINGS.md#bi
 **Operative remedy or transition:** Affirm both petitioners' warranty settlement and separate expense denials and Thompson's contextual indemnity denial, 6–2. Summary judgments remain; no damages inquiry, payment, further merits remand or contract-litigation fees are ordered.
 
 **Treatment of earlier authority:** Sutton's authority boundary and actual-contract limits govern; X-Citement Video and Lebron permit defense of the existing favorable judgment on an alternative ground without new factual findings or unpresented independent claims.
+
+### Federal risk-corridor payments to insurers and the limits on disbursement
+
+#### Maine Community Health Options v. United States and consolidated cases — statutory balances
+
+**Docket or dockets:** Nos. 18-1023, 18-1028 and 18-1038.
+**Decided:** April 27, 2020.
+
+**Companion or consolidated matters:** Maine Community Health Options brought No. 18-1023. Moda Health Plan, Inc. and Blue Cross and Blue Shield of North Carolina brought separate judgments here together under Rule 12.4 in No. 18-1028. Land of Lincoln Mutual Health Insurance Co. brought No. 18-1038. Each insurer sued the United States.
+
+##### How much must the United States pay each qualifying plan under the risk-corridor program?
+
+**Holding:** Section 1342 of the Affordable Care Act, 42 U.S.C. §18062, fixes reciprocal payments for each qualified individual or small-group plan separately for 2014, 2015 and 2016. The United States owes the full annual formula amount regardless of aggregate collections. Proration and carryforward leave any unpaid balance due.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, unanimous.
+
+**Material application:** Compare the cost of providing covered benefits, excluding administration and deducting risk-adjustment and reinsurance payments received, with a target of total premiums including subsidies less administration. Neither party pays when allowable costs are 97% through 103% of target. Above 103% through 108% the Secretary pays half the excess over 103% of target. Above 108% the Secretary pays 2.5% of target plus 80% of the excess over 108% of target. At 92% or more but below 97% the plan pays half the shortfall from 97% of target. Below 92% it pays 2.5% of target plus 80% of the shortfall from 92% of target. The cost trigger, reciprocal lower band and carryover of half the five-point gap into the highest band establish that the first outgoing band measures excess costs despite its reference to the target exceeding a percentage of itself.
+
+##### Did the three annual appropriations restrictions suspend or reduce the debt?
+
+**Holding:** An appropriations measure can suspend a statutory duty if Congress clearly displaces it or the enactments cannot operate together. Fiscal year 2015 §227, 2016 §225 and 2017 §223 restrict disbursement from specified accounts even for earlier coverage but leave every benefit year’s obligation intact.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, unanimous.
+
+**Material application:** Each restriction covers money made available by that Act from either the Federal Hospital Insurance Trust Fund or the Federal Supplementary Medical Insurance Trust Fund, and money transferred from other accounts funded by that Act to the Centers for Medicare & Medicaid Services program management account. The agency can withhold those funds while the debt remains due. Repetition, legislative history favoring budget neutrality and a program shortfall exceeding $12 billion do not cap liability at collections.
+
+**Treatment of earlier authority:** *Langston* and *Vulte* distinguish inadequate appropriations from repeal. *Dickerson* enforced a clear suspension. *Cherokee Nation* and *Ramah* enforced authorized contracts with legally sufficient funds for each undertaking despite competing uses or an aggregate cap. Section 1342 contains no such funding condition.
+
+##### How does the presumption against retroactivity bear on completed coverage?
+
+**Holding:** Erasing amounts earned by completed performance would attach new legal consequences to that performance and require clear congressional intent. The riders direct how funds may be spent and give no such direction about earned obligations.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part III, joined by Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. This additional reasoning reinforces Part II. Thomas and Gorsuch joined the textual resolution for all years but withheld assent to Part III.
+
+**Limits and questions not reached:** Congress enacted the first two restrictions on December 16, 2014 and December 18, 2015 during performance, and the third on May 5, 2017 after all three years. Taking risk, providing coverage, calculating balances and receiving payment are distinct. No individual reliance showing or assumption of accrual at initial commitment is required. The statutory text independently preserves the formula for later performance.
+
+**Treatment of earlier authority:** *Landgraf* requires attention first to Congress’s temporal direction, then to altered legal consequences for completed conduct absent sufficient direction.
+
+For *Maine Community Health Options v. United States and consolidated cases*, Nos. 18-1023, 18-1028 and 18-1038, April 27, 2020, see Federal Courts: Immunities and Remedies for Tucker Act recovery and the four mandates.
 
 ### National-bank insurance powers
 
@@ -2699,11 +2869,52 @@ See also [classification of disgorgement and the five-year limit](../HOLDINGS.md
 
 **Proposition-level authority:** Justice Kennedy’s opinion for a unanimous Court.
 
+**Current-force modification:** *Liu* applies the same net-gain measure to an accounting under Exchange Act §21(d)(5). That provision separately requires a judicial finding that disposition of the recovery benefits injured investors. The ancillary basis of recovery and the penalty limitations rule retain their scope.
+
 **Material application:** Kokesh directed $34.9 million in transfers. He controlled the investment advisers and took over 90 percent of $6.1 million in purported tax distributions. Salaries and bonuses of $23.8 million, including his own, and rent of $5 million could include expenses saved for his benefit. The amount he caused to be paid did not establish his own or shared gains. Without that allocation the court could neither include all transfers nor discard all $29.9 million tied to older violations.
 
 **Operative remedy or transition:** The Court vacated the Tenth Circuit’s affirmance of disgorgement and the related $18.1 million prejudgment interest award and remanded to separate recovery from punishment, apply the October 27, 2004 cutoff to punishment and recalculate principal and interest. The verdict, separate $2,354,593 civil penalty and prospective injunction stand.
 
 **Treatment of earlier authority:** *First Jersey*, Parts IV–V, permits recovery from a participating controller who shared enterprise gains without requiring a personal deposit. It preserves the requirements of actual benefit, credit for payments and equitable valuation of retained use. Control and direction of payments alone cannot establish benefit.
+
+**Later-authority backlinks:** *Liu v. Securities and Exchange Commission*, No. 18-1501, June 22, 2020, Parts I–III, accounting and investor benefit.
+
+### Accounting for securities fraud profits and disposition of the recovery
+
+#### Liu v. Securities and Exchange Commission
+
+**Docket or dockets:** No. 18-1501.
+**Decided:** June 22, 2020.
+
+##### May a court order an accounting of profits in a Commission enforcement action?
+
+**Holding:** Exchange Act §21(d)(5) authorizes a court to order surrender of profits from a proved securities violation when appropriate or necessary for investors’ benefit. An accounting also remains available incident to injunctive enforcement under Securities Act §20(b) and Exchange Act §21(d)(1). Judicial penalties and administrative disgorgement neither displace equitable recovery nor permit punishment under its name.
+
+**Proposition-level authority:** Justice Thomas’s Part I, unanimous.
+
+**Limits and questions not reached:** Review statutory power and its limits independently. The Commission need not trace particular investor dollars to a fund the defendant still holds.
+
+**Treatment of earlier authority:** *First Jersey* applies *Porter* and *Mitchell* to preserve ancillary restoration absent statutory displacement. *Great-West* distinguishes profits from a debt or a lien on property. Under *Kokesh* the five-year period in 28 U.S.C. §2462 reaches punishment, including charges solely for directing payments benefiting only others. Recovering gains once remains restorative despite incidental deterrence or possible nonpayment to investors. Section 2462 supplies no power to award relief.
+
+##### What disposition of the funds satisfies §21(d)(5)?
+
+**Holding:** The Commission must demonstrate a benefit to injured investors and arrange direct repayment where feasible. If that course is impracticable, the Commission must explain the obstacle and the court must determine how the alternative actually benefits those investors. General deterrence and an accurate amount alone cannot satisfy the beneficiary requirement.
+
+**Proposition-level authority:** Justice Thomas’s Part II, unanimous.
+
+**Limits and questions not reached:** The statute does not require payment to every individual. Without a Treasury payment order or developed evidence of obstacles to distribution, the Court left open whether payment to the Treasury could qualify if direct return were infeasible.
+
+##### What costs, shared gains and credits govern the accounting?
+
+**Holding:** The Commission must reasonably approximate each defendant’s net gain attributable to the proved fraud. Allow legitimate costs once, supported offsets and credits for overlapping recoveries. Charge the full common gain to either participant only on proof of collaboration and shared benefit. Collect it once and allocate distinct benefits separately.
+
+**Proposition-level authority:** Justice Thomas’s Part III, unanimous.
+
+**Material application:** Unreturned investor money does not measure profit. Test the independent value of lease, equipment and other expenses. Exclude disguised profits, saved personal expenses and payments serving only the deception. Marriage, control or direction of payments alone cannot establish common benefit. The receipts underlying the separate penalties, $6,714,580 for Liu and $1,538,000 for Wang, neither cap shared gain nor count as credits. The full amount requires failure of the claimed offsets and proof that all gains were shared.
+
+**Operative remedy or transition:** The Court unanimously vacated only the affirmance of the $26,733,018.81 joint award. Through the Ninth Circuit the District Court must resolve preserved expense, attribution and payment issues, count the $234,899.19 exclusion once, reconcile actual recoveries and address any necessary distribution issue on the proposed plan. Adjust prejudgment interest to the fair value of retained use, ending interest on credited sums upon payment. Review factual findings for clear error and equitable discretion for abuse. Liability under §17(a)(2), separate penalties and the injunction stand.
+
+**Treatment of earlier authority:** *First Jersey* and *Kokesh* govern shared enrichment, single recovery, credits and valuation of retained gains without a mandatory interest rate. The same net-gain measure applies under §21(d)(5).
 
 ### Patent property and unconstitutional deprivation remain distinct
 
@@ -5271,6 +5482,35 @@ See also [the effect of delay on monetary and equitable relief](../HOLDINGS.md#h
 **Treatment of earlier authority:** *Karaha Bodas* distinguishes supervision of the award in the country of arbitration from recognition in an enforcing country.
 
 For jurisdiction over the petition despite the disputed agreement, see *Sarhank Group v. Oracle Corp.*, March 21, 2006, judgment below 404 F.3d 657, in [Federal Courts](../HOLDINGS.md#whether-a-nonsignatorys-denial-of-agreement-defeats-federal-jurisdiction-to-enforce-a-foreign-commercial-award).
+
+### Nonsignatory enforcement of international arbitration agreements
+
+#### GE Energy Power Conversion France SAS, Corp. v. Outokumpu Stainless USA, LLC
+
+**Docket or dockets:** No. 18-1048.
+**Decided:** June 1, 2020.
+
+##### May a nonsignatory invoke domestic equitable estoppel under the New York Convention?
+
+**Holding:** Article II leaves domestic law free to enforce an existing written arbitration commitment at a nonsignatory’s request when a party’s conduct precludes denial of that right under applicable equitable estoppel principles consistent with the Convention and the Federal Arbitration Act. Under 9 U.S.C. §§201, 206 and 208, courts may direct arbitration as agreed, including abroad, and apply Chapter 1 insofar as compatible with Chapter 2 and the Convention.
+
+**Proposition-level authority:** Justice Thomas’s Part I, unanimous.
+
+**Limits and questions not reached:** Article II requires recognition of written undertakings concerning an arbitrable subject arising from a defined legal relationship, contractual or otherwise. It includes a contract clause or agreement signed by the parties or contained in exchanged letters or telegrams. On a party’s request a court must refer a covered matter unless the agreement is null and void, inoperative or incapable of performance. Those duties do not exhaust enforcement rights. All three contracts here bore signatures. The general need for signatures remains open.
+
+##### What must the applicant establish against each party, and who decides scope?
+
+**Holding:** The applicant must establish a consent-based right to enforce the particular undertaking against each resisting party and its coverage of each dispute. Courts independently determine statutory coverage, assent, enforcement rights and whether the parties clearly and unmistakably delegated the particular question of scope. They decide scope independently absent delegation and must refer a delegated question even if the demand appears groundless.
+
+**Proposition-level authority:** Justice Thomas’s Part II, unanimous.
+
+**Material application:** GE Energy supplied motors as a subcontractor. The District Court relied on definitions extending references to the seller to subcontractors unless expressly excluded. That approach left estoppel unresolved in the successor owner’s and insurers’ suits over defects.
+
+**Limits and questions not reached:** Shared transactions, overlapping claims and convenience alone cannot supply consent. Generally applicable defenses remain available under §2. On application under §3 the court must stay trial of referable issues until arbitration proceeds as agreed unless the applicant is in default in pursuing arbitration. Section 205 removal stands independently of entitlement to arbitrate. Section 208 does not preserve GE Energy’s standalone Chapter 1 argument raised first in supplemental appellate briefing.
+
+**Operative remedy or transition:** The Court reversed the signature bar and remanded, 9–0, leaving the refusal to return the case to state court intact. The Eleventh Circuit must determine governing law and the reach of the German law clause, examine estoppel separately for Outokumpu and each insurer, distinguish preserved contract, beneficiary, succession or agency grounds, address defenses and allocate scope questions. Necessary findings belong to the District Court.
+
+**Treatment of earlier authority:** *Arthur Andersen v. Carlisle* preserves party-specific contract rights under §3, including estoppel, assumption, agency, incorporation and third-party beneficiary rights, and informs §208. *First Options* sets the delegation requirement. *Henry Schein* preserves judicial determination of antecedent rights and requires referral within a valid delegation.
 
 ### Securities fraud economic loss and pleading
 

@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Environmental Law
@@ -164,7 +164,11 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Proposition-level authority:** Roberts’s opinion, unanimous.
 
+**Current-force modification:** *Hoopa Valley Tribe* extends the receipt rule to agreed annual withdrawal and immediate unchanged resubmission of the same continuing request. The clock runs from initial receipt for each authority. Waiver affects only the pending federal application.
+
 **Treatment of earlier authority:** *Miccosukee* concerns an addition of pollutants under §402. Its inquiry into whether water bodies are distinct does not govern a §401 discharge. *PUD No. 1* assumed a qualifying discharge and left the same-river question open.
+
+**Later-authority backlinks:** *Hoopa Valley Tribe v. Federal Energy Regulatory Commission*, D.C. Circuit No. 14-1271, May 7, 2020, Part IV, agreed deferral.
 
 ##### What certification may require after a qualifying discharge from a hydroelectric facility
 
@@ -175,6 +179,29 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 **Operative remedy or transition:** Affirm the judgment sustaining certification at all five facilities. Minimum-flow and fish-and-eel passage requirements remain enforceable on the schedules in the existing certificates and licenses. Warren challenged the discharge trigger. No independent objection to an individual condition was decided.
 
 **Treatment of earlier authority:** *PUD No. 1* distinguishes the threshold discharge from the permissible reach of conditions needed to protect water quality across the licensed activity.
+
+### Waiver by agreed deferral of an unchanged water-quality request
+
+#### Hoopa Valley Tribe v. Federal Energy Regulatory Commission — waiver of certification
+
+**Docket or dockets:** D.C. Circuit No. 14-1271.
+**Decided:** May 7, 2020.
+
+##### Did the agreed annual withdrawals and immediate resubmissions restart the period under §401 of the Clean Water Act?
+
+**Holding:** Under 33 U.S.C. §1341(a)(1) an authority that fails or refuses to act within a reasonable period after receipt, at most one year, waives certification for that federal application. A written agreement to defer the same continuing request by annual withdrawal and immediate unchanged resubmission leaves the original period running. Establish receipt, continuity and lapse separately for each authority. No showing of bad faith or contractual relinquishment is required.
+
+**Proposition-level authority:** Justice Thomas’s Part IV, unanimous.
+
+**Material application:** A federally licensed or permitted activity that may discharge into navigable waters requires certification by the originating State, the appropriate interstate agency or, if the responsible authority lacks power, the Administrator of the Environmental Protection Agency. Public notice on each application and hearings as deemed appropriate must fit within the period. A license requires certification or waiver and cannot issue after denial. Both California and Oregon received requests in 2006. Each kept the same Klamath request undecided for more than a year even measured from the agreed deferral. The annual letters neither ended the requests nor decided them.
+
+**Limits and questions not reached:** The maximum sufficed without selecting a shorter reasonable period. Genuine abandonment, unilateral withdrawal, material changes and a separate future decommissioning proposal fall outside the decision.
+
+**Operative remedy or transition:** Affirm the D.C. Circuit’s vacatur of the orders. Both States waived certification for this application. The Commission must resume review without either certificate and apply the remaining procedural and substantive licensing requirements to decide issuance and lawful terms.
+
+**Treatment of earlier authority:** *S. D. Warren* recognizes the deadline and allows an identifiable return flow without an added pollutant to trigger certification. Under *PUD No. 1* lawful conditions on the activity needed to meet applicable federal limits and appropriate state water-quality requirements become license conditions.
+
+For *Hoopa Valley Tribe v. Federal Energy Regulatory Commission*, D.C. Circuit No. 14-1271, May 7, 2020, see Federal Courts: Justiciability for rehearing and the Tribe’s stake, Federal Courts: Immunities and Remedies for joinder of the certifying States, and Administrative Law for review of the Commission’s authority.
 
 ### CERCLA response costs and legal services
 
@@ -800,6 +827,45 @@ For the other questions in EME Homer City (April 29, 2014, Nos. 12-1182 and 12-1
 
 **Proposition-level authority:** Part VI-B of Ginsburg’s opinion of the Court, joined by Kennedy, Breyer, Roberts, Sotomayor and Kagan (six Justices).
 
+### Completion of interstate ozone reductions
+
+#### Wisconsin v. Environmental Protection Agency
+
+**Docket or dockets:** D.C. Circuit No. 16-1406 and consolidated petitions.
+**Decided:** June 15, 2020.
+
+##### By when must an upwind State eliminate its significant contribution to ozone nonattainment?
+
+**Holding:** Under Clean Air Act §§110(a)(2)(D)(i)(I) and 181(a), an upwind State or the Environmental Protection Agency acting through a federal plan generally must eliminate its significant contribution to downwind ozone nonattainment as expeditiously as practicable and no later than the linked downwind area’s applicable attainment date. Plan submission, revision and issuance periods do not extend that date.
+
+**Proposition-level authority:** Justice Thomas’s Part I, unanimous.
+
+**Limits and questions not reached:** On state application EPA may grant up to two one-year extensions. Each requires compliance with every applicable plan requirement and commitment for the area and at most one ozone exceedance in the preceding year. Lawful reclassification may alter future dates without excusing an earlier failure. The duty to prevent interference with maintenance remains distinct. The Court left timing for maintenance alone open.
+
+**Treatment of earlier authority:** *Whitman* preserves applicable ozone classifications and dates after revision of the standard. *EME Homer City* distinguishes plan issuance from compliance. Under §110(a)(1) a State ordinarily has three years after a new or revised standard, or less if EPA so directs, to adopt and submit a plan after reasonable notice and public hearings. A finding that the State failed to file or meet minimum completeness requirements, or full or partial disapproval, allows EPA to issue a federal plan immediately under §110(c)(1). EPA must do so within two years unless the State cures and EPA accepts the cure before promulgation. Quantification starts no new period. Under §110(k)(5) a finding of substantial inadequacy in an applicable plan requires EPA to make its finding and notice public, notify the State of deficiencies and require necessary revisions. EPA may allow reasonable submission periods within eighteen months of notice.
+
+##### Does uncertainty about feasible controls justify leaving remaining reductions undated?
+
+**Holding:** EPA may phase controls to achieve timely compliance. Ordinary uncertainty about models, control options and installation times cannot justify leaving an identified significant contribution outstanding indefinitely. Under §307(d)(9) courts correct action beyond statutory power or arbitrary or capricious action while respecting supported technical choices within that power.
+
+**Proposition-level authority:** Justice Thomas’s Part II, unanimous.
+
+**Material application:** The 2016 Update imposed continuing duties. Although the July 2015 marginal deadline had passed, many moderate areas faced July 20, 2018. Uncertainty about additional controls supported the 2017 power-sector measures but supplied no endpoint for the remaining obligation despite projected risks of nonattainment.
+
+**Limits and questions not reached:** No actual conflict of Title I duties requiring another timetable appeared. The Court left that possibility open.
+
+**Treatment of earlier authority:** *City of Arlington* and *PDR Network* require independent review of delegated authority and means. *Hoopa Valley* confines review to the agency’s reasons. *EME Homer City* permits preserved challenges to new duties without reopening final plan decisions. Its allocation rules remain intact. After establishing significant contribution or interference with maintenance at physically linked sites, EPA may weigh costs and air-quality gains without fixed monitor shares or shifting an unrelated State’s duty. EPA must avoid both shortfalls and cuts beyond all linked needs. Incidental benefits elsewhere are permissible. Where a one-percent screen applies, a State can challenge a budget forcing reductions below it at every linked site.
+
+##### Should the interim controls remain in force while EPA supplies a lawful endpoint?
+
+**Holding:** Under §307 and 28 U.S.C. §2106 the missing endpoint here warrants prompt action on remand with interim limits in force. Removing those limits would impede attainment and disrupt allowance markets. A judicial deadline for delay requires a proper proceeding and findings on the delay and steps lawfully required to complete the rule.
+
+**Proposition-level authority:** Justice Thomas’s Part III, unanimous.
+
+**Operative remedy or transition:** The Court affirmed the limited remand without vacatur, 9–0. EPA must promptly reassess current linked needs and set an enforceable prospective completion schedule under lawful dates. The record did not warrant a six-month order. The D.C. Circuit must hear the parties before changing interim arrangements and may enforce its mandate, including on a supported petition to compel action for unreasonable delay. Its other dispositions stand. The separate Close-Out Rule judgment and enforcement complaint lay outside review.
+
+**Treatment of earlier authority:** *EME Homer City* confines relief to the demonstrated defect.
+
 ### Control measures before redesignation of a nonattainment area
 
 #### Ohio v. Sierra Club — attainment and state plan approval
@@ -1068,6 +1134,35 @@ See also [reviewability and the scope of delegated authority](../HOLDINGS.md#rev
 
 **Treatment of earlier authority:** *Aviall* continues to require the specified civil action for §113(f)(1) contribution. The United States may invoke that provision in response to Atlantic Research’s present §107 suit.
 
+### Landowner responsibility and federal authorization of private restoration
+
+#### Atlantic Richfield Co. v. Christian — conditions on private restoration
+
+**Docket or dockets:** No. 17-1498.
+**Decided:** April 20, 2020.
+
+For finality of the supervisory judgment and Montana’s authority to hear the tort suit in *Atlantic Richfield Co. v. Christian*, No. 17-1498, April 20, 2020, see Federal Courts.
+
+##### Who must obtain federal authorization to undertake remedial action at a contaminated facility?
+
+**Holding:** Under §122(e)(6) of the Comprehensive Environmental Response, Compensation, and Liability Act, a potentially responsible party needs federal authorization to undertake remedial action at a facility once the remedial investigation and feasibility study begin there. The trigger applies when the President initiates the investigation and study or a potentially responsible party does so under an administrative order or consent decree. Under §§101(9) and 107(a), a current owner of land where hazardous substances came to rest qualifies unless a statutory exclusion applies. Designation, enforcement, settlement and judgment are unnecessary. A defense or a lapsed collection period alone does not remove the owner from that class.
+
+**Proposition-level authority:** Justice Roberts’s Part III, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Limits and questions not reached:** Section 107(q) excludes owner status based solely on actual or possible contamination of neighboring or similarly situated land by a release or threatened release from another’s property. The owner must prove every condition by a preponderance. The exclusion is unavailable to an owner who caused, contributed to or consented to the release, is independently potentially liable for response costs or was formed by reorganizing a potentially liable business. So is an affiliate of a potentially liable person through direct or indirect family ties or contractual, corporate or financial relationships. Relationships created by contracts to sell goods or services are excepted. The owner must take reasonable steps to stop continuing releases, prevent threatened releases and limit exposure. Owners must cooperate fully with authorized responders and restorers and provide assistance and access. Owners must respect land restrictions and institutional controls, obey presidential information requests and subpoenas and give required discovery or release notices. Acquisition requires all appropriate inquiry under §101(35)(B) without knowledge or reason to know of actual or possible contamination from land neither owned nor operated by the purchaser. For contamination solely by groundwater migration from another property through a subsurface aquifer, reasonable steps require groundwater investigation or remediation systems only to the extent provided by the May 24, 1995 EPA policy. A purchaser with knowledge must qualify separately under §101(40) to claim purchaser protection.
+
+**Treatment of earlier authority:** *Aviall* applies §113(f)(1)’s civil-action trigger for contribution. Section 122(e)(6) turns on investigation. *Atlantic Research* preserves direct recovery of qualifying voluntary costs as distinct from reimbursement and recognizes potential responsibility before judgment.
+
+##### May Montana bind a damages award to performance of the proposed restoration?
+
+**Holding:** Sections 114(a) and 302(d) preserve compatible state liability and remedies. A state court may not commit an award to work that §122(e)(6) prohibits the recipients from undertaking without federal authorization. Choosing a less extensive federal remedy does not alone preclude every more extensive state measure.
+
+**Proposition-level authority:** Justice Roberts’s Part IV, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan and Kruger.
+
+**Material application:** The Anaconda investigation had reached remedy selection. The trust would require deeper excavation, stricter arsenic targets and a groundwater barrier beyond the Environmental Protection Agency’s plan. This remedial work exceeded ordinary land use. No owner had established an exclusion and the agency had not authorized the added work.
+
+**Operative remedy or transition:** Vacated 7–2 only insofar as the supervisory judgment sustained summary judgment rejecting the federal authorization defense. On remand Montana may proceed with liability and ordinary compensation. Consider preserved exclusions owner by owner under their statutory burdens and condition relief tied to covered work on authorization. Whether any further conflict exists depends on the work ultimately proposed or permitted. Compare the obligations the award would impose with the actual federal requirements then applicable.
+
 ### CERCLA discovery dates and independent state statutes of repose
 
 #### CTS Corp. v. Waldburger, 573 U.S. 1 (2014)
@@ -1258,6 +1353,47 @@ The judgment under review addresses the enacted prospective rules. April 28 prec
 
 **Treatment of earlier authority:** *South Florida Water Management District v. Miccosukee Tribe of Indians* requires an addition even when a source merely conveys preexisting pollutants. Here the parties agreed that each crossing lay within one body of water.
 
+### Delivery of pollutants from a point source through groundwater
+
+#### County of Maui v. Hawaii Wildlife Fund
+
+**Docket or dockets:** No. 18-260.
+**Decided:** April 23, 2020.
+
+##### May citizens enforce the Clean Water Act’s permit requirement against the County for its injection wells?
+
+**Holding:** Under 33 U.S.C. §1365, citizens may sue the discharger in district court to enforce an existing permit requirement against a continuing unauthorized discharge. They must show an actual addition of a pollutant from a point source to covered waters without the required authorization.
+
+**Proposition-level authority:** Justice Breyer’s Part I, joined by Stone-Zsela, Ginsburg, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** Section 1362(14) expressly includes wells. The wastewater carried pollutants into the Pacific from outside it. The settlement reserved liability for review. The remaining issue within the grant was whether each well delivered the pollutants to the ocean.
+
+**Treatment of earlier authority:** *Decker* permits construction of the existing requirement in an enforcement suit. A challenge to the validity of agency action listed in §1369(b) belongs in the court of appeals. Under *Miccosukee* a source may convey pollutants produced elsewhere. *Los Angeles County Flood Control District* concerned movement within the same water. *Deaton*, *Rapanos* and *Carabell* concern proof of geographic coverage through actual connections between waters, a distinct issue.
+
+##### When does delivery through groundwater or another nonpoint medium require a permit?
+
+**Holding:** Sections 1311(a), 1342 and 1362(12) cover direct discharge and its functional equivalent. A permit is required when the point source delivers the pollutant into covered waters so directly that the addition occurs much as it would if the outlet emptied there.
+
+**Proposition-level authority:** Justice Breyer’s Part II for the same seven.
+
+**Material application:** Transit time and distance usually matter most. Examine the route, medium, dilution, chemical changes, fraction arriving, concentration or dispersion of the entry and retention of the discharge’s identity. No factor has a fixed weight or threshold. Moving an outlet a short distance inland may leave delivery intact. Fair traceability and more than minimal quantity alone do not suffice. General foreseeability or proximate cause can likewise include pollution redistributed long after release. Downstream harm is a separate inquiry. Sections 1288 and 1329 preserve state management of nonpoint pollution.
+
+**Treatment of earlier authority:** Under *Mead* and *Christensen*, the Environmental Protection Agency’s 2019 statement carried only persuasive weight for want of an exercise of delegated authority to bind. Its blanket exclusion of groundwater overlooked short passages and departed from prior attention to direct connections. *Kisor* concerns an agency’s own regulation.
+
+##### What proof of delivery must the citizens offer for each well?
+
+**Holding:** The citizens bear the burden of proving the unauthorized addition from each source by a preponderance. Observation, admissions or circumstantial evidence can suffice without tracer testing. To obtain summary judgment they must establish each essential fact free of genuine dispute.
+
+**Proposition-level authority:** Justice Breyer’s Part III for the same seven on both pairs of wells.
+
+**Material application:** For Wells 3 and 4, first arrival after 84 days about half a mile away, an estimated 64 percent reaching the ocean and entry principally through two narrow clusters of seeps strongly support delivery. Even accepting those measurements, the courts must consider dispersion and changes en route. Well 1 went untested and the study detected no tracer from Well 2. Conceded arrival proves destination alone. The other wells’ results cannot supply the missing proof of route, quantity and manner of entry.
+
+**Limits and questions not reached:** Under *McWilliams* the separate fair-notice issue remains outside the grant. Whether groundwater itself is a point source or covered water also remains open.
+
+**Operative remedy or transition:** The Court vacated the Ninth Circuit’s judgment as to both pairs, 7–2 each, and remanded for separate reconsideration. The courts may develop the evidence, must try genuine material disputes and may consider preserved alternative grounds concerning groundwater itself. Any resulting change in liability must be implemented under the settlement and applicable law.
+
+**Treatment of earlier authority:** *Miccosukee* precludes summary judgment on disputed essential discharge facts. *Sulyma* requires independent Rule 56 review crediting the opponent’s supported account and reasonable favorable inferences.
+
 ### Industrial stormwater permits for roads serving timber operations
 
 #### Decker v. Northwest Environmental Defense Center, 568 U.S. 597 (2013) — former industrial-stormwater rule
@@ -1432,6 +1568,34 @@ See also [effective relief after construction](../HOLDINGS.md#effective-relief-a
 **Limits and questions not reached:** The verifications issued no individual permit for the route. A crossing beyond the permit’s terms needs other lawful authorization. Promulgation of the nationwide permit lay outside the grant of review.
 
 **Operative remedy or transition:** D.C. Circuit affirmed as to both sets of easements and the water crossings. The authorizations and conditions remain in force. The Court denied route-wide reassessment and an injunction.
+
+### Pipeline rights beneath national trails in federal forests
+
+#### United States Forest Service v. Cowpasture River Preservation Association and companion case
+
+**Docket or dockets:** Nos. 18-1584 and 18-1587.
+**Decided:** June 15, 2020.
+**Companion or consolidated matters:** Atlantic Coast Pipeline, LLC v. Cowpasture River Preservation Association, No. 18-1587, presented the same crossing and statutory question. Both holdings apply to both cases.
+
+##### Does Park Service administration of the Appalachian Trail include the forest estate beneath the route?
+
+**Holding:** The exclusion in 30 U.S.C. §185(b)(1) depends on administration of the affected land itself as part of the National Park System. Administration of the Trail through a right-of-way across a national forest does not alone transfer the underlying forest estate to that System.
+
+**Proposition-level authority:** Justice Roberts’s Part I, joined by Stone-Zsela, Thomas, Ginsburg, Breyer, Kruger and Gorsuch.
+
+**Material application:** Under 16 U.S.C. §1244(a)(1), Interior administers the Trail primarily as a footpath in consultation with Agriculture. Park powers under 16 U.S.C. §1246(i) and the definition in 54 U.S.C. §100501 leave intact the other agencies’ duties preserved in §1246(a)(1)(A). The Secretaries may transfer management of a segment by joint memorandum under subparagraph (B). No separate transfer of the underlying George Washington National Forest estate appears here. The draft decision gave no notice of a proposed Mineral Leasing Act grant, so failure to object then posed no bar.
+
+**Treatment of earlier authority:** *City of Arlington* and *PDR Network* require independent examination of statutory authority and authorized means under 5 U.S.C. §706(2)(C). Both *Sturgeon* decisions distinguish particular interests within a unit. Their Alaska title requirements remain specific to that statute.
+
+##### May the Forest Service consider granting this pipeline crossing?
+
+**Holding:** Under 30 U.S.C. §185(a) and (c) the Forest Service has surface jurisdiction and may grant a pipeline right-of-way across this retained forest estate. No agency may use §185 on land independently in the Park System. Section 185(b)(1) also bars grants the responsible official finds inconsistent with a federal reservation’s purposes. Under 16 U.S.C. §1246(c) the use must avoid substantial interference with the Trail’s nature and purposes.
+
+**Proposition-level authority:** Justice Roberts’s Part II for the same seven.
+
+**Limits and questions not reached:** The proposed depth of about 600 feet creates no exception. Section 1248(a) contemplates rights under a trail subject to protective conditions and the governing park or forest laws. The pipeline authority comes from §185.
+
+**Operative remedy or transition:** The Court reversed the denial of statutory authority and remanded in both cases, 7–2 each. The 2018 decision and permit remain vacated on independent National Forest Management Act and National Environmental Policy Act grounds outside review. On reconsideration the Service must apply the 2012 Planning Rule to plan amendments, assess whether project needs can reasonably be met outside the forest, independently evaluate route alternatives, address environmental effects and mitigation and enforce reservation and Trail protections for any renewed grant.
 
 ### Relief following vacatur of a crop deregulation
 

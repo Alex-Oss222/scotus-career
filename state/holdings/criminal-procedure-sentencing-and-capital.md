@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2018
-**Processed through:** June 27, 2019, after all 105 completed OT2018 Court events.
+**Last completed October Term:** 2019
+**Processed through:** July 14, 2020, after all 96 completed OT2019 Court events.
 **Edition:** January 1, 2027
 
 ## Criminal Procedure: Sentencing and Capital Punishment
@@ -802,7 +802,11 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Proposition-level authority:** O’Connor’s opinion for the Court, joined by Stone-Zsela, White, Blackmun, Stevens, Kennedy, Souter and Thomas: eight votes. Thomas also writes separately; Scalia dissents.
 
+**Current-force modification:** *McKinney* extends the choice between actual reweighing and proof of harmlessness to exclusion of relevant mitigation. Once eligibility is lawfully supported, an authorized appellate sentencer may choose anew on a sufficient record. Reading the record again cannot supply necessary evidence omitted because of the exclusion. To sustain the former choice the State must prove beyond a reasonable doubt that exclusion did not contribute to death.
+
 **Treatment of earlier authority:** Clemons v. Mississippi, 494 U.S. 738 (1990), applied: lawful state appellate cure is permitted, automatic factor-count affirmance is not. Stringer v. Black (March 9), Sochor v. Florida (June 8) and Espinosa v. Florida (June 29), all 1992, applied at their controlling levels: actual weighing error requires actual constitutional correction. Chapman v. California, 386 U.S. 18 (1967), preserves the State’s beyond-reasonable-doubt harmlessness obligation.
+
+**Later-authority backlinks:** *McKinney v. Arizona*, No. 18-1109, February 25, 2020, Part IV, appellate treatment of excluded mitigation.
 
 ##### Arizona’s adjudication did not cure this sentence
 
@@ -1518,6 +1522,57 @@ For review of Oregon’s federal evidentiary direction, see [Federal Courts](../
 **Operative remedy or transition:** Impose a lawful noncapital sentence unless Florida independently authorizes and pursues new capital proceedings within constitutional limits. Any new hearing must meet the eligibility requirements before selection.
 
 **Treatment of earlier authority:** *Bullington* protects an acquittal of death. Under *Poland*, rejection of a particular aggravator alone is insufficient. *Sattazahn* separately protects a conclusive mandatory life judgment.
+
+### Capital eligibility and appellate consideration of previously excluded mitigation
+
+#### McKinney v. Arizona — eligibility, selection and relief
+
+**Docket or dockets:** No. 18-1109.
+**Decided:** February 25, 2020.
+
+##### What finding could authorize death for each murder?
+
+**Holding:** Under the Sixth and Fourteenth Amendments the jury must find beyond a reasonable doubt any present-offense aggravating fact indispensable to authorizing death, unless validly admitted as an element or determined by a judge under the same burden after lawful jury waiver.
+
+**Proposition-level authority:** Justice Kagan’s Part III, joined by Stone-Zsela, Roberts, Sotomayor, Kruger and Gorsuch.
+
+**Material application:** For Mertens, pecuniary gain and an especially heinous, cruel or depraved killing were distinct present-offense grounds. For McClain the State relied on gain and the Mertens conviction. That conviction establishes only what the jury decided. Independent sufficiency could affect whether gain was indispensable without proving gain or settling the effect on sentence.
+
+**Limits and questions not reached:** The reported verdicts and judicial findings cannot sustain these affirmances. Arizona declined to defend its findings as compliant and agreed to return the case to the trial court if the jury guarantee applied. That concession establishes no jury finding and leaves the availability of distinct defenses to be tested.
+
+**Treatment of earlier authority:** *Ring* and *Hurst* separate eligibility from selection. *Gatewood* protects necessary recidivist facts as elements on direct review. *Ring* and *Summerlin* reserved prior-conviction sufficiency. No established independent ground here requires decision on collateral reach for such facts.
+
+##### Can an omitted eligibility finding be harmless without a formally equivalent jury finding?
+
+**Holding:** For a properly reached discrete omission the State must prove beyond a reasonable doubt that the error contributed neither to the actual adjudication nor to death. A necessarily equivalent finding suffices. The jury’s actual decisions may otherwise establish noncontribution reliably in light of all instructions, issues, required findings, trial evidence and material conflicts.
+
+**Proposition-level authority:** Justice Kagan’s Part III, joined by Stone-Zsela, Roberts, Sotomayor, Kruger and Gorsuch.
+
+**Limits and questions not reached:** Sufficiency, a prediction about a jury, new credibility determinations and later weighing cannot replace that examination. The limited account of the verdicts neither proves harmlessness nor forecloses every legally available ground.
+
+**Treatment of earlier authority:** *Neder*, *Ring*, *Summerlin* and *Hurst* direct the inquiry to what the jury actually adjudicated and the effect on sentence.
+
+##### When may an appellate sentencer remedy exclusion of mitigating evidence?
+
+**Holding:** Once eligibility is lawfully established or the State shows that an omitted finding was harmless, a state-authorized appellate sentencer may independently choose the sentence on a sufficient record. The Eighth Amendment requires actual consideration of all relevant mitigation and a genuine opportunity for each supported circumstance to affect the result. To sustain the former choice instead, the State must prove beyond a reasonable doubt that exclusion did not contribute to death. Neither course supplies eligibility.
+
+**Proposition-level authority:** Justice Kagan’s Part IV, all except Breyer.
+
+**Material application:** Arizona expressly considered childhood abuse, post-traumatic stress disorder, age and expert evidence on both counts. A causal connection may affect weight but cannot condition consideration. If exclusion impaired development of necessary evidence, provide a proceeding capable of supplying the missing proof or findings unless another lawful cure suffices. That issue remains open if further selection is necessary.
+
+**Treatment of earlier authority:** *Clemons*, *Sochor* and *Richmond* allow a genuine new choice distinct from harmlessness, here extended to omitted mitigation. *Eddings* and *Tennard* require consideration without a causal prerequisite. *Hurst* permits individualized judicial selection with findings and review. Under *Marsh* even equal balance requires an affirmative choice of death.
+
+##### What must Arizona do on each count?
+
+**Holding:** Each sentence requires separate lawful support for eligibility and a constitutionally sufficient resolution of the mitigation error. Arizona must honor its undertaking to return the case to the trial court and consider only grounds surviving its concession and any forfeiture.
+
+**Proposition-level authority:** Justice Kagan’s Part III and the conditional mandate supported by Stone-Zsela, Roberts, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material judgment:** The Court vacated both 2018 affirmances of death and remanded, 8–1 on each, all except Thomas. Both convictions stand. Neither sentence may be implemented on the vacated affirmance.
+
+**Operative remedy or transition:** Under 28 U.S.C. §2106 return through the Arizona Supreme Court. Test any independent eligibility ground on the actual record and review each omission properly before the court under Part III. Absent sufficient lawful support, vacate the affected sentence and impose a lawful noncapital sentence unless Arizona independently authorizes and pursues constitutionally permissible capital proceedings. Neither count ended in an acquittal of death. Any further capital proceeding requires lawful eligibility before selection and full consideration of relevant mitigation. There is no unconditional order for jury resentencing.
+
+For *McKinney v. Arizona*, No. 18-1109, February 25, 2020, see Federal Courts for jurisdiction and Federal Courts: Habeas and Collateral Review for state enforcement of the jury protection despite finality.
 
 ### Retrospective loss of parole consideration
 
@@ -2752,6 +2807,27 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 **Operative remedy or transition:** The Fifth Circuit’s judgment was vacated with instructions to return the case for deletion of both commands. A nonbinding recommendation is permissible. The mandate orders no plenary resentencing and awards no designation or credit. Those matters concern execution, subject to administrative review and any available later §2241 challenge.
 
 **Treatment of earlier authority:** *United States v. Wilson* assigns initial detention-credit computation to the Bureau after sentencing.
+
+### Consecutive service and a state sentence yet to be imposed
+
+#### Davis v. United States — service directions and relief
+
+**Docket or dockets:** No. 19-5421.
+**Decided:** March 23, 2020.
+
+##### What relief can the reviewing court lawfully direct concerning an anticipated state sentence?
+
+**Holding:** Under 18 U.S.C. §3584(a) a federal court may order concurrent or consecutive service only for terms imposed together or when an undischarged term already binds the defendant. It may recommend either arrangement for a future state term. Neither a relevant-conduct connection nor later imposition of the state term supplies power to bind the parties.
+
+**Proposition-level authority:** Unanimous remedial direction in the Court’s summary opinion.
+
+**Material application:** The Bureau of Prisons may designate a state institution under §3621(b) and must consider a pertinent recommendation. Removing an unauthorized command creates no default for designation. Prior detention credit under §3585(b) separately excludes time credited against another sentence.
+
+**Operative remedy or transition:** The Court allowed Davis to proceed without paying fees, granted certiorari, summarily vacated the Fifth Circuit’s judgment only on the October service issue and remanded. On remand apply Rule 52(b) on the existing record. Before reviewing any separate challenge to sentencing power, determine whether briefing and preservation rules bring it within the appeal. If so, examine the oral and written directions under the applicable standard and arrange removal of any unauthorized command if relief is warranted and within the appeal. The pleas, length of imprisonment and unchallenged service provisions stand.
+
+**Treatment of earlier authority:** *Setser* governs both kinds of prospective order and preserves the Bureau’s separate authority. *Booker* and *Fanfan* retain binding ranges on constitutionally established facts. Guidelines §§1B1.3(a)(2) and 5G1.3(c) cannot enlarge statutory power.
+
+For *Davis v. United States*, No. 19-5421, March 23, 2020, see Criminal Procedure for review of forfeited factual objections.
 
 ### Federal sentence coordination with a future state sentence
 
@@ -3996,6 +4072,35 @@ For review of Florida’s prejudice adjudication and the terms of the conditiona
 
 **Treatment of earlier authority:** *Strickland v. Washington* supplies the reasonable-probability standard. *Wiggins v. Smith* requires comparison with the sentencing case competent investigation would have permitted. *Rompilla v. Beard* requires weighing omitted impairment and life-history evidence even when the defendant’s family testified in mitigation.
 
+### Uninvestigated mitigation and evidence of future danger at capital sentencing
+
+#### Andrus v. Texas
+
+**Docket or dockets:** No. 18-9674.
+**Decided:** June 15, 2020.
+
+##### Did counsel have a reasonable basis for limiting the punishment investigation?
+
+**Holding:** The Sixth and Fourteenth Amendments require capital counsel to investigate substantial, reasonably available leads both in mitigation and in answer to the case for death unless informed professional judgment reasonably supports stopping. Counsel’s preparation here fell below prevailing professional norms.
+
+**Proposition-level authority:** The Court’s summary per curiam opinion, Part I, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger. Thomas and Gorsuch also agree that performance was deficient without joining the opinion.
+
+**Material application:** Counsel offered some defense but did too little to investigate family and psychiatric history or allegations of earlier violence. Witnesses and records developed at the state hearing exposed substantial leads counsel lacked a basis to assess for value, risk or rebuttal.
+
+**Treatment of earlier authority:** *Strickland* supplies the objective standard at the time of representation. *Wiggins* conditions strategic deference on informed inquiry. *Porter* addresses accessible family and medical sources and *Rompilla* available records the State intends to use substantially in aggravation. *Van Hook* permits an informed stop where investigation would largely duplicate prior work. Under *Hinton* the Court independently reviews the constitutional question under 28 U.S.C. §1257(a), respecting supported historical findings. Section 2254(d) does not govern review of this state collateral judgment.
+
+##### How must Texas determine prejudice when deficient investigation shaped the punishment record?
+
+**Holding:** Andrus must show a reasonable probability of a lawful sentence less than death with competent representation, sufficient to undermine confidence in the sentence. Texas Code of Criminal Procedure art. 37.071, §2 requires the assent of all jurors to death. A reasonable probability that even one conscientious juror would have withheld that assent on future danger or mitigation suffices. Compare all trial proof with credible evidence competent preparation would have added, its adverse implications and the State’s reasonably available response.
+
+**Proposition-level authority:** The Court’s summary per curiam opinion, Part II, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Kruger.
+
+**Material application:** The killings and earlier and custodial incidents weigh heavily. Neglect, care of siblings, violence, psychiatric distress and prolonged juvenile isolation could affect blame, explain conduct or rebut allegations of danger. Additional evidence might also reinforce the case for future violence. The state majority’s combined rejection of both elements might rest on performance alone. Its criticism of the hearing judge’s formulation and a separate concurrence establish no surviving independent comparison. Brevity alone supplies no ground for disturbing the judgment.
+
+**Operative remedy or transition:** On the papers under Rule 16, vacate denial of the punishment claim and remand under §2106 to the Texas Court of Criminal Appeals for necessary findings, weighing and decision of prejudice alone, 7–2. If proved, set aside the death sentence and conduct a new punishment proceeding if Texas pursues death, or impose a lawful lesser sentence. Otherwise deny the claim. The conviction and unrelated dispositions stand.
+
+**Treatment of earlier authority:** *Strickland* requires both showings. *Cronic* addresses complete loss of adversarial representation. *Sears* requires the full comparison even after a plea for mercy. Mere possibility falls short, but neither identification of a juror nor a more-likely-than-not showing is necessary. Five Justices in *Pinholster* support considering one juror where unanimity is required. *McKinney* addressed exclusion of mitigation on an adequate record. Rereading a record cannot supply omitted evidence.
+
 ### Mistaken limits on expert funding and prejudice on capital murder counts
 
 #### Hinton v. Alabama, 571 U.S. 263 (2014)
@@ -4330,6 +4435,27 @@ For civil action and preliminary relief, see [Federal Courts: Immunities and Rem
 **Proposition-level authority:** Sotomayor’s opinion for the same five Justices.
 
 **Limits and questions not reached:** Rule 52(a) protects a trial court’s choice between plausible expert accounts. The subsidiary findings concerning the state expert’s qualifications, loss of consciousness and the safeguards remained in place. This determination concerns likelihood of success. Permanent relief depends on the full merits record.
+
+### Risk of conscious suffering before pentobarbital blocks sensation
+
+#### Barr v. Lee — the medical showing supporting preliminary protection
+
+**Docket or dockets:** No. 20A8.
+**Decided:** July 14, 2020.
+
+For *Barr v. Lee*, No. 20A8, July 14, 2020, see Federal Courts: Immunities and Remedies for interim burdens, timing, equitable balance and limits on relief.
+
+##### Did the evidence support preliminary protection against the single-drug procedure assuming competent administration?
+
+**Holding:** The preliminary finding that the single-drug pentobarbital procedure posed an objectively substantial danger of severe conscious suffering without reasonably timely safeguards survived clear-error review. Credited direct evidence of that danger can support likely success without deliberate cruelty or proof of a replacement method. A triable dispute alone would be insufficient.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s signed explanation for the Court, adopted by Ginsburg, Breyer, Sotomayor, Kagan, Kruger and Gorsuch.
+
+**Material application:** Lung fluid at autopsy alone could not establish when consciousness ended. Edgar and Van Norman connected the physical findings to distress before loss of sensation, which can follow loss of responsiveness. The judge weighed and credited that evidence against prior use and evidence of rapid insensibility. A feasible, readily implemented alternative materially reducing conscious suffering can show avoidability. The direct showing independently sustained preliminary protection under the Eighth Amendment despite disputes over the feasibility and reliability of medication before dosing and a firing squad.
+
+**Limits and questions not reached:** The assessment concerns only preliminary findings on July 14. The final medical determination and independent statutory claims were outside the application.
+
+**Treatment of earlier authority:** *Baze* excludes speculative mishaps. *Glossip* asks about demonstrated danger and timely protection. *Bucklew* permits direct proof and distinguishes evidence warranting trial from proof sufficient for relief.
 
 ### Memory loss, dementia and present understanding of the reason for execution
 
@@ -6343,6 +6469,35 @@ See [presentation, retroactivity and relief from the resulting custody](../HOLDI
 **Material judgment:** Part III, joined by Stone-Zsela, Scalia, Kennedy, Breyer, Roberts, Sotomayor and Kagan, affirmed the Fourth Circuit only on the state-maximum question. The 300-month firearm term and concurrent 240-month drug term stood. Thomas and Ginsburg would have remanded the firearm-sentence disposition.
 
 **Treatment of earlier authority:** United States v. Gatewood and United States v. Rodriquez distinguish legal classification from proof of the historical facts indispensable to the higher penalty. Shepard v. United States limits what earlier judicial records can establish. United States v. Cotton treats the indictment omission as nonjurisdictional and preserves each plain-error requirement upon forfeiture.
+
+### State drug offenses under the Armed Career Criminal Act
+
+#### Shular v. United States
+
+**Docket or dockets:** No. 18-6662.
+**Decided:** February 26, 2020.
+
+##### What must the elements of a state drug offense establish under 18 U.S.C. §924(e)(2)(A)(ii)?
+
+**Holding:** The Government must show that the elements necessarily involve manufacturing, distributing or possessing with intent to manufacture or distribute a substance controlled under 21 U.S.C. §802. The legally applicable state maximum at conviction must reach ten years. The statute specifies the activities directly and requires no additional match to a generic drug crime.
+
+**Proposition-level authority:** Justice Gorsuch’s opinion for a unanimous Court.
+
+**Material application:** Five Florida cocaine sales involved distribution. Possession of cocaine with intent to sell involved possession with intent to distribute. Under Fla. Stat. §§893.13(1)(a) and 893.101(2), lack of knowledge of illicit character is an affirmative defense. The resulting difference from the proposed generic offense does not defeat the match. Congress’s contrast between activities here and named crimes in §924(e)(2)(B)(ii) resolves the question without resort to lenity.
+
+**Treatment of earlier authority:** *Taylor*, *Stitt*, *Sims* and *Quarles* retain the elements comparison and the uniform definition for named burglary. The Court sustains the activity comparison in *United States v. Smith*. Under *Descamps* and *Mathis*, courts independently examine the statute and authoritative state law at conviction. Different penalties or required jury agreement may establish distinct crimes. State law must establish alternative elements requiring agreement before a court may consult the charge with instructions and verdict or the plea materials permitted by *Shepard*, including adopted plea terms, colloquy and expressly accepted findings. A list or single allegation alone is insufficient. If doubt remains, only necessary elements count. Even admitted conduct cannot narrow an overbroad element. Under *Rodriquez* and *McNeill*, a higher repeat-offender maximum counts only if applicable state requirements for history, timing, notice, invocation and adjudication were met. The actual sentence, an ordinary range allowing departures and a reduction confined to later crimes leave that maximum unchanged.
+
+##### What does classification establish toward the fifteen-year minimum?
+
+**Holding:** A judge classifies established convictions. That legal determination cannot supply the indispensable historical facts establishing three qualifying convictions for crimes on different occasions under §924(e)(1).
+
+**Proposition-level authority:** Justice Gorsuch’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The Court decided no independent charging, proof, waiver or occasions issue. Shular expressly disclaimed the separate question whether the federal activities themselves require knowledge of illicit character. Under Rule 14.1(a) and *Izumi*, later briefing alone did not justify enlarging the grant.
+
+**Operative remedy or transition:** As in *Quarles*, affirmance is confined to classification. The Eleventh Circuit’s judgment, the convictions and the 180-month sentence stand.
+
+**Treatment of earlier authority:** *Gatewood* and *Quarles* require a federal grand-jury charge and unanimous jury proof beyond a reasonable doubt of the convictions, identity, historical qualification and distinct occasions, subject to lawful waivers. A valid personal admission of an element may suffice under proper charging and waiver procedures. Upon jury waiver a judge may find charged facts under the same burden. A state plea supplies no federal waiver.
 
 ### Civil rights retained throughout and armed career criminal predicates
 
