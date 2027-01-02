@@ -231,3 +231,9 @@ Read each row against the earlier Records effective by that date. These are chec
 | 88 · Little Sisters and 89 · Our Lady | 2020-07-08 | Regulatory accommodation supplies no finding about the functions of either teacher. |
 | 91 · Vance and 92 · Mazars | 2020-07-09 | Judicial supervision of grand jury process differs from congressional authority and legislative purpose. |
 | 93 · McGirt and 94 · Sharp | 2020-07-09 | For Sharp, address §2254(d) independently on the earlier state-court record and law. A new boundary holding cannot supply clearly established law in 2005. Consider its merits effect only if that barrier is cleared and the holding is effective. |
+
+## Circuit allotments at the October Term 2020 opening
+
+This order takes effect outside the 96-event Court calendar.
+
+- [2020-09-18 · Interim allotment of the Third Circuit](../records/interim-circuit-allotments_admitted-institutional-event_2020-09-18.md) — Chief Justice Stone-Zsela designated John G. Roberts Jr., Associate Justice, as Circuit Justice for the Third Circuit in addition to the Seventh Circuit from September 18 through November 19, 2020.

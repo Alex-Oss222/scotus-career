@@ -37,7 +37,7 @@ Eight Justices sit at the opening of the Term. The White line is vacant.
 | District of Columbia Circuit | Alex-Lamar Stone-Zsela, Chief Justice | October 19, 2018 | Circuit allotment order of October 19, 2018. |
 | First Circuit | Stephen G. Breyer, Associate Justice | October 19, 2018 | Circuit allotment order of October 19, 2018. |
 | Second Circuit | Sonia Sotomayor, Associate Justice | October 19, 2018 | Circuit allotment order of October 19, 2018. |
-| Third Circuit | No serving Justice designated. | Vacant since September 18, 2020 | Composition register, October 19, 2018 order and Ginsburg vacancy. No interim allotment is recorded. |
+| Third Circuit | John G. Roberts Jr., Associate Justice | September 18, 2020 | Interim allotment by Chief Justice Stone-Zsela through November 19, 2020, Admitted Source Record of September 18, 2020. |
 | Fourth Circuit | Alex-Lamar Stone-Zsela, Chief Justice | October 19, 2018 | Circuit allotment order of October 19, 2018. |
 | Fifth Circuit | Clarence Thomas, Associate Justice | October 19, 2018 | Circuit allotment order of October 19, 2018. |
 | Sixth Circuit | Elena Kagan, Associate Justice | October 19, 2018 | Circuit allotment order of October 19, 2018. |

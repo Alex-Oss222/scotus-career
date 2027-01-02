@@ -1,14 +1,12 @@
 # October Term 2019 close audit
 
-All 96 scheduled matters are complete. No matter stopped. One unresolved discrepancy prevents publication of the three trackers together.
+All 96 scheduled matters are complete. No matter is stopped. The three candidates are ready for coordinated publication.
 
-## Unresolved discrepancy — Third Circuit allotment
+## Circuit allotments at the October Term 2020 opening
 
-The Third Circuit has no serving allottee on October 5, 2020, the opening date represented by Standing State. The candidate identifies the vacancy accurately at line 40. The October 19, 2018 order names Justice Ginsburg, whose service ended September 18, 2020. Justice Roberts’s designation takes effect November 20, 2020. The other twelve circuits have serving allottees.
+All thirteen circuits have serving Justices on October 5, 2020. By the [interim allotment order of September 18, 2020](../records/interim-circuit-allotments_admitted-institutional-event_2020-09-18.md), Chief Justice Stone-Zsela designated John G. Roberts Jr., Associate Justice, to serve the Third Circuit in addition to the Seventh through November 19. The other twelve allotments under the October 19, 2018 order remain in force. Under the order effective November 20, Justice Roberts retains the Third Circuit and Justice Barrett takes the Seventh. Her October 27 oath governs participation.
 
-The missing authority is an interim allotment naming a serving Justice for the Third Circuit on October 5. The Composition register separates seat succession from circuit duties and gives allotment orders their own effective dates. A substitute handling an individual application under Engine §10 receives no general circuit designation. No intervening order appears in the register or the term’s Records.
-
-The Standing State template requires a valid allottee for every circuit at opening. Until the Third Circuit has one, the synchronized set cannot be published. See `foundation/COURT_COMPOSITION.md` lines 14–19, 33, 215–254, 316 and 338, and `foundation/templates/STANDING_STATE_TEMPLATE.md` lines 18–25, 73, 93–101 and 110.
+The manifest lists the interim order separately from the 96 scheduled events. The order governs the opening allotment in Standing State and leaves the July 14 cutoff and substantive law unchanged.
 
 ## Accepted leftover barred from resolution
 
@@ -17,9 +15,9 @@ The totals stated before each opinion assignment and any balance they imply unde
 ## Event and publication checks
 
 - **Coverage and dates.** The seven chunks contain 10, 14, 15, 15, 14, 13 and 15 events. Each numbered inventory item has one completed manifest row, Record, ledger entry, Render Input block, published docket row and bounded public entry. Consolidated dockets remain together. The 29 effective dates run from November 25, 2019 through July 14, 2020. March 23, May 18 and June 30 cross chunk boundaries. Each release group uses a common entering baseline.
-- **Record integrity.** The term checker reported no errors. All seven runtime split checks passed. All eleven blocks of every Public Projection match the corresponding Render Input after line-ending normalization. The 96 Records carry original-decision lineage and research cutoffs. There is no separate source admission.
+- **Record integrity.** The term checker reported no errors. All seven runtime split checks passed. All eleven blocks of each scheduled decision’s Public Projection match the corresponding Render Input after line-ending normalization. The 96 Decision Records carry original-decision lineage and research cutoffs. The 97th Record is the September 18 Admitted Source Record. Its scope and effective dates agree with the opening roster and the allotment orders in the Composition register.
 - **Participation and opinions.** Ninety-three matters had nine participants. At both milestones Kagan took no part in *Alliance for Open Society*, Sotomayor in *Baca* and Gorsuch in *Sharp*. All 201 judgment components and 215 opinion or statement rows reconcile by count, name and scope. Both applications account for referral, signed explanations or express adoptions and certification by Chief Justice Stone-Zsela.
-- **Navigation.** All 6,919 local links resolve, including 6,268 in the candidates at their publication locations, 459 in the Records and 192 in the workspace. The ten identifier warnings are statutory and regulatory citations within heading links. Their targets resolve. See Holdings line 123933 and Standards and Tests lines 1612, 14337, 16056, 16794, 21426, 24042 and 32030. No actual commit reference requires resolution.
+- **Navigation.** All 6,921 local links resolve, including 6,268 in the candidates at their publication locations, 459 in the Records, 193 in the workspace and one in this audit. The ten identifier warnings are statutory and regulatory citations within heading links. Their targets resolve. See Holdings line 123933 and Standards and Tests lines 1612, 14337, 16056, 16794, 21426, 24042 and 32030. No actual commit reference requires resolution.
 - **Staging.** The opening Holdings volumes match the continuous view. The candidate splits into 23 doctrinal areas and recombines without loss. The three candidate headers agree on OT2019, July 14, 2020 after 96 events, and the January 1, 2027 edition. The close directory contains the three current candidates and this audit, with no superseded candidate or pass notes.
 
 ## Substantive review
@@ -33,4 +31,4 @@ The Decision Records control. The review compared them with the opening law thro
 - **Historical comparisons.** The 61 departure entries in 24 Records identify changes in governing law, posture, remedy or membership and explain the affected Justices’ positions. The review distinguished the governing authorities in *Allen*, *Comcast* and *Liu*, the membership difference in *Thole* and the absence of an earlier controlling companion in *Sharp*. It found no attribution of an undisclosed vote.
 - **Opening docket.** All 33 scheduled grants have terminal events. The same 16 unscheduled matters and their stages appear in the manifest at lines 116–131, continuity at lines 5669–5684 and Standing State at lines 61–76. No lower-court remand or concluded application adds a pending matter here. The eight occupied seats, seniority, White-line vacancy, October 27 oath condition and referral practice agree with the governing sources.
 
-READY FOR CLOSE COMMIT: NO
+READY FOR CLOSE COMMIT: YES
